@@ -1,0 +1,988 @@
+{
+  "policy_file": "ESP_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:03:04.943305+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Code, or Law 27/2003, of 31 July, regulating the Protection Order for Victims of Domestic Violence; in addition to the laws approved by various Autonomous",
+      "rationale": "The policy text explicitly references “Domestic Violence” in connection with a specific law regulating protection orders for victims of domestic violence, indicating the framework addresses domestic violence at least by explicit mention within the legal framework presented.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Penal, o la Ley 27/2003, de 31 de julio, reguladora de la Orden de Protección de las Víctimas de la Violencia Doméstica; además de las leyes aprobadas por diversas Comunidades",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "3. The gender-based violence referred to in this Law includes all acts of physical and psychological violence, including assaults on sexual freedom, threats, coercion or arbitrary deprivation of liberty.",
+      "rationale": "The operative definition of gender-based violence explicitly includes “assaults on sexual freedom,” which constitutes an inclusion of sexual violence within the scope of covered violence with legal consequences under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. La violencia de género a que se refiere la presente Ley comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "3. The gender-based violence referred to in this Law includes all acts of physical and psychological violence, including assaults on sexual freedom, threats, coercion or arbitrary deprivation of liberty.",
+      "rationale": "The law’s operative scope provision states that gender-based violence includes “all acts of physical and psychological violence,” which substantively includes physical violence as a covered category within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. La violencia de género a que se refiere la presente Ley comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "3. The gender-based violence referred to in this Law includes all acts of physical and psychological violence, including assaults on sexual freedom, threats, coercion or arbitrary deprivation of liberty.",
+      "rationale": "The operative scope provision explicitly includes “psychological violence” within the definition of gender-based violence, thereby substantively addressing psychological violence as a covered form of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. La violencia de género a que se refiere la presente Ley comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Within the framework of protection against economic violence under the terms provided in this law, the State shall guarantee the payment of maintenance recognized and unpaid in favour of minor children in judicially approved agreement or judicial resolution, through specific legislation that shall specify the coverage system in such cases and which, in any case, shall take into account the circumstances of victims of gender-based violence.",
+      "rationale": "The policy explicitly refers to “protection against economic violence” and establishes a state guarantee mechanism for unpaid maintenance payments within that framework, indicating operative recognition and response measures linked to economic violence affecting victims of gender-based violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "En el marco de la protección contra la violencia económica en los términos previstos en esta ley, el Estado garantizará el pago de alimentos reconocidos e impagados a favor de los hijos e hijas menores de edad en convenio judicialmente aprobado o en resolución judicial, a través de una legislación específica que concretará el sistema de cobertura en dichos supuestos y que, en todo caso, tendrá en cuenta las circunstancias de las víctimas de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, there is no mention of early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices, either in operative provisions or in the preamble excerpts shown.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss homicide generally and various gender-violence measures, but do not mention femicide/feminicide or an equivalent term, nor do they establish femicide-specific definitions, aggravations, registries, or monitoring obligations.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no reference to human trafficking/trafficking in persons or trafficking-related exploitation, either as a crime, a form of violence, or a protected victim group.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references “assaults on sexual freedom” in the definition of gender-based violence, it does not mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, nor any services or measures specifically tied to sexual exploitation.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference technology only in the context of enforcement/monitoring tools and awareness work involving digital technologies, and mention a “right to erasure” in search engines; they do not define, prohibit, or otherwise recognize cyber/online/digital abuse as a form of violence against women.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Whoever by any means or procedure causes another psychological harm or an injury not defined as a crime in this Code, or strikes or physically mistreats another without causing injury, when the victim is or has been a spouse, or a woman who is or has been linked to him by a similar affective relationship even without cohabitation, or an especially vulnerable person living with the perpetrator, shall be punished with a prison sentence of six months to one year or community service work of thirty-one to eighty days and, in any case, deprivation of the right to possess and carry weapons from one year and one day to three years, as well as, when the Judge or Court deems it appropriate to the interest of the minor or",
+      "rationale": "The cited provision explicitly criminalizes physical/psychological harm against a spouse or woman in an intimate relationship and specifies imprisonment and other criminal sanctions, satisfying the requirement for a defined offence with an attached criminal penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "El que por cualquier medio o procedimiento causare a otro menoscabo psíquico o una lesión no definidos como delito en este Código, o golpeare o maltratare de obra a otro sin causarle lesión, cuando la ofendida sea o haya sido esposa, o mujer que esté o haya estado ligada a él por una análoga relación de afectividad aun sin convivencia, o persona especialmente vulnerable que conviva con el autor, será castigado con la pena de prisión de seis meses a un año o de trabajos en beneficios de la comunidad de treinta y uno a ochenta días y, en todo caso, privación del derecho a la tenencia y porte de armas de un año y un día a tres años, así como, cuando el Juez o Tribunal lo estime adecuado al interés del menor o",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "2. In all proceedings related to gender-based violence, the competent Judge must rule in all cases, ex officio or at the request of the victims, their children, persons living with them or subject to their care or custody, the Public Prosecutor's Office or the Administration on which the victim assistance or shelter services depend, on the appropriateness of adopting the precautionary and securing measures contemplated in this chapter, especially those set forth in Articles 64, 65 and 66, determining their duration and compliance regime and, where appropriate, the complementary measures that may be necessary.\nThe Judge shall establish a minimum distance between the accused and the protected person that may not be breached, under warning of incurring criminal liability.",
+      "rationale": "The framework specifies that the competent judge can adopt protection/security measures upon request by victims (and others) and must determine their duration/compliance regime, and it provides that restraining measures include a warning of incurring criminal liability for breach, meeting the criterion’s required elements for a restraining/protection order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse en todo caso, de oficio o a instancia de las víctimas, de los hijos, de las personas que convivan con ellas o se hallen sujetas a su guarda o custodia, del Ministerio Fiscal o de la Administración de la que dependan los servicios de atención a las víctimas o su acogida, sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento contempladas en este capítulo, especialmente sobre las recogidas en los artículos 64, 65 y 66, determinando su plazo y su régimen de cumplimiento y, si procediera, las medidas complementarias a ellas que fueran precisas.\n\nEl Juez fijará una distancia mínima entre el inculpado y la persona protegida que no se podrá rebasar, bajo apercibimiento de incurrir en responsabilidad penal.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "1. The Government shall establish, within the State Security Forces and Corps, specialised units for the prevention of gender-based violence and for monitoring the enforcement of judicial measures adopted.",
+      "rationale": "The policy mandates the establishment of specialised units within the State Security Forces and Corps for prevention of gender-based violence and monitoring enforcement of judicial measures, which constitutes a designated specialised police unit for VAW-related functions.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. El Gobierno establecerá, en las Fuerzas y Cuerpos de Seguridad del Estado, unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales adoptadas.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "In each judicial district there shall be one or more Courts on Violence against Women, with headquarters in the capital thereof and jurisdiction throughout its territorial scope.",
+      "rationale": "The framework establishes dedicated “Courts on Violence against Women” in each judicial district, which is a specialised court mechanism for handling VAW-related matters.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "En cada partido habrá uno o más Juzgados de Violencia sobre la Mujer, con sede en la capital de aquél y jurisdicción en todo su ámbito territorial.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences expressly criminalize rape/sexual assault within marriage or explicitly remove a spousal exemption for sexual violence; references to crimes against sexual freedom appear only in jurisdictional descriptions and do not establish marital-rape liability or negate any exemption.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1. Public authorities shall draw up collaboration plans that guarantee the organisation of their actions in the prevention, assistance and prosecution of acts of gender-based violence, which must involve the health administrations, the Administration of Justice, the Security Forces and Corps and the social services and equality bodies.\n2. In development of such plans, action protocols shall be established that determine the procedures that ensure a comprehensive and integrated action of the different administrations and services involved, and that guarantee the evidentiary activity in the proceedings that are followed.",
+      "rationale": "The text requires public authorities to draw up collaboration plans involving multiple sectors (health administrations, justice, security forces, social services, equality bodies) and to establish action protocols to ensure comprehensive and integrated action across administrations and services, which constitutes a formal coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Los poderes públicos elaborarán planes de colaboración que garanticen la ordenación de sus actuaciones en la prevención, asistencia y persecución de los actos de violencia de género, que deberán implicar a las administraciones sanitarias, la Administración de Justicia, las Fuerzas y Cuerpos de Seguridad y los servicios sociales y organismos de igualdad.\n\n2. En desarrollo de dichos planes, se articularán protocolos de actuación que determinen los procedimientos que aseguren una actuación global e integral de las distintas administraciones y servicios implicados, y que garanticen la actividad probatoria en los procesos que se sigan.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. The State Observatory on Violence Against Women shall be established as a collegiate body attached to the Ministry of Labour and Social Affairs, which shall be responsible for advising, evaluation, institutional collaboration, preparation of reports and studies, and proposals for action on gender-based violence.\n2. The State Observatory on Violence Against Women shall send to the Government and the Autonomous Communities, on an annual basis, a report on the evolution of violence against women in the terms referred to in Article 1 of this Law, with a determination of the criminal offences that have been applied, and the effectiveness of the measures agreed for the protection of victims.",
+      "rationale": "The framework establishes the State Observatory on Violence Against Women and assigns it responsibilities including preparation of reports/studies and sending an annual report on the evolution of violence against women and effectiveness of protection measures, implying systematic collection/management/reporting of VAW-related information.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Se constituirá el Observatorio Estatal de Violencia sobre la Mujer, como órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales, al que corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género.\n\n2. El Observatorio Estatal de Violencia sobre la Mujer remitirá al Gobierno y a las Comunidades Autónomas, con periodicidad anual, un informe sobre la evolución de la violencia ejercida sobre la mujer en los términos a que se refiere el artículo 1 de la presente Ley, con determinación de los tipos penales que se hayan aplicado, y de la efectividad de las medidas acordadas para la protección de las víctimas.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "Yes",
+      "evidence": "k) Guarantee the principle of mainstreaming of measures, so that in their application the specific needs and demands of all women victims of gender-based violence are taken into account.",
+      "rationale": "The guiding principles explicitly state a commitment to the \"principle of mainstreaming of measures\" so that application takes into account the specific needs and demands of all women victims of gender-based violence, indicating an institutionalized mainstreaming approach within the law’s implementation framework.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "k) Garantizar el principio de transversalidad de las medidas, de manera que en su aplicación se tengan en cuenta las necesidades y demandas específicas de todas las mujeres víctimas de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The Government, the General Council of the Judiciary and the autonomous communities, within the scope of their respective powers, shall ensure specific training relating to\n2. In particular, awareness and continuing training programs for health personnel shall be developed in order to improve and promote early diagnosis, assistance and rehabilitation of women in situations of gender violence referred to in this Law.",
+      "rationale": "The framework mandates specific training on gender-based violence and equality for judges, prosecutors, judicial staff, security forces, and forensic doctors, and requires incorporation of relevant training content into socio-health professional education and specialization programs, constituting explicit capacity-building requirements for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Gobierno, el Consejo General del Poder Judicial y las comunidades autónomas, en el ámbito de sus respectivas competencias, asegurarán una formación específica relativa a la\n\n2. En particular, se desarrollarán programas de sensibilización y formación continuada del personal sanitario con el fin de mejorar e impulsar el diagnóstico precoz, la asistencia y la rehabilitación de la mujer en las situaciones de violencia de género a que se refiere esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "1. The State Observatory on Violence Against Women shall be established as a collegiate body attached to the Ministry of Labour and Social Affairs, which shall be responsible for advising, evaluation, institutional collaboration, preparation of reports and studies, and proposals for action on gender-based violence.\n2. The State Observatory on Violence Against Women shall send to the Government and the Autonomous Communities, on an annual basis, a report on the evolution of violence against women in the terms referred to in Article 1 of this Law, with a determination of the criminal offences that have been applied, and the effectiveness of the measures agreed for the protection of victims.",
+      "rationale": "The State Observatory is assigned an evaluation function and must submit annual reporting on the evolution of violence against women and the effectiveness of protection measures, which is a concrete monitoring/evaluation mechanism tied to implementation outcomes.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Se constituirá el Observatorio Estatal de Violencia sobre la Mujer, como órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales, al que corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género.\n\n2. El Observatorio Estatal de Violencia sobre la Mujer remitirá al Gobierno y a las Comunidades Autónomas, con periodicidad anual, un informe sobre la evolución de la violencia ejercida sobre la mujer en los términos a que se refiere el artículo 1 de la presente Ley, con determinación de los tipos penales que se hayan aplicado, y de la efectividad de las medidas acordadas para la protección de las víctimas.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "1. Under the responsibility of the State Government and immediately upon the entry into force of this law, with the corresponding budgetary allocation, a permanent State Plan for Awareness and Prevention of Gender-Based Violence shall be launched, which shall include at minimum the following elements:\nFunding of the Fund.",
+      "rationale": "The law requires launching a permanent State Plan for awareness and prevention \"with the corresponding budgetary allocation\" and establishes a Fund to support implementation of services (with allocation governed through General State Budget laws), indicating a binding funding mechanism for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Desde la responsabilidad del Gobierno del Estado y de manera inmediata a la entrada en vigor de esta ley, con la consiguiente dotación presupuestaria, se pondrá en marcha un Plan Estatal de Sensibilización y Prevención de la Violencia de Género con carácter permanente que como mínimo recoja los siguientes elementos:\n\nDotación del Fondo.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "1. Women victims of gender-based violence have the right to social services for care, emergency, support and reception, and comprehensive recovery.\nThe organization of these services by the autonomous communities and Local Corporations shall respond to the principles of permanent attention, urgent action, specialization of benefits, and professional multidisciplinarity.\n3. The services shall adopt organizational formulas that, through the specialization of their staff, through their characteristics of convergence and integration of actions, guarantee the effectiveness of the indicated principles, ensuring, in any case, the availability, accessibility and quality thereof.\n4. These services shall act in coordination and in collaboration with the Security Forces, the Courts on Violence against Women, the health services and the institutions responsible for providing legal assistance to victims in the corresponding geographical area CONSOLIDATED LEGISLATION.",
+      "rationale": "The operative provisions recognise a coordinated, multidisciplinary model of comprehensive social services for women victims of gender-based violence, specifying permanent/urgent attention, professional multidisciplinarity, organisational formulas ensuring convergence/integration of actions, and coordination with security forces, courts, health services, and legal assistance institutions—together constituting an integrated service mechanism rather than isolated services.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral.\n\nLa organización de estos servicios por parte de las comunidades autónomas y las Corporaciones Locales responderá a los principios de atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional.\n\n3. Los servicios adoptarán fórmulas organizativas que, por la especialización de su personal, por sus características de convergencia e integración de acciones, garanticen la efectividad de los indicados principios, asegurando, en todo caso, la disponibilidad, accesibilidad y calidad de los mismos.\n\n4. Estos servicios actuarán coordinadamente y en colaboración con los Cuerpos de Seguridad, los Juzgados de Violencia sobre la Mujer, los servicios sanitarios y las instituciones encargadas de prestar asistencia jurídica a las víctimas del ámbito geográfico LEGISLACIÓN CONSOLIDADA correspondiente.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "3. Information and guidance services, immediate psychosocial care, telephone and online, 24-hour legal advice, reception services and social assistance\ncomprehensive, consisting of legal, psychological and social guidance intended for victims of violence against women shall have the character of essential services.",
+      "rationale": "The operative text provides for telephone and online services and 24-hour legal advice as essential services for victims of violence against women, which functions as a help-seeking/access mechanism for assistance and emergency support (even if not framed explicitly as a reporting channel).",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Los servicios de información y orientación, atención psicosocial inmediata, telefónica y en línea, asesoramiento jurídico 24 horas, los servicios de acogida y asistencia social\n\nintegral, consistentes en orientación jurídica, psicológica y social destinadas a las víctimas de violencias contra las mujeres tendrán carácter de servicios esenciales.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. Women victims of gender-based violence have the right to social services for care, emergency, support and reception, and comprehensive recovery.",
+      "rationale": "The operative provision on comprehensive care includes a right to social services for “reception” (alongside emergency/support), which indicates provision/recognition of accommodation-type support within the victim services framework, meeting the shelter/safe accommodation criterion even without naming a specific shelter facility.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1. Victims of gender-based violence have the right to receive free legal advice at the moment immediately prior to the filing of the complaint, and to free defense and representation by a lawyer and attorney in all proceedings and administrative procedures that have a direct or indirect cause in the violence suffered.\nIn any case, free and specialized legal defense shall be guaranteed immediately to all victims of gender-based violence who request it.",
+      "rationale": "The law explicitly grants victims of gender-based violence the right to free legal advice prior to filing a complaint and to free defense/representation in proceedings, and guarantees immediate free specialized legal defense upon request—an operative entitlement to legal assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida.\n\nEn todo caso, se garantizará la defensa jurídica, gratuita y especializada de forma inmediata a todas las víctimas de violencia de género que lo soliciten.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1. The Public Health System shall guarantee women victims of gender-based violence, as well as their sons and daughters, the right to healthcare, with special psychological and psychiatric care, and to the monitoring of the evolution of their health status until their full recovery, concerning the symptomatology or the psychic and physical sequelae derived from the situation of violence suffered.\n3. Likewise, specific measures shall be established for the detection, intervention and assistance in situations of violence against women with disabilities, women with mental health problems, addictions or other problems or other cases of addictions derived from or added to the violence.",
+      "rationale": "The operative provisions require the public health system to guarantee healthcare to women victims of gender-based violence, including special psychological/psychiatric care and monitoring until full recovery, and require specific measures for detection, intervention, and assistance for certain victim groups—clearly linking health services to VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. El Sistema Público de Salud garantizará a las mujeres víctimas de violencia de género, así como a sus hijos e hijas, el derecho a la atención sanitaria, con especial atención psicológica y psiquiátrica, y al seguimiento de la evolución de su estado de salud hasta su total recuperación, en lo concerniente a la sintomatología o las secuelas psíquicas y físicas derivadas de la situación de violencia sufrida.\n\n3. Asimismo, se establecerán medidas específicas para la detección, intervención y asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con problemas de salud mental, adicciones u otras problemáticas u otros casos de adicciones derivadas o añadidas a la violencia.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "b) Psychological care.\n1. The Public Health System shall guarantee women victims of gender-based violence, as well as their sons and daughters, the right to healthcare, with special psychological and psychiatric care, and to the monitoring of the evolution of their health status until their full recovery, concerning the symptomatology or the psychic and physical sequelae derived from the situation of violence suffered.",
+      "rationale": "The operative provisions explicitly provide psychological care and special psychological/psychiatric healthcare for women victims of gender-based violence, which constitutes psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Atención psicológica.\n\n1. El Sistema Público de Salud garantizará a las mujeres víctimas de violencia de género, así como a sus hijos e hijas, el derecho a la atención sanitaria, con especial atención psicológica y psiquiátrica, y al seguimiento de la evolución de su estado de salud hasta su total recuperación, en lo concerniente a la sintomatología o las secuelas psíquicas y físicas derivadas de la situación de violencia sufrida.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe legal, psychological, and social guidance and care services, but do not mention any religious/spiritual counselling, pastoral care, chaplaincy, or faith-based support for victims.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "1. Women victims of gender-based violence have the right to social services for care, emergency, support and reception, and comprehensive recovery.\ng) Support for training and labor insertion.\n1. When victims of gender-based violence lack income exceeding, on a monthly basis, 75 percent of the interprofessional minimum wage, excluding the proportional part of two extraordinary payments, they shall receive a one-time payment assistance, provided that it is presumed that due to their age, lack of general or specialized training and social circumstances, the victim will have special difficulties in obtaining employment and",
+      "rationale": "The operative provisions establish longer-term support for victims, including a right to comprehensive recovery services, support for training and labor insertion, and targeted financial assistance for victims lacking income, all of which are recovery/reintegration measures.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral.\n\ng) Apoyo a la formación e inserción laboral.\n\n1. Cuando las víctimas de violencia de género careciesen de rentas superiores, en cómputo mensual, al 75 por 100 del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias, recibirán una ayuda de pago único, siempre que se presuma que debido a su edad, falta de preparación general o especializada y circunstancias sociales, la víctima tendrá especiales dificultades para obtener un empleo y",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "«In the case that the offender has been convicted of an offence related to gender-based violence, the prison sentence may only be substituted by community service. In these cases, the Judge or Court shall impose additionally, in addition to subjection to specific re-education and psychological treatment programmes, the observance of the obligations or duties provided for in rules 1.ª and 2.ª, of subsection 1 of Article 83 of this Code.»",
+      "rationale": "An operative criminal-law provision provides that for offenders convicted of an offence related to gender-based violence, substitution of prison by community service includes the imposition of specific re-education and psychological treatment programmes, which is a perpetrator intervention/behaviour-change programme.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "«En el caso de que el reo hubiera sido condenado por un delito relacionado con la violencia de género, la pena de prisión sólo podrá ser sustituida por la de trabajos en beneficio de la comunidad. En estos supuestos, el Juez o Tribunal impondrá adicionalmente, además de la sujeción a programas específicos de reeducación y tratamiento psicológico, la observancia de las obligaciones o deberes previstos en las reglas 1.ª y 2.ª, del apartado 1 del artículo 83 de este Código.»",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "1. Under the responsibility of the State Government and immediately upon the entry into force of this law, with the corresponding budgetary allocation, a permanent State Plan for Awareness and Prevention of Gender-Based Violence shall be launched, which shall include at minimum the following elements:\n2. The public authorities, within the framework of their competences, shall also promote specific information and awareness campaigns with the aim of preventing gender-based violence.",
+      "rationale": "The policy includes operative provisions establishing a permanent State Plan for awareness and prevention of gender-based violence and requiring public authorities to promote specific information and awareness campaigns aimed at preventing gender-based violence, which directly constitutes information/awareness activities about VAW as primary prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Desde la responsabilidad del Gobierno del Estado y de manera inmediata a la entrada en vigor de esta ley, con la consiguiente dotación presupuestaria, se pondrá en marcha un Plan Estatal de Sensibilización y Prevención de la Violencia de Género con carácter permanente que como mínimo recoja los siguientes elementos:\n\n2. Los poderes públicos, en el marco de sus competencias, impulsarán además campañas de información y sensibilización específicas con el fin de prevenir la violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "1. The Spanish education system shall include among its aims training in respect for fundamental rights and freedoms and equality between men and women, as well as in the exercise of tolerance and freedom within the democratic principles of coexistence.\nLikewise, the Spanish education system shall include, within its principles of quality, the elimination of obstacles that hinder full equality between men and women and training for the prevention of conflicts and for their peaceful resolution.",
+      "rationale": "The policy’s operative education provisions include training in equality between men and women and elimination of obstacles to full equality, and these provisions are situated within the law’s prevention framework against gender-based violence, satisfying the requirement for education/awareness about gender equality linked to VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. El sistema educativo español incluirá entre sus fines la formación en el respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y mujeres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia.\n\nIgualmente, el sistema educativo español incluirá, dentro de sus principios de calidad, la eliminación de los obstáculos que dificultan la plena igualdad entre hombres y mujeres y la formación para la prevención de conflictos y para la resolución pacífica de los mismos.",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes awareness campaigns about gender-based violence and victims’ rights to information, none of the provided sentences explicitly require dissemination/education specifically about laws, regulations, policies, or legal protections concerning VAW as a prevention activity.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "In Secondary Education, education on equality between men and women and against gender-based violence is incorporated as curricular content, incorporating in all",
+      "rationale": "The policy explicitly incorporates education against gender-based violence as curricular content in secondary education, directly identifying curricula/education as a prevention-related measure addressing VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "La violencia de género se enfoca por la Ley de un modo integral y multidisciplinar, empezando por el proceso de socialización y educación. La conquista de la igualdad y el respeto a la dignidad humana y la libertad de las personas tienen que ser un objetivo prioritario en todos los niveles de socialización. La Ley establece medidas de sensibilización e intervención en al ámbito educativo. Se refuerza, con referencia concreta al ámbito de la publicidad, una imagen que respete la igualdad y la dignidad de las mujeres.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "Yes",
+      "evidence": "b) Directed at both men and women, through community and intercultural work, including the sphere of information and digital technologies.",
+      "rationale": "The State Plan for Awareness and Prevention of Gender-Based Violence is explicitly directed at both men and women, indicating prevention activities that engage men as a target group for preventing gender-based violence.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Dirigido tanto a hombres como a mujeres, desde un trabajo comunitario e intercultural, incluyendo el ámbito de las tecnologías de la información y el digital.",
+      "evidence_original_aligned": true
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "i) Promote the collaboration and participation of entities, associations and organizations that act against gender-based violence from civil society.\n3. Its functions, its operating regime and its composition shall be determined by regulation, which shall in any case guarantee the participation of the Autonomous Communities, local entities, social partners, consumer and\nuser associations, and women's organisations established throughout the territory of the State, as well as the most representative business and trade union organisations.",
+      "rationale": "The policy includes an operative guiding-principles purpose to promote collaboration and participation of civil-society entities acting against gender-based violence, and it also requires (via regulation governing the State Observatory’s composition) participation of user associations and women’s organisations, establishing a formal participation mechanism linked to VAW monitoring/advisory functions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "i) Promover la colaboración y participación de las entidades, asociaciones y organizaciones que desde la sociedad civil actúan contra la violencia de género.\n\n3. Reglamentariamente se determinarán sus funciones, su régimen de funcionamiento y su composición, en la que se garantizará, en todo caso, la participación de las Comunidades Autónomas, las entidades locales, los agentes sociales, las asociaciones de consumidores y\n\nusuarios, y las organizaciones de mujeres con implantación en todo el territorio del Estado así como de las organizaciones empresariales y sindicales más representativas.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any collaboration mechanism with such actors in relation to preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "3. The competent educational Administrations shall ensure that in the curricular areas of degree and diploma programs, and in the specialization programs of socio-health professions, contents directed at training for prevention, early detection, intervention and support for victims of this form of violence are incorporated.",
+      "rationale": "The policy assigns responsibilities to educational administrations to ensure that curricula in degree/diploma and specialization programmes of socio-health professions include training content on prevention, early detection, intervention and support for victims of gender violence, which constitutes engagement of formal education programmes/institutions in VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Las Administraciones educativas competentes asegurarán que en los ámbitos curriculares de las licenciaturas y diplomaturas, y en los programas de especialización de las profesiones sociosanitarias, se incorporen contenidos dirigidos a la capacitación para la prevención, la detección precoz, intervención y apoyo a las víctimas de esta forma de violencia.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences reference international organisations and instruments (e.g., UN, WHO, EU programmes) and state that the law aims to address recommendations of international organisations, but they do not establish or require any operative cooperation mechanism or collaboration with international organisations on VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "The media shall promote the protection and safeguarding of equality between men and women, avoiding all discrimination between them.\nThe dissemination of information relating to violence against women shall guarantee, with corresponding informative objectivity, the defense of human rights, the freedom and",
+      "rationale": "The policy contains an operative provision directed at media, assigning responsibilities regarding promoting equality and setting standards for dissemination of information related to violence against women, which constitutes formal engagement of media actors in VAW-related communication.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los medios de comunicación fomentarán la protección y salvaguarda de la igualdad entre hombre y mujer, evitando toda discriminación entre ellos.\n\nLa difusión de informaciones relativas a la violencia sobre la mujer garantizará, con la correspondiente objetividad informativa, la defensa de los derechos humanos, la libertad y",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "b) Directed at both men and women, through community and intercultural work, including the sphere of information and digital technologies.\nd) Controlled by a Commission with broad participation, which shall be created within a maximum period of one month, in which the presence of the victims and their environment, institutions, professionals and persons of recognized social prestige related to the treatment of these issues must be ensured.",
+      "rationale": "The State awareness/prevention plan is explicitly to be directed through community and intercultural work, and it is to be overseen by a commission with broad participation including victims and their environment and other social actors, establishing a mechanism for public/community participation in VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Dirigido tanto a hombres como a mujeres, desde un trabajo comunitario e intercultural, incluyendo el ámbito de las tecnologías de la información y el digital.\n\nd) Controlado por una Comisión de amplia participación, que se creará en un plazo máximo de un mes, en la que se ha de asegurar la presencia de las víctimas y su entorno, las instituciones, los profesionales y de personas de reconocido prestigio social relacionado con el tratamiento de estos temas.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not establish cooperation with businesses/employers/private-sector actors on VAW. Mentions of business/trade union organisations appear only as part of the Observatory’s composition, without specifying a VAW-related partnership role or mechanism for private-sector engagement in prevention/response.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences mention financing from the General State Budget and refer to other financial assistance of an autonomous or local nature, but do not explicitly identify a local government budget as a funding/budget source.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "3. These assistance payments, financed from the General State Budget, shall be granted by the competent Administrations in the field of social services.",
+      "rationale": "The policy explicitly states that the assistance payments are financed from the General State Budget, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Estas ayudas, financiadas con cargo a los Presupuestos Generales del Estado, serán concedidas por las Administraciones competentes en materia de servicios sociales.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text cites international organizations and instruments (e.g., UN, WHO, European Parliament) as context, it does not indicate any international funding, donor support, assistance, partnership, or international involvement in implementation or resourcing of VAW measures.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences reference domestic budget sources (General State Budget) and various legal/administrative provisions, but do not specify any distinct 'other legal sources' of funding/budget beyond the government budget frameworks shown.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention a provincial government budget as a funding/budget source; references to provinces relate to court specialization/organization rather than financing.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2,
+    "04_Specialised_Support_Services.txt": 2,
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 32,
+    "resolved": 32,
+    "rate": 1.0
+  }
+}

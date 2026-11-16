@@ -1,0 +1,944 @@
+{
+  "policy_file": "USA_3.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T19:41:44.134910+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Victim of domestic violence.\nThe term \"victim of domestic violence\" means:\nIt shall be an unlawful discriminatory practice for an employer, or an agent thereof, because of any individual's actual or perceived status as a victim of domestic violence, or as a victim of sex offenses or stalking:",
+      "rationale": "The text contains an operative definition of “victim of domestic violence” and establishes operative legal consequences by prohibiting employment discrimination based on a person’s status as a victim of domestic violence (and related categories). This goes beyond a preambular mention and creates enforceable protections/remedies within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "Victim of domestic violence.\n\nThe term \"victim of domestic violence\" means:\n\nIt shall be an unlawful discriminatory practice for an employer, or an agent thereof, because of any individual's actual or perceived status as a victim of domestic violence, or as a victim of sex offenses or stalking:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Anti-sexual harassment rights and responsibilities; poster.\n(a) Every employer must conspicuously display an anti-sexual harassment rights and responsibilities poster designed by the commission, in employee breakrooms or other common areas employees gather.\nVictim of sex offenses or stalking.\nThe term \"victim of sex offenses or stalking\" means a victim of acts that would constitute violations of article 130 of the penal law or a victim of acts that would constitute violations of sections 120.45, 120.50, 120.55, or 120.60 of the penal law.",
+      "rationale": "The framework includes operative provisions addressing sexual harassment (e.g., employer poster requirements) and defines “victim of sex offenses or stalking” by reference to penal-law sex offenses, indicating coverage of sexual violence/sex offenses within operative definitions and related protections. This is not limited to a preamble and includes enforceable obligations.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "29. Anti-sexual harassment rights and responsibilities; poster.\n\n(a) Every employer must conspicuously display an anti-sexual harassment rights and responsibilities poster designed by the commission, in employee breakrooms or other common areas employees gather.\n\nVictim of sex offenses or stalking.\n\nThe term \"victim of sex offenses or stalking\" means a victim of acts that would constitute violations of article 130 of the penal law or a victim of acts that would constitute violations of sections 120.45, 120.50, 120.55, or 120.60 of the penal law.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "- (2) Nothing in subparagraph (1) shall prohibit a covered entity from taking any lawful adverse action against an individual, including a current occupant, for reasons other than such individual's criminal history, including acts of physical violence committed by such individual against other persons or property on the premises, or other acts that would adversely affect the health, safety, or welfare of other residents, nor shall such paragraph excuse a covered entity from complying with applicable laws relating to victims of domestic violence, sex offenses, or stalking.",
+      "rationale": "The text explicitly references “acts of physical violence” in an operative provision (as a basis for lawful adverse action in a housing-related context), demonstrating that physical violence is addressed within the legal framework’s operative text rather than only in a preamble.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(D) Declare, print, or circulate, or cause to be declared, printed, or circulated, any statement, advertisement, or publication, or use any form of application for the purchase, rental or lease of such a housing accommodation or an interest therein, which expresses, directly or indirectly, any limitation, specification, or discrimination in housing because of an individual’s criminal history; except as permitted under this paragraph; or (E) Conduct a criminal background check in connection with the prospective purchase, or prospective or continuing rental or lease, of a housing accommodation, except where conducted in conformity with this paragraph. (2) Nothing in subparagraph (1) shall prohibit a covered entity from taking any lawful adverse action against an individual, including a current occupant, for reasons other than such individual’s criminal history, including acts of physical violence committed by such individual against other persons or property on the premises, or other acts that would adversely affect the health, safety, or welfare of other residents, nor shall such paragraph excuse a covered entity from complying with applicable laws relating to victims of domestic violence, sex offenses, or stalking.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences explicitly mention psychological violence/abuse, emotional violence/abuse, mental violence, moral violence, verbal abuse, or coercive control, nor do they include such concepts in an operative definition/classification of violence. References to “mental or psychological impairment” relate to disability definitions, not psychological violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "As used in this definition, the term \"economic abuse\" means acts or omissions that control, obstruct, or interfere with a person's ability to use or maintain economic resources to which they are entitled or to acquire economic resources, including by coercion, deception, fraud, or manipulation.\n2. A person who has been subjected to acts or threats of economic abuse, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim.",
+      "rationale": "The framework provides an operative definition of “economic abuse” and includes economic abuse within the operative definition of “victim of domestic violence,” thereby recognizing deprivation/control of economic resources as a form of abuse with legal consequences under the domestic-violence-related protections.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "The term \"victim of domestic violence\" means: 1. A person who has been subjected to acts or threats of violence, not including acts of self-defense, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim; or 2. A person who has been subjected to acts or threats of economic abuse, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim. As used in this definition, the term “economic abuse” means acts or omissions that control, obstruct, or interfere with a person’s ability to use or maintain economic resources to which they are entitled or to acquire economic resources, including by coercion, deception, fraud, or manipulation.\n\n2. A person who has been subjected to acts or threats of economic abuse, committed by a current or former spouse or domestic partner of the victim, by a person with whom the victim shares a child in common, by a person who is cohabiting with or has cohabited with the victim, by a person who is or has been in a continuing social relationship of a romantic or intimate nature with the victim, or by a person who is living or has continually or at regular intervals lived in the same household as the victim. As used in this definition, the term “economic abuse” means acts or omissions that control, obstruct, or interfere with a person’s ability to use or maintain economic resources to which they are entitled or to acquire economic resources, including by coercion, deception, fraud, or manipulation. Victim of sex offenses or stalking. The term \"victim of sex offenses or stalking\" means a victim of acts that would constitute violations of article 130 of the penal law or a victim of acts that would constitute violations of sections 120.45, 120.50, 120.55, or 120.60 of the penal law.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention or regulate early/child marriage, FGM/C, honour crimes/violence, female infanticide, or similar harmful practices. The excerpts focus on discrimination protections (e.g., domestic violence victim status, sex offenses/stalking, employment/housing discrimination) and definitions unrelated to harmful practices as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish prevention/monitoring mechanisms specific to femicide. The text concerns discrimination protections and procedural provisions, not lethal violence classifications or homicide aggravation related to femicide.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no mention of human trafficking/trafficking in persons, trafficking-related exploitation, or trafficking victims as a protected/served group. References to coercion/intimidation and to sex offenses/stalking are not framed as trafficking and do not meet the trafficking-specific requirement in the coding rules.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention sexual exploitation, sexual slavery, forced prostitution, or any explicit sexual-exploitation nexus. While there are references to “sex offenses” and “sexual harassment,” these are not framed as sexual exploitation/slavery (e.g., commercial/forced sexual services) as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference cyber violence, online harassment, cyberbullying, non-consensual intimate imagery, online sexual exploitation, or other technology-facilitated forms of violence. Mentions of online resources/training modules relate to information delivery and do not recognize technology-facilitated violence as a prohibited form of violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "In addition to any other penalties or sanctions which may be imposed pursuant to this chapter or any other law, any person who shall willfully resist, prevent, impede or interfere with the commission or any of its members or representatives in the performance of any duty under this chapter, or shall willfully violate an order of the commission issued pursuant to section 8-115 or section 8-120, shall be guilty of a misdemeanor and be punishable by imprisonment for not more than one year, or by a fine of not more than $10,000, or by both; but the procedure for the review of the order shall not be deemed to be such willful conduct.",
+      "rationale": "The text contains an operative provision titled \"Criminal penalties\" establishing that certain conduct (willfully resisting/interfering with the commission or willfully violating an order) constitutes a misdemeanor punishable by imprisonment and/or a fine. While this is not a direct criminalization of VAW acts themselves, it is a clear criminal penalty provision within the framework and is the only explicit criminal sanction in the provided sentences.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "In addition to any other penalties or sanctions which may be imposed pursuant to this chapter or any other law, any person who shall willfully resist, prevent, impede or interfere with the commission or any of its members or representatives in the performance of any duty under this chapter, or shall willfully violate an order of the commission issued pursuant to section 8-115 or section 8-120, shall be guilty of a misdemeanor and be punishable by imprisonment for not more than one year, or by a fine of not more than $10,000, or by both; but the procedure for the review of the order shall not be deemed to be such willful conduct.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss injunctions and temporary restraining orders in the context of enforcing commission orders and preventing ineffectual relief after filing a discrimination/harassment complaint, but they do not specify a victim-initiated protection/restraining order mechanism for VAW with required elements (who may apply as victim/police/prosecutor, issuing authority for victim protection, duration, and consequence for breach).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific specialised unit/desk/division within police services to handle violence against women cases, nor do they contain even a general statement requiring police to provide specialised services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe commission procedures (administrative law judge hearings, judicial review, injunctions) but do not establish or mandate a specialised court/chamber or specialised judicial procedure specifically for violence against women cases, nor do they reference expedited handling of VAW cases as such.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference \"victim of sex offenses\" by cross-reference to penal law provisions, and define \"victim of domestic violence\" in terms of acts or threats by spouses/partners, but they do not contain any operative provision expressly criminalising marital rape, removing a spousal exemption, or stating that rape/sexual assault provisions apply regardless of marital/intimate-partner status.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define protected statuses, establish the Commission on Human Rights and its jurisdiction, and set out various anti-discrimination obligations and procedures (e.g., complaints, hearings, training requirements for employers). None of the candidate sentences establish or require an inter-agency/sector/jurisdiction coordination mechanism (e.g., task force, committee, referral network, coordinating body) specifically to support implementation of prevention, protection, or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address anti-discrimination rules and commission investigative powers/record preservation in the context of investigations, but they do not establish or mandate a system/entity to collect, monitor, report, manage, or exchange data on violence against women, victims, or cases. The record-keeping provisions shown relate to preserving records relevant to discrimination investigations generally, not a VAW data system or VAW case data collection mandate.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference gender and gender-based harassment within an anti-discrimination framework and create a city agency (the commission) to address discrimination and related harms. However, they do not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, working groups, integration into planning/budgeting) for implementing women’s protection or violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "Employers with 15 or more employees shall annually conduct an anti-sexual harassment interactive training for all employees, including supervisory and managerial employees, of such employer employed within the city of New York.",
+      "rationale": "The framework includes an operative requirement that employers with 15 or more employees annually conduct anti-sexual harassment interactive training for all employees, including supervisory and managerial employees, which constitutes a mandated training/capacity-building measure relevant to preventing and addressing sexual harassment.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "Employers with 15 or more employees shall annually conduct an anti-sexual harassment interactive training for all employees, including supervisory and managerial employees, of such employer employed within the city of New York.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the candidate sentences include enforcement procedures, investigations, record-keeping demands, and some reporting/compliance elements (e.g., training records), they do not establish a monitoring and evaluation mechanism or process for violence against women policy implementation or service delivery, nor do they specify that implementation shall be monitored and evaluated.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not require allocation of budget/funding for violence against women response or prevention. The only budget-related language concerns disposition of civil penalties into the city’s general fund and a separate account for anti-bias education/remedial programs in certain enforcement actions, which is not a binding budget allocation for VAW implementation.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define terms (including “victim of domestic violence”) and set out anti-discrimination and reasonable accommodation/cooperative dialogue obligations for victims in employment/housing contexts, but they do not establish, mandate, or recognize any integrated or multidisciplinary victim service mechanism (e.g., one-stop center, coordinated service unit) providing or coordinating multiple VAW services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(a) Any person aggrieved by an unlawful discriminatory practice or an act of discriminatory harassment or violence as set forth in chapter 6 of this title, or such person's attorney, may make, sign and file with the commission a verified complaint in writing which shall:",
+      "rationale": "The text provides an operative complaint mechanism: an aggrieved person (or attorney) may file a verified complaint with the commission regarding discriminatory harassment or violence, which constitutes a formal channel to report and seek institutional action. While not a dedicated VAW hotline, it is a designated mechanism for receiving complaints related to violence/harassment within the commission’s jurisdiction.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) Any person aggrieved by an unlawful discriminatory practice or an act of discriminatory harassment or violence as set forth in chapter 6 of this title, or such person's attorney, may make, sign and file with the commission a verified complaint in writing which shall:",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences address non-discrimination in access to housing for victims of domestic violence/sex offenses/stalking and mention shelters only in the context of “shelters for the homeless” as an example of dormitory-type housing where certain distinctions may be permitted. There is no operative provision establishing or requiring shelters/safe houses or residential protection specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences include references to attorneys in the context of filing complaints and providing documentation, and provide for attorney’s fees as a remedy, but they do not establish or guarantee legal aid/representation for women victims/survivors of violence or identify victims of violence as eligible for publicly supported legal assistance.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define “sexual and reproductive health decisions” and list related services, and separately define “victim of domestic violence/sex offenses or stalking,” but they do not require or provide any health/medical services specifically for women victims/survivors of violence, nor establish health-sector responsibilities or protocols for VAW cases. References to medical professionals appear only as possible documentation providers for employment accommodations, not as victim health service provision.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not provide psychosocial/psychological counselling or trauma-support services for victims/survivors of violence, nor assign such roles to counsellors/psychologists/social workers, nor include psychosocial services in a victim-support mechanism. The only related mention is that a person may provide documentation from a victim services organization, clergy, or medical/other professional for employment accommodation certification, which is not a legal provision establishing counselling services for victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While clergy are mentioned as one possible source of documentation for certification of victim status, and there are provisions about religious observance and religious organizations’ employment preferences, none of the candidate sentences establish religious/spiritual counselling, pastoral care, or faith-based support services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address anti-discrimination protections and reasonable accommodations for victims of domestic violence/sex offenses/stalking in employment and housing contexts, but they do not establish recovery/rehabilitation/reintegration or longer-term support services (e.g., vocational training, livelihood support, dedicated recovery mechanisms) specifically for victims/survivors of violence. Mentions of “rehabilitation” relate to criminal history considerations, not victim recovery services.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or mandate perpetrator intervention/rehabilitation/treatment/behaviour-change programmes for violence against women. References to “rehabilitation” concern applicants’ criminal history in employment/licensing contexts, not perpetrator programmes linked to VAW, and the remaining provisions concern discrimination processes and sexual harassment training rather than perpetrator-focused interventions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "(8) The specific responsibilities of supervisory and managerial employees in the prevention of sexual harassment and retaliation, and measures that such employees may take to appropriately address sexual harassment complaints.",
+      "rationale": "The text includes an operative requirement for employers to conduct annual anti-sexual harassment training that includes specific responsibilities of supervisory and managerial employees in the prevention of sexual harassment, which is a form of violence/harassment against women and constitutes an explicit education/training prevention activity.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(8) The specific responsibilities of supervisory and managerial employees in the prevention of sexual harassment and retaliation, and measures that such employees may take to appropriately address sexual harassment complaints.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text contains education/outreach and training provisions (e.g., on sexual harassment, anti-discrimination, and transgender toilet room requirements), none of the candidate sentences explicitly provide education/awareness specifically about gender equality or women's rights, nor do they explicitly link such education to preventing violence against women as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include information resources and training about sexual harassment and complaint processes, but they do not explicitly frame these as dissemination/education about laws and policies concerning violence against women (VAW) as such, nor do they specify VAW legal protections as the subject of public legal-awareness activities in the way required by the criterion.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text defines “educational institution” and includes workplace training and online resources about sexual harassment, it does not explicitly identify education institutions, curricula, or improvements in education quality as a primary prevention measure for violence against women, nor assign education authorities/institutions responsibilities for VAW prevention through formal education mechanisms.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any prevention activities specifically engaging men or boys (or addressing masculinities/gender norms among men/boys) to prevent violence against women. The provisions shown focus on anti-sexual harassment training and other anti-discrimination measures without a men/boys-targeted component.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address anti-discrimination protections and accommodations for victims of domestic violence/sex offenses/stalking, and mention documentation that may come from a victim services organization, attorneys, clergy, or medical professionals. However, none of the candidate sentences establish, require, or authorize government engagement/collaboration with civil society organisations/NGOs in preventing or responding to violence against women, nor do they set up any partnership/coordination mechanism with NGOs for VAW-related activities.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference religion in other contexts (e.g., religious observance accommodations; exemptions for religious institutions; documentation from a member of the clergy). None of these provisions establish or require collaboration with religious/traditional leaders or organisations for prevention of or response to violence against women, or create any formal mechanism involving such actors in VAW work.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a definition of “educational institution” and provisions about applicability/exemptions for educational institutions (e.g., dormitory gender distinctions), but they do not establish or require collaboration with education institutions for preventing or responding to violence against women, nor assign them VAW-related roles (awareness, referral, research, etc.).",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international organisations or any cooperation mechanism with them regarding violence against women. The excerpts focus on local anti-discrimination provisions and procedures, without any international collaboration component.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish, require, or authorize engagement/collaboration with media organizations or media actors regarding prevention of or response to violence against women. The excerpts focus on anti-discrimination protections for victims of domestic violence/sex offenses/stalking, reasonable accommodation/cooperative dialogue duties for covered entities, and sexual harassment posters/training/online resources, but do not identify media as partners or create media-related mechanisms for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require community/public engagement mechanisms for preventing or responding to violence against women. While the policy section references the city’s population and broader concerns about prejudice and discrimination, and other provisions describe complaint processes and employer duties, none create community participation, community-based programs, or collaboration with community organizations specifically for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the excerpts impose obligations on employers and other private actors (e.g., non-discrimination based on victim status, reasonable accommodation, sexual harassment posters/training), they do not establish or require collaboration/partnership with businesses as actors in violence-against-women prevention or response. The provisions regulate employer conduct and workplace harassment generally rather than creating private-sector engagement mechanisms specifically tied to VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "Any civil penalties recovered pursuant to this chapter shall be paid into the general fund of the city.",
+      "rationale": "The policy specifies that civil penalties recovered under the chapter are paid into the city's general fund, which is a local government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any civil penalties recovered pursuant to this chapter shall be paid into the general fund of the city.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences discuss funds paid into the city's general fund and a separate account for city agencies, but do not identify any national/federal government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention international assistance, donors, UN agencies, foreign governments, or other international support mechanisms related to women’s protection/VAW measures or implementation funding.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "Any civil penalties recovered pursuant to this chapter shall be paid into the general fund of the city.",
+      "rationale": "The policy identifies civil penalties recovered under the chapter as being paid into the city's general fund, which constitutes a non-budgetary revenue/legal source (penalties) used as a funding stream.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any civil penalties recovered pursuant to this chapter shall be paid into the general fund of the city.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences refer to city funds and city agency accounts, but do not mention any provincial/state-level government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2,
+    "04_Specialised_Support_Services.txt": 2,
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

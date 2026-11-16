@@ -1,0 +1,983 @@
+{
+  "policy_file": "MEX_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:28:47.375725+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "ARTÍCULO 7.- Family violence: It is the abusive act of power or intentional omission, directed at\nI. Criminalize the offense of family violence, which includes as elements of the offense the contents of the definition provided in article 7 of this law;\nfederal entities, the Federal District and the municipalities, are the set of measures and actions to protect victims of family violence, as part of the State's obligation to guarantee women their security and the full exercise of their human rights.",
+      "rationale": "The text defines \"Family violence\" (a domestic-violence equivalent) and sets out operative measures and legal consequences, including criminalization and victim protection/care models for family violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "ARTÍCULO 7.- Violencia familiar: Es el acto abusivo de poder u omisión intencional, dirigido a\n\nI. Tipificar el delito de violencia familiar, que incluya como elementos del tipo los contenidos en la definición prevista en el artículo 7 de esta ley;\n\nentidades federativas, el Distrito Federal y los municipios, son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar, como parte de la obligación del Estado, de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "V. Sexual violence.\nARTÍCULO 13.- Sexual harassment is the exercise of power, in a relationship of real subordination\nARTICLE 15.- For purposes of harassment or sexual assault, the three levels of government",
+      "rationale": "The framework explicitly includes and defines sexual violence, defines sexual harassment/abuse, and establishes operative measures and procedures for harassment/sexual assault (including sanctions and victim assistance).",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "V. La violencia sexual.\n\nARTÍCULO 13.- El hostigamiento sexual es el ejercicio del poder, en una relación de subordinación\n\nARTÍCULO 15.- Para efectos del hostigamiento o el acoso sexual, los tres órdenes de gobierno",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Physical violence.",
+      "rationale": "Physical violence is explicitly listed as a type of violence against women and is defined in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "La violencia física.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "I. Psychological violence.",
+      "rationale": "Psychological violence is explicitly listed as a type of violence against women and is defined in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. La violencia psicológica.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Economic violence.",
+      "rationale": "Economic violence is explicitly identified as a type of violence against women and defined (including controlling income/earnings) in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "Violencia económica.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention or regulate harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor do they include operative measures specifically targeting such practices.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "Femicidal Violence: Is the extreme form of gender violence against women, product of the violation of their human rights, in the public and private spheres, formed by the set of misogynistic behaviors that can entail social and State impunity and can culminate in homicide and other forms of violent death of women.\nImplement preventive, security and justice actions to confront and combat femicidal violence;",
+      "rationale": "The framework defines femicidal violence and includes operative measures (via the gender violence alert) to confront and combat femicidal violence.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "Violencia Feminicida: Es la forma extrema de violencia de género contra las mujeres, producto de la violación de sus derechos humanos, en los ámbitos público y privado, conformada por el conjunto de conductas misóginas que pueden conllevar impunidad social y del Estado y puede culminar en homicidio y otras formas de muerte violenta de mujeres.\n\nImplementar las acciones preventivas, de seguridad y justicia, para enfrentar y abatir la violencia feminicida;",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention trafficking in persons/human trafficking or trafficking victims; they address violence against women generally and institutional responsibilities without a trafficking-specific nexus.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss sexual violence, harassment, and abuse, but do not mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, nor do they link any exploitation concept to a sexual purpose.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not recognize cyber/digital/online violence as a form of violence or prohibit/define it; references are to general violence categories and administrative mechanisms (e.g., data bank) rather than technology-facilitated abuse.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "I. Criminalize the offense of family violence, which includes as elements of the offense the contents of the definition provided in article 7 of this law;\nPromote and disseminate in society that sexual harassment and sexual assault are crimes, and",
+      "rationale": "The text calls for criminalization of family violence and explicitly states that sexual harassment and sexual assault are crimes, indicating criminal offences for forms of violence against women. However, the provided sentences do not specify concrete sanctions (e.g., imprisonment/fines) or penalty ranges, so the coverage is best treated as a general criminalization reference rather than a specified criminal penalty framework.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Tipificar el delito de violencia familiar, que incluya como elementos del tipo los contenidos en la definición prevista en el artículo 7 de esta ley;\n\nPromover y difundir en la sociedad que el hostigamiento sexual y el acoso sexual son delitos, y",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "Emergency and preventive protection orders shall have a duration of no more than 72 hours and must be issued within 24 hours following knowledge of the facts that generate them.\nARTÍCULO 31.- It shall be the responsibility of federal, state and Federal District authorities, within the\nThey shall be processed before family courts or, in the absence thereof, in the corresponding civil courts.",
+      "rationale": "The framework establishes protection orders, specifies issuing authorities (federal/state/Federal District authorities for emergency/preventive orders; family or civil courts for civil protection orders), and provides a duration and issuance timeline for emergency and preventive orders. The candidate sentences do not state a defined consequence for breach, so the mechanism is present but does not meet all elements required for substantive coding under the rules.",
+      "coverage": "Referenced only",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las órdenes de protección de emergencia y preventivas tendrán una temporalidad no mayor de 72 horas y deberán expedirse dentro de las 24 horas siguientes al conocimiento de los hechos que las generan.\n\nARTÍCULO 31.- Corresponderá a las autoridades federales, estatales y del Distrito Federal, en el\n\nSerán tramitadas ante los juzgados de lo familiar o a falta de éstos en los juzgados civiles que corresponda.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences discuss training police personnel and broader responsibilities of the Ministry of Public Security, and mention promoting creation of victim care/protection units generally, but they do not designate a specific specialised unit/desk/division within police services for VAW victims.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general references to justice and to processing certain civil protection orders before family/civil courts, but they do not establish a specialised court/chamber/judicial officer or a specialised/expedited judicial procedure specifically for VAW cases.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines sexual violence and notes that family violence can include sexual assault within relationships including marriage, it does not expressly criminalise marital rape, state that spousal status is not a defence, or otherwise remove a spousal exemption from criminal liability for sexual offences, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "The Federation, the federative entities, the Federal District and the municipalities, shall coordinate for the integration and operation of the System, which has as its objective the combination of efforts, instruments, policies, services and inter-institutional actions for the prevention, attention, punishment and eradication of violence against women.",
+      "rationale": "The text establishes a formal coordination arrangement across levels of government (federation, federative entities, federal district, municipalities) for the integration and operation of a national System combining inter-institutional actions to prevent, address, punish, and eradicate violence against women, which constitutes a substantive institutional coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Federación, las entidades federativas, el Distrito Federal y los municipios, se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "Establishing the National Data and Information Bank on Cases of Violence against Women;",
+      "rationale": "The framework assigns responsibility to an agency (Ministry of Public Security) to establish a National Data and Information Bank on cases of violence against women, which is a substantive data/information system function under the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Integrar el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences repeatedly refer to implementing actions \"with a gender perspective\" and to gender equality/non-discrimination, but they do not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., mainstreaming mandate, focal point, or mainstreaming process) as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "Educate and train in matters of human rights the personnel in charge of law enforcement, police and other officials in charge of policies for the prevention, attention, sanction and elimination of violence against women;",
+      "rationale": "The Program is required to include educating and training personnel responsible for law enforcement/police and other officials implementing violence against women policies, which is an explicit mandate for training implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Educar y capacitar en materia de derechos humanos al personal encargado de la procuración de justicia, policías y demás funcionarios encargados de las políticas de prevención, atención, sanción y eliminación de la violencia contra las mujeres;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "To evaluate and consider the effectiveness of the Program's actions, based on the results of the research provided for in the preceding section;\nTo submit an annual report on the progress of the Program to the H. Congress of the Union; 12 de 24",
+      "rationale": "The framework requires evaluation of the Program’s actions and mandates submission of an annual report on the Program’s progress to Congress, which together constitute a monitoring/evaluation and reporting requirement for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Evaluar y considerar la eficacia de las acciones del Programa, con base en los resultados de las investigaciones previstas en la fracción anterior;\n\nRendir un informe anual sobre los avances del Programa, ante el H. Congreso de la Unión; 12 de 24",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Allocate the necessary budgetary resources to address the contingency of gender violence alert against women, and",
+      "rationale": "The framework requires allocating necessary budgetary resources to address the contingency of a gender violence alert against women, which is a binding budget-allocation requirement for a violence-against-women response mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asignar los recursos presupuestales necesarios para hacer frente a la contingencia de alerta de violencia de género contra las mujeres, y",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "The Federation, the federative entities, the Federal District and the municipalities, shall coordinate for the integration and operation of the System, which has as its objective the combination of efforts, instruments, policies, services and inter-institutional actions for the prevention, attention, punishment and eradication of violence against women.",
+      "rationale": "The text establishes a National System whose objective is the coordinated combination of efforts, policies, services and inter-institutional actions for prevention, attention, punishment and eradication of violence against women, which constitutes an operative, designated coordination mechanism integrating multiple services/actions for VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Federación, las entidades federativas, el Distrito Federal y los municipios, se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss promoting a culture of reporting and various victim services (including police assistance and administrative procedures), but they do not establish a specific reporting mechanism/service (e.g., hotline, designated complaint-receiving channel) for women victims/survivors to report violence or seek emergency assistance.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "To provide a safe shelter to victims, and",
+      "rationale": "The framework expressly requires authorities to provide victims with a safe shelter, which is an operative provision establishing accommodation-based protection for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Proporcionar un refugio seguro a las víctimas, y",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "To have free and expeditious legal counsel;",
+      "rationale": "The framework provides victims a right to free and expeditious legal counsel, which is an operative entitlement to legal assistance for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Contar con asesoría jurídica gratuita y expedita;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "Providing through health sector institutions comprehensive and interdisciplinary medical and psychological care with a gender perspective to victims;",
+      "rationale": "The Ministry of Health is assigned responsibility to provide, through health sector institutions, comprehensive and interdisciplinary medical (and psychological) care to victims, explicitly linking health services to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Brindar por medio de las instituciones del sector salud de manera integral e interdisciplinaria atención médica y psicológica con perspectiva de género a las víctimas;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "I. Provide specialized and free care, legal advice and psychological treatment to victims, that favor their empowerment and repair the damage caused by such violence;",
+      "rationale": "The framework requires provision of psychological treatment to victims as part of the care models, which constitutes psychosocial/psychological support services for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Proporcionar atención, asesoría jurídica y tratamiento psicológico especializados y gratuitos a las víctimas, que favorezcan su empoderamiento y reparen el daño causado por dicha violencia;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention religious or spiritual counselling, pastoral care, faith-based support, or any role for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "Comprehensive reeducation programs so that they may be able to participate fully in public, social and private life;",
+      "rationale": "The framework provides longer-term recovery support by requiring shelters to provide comprehensive reeducation programs enabling victims to participate fully in public, social and private life, which is a reintegration/rehabilitation-oriented measure.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Programas reeducativos integrales a fin de que logren estar en condiciones de participar plenamente en la vida pública, social y privada;",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Include as part of the sentence, the condemnation of the Aggressor to participate in comprehensive, specialized and free re-educational services.",
+      "rationale": "The framework provides perpetrator-focused intervention by requiring, as part of sentencing, the aggressor’s participation in comprehensive, specialized and free re-educational services, which is an operative behaviour-change/rehabilitation programme for perpetrators.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Incluir como parte de la sentencia, la condena al Agresor a participar en servicios reeducativos integrales, especializados y gratuitos.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Transform the sociocultural patterns of conduct of women and men, including the formulation of formal and non-formal education programs and actions, at all educational and instructional levels, with the purpose of preventing, addressing and eradicating stereotyped behaviors that allow, encourage and tolerate violence against women;",
+      "rationale": "The policy includes operative provisions requiring formal and non-formal education programs aimed at preventing and eradicating stereotyped behaviors that allow, encourage, and tolerate violence against women, explicitly linking education activities to prevention of violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Transformar los modelos socioculturales de conducta de mujeres y hombres, incluyendo la formulación de programas y acciones de educación formales y no formales, en todos los niveles educativos y de instrucción, con la finalidad de prevenir, atender y erradicar las conductas estereotipadas que permiten, fomentan y toleran la violencia contra las mujeres;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "To promote educational programs on equality and equity between genders to eliminate violence against women;",
+      "rationale": "The policy assigns municipalities responsibility to promote educational programs on equality and equity between genders specifically to eliminate violence against women, which is an education/awareness activity about gender equality explicitly linked to preventing/eliminating VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Promover programas educativos sobre la igualdad y la equidad entre los géneros para eliminar la violencia contra las mujeres;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "X. To carry out, through the National Institute of Women and with the support of local entities, information campaigns, with emphasis on the doctrine of comprehensive protection of women's human rights, on knowledge of the laws and the measures and programs that protect them, as well as the legal resources that assist them;",
+      "rationale": "The policy provides for information campaigns emphasizing knowledge of laws, measures, programs, and legal resources that protect women, which constitutes dissemination/awareness about legal protections and policies related to violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "X. Realizar a través del Instituto Nacional de las Mujeres y con el apoyo de las instancias locales, campañas de información, con énfasis en la doctrina de la protección integral de los derechos humanos de las mujeres, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "Developing educational programs, at all school levels, that promote a culture of a life free of violence against women, as well as respect for their dignity;",
+      "rationale": "The policy explicitly assigns the Ministry of Public Education responsibility to develop educational programs at all school levels that promote a culture of a life free of violence against women, directly identifying education programs and the education authority as a prevention measure for VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Desarrollar programas educativos, en todos los niveles de escolaridad, que fomenten la cultura de una vida libre de violencia contra las mujeres, así como el respeto a su dignidad;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy mentions transforming sociocultural patterns of conduct of women and men and reeducation of aggressors, the provided sentences do not explicitly establish prevention activities that specifically target or engage men and boys as a distinct group to prevent violence against women (e.g., programmes for men/boys, positive masculinity, or male-focused norm-change initiatives).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "To promote the participation of private organizations dedicated to the promotion and defense of women's human rights, in the execution of state programs;",
+      "rationale": "The policy includes an operative provision requiring/promoting participation of private organizations dedicated to promoting and defending women's human rights in executing state programs, which constitutes formal engagement with civil society/NGOs in VAW-related implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Impulsar la participación de las organizaciones privadas de dedicadas a la promoción y defensa de los derechos humanos de las mujeres, en la ejecución de los programas estatales;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders as partners or participants in VAW prevention or response, nor do they establish any mechanism for engaging such actors.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "Establish mechanisms that favor their eradication in schools and private or public workplaces, through agreements and conventions with educational institutions, companies and unions;",
+      "rationale": "The policy contains an operative provision directing government levels to establish mechanisms to eradicate harassment/sexual assault in schools through agreements and conventions with educational institutions, which is explicit collaboration with education institutions on VAW-related prevention/response in educational settings.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Establecer mecanismos que favorezcan su erradicación en escuelas y centros laborales privados o públicos, mediante acuerdos y convenios con instituciones escolares, empresas y sindicatos;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant mention is that international organizations may request a gender violence alert; this does not establish or require cooperation/collaboration with international organisations in implementing, financing, monitoring, or otherwise addressing VAW, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "X. To monitor that the media favor the eradication of all types of violence and strengthen the dignity of women;",
+      "rationale": "The policy assigns the Secretariat of the Interior responsibility to monitor that the media favor eradication of all types of violence and strengthen women's dignity, which is an operative provision directly engaging media actors in VAW-related prevention/norm change (through oversight of media conduct).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "X. Vigilar que los medios de comunicación favorezcan la erradicación de todos los tipos de violencia y se fortalezca la dignidad de las mujeres;",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to information programs for the population and monitoring violent behavior by individuals and society, but they do not establish community participation/collaboration mechanisms or identify communities/community organisations as partners in implementing VAW prevention or response, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "Establish mechanisms that favor their eradication in schools and private or public workplaces, through agreements and conventions with educational institutions, companies and unions;",
+      "rationale": "The policy provides that government levels shall establish mechanisms to eradicate harassment/sexual assault in schools and private/public workplaces through agreements and conventions with companies and unions, which is an operative provision authorising/mandating collaboration with private-sector actors on VAW-related prevention/response in workplaces.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Establecer mecanismos que favorezcan su erradicación en escuelas y centros laborales privados o públicos, mediante acuerdos y convenios con instituciones escolares, empresas y sindicatos;",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "- The resources to carry out the programs and the implementation of actions derived from this law shall be covered by the budget authorized to the agencies, entities and deconcentrated organs of the Federal Executive, Legislative and Judicial Powers, autonomous organs, states and municipalities, for the current fiscal year and subsequent ones, likewise, they shall not require additional organic structures by virtue of the effects thereof.",
+      "rationale": "The policy explicitly states that resources for programs and actions derived from the law will be covered by budgets authorized to multiple levels of government, explicitly including “states and municipalities,” which constitutes local government budget sources.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "- Los recursos para llevar a cabo los programas y la implementación de las acciones que se deriven de la presente ley, se cubrirán con cargo al presupuesto autorizado a las dependencias, entidades y órganos desconcentrados del Ejecutivo Federal, Poderes Legislativo y Judicial, órganos autónomos, estados y municipios, para el presente ejercicio fiscal y los subsecuentes, asimismo, no requerirán de estructuras orgánicas adicionales por virtud de los efectos de la misma.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "ARTICLE 39.- The Federal Executive shall propose in the Draft Federal Expenditure Budget to allocate a",
+      "rationale": "The policy explicitly requires the Federal Executive to propose a budget item in the Draft Federal Expenditure Budget to ensure fulfillment of the System and Program objectives, which is a national/federal government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "ARTÍCULO 39.- El Ejecutivo Federal propondrá en el Proyecto de Presupuesto de Egresos de la",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "Human rights organizations at the national or federal entity level, civil society organizations and/or international organizations so request.",
+      "rationale": "The policy explicitly references “international organizations” as entities that may request the declaration of a gender violence alert, indicating an international organizational role in the framework (international involvement), even though it does not specify funding amounts.",
+      "coverage": "Referenced only",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los organismos de derechos humanos a nivel nacional o de las entidades federativas, los organismos de la sociedad civil y/o los organismos internacionales, así lo soliciten.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe funding through authorized government budgets (federal, state, municipal) and do not identify any distinct ‘other legal sources’ of funding (e.g., dedicated funds, earmarked levies, fines, or other non-budget legal revenue mechanisms).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "Yes",
+      "evidence": "To provide budgetary, human and material resources, in coordination with the authorities that make up the local systems, to the state programs and the Program;",
+      "rationale": "The policy assigns to federal entities (state-level/provincial-level governments) the responsibility to provide budgetary resources for state programs and the Program, which constitutes a provincial/state government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "Proveer de los recursos presupuestarios, humanos y materiales, en coordinación con las autoridades que integran los sistemas locales, a los programas estatales y el Programa;",
+      "evidence_original_aligned": true
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 32,
+    "resolved": 32,
+    "rate": 1.0
+  }
+}

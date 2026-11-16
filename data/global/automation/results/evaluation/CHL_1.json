@@ -1,0 +1,957 @@
+{
+  "policy_file": "CHL_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:11:04.064954+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Any mistreatment that affects the life or physical or mental integrity of a person who has or has had the status of spouse of the offender or a cohabitation relationship with him; or is a relative by consanguinity or affinity in the entire direct line or in the collateral line up to and including the third degree, of the offender or of his spouse or of his current cohabitant, shall constitute domestic violence.\nThe habitual exercise of physical, psychological or economic violence against any of the persons referred to in article 5 of this law shall be punished with the penalty of minor imprisonment in its minimum to medium degree, unless the act constitutes a crime of greater gravity, in which case only the penalty assigned by law to it shall be applied.",
+      "rationale": "The candidate sentences include operative provisions that define domestic violence and criminalize/punish conduct constituting domestic violence (including habitual abuse), which is substantive legal coverage rather than a mere reference.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "Será constitutivo de violencia intrafamiliar todo maltrato que afecte la vida o la integridad física o psíquica de quien tenga o haya tenido la calidad de cónyuge del ofensor o una relación de convivencia con él; o sea pariente por consanguinidad o por afinidad en toda la línea recta o en la colateral hasta el tercer grado inclusive, del ofensor o de su cónyuge o de su actual conviviente.\n\nEl ejercicio habitual de violencia física, psíquica o económica respecto de alguna de las personas referidas en el artículo 5º de esta ley se sancionará con la pena de presidio menor en su grado mínimo a medio, salvo que el hecho sea constitutivo de un delito de mayor gravedad, caso en el cual se aplicará sólo la pena asignada por la ley a éste.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, the framework discusses domestic violence and categories such as physical, psychological, and economic violence, but does not mention sexual violence, rape, sexual assault, sexual abuse, or sexual harassment, nor include sexual violence in any operative definition or list.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "The habitual exercise of physical, psychological or economic violence against any of the persons referred to in article 5 of this law shall be punished with the penalty of minor imprisonment in its minimum to medium degree, unless the act constitutes a crime of greater gravity, in which case only the penalty assigned by law to it shall be applied.",
+      "rationale": "The text explicitly includes 'physical' violence in an operative criminal provision (habitual abuse) with a specified penalty, which constitutes substantive legal coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El ejercicio habitual de violencia física, psíquica o económica respecto de alguna de las personas referidas en el artículo 5º de esta ley se sancionará con la pena de presidio menor en su grado mínimo a medio, salvo que el hecho sea constitutivo de un delito de mayor gravedad, caso en el cual se aplicará sólo la pena asignada por la ley a éste.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "The habitual exercise of physical, psychological or economic violence against any of the persons referred to in article 5 of this law shall be punished with the penalty of minor imprisonment in its minimum to medium degree, unless the act constitutes a crime of greater gravity, in which case only the penalty assigned by law to it shall be applied.",
+      "rationale": "The candidate sentences explicitly include 'psychological' violence in an operative criminal provision (habitual abuse) with a specified penalty, meeting the substantive coverage threshold.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El ejercicio habitual de violencia física, psíquica o económica respecto de alguna de las personas referidas en el artículo 5º de esta ley se sancionará con la pena de presidio menor en su grado mínimo a medio, salvo que el hecho sea constitutivo de un delito de mayor gravedad, caso en el cual se aplicará sólo la pena asignada por la ley a éste.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Likewise, conduct exercised in the context of affective or Art. 1 No. 2 family relationships that has as its direct object the violation of the D.O. 18.03.2010 economic autonomy of women, or the violation of property, or of the economic subsistence of the family or of the children, such as the repeated failure to fulfill the duty to provide support, that is carried out for the purpose of exercising control over her, or over her economic or property resources, generating dependence or generating damage to said property or that of her sons and daughters, shall constitute domestic violence.\nThe habitual exercise of physical, psychological or economic violence against any of the persons referred to in article 5 of this law shall be punished with the penalty of minor imprisonment in its minimum to medium degree, unless the act constitutes a crime of greater gravity, in which case only the penalty assigned by law to it shall be applied.\nalimony, and with the purpose of undermining or controlling the economic position of the woman, repeatedly fails to pay the alimony, shall be punished with the penalties of article 14 of this law.",
+      "rationale": "The framework substantively addresses economic violence by (i) including violations of women's economic autonomy/property/economic subsistence as domestic violence, (ii) criminalizing habitual 'economic violence,' and (iii) penalizing repeated non-payment of alimony when intended to undermine/control a woman's economic position.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, constituyen violencia intrafamiliar las Art. 1 Nº2 conductas ejercidas en el contexto de relaciones afectivas o D.O. 18.03.2010 familiares, que tengan como objeto directo la vulneración de la autonomía económica de la mujer, o la vulneración patrimonial, o de la subsistencia económica de la familia o de los hijos, tal como el incumplimiento reiterado del deber de proveer alimentos, que se lleven a cabo con el propósito de ejercer control sobre ella, o sobre sus recursos económicos o patrimoniales, generar dependencia o generar un menoscabo de dicho patrimonio o el de sus hijos e hijas.\n\nEl ejercicio habitual de violencia física, psíquica o económica respecto de alguna de las personas referidas en el artículo 5º de esta ley se sancionará con la pena de presidio menor en su grado mínimo a medio, salvo que el hecho sea constitutivo de un delito de mayor gravedad, caso en el cual se aplicará sólo la pena asignada por la ley a éste.\n\npensiones de alimentos, y con el objeto de menoscabar o controlar la posición económica de la mujer incumpliere reiteradamente el pago de la pensión de alimentos, será sancionado con las penas del artículo 14 de esta ley.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention or regulate early/child marriage, FGM/cutting, honour crimes, female infanticide, or similar harmful practices, either operatively or in referenced instruments.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address domestic violence generally and related measures, but do not mention femicide/feminicide or gender-motivated killing of women, nor treat it as a distinct offense or aggravating factor.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of human trafficking/trafficking in persons or trafficking victims, and do not define, criminalize, or provide trafficking-specific protections or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any exploitation with a sexual purpose; references to violence and economic control are not tied to sexual exploitation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only technology-related content concerns 'telematic monitoring' as a supervision/enforcement mechanism for protection orders, not recognition, definition, or prohibition of technology-facilitated violence (e.g., cyber harassment or online abuse).",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "The habitual exercise of physical, psychological or economic violence against any of the persons referred to in article 5 of this law shall be punished with the penalty of minor imprisonment in its minimum to medium degree, unless the act constitutes a crime of greater gravity, in which case only the penalty assigned by law to it shall be applied.",
+      "rationale": "The framework defines a specific offence (habitual exercise of physical, psychological or economic violence against persons covered by the domestic violence law) and attaches a criminal sanction (minor imprisonment), which meets the requirement for a substantive criminal penalty for a form of violence against women/domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El ejercicio habitual de violencia física, psíquica o económica respecto de alguna de las personas referidas en el artículo 5º de esta ley se sancionará con la pena de presidio menor en su grado mínimo a medio, salvo que el hecho sea constitutivo de un delito de mayor gravedad, caso en el cual se aplicará sólo la pena asignada por la ley a éste.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe that courts may/must adopt protection or precautionary measures and list types of accessory measures and their duration, but the candidate sentences do not specify a defined consequence for breach of a protection/restraining order (civil or criminal), which is required for Code Yes - Substantive; and they go beyond a mere general reference, but still lack the breach consequence element needed for either complete substantive coding under the provided rules.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific specialised unit/desk/division within police services to handle violence against women cases; police are only mentioned in relation to risk assessment reports, not as an institutional specialised victim unit.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "that do not constitute a crime shall be within the jurisdiction of family courts and shall be subject to the procedure established in Law No. 19.968.",
+      "rationale": "The framework assigns jurisdiction for certain domestic-violence acts (those not constituting a crime) to family courts and subjects them to a specified procedure under another law, which constitutes a designated judicial mechanism/procedure for handling these cases.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "que no constituyan delito serán de conocimiento de los juzgados de familia y se sujetarán al procedimiento establecido en la ley Nº19.968.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence definitions, penalties, and procedures, but do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital exemption for sexual violence. Under the coding rules, domestic violence provisions alone are insufficient to infer marital rape criminalisation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "In coordination and collaboration with the relevant Art. 16 No. 1 public and private organizations, it shall formulate an annual D.O. 20.03.2015 national action plan.",
+      "rationale": "The framework assigns the Ministry of Women and Gender Equity responsibility to formulate an annual national action plan explicitly “in coordination and collaboration” with relevant public and private organizations, which constitutes a formal coordination mechanism for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "En coordinación y colaboración con los organismos Art. 16 N° 1 públicos y privados pertinentes formulará anualmente un D.O. 20.03.2015 plan nacional de acción.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "f) Create and maintain information systems and statistical records in relation to domestic violence.\nThe Civil Registry and Identification Service must keep a Special Register of persons who have been convicted, by final judgment, as perpetrators of domestic violence, as well as other resolutions that the law orders to be registered.",
+      "rationale": "The framework mandates creation and maintenance of information systems and statistical records related to domestic violence, and separately requires the Civil Registry and Identification Service to keep a special register of persons convicted as perpetrators of domestic violence—both are explicit data/record-keeping duties.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "f) Crear y mantener sistemas de información y registros estadísticos en relación con la violencia intrafamiliar.\n\nEl Servicio de Registro Civil e Identificación deberá llevar un Registro Especial de las personas que hayan sido condenadas, por sentencia ejecutoriada, como autoras de violencia intrafamiliar, así como de las demás resoluciones que la ley ordene inscribir.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to the Ministry of Women and Gender Equity and to policies against domestic violence, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal points, or mainstreaming in planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "b) Develop training plans for public officials involved in the application of this law;",
+      "rationale": "The framework provides for developing training plans specifically for public officials involved in applying the law, which is an explicit training/capacity-building provision directed at implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Desarrollar planes de capacitación para los funcionarios públicos que intervengan en la aplicación de esta ley;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "a) Promote, coordinate and evaluate governmental policies against domestic violence;",
+      "rationale": "The framework assigns the Ministry of Women and Gender Equity the function to “promote, coordinate and evaluate” governmental policies against domestic violence, which establishes an evaluation responsibility for policy implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Impulsar, coordinar y evaluar las políticas gubernamentales en contra de la violencia intrafamiliar;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any binding requirement to allocate national budget/funding for implementation. The provision on fines being allocated to victim assistance centers describes allocation of collected fines, not a mandated budget appropriation for prevention/response implementation.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe general policy coordination functions (e.g., Ministry functions and action plan) and a specific legal representation function by the National Women's Service, including the ability to enter agreements. However, none of the candidate sentences explicitly establish, mandate, or recognize an integrated/one-stop/multidisciplinary service mechanism coordinating multiple victim services for women survivors of violence; they reflect general coordination/policy roles and a single service (legal representation) rather than an integrated service mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference courts acting on the basis of a complaint and various judicial/procedural measures, but they do not establish a hotline, helpline, dedicated reporting channel, or a designated service responsible for receiving reports/complaints from victims as a victim-facing reporting mechanism. References to complaints appear as procedural triggers rather than an established reporting service or mechanism.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address precautionary/protection measures (e.g., offender leaving the shared home, prohibitions on approaching) and mention funding allocation to existing victim assistance centers, but they do not mention shelters, safe houses, refuge accommodation, temporary residential protection, or any authority duty to provide accommodation for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "In qualified cases by the National Women's Service, it may assume the legal sponsorship and representation of the woman victim of crimes constituting domestic violence who is of legal age, if she so requests, for the purposes of the provisions of article 109 of the Criminal Procedure Code.",
+      "rationale": "An operative provision states that the National Women's Service may assume legal sponsorship and representation of a woman victim of crimes constituting domestic violence upon her request, which constitutes provision of legal assistance/representation to women victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "En casos calificados por el Servicio Nacional de la Mujer, éste podrá asumir el patrocinio y representación de la mujer víctima de delitos constitutivos de violencia intrafamiliar que sea mayor de edad, si ella así lo requiere, para los efectos de lo dispuesto en el artículo 109 del Código Procesal Penal.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general prevention/assistance policy language and legal representation, but do not mention medical examination, treatment, emergency care, forensic medical services, or any health-sector responsibilities or protocols linked to women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only counselling-related reference is to mandatory attendance of the offender to therapeutic or family counseling programs, which is perpetrator-focused rather than psychosocial/psychological support services for women victims/survivors. No victim psychosocial counselling or trauma-support service is established or required in the cited sentences.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, chaplains, faith-based support, or any religious institution role in providing support to women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "The judgment shall establish the obligation of the convicted person to pay the victim the disbursements and damages of a patrimonial nature that may have been caused by the execution of the act or acts constituting domestic violence that are the subject of the trial, including restitution in money or in kind of damaged, destroyed or lost property.",
+      "rationale": "An operative provision requires the judgment to establish the convicted person’s obligation to pay the victim disbursements and patrimonial damages (including restitution), which is a form of longer-term support/remedy aimed at addressing victims’ losses beyond immediate protection.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "La sentencia establecerá la obligación del condenado de pagar a la víctima los desembolsos y perjuicios de carácter patrimonial que se hubieren ocasionado con la ejecución del o los actos constitutivos de violencia intrafamiliar objeto del juicio, incluida la reposición en dinero o en especie de bienes dañados, destruidos o perdidos.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "d) Mandatory attendance to therapeutic or family counseling programs.",
+      "rationale": "An operative provision lists as an accessory measure the mandatory attendance of the offender to therapeutic or family counseling programs, which constitutes a perpetrator-focused intervention/treatment programme as part of the legal response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) La asistencia obligatoria a programas terapéuticos o de orientación familiar.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "a) Incorporate in study plans and programs D.O. 18.03.2010 content aimed at modifying behaviors that favor, encourage or perpetuate domestic violence;\nc) Promote the contribution of the media to eradicate violence against women and enhance respect for their dignity.",
+      "rationale": "The framework includes operative prevention measures that use education/communication mechanisms linked to preventing domestic violence/violence against women: it requires incorporating content into study plans and programs to modify behaviors that perpetuate domestic violence, and it assigns a function to promote the media’s contribution to eradicating violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Incorporar en los planes y programas de estudio D.O. 18.03.2010 contenidos dirigidos a modificar las conductas que favorecen, estimulan o perpetúan la violencia intrafamiliar;\n\nc) Promover la contribución de los medios de comunicación para erradicar la violencia contra la mujer y realzar el respeto a su dignidad.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on preventing domestic violence generally (including via school content to modify behaviors that perpetuate domestic violence) and on promoting media contribution to eradicate violence against women, but they do not explicitly require information/education/awareness activities specifically about gender equality, equal rights, non-discrimination, or women’s rights as such, nor link such gender-equality education to VAW prevention.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions adopting measures to comply with international instruments and includes training for public officials and other prevention policies, it does not specify dissemination/education/awareness activities about laws, regulations, policies, or legal protections related to violence against women/domestic violence for the public or communities.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "a) Incorporate in study plans and programs D.O. 18.03.2010 content aimed at modifying behaviors that favor, encourage or perpetuate domestic violence;",
+      "rationale": "The framework explicitly uses formal education mechanisms (study plans and programs) as a prevention measure by requiring incorporation of content aimed at modifying behaviors that favor/encourage/perpetuate domestic violence, thereby identifying curricula/educational content as part of primary prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Incorporar en los planes y programas de estudio D.O. 18.03.2010 contenidos dirigidos a modificar las conductas que favorecen, estimulan o perpetúan la violencia intrafamiliar;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general prevention measures (e.g., school content to modify behaviors, training for officials, public safety policies) and media-related functions, but none explicitly target men or boys, address masculinities/gender norms among men/boys, or otherwise engage men/boys as a specific prevention strategy for violence against women.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "In coordination and collaboration with the relevant Art. 16 No. 1 public and private organizations, it shall formulate an annual D.O. 20.03.2015 national action plan.\nd) Favor civil society initiatives for achieving the objectives of this law;\nFor the fulfillment of the provisions in the preceding paragraph, the Service may enter into agreements with public or private entities.",
+      "rationale": "The text includes operative provisions requiring/authorising coordination and collaboration with relevant public and private organizations in formulating an annual national action plan, favouring civil society initiatives to achieve the law’s objectives, and allowing the National Women’s Service to enter into agreements with public or private entities to provide legal representation to women victims of domestic violence—together establishing collaboration mechanisms with non-state actors in VAW/domestic-violence prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "En coordinación y colaboración con los organismos Art. 16 N° 1 públicos y privados pertinentes formulará anualmente un D.O. 20.03.2015 plan nacional de acción.\n\nd) Favorecer iniciativas de la sociedad civil para el logro de los objetivos de esta ley;\n\nPara el cumplimiento de lo dispuesto en el inciso anterior, el Servicio podrá celebrar convenios con entidades públicas o privadas.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any VAW-related engagement mechanism with such actors. References are limited to generic public/private organizations and civil society initiatives without specifying religious or traditional leaders.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions incorporating content into study plans and programs, it does not identify schools, universities, or other education institutions as partners/actors, nor does it establish a coordination mechanism with education institutions for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international element is an obligation to adopt measures to comply with international conventions/instruments; the excerpts do not establish or authorise cooperation with any international organisation or create an operative collaboration mechanism with international bodies on VAW.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "c) Promote the contribution of the media to eradicate violence against women and enhance respect for their dignity.",
+      "rationale": "An operative provision assigns the Ministry a function to promote the contribution of the media to eradicate violence against women and enhance respect for their dignity, which constitutes an explicit media-engagement measure linked to VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Promover la contribución de los medios de comunicación para erradicar la violencia contra la mujer y realzar el respeto a su dignidad.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not establish community/public participation mechanisms for VAW prevention/response. The closest language concerns favouring civil society initiatives and collaboration with public/private organizations, but it does not explicitly provide for community or public engagement/mobilisation as such.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "In coordination and collaboration with the relevant Art. 16 No. 1 public and private organizations, it shall formulate an annual D.O. 20.03.2015 national action plan.\nFor the fulfillment of the provisions in the preceding paragraph, the Service may enter into agreements with public or private entities.",
+      "rationale": "The framework provides for coordination/collaboration with relevant public and private organizations in developing an annual national action plan, and authorises the National Women’s Service to enter into agreements with public or private entities to fulfil victim legal representation functions—both constituting operative collaboration with private-sector/non-state entities in the domestic-violence response system.",
+      "coverage": "Substantive",
+      "confidence": 0.68,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.68
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "En coordinación y colaboración con los organismos Art. 16 N° 1 públicos y privados pertinentes formulará anualmente un D.O. 20.03.2015 plan nacional de acción.\n\nPara el cumplimiento de lo dispuesto en el inciso anterior, el Servicio podrá celebrar convenios con entidades públicas o privadas.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit funding-related reference in the candidate sentences is a fine allocated for the benefit of a regional government and to victim assistance centers; there is no mention of a local/municipal government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe institutional responsibilities (e.g., Ministry of Women and Gender Equity) and a fine benefiting a regional government, but they do not specify any national government budget allocation or national budget funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references international conventions and instruments, but does not indicate any international assistance, donor funding, partnerships, or international organizational involvement in implementation or resourcing; under the coding rules, conventions alone are insufficient.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "Mistreatment constituting domestic violence shall be punished, according to its severity, with a fine of half to fifteen monthly tax units for the benefit of the regional government of the domicile of the complainant or plaintiff, to be allocated to the centers for assistance to victims of domestic violence existing in the respective region and that are publicly or privately funded.",
+      "rationale": "The policy specifies a funding-related legal source via monetary fines (monthly tax units) that are allocated to victim assistance centers, which constitutes an explicit non-budget legal funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Se castigará el maltrato constitutivo de violencia intrafamiliar, atendida su gravedad, con una multa de media a quince unidades tributarias mensuales a beneficio del gobierno regional del domicilio del denunciante o demandante, para ser destinada a los centros de atención de víctimas de violencia intrafamiliar existentes en la región respectiva y que sean de financiamiento público o privado.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention allocation of fines to a regional government, but do not mention a provincial government budget as a funding source; the reference is to a beneficiary of fines rather than a provincial budget appropriation.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 19,
+    "resolved": 19,
+    "rate": 1.0
+  }
+}

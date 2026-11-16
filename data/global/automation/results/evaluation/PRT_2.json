@@ -1,0 +1,947 @@
+{
+  "policy_file": "PRT_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:27:04.888350+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "a) To the ninth amendment to Law No. 112/2009 of 16 September, which establishes the legal regime applicable to the prevention of domestic violence, the protection and assistance of its victims, amended by Laws Nos. 19/2013 of 21 February, 82-B/2014 of 31 December, 129/2015 of 3 September, 42/2016 of 28 December, 24/2017 of 24 May, 2/2020 of 31 March, and 54/2020 of 26 August, and by Decree-Law No. 101/2020 of 26 November;\n1 — Whoever, repeatedly or otherwise, inflicts physical or psychological ill-treatment, including corporal punishment, deprivation of liberty, sexual offences or prevents access to or enjoyment of their own or common economic and patrimonial resources:",
+      "rationale": "The text explicitly concerns a law amending the legal regime for prevention of domestic violence and victim protection, and it includes operative provisions defining victims within the scope of the domestic violence crime and amending Penal Code Article 152 on domestic violence, including penalties and measures.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) À nona alteração à Lei n. º 112/2009, de 16 de setembro, que estabelece o regime jurídico aplicável à prevenção da violência doméstica, à proteção e à assistência das suas vítimas, alterada pelas Leis n.os 19/2013, de 21 de fevereiro, 82 -B/2014, de 31 de dezembro, 129/2015, de 3 de setembro, 42/2016, de 28 de dezembro, 24/2017, de 24 de maio, 2/2020, de 31 de março, e 54/2020, de 26 de agosto, e pelo Decreto -Lei n. º 101/2020, de 26 de novembro;\n\n1 — Quem, de modo reiterado ou não, infligir maus tratos físicos ou psíquicos, incluindo castigos corporais, privações da liberdade, ofensas sexuais ou impedir o acesso ou fruição aos recursos económicos e patrimoniais próprios ou comuns:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "4 — The BDVMVD covers situations of ill-treatment committed in the context of domestic violence, constituting the crime of domestic violence provided for in Article 152 of the Penal Code or another crime committed against one of the persons provided for in paragraph 1 of the same article and which carries a more serious criminal framework, including, in particular, homicide, serious bodily harm and rape, as well as other situations not contained in the foregoing, but which fall within the sphere of violence against women, constituting, in particular, the crime of rape, female genital mutilation or stalking.",
+      "rationale": "The framework includes rape within the scope of the violence-against-women/domestic-violence database coverage, indicating sexual violence (rape) is treated as a covered category with legal/monitoring consequences in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4 — A BDVMVD abrange as situações de maus tratos cometidos no contexto da violência doméstica, configurando o crime de violência doméstica previsto no artigo 152.º do Código Penal ou outro crime cometido contra uma das pessoas previstas no n. º 1 do mesmo artigo e que tenha moldura penal mais grave, incluindo, nomeadamente, homicídio, ofensa à integridade física grave e violação, e ainda outras situações não contidas nas anteriores, mas que se incluam na esfera da violência contra as mulheres, configurando, designadamente, crime de violação, mutilação genital feminina ou perseguição.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1 — Whoever, repeatedly or otherwise, inflicts physical or psychological ill-treatment, including corporal punishment, deprivation of liberty, sexual offences or prevents access to or enjoyment of their own or common economic and patrimonial resources:",
+      "rationale": "The amended Penal Code provision on domestic violence explicitly includes \"physical ... ill-treatment\" as covered conduct, which substantively addresses physical violence in an operative criminal provision.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Quem, de modo reiterado ou não, infligir maus tratos físicos ou psíquicos, incluindo castigos corporais, privações da liberdade, ofensas sexuais ou impedir o acesso ou fruição aos recursos económicos e patrimoniais próprios ou comuns:",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "1 — Whoever, repeatedly or otherwise, inflicts physical or psychological ill-treatment, including corporal punishment, deprivation of liberty, sexual offences or prevents access to or enjoyment of their own or common economic and patrimonial resources:",
+      "rationale": "The amended Penal Code provision on domestic violence explicitly includes \"psychological ill-treatment\" as covered conduct, substantively addressing psychological violence in an operative criminal provision.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Quem, de modo reiterado ou não, infligir maus tratos físicos ou psíquicos, incluindo castigos corporais, privações da liberdade, ofensas sexuais ou impedir o acesso ou fruição aos recursos económicos e patrimoniais próprios ou comuns:",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "1 — Whoever, repeatedly or otherwise, inflicts physical or psychological ill-treatment, including corporal punishment, deprivation of liberty, sexual offences or prevents access to or enjoyment of their own or common economic and patrimonial resources:",
+      "rationale": "The amended Penal Code provision on domestic violence includes preventing access to or enjoyment of one's own or common economic and patrimonial resources, which is an operative recognition of economic/financial abuse as part of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Quem, de modo reiterado ou não, infligir maus tratos físicos ou psíquicos, incluindo castigos corporais, privações da liberdade, ofensas sexuais ou impedir o acesso ou fruição aos recursos económicos e patrimoniais próprios ou comuns:",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "4 — The BDVMVD covers situations of ill-treatment committed in the context of domestic violence, constituting the crime of domestic violence provided for in Article 152 of the Penal Code or another crime committed against one of the persons provided for in paragraph 1 of the same article and which carries a more serious criminal framework, including, in particular, homicide, serious bodily harm and rape, as well as other situations not contained in the foregoing, but which fall within the sphere of violence against women, constituting, in particular, the crime of rape, female genital mutilation or stalking.",
+      "rationale": "The operative provision establishing the database scope explicitly includes female genital mutilation as a covered crime within the sphere of violence against women, which constitutes substantive coverage of a harmful practice.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "4 — A BDVMVD abrange as situações de maus tratos cometidos no contexto da violência doméstica, configurando o crime de violência doméstica previsto no artigo 152.º do Código Penal ou outro crime cometido contra uma das pessoas previstas no n. º 1 do mesmo artigo e que tenha moldura penal mais grave, incluindo, nomeadamente, homicídio, ofensa à integridade física grave e violação, e ainda outras situações não contidas nas anteriores, mas que se incluam na esfera da violência contra as mulheres, configurando, designadamente, crime de violação, mutilação genital feminina ou perseguição.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences use the terms femicide/feminicide or an equivalent concept (e.g., gender-motivated killing of women) or establish a specific femicide aggravation/definition/observatory; references to homicide in a domestic-violence context are not framed as femicide.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention trafficking in persons/human trafficking or trafficking victims, nor do they define or criminalise trafficking or provide trafficking-specific protections.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions \"sexual offences\" and specific crimes like rape, but it does not mention sexual exploitation or sexual slavery (or equivalent commercial/forced sexual exploitation concepts) in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to teleassistance systems and a database for monitoring cases, which are service/administrative technologies, but they do not recognise or prohibit cyber/online/digital forms of violence as violence committed through digital technologies.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1 — The suspension of the execution of the prison sentence of a person convicted of the crime of domestic violence provided for in Article 152.º of the Penal Code is always subject to compliance with duties or observance of rules of conduct, imposed separately or cumulatively, or to supervision under a probation regime, in any case including rules of conduct that protect the victim, namely the removal of the convicted person from the victim, their residence or place of work and the prohibition of contacts, by any means.",
+      "rationale": "The text explicitly refers to a \"prison sentence\" for a person convicted of the crime of domestic violence, indicating criminal penalties exist for violence against women/domestic violence within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — A suspensão da execução da pena de prisão de condenado pela prática de crime de violência doméstica previsto no artigo 152.º do Código Penal é sempre subordinada ao cumprimento de deveres ou à observância de regras de conduta, impostos separada ou cumulativamente, ou ao acompanhamento de regime de prova, em qualquer caso se incluindo regras de conduta que protejam a vítima, designadamente o afastamento do condenado da vítima, da sua residência ou local de trabalho e a proibição de contactos, por qualquer meio.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text lists urgent coercive measures such as no-contact and stay-away requirements and mentions teleassistance, it does not set out a protection/restraining order mechanism meeting the coding rule elements (who may apply, issuing authority, duration, and defined consequence for breach) within the provided sentences.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences mention police protection actions and police bodies as data sources/users of a database, but do not designate or mandate any specialised unit/desk/division within police services for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences refer to judges, courts, and urgent consideration of coercive measures within 48 hours, but they do not establish a specialised court/chamber or a specialised judicial procedure specifically designated for violence against women cases (beyond general criminal procedure references).",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references \"sexual offences\" within the domestic violence provision and mentions rape as a crime in the context of database coverage, but it does not expressly state that rape/sexual offences apply within marriage/intimate partnerships or remove any spousal exemption from criminal liability, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1 — The Government is responsible for preparing and approving a National Plan Against Domestic Violence (PNCVD), which must be evaluated and updated, and whose implementation must be pursued in coordination with other sectoral policies and with civil society.",
+      "rationale": "The framework assigns the Government responsibility for a National Plan Against Domestic Violence and explicitly states that its implementation must be pursued “in coordination with other sectoral policies and with civil society,” which constitutes an operative coordination requirement tied to implementation of a national plan.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Ao Governo compete elaborar e aprovar um Plano Nacional Contra a Violência Doméstica (PNCVD), obrigatoriamente avaliado e atualizado, e cuja aplicação deve ser prosseguida em coordenação com as demais políticas setoriais e com a sociedade civil.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1 — The Database on Violence against Women and Domestic Violence (BDVMVD) is hereby created, with the respective processing under the responsibility of SGMAI.",
+      "rationale": "The framework explicitly creates a dedicated Database on Violence against Women and Domestic Violence and assigns responsibility for its processing to a specific entity (SGMAI), which is a substantive establishment of a data system for VAW/DV cases.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — É criada a Base de Dados de Violência contra as Mulheres e Violência Doméstica (BDVMVD), sendo o respetivo tratamento da responsabilidade da SGMAI.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly require or establish gender mainstreaming as an implementation mechanism (e.g., no mention of gender mainstreaming, gender mainstreaming focal points, or mainstreaming in planning/budgeting). References to citizenship and gender equality appear only as portfolio areas for regulation/ordinances, not as a mainstreaming mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address planning, coordination, databases, protection measures, and regulations, but do not mandate or provide for training, technical guidance, or capacity building for implementing personnel or service providers.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "1 — The Government is responsible for preparing and approving a National Plan Against Domestic Violence (PNCVD), which must be evaluated and updated, and whose implementation must be pursued in coordination with other sectoral policies and with civil society.",
+      "rationale": "The framework states that the National Plan Against Domestic Violence “must be evaluated and updated,” which establishes an evaluation requirement for a key policy instrument (the national plan).",
+      "coverage": "Referenced only",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Ao Governo compete elaborar e aprovar um Plano Nacional Contra a Violência Doméstica (PNCVD), obrigatoriamente avaliado e atualizado, e cuja aplicação deve ser prosseguida em coordenação com as demais políticas setoriais e com a sociedade civil.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention allocating budget/funding, creating a fund, or requiring resources for implementation of violence against women/domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on creating and regulating a database (BDVMVD), criminal/procedural measures, teleassistance, risk assessment, and some coordination (e.g., distance monitoring coordinated with victim support services). None of the candidate sentences explicitly establishes, mandates, or recognises an integrated/one-stop/multidisciplinary service mechanism for women victims/survivors of violence, nor assigns a designated mechanism to coordinate multiple victim services as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "3 — The complaint is immediately prepared by the entity that receives it and, when made to an entity other than the Public Prosecutor's Office, is immediately transmitted to it, accompanied by the first risk assessment of the victim carried out by the criminal police bodies, and subsequent reassessments that are carried out are also sent to the Public Prosecutor's Office.",
+      "rationale": "The framework includes an operative provision describing how a complaint is received/prepared and transmitted to the Public Prosecutor’s Office, indicating a concrete reporting/complaint-handling mechanism rather than merely stating victims may report. This satisfies the criterion’s allowance for a designated reporting mechanism even without a dedicated hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "3 — A denúncia é de imediato elaborada pela entidade que a receber e, quando feita a entidade diversa do Ministério Público, é a este imediatamente transmitida, acompanhada da primeira avaliação de risco da vítima efetuada pelos órgãos de polícia criminal, sendo igualmente remetidas ao Ministério Público as reavaliações subsequentes que forem realizadas.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address protection measures (e.g., removal of the convicted person from the victim/residence, teleassistance, police protection, and references to the national victim support network), but none explicitly provides for shelters, safe houses, refuge accommodation, relocation, or any accommodation-based protection for victims.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references victim accompaniment by a technician/person of trust in procedural acts and other procedural protections, none of the candidate sentences establishes or guarantees legal aid/advice/representation for victims, identifies victims as eligible for legal aid, or assigns a legal assistance provider.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only health-related reference is the inclusion of a government representative for the health area in a listed body, which does not establish or require medical examination/treatment or other health services for victims. No operative provision links health/medical services to victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "4 — The judge, or, during the investigation phase, the Public Prosecutor's Office, must determine, whenever it proves essential for the protection of the victim and with their consent obtained, that psychosocial support and protection by teleassistance be ensured, for a period not exceeding six months, which may be extended if the circumstances associated with the protection of the victim so justify.",
+      "rationale": "An operative provision requires that psychosocial support be ensured for the victim (with consent) when essential for protection, which directly constitutes provision of psychosocial/psychological support services for victims/survivors of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "4 — O juiz, ou, durante a fase de inquérito, o Ministério Público, deve determinar, sempre que tal se mostre imprescindível à proteção da vítima e obtido o seu consentimento, que lhe seja assegurado apoio psicossocial e proteção por teleassistência, por período não superior a seis meses, prorrogável se as circunstâncias associadas à proteção da vítima o justificarem.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mentions religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern immediate protection and criminal justice measures (teleassistance, risk assessment, coercive measures, distance monitoring coordination) and data collection. They do not establish longer-term recovery/rehabilitation/reintegration supports (e.g., economic assistance, training, housing support) for victims.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "4 — In the cases provided for in the preceding paragraphs, including those in which a more serious penalty is applicable by virtue of another legal provision, the accessory penalties of prohibition of contact with the victim and prohibition of use and carrying of weapons, for a period of six months to five years, and the obligation to attend specific domestic violence prevention programmes may be applied to the defendant.",
+      "rationale": "The Penal Code amendment provides that an obligation to attend specific domestic violence prevention programmes may be applied to the defendant as an accessory penalty, which is an operative perpetrator-focused intervention/behaviour-change programme measure.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4 — Nos casos previstos nos números anteriores, incluindo aqueles em que couber pena mais grave por força de outra disposição legal, podem ser aplicadas ao arguido as penas acessórias de proibição de contacto com a vítima e de proibição de uso e porte de armas, pelo período de seis meses a cinco anos, e de obrigação de frequência de programas específicos de prevenção da violência doméstica.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe amendments to domestic violence legislation, creation of a database, victim protection measures, and the possibility of requiring defendants to attend domestic violence prevention programmes. None of the sentences explicitly require or provide public information, awareness-raising, communication, or education activities directed at violence against women/domestic violence as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention the area of “citizenship and gender equality” only in relation to administrative responsibility (e.g., regulations/teleassistance) and do not include any operative provision requiring information, education, awareness-raising, or communication activities about gender equality or women’s rights linked to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish and amend legal provisions on domestic violence and create a database and portal for disclosure of data/indicators, but they do not specify dissemination, education, or awareness activities about laws/policies/legal protections concerning violence against women. Disclosure of data/indicators is not framed as public legal-awareness about VAW laws or policies.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences identify education systems, schools, curricula, or improvements in educational quality as measures to prevent violence against women. The only prevention-related reference concerns defendants attending prevention programmes, which is not framed as formal education/curriculum-based prevention through educational institutions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any prevention activities that specifically engage men or boys to prevent violence against women or address masculinities/gender norms among men and boys. The reference to defendants attending domestic violence prevention programmes is perpetrator-focused and does not specify engagement of men/boys as a primary prevention strategy.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "1 — The Government is responsible for preparing and approving a National Plan Against Domestic Violence (PNCVD), which must be evaluated and updated, and whose implementation must be pursued in coordination with other sectoral policies and with civil society.",
+      "rationale": "The cited operative provision on the National Plan Against Domestic Violence requires that its implementation be pursued “in coordination… with civil society,” which establishes collaboration with civil society actors in implementing VAW/DV policy.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 — Ao Governo compete elaborar e aprovar um Plano Nacional Contra a Violência Doméstica (PNCVD), obrigatoriamente avaliado e atualizado, e cuja aplicação deve ser prosseguida em coordenação com as demais políticas setoriais e com a sociedade civil.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any collaboration mechanism with such actors in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention schools, universities, or other education institutions, and do not establish any coordination or partnership with education institutions for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no reference to international organisations or any operative mechanism for cooperation with them on VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify media organisations/actors or establish any media engagement mechanism related to VAW prevention, awareness, or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions coordination with “civil society,” it does not explicitly establish community/public participation mechanisms (communities, community organisations, or members of the public) for VAW prevention or response in the candidate sentences provided.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private companies, or other private-sector actors as partners, nor do they establish any private-sector engagement mechanism related to VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention funding or budget sources from local government (e.g., municipalities). The passages focus on regulatory provisions, institutional responsibilities, and operational arrangements (e.g., teleassistance partnerships) without identifying a local government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe national-level responsibilities (e.g., Government preparing a national plan) and regulatory/administrative arrangements, but they do not explicitly identify the national government budget as a funding or budget source for the measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference any international assistance, donors, UN agencies, foreign governments, or international organizations as sources of support or funding. Mentions such as European investigation/protection orders relate to legal instruments, not international support or donor assistance for implementation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence identifies any funding or budget source from 'other legal sources' (e.g., earmarked funds, fines, levies, special funds, or other legally established financing mechanisms). The text is about legal amendments, responsibilities, and procedures rather than financing.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention provincial/regional government budgets as a funding source. The passages address national legal provisions and administrative responsibilities without specifying any provincial-level budget financing.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 14,
+    "resolved": 14,
+    "rate": 1.0
+  }
+}

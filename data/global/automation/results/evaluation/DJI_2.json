@@ -1,0 +1,965 @@
+{
+  "policy_file": "DJI_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:28:27.845300+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "domestic violence: when a person exercises or threatens to exercise physical, psychological or sexual violence within an ongoing or dissolved family, cohabitation or marital relationship.",
+      "rationale": "The candidate sentences include an operative definition of “domestic violence,” specifying violence exercised or threatened within family/cohabitation/marital relationships, which substantively addresses domestic violence in the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "violence domestique : lors qu'une personne exerce ou menace d'exercer une violence physique, psychique ou sexuelle au sein d'une relation familiale, conjugale ou maritale en cours ou dissoute.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Sexual assault: any sexual assault committed with violence, coercion, threat, on a woman or girl,",
+      "rationale": "The candidate sentences include an operative definition of “Sexual assault,” which is a form of sexual violence, indicating the framework substantively covers sexual violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Agressions sexuelles : toute atteinte sexuelle commise avec violence, contrainte, menace, sur une femme ou une fille,",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "physical violence: any act or behaviour that harms the physical integrity of the woman or girl;",
+      "rationale": "The candidate sentences include an operative definition of “physical violence,” describing acts/behaviour harming physical integrity, which substantively addresses physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "violences physiques : tout acte ou tout comportement qui porte atteinte à l'intégrité physique de la femme ou de la fille ;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "moral and psychological violence: any behaviour, words and attitude that harm the personality of the woman or girl, their image, self-esteem and inner balance; https://www.presidence.dj/texte.php?",
+      "rationale": "The candidate sentences include an operative definition of “moral and psychological violence,” describing behaviours/words/attitudes harming personality and inner balance, which substantively addresses psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "violences morales et psychologiques : tout comportement, propos et attitude qui portent atteinte à la personnalité de la femme ou de la fille, à son image, à l'estime de soi et à son équilibre intérieur ; https://www.presidence.dj/texte.php?",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "economic violence: the act of using one's means to slow down or prevent the economic or financial development of any person or the act of preventing any person from enjoying their socio-economic rights;",
+      "rationale": "The candidate sentences include an operative definition of “economic violence,” describing acts that hinder economic/financial development or prevent enjoyment of socio-economic rights, which substantively addresses economic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "violences économiques : le fait d'user de ses moyens pour ralentir ou empêcher l'épanouissement économique ou financier de toute personne ou le fait d'empêcher toute personne de jouir de ses droits socio-économiques ;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "or arranged marriage, girls who are sexually abused, are given priority in reception centers.",
+      "rationale": "The candidate sentences include an operative provision prioritizing girls threatened with forced or arranged marriage in reception centers, which substantively addresses a harmful practice (forced/arranged marriage).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "ou arrangé, les filles abusées sexuellement, sont prioritaires dans les centres d'accueil.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention femicide/feminicide, gender-motivated killing of women, or equivalent terms, nor do they include femicide-specific provisions (definitions, aggravating factors, observatories, or monitoring).",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention human trafficking/trafficking in persons or trafficking victims, and the general violence/victim-support provisions shown do not specifically address trafficking.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to sexual assault/sexual abuse but do not mention sexual exploitation, sexual slavery, forced prostitution, or any explicit sexual-exploitation nexus required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention cyber/online/digital forms of violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) or otherwise recognize technology-facilitated violence as a form of violence.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define various forms of violence and describe prevention/protection/care measures and referrals, but they do not define any act as a criminal offence nor specify any criminal sanction (imprisonment, fines, etc.). A general aim to “prosecute the perpetrators” is stated, but without attaching a criminal penalty to any defined offence in the provided text.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "powers and competences, urgent protective measures issued by competent courts.",
+      "rationale": "The text references “urgent protective measures issued by competent courts,” indicating the existence of court-issued protective measures. However, the candidate sentences do not specify who may apply, the duration, or consequences for breach, so the mechanism is only referenced rather than fully set out.",
+      "coverage": "Referenced only",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "attributions et compétences, les mesures urgentes protectrices prononcées par les juridictions compétentes.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish care centers and local listening/support cells and discuss training and protection generally, but they do not designate any specific unit, desk, or division within police services to handle VAW cases, nor do they state that police shall provide adequate services in a way that would meet the criterion’s referenced-only threshold.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions judicial procedures generally and refers to “competent courts” issuing urgent protective measures, it does not establish or mandate a specialised court/chamber/judicial officer or a specialised/expedited procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence as including violence within a marital relationship and define sexual assault generally, but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a spousal exemption from criminal liability for sexual violence. Under the coding rules, general references to domestic/sexual violence are insufficient without explicit applicability to spouses in criminal liability terms.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Article 6: The ministerial departments and other concerned public institutions must take\nthe creation of listening cells, social action offices in cooperation with interested parties,",
+      "rationale": "The text assigns duties to multiple ministerial departments and public institutions and explicitly provides for cooperation (“in cooperation with interested parties”) in creating listening cells/social action offices, which indicates cross-actor coordination in implementation, even though no dedicated coordination body or formal mechanism is detailed.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 6 : Les départements ministériels et autres institutions publiques concernées doivent prendre\n\nla création de cellules d'écoute, de bureaux d'action sociale en coopération avec les parties intéressées,",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address prevention measures, victim support, confidentiality of personal data, and service structures, but do not establish or require any system/entity to collect, record, monitor, report, manage, or exchange data on violence against women, victims, or cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions gender equality in the context of developing a training policy, but it does not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, or mainstreaming in planning/budgeting) for implementing violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "They must according to their area of competence undertake notably the following actions: the development of a specific training policy on gender equality and the fight against violence against women and children with the aim of ensuring that they acquire the necessary knowledge and techniques to help them address issues of violence in the educational space, and to ensure:\nthe organization of specific training sessions in the areas of human rights, women's rights, their protection and the fight against violence against them, for the benefit of officials operating in these areas;",
+      "rationale": "The framework requires ministerial departments and public institutions to develop a specific training policy and to organize specific training sessions for officials in relevant areas, which is a direct mandate for capacity building of implementing personnel on gender equality and combating violence against women and children.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ils doivent selon leur domaine de compétence entreprendre notamment les actions suivantes : l'élaboration d'une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'encontre des femmes, et des enfants dans le but de s'assurer qu'il acquiert les connaissances et les techniques nécessaires afin de les aider à traiter les questions de violence dans l'espace éducatif, et de s'assurer de :\n\nl'organisation de sessions de formation spécifiques dans les domaines des droits de l'Homme, des droits de la femme, de sa protection et de lutte contre la violence à son encontre, et ce, au profit des fonctionnaires opérant dans ces domaines ;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention monitoring, evaluation, implementation assessment, indicators, or reporting requirements related to evaluating implementation or service delivery under the violence against women framework.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Article 8: A support fund for the care of women and girls who are victims of violence is\nThe financing of the support fund is provided by the State budget as well as grants.",
+      "rationale": "The framework creates a support fund for care of women and girls victims of violence and specifies that its financing is provided by the State budget (and grants), which constitutes a dedicated funding mechanism tied to violence response services.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 8 : Un fonds d'appui à la prise en charge des femmes et des filles victimes de violences est\n\nLe financement du fonds d'appui est assuré par le budget de l'Etat ainsi que des dotations.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "Article 10: The State ensures the creation of Integrated Care Centers and guarantees free\nThese centers receive victims on an emergency basis, offer them security, provide them with complete support services, including medical care enabling them to receive complete and free health care, psycho-social support and possibly referral to judicial authorities.",
+      "rationale": "The operative provisions explicitly require the State to create Integrated Care Centers for women (and children) victims of violence and describe them as providing multiple coordinated services (security, medical care/free health care, psychosocial support, and referral to judicial authorities), which constitutes an integrated service mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 10 : L'Etat veille à la création de Centres de Prise en Charge Intégrés et en garantit le libre\n\nCes centres accueillent en urgence les victimes, leur offrent la sécurité, leur assurent des services d'appui complets, notamment une prise en charge médicale leur permettant de bénéficier de soins de santé complets et gratuits, un accompagnement psycho-social et éventuellement une orientation vers les instances judiciaires.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "These centers receive victims on an emergency basis, offer them security, provide them with complete support services, including medical care enabling them to receive complete and free health care, psycho-social support and possibly referral to judicial authorities.",
+      "rationale": "The law establishes Integrated Care Centers that receive victims on an emergency basis and can refer them to judicial authorities, functioning as a designated help-seeking/access mechanism for victims to seek assistance and emergency support (even though no hotline is specified).",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ces centres accueillent en urgence les victimes, leur offrent la sécurité, leur assurent des services d'appui complets, notamment une prise en charge médicale leur permettant de bénéficier de soins de santé complets et gratuits, un accompagnement psycho-social et éventuellement une orientation vers les instances judiciaires.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "immediate accommodation within the limits of available means.",
+      "rationale": "The operative provisions include entitlement to \"immediate accommodation\" for women victims of violence (within available means), which constitutes emergency/temporary accommodation or residential protection.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "l'hébergement immédiat dans la limite des moyens disponibles.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "The State undertakes to recognize the status of victim to the woman and children residing with her who have suffered violence, to respect the victim's will to make the decision that matters to her, to respect and guarantee the confidentiality of private life and personal data of the victim, to provide legal counsel to victims of violence and grant them legal aid.",
+      "rationale": "The law expressly provides that the State will provide legal counsel to victims of violence and grant them legal aid, directly establishing legal assistance/legal aid for victims (including women victims).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "L'Etat s'engage à reconnaître la qualité de victime à la femme et aux enfants qui résident avec elle qui ont subi la violence, de respecter la volonté de la victime de prendre la décision qui lui importe, de respecter et garantir le secret de la vie privée et des données à caractère personnel de la victime, de fournir le conseil juridique aux victimes des violences et leur accorder l'aide judiciaire.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "These centers receive victims on an emergency basis, offer them security, provide them with complete support services, including medical care enabling them to receive complete and free health care, psycho-social support and possibly referral to judicial authorities.",
+      "rationale": "Integrated Care Centers are mandated to provide medical care enabling victims to receive complete and free health care, explicitly linking health/medical services to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ces centres accueillent en urgence les victimes, leur offrent la sécurité, leur assurent des services d'appui complets, notamment une prise en charge médicale leur permettant de bénéficier de soins de santé complets et gratuits, un accompagnement psycho-social et éventuellement une orientation vers les instances judiciaires.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "These centers receive victims on an emergency basis, offer them security, provide them with complete support services, including medical care enabling them to receive complete and free health care, psycho-social support and possibly referral to judicial authorities.",
+      "rationale": "The operative provisions for Integrated Care Centers explicitly include psycho-social support for victims, which is a psychosocial support service for women victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ces centres accueillent en urgence les victimes, leur offrent la sécurité, leur assurent des services d'appui complets, notamment une prise en charge médicale leur permettant de bénéficier de soins de santé complets et gratuits, un accompagnement psycho-social et éventuellement une orientation vers les instances judiciaires.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, faith-based guidance, or any role for religious leaders/institutions in providing counselling or support services to women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate protection and assistance (e.g., emergency reception, medical/psychosocial support, legal aid, accommodation, and a support fund for care/viability of structures) but do not specify rehabilitation, reintegration, livelihood/economic support, skills training, or other longer-term recovery measures for victims as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address prevention generally and victim protection/care, but do not establish or mandate any perpetrator-focused intervention, rehabilitation, counselling, treatment, or behaviour-change programme.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "They must according to their area of competence undertake notably the following actions: the development of a specific training policy on gender equality and the fight against violence against women and children with the aim of ensuring that they acquire the necessary knowledge and techniques to help them address issues of violence in the educational space, and to ensure:\nthe organization of specific training sessions in the areas of human rights, women's rights, their protection and the fight against violence against them, for the benefit of officials operating in these areas;",
+      "rationale": "The operative provisions require development of a specific training policy and training sessions explicitly on “the fight against violence against women and children,” which constitutes education/training activities directed at VAW as a prevention/combating measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ils doivent selon leur domaine de compétence entreprendre notamment les actions suivantes : l'élaboration d'une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'encontre des femmes, et des enfants dans le but de s'assurer qu'il acquiert les connaissances et les techniques nécessaires afin de les aider à traiter les questions de violence dans l'espace éducatif, et de s'assurer de :\n\nl'organisation de sessions de formation spécifiques dans les domaines des droits de l'Homme, des droits de la femme, de sa protection et de lutte contre la violence à son encontre, et ce, au profit des fonctionnaires opérant dans ces domaines ;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "They must according to their area of competence undertake notably the following actions: the development of a specific training policy on gender equality and the fight against violence against women and children with the aim of ensuring that they acquire the necessary knowledge and techniques to help them address issues of violence in the educational space, and to ensure:\nthe organization of specific training sessions in the areas of human rights, women's rights, their protection and the fight against violence against them, for the benefit of officials operating in these areas;",
+      "rationale": "The text requires a “specific training policy on gender equality” and training sessions in women’s rights/protection in the context of preventing and combating violence against women and children, meeting the requirement for educational activities about gender equality/women’s rights linked to VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ils doivent selon leur domaine de compétence entreprendre notamment les actions suivantes : l'élaboration d'une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'encontre des femmes, et des enfants dans le but de s'assurer qu'il acquiert les connaissances et les techniques nécessaires afin de les aider à traiter les questions de violence dans l'espace éducatif, et de s'assurer de :\n\nl'organisation de sessions de formation spécifiques dans les domaines des droits de l'Homme, des droits de la femme, de sa protection et de lutte contre la violence à son encontre, et ce, au profit des fonctionnaires opérant dans ces domaines ;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework provides victims access to information and legal counsel about judicial procedures and services, it does not explicitly provide for dissemination/education/awareness about VAW laws or policies to the public or other groups as a primary prevention activity.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "They must according to their area of competence undertake notably the following actions: the development of a specific training policy on gender equality and the fight against violence against women and children with the aim of ensuring that they acquire the necessary knowledge and techniques to help them address issues of violence in the educational space, and to ensure:",
+      "rationale": "The framework assigns responsibilities to public institutions to develop a training policy addressing violence against women and children aimed at equipping actors to address violence “in the educational space,” which explicitly links education/training in the education setting to prevention/combating of VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ils doivent selon leur domaine de compétence entreprendre notamment les actions suivantes : l'élaboration d'une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'encontre des femmes, et des enfants dans le but de s'assurer qu'il acquiert les connaissances et les techniques nécessaires afin de les aider à traiter les questions de violence dans l'espace éducatif, et de s'assurer de :",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general prevention/combating measures and training on gender equality and VAW, but they do not specify programmes or activities that explicitly target or engage men and boys to prevent violence against women or change masculinities/gender norms among men/boys.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "human rights defense organizations, customary and religious authorities.",
+      "rationale": "The law includes an operative provision allowing the creation of reception structures by “human rights defense organizations,” which are civil society/NGO actors, as part of the response/care system for victims of violence. This constitutes authorisation/participation of civil society organisations in VAW-related service provision structures.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "organisations de défense des droits humains, les autorités coutumières et religieuses.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "Yes",
+      "evidence": "human rights defense organizations, customary and religious authorities.\nThese structures may benefit from State support.",
+      "rationale": "An operative provision authorises the creation of reception structures by customary and religious authorities, and provides that these structures may receive State support. This establishes/authorises involvement of religious and traditional actors in response structures for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "organisations de défense des droits humains, les autorités coutumières et religieuses.\n\nCes structures peuvent bénéficier de l'appui de l'Etat.",
+      "evidence_original_aligned": true
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to eliminating violence in an “educational setting” and to training/education-related actions by ministerial departments, but they do not identify schools, universities, or other education institutions as partners/participants, nor establish a coordination mechanism with such institutions for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to an international convention (CEDAW) in a ‘having regard to’ clause, but there is no operative provision establishing cooperation or collaboration with international organisations on VAW. Ratification/reference to international instruments alone is excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the law mentions eliminating violence in “media settings,” it does not identify media organisations/actors as partners, assign them responsibilities, or establish any mechanism for media engagement in VAW prevention or response within the provided sentences.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially relevant language is the creation of listening cells/social action offices “in cooperation with interested parties,” but this does not explicitly establish community/public participation or identify communities/community organisations as partners in VAW prevention/response. The phrasing is too vague to meet the criterion’s requirement for an engagement mechanism with communities or the public.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention employers, businesses, private companies, or other private-sector actors, nor do they establish any private-sector participation mechanism related to VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe financing from the State budget and grants, and mention State support and decentralized structures, but do not explicitly identify local government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "The financing of the support fund is provided by the State budget as well as grants.",
+      "rationale": "The policy explicitly states that the support fund is financed by the State budget, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Le financement du fonds d'appui est assuré par le budget de l'Etat ainsi que des dotations.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only non-state funding reference is to unspecified “grants,” without any explicit mention of international donors, international organizations, foreign aid, UN agencies, or other international assistance or partnerships related to women’s protection/VAW measures.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "The financing of the support fund is provided by the State budget as well as grants.",
+      "rationale": "Beyond the State budget, the policy identifies “grants” as a financing source for the support fund, which constitutes an additional (non-budget) legal funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Le financement du fonds d'appui est assuré par le budget de l'Etat ainsi que des dotations.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention State budget financing and grants, but do not explicitly reference provincial government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 23,
+    "resolved": 23,
+    "rate": 1.0
+  }
+}

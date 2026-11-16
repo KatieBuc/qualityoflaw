@@ -1,0 +1,949 @@
+{
+  "policy_file": "USA_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:57:57.863151+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\nIn accordance with section one hundred thirty-one-u of this chapter and the regulations of the office of children and family services, a social services district shall offer and provide necessary and available emergency shelter and services for up to ninety days at a residential program for victims of domestic violence to a victim of domestic violence who was residing in the social services district at the time of the alleged domestic violence whether or not such victim is eligible for public assistance.",
+      "rationale": "The text contains an operative definition of “victim of domestic violence” and establishes service obligations (e.g., provision of emergency shelter and services) for victims of domestic violence, which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\n\nIn accordance with section one hundred thirty-one-u of this chapter and the regulations of the office of children and family services, a social services district shall offer and provide necessary and available emergency shelter and services for up to ninety days at a residential program for victims of domestic violence to a victim of domestic violence who was residing in the social services district at the time of the alleged domestic violence whether or not such victim is eligible for public assistance.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and",
+      "rationale": "Sexual-violence-related offenses (e.g., sexual misconduct, forcible touching, sexual abuse) are explicitly listed within an operative definition of “victim of domestic violence,” indicating sexual violence is a covered form with legal/service consequences under the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\n(i) such act or acts have resulted in actual physical or emotional injury or have created a substantial risk of physical or emotional harm to such person or such person's child; and",
+      "rationale": "Physical-violence-related offenses (e.g., assault, attempted assault, strangulation) and resulting “actual physical…injury” are included in the operative definition of “victim of domestic violence,” indicating physical violence is covered with legal/service consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\n\n(i) such act or acts have resulted in actual physical or emotional injury or have created a substantial risk of physical or emotional harm to such person or such person's child; and",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\n(i) such act or acts have resulted in actual physical or emotional injury or have created a substantial risk of physical or emotional harm to such person or such person's child; and",
+      "rationale": "The operative definition of “victim of domestic violence” includes conduct such as harassment/aggravated harassment/menacing and recognizes “emotional injury” or risk of “emotional harm,” which substantively captures psychological/emotional violence within the framework’s covered acts.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Victim of domestic violence\" means any person over the age of sixteen, any married person or any parent accompanied by his or her minor child or children in situations in which such person or such person's child is a victim of an act which would constitute a violation of the penal law, including, but not limited to acts constituting disorderly conduct, harassment, aggravated harassment, sexual misconduct, forcible touching, sexual abuse, stalking, criminal mischief, menacing, reckless endangerment, kidnapping, assault, attempted assault, attempted murder, criminal obstruction of breathing or blood circulation, strangulation, identity theft, grand larceny or coercion; and\n\n(i) such act or acts have resulted in actual physical or emotional injury or have created a substantial risk of physical or emotional harm to such person or such person's child; and",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention economic violence/abuse/exploitation/financial abuse or neglect as a form of violence, nor do they define or classify deprivation of economic resources as violence; references to crimes like identity theft or grand larceny appear only as examples within a domestic-violence victim definition and are not framed as economic violence against women.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor any operative prevention/protection measures specific to such practices.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish any femicide-specific aggravating factors, registries, or monitoring obligations.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of human trafficking/trafficking in persons or trafficking victims, and do not define or criminalize trafficking or provide trafficking-specific protections/services.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation or sexual slavery, nor do they connect any exploitation concept to a sexual purpose; the listed offenses relate to domestic violence generally and do not establish sexual exploitation/slavery coverage.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference cyber/online/digital forms of violence (e.g., cyber harassment, online sexual exploitation) as prohibited conduct or covered violence; they focus on domestic-violence definitions and service/administrative provisions.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define “victim of domestic violence” by reference to acts that would violate penal law and list various criminal offenses, but they do not themselves establish any criminal offence elements or specify any criminal sanctions/penalties for violence against women within this legal instrument excerpt.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on definitions and provision of residential/non-residential services, confidentiality, reporting, and intermediary contact rules; they do not describe any protection/restraining order mechanism (who applies, issuing authority, duration, or consequences for breach), nor even a general statement that victims may seek such orders.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No sentence designates or mandates a specialised police unit/desk/division for handling violence against women or domestic violence cases, and there is no general directive about police providing specialised services to women victims in the provided text.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain definitions and service-program provisions but do not establish or reference any specialised court, chamber, judicial officer, or expedited/specialised judicial procedure for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the definition of domestic violence includes references to sexual offenses (e.g., sexual misconduct, sexual abuse, forcible touching), the provided sentences do not expressly state that rape/sexual assault applies within marriage or that spousal status is not a defense, nor do they remove any spousal exemption. Under the coding rules, this is insufficient to code Yes.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe definitions of domestic violence programs and service provisions, including that a safe home network is coordinated by a not-for-profit organization, but they do not establish a formal inter-agency/sector/jurisdiction coordination mechanism for implementing prevention, protection, or response (nor do they require agencies to coordinate).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The commissioner shall submit a report prior to December fifteenth, nineteen hundred eighty-eight and annually thereafter to the governor and the legislature regarding the implementation of this article.\nSuch report shall include:\n1. the number of persons estimated to have been assisted in programs covered by this article;",
+      "rationale": "The framework assigns a duty to the commissioner to submit an annual report on implementation, and specifies that the report must include quantified information (e.g., number of persons assisted), which constitutes an explicit reporting/data-collection requirement tied to domestic violence services under the article.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "The commissioner shall submit a report prior to December fifteenth, nineteen hundred eighty-eight and annually thereafter to the governor and the legislature regarding the implementation of this article.\n\nSuch report shall include:\n\n1. the number of persons estimated to have been assisted in programs covered by this article;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming or establish any gender mainstreaming mechanism, focal point, or requirement for planning/budgeting/service delivery related to violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "To the extent that funds are available, the department shall arrange for or provide technical assistance to residential and non-residential programs for victims of domestic violence.\nTechnical assistance shall include, but shall not be limited to, budgeting techniques, fund raising and program management.",
+      "rationale": "The framework provides that the department shall arrange for or provide technical assistance to residential and non-residential domestic violence programs, and specifies the content areas of that assistance, which is a form of capacity building for implementing/service-provider entities.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "To the extent that funds are available, the department shall arrange for or provide technical assistance to residential and non-residential programs for victims of domestic violence.\n\nTechnical assistance shall include, but shall not be limited to, budgeting techniques, fund raising and program management.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The commissioner shall submit a report prior to December fifteenth, nineteen hundred eighty-eight and annually thereafter to the governor and the legislature regarding the implementation of this article.\n12. all such other matters as may be necessary to inform the governor and the legislature regarding the implementation and effectiveness of programs covered by this article.",
+      "rationale": "The framework establishes an ongoing monitoring mechanism through a mandated annual report by the commissioner to the governor and legislature on implementation, including matters necessary to inform them about implementation and effectiveness of programs covered by the article.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "The commissioner shall submit a report prior to December fifteenth, nineteen hundred eighty-eight and annually thereafter to the governor and the legislature regarding the implementation of this article.\n\n12. all such other matters as may be necessary to inform the governor and the legislature regarding the implementation and effectiveness of programs covered by this article.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "rationale": "The framework provides that, when funds are appropriated and certain conditions are met, state reimbursement is available for a specified share of expenditures by social services districts for non-residential domestic violence services, which functions as a specified funding/reimbursement mechanism supporting implementation of response services.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define residential and non-residential domestic violence programs and require social services districts to provide specific services (e.g., shelter, counselling, hotline services), but they do not establish or recognize an integrated/one-stop/multidisciplinary service mechanism or a designated coordinating unit that integrates multiple services through a single mechanism. The text reflects provision/purchase of separate service types rather than an integrated service unit as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "rationale": "The framework requires social services districts to offer and provide nonresidential services to victims of domestic violence, explicitly including hotline services, which constitutes an operative help-seeking/emergency support mechanism for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "In accordance with section one hundred thirty-one-u of this chapter and the regulations of the office of children and family services, a social services district shall offer and provide necessary and available emergency shelter and services for up to ninety days at a residential program for victims of domestic violence to a victim of domestic violence who was residing in the social services district at the time of the alleged domestic violence whether or not such victim is eligible for public assistance.",
+      "rationale": "The framework mandates that a social services district offer and provide emergency shelter at a residential program for victims of domestic violence, which is a clear operative provision for safe accommodation/residential protection for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "In accordance with section one hundred thirty-one-u of this chapter and the regulations of the office of children and family services, a social services district shall offer and provide necessary and available emergency shelter and services for up to ninety days at a residential program for victims of domestic violence to a victim of domestic violence who was residing in the social services district at the time of the alleged domestic violence whether or not such victim is eligible for public assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe non-residential services such as information/referral, advocacy, counselling, outreach, and hotline services, but do not explicitly provide legal aid, legal advice, legal representation, or legal counselling for victims of domestic violence. No operative legal assistance entitlement or mechanism is identified in the provided text.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on shelter and non-residential services (information/referral, advocacy, counselling, hotline) and do not mention medical examination, treatment, health facility responsibilities, or any health/medical response linked to victims of violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "rationale": "The framework requires social services districts to provide nonresidential services to victims of domestic violence, explicitly including counseling, which constitutes psychosocial/psychological support within victim services.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious leaders or institutions in providing victim support.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address emergency shelter and non-residential services (including counselling, advocacy, hotline, information/referral) but do not establish longer-term recovery/rehabilitation/reintegration measures such as transitional housing, economic support, skills training, employment assistance, or other reintegration-focused supports for victims.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern services for victims (shelter, non-residential services, confidentiality, reporting requirements, technical assistance) and do not establish or provide any perpetrator-focused intervention, treatment, counselling, rehabilitation, or behaviour-change programme.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "rationale": "The framework requires social services districts to provide nonresidential services to victims of domestic violence, explicitly including \"community education and outreach activities\". This is an operative provision that directs education/outreach activities at domestic violence (a form of violence against women), satisfying the criterion for information/education activities about VAW (even if framed as services for victims rather than explicitly labeled as primary prevention).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "In accordance with the provisions of this section and the regulations of the department, a social services district shall offer and provide nonresidential services including but not limited to, information and referral services, advocacy, counseling, community education and outreach activities, and hotline services, to a victim of domestic violence whether or not the victim is eligible for public assistance.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences require or provide information/education/awareness activities specifically about gender equality or women's rights, nor do they link such activities to preventing violence against women. The only education-related language concerns community education/outreach as part of services for victims of domestic violence, not gender equality or women's rights education.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe service provision (including information and referral services) for victims of domestic violence, but they do not specify dissemination or education about laws, regulations, policies, or legal protections related to violence against women. General \"information and referral\" is not explicitly tied to VAW laws/policies as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify formal education systems (schools, curricula, educational institutions, or education authorities) or improvements in education quality as measures to prevent violence against women. References to \"community education and outreach activities\" occur in the context of nonresidential victim services, not education institutions/curricula or education-quality measures linked to VAW prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention men or boys or establish prevention activities that specifically engage men/boys (e.g., norm change, positive masculinity, targeted campaigns) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "A social services district may provide such non-residential services directly or may purchase such services from a not-for-profit organization operating a residential program and/or a non-residential program for victims of domestic violence.",
+      "rationale": "The framework authorises a social services district to purchase non-residential domestic-violence services from a not-for-profit organization operating relevant DV programs, which is an operative mechanism for NGO participation in service delivery/response.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "A social services district may provide such non-residential services directly or may purchase such services from a not-for-profit organization operating a residential program and/or a non-residential program for victims of domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any VAW-related engagement mechanism with such actors.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no reference to schools, universities, or other education institutions participating in domestic-violence prevention or response, and no coordination mechanism with education institutions is established.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention international organisations or any operative cooperation/technical assistance mechanism with international bodies concerning violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework references community education/outreach as a service type, it does not identify media organisations/actors or establish any media-specific engagement mechanism for VAW prevention or response in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe service provision (including community education/outreach) and purchasing services from not-for-profits, but they do not establish community/public participation or collaboration mechanisms (e.g., community mobilisation, public participation structures) in VAW prevention/response as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any public-private partnership mechanism linked to violence against women/domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "rationale": "The text describes expenditures made by a social services district (a local-level entity) for non-residential services and provides for state reimbursement of a portion of those expenditures, implying use of local district funds/budget as a funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference state reimbursement and federal Title XX allocations, but do not explicitly identify a national (central) government budget as a funding source within the policy text provided.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention state reimbursement and a federal social security act title, but contain no explicit reference to international assistance, donors, UN agencies, foreign governments, or other international support mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "rationale": "The text explicitly references funding linked to Title XX of the federal social security act and conditions state reimbursement on exhaustion of that allocation, indicating an additional (non-state/local) legally grounded funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. To the extent that funds are appropriated expressly therefore and a social services district has exhausted its allocation under title XX of the federal social security act, state reimbursement shall be available for fifty percent of the expenditures made by a social services district for those non-residential services provided to victims of domestic violence which are included in the social services district's multi-year consolidated services plans and annual implementation reports approved by the department pursuant to section thirty-four-a of this chapter.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss social services districts and state reimbursement, but do not mention a provincial-level government budget or provincial funding source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 15,
+    "resolved": 15,
+    "rate": 1.0
+  }
+}

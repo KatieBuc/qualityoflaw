@@ -1,0 +1,963 @@
+{
+  "policy_file": "LAO_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:52:50.946625+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Domestic violence against women and children is an act or omission committed by someone in the family which causes physical [or] mental impact on[,] or [which impacts on the] assets of[,] women and children in the family.\nVictims of domestic violence have the right to seek assistance from other family members, persons nearby and relatives, or to report to village administrations aiming at educating the violator, stopping the violence and changing his or her bad behaviour to [achieve] a united, harmonious and happy family.\nIn a case where the domestic violence constitutes an offence, the offender shall be punished according to the Penal Law.",
+      "rationale": "The text contains an operative definition of domestic violence against women and children and sets out victim rights and enforcement/penal consequences, including referral to punishment under the Penal Law when the conduct constitutes an offence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "Domestic violence against women and children is an act or omission committed by someone in the family which causes physical [or] mental impact on[,] or [which impacts on the] assets of[,] women and children in the family.\n\nVictims of domestic violence have the right to seek assistance from other family members, persons nearby and relatives, or to report to village administrations aiming at educating the violator, stopping the violence and changing his or her bad behaviour to [achieve] a united, harmonious and happy family.\n\nIn a case where the domestic violence constitutes an offence, the offender shall be punished according to the Penal Law.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "The use of violence to cause physical impact is an act of any individual in the family that causes death, incapacity, or injury to other members of the family as a result of battery, torture, locking up or tying up the person, rape or other immoral acts.",
+      "rationale": "Sexual violence is substantively covered by explicitly including rape (and other immoral acts) within the operative definition/classification of violence causing physical impact in the family context.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "The use of violence to cause physical impact is an act of any individual in the family that causes death, incapacity, or injury to other members of the family as a result of battery, torture, locking up or tying up the person, rape or other immoral acts.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "The use of violence to cause physical impact is an act of any individual in the family that causes death, incapacity, or injury to other members of the family as a result of battery, torture, locking up or tying up the person, rape or other immoral acts.",
+      "rationale": "Physical violence is substantively addressed through an operative definition of violence causing physical impact, listing acts such as battery, torture, and restraint that cause death, incapacity, or injury.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "The use of violence to cause physical impact is an act of any individual in the family that causes death, incapacity, or injury to other members of the family as a result of battery, torture, locking up or tying up the person, rape or other immoral acts.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "The use of violence to cause mental impact is an act of any individual in the family that causes damage to the mental health of women and children in the same family, such as: adultery, coercion, insults, defamation, scorn, [and] putting up obstacles against the performance of different kinds of activities[,] especially social activities.",
+      "rationale": "Psychological violence is substantively addressed via an operative definition of violence causing mental impact, describing conduct that damages mental health (e.g., coercion, insults, defamation, scorn, obstructing activities).",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "The use of violence to cause mental impact is an act of any individual in the family that causes damage to the mental health of women and children in the same family, such as: adultery, coercion, insults, defamation, scorn, [and] putting up obstacles against the performance of different kinds of activities[,] especially social activities.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Domestic violence against women and children is an act or omission committed by someone in the family which causes physical [or] mental impact on[,] or [which impacts on the] assets of[,] women and children in the family.\nThe use of violence to cause impact on assets is an intentional act of any individual in the family that causes damage to assets and results in consequences on the livelihood of family members, such as: the use of family assets for his or\nTranslation Endorsed by the Law Committee of the National Assembly of the Lao PDR her own interests in an unlawful way, non-performance of obligations to take care of the family23, causing women to lose their inheritance rights as provided in the laws, [and] destroying the house [or] property of the family.",
+      "rationale": "Economic violence is substantively addressed by including impacts on assets within the operative definition of domestic violence and by defining violence impacting assets as intentional acts causing damage to assets and livelihood consequences, including misuse of family assets and non-performance of family support obligations.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Domestic violence against women and children is an act or omission committed by someone in the family which causes physical [or] mental impact on[,] or [which impacts on the] assets of[,] women and children in the family.\n\nThe use of violence to cause impact on assets is an intentional act of any individual in the family that causes damage to assets and results in consequences on the livelihood of family members, such as: the use of family assets for his or\n\nTranslation Endorsed by the Law Committee of the National Assembly of the Lao PDR her own interests in an unlawful way, non-performance of obligations to take care of the family23, causing women to lose their inheritance rights as provided in the laws, [and] destroying the house [or] property of the family.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention or regulate recognised harmful practices such as child/early marriage, forced marriage, FGM/C, honour crimes, or female infanticide; the cited provisions focus on trafficking, domestic violence, and general health protections.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any homicide aggravation/monitoring framework specific to lethal violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "Trafficking in women means the recruitment, hiding, moving, transportation12, transfer, harbouring, [or] receipt of women, within or across national borders, by means of deception, the giving or receiving of bribes, threats, the use of force, [the use of] other forms of coercion, abduction, debt bondage or by other means[,] for forced labour, [for] prostitution, [for] publishing\nTrafficking in women and children is an offence.\nTo combat and prevent trafficking in women and children, the government establishes19 a national committee for prevention of trafficking in humans.",
+      "rationale": "The framework substantively addresses trafficking by defining trafficking in women, explicitly stating it is an offence, and establishing an institutional mechanism (a national committee) to combat and prevent trafficking.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Trafficking in women means the recruitment, hiding, moving, transportation12, transfer, harbouring, [or] receipt of women, within or across national borders, by means of deception, the giving or receiving of bribes, threats, the use of force, [the use of] other forms of coercion, abduction, debt bondage or by other means[,] for forced labour, [for] prostitution, [for] publishing\n\nTrafficking in women and children is an offence.\n\nTo combat and prevent trafficking in women and children, the government establishes19 a national committee for prevention of trafficking in humans.",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "Trafficking in women means the recruitment, hiding, moving, transportation12, transfer, harbouring, [or] receipt of women, within or across national borders, by means of deception, the giving or receiving of bribes, threats, the use of force, [the use of] other forms of coercion, abduction, debt bondage or by other means[,] for forced labour, [for] prostitution, [for] publishing",
+      "rationale": "Sexual exploitation is substantively covered because the trafficking definition explicitly includes exploitation for prostitution (and related sexualized exploitation such as pornography), indicating a clear sexual-exploitation nexus within operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Trafficking in women means the recruitment, hiding, moving, transportation12, transfer, harbouring, [or] receipt of women, within or across national borders, by means of deception, the giving or receiving of bribes, threats, the use of force, [the use of] other forms of coercion, abduction, debt bondage or by other means[,] for forced labour, [for] prostitution, [for] publishing",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not define, prohibit, or otherwise recognise cyber/online/digital forms of violence; the only potentially related reference concerns not being photographed or recorded, which is a privacy/protection measure rather than technology-facilitated violence as a form of violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Any person committing the offence of trafficking in women and children shall be punished by five to fifteen years of imprisonment and shall be fined from 10,000,000 Kip to 100,000,000 Kip, and shall be subject to confiscation of property as provided under Article 32 of the Penal Law.",
+      "rationale": "The framework establishes criminal penalties for at least one form of violence against women (trafficking in women and children), specifying imprisonment and fines as sanctions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any person committing the offence of trafficking in women and children shall be punished by five to fifteen years of imprisonment and shall be fined from 10,000,000 Kip to 100,000,000 Kip, and shall be subject to confiscation of property as provided under Article 32 of the Penal Law.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss assistance to victims, mediation/conciliation, reporting to police, and criminal proceedings, but do not specify any protection/restraining order mechanism with an application process, issuing authority, duration, or consequences for breach.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text describes police actions and cooperation with other service providers to assist victims, it does not designate or mandate a specific specialised unit/desk/division within police services for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to standard criminal procedures (police investigation, referral to prosecutors, prosecution in court) but do not establish any specialised court, chamber, judicial officer, or expedited/specialised judicial procedure for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although rape is mentioned as a form of physical-impact domestic violence, the provided sentences do not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption from criminal liability for sexual violence, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Women's Union plays the central role in coordination with other concerned sectors.\nWhen it is deemed necessary, the government may establish a task force committee on the management and monitoring of the development and protection of women.",
+      "rationale": "The text establishes a coordination arrangement in implementation/monitoring: it assigns a central coordinating role to the Lao Women’s Union in coordination with other sectors, and provides for creation of a task force committee when necessary—both constituting formal coordination mechanisms across sectors/agencies.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Women’s Union plays the central role in coordination with other concerned sectors.\n\nWhen it is deemed necessary, the government may establish a task force committee on the management and monitoring of the development and protection of women.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention reporting victims or information to authorities and general “monitoring” of activities, but do not establish or require a system/entity responsible for collecting, recording, managing, exchanging, or reporting data on violence against women cases or victims as an information function.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references gender equality and anti-discrimination aims and assigns sectoral responsibilities, but it does not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal points, working group, or integration into planning/budgeting framed as mainstreaming).",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate training, technical guidance, or capacity building for implementing officials or service providers. References to dissemination/education relate to public education or other functions, and “vocational training” appears as a form of assistance to victims rather than training for implementers.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The government uniformly manages and monitors the implementation of activities relating to the development and protection of women.\nThe government assigns concerned sectors such as public health, education, information and culture, labour and social welfare, national security, foreign affairs, [and] local administrations, together with the Lao Women's Union, the Lao Front for National Construction, the Lao Federation of Trade Unions, the",
+      "rationale": "The framework designates the government to manage and monitor implementation of activities relating to development and protection of women and assigns multiple sectors and entities to manage and monitor, establishing a monitoring mechanism with responsible bodies for implementation oversight (including areas covering domestic violence).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "The government uniformly manages and monitors the implementation of activities relating to the development and protection of women.\n\nThe government assigns concerned sectors such as public health, education, information and culture, labour and social welfare, national security, foreign affairs, [and] local administrations, together with the Lao Women’s Union, the Lao Front for National Construction, the Lao Federation of Trade Unions, the",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "The State provides an appropriate budget to organisations that provide assistance to victims of trafficking and domestic violence against women and children.",
+      "rationale": "The text provides that the State provides an appropriate budget to organisations assisting victims of trafficking and domestic violence, which constitutes an operative funding/budget provision supporting implementation of response services for domestic violence against women and children.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "The State provides an appropriate budget to organisations that provide assistance to victims of trafficking and domestic violence against women and children.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe general state responsibilities, budgeting for organisations that assist victims, and roles of various sectors/organisations in implementation and coordination, but they do not explicitly establish, mandate, or recognise an integrated/one-stop/multidisciplinary service mechanism for women victims/survivors of violence. References to counselling units and village mediation units relate to dispute settlement/reporting pathways rather than an integrated service delivery mechanism coordinating multiple victim services through a designated unit/centre.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Victims of domestic violence have the right to seek assistance from other family members, persons nearby and relatives, or to report to village administrations aiming at educating the violator, stopping the violence and changing his or her bad behaviour to [achieve] a united, harmonious and happy family.\nIn the case of domestic violence which results in serious impact constituting an offence, the victims shall have the right to report to police officers to deal with the matter in accordance with laws and regulations.",
+      "rationale": "The framework provides an operative mechanism for victims of domestic violence to report to village administrations and, in serious cases, to police officers, which constitutes a designated reporting/help-seeking channel for victims (even though it is not a hotline).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Victims of domestic violence have the right to seek assistance from other family members, persons nearby and relatives, or to report to village administrations aiming at educating the violator, stopping the violence and changing his or her bad behaviour to [achieve] a united, harmonious and happy family.\n\nIn the case of domestic violence which results in serious impact constituting an offence, the victims shall have the right to report to police officers to deal with the matter in accordance with laws and regulations.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "rationale": "The framework expressly requires that, during the process, police officers cooperate with doctors/social workers/others to provide urgent assistance and to send victims to a safe shelter, which is an operative provision for shelter-based protection.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "In order to protect the rights and interests of women and children, women and children have the rights to counselling, legal advice, moral advice, advice on health issues and others30 from organisations that provide counselling services.",
+      "rationale": "The framework provides that women and children have rights to counselling including legal advice from organisations that provide counselling services, which constitutes an operative provision for legal advice/assistance (at least at the level of legal advice).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "In order to protect the rights and interests of women and children, women and children have the rights to counselling, legal advice, moral advice, advice on health issues and others30 from organisations that provide counselling services.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "rationale": "The framework requires police officers to cooperate with doctors and others to provide necessary and urgent assistance, including medical treatment, to victims, explicitly linking medical services to victim assistance in violence/trafficking processes.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "rationale": "The framework explicitly includes provision of counselling services to victims as part of urgent assistance coordinated by police with doctors/social workers/other parties, which covers counselling/psychosocial support for victims within an operative victim-assistance mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "During the process20, police officers must cooperate with concerned counterparts such as doctors, social workers and other parties in order to give necessary and urgent assistance, to provide medical treatment and counselling services to the victims and to send them to safe shelter.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention counselling, legal advice, moral advice, and health advice, but do not refer to religious or spiritual counselling, faith-based support, or involvement of religious leaders/institutions in victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "4. To request for compensation, to be rehabilitated and to be reintegrated into the society;\n8. To receive suitable assistance in the form of shelter, food, clothes, medical services, vocational training, repatriation and others;",
+      "rationale": "The framework provides that victims (defined here for trafficking) have rights to be rehabilitated and reintegrated into society and to receive assistance including vocational training, which are longer-term recovery/reintegration supports for victims/survivors of violence-related crimes.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. To request for compensation, to be rehabilitated and to be reintegrated into the society;\n\n8. To receive suitable assistance in the form of shelter, food, clothes, medical services, vocational training, repatriation and others;",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Any individual committing domestic violence against women and children, as provided in Articles 30, 31 and 32 of this law, shall be re-educated and receive an [official] warning37.",
+      "rationale": "The framework provides that individuals committing domestic violence against women and children shall be re-educated and receive an official warning, which constitutes a perpetrator-focused behaviour-change/rehabilitative measure beyond purely punitive sanctions.",
+      "coverage": "Substantive",
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any individual committing domestic violence against women and children, as provided in Articles 30, 31 and 32 of this law, shall be re-educated and receive an [official] warning37.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention dissemination of information/education aimed at family harmony and gender equality, and include mediation/education of perpetrators in case handling, but they do not explicitly require public information/awareness/education activities specifically about violence against women/domestic violence as a primary prevention measure. References to “education” here are either about gender equality/family harmony or about educating the violator as part of response/settlement, not primary prevention information/education about VAW.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text refers to disseminating information and educating families to have gender equality, the coding rules require that such educational/awareness activities about gender equality or women’s rights be explicitly linked to the prevention of violence against women. The cited sentences do not explicitly connect gender-equality education/awareness to preventing VAW; they frame it as promoting harmonious families and gender equality generally.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include dissemination/education about Party and State laws and regulations relating to women’s development/protection generally, but they do not specify dissemination or public legal-awareness activities concerning laws/policies/legal protections specifically related to violence against women/domestic violence. Other references to “educating” concern mediation/educating parties or perpetrators in case settlement rather than public education about VAW laws/policies as prevention.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not identify formal education systems (schools, curricula, educational institutions, education authorities, or education-quality improvements) as measures to prevent violence against women. Mentions of “education” relate to educating perpetrators/parties during dispute settlement or educating families for harmony/gender equality, not education-sector or curriculum-based VAW prevention.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences establish prevention activities that specifically target or engage men and boys to prevent violence against women (e.g., programmes/campaigns for men/boys, masculinity or gender-norm change). References to equality between women and men in the family and general domestic-violence measures do not constitute targeted engagement of men/boys for primary prevention under the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "The Lao Front for National Construction, mass organisations, and social organisations have the responsibility to educate, create conditions for, and facilitate the development and protection of the rights and interests of women, and to participate in the implementation of policies, laws and regulations, mechanisms, and measures of the State as provided in Article 39 of this law.",
+      "rationale": "The policy assigns responsibilities to “mass organisations, and social organisations” to educate and participate in implementing state mechanisms and measures for development and protection of women, which includes domestic violence against women and children. This constitutes an operative provision establishing participation/collaboration with non-state social organisations in implementing VAW-related measures.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "The Lao Front for National Construction, mass organisations, and social organisations have the responsibility to educate, create conditions for, and facilitate the development and protection of the rights and interests of women, and to participate in the implementation of policies, laws and regulations, mechanisms, and measures of the State as provided in Article 39 of this law.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious organisations/leaders or traditional/cultural leaders, nor do they establish any collaboration mechanism with such actors in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references the education sector as a government sector involved in management/monitoring, it does not identify schools, universities, or other education institutions as partners or assign them roles in preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provision on “International Cooperation” promotes international relations and cooperation generally, but it does not establish cooperation with international organisations specifically. Other references are to cooperation with foreign officials/embassies in trafficking-related victim assistance, not collaboration with international organisations on VAW.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to dissemination of information and education, but they do not identify media organisations/actors (journalists, broadcasters, publishers, etc.) or establish any media engagement mechanism related to VAW.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "Persons nearby, individuals or organisations discovering, being aware of or being asked to give assistance to victims who are in a situation threatening their life [or] physical health, impacting on their mental health, or damaging their assets shall give assistance to the victims in the above-mentioned ways24.",
+      "rationale": "The policy requires persons nearby and “individuals or organisations” who discover or are aware of domestic violence threatening life/health/assets to provide assistance to victims. This is an operative provision establishing public/community member participation in response to domestic violence against women and children.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Persons nearby, individuals or organisations discovering, being aware of or being asked to give assistance to victims who are in a situation threatening their life [or] physical health, impacting on their mental health, or damaging their assets shall give assistance to the victims in the above-mentioned ways24.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text refers broadly to “individuals or organisations” assisting victims, but it does not specifically mention businesses, employers, private companies, or other private-sector actors, nor does it establish private-sector engagement mechanisms for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention that “the State provides an appropriate budget” and may establish a fund, but they do not explicitly identify local government budgets (or local administrations’ budgets) as a funding source. References to “local administrations” relate to roles/management, not budget sourcing.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "The State provides an appropriate budget to organisations that provide assistance to victims of trafficking and domestic violence against women and children.",
+      "rationale": "The policy explicitly states that the State provides an appropriate budget to organizations assisting victims of trafficking and domestic violence, which constitutes national-level government budget support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.76,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.76
+      },
+      "evidence_verified": true,
+      "evidence_original": "The State provides an appropriate budget to organisations that provide assistance to victims of trafficking and domestic violence against women and children.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "The State promotes international relations and cooperation with regard to women in many aspects and forms, such as the development and advancement of women, the implementation of international conventions relating to women, and cooperation in the prevention and combating of trafficking in women and children, the combating of the use of violence against women, the exchange of experience and other forms of assistance and cooperation.",
+      "rationale": "The policy explicitly addresses international cooperation regarding women, including cooperation to combat violence against women and other forms of assistance and cooperation, which meets the criterion for international support/assistance even without naming specific donors or amounts.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "The State promotes international relations and cooperation with regard to women in many aspects and forms, such as the development and advancement of women, the implementation of international conventions relating to women, and cooperation in the prevention and combating of trafficking in women and children, the combating of the use of violence against women, the exchange of experience and other forms of assistance and cooperation.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe State budget provision and establishment of a women’s development fund, plus penalties/fines and compensation by offenders, but they do not explicitly identify “other legal sources” (as a distinct funding/budget source category) for financing VAW measures.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to State budget provision and to local administrations in implementation/management roles, but do not explicitly mention provincial government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 22,
+    "resolved": 22,
+    "rate": 1.0
+  }
+}

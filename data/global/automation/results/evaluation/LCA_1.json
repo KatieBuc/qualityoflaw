@@ -1,0 +1,960 @@
+{
+  "policy_file": "LCA_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:16:09.898300+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "6.—(1) A person shall not commit an act of domestic violence.\n(h) are in or have been in a relationship determined by the court to be a domestic relationship; \"domestic violence\" in relation to a person —",
+      "rationale": "The candidate sentences include operative provisions that prohibit domestic violence and create an offence for contravention, and also provide an operative definition of “domestic violence,” satisfying substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "6.—(1) A person shall not commit an act of domestic violence.\n\n(h) are in or have been in a relationship determined by the court to be a domestic relationship; “domestic violence” in relation to a person —",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(iii) threats of sexual abuse,\n(b) against whom the applicant has applied for or obtained a protection order; \"sexual abuse\" means conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity of a person;",
+      "rationale": "The text includes “threats of sexual abuse” and “sexual abuse” within the operative definition of domestic violence and separately defines “sexual abuse,” indicating sexual violence/abuse is covered with legal consequences under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(iii) threats of sexual abuse,\n\n(b) against whom the applicant has applied for or obtained a protection order; “sexual abuse” means conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity of a person;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(i) threats of physical abuse,\n(vi) other expenses; \"parent\" includes a guardian or a person who has parental responsibility for a child; \"physical abuse\" means an act of assault or an intentional or reckless act of a person, with or without that other person's consent, that —",
+      "rationale": "The policy includes “threats of physical abuse” and “physical abuse” within the operative definition of domestic violence and provides an operative definition of “physical abuse,” thereby substantively addressing physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(i) threats of physical abuse,\n\n(vi) other expenses; “parent” includes a guardian or a person who has parental responsibility for a child; “physical abuse” means an act of assault or an intentional or reckless act of a person, with or without that other person’s consent, that —",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(v) emotional abuse,\n(vii) psychological abuse,",
+      "rationale": "The operative definition of domestic violence explicitly includes “emotional abuse,” “verbal abuse,” and “psychological abuse,” which constitutes substantive coverage of psychological violence/abuse.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "(v) emotional abuse,\n\n(vii) psychological abuse,",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(xii) economic abuse,\n(xvii) entry into the applicant's residence without consent, where the parties do not share the same residence; \"economic abuse\" —",
+      "rationale": "The operative definition of domestic violence explicitly includes “economic abuse,” and the interpretation section further elaborates economic abuse (including deprivation of financial resources/household necessities), meeting the criterion for substantive coverage of economic violence/abuse.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "(xii) economic abuse,\n\n(xvii) entry into the applicant’s residence without consent, where the parties do not share the same residence; “economic abuse” —",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the instrument focuses on domestic violence generally (definitions, reporting, protection orders, services, training, and non-discrimination). None of the candidate sentences mention or regulate early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices, nor do they reference such practices in a preamble/recital/ratification basis.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence offences, reporting, risk assessment, police powers, and protection orders, but do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish any femicide-specific definition, aggravating factor, registry/observatory, or related prevention/monitoring mechanism.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of human trafficking/trafficking in persons or trafficking-related exploitation, and do not identify trafficking victims as a protected group or service target. References to “exploit” appear only in a general definition of coercion and are not tied to trafficking.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes “sexual abuse” within the definition of domestic violence, none of the candidate sentences address sexual exploitation or sexual slavery (e.g., forced prostitution, commercial sexual exploitation, sexual services for gain) or any explicit sexual-exploitation nexus in operative provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "(iii) create dependency on a person; \"Court\" means the Family Court; \"cohabitant\" means a person who resides or resided with another person as a couple although not married to each other; \"cyberstalking\" in relation to a person, means the use of the internet or other electronic means to —\n(xv) stalking or cyberstalking,",
+      "rationale": "The candidate sentences explicitly define “cyberstalking” as use of the internet or other electronic means to stalk/harass/transmit threatening or obscene content, and include “cyberstalking” within the operative definition/list of domestic violence. This treats a technology-facilitated form of violence as covered conduct under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(iii) create dependency on a person; “Court” means the Family Court; “cohabitant” means a person who resides or resided with another person as a couple although not married to each other; “cyberstalking” in relation to a person, means the use of the internet or other electronic means to —\n\n(xv) stalking or cyberstalking,",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(2) A person who contravenes subsection (1) commits an offence and is liable, on summary conviction, to a fine not exceeding ten thousand dollars or to imprisonment for a term not exceeding five years, or to both.",
+      "rationale": "The framework explicitly criminalizes committing an act of domestic violence and attaches criminal sanctions (fine and/or imprisonment) upon conviction, satisfying the requirement that at least one form of VAW is a criminal offence with a specified penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) A person who contravenes subsection (1) commits an offence and is liable, on summary conviction, to a fine not exceeding ten thousand dollars or to imprisonment for a term not exceeding five years, or to both.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "14. A victim may make an ex parte application to the court, in the prescribed form, for an interim protection order on the grounds that the respondent —\n22.—(1) The Court may grant an interim protection order for a period not exceeding twenty-eight days.\n40. A person against whom a protection order is made and contravenes the protection order, commits an offence and is liable on summary conviction —",
+      "rationale": "The text specifies who may apply (a victim may apply for an interim protection order), identifies the issuing authority (the Court), provides duration for an interim protection order, and establishes a defined consequence for breach of a protection order (breach is an offence with penalties).",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "14. A victim may make an ex parte application to the court, in the prescribed form, for an interim protection order on the grounds that the respondent —\n\n22.—(1) The Court may grant an interim protection order for a period not exceeding twenty-eight days. (2) An interim protection order is automatically extended for a further period of fifteen days where the Court is unable to hear and determine the proceedings for a final protection order before the expiration of the period specified under subsection (1). Service of an interim protection order and notice of proceedings for a final protection order 23.—(1) Where the Court grants an interim protection order under\n\n40. A person against whom a protection order is made and contravenes the protection order, commits an offence and is liable on summary conviction —",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police duties, reporting, and training, but do not designate or mandate any specific specialised unit/desk/division within police services dedicated to VAW cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "(iii) create dependency on a person; \"Court\" means the Family Court; \"cohabitant\" means a person who resides or resided with another person as a couple although not married to each other; \"cyberstalking\" in relation to a person, means the use of the internet or other electronic means to —\n(2) The Chief Justice after consultation with the Director shall ensure that magistrates receive specialized training in hearing domestic violence matters.",
+      "rationale": "The framework designates the Family Court as the relevant court for proceedings under the Act and mandates specialized training for magistrates in hearing domestic violence matters, indicating a specialised judicial mechanism/procedure for these cases.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(iii) create dependency on a person; “Court” means the Family Court; “cohabitant” means a person who resides or resided with another person as a couple although not married to each other; “cyberstalking” in relation to a person, means the use of the internet or other electronic means to —\n\n(2) The Chief Justice after consultation with the Director shall ensure that magistrates receive specialized training in hearing domestic violence matters.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines domestic violence to include sexual abuse and criminalizes domestic violence generally, it does not expressly state that rape/sexual assault provisions apply within marriage or remove any spousal exemption from criminal liability for sexual violence, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(a) develop and implement effective, comprehensive and coordinated cross-government policies prescribing measures to prevent acts of domestic violence;",
+      "rationale": "The framework assigns the Minister a duty to develop and implement “coordinated cross-government policies” to prevent domestic violence, which constitutes an explicit cross-government coordination approach in operative provisions (even though it does not detail a specific committee/task force).",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) develop and implement effective, comprehensive and coordinated cross-government policies prescribing measures to prevent acts of domestic violence;",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(4) Subject to the Criminal Procedure Rules, Cap.\n3.01, a complaint under subsection (3)(h) —\n(vi) the date and time the complaint was received by the police officer; (b) must be provided to —",
+      "rationale": "The framework requires that a complaint made in response to domestic violence reports include specified information about the parties, history, and incident details, which is an explicit legal requirement to record/document case information (i.e., data) as part of the response process.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(4) Subject to the Criminal Procedure Rules, Cap.\n\n3.01, a complaint under subsection (3)(h) —\n\n(vi) the date and time the complaint was received by the police officer; (b) must be provided to —",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include non-discrimination language and general ministerial responsibilities, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (nor a gender mainstreaming focal point/working group/process).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "4.—(1) The Commissioner of Police after consultation with the Director, shall make available and deliver, on an annual basis, education and training programmes to police officers with respect to the procedures for responding to acts of domestic violence.\n(2) The Chief Justice after consultation with the Director shall ensure that magistrates receive specialized training in hearing domestic violence matters.\n(3) The Minister responsible for health, after consultation with the Director, shall make available and deliver education and training programmes for healthcare and social service professionals with respect to the procedures for assisting victims on —",
+      "rationale": "The framework explicitly mandates delivery/availability of education and training programmes for police officers, specialized training for magistrates, and training programmes for healthcare and social service professionals regarding procedures for responding to/assisting victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "4.—(1) The Commissioner of Police after consultation with the Director, shall make available and deliver, on an annual basis, education and training programmes to police officers with respect to the procedures for responding to acts of domestic violence.\n\n(2) The Chief Justice after consultation with the Director shall ensure that magistrates receive specialized training in hearing domestic violence matters.\n\n(3) The Minister responsible for health, after consultation with the Director, shall make available and deliver education and training programmes for healthcare and social service professionals with respect to the procedures for assisting victims on —",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any monitoring and evaluation mechanism, process, indicators, or reporting requirement for assessing implementation or service delivery under the domestic violence framework.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
+      "rationale": "The framework includes an operative duty that the Minister shall ensure adequate budgetary resources are allocated annually for effective implementation of the Act, which is a binding budget-allocation requirement tied to implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions require the Minister to develop coordinated policies and to ensure access to various victim services (e.g., crisis intervention, transport, health care, counselling), but they do not establish, mandate, or recognise a designated integrated service unit/one-stop centre/multidisciplinary mechanism responsible for coordinating multiple services. The text reflects provision of multiple services and general cross-government coordination, but not an institutional integrated service mechanism as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "7.—(1) A person may make a report to a police officer with respect to an act of domestic violence.",
+      "rationale": "The framework provides an operative reporting mechanism by specifying that a person may make a report to a police officer regarding an act of domestic violence, thereby designating an authority to receive reports/complaints of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "7.—(1) A person may make a report to a police officer with respect to an act of domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(b) immediate transportation from the victim's residence to a medical centre or shelter or other place;",
+      "rationale": "The operative provisions include a service of immediate transportation from the victim’s residence to a medical centre or shelter (or other place), which recognises shelter/safe accommodation as part of the response services for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) immediate transportation from the victim’s residence to a medical centre or shelter or other place;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences establish or guarantee legal aid/assistance/representation for victims. References to protection orders and court procedures do not constitute provision of legal assistance, and the listed victim services do not include legal aid.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(b) immediate transportation from the victim's residence to a medical centre or shelter or other place;\n(c) health care and social services adequately resourced, and staffed with persons trained to assist victims;",
+      "rationale": "The operative provisions include transportation to a medical centre and explicitly include “health care and social services” for victims, linking health services directly to victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) immediate transportation from the victim’s residence to a medical centre or shelter or other place;\n\n(c) health care and social services adequately resourced, and staffed with persons trained to assist victims;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(d) counselling for victims; and\n(e) psychoeducational group therapy for victims.",
+      "rationale": "The operative provisions explicitly include counselling and psychoeducational group therapy for victims, which are psychosocial/psychological support services for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) counselling for victims; and\n\n(e) psychoeducational group therapy for victims.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not mention religious leaders, pastoral care, spiritual counselling, or any faith-based victim-support service. References to non-discrimination on grounds including religion do not establish religious/spiritual counselling services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate/short-term services (crisis intervention, transport, health care, counselling, therapy) and do not establish longer-term recovery/rehabilitation/reintegration measures such as livelihood support, vocational training, economic assistance, or other reintegration mechanisms for victims.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not establish perpetrator-focused intervention/rehabilitation/behaviour-change programmes. While counselling/therapy can be ordered in some contexts, the cited text does not clearly frame these as perpetrator programmes for violence against women; the listed services are victim-focused.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on developing policies to prevent domestic violence, providing victim services, and training police/magistrates/health professionals on response procedures, plus informing victims of their rights. None of the candidate sentences explicitly require or provide public/community awareness, communication, or education activities directed at violence against women (or domestic violence) as a primary prevention measure; the only education mentioned is professional training on response procedures and victim-rights information at the scene, which is not framed as primary prevention awareness-raising.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include non-discrimination in service provision and training of justice/health authorities on domestic-violence response procedures, but they do not provide or require information/education/awareness activities specifically about gender equality or women’s rights, nor do they explicitly link any such educational activity to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "1. You have the right to request the assistance of a police officer in order to protect yourself and your child/children and the police officer is obligated to provide you with information on how to obtain a protection order.",
+      "rationale": "The Schedule includes an operative requirement that police provide victims with information on how to obtain a protection order, which is a legal protection/remedy under the domestic violence framework. This constitutes provision of legal-rights/legal-protection information related to domestic violence (a form of VAW-related legal protection) rather than merely establishing the law without dissemination.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. You have the right to request the assistance of a police officer in order to protect yourself and your child/children and the police officer is obligated to provide you with information on how to obtain a protection order.",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions “education and training programmes” for police and healthcare/social service professionals regarding procedures for responding to domestic violence, it does not identify formal education institutions, curricula, or education-system measures (schools, universities, curricula, teaching materials) as a primary prevention strategy for violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences describe prevention activities that specifically engage men or boys (e.g., programmes targeting men/boys, masculinity or gender-norm change initiatives) to prevent violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the Act sets out government duties (Minister, police, courts, health authorities), services, reporting, and procedural rules, but it does not explicitly establish, require, or authorise cooperation/collaboration with civil society organisations or NGOs in relation to domestic violence/VAW. References to an \"organization\" appear only in definitional context (e.g., management position in an organization supervising welfare/social services) and do not create an operative partnership mechanism with NGOs.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only religion-related content in the candidate sentences is as a protected ground in the non-discrimination clause and as part of the definition of domestic relationship (married under any law, custom or religion). There is no operative provision establishing or requiring engagement/collaboration with religious or traditional/cultural leaders or organisations for prevention of or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act mentions \"education and training programmes\" for police, magistrates, and healthcare/social service professionals, it does not identify schools, universities, or other education institutions as partners, nor does it establish a coordination mechanism with education institutions. The mention of \"teacher\" is in the context of mandatory reporting categories, which the coding rules say is insufficient to infer engagement with education institutions.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of international organisations or any operative mechanism for cooperation with international/regional bodies on domestic violence/VAW. The text focuses on domestic administrative, policing, court, and service provisions.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The Act includes restrictions on publication of reports of proceedings and rules about substituted service by newspaper advertisement, but these do not establish collaboration with media for VAW prevention/response. There is no operative provision identifying media as a partner for awareness-raising or prevention campaigns.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The Act allows/mandates reporting by individuals and sets duties for police and other officials, but the coding rules specify not to infer community engagement merely from reporting obligations. The candidate sentences do not establish community participation, mobilisation, or community-based mechanisms for prevention/response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require cooperation with businesses or private-sector actors regarding domestic violence/VAW. References to workplaces (e.g., substituted service at workplace; protection order terms about entering place of employment) are procedural/protective measures, not private-sector engagement mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences refer to the Minister ensuring that adequate budgetary resources are allocated annually for implementation of the Act, but they do not specify that these resources come from local government budgets or any local authority funding source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
+      "rationale": "The policy assigns the Minister responsibility to ensure adequate budgetary resources are allocated annually for implementation of the Act, which indicates government budgeting for implementation (at the national/central level, given the Ministerial responsibility).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any other international support mechanism for implementation or services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention ensuring budgetary resources are allocated annually, but do not identify any non-governmental or alternative legally established funding sources (e.g., earmarked funds, levies, fines, trust funds, or other statutory financing mechanisms) as budget sources.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not reference provincial-level governments or provincial budgets as a funding source; they only refer generally to budgetary resources allocated for implementation under ministerial responsibility.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 19,
+    "resolved": 19,
+    "rate": 1.0
+  }
+}

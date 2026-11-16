@@ -1,0 +1,996 @@
+{
+  "policy_file": "PER_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:19:46.739184+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "a) Request a sworn statement of not registering a history of family violence in applications for weapons licenses.",
+      "rationale": "The framework substantively addresses domestic/family violence through operative provisions that create legal consequences, including requirements and sanctions tied to a recorded history of family violence (e.g., in weapons licensing). This goes beyond a mere preambular mention and indicates domestic/family violence is within the law’s operative scope and institutional measures.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Solicitar declaración jurada de no registrar antecedentes de violencia familiar en las solicitudes de licencia de armas.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "c ) Sexual violence.",
+      "rationale": "The policy includes sexual violence as an explicit category in an operative classification of types of violence, with a definition describing non-consensual/coerced sexual acts. This constitutes substantive coverage rather than a mere reference.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "c ) Violencia sexual.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "The types of violence against women and members of the family group are: a ) Physical violence.\nIt is the action or conduct that causes harm to bodily integrity or health.",
+      "rationale": "The framework explicitly lists physical violence as a type of violence and provides an operative definition describing conduct causing harm to bodily integrity or health, satisfying the criterion for substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "L os tipos de violencia contra las mujeres y los integrantes del grupo familiar son: a ) Violencia física.\n\nEs la acción o conducta, que causa daño a la integridad corporal o a la salud.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "b ) Psychological violence.\nIt is the action or conduct, tending to control or isolate the person against their will, to humiliate or shame them and that may cause psychological harm.",
+      "rationale": "The framework explicitly includes psychological violence as a type of violence and defines it in operative terms (conduct aimed at controlling/isolating/humiliating that may cause psychological harm), meeting substantive coverage requirements.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "b ) Violencia psicológica.\n\nEs la acción o conducta, tendiente a controlar o aislar a la persona contra su voluntad, a humillarla o avergonzarla y que puede ocasionar daños psíquicos.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "d ) Economic or patrimonial violence.\nthe limitation of economic resources intended to satisfy their needs or deprivation of the indispensable means to live a dignified life; as well as the evasion of compliance with their maintenance obligations;",
+      "rationale": "The framework explicitly recognizes “economic or patrimonial violence” as a type of violence and describes it as impairment of economic/patrimonial resources, including deprivation of indispensable means and evasion of maintenance obligations, which fits the criterion’s definition of economic violence/neglect with legal relevance.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "d ) Violencia económica o patrimonial.\n\nla limitación de los recursos económicos destinados a satisfacer sus necesidades o privación de los medios indispensables para vivir una vida digna; así como la evasión del cumplimiento de sus obligaciones alimentarias;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the law addresses violence against women and family members generally (definitions, protection measures, institutional system), but none of the candidate sentences mention or regulate specific harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor do they include prevention/protection measures explicitly tied to those practices. Therefore, the criterion is not met based on the provided text.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "In cases of intimate partner violence, the National Police of Peru and the Public Prosecutor's Office apply the risk assessment form for women victims of intimate partner violence as a measure for the prevention of femicide.",
+      "rationale": "The candidate sentences explicitly connect risk assessment to the prevention of femicide, which is an operative prevention measure addressing feminicide/femicide within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "E n casos de violencia de pareja, la Policía Nacional del Perú y el Ministerio Público aplican la ficha de valoración del riesgo en mujeres víctimas de violencia de pareja como medida de prevención del feminicidio.",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "That which takes place in the community, is perpetrated by any person and includes, among others, rape, sexual abuse, torture, trafficking in persons, forced prostitution, kidnapping and sexual harassment in the workplace, as well as in educational institutions, health establishments or any other place.",
+      "rationale": "The operative definition of violence against women explicitly includes “trafficking in persons” as a form of community violence, which constitutes substantive recognition of trafficking within the legal framework’s definition/classification of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "La que tenga lugar en la comunidad, sea perpetrada por cualquier persona y comprende, entre otros, violación, abuso sexual, tortura, trata de personas, prostitución forzada, secuestro y acoso sexual en el lugar de trabajo, así como en instituciones educativas, establecimientos de salud o cualquier otro lugar.",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "That which takes place in the community, is perpetrated by any person and includes, among others, rape, sexual abuse, torture, trafficking in persons, forced prostitution, kidnapping and sexual harassment in the workplace, as well as in educational institutions, health establishments or any other place.",
+      "rationale": "The operative definition of violence against women includes “forced prostitution,” which is a specific sexual-exploitation-related harm (prostitution obtained through coercion/force), satisfying the requirement for a clear sexual-exploitation nexus in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "La que tenga lugar en la comunidad, sea perpetrada por cualquier persona y comprende, entre otros, violación, abuso sexual, tortura, trata de personas, prostitución forzada, secuestro y acoso sexual en el lugar de trabajo, así como en instituciones educativas, establecimientos de salud o cualquier otro lugar.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "Prohibition of communication with the victim by mail, telephone, electronic means; likewise, via chat, social networks, institutional network, intranet or other networks or forms of communication.",
+      "rationale": "The framework includes an operative protection measure prohibiting communication with the victim via electronic means, including chat and social networks, which substantively addresses technology-facilitated abuse/harassment through digital communication channels as part of legal consequences (protective orders).",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Prohibición de comunicación con la víctima vía epistolar, telefónica, electrónica; asimismo, vía chat, redes sociales, red institucional, intranet u otras redes o formas de comunicación.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "In the cases provided in the first part of article 121, a custodial sentence of not less than six nor more than twelve years is applied when the victim:\n1. Is a woman and is injured because of her condition as such in any of the contexts provided in the first paragraph of article 108-B.",
+      "rationale": "The text establishes a custodial sentence (imprisonment) for serious injuries when the victim is a woman injured because of her condition as such, which is a form of violence against women with an explicit criminal sanction.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "En los casos previstos en la primera parte del artículo 121 se aplica pena privativa de libertad no menor de seis ni mayor de doce años cuando la víctima:\n\n1. Es mujer y es lesionada por su condición de tal en cualquiera de los contextos previstos en el primer párrafo del artículo 108-B.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "a. In case of slight or moderate risk, identified in the risk assessment form, the family court, within a maximum period of forty-eight (48) hours, counted from when it becomes aware of the complaint, evaluates the case and resolves in hearing the issuance of the required protection and/or precautionary measures, which are in accordance with the needs of the victim.\nThe protection and precautionary measures issued by the family court remain in force as long as the victim's risk conditions persist, regardless of the resolution that ends the investigation, or the criminal or misdemeanor proceedings.\nWhoever disobeys, fails to comply with or resists a protection measure issued in a proceeding arising from acts that constitute acts of violence against women or against members of the family group, commits the crime of resistance or disobedience to authority provided for in the Criminal Code.",
+      "rationale": "The framework provides for protection measures issued by the family court in a defined procedure (including timelines), specifies their validity (as long as risk conditions persist), and provides a criminal consequence for non-compliance (crime of resistance/disobedience).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "a. En caso de riesgo leve o moderado, identificado en la ficha de valoración de riesgo, el juzgado de familia, en el plazo máximo de cuarenta y ocho (48) horas, contadas desde que toma conocimiento de la denuncia, evalúa el caso y resuelve en audiencia la emisión de las medidas de protección y/o cautelares requeridas, que sean acordes con las necesidades de la víctima.\n\nLas medidas de protección y cautelares dictadas por el juzgado de familia se mantienen vigentes en tanto persistan las condiciones de riesgo de la víctima, con prescindencia de la resolución que pone fin a la investigación, o al proceso penal o de faltas.\n\nEl que desobedece, incumple o resiste una medida de protección dictada en un proceso originado por hechos que configuran actos de violencia contra las mujeres o contra integrantes del grupo familiar, comete delito de resistencia o desobediencia a la autoridad previsto en el Código Penal.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "b) Promote in the National Police of Peru the creation of Family and Violence against Women and Family Group sections that are responsible for receiving and investigating all complaints of misdemeanors and crimes that are presented within the framework of this law in police stations at the national level.",
+      "rationale": "The text mandates creation of specific police sections (“Family and Violence against Women and Family Group sections”) responsible for receiving and investigating complaints, which constitutes a designated specialised unit within police services for VAW-related cases.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Promover en la Policía Nacional del Perú la creación de secciones de Familia y Violencia contra las Mujeres y Grupo Familiar que sean las responsables de recibir e investigar todas las denuncias de faltas y delitos que se presenten en el marco de la presente ley en las comisarías a nivel nacional.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "Special Proceedings\na. In case of slight or moderate risk, identified in the risk assessment form, the family court, within a maximum period of forty-eight (48) hours, counted from when it becomes aware of the complaint, evaluates the case and resolves in hearing the issuance of the required protection and/or precautionary measures, which are in accordance with the needs of the victim.",
+      "rationale": "The framework establishes a specific “special proceedings” track for violence against women and members of the family group, including expedited timelines for the family court to issue protection/precautionary measures, which is a specialised judicial procedure.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Proceso Especial\n\na. En caso de riesgo leve o moderado, identificado en la ficha de valoración de riesgo, el juzgado de familia, en el plazo máximo de cuarenta y ocho (48) horas, contadas desde que toma conocimiento de la denuncia, evalúa el caso y resuelve en audiencia la emisión de las medidas de protección y/o cautelares requeridas, que sean acordes con las necesidades de la víctima.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define violence and mention rape/sexual abuse among examples, but they do not expressly criminalize rape within marriage, state that spousal status is not a defense, or otherwise remove a marital/spousal exemption for sexual offences as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "The High-Level Multisectoral Commission is hereby established with the purpose of directing the National System for the Prevention, Punishment and Eradication of Violence against Women and Members of the Family Group and formulating the guidelines and evaluation of what is established in this regulation.\nThe National System for the Prevention, Punishment and Eradication of Violence against Women and Members of the Family Group is hereby created, in order to coordinate, plan, organize and execute articulated, integrated and complementary actions for State action in the prevention, care, protection and reparation of the victim, the punishment and reeducation of the aggressor, in order to achieve the eradication of violence against women and members of the family group.",
+      "rationale": "The text explicitly establishes a formal multi-agency coordination mechanism: a High-Level Multisectoral Commission to direct the National System, and it creates the National System itself with the purpose of coordinating articulated, integrated actions across state actors for prevention, care, protection, punishment, and eradication of violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "Constitúyase la Comisión Multisectorial de Alto Nivel con la finalidad de dirigir el Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar y formular los lineamientos y la evaluación de lo establecido en la presente norma.\n\nCréase el Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, a fin de coordinar, planificar, organizar y ejecutar acciones articuladas, integradas y complementarias para la acción del Estado en la prevención, atención, protección y reparación de la víctima, la sanción y reeducación del agresor, a efectos de lograr la erradicación de la violencia contra las mujeres y los integrantes del grupo familiar.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "For the purpose of implementing an inter-sectoral system for registering cases of violence against women and members of the family group, called the Single Registry of Victims and Aggressors, the Public Prosecutor's Office, in coordination with the National Police of Peru, the Judiciary and the Ministry of Women and Vulnerable Populations, is responsible for registering such cases, which includes all data on the victim and the aggressor, the classification, the causes and consequences of the violence, the existence of prior complaints and other necessary data.\nThe National Observatory on Violence against Women and Members of the Family Group, under the Ministry of Women and Vulnerable Populations, has the objective of monitoring, collecting, producing and systematizing data and information by following up on public policies and international commitments assumed by the State in this matter.",
+      "rationale": "The framework establishes an inter-sectoral registry (Single Registry of Victims and Aggressors) and assigns responsibility for registering cases, and it also establishes a National Observatory with an explicit mandate to monitor, collect, produce, and systematize data and information on violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "C on el objeto de implementar un sistema intersectorial de registro de casos de violencia contra las mujeres y los integrantes del grupo familiar, denominado Registro Único de Víctimas y Agresores, el Ministerio Público, en coordinación con la Policía Nacional del Perú, el Poder Judicial y el Ministerio de la Mujer y Poblaciones Vulnerables, es el responsable del registro de dichos casos, en el que se consignan todos las datos de la víctima y del agresor, la tipificación, las causas y consecuencias de la violencia, la existencia de denuncias anteriores y otros datos necesarios.\n\nEl Observatorio Nacional de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, a cargo del Ministerio de la Mujer y Poblaciones Vulnerables, tiene por objeto monitorear, recolectar, producir y sistematizar datos e información haciendo seguimiento a las políticas públicas y los compromisos internacionales asumidos por el Estado en esta materia.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references a 'gender approach' and requires that actions incorporate gender among other approaches, it does not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, mainstreaming processes in planning/budgeting, or a gender mainstreaming coordination mechanism).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "f) Implement capacity building programs in initial and ongoing teacher training on topics related to the fight to eradicate violence against women and members of the family group, incorporating in guides, modules and teacher training programs, topics such as types of violence, gender socialization and violence, identification of risk factors related to violence and mechanisms for strengthening support networks for prevention.\nh) Provide training to members of the National Police of Peru on matters of violence against women and members of the family group, in coordination with the Ministry of Women and Vulnerable Populations.",
+      "rationale": "The framework mandates capacity building and training for implementing personnel, including teacher training programs on violence-related topics and training for National Police members on violence against women and family group violence, indicating required capacity-building measures for service providers and officials.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "f) Implementar programas de fortalecimiento de capacidades en la formación inicial y permanente del profesorado en las temáticas de lucha para erradicar la violencia contra las mujeres y los integrantes del grupo familiar, incorporando en las guías, módulos y programas de capacitación de docentes, y tópicos como tipos de violencia, socialización de género y violencia, identificación de factores de riesgo relacionados con la violencia y mecanismos de fortalecimiento de redes de apoyo para la prevención.\n\nh) Brindar capacitación a los efectivos de la Policía Nacional del Perú en materia de violencia contra las mujeres y los integrantes del grupo familiar, en coordinación con el Ministerio de la Mujer y Poblaciones Vulnerables.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The Presidency of the Council of Ministers, within the framework of \"November 25, International Day for the Elimination of Violence against Women\", presents a report on progress in compliance with Law 30364, Law to Prevent, Punish and Eradicate Violence against Women and Members of the Family Group, with special emphasis on the implementation of the National System provided for in said rule.\n2. Monitor and track the national plans that address violence against women and members of the family group, taking into account the reports issued by the National Observatory of Violence against Women and Members of the Family Group.",
+      "rationale": "The framework establishes concrete monitoring/reporting mechanisms: the Presidency of the Council of Ministers presents a report on progress in compliance with the law (with ministries submitting information), and the Multisectoral Commission is tasked to monitor and track national plans addressing violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Presidencia del Consejo de Ministros, en el marco del “25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer”, presenta un informe respecto al avance en el cumplimiento de la Ley 30364, Ley para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, con especial énfasis en la implementación del Sistema Nacional previsto en dicha norma.\n\n2. Hacer el seguimiento y monitoreo de los planes nacionales que aborden la violencia contra las mujeres y los integrantes del grupo familiar, teniendo en cuenta los informes emitidos por el Observatorio Nacional de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Allocate the necessary resources for compliance with this Law.",
+      "rationale": "The text assigns the Ministry of Economy and Finance the duty to allocate the necessary resources for compliance with the law, which functions as a binding budget/resource allocation requirement to support implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asignar los recursos necesarios para el cumplimiento de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "The National System for the Prevention, Punishment and Eradication of Violence against Women and Members of the Family Group is hereby created, in order to coordinate, plan, organize and execute articulated, integrated and complementary actions for State action in the prevention, care, protection and reparation of the victim, the punishment and reeducation of the aggressor, in order to achieve the eradication of violence against women and members of the family group.\nThe Basic Protocol for Joint Action in prevention, care, protection, early detection and continued intervention, punishment and re-education against violence against women and members of the family group contains the guidelines for intersectoral articulation and the procedures that ensure the comprehensive and integral action of the various administrations and services involved.",
+      "rationale": "The text creates a National System specifically on violence against women and family members and states it will coordinate and execute articulated, integrated actions across prevention, care, protection and reparation, indicating an integrated service mechanism. It also establishes a mandatory Basic Protocol for Joint Action that sets intersectoral articulation guidelines and procedures to ensure comprehensive action across administrations and services, reinforcing an operative coordination/integration mechanism for victim support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Créase el Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, a fin de coordinar, planificar, organizar y ejecutar acciones articuladas, integradas y complementarias para la acción del Estado en la prevención, atención, protección y reparación de la víctima, la sanción y reeducación del agresor, a efectos de lograr la erradicación de la violencia contra las mujeres y los integrantes del grupo familiar.\n\nEl Protocolo Base de Actuación Conjunta en prevención, atención, protección, detección precoz e intervención continuada, sanción y reeducación frente a la violencia contra las mujeres y los integrantes del grupo familiar contiene los lineamientos de articulación intersectorial y los procedimientos que aseguren la actuación global e integral de las distintas administraciones y servicios implicados.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The complaint may be submitted in writing or verbally, before the National Police of Peru, criminal or family prosecutor's offices, and family courts.",
+      "rationale": "The framework provides an operative complaint/reporting mechanism by specifying that complaints may be submitted (in writing or verbally) to designated authorities (police, prosecutor’s offices, and family courts), which constitutes a formal reporting channel for victims/survivors to seek protection and assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "La denuncia puede presentarse por escrito o verbalmente, ante la Policía Nacional del Perú, las fiscalías penales o de familia y los juzgados de familia.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "11. Shelter for the victim in an establishment where their safety is guaranteed, with prior coordination with the institution in charge thereof.\nThe creation and management of temporary shelter homes, programs aimed at men to prevent violent behavior and other protection services for victims of violence against women and members of the family group shall be the responsibility of local and regional governments and the Ministry of Women and Vulnerable Populations.",
+      "rationale": "The framework explicitly includes shelter as a type of protection measure (“Shelter for the victim in an establishment where their safety is guaranteed”). It also assigns responsibility for the creation and management of temporary shelter homes to local/regional governments and the Ministry of Women and Vulnerable Populations, indicating provision/recognition of residential protection for victims of violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "11. Albergue de la víctima en un establecimiento en el que se garantice su seguridad, previa coordinación con la institución a cargo de este.\n\nLa creación y gestión de los hogares de refugio temporal, programas dirigidos a varones para prevenir conductas violentas y otros servicios de protección a favor de las víctimas de violencia contra la mujer e integrantes del grupo familiar estarán a cargo de los gobiernos locales, regionales y del Ministerio de la Mujer y Poblaciones Vulnerables.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "The State must provide legal assistance, immediately, free of charge, specialized and in their own language, to all victims of violence, and must provide them with public defense services to guarantee the effective exercise of their rights.\nThe defense of victims of violence against women and members of the family group, in those places where the Ministry of Women and Vulnerable Populations cannot provide the service, is provided by the Victim and Witness Assistance Units of the Public Prosecutor's Office as appropriate and the Ministry of Justice and Human Rights.",
+      "rationale": "The framework contains operative provisions requiring the State to provide legal assistance and public defense services to victims of violence, and it specifies which institutions provide the defense services (including the Victim and Witness Assistance Units and the Ministry of Justice and Human Rights where relevant), establishing an entitlement/service mechanism for legal aid to victims of violence against women and family members.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Estado debe brindar asistencia jurídica, en forma inmediata, gratuita, especializada y en su propia lengua, a todas las víctimas de violencia, debiendo proporcionarles los servicios de defensa pública para garantizar el efectivo ejercicio de sus derechos.\n\nLa defensa de las víctimas de violencia a la mujer e integrantes del grupo familiar, en aquellos lugares donde el Ministerio de la Mujer y Poblaciones Vulnerables no pueda brindar el servicio, lo presta las Unidades de Asistencia a Víctimas y Testigos del Ministerio Público en lo que corresponda y el Ministerio de Justicia y Derechos Humanos.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "The promotion, prevention, care and comprehensive recovery of the physical and mental health of victims of violence against women and members of the family group is free of charge in any State health facility and includes medical care; diagnostic aid examinations (laboratory, imaging and others); hospitalization, medications, psychological and psychiatric treatment; and any other activity necessary or required for the restoration of their health.",
+      "rationale": "The cited provision expressly guarantees free health-facility-based care and comprehensive recovery services for victims of violence against women and members of the family group, listing specific medical services (e.g., medical care, diagnostic exams, hospitalization, medications) and thereby directly linking health/medical services to victims/survivors of violence in operative text.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "L a promoción, prevención, atención y recuperación integral de la salud física y mental de las víctimas de violencia contra las mujeres y los integrantes del grupo familiar es gratuita en cualquier establecimiento de salud del Estado e incluye la atención médica; exámenes de ayuda diagnóstica (laboratorio, imagenología y otros); hospitalización, medicamentos, tratamiento psicológico y psiquiátrico; y cualquier otra actividad necesaria o requerida para el restablecimiento de su salud.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "The promotion, prevention, care and comprehensive recovery of the physical and mental health of victims of violence against women and members of the family group is free of charge in any State health facility and includes medical care; diagnostic aid examinations (laboratory, imaging and others); hospitalization, medications, psychological and psychiatric treatment; and any other activity necessary or required for the restoration of their health.",
+      "rationale": "The provision explicitly includes psychological and psychiatric treatment as part of free promotion, prevention, care, and comprehensive recovery services for victims of violence against women and members of the family group, which constitutes psychosocial/psychological support services in operative text.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "L a promoción, prevención, atención y recuperación integral de la salud física y mental de las víctimas de violencia contra las mujeres y los integrantes del grupo familiar es gratuita en cualquier establecimiento de salud del Estado e incluye la atención médica; exámenes de ayuda diagnóstica (laboratorio, imagenología y otros); hospitalización, medicamentos, tratamiento psicológico y psiquiátrico; y cualquier otra actividad necesaria o requerida para el restablecimiento de su salud.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in providing victim support. The text focuses on legal, health, and psychosocial services without a religious/spiritual component.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "a) Prioritize, within the framework of programs, strategies and action plans for the promotion of employment and employability, the care of victims of violence for their incorporation into the labor market as employees or through the development of productive self-employment and other forms of entrepreneurship.",
+      "rationale": "The cited sentence provides a longer-term reintegration measure by prioritizing victims of violence for incorporation into the labor market and employability/self-employment initiatives, which is an economic recovery and reintegration support explicitly linked to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "i) Implementar estrategias creativas y de impacto sobre lucha contra la violencia contra las mujeres y los integrantes del grupo familiar, en espacios educativos no formales como los mercados, espacios de esparcimiento, terminales de buses, salas de espera de instituciones públicas y privadas entre otras. 3. El Ministerio de Salud a) Promover y fortalecer programas para la promoción, protección, recuperación y rehabilitación de la salud, contribuyendo a lograr el bienestar y desarrollo de la persona, en condiciones de plena accesibilidad y respeto de los derechos fundamentales, de conformidad con las políticas sectoriales. b) Garantizar atención de calidad a los casos de violencia contra las mujeres y los integrantes del grupo familiar, incluyendo su afiliación en el Seguro Integral de Salud para la atención y recuperación integral de la salud física y mental gratuita, lo que incluye la atención, los exámenes, hospitalización, medicamentos, tratamiento psicológico o psiquiátrico y cualquier otra actividad necesaria para el restablecimiento de la salud.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "In proceedings for crimes related to acts of violence against women and members of the family group, the judge may impose on the aggressor psychosocial, psychiatric or specialized self-help group treatment on violence through attendance at therapies on violence against women and members of the family group, using the various programs developed by family protection institutions.",
+      "rationale": "The cited provision authorizes judges to impose psychosocial/psychiatric/specialized self-help group treatment on aggressors through attendance at therapies related to violence against women and members of the family group, establishing perpetrator-focused intervention/treatment programming in operative text.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "En los procesos por delitos vinculados a actos de violencia contra las mujeres y los integrantes del grupo familiar, el juez puede imponer al agresor tratamiento psicosocial, psiquiátrico o de grupos de autoayuda especializados en violencia a través de la asistencia a terapias sobre violencia contra las mujeres y los integrantes del grupo familiar, utilizando los diversos programas que desarrollan las instituciones de protección a la familia.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "e) Promote awareness campaigns on the problem of violence against women and members of the family group and dissemination of the scope of this Law.",
+      "rationale": "The candidate sentences include an operative provision assigning the Ministry of Women and Vulnerable Populations responsibility to promote awareness campaigns specifically on violence against women and members of the family group, which constitutes information/awareness activity explicitly directed at VAW as a prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) Promover campañas de difusión sobre la problemática de la violencia contra las mujeres y los integrantes del grupo familiar y de difusión de los alcances de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes references to promoting equality between men and women and eliminating sexist stereotypes in educational materials, the candidate sentences do not clearly establish an information/education/awareness activity specifically about gender equality or women’s rights that is explicitly linked to preventing violence against women, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "e) Promote awareness campaigns on the problem of violence against women and members of the family group and dissemination of the scope of this Law.",
+      "rationale": "The candidate sentences include an operative provision requiring dissemination of the scope of the law alongside awareness campaigns on violence against women and members of the family group, which is dissemination/awareness concerning the VAW legal framework (the law itself).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) Promover campañas de difusión sobre la problemática de la violencia contra las mujeres y los integrantes del grupo familiar y de difusión de los alcances de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "e) Implement in educational institutions of Regular Basic Education (EBR) and",
+      "rationale": "The candidate sentences include operative provisions requiring educational institutions to implement curriculum content on respect for the right to a life free from violence, explicitly in the context of violence against women and members of the family group, which identifies education/curricula as part of prevention efforts.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) Implementar en las instituciones educativas de la Educación Básica Regular (EBR) y la",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "Yes",
+      "evidence": "d) Implement prevention services against violence against women and members of the family group, through actions for social and economic empowerment of victims of violence and preventive programs, reflection groups aimed at men to promote equal and violence-free relationships.",
+      "rationale": "The candidate sentences explicitly provide for prevention services that include reflection groups aimed at men to promote equal and violence-free relationships, which is a primary prevention activity engaging men to prevent violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) Promover campañas de difusión sobre la problemática de la violencia contra las mujeres y los integrantes del grupo familiar y de difusión de los alcances de la presente Ley. f) Promover el estudio e investigación sobre las causas de la violencia contra las mujeres y los integrantes del grupo familiar y tomar medidas para su corrección. g) Promover la participación activa de organizaciones dedicadas a la protección de los derechos de las mujeres, niñas, niños y adolescentes, personas adultas mayores y personas con discapacidad, entre otras, y del sector privado, con especial énfasis en el sector empresarial, en programas de prevención, atención y recuperación de la violencia contra las mujeres e integrantes del grupo familiar. h) Disponer las medidas necesarias a fin de implementar acciones de prevención y atención de las víctimas de violencia en las zonas rurales del país y respecto de las víctimas en mayor situación de vulnerabilidad.",
+      "evidence_original_aligned": true
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "The General Directorate against Gender Violence of said ministry is constituted as the technical secretariat of the Commission, which convenes specialists from different sectors and representatives of civil society with the purpose of constituting a national working group.\ng) Promote the active participation of organizations dedicated to the protection of the rights of women, girls, boys and adolescents, older adults and persons with disabilities, among others, and the private sector, with special emphasis on the business sector, in programs for prevention, care and recovery from violence against women and members of the family group.",
+      "rationale": "The text establishes formal participation of civil society in the national VAW system: the technical secretariat convenes representatives of civil society to form a national working group, and the Ministry is tasked to promote active participation of organizations dedicated to protection of rights in prevention, care, and recovery programs related to violence against women and family members. These are operative provisions creating/authorizing engagement mechanisms, not merely general recognition.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Dirección General contra la Violencia de Género del citado ministerio se constituye como secretaría técnica de la Comisión, la cual convoca a especialistas de diferentes sectores y representantes de la sociedad civil con la finalidad de constituir un grupo de trabajo nacional.\n\ng) Promover la participación activa de organizaciones dedicadas a la protección de los derechos de las mujeres, niñas, niños y adolescentes, personas adultas mayores y personas con discapacidad, entre otras, y del sector privado, con especial énfasis en el sector empresarial, en programas de prevención, atención y recuperación de la violencia contra las mujeres e integrantes del grupo familiar.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss indigenous/native peoples and community jurisdictional authorities in rural areas, and general intercultural considerations, but they do not establish or require collaboration with religious organizations/leaders or traditional/cultural organizations/leaders as partners for VAW prevention/response. References to peasant communities/patrols relate to jurisdiction/coordination for executing measures, not engagement with religious or traditional leaders/organizations as such.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "The Center for Advanced Studies has close coordination with the Academy of the Magistracy, the School of the Public Prosecutor's Office, the Center for Judicial Research of the Judiciary, the Center for Constitutional Studies of the Constitutional Court, the Center for Studies in Justice and Human Rights of the Ministry of Justice and Human Rights, universities and research centers to influence the prioritization of training and research activities on violence against women and members of the family group.",
+      "rationale": "The text provides for “close coordination” between the Center for Advanced Studies (under the Ministry) and “universities and research centers” to prioritize training and research activities on violence against women and family members. This is an operative collaboration mechanism involving education institutions in VAW-related training/research.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Centro de Altos Estudios tiene estrecha coordinación con la Academia de la Magistratura, la Escuela del Ministerio Público, el Centro de Investigaciones Judiciales del Poder Judicial, el Centro de Estudios Constitucionales del Tribunal Constitucional, el Centro de Estudios en Justicia y Derechos Humanos del Ministerio de Justicia y Derechos Humanos, universidades y centros de investigación para incidir en que se prioricen actividades de capacitación e investigación sobre la violencia contra las mujeres e integrantes del grupo familiar.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish or require cooperation with international organizations on VAW. The only international-related reference is to “international commitments assumed by the State,” which concerns monitoring commitments rather than creating a collaboration mechanism with international organizations.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "Public and private broadcasting services allow the use of the educational band of 10% of their programming so that, during family protection hours, public institutions organized within the National System for the Prevention, Punishment and Eradication of Violence against Women and Members of the Family Group develop content related to awareness, prevention, care, protection, punishment and reeducation for the eradication of violence against women and members of the family group.",
+      "rationale": "The policy includes an operative provision requiring public and private broadcasting services to allocate programming time so that public institutions within the National System can develop content on awareness, prevention, care, protection, punishment and reeducation related to violence against women. This establishes a concrete mechanism for engaging media actors in VAW-related prevention/response communication.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los servicios de radiodifusión públicos y privados permiten el uso de la franja educativa del 10% de su programación para que, en el horario de protección familiar, las instituciones públicas articuladas en el Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar desarrollen contenidos vinculados a la sensibilización, prevención, atención, protección, sanción y reeducación para la erradicación de la violencia contra las mujeres y los integrantes del grupo familiar.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "The National Police of Peru applies the risk assessment form and, while protection measures are ordered and executed, in cases of severe risk prioritizes integrated patrolling in the vicinity of the victim's or their relatives' home, in coordination with municipal security services and neighborhood organizations; and other actions within the framework of its competencies.\nThe General Directorate against Gender Violence of said ministry is constituted as the technical secretariat of the Commission, which convenes specialists from different sectors and representatives of civil society with the purpose of constituting a national working group.\n4. The measures that local governments or communities of the habitual residence of the victim and the aggressor must adopt, to guarantee compliance with the protection measures.",
+      "rationale": "The policy provides for collaboration with community-level actors and civil society in VAW response and prevention: police actions in severe-risk cases are to be coordinated with municipal security services and neighborhood organizations; the technical secretariat convenes representatives of civil society to constitute a national working group; and criminal judgments may include measures that local governments or communities must adopt to ensure compliance with protection measures. These are operative mechanisms recognizing community/civil society participation beyond general references to the public.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Policía Nacional del Perú aplica la ficha de valoración de riesgo y, en tanto se dicten y ejecuten las medidas de protección, en los casos de riesgo severo prioriza el patrullaje integrado en las inmediaciones del domicilio de la víctima o de sus familiares, en coordinación con el serenazgo y las organizaciones vecinales; y otras acciones en el marco de sus competencias.\n\nLa Dirección General contra la Violencia de Género del citado ministerio se constituye como secretaría técnica de la Comisión, la cual convoca a especialistas de diferentes sectores y representantes de la sociedad civil con la finalidad de constituir un grupo de trabajo nacional.\n\n4. Las medidas que los gobiernos locales o comunidades del domicilio habitual de la víctima y del agresor deben adoptar, para garantizar el cumplimiento de las medidas de protección.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "g) Promote the active participation of organizations dedicated to the protection of the rights of women, girls, boys and adolescents, older adults and persons with disabilities, among others, and the private sector, with special emphasis on the business sector, in programs for prevention, care and recovery from violence against women and members of the family group.",
+      "rationale": "The policy explicitly calls for promoting the active participation of the private sector, with special emphasis on the business sector, in programs for prevention, care and recovery from violence against women and members of the family group. This is an operative statement authorizing/encouraging private-sector engagement in VAW-related programming.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "g) Promover la participación activa de organizaciones dedicadas a la protección de los derechos de las mujeres, niñas, niños y adolescentes, personas adultas mayores y personas con discapacidad, entre otras, y del sector privado, con especial énfasis en el sector empresarial, en programas de prevención, atención y recuperación de la violencia contra las mujeres e integrantes del grupo familiar.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe responsibilities of regional/local governments and other entities, and mention national-level resource allocation and institutional budgets, but do not explicitly identify local government budgets as a funding/budget source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Allocate the necessary resources for compliance with this Law.",
+      "rationale": "The policy explicitly assigns the Ministry of Economy and Finance responsibility to allocate necessary resources to comply with the law, indicating national government budget resourcing.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asignar los recursos necesarios para el cumplimiento de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference domestic institutions and, while mentioning “international commitments” in relation to monitoring, they do not indicate any international funding, donor support, international organizations, or external assistance for implementation or services.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences discuss institutional budgets, resource allocation, and administrative/implementation provisions, but do not specify any distinct “other legal sources” of funding (e.g., earmarked funds, levies, fines, trust funds, or other legally defined non-budget sources).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention provincial governments in implementation/coordination roles, but do not explicitly identify provincial government budgets as a funding/budget source.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2,
+    "04_Specialised_Support_Services.txt": 2,
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 36,
+    "resolved": 36,
+    "rate": 1.0
+  }
+}

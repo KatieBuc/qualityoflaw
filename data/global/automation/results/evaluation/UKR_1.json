@@ -1,0 +1,981 @@
+{
+  "policy_file": "UKR_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T19:12:36.948863+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "This Law defines the organizational and legal framework for the prevention of and counteraction to domestic violence, the main directions of implementation of state policy in the field of prevention of and counteraction to domestic violence, aimed at protecting the rights and interests of persons who have suffered from such violence.\n3) domestic violence - acts (actions or omissions) of physical, sexual, psychological or economic violence committed in the family or within the place of residence or between relatives, or between former or current spouses, or between other persons who live together (lived together) as one family but are not (were not) in family relations or in marriage with each other, regardless of whether the person who committed domestic violence lives (lived) in the same place as the affected person, as well as threats to commit such acts;",
+      "rationale": "The policy is explicitly a law on prevention and counteraction to domestic violence and contains an operative definition of “domestic violence,” establishing a legal framework and related measures/entitlements.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "Цей Закон визначає організаційно-правові засади запобігання та протидії домашньому насильству, основні напрями реалізації державної політики у сфері запобігання та протидії домашньому насильству, спрямовані на захист прав та інтересів осіб, які постраждали від такого насильства.\n\n3) домашнє насильство - діяння (дії або бездіяльність) фізичного, сексуального, психологічного або економічного насильства, що вчиняються в сім’ї чи в межах місця проживання або між родичами, або між колишнім чи теперішнім подружжям, або між іншими особами, які спільно проживають (проживали) однією сім’єю, але не перебувають (не перебували) у родинних відносинах чи у шлюбі між собою, незалежно від того, чи проживає (проживала) особа, яка вчинила домашнє насильство, у тому самому місці, що й постраждала особа, а також погрози вчинення таких діянь;",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "15) sexual violence - a form of domestic violence that includes any acts of a sexual nature committed against an adult without his/her consent or against a child regardless of his/her consent, or in the presence of a child, coercion to an act of a sexual nature with a third party, as well as other offenses against sexual freedom or sexual integrity of a person, including those committed against a child or in his/her presence;",
+      "rationale": "The framework includes an operative definition of “sexual violence” as a form of domestic violence, indicating it is a covered category within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) дитина-кривдник - особа, яка не досягла 18 років та вчинила домашнє насильство у будь-якій формі; 2) дитина, яка постраждала від домашнього насильства (далі - постраждала дитина), - особа, яка не досягла 18 років та зазнала домашнього насильства у будь-якій формі або стала свідком (очевидцем) такого насильства; 3) домашнє насильство - діяння (дії або бездіяльність) фізичного, сексуального, психологічного або економічного насильства, що вчиняються в сім’ї чи в межах місця проживання або між родичами, або між колишнім чи теперішнім подружжям, або між іншими особами, які спільно проживають (проживали) однією сім’єю, але не перебувають (не перебували) у родинних відносинах чи у шлюбі між собою, незалежно від того, чи проживає (проживала) особа, яка вчинила домашнє насильство, у тому самому місці, що й постраждала особа, а також погрози вчинення таких діянь; 4) економічне насильство - форма домашнього насильства, що включає умисне позбавлення житла, їжі, одягу, іншого майна, коштів чи документів або можливості користуватися ними, залишення без догляду чи піклування, перешкоджання в отриманні необхідних послуг з лікування чи реабілітації, заборону працювати, примушування до праці, заборону навчатися та інші правопорушення економічного характеру;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "17) physical violence - a form of domestic violence that includes slaps, punches, pushing, pinching, whipping, biting, as well as unlawful deprivation of liberty, infliction of beatings, torture, infliction of bodily injuries of various degrees of severity, leaving in danger, failure to provide assistance to a person who is in a life-threatening condition, causing death, commission of other violent offenses.",
+      "rationale": "The policy provides an operative definition of “physical violence” as a form of domestic violence, listing specific acts and thereby substantively covering physical violence within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "15) сексуальне насильство - форма домашнього насильства, що включає будь-які діяння сексуального характеру, вчинені стосовно повнолітньої особи без її згоди або стосовно дитини незалежно від її згоди, або в присутності дитини, примушування до акту сексуального характеру з третьою особою, а також інші правопорушення проти статевої свободи чи статевої недоторканості особи, у тому числі вчинені стосовно дитини або в її присутності; 16) терміновий заборонний припис стосовно кривдника - спеціальний захід протидії домашньому насильству, що вживається уповноваженими підрозділами органів Національної поліції України як реагування на факт домашнього насильства та спрямований на негайне припинення домашнього насильства, усунення небезпеки для життя і здоров’я постраждалих осіб та недопущення продовження чи повторного вчинення такого насильства; 17) фізичне насильство - форма домашнього насильства, що включає ляпаси, стусани, штовхання, щипання, шмагання, кусання, а також незаконне позбавлення волі, нанесення побоїв, мордування, заподіяння тілесних ушкоджень різного ступеня тяжкості, залишення в небезпеці, ненадання допомоги особі, яка перебуває в небезпечному для життя стані, заподіяння смерті, вчинення інших правопорушень насильницького характеру.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "14) psychological violence - a form of domestic violence that includes verbal insults, threats, including against third parties, humiliation, harassment, intimidation, other actions aimed at limiting the expression of will of a person, control in the reproductive sphere, if such actions or omissions caused the affected person to fear for his/her safety or the safety of third parties, caused emotional insecurity, inability to protect oneself or caused harm to the mental health of the person;",
+      "rationale": "The framework includes an operative definition of “psychological violence” as a form of domestic violence, describing covered behaviors and harms, which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "14) психологічне насильство - форма домашнього насильства, що включає словесні образи, погрози, у тому числі щодо третіх осіб, приниження, переслідування, залякування, інші діяння, спрямовані на обмеження волевиявлення особи, контроль у репродуктивній сфері, якщо такі дії або бездіяльність викликали у постраждалої особи побоювання за свою безпеку чи безпеку третіх осіб, спричинили емоційну невпевненість, нездатність захистити себе або завдали шкоди психічному здоров’ю особи; 15) сексуальне насильство - форма домашнього насильства, що включає будь-які діяння сексуального характеру, вчинені стосовно повнолітньої особи без її згоди або стосовно дитини незалежно від її згоди, або в присутності дитини, примушування до акту сексуального характеру з третьою особою, а також інші правопорушення проти статевої свободи чи статевої недоторканості особи, у тому числі вчинені стосовно дитини або в її присутності; 16) терміновий заборонний припис стосовно кривдника - спеціальний захід протидії домашньому насильству, що вживається уповноваженими підрозділами органів Національної поліції України як реагування на факт домашнього насильства та спрямований на негайне припинення домашнього насильства, усунення небезпеки для життя і здоров’я постраждалих осіб та недопущення продовження чи повторного вчинення такого насильства; 17) фізичне насильство - форма домашнього насильства, що включає ляпаси, стусани, штовхання, щипання, шмагання, кусання, а також незаконне позбавлення волі, нанесення побоїв, мордування, заподіяння тілесних ушкоджень різного ступеня тяжкості, залишення в небезпеці, ненадання допомоги особі, яка перебуває в небезпечному для життя стані, заподіяння смерті, вчинення інших правопорушень насильницького характеру.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "4) economic violence - a form of domestic violence that includes intentional deprivation of housing, food, clothing, other property, funds or documents or the possibility to use them, leaving without care or custody, obstruction in obtaining necessary medical treatment or rehabilitation services, prohibition to work, coercion to work, prohibition to study and other offenses of an economic nature;",
+      "rationale": "The policy defines “economic violence” as a form of domestic violence and specifies examples (e.g., deprivation of housing/food/funds, prohibition to work/study), indicating substantive inclusion with legal relevance.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) економічне насильство - форма домашнього насильства, що включає умисне позбавлення житла, їжі, одягу, іншого майна, коштів чи документів або можливості користуватися ними, залишення без догляду чи піклування, перешкоджання в отриманні необхідних послуг з лікування чи реабілітації, заборону працювати, примушування до праці, заборону навчатися та інші правопорушення економічного характеру;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address domestic violence and gender-based violence generally (including references to customs/traditions not justifying domestic violence), but none of the candidate sentences mention or regulate specific harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor do they set minimum marriage age or similar protective rules tied to those practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, the framework discusses gender-based violence prevention, risk assessment, restrictive orders, and registries, but it does not mention femicide/feminicide or gender-motivated killing of women, nor does it define, criminalize, classify, or create specific prevention/monitoring measures explicitly tied to femicide.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially related language concerns \"illegal transactions concerning a child\" including recruitment/transportation/harboring/transfer/receipt for exploitation within a definition of cruel treatment of a child, but the candidate sentences do not explicitly mention human trafficking/trafficking in persons or trafficking victims, nor do they establish trafficking-specific prohibitions or protections as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference \"sexual violence\" (including in the context of child exploitation/cruel treatment) and define sexual violence as a form of domestic violence, but they do not address sexual exploitation or sexual slavery (e.g., exploitation for sexual purposes, forced prostitution/sexual services, or sexual slavery) as distinct concepts, nor do they link exploitation to a sexual purpose as required.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to administrative/digital systems (e.g., a register and electronic signatures/identification) and communication restrictions (correspondence/telephone), but they do not define, prohibit, or otherwise recognize cyber/online/digital forms of violence (cyber harassment, cyberbullying, online sexual exploitation, etc.) as forms of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence and related measures, and include administrative penalties (fine/community service/administrative arrest) for commission of domestic violence/gender-based violence, but do not establish a criminal offence with a criminal sanction for any form of violence against women. References to possible criminal proceedings or criminal liability are generic and do not specify an offence and attached criminal penalty within the provided text.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. An urgent restraining order is issued against the offender by authorized units of the National Police of Ukraine in case of an immediate threat to the life or health of the victim in order to immediately stop domestic violence, prevent its continuation or repeated commission.\n4. An urgent restraining order is issued upon the application of the victim, as well as on the own initiative of an officer of the authorized unit of the National Police of Ukraine based on the results of risk assessment.\n5. An urgent restraining order is issued for a period of up to 10 days.\nCommission of domestic violence, gender-based violence, that is, the intentional commission of any acts (actions or omissions) of a physical, psychological or economic nature (application of violence that did not cause bodily injuries, threats, insults or harassment, deprivation of housing, food, clothing, other property or funds to which the victim has a legally established right, etc.), as a result of which harm could have been or was caused to the physical or mental health of the victim, as well as failure to comply with an urgent restraining order by the person against whom it was issued, or failure to notify the authorized units of the National Police of Ukraine of one's temporary location in case of its issuance, - shall entail the imposition of a fine from ten to twenty tax-free minimum incomes of citizens or community service for a period from thirty to forty hours, or administrative arrest for a period of up to seven days.",
+      "rationale": "The framework provides for an urgent restraining order issued by authorized police units, specifies that it can be issued upon victim application or police initiative, sets a duration (up to 10 days), and provides a consequence for breach via an administrative offence provision covering failure to comply with an urgent restraining order with specified sanctions. These elements satisfy the substantive coding requirements for a protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Терміновий заборонний припис виноситься кривднику уповноваженими підрозділами органів Національної поліції України у разі існування безпосередньої загрози життю чи здоров’ю постраждалої особи з метою негайного припинення домашнього насильства, недопущення його продовження чи повторного вчинення.\n\n4. Терміновий заборонний припис виноситься за заявою постраждалої особи, а також за власною ініціативою працівником уповноваженого підрозділу органів Національної поліції України за результатами оцінки ризиків.\n\n5. Терміновий заборонний припис виноситься строком до 10 діб.\n\nВчинення домашнього насильства, насильства за ознакою статі, тобто умисне вчинення будь-яких діянь (дій або бездіяльності) фізичного, психологічного чи економічного характеру (застосування насильства, що не спричинило тілесних ушкоджень, погрози, образи чи переслідування, позбавлення житла, їжі, одягу, іншого майна або коштів, на які потерпілий має передбачене законом право, тощо), внаслідок чого могла бути чи була завдана шкода фізичному або психічному здоров’ю потерпілого, а так само невиконання термінового заборонного припису особою, стосовно якої він винесений, або неповідомлення уповноваженим підрозділам органів Національної поліції України про місце свого тимчасового перебування в разі його винесення, - тягнуть за собою накладення штрафу від десяти до двадцяти неоподатковуваних мінімумів доходів громадян або громадські роботи на строк від тридцяти до сорока годин, або адміністративний арешт на строк до семи діб.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to \"authorized subdivisions/units of the National Police of Ukraine\" and list their powers in domestic violence response, but do not designate a specialised unit/desk/division specifically for victims of violence against women (e.g., a women’s/family protection unit) with a defined mandate to handle VAW cases as a specialised victim-facing service unit within police offices.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "2. The court hears the case concerning the issuance of a restrictive injunction no later than 72 hours after the application for the issuance of a restrictive injunction is received by the court.",
+      "rationale": "The candidate sentences establish an expedited judicial procedure for restrictive injunction cases by requiring the court to hear the case no later than 72 hours after receiving the application. This constitutes a specialised/expedited judicial procedure for a VAW-related protective measure, meeting the substantive threshold.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Суд розглядає справу про видачу обмежувального припису не пізніше 72 годин після надходження заяви про видачу обмежувального припису до суду.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence (including sexual violence) and cover protective measures and general liability language, but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption from criminal liability for sexual violence. Under the coding rules, general references to sexual violence or domestic violence are insufficient without explicit applicability to spouses/intimate partners for sexual offences.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1. Interaction of entities carrying out measures in the field of preventing and combating domestic violence provides for:\n3. The procedure for interaction of entities carrying out measures in the field of preventing and combating domestic violence is approved by the Cabinet of Ministers of Ukraine.",
+      "rationale": "The framework contains operative provisions establishing an inter-entity interaction mechanism for preventing and combating domestic violence, including specified elements of interaction (e.g., mutual notification, coordination of response measures) and provides that the Cabinet of Ministers approves the procedure for such interaction, which constitutes a formal coordination process.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Взаємодія суб’єктів, що здійснюють заходи у сфері запобігання та протидії домашньому насильству, передбачає:\n\n3. Порядок взаємодії суб’єктів, що здійснюють заходи у сфері запобігання та протидії домашньому насильству, затверджується Кабінетом Міністрів України.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. The Unified State Register of Cases of Domestic Violence and Gender-Based Violence (hereinafter - the Register) is an automated information and communication system designed for the collection, registration, accumulation, storage, adaptation, modification, renewal, use, dissemination (distribution, realization, transmission), depersonalization and destruction of data on cases of domestic violence and gender-based violence as defined by this Law.\n2) ensuring the establishment and functioning of the Unified State Register of cases of domestic violence and gender-based violence, exercising the powers of the holder of this register;",
+      "rationale": "The framework establishes a Unified State Register as an automated information system for collection, registration, storage, and other data functions regarding domestic and gender-based violence cases, and assigns the central executive body responsibility for establishing and ensuring its functioning.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Єдиний державний реєстр випадків домашнього насильства та насильства за ознакою статі (далі - Реєстр) - це автоматизована інформаційно-комунікаційна система, призначена для збирання, реєстрації, накопичення, зберігання, адаптування, зміни, поновлення, використання, поширення (розповсюдження, реалізації, передачі), знеособлення і знищення визначених цим Законом даних про випадки домашнього насильства та насильства за ознакою статі.\n\n2) забезпечення створення та функціонування Єдиного державного реєстру випадків домашнього насильства та насильства за ознакою статі, здійснення повноважень держателя цього реєстру;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference gender equality/equal rights and opportunities and various coordination/training/data functions, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal point, or mainstreaming working group) for implementing VAW/GBV policies and programs.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "5) ensuring the training of specialists whose competence includes issues of prevention and counteraction to domestic violence, including specialists who implement programs for offenders;\n6) organization and conduct of joint and specialized trainings and seminars for specialists working in the field of prevention of and counteraction to domestic violence, as well as for law enforcement officers and judges.",
+      "rationale": "The framework includes explicit duties to ensure training of specialists whose competence includes prevention and counteraction to domestic violence, and requires organization and conduct of joint/specialized trainings and seminars for specialists (including law enforcement and judges), which constitutes mandated capacity building for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "5) забезпечення підготовки фахівців, до компетенції яких належать питання запобігання та протидії домашньому насильству, у тому числі фахівців, які реалізують програми для кривдників;\n\n6) організацію та проведення спільних і спеціалізованих тренінгів та семінарів для фахівців, які працюють у сфері запобігання та протидії домашньому насильству, а також для працівників правоохоронних органів і суддів.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "7) ensuring the monitoring of effectiveness of legislation on preventing and combating domestic violence, practice of its application, measures in the sphere of preventing and combating domestic violence, provision of methodological and practical assistance to entities implementing measures in the sphere of preventing and combating domestic violence;\n8) preparation and publication of annual report on the state of implementation of state policy in the sphere of preventing and combating domestic violence;",
+      "rationale": "The framework assigns responsibility to a central executive body to monitor the effectiveness of domestic violence legislation/measures and to prepare and publish an annual report on implementation of state policy, which together constitute a monitoring (and implementation assessment/reporting) mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "7) забезпечення здійснення моніторингу ефективності законодавства про запобігання та протидію домашньому насильству, практики його застосування, заходів у сфері запобігання та протидії домашньому насильству, надання методичної та практичної допомоги суб’єктам, що здійснюють заходи у сфері запобігання та протидії домашньому насильству;\n\n8) підготовка та оприлюднення щорічного звіту про стан реалізації державної політики у сфері запобігання та протидії домашньому насильству;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "1. Financial support of measures in the sphere of prevention and counteraction of domestic violence, provision of assistance to victims, as well as the creation and ensuring of the functioning of the Unified State Register of Cases of Domestic Violence and Gender-Based Violence shall be carried out at the expense of funds of the state and local budgets, funds of enterprises, institutions and organizations, trade unions, voluntary contributions of legal entities and individuals, and other sources not prohibited by law.",
+      "rationale": "The framework provides that financial support for measures on prevention/counteraction to domestic violence, assistance to victims, and the register’s functioning shall be carried out at the expense of specified sources including state and local budgets, which functions as an operative funding provision tied to implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Фінансове забезпечення заходів у сфері запобігання та протидії домашньому насильству, надання допомоги постраждалим особам, а також створення та забезпечення функціонування Єдиного державного реєстру випадків домашнього насильства та насильства за ознакою статі здійснюється за рахунок коштів державного та місцевих бюджетів, коштів підприємств, установ та організацій, професійних спілок, добровільних внесків юридичних і фізичних осіб, інших джерел, не заборонених законодавством.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "2) effective response to facts of domestic violence by introducing a mechanism of interaction of subjects implementing measures in the sphere of prevention and combating domestic violence;",
+      "rationale": "The framework provides for an operative “mechanism of interaction” among subjects implementing measures to respond to domestic violence, indicating an institutionalized coordination mechanism rather than only standalone services.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) ефективне реагування на факти домашнього насильства шляхом запровадження механізму взаємодії суб’єктів, що здійснюють заходи у сфері запобігання та протидії домашньому насильству;",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The provision of assistance and protection to victims is carried out in the following directions: providing the victim with information about their rights and possibilities for their implementation in a language understandable to them or through an interpreter or an involved third person who speaks a language understandable to the victim; ensuring victims' access to specialized victim support services and receiving social services that they provide; providing temporary shelter, if necessary, for the safe placement of victims, especially women with children; ensuring victims' access to justice and other mechanisms of legal protection, including through the provision of free legal aid in the manner established by the Law of Ukraine \"On Free Legal Aid\"; establishment of a round-the-clock free call center on prevention and counteraction of domestic violence, gender-based violence and violence against children to ensure immediate response of authorized units of the National Police of Ukraine, other state authorities and local self-government bodies defined by this Law to cases of gender-based violence, providing consultations on gender-based violence to subscribers anonymously or with due regard to confidentiality requirements and protection of personal data; providing qualified consultations in case of commission of gender-based violence in compliance with the legal regime of information with restricted access.",
+      "rationale": "The framework explicitly establishes a round-the-clock free call center for domestic violence/gender-based violence/violence against children to ensure immediate response and provide consultations, which is a reporting/help-seeking mechanism for victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Надання допомоги та захисту постраждалим особам здійснюється за такими напрямами: надання постраждалій особі інформації про її права та можливості їх реалізації зрозумілою їй мовою або через перекладача чи залучену третю особу, яка володіє мовою, зрозумілою для постраждалої особи; забезпечення постраждалим особам доступу до спеціалізованих служб підтримки постраждалих осіб та отримання соціальних послуг, які вони надають; надання у разі потреби тимчасового притулку для безпечного розміщення постраждалих осіб, особливо жінок з дітьми; забезпечення постраждалим особам доступу до правосуддя та інших механізмів юридичного захисту, у тому числі шляхом надання безоплатної правової допомоги у порядку, встановленому Законом України \"Про безоплатну правову допомогу\"; утворення цілодобового безоплатного кол-центру з питань запобігання та протидії домашньому насильству, насильству за ознакою статі та насильству стосовно дітей для забезпечення невідкладного реагування уповноважених підрозділів органів Національної поліції України, інших органів державної влади та органів місцевого самоврядування, визначених цим Законом, на випадки насильства за ознакою статі, надання консультацій щодо насильства за ознакою статі абонентам анонімно або з належним урахуванням вимог конфіденційності та захисту персональних даних; надання кваліфікованих консультацій у разі вчинення насильства за ознакою статі з дотриманням правового режиму інформації з обмеженим доступом.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "The provision of assistance and protection to victims is carried out in the following directions: providing the victim with information about their rights and possibilities for their implementation in a language understandable to them or through an interpreter or an involved third person who speaks a language understandable to the victim; ensuring victims' access to specialized victim support services and receiving social services that they provide; providing temporary shelter, if necessary, for the safe placement of victims, especially women with children; ensuring victims' access to justice and other mechanisms of legal protection, including through the provision of free legal aid in the manner established by the Law of Ukraine \"On Free Legal Aid\"; establishment of a round-the-clock free call center on prevention and counteraction of domestic violence, gender-based violence and violence against children to ensure immediate response of authorized units of the National Police of Ukraine, other state authorities and local self-government bodies defined by this Law to cases of gender-based violence, providing consultations on gender-based violence to subscribers anonymously or with due regard to confidentiality requirements and protection of personal data; providing qualified consultations in case of commission of gender-based violence in compliance with the legal regime of information with restricted access.",
+      "rationale": "The framework includes provision of temporary shelter for safe placement of victims (notably including women with children), which constitutes accommodation-based protection for victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Надання допомоги та захисту постраждалим особам здійснюється за такими напрямами: надання постраждалій особі інформації про її права та можливості їх реалізації зрозумілою їй мовою або через перекладача чи залучену третю особу, яка володіє мовою, зрозумілою для постраждалої особи; забезпечення постраждалим особам доступу до спеціалізованих служб підтримки постраждалих осіб та отримання соціальних послуг, які вони надають; надання у разі потреби тимчасового притулку для безпечного розміщення постраждалих осіб, особливо жінок з дітьми; забезпечення постраждалим особам доступу до правосуддя та інших механізмів юридичного захисту, у тому числі шляхом надання безоплатної правової допомоги у порядку, встановленому Законом України \"Про безоплатну правову допомогу\"; утворення цілодобового безоплатного кол-центру з питань запобігання та протидії домашньому насильству, насильству за ознакою статі та насильству стосовно дітей для забезпечення невідкладного реагування уповноважених підрозділів органів Національної поліції України, інших органів державної влади та органів місцевого самоврядування, визначених цим Законом, на випадки насильства за ознакою статі, надання консультацій щодо насильства за ознакою статі абонентам анонімно або з належним урахуванням вимог конфіденційності та захисту персональних даних; надання кваліфікованих консультацій у разі вчинення насильства за ознакою статі з дотриманням правового режиму інформації з обмеженим доступом.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1) ensuring the provision of free legal aid to victims in the manner established by the Law of Ukraine \"On Free Legal Aid\", including on the basis of general and special support services for victims;",
+      "rationale": "The framework assigns legal aid centers the power/duty to ensure provision of free legal aid to victims, explicitly linking legal assistance to victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) забезпечення надання безоплатної правничої допомоги постраждалим особам у порядку, встановленому Законом України \"Про безоплатну правничу допомогу\", у тому числі на базі загальних та спеціальних служб підтримки постраждалих осіб;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1) development and approval of the standard for providing medical assistance to victims or persons who likely suffered from domestic violence;\n2) approval of the procedure for conducting and documenting the results of medical examination of victims;\n4) provide medical assistance to victims taking into account individual needs;",
+      "rationale": "The cited provisions assign responsibilities to health care authorities/institutions to develop standards for medical assistance to victims, approve procedures for medical examinations, and provide medical assistance to victims, explicitly linking health services to domestic violence victims.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) розроблення та затвердження стандарту надання медичної допомоги постраждалим особам або особам, які ймовірно постраждали від домашнього насильства;\n\n2) затвердження порядку проведення та документування результатів медичного обстеження постраждалих осіб;\n\n4) надають медичну допомогу постраждалим особам з урахуванням індивідуальних потреб;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "4) безоплатне отримання відповідно до законодавства соціальних послуг, медичної, соціальної та психологічної допомоги відповідно до її потреб;\n5) providing in accordance with competence to victims social services, medical, social, psychological assistance on a free basis, facilitating the provision of legal aid, as well as ensuring temporary shelter for such persons and their children in the manner provided by law;",
+      "rationale": "The cited provisions explicitly include psychological assistance as a free service/entitlement for affected persons/victims, embedding psychological support within victim assistance mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) безоплатне отримання відповідно до законодавства соціальних послуг, медичної, соціальної та психологічної допомоги відповідно до її потреб;\n\n5) надання відповідно до компетенції постраждалим особам соціальних послуг, медичної, соціальної, психологічної допомоги на безоплатній основі, сприяння наданню правничої допомоги, а також забезпечення тимчасового притулку для таких осіб та їхніх дітей у порядку, передбаченому законодавством;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only mention related to religion is that assistance should take into account victims’ religious beliefs; there is no operative provision establishing religious/spiritual counselling, pastoral care, or faith-based support services for victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate assistance/protection and access to medical/social/psychological services and shelters, but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., vocational training, economic support, reintegration services) for victims. References to “centers of medical and social rehabilitation” appear only as a type of service in a list, without operative provisions providing rehabilitation/reintegration support as such.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Implementation of Programs for Offenders\n6. An offender may be referred by a court to complete a program for offenders for a period from three months to one year in cases provided for by law.\n4) направлення кривдника на проходження програми для кривдників.",
+      "rationale": "The cited provisions establish implementation of programs for offenders and explicitly provide for court referral of offenders to complete such programs; referral to an offender program is also listed as a special measure to counter domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "Виконання програм для кривдників\n\n6. Кривдника може бути направлено судом на проходження програми для кривдників на строк від трьох місяців до одного року у випадках, передбачених законодавством.\n\n4) направлення кривдника на проходження програми для кривдників.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Measures for the prevention of gender-based violence shall be carried out in the following areas: studying the situation and collecting data on facts of gender-based violence; conducting sectoral and intersectoral studies on the state, causes and prerequisites for the spread of gender-based violence, as well as the effectiveness of legislation in the field of prevention and counteraction to such violence, the practice of its application; conducting information campaigns on manifestations of gender-based violence, its consequences, including for children; conducting information and educational activities in educational institutions on prevention and counteraction to gender-based violence, including against children; involving mass media in conducting educational campaigns aimed at fulfilling tasks in the field of prevention and counteraction to gender-based violence; organizing and conducting joint and specialized trainings and seminars for specialists working in the field of prevention and counteraction to gender-based violence, as well as for law enforcement officers and judges; organizing and implementing programs for persons who committed gender-based violence, including sexual violence, in the manner prescribed by law.",
+      "rationale": "The cited provision explicitly lists prevention measures for gender-based violence, including information campaigns on manifestations and consequences of gender-based violence and information/educational activities in educational institutions aimed at prevention and counteraction to gender-based violence. This is an operative prevention provision directly tied to VAW/GBV prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Заходи із запобігання насильству за ознакою статі здійснюються за такими напрямами: вивчення ситуації та збір даних про факти насильства за ознакою статі; проведення галузевих та міжгалузевих досліджень стану, причин і передумов поширення насильства за ознакою статі, а також ефективності законодавства у сфері запобігання та протидії такому насильству, практики його застосування; проведення інформаційних кампаній щодо проявів насильства за ознакою статі, його наслідків, зокрема для дітей; проведення у навчальних закладах інформаційно-просвітницьких заходів з питань запобігання та протидії насильству за ознакою статі, у тому числі стосовно дітей; залучення засобів масової інформації до проведення просвітницьких кампаній, спрямованих на виконання завдань у сфері запобігання та протидії насильству за ознакою статі; організація і проведення спільних та спеціалізованих тренінгів і семінарів для фахівців, які працюють у сфері запобігання та протидії насильству за ознакою статі, а також для працівників правоохоронних органів і суддів; організація і виконання програм для осіб, які вчинили насильство за ознакою статі, зокрема сексуальне насильство, у визначеному законодавством порядку.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include prevention activities focused on gender-based violence and domestic violence (e.g., information campaigns on GBV manifestations/consequences) and references to equal rights/opportunities or non-discrimination as principles or contextual considerations, but they do not clearly provide an education/awareness activity specifically about gender equality or women's rights that is explicitly linked to preventing violence against women, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions studies on the effectiveness of legislation and provides information to victims about their rights, it does not specify dissemination/education/awareness activities about laws and policies on VAW to the public or communities as a primary prevention strategy. The information provisions shown are either about violence manifestations/consequences or victim assistance, not public legal-awareness about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "2) ensuring the introduction into the educational process at all educational levels, including the inclusion in curricula and plans, of issues of preventing and combating domestic violence;",
+      "rationale": "The cited operative provision requires educational management bodies to ensure the introduction into the educational process (including curricula and plans) of issues of preventing and combating domestic violence, explicitly linking formal education/curricula to violence prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) забезпечення впровадження в навчально-виховний процес на всіх освітніх рівнях, у тому числі включення до навчальних програм і планів, питань запобігання та протидії домашньому насильству;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "Yes",
+      "evidence": "6) encouragement of all members of society, especially men and boys, to actively contribute to the prevention of domestic violence.",
+      "rationale": "The cited operative provision explicitly includes as a prevention task the encouragement of all members of society, especially men and boys, to actively contribute to the prevention of domestic violence, which constitutes engaging men and boys in prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "6) заохочення всіх членів суспільства, насамперед чоловіків і хлопців, до активного сприяння запобіганню домашньому насильству.",
+      "evidence_original_aligned": true
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "2. Entities carrying out measures in the field of preventing and combating domestic violence involve in cooperation for the organization and implementation of such measures and provision of effective assistance to victims public associations, foreign non-governmental organizations and other interested persons, and also ensure coverage of such measures and activities in the media in compliance with the legal regime of information with restricted access.",
+      "rationale": "The operative provisions explicitly require entities implementing domestic-violence measures to involve public associations and foreign non-governmental organizations in cooperation for organizing and implementing measures and providing assistance to victims, which constitutes formal collaboration with civil society/NGOs in response to violence (including gender-based violence/domestic violence affecting women).",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Суб’єкти, що здійснюють заходи у сфері запобігання та протидії домашньому насильству, залучають до співпраці з організації та здійснення таких заходів і надання дієвої допомоги постраждалим особам громадські об’єднання, іноземні неурядові організації та інших заінтересованих осіб, а також забезпечують висвітлення таких заходів і діяльності в медіа з дотриманням правового режиму інформації з обмеженим доступом.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences reference religious beliefs/confessions/traditions only to state they cannot justify domestic violence, but they do not establish or require engagement or collaboration with religious or traditional/cultural organizations or leaders in prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "2. Educational institutions and establishments of the education system when implementing measures in the sphere of preventing and combating domestic violence:\n5) interact with other subjects that implement measures in the sphere of preventing and combating domestic violence, in accordance with Article 15 of this Law;",
+      "rationale": "The operative provisions assign education institutions responsibilities in implementing measures to prevent and combat domestic violence and explicitly require them to interact with other subjects implementing such measures, establishing education institutions as engaged actors in prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Навчальні заклади та установи системи освіти під час здійснення заходів у сфері запобігання та протидії домашньому насильству:\n\n5) взаємодіють з іншими суб’єктами, що здійснюють заходи у сфері запобігання та протидії домашньому насильству, відповідно до статті 15 цього Закону;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant cited provision refers generally to “implementation of international cooperation” as a power of a central executive body, without specifying cooperation with international organizations or establishing a mechanism for collaboration with international organizations on violence against women/domestic or gender-based violence.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "5) involvement of media in conducting educational campaigns aimed at fulfilling tasks in the field of prevention of domestic violence, in particular formation of a caring attitude toward victims, especially child victims, awareness of the need for immediate reporting of cases of domestic violence, in particular to the call center on prevention of and counteraction to domestic violence, gender-based violence and violence against children;",
+      "rationale": "The operative provisions explicitly provide for involvement of media in conducting educational campaigns as part of domestic-violence prevention tasks, which is a form of media engagement for prevention/awareness related to violence affecting women.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "5) залучення медіа до проведення просвітницьких кампаній, спрямованих на виконання завдань у сфері запобігання домашньому насильству, зокрема формування небайдужого ставлення до постраждалих осіб, насамперед постраждалих дітей, усвідомлення необхідності невідкладного повідомлення про випадки домашнього насильства, зокрема до кол-центру з питань запобігання та протидії домашньому насильству, насильству за ознакою статі та насильству стосовно дітей;",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions “other interested persons” and includes obligations for citizens to report violence, the coding rules exclude inferring community engagement merely from reporting duties, and the cited sentences do not clearly establish a mechanism for community/public participation or collaboration in prevention/response beyond such reporting or general references.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "1. Enterprises, institutions, organizations regardless of form of ownership, public associations, foreign non-governmental organizations, natural persons - entrepreneurs, as well as natural persons providing social services, in accordance with the law are involved by entities implementing measures in the field of prevention of and counteraction to domestic violence, in:",
+      "rationale": "The operative provisions state that enterprises, institutions, and organizations regardless of ownership form (i.e., including private-sector actors) are involved by implementing entities in prevention/counteraction measures, including tasks, trainings, programs, service provision, campaigns, and establishing specialized services, which constitutes authorized/required private-sector participation in VAW-related measures (domestic violence).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Підприємства, установи, організації незалежно від форми власності, громадські об’єднання, іноземні неурядові організації, фізичні особи - підприємці, а також фізичні особи, які надають соціальні послуги, відповідно до законодавства залучаються суб’єктами, що здійснюють заходи у сфері запобігання та протидії домашньому насильству, до:",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "1. Financial support of measures in the sphere of prevention and counteraction of domestic violence, provision of assistance to victims, as well as the creation and ensuring of the functioning of the Unified State Register of Cases of Domestic Violence and Gender-Based Violence shall be carried out at the expense of funds of the state and local budgets, funds of enterprises, institutions and organizations, trade unions, voluntary contributions of legal entities and individuals, and other sources not prohibited by law.",
+      "rationale": "The policy explicitly states that financial support for measures shall be carried out using funds from both the state and local budgets, which directly includes local government budget sources.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Фінансове забезпечення заходів у сфері запобігання та протидії домашньому насильству, надання допомоги постраждалим особам, а також створення та забезпечення функціонування Єдиного державного реєстру випадків домашнього насильства та насильства за ознакою статі здійснюється за рахунок коштів державного та місцевих бюджетів, коштів підприємств, установ та організацій, професійних спілок, добровільних внесків юридичних і фізичних осіб, інших джерел, не заборонених законодавством.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "1. Financial support of measures in the sphere of prevention and counteraction of domestic violence, provision of assistance to victims, as well as the creation and ensuring of the functioning of the Unified State Register of Cases of Domestic Violence and Gender-Based Violence shall be carried out at the expense of funds of the state and local budgets, funds of enterprises, institutions and organizations, trade unions, voluntary contributions of legal entities and individuals, and other sources not prohibited by law.",
+      "rationale": "The policy explicitly identifies the state budget as a source of financing for measures, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Фінансове забезпечення заходів у сфері запобігання та протидії домашньому насильству, надання допомоги постраждалим особам, а також створення та забезпечення функціонування Єдиного державного реєстру випадків домашнього насильства та насильства за ознакою статі здійснюється за рахунок коштів державного та місцевих бюджетів, коштів підприємств, установ та організацій, професійних спілок, добровільних внесків юридичних і фізичних осіб, інших джерел, не заборонених законодавством.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences list domestic sources (state/local budgets, enterprises, trade unions, voluntary contributions) and mention foreign NGOs and international legal acts/conventions, but do not indicate any international funding, donor support, foreign aid, or international assistance as a resource for implementation or services.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "1. Financial support of measures in the sphere of prevention and counteraction of domestic violence, provision of assistance to victims, as well as the creation and ensuring of the functioning of the Unified State Register of Cases of Domestic Violence and Gender-Based Violence shall be carried out at the expense of funds of the state and local budgets, funds of enterprises, institutions and organizations, trade unions, voluntary contributions of legal entities and individuals, and other sources not prohibited by law.",
+      "rationale": "Beyond state and local budgets, the policy explicitly includes additional financing sources such as enterprises/organizations, trade unions, voluntary contributions, and other sources not prohibited by law, which qualifies as other (non-budget) legal sources of funding.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Фінансове забезпечення заходів у сфері запобігання та протидії домашньому насильству, надання допомоги постраждалим особам, а також створення та забезпечення функціонування Єдиного державного реєстру випадків домашнього насильства та насильства за ознакою статі здійснюється за рахунок коштів державного та місцевих бюджетів, коштів підприємств, установ та організацій, професійних спілок, добровільних внесків юридичних і фізичних осіб, інших джерел, не заборонених законодавством.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to 'state and local budgets' and do not explicitly identify a provincial/regional government budget as a distinct funding source; 'local' could include multiple subnational levels but is not specified as provincial in the provided text.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2,
+    "04_Specialised_Support_Services.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 29,
+    "resolved": 29,
+    "rate": 1.0
+  }
+}

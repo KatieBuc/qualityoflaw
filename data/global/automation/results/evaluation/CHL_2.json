@@ -1,0 +1,983 @@
+{
+  "policy_file": "CHL_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:12:11.198523+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "\"Article 5.- Domestic violence.\nAny mistreatment that affects life or physical or psychological integrity, sexual freedom or indemnity, or economic subsistence or autonomy, against a person who has or has had, with respect to the person exercising violence, any of the following qualities, shall constitute domestic violence:\n6. Article 7 is replaced by the following: \"Article 7.- Situation of imminent risk of suffering mistreatment constituting domestic violence.\nWhen there is a situation of imminent risk for one or more persons to suffer mistreatment constituting domestic violence, even when it has not been carried out, the court, on the sole merit of the complaint or denunciation, must adopt the corresponding protective or precautionary measures.",
+      "rationale": "The text contains operative amendments to the Domestic Violence Law, including an explicit domestic-violence provision and definition, and an operative rule requiring courts to adopt protective/precautionary measures in situations of imminent risk of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Artículo 5.- Violencia intrafamiliar.\n\nSerá constitutivo de violencia intrafamiliar todo maltrato que afecte la vida o la integridad física o psíquica, la libertad o indemnidad sexual, o la subsistencia o autonomía económica, en contra de una persona que tenga o haya tenido, respecto de quien ejerce la violencia, alguna de las siguientes calidades:\n\n6. Sustitúyese el artículo 7 por el siguiente: \"Artículo 7.- Situación de riesgo inminente de sufrir maltrato constitutivo de violencia intrafamiliar.\n\nCuando exista una situación de riesgo inminente para una o más personas de sufrir un maltrato constitutivo de violencia intrafamiliar, aun cuando éste no se haya llevado a cabo, el tribunal, con el solo mérito de la demanda o denuncia, deberá adoptar las medidas de protección o cautelares que correspondan.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "3. Sexual violence: any conduct that violates, disturbs or threatens the freedom, integrity and sexual and reproductive autonomy of the woman; and her inviolability in the Law 21675 case of girls.\nIn investigations and judicial proceedings concerning acts of sexual violence against women, the following rules shall be observed:\nThe Ministry of Health and health providers, within the framework of their respective competences, shall endeavor to issue regulatory, management and clinical action measures aimed at providing physical and psychological health care to victims of sexual violence.",
+      "rationale": "Sexual violence is explicitly included as a form of gender-based violence, and the framework sets out operative procedural rules for investigations/judicial proceedings in sexual-violence cases and health-sector obligations aimed at providing care to victims of sexual violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Violencia sexual: toda conducta que vulnere, perturbe o amenace la libertad, integridad y autonomía sexual y reproductiva de la mujer; y su indemnidad en el Ley 21675 caso de las niñas.\n\nEn las investigaciones y en los procedimientos judiciales sobre actos de violencia sexual contra la mujer, se observarán las siguientes reglas:\n\nEl Ministerio de Salud y los prestadores de salud, en el marco de sus respectivas competencias, procurarán dictar medidas de regulación, gestión y acción clínica orientadas a la atención de salud física y psicológica a las víctimas de violencia sexual.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. Physical violence: any action or omission that violates, disturbs or threatens the physical integrity, the right to life or the personal freedom of the woman.\nThe rules contained in this title shall apply to physical, sexual, psychological and economic violence committed against women on the basis of their gender.",
+      "rationale": "Physical violence is explicitly defined as a form of gender-based violence and is included within the operative scope of application of the title governing covered forms of violence, indicating it is legally covered with jurisdictional consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Violencia física: toda acción u omisión que vulnere, perturbe o amenace la integridad física, el derecho a la vida o la libertad personal de la mujer.\n\nLas normas contenidas en este título se aplicarán a la violencia física, sexual, psicológica y económica, cometida en contra de las mujeres en razón de su género.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "2. Psychological violence: any action or omission, whatever the means employed, that violates, disturbs or threatens psychological integrity, such as humiliating, demeaning or degrading treatment, control or surveillance of behavior, intimidation, coercion, submission, isolation, exploitation or limitation of freedom of action, opinion or thought.\nThe rules contained in this title shall apply to physical, sexual, psychological and economic violence committed against women on the basis of their gender.",
+      "rationale": "Psychological violence is explicitly defined as a form of gender-based violence and is included within the operative scope of application of the relevant title, indicating it is covered by the framework with legal/jurisdictional consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Violencia psicológica: toda acción u omisión, cualquiera sea el medio empleado, que vulnere, perturbe o amenace la integridad psíquica, tales como tratos humillantes, vejatorios o degradantes, control o vigilancia de conductas, intimidación, coacción, sumisión, aislamiento, explotación o limitación de la libertad de acción, opinión o pensamiento.\n\nLas normas contenidas en este título se aplicarán a la violencia física, sexual, psicológica y económica, cometida en contra de las mujeres en razón de su género.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "4. Economic violence: any action or omission, exercised in the context of affective or family relationships, that violates or seeks to violate the economic autonomy of the woman or her assets, with the aim of exercising control over her or over her economic or patrimonial resources, or those of her sons or daughters or those of persons under her care, as applicable.\nThe rules contained in this title shall apply to physical, sexual, psychological and economic violence committed against women on the basis of their gender.",
+      "rationale": "Economic violence is explicitly identified and defined as a form of violence against women (including control over economic/patrimonial resources) and is included in the operative scope of application of the title covering forms of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Violencia económica: toda acción u omisión, ejercida en el contexto de relaciones afectivas o familiares, que vulnere o pretenda vulnerar la autonomía económica de la mujer o su patrimonio, con el afán de ejercer un control sobre ella o sobre sus recursos económicos o patrimoniales, o en el de sus hijos o hijas o en el de las personas que se encuentren bajo su cuidado, en los casos que corresponda.\n\nLas normas contenidas en este título se aplicarán a la violencia física, sexual, psicológica y económica, cometida en contra de las mujeres en razón de su género.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "\"1°. One who has committed the crime of homicide, femicide, parricide or infanticide against the person of the deceased, or has intervened in this crime by deed or counsel, or allowed the person to perish while being able to save them;\".",
+      "rationale": "The candidate sentences include an operative legal reference to the crime of infanticide (listed alongside homicide, femicide, and parricide) in amendments to the Civil Code, which constitutes substantive coverage of a harmful practice (female infanticide is explicitly included in the criterion’s examples).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"1°. El que ha cometido el crimen de homicidio, femicidio, parricidio o infanticidio en la persona del difunto, o ha intervenido en este crimen por obra o consejo, o la dejó perecer pudiendo salvarla;\".",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "National Women's Service and Gender Equity shall file a complaint regarding acts deemed to constitute the crimes of femicide and femicidal suicide.\nThis Commission shall for all purposes be the successor to the tasks currently performed by the Intersectoral Circuit on Femicide.",
+      "rationale": "Femicide is explicitly referenced in operative provisions: the National Women’s Service is to file complaints regarding crimes of femicide and femicidal suicide, and the implementation provisions reference an intersectoral circuit on femicide, indicating institutional linkage/coordination around femicide.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "Nacional de la Mujer y la Equidad de Género deducirá querella respecto de los hechos que se estimen constitutivos de los delitos de femicidio y suicidio femicida.\n\nEsta Comisión será para todo efecto la continuadora de las tareas que actualmente ejecuta el Circuito Intersectorial del Femicidio.",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention human trafficking, trafficking in persons, or trafficking-related exploitation, nor do they identify trafficking victims as a protected group or set trafficking-specific prevention/protection measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address sexual violence and other gender-based violence measures, but do not mention sexual exploitation, sexual slavery, forced prostitution, or trafficking for sexual purposes, nor do they otherwise establish a sexual-exploitation nexus as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "\"Article 161-D.\n- Whoever without express authorization exhibits a recording of images or sounds representing a sexual action involving another or intimate images of a sexual nature, regardless of how it was obtained, shall be punished with the penalty of imprisonment and a fine of five to ten monthly tax units.\nIn the case of sending, disseminating or publishing such recording, the penalty of minor imprisonment in its minimum degree and a fine of eleven to twenty monthly tax units shall be imposed.",
+      "rationale": "The framework includes an operative Penal Code provision criminalizing unauthorized exhibition and dissemination/publication of recordings of sexual acts or intimate sexual images, which is a technology-facilitated form of sexual abuse/violence (non-consensual intimate image distribution).",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Artículo 161-D.\n\n- El que sin autorización expresa exhiba un registro de imágenes o sonidos en que se representa una acción sexual que involucra a otro o imágenes íntimas de connotación sexual, independiente de como haya sido obtenido, será sancionado con la pena de prisión y multa de cinco a diez unidades tributarias mensuales.\n\nEn caso de envío, difusión o publicación de dicho registro, se impondrá la pena de presidio menor en su grado mínimo y multa de once a veinte unidades tributarias mensuales.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "- Whoever without express authorization exhibits a recording of images or sounds representing a sexual action involving another or intimate images of a sexual nature, regardless of how it was obtained, shall be punished with the penalty of imprisonment and a fine of five to ten monthly tax units.",
+      "rationale": "The framework includes an operative Penal Code provision that specifies a criminal penalty (imprisonment and a fine) for conduct involving non-consensual exhibition/dissemination of intimate sexual images, which is a form of sexual violence against women and is explicitly sanctioned with criminal penalties.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "- El que sin autorización expresa exhiba un registro de imágenes o sonidos en que se representa una acción sexual que involucra a otro o imágenes íntimas de connotación sexual, independiente de como haya sido obtenido, será sancionado con la pena de prisión y multa de cinco a diez unidades tributarias mensuales.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "3. Prohibit the person exercising violence from approaching the victim and prohibit or restrict their presence in the common home, at the domicile, place of study or work of the victim, as well as in any other place where the victim stays, attends or habitually visits.\nThe court must inform the period for which such measures are decreed.\n9. Article 10 is replaced by the following: \"Article 10.- Sanctions. In case of non-compliance with precautionary measures, conditions of conditional suspension of the proceeding or decreed accessory measures that is due to acts or omissions of the accused or convicted person, the judge shall inform the Public Prosecutor's Office of the background for the purposes of the provisions of the second paragraph of Article 240 of the Code of Civil Procedure, without prejudice to imposing on the offender, as a coercive measure, arrest for up to fifteen days. The police must detain anyone caught in flagrant breach of the measures mentioned in the preceding paragraph.\".",
+      "rationale": "The framework provides for court-issued precautionary measures that function as restraining/protection orders (e.g., prohibiting the aggressor from approaching the victim), requires the court to specify the period for which measures are decreed, and establishes a defined consequence for non-compliance (including arrest up to fifteen days and police detention in flagrancy).",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Prohibir a quien ejerce violencia acercarse a la víctima y prohibir o restringir su presencia en el hogar común, en el domicilio, lugar de estudios o de trabajo de ésta, así como en cualquier otro lugar en que la víctima permanezca, concurra o visite habitualmente.\n\nEl tribunal deberá informar el plazo por el cual dichas medidas son decretadas.\n\n9. Reemplázase el artículo 10 por el siguiente: \"Artículo 10.- Sanciones. En caso de incumplimiento de las medidas cautelares, condiciones de suspensión condicional del procedimiento o medidas accesorias decretadas que se deba a actos u omisiones del imputado o condenado, el juez pondrá en conocimiento del Ministerio Público los antecedentes para los efectos de lo previsto en el inciso segundo del artículo 240 del Código de Procedimiento Civil, sin perjuicio de imponer al infractor, como medida de apremio, arresto hasta por quince días. La policía deberá detener a quien sea sorprendido en quebrantamiento flagrante de las medidas mencionadas en el inciso precedente.\".",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences impose general obligations on police and security forces to provide protection, communication channels, and training, but they do not designate or mandate a specific specialised unit/desk/division within police services dedicated to handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions allocate cases to existing courts with criminal jurisdiction or family courts depending on whether conduct constitutes a crime, and describe general procedures/obligations, but they do not establish a specialised VAW court/chamber or a clearly specialised/expedited judicial procedure specific to VAW cases.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address sexual violence procedures and define domestic violence relationships (including spouses), but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption for sexual offences. Under the coding rules, general sexual-violence provisions are insufficient without explicit applicability to spouses.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "There shall be an Inter-Institutional Coordination Commission to Address Gender-Based Violence, hereinafter \"the Commission\", which shall be responsible for coordination at the national level of measures adopted by the State for the prevention, sanction and eradication of gender-based violence and the care, protection and reparation of its victims.\nThe Commission, in addition to the Ministry of Women and Gender Equity, shall be composed of representatives of the following bodies:\nThe Commission shall meet ordinarily on a bimonthly basis and may meet extraordinarily, upon reasoned notice by the chair.",
+      "rationale": "The text establishes a formal national-level Inter-Institutional Coordination Commission to coordinate state measures on gender-based violence, specifies its chairing body, composition across multiple agencies, and meeting schedule—constituting an operative coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Existirá una Comisión de Articulación Interinstitucional para Abordar la Violencia de Género, en adelante \"la Comisión\", a la que le corresponderá la coordinación a nivel nacional de las medidas adoptadas por el Estado para la prevención, sanción y erradicación de la violencia de género y la atención, protección y reparación de las víctimas de ésta.\n\nLa Comisión, además del Ministerio de la Mujer y la Equidad de Género, estará integrada por representantes de los siguientes organismos:\n\nLa Comisión sesionará ordinariamente en forma bimensual y podrá sesionar de manera extraordinaria, previa citación fundada de la presidencia.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The Ministry of Women and Gender Equity is authorized to create and administer an Integrated Information System on Gender-Based Violence, hereinafter \"the System,\" aimed at improving the state response to it, in a comprehensive and intersectoral manner with the institutions that make up the Commission and the other bodies of the State Administration with competencies in matters of gender-based violence.\n1. Create a single file for organizing personal data and necessary information on cases of gender-based violence, in order to enable the design and implementation of early warning systems regarding victims who are being assisted by State bodies with Law 21675 competence to do so.\nThe System shall allow, following the execution of the agreements referred to in the preceding paragraph, the institutions that make up the Commission to exchange by electronic means, in an interconnected and centralized manner, within their respective competencies, the personal data of victims of gender-based violence.",
+      "rationale": "The framework authorizes the Ministry of Women and Gender Equity to create and administer an Integrated Information System on Gender-Based Violence, with explicit objectives to organize case data and enable inter-institutional electronic exchange of victims’ personal data, which is a substantive data system mandate/assignment.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "Facúltase al Ministerio de la Mujer y la Equidad de Género para crear y administrar un Sistema Integrado de Información sobre Violencia de Género, en adelante \"el Sistema\", orientado a mejorar la respuesta estatal frente a ella, de forma integral e intersectorial con las instituciones que integran la Comisión y los demás órganos de la Administración del Estado con competencias en materia de violencia de género.\n\n1. Crear un expediente único de organización de datos personales e información necesaria sobre los casos de violencia de género, con el fin de permitir el diseño y levantamiento de alertas tempranas respecto de las víctimas que estén siendo asistidas por los órganos del Estado con Ley 21675 competencia para ello.\n\nEl Sistema permitirá que, previa celebración de los convenios señalados en el inciso anterior, las instituciones que integran la Comisión puedan intercambiar por medios electrónicos, de manera interconectada y centralizada, dentro de sus respectivas competencias, los datos personales de las víctimas de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to incorporating a “gender perspective” in policies, regulations, and plans, but they do not explicitly establish or require “gender mainstreaming” as an institutional mechanism (e.g., a mainstreaming focal point/working group or explicit mainstreaming requirement). Under the coding rules, gender perspective/equality references without explicit gender mainstreaming do not qualify.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The Ministry of Women and Gender Equity shall provide to competent authorities guidelines, recommendations and directives for the development of education and training programs for citizens and for State Administration personnel who perform their duties as public officials or by virtue of fee-based contracts or employment contracts, on human rights, discrimination and gender-based violence, in accordance with the provisions of subsection o) of Article Law 21675\nThe competent bodies and services shall consider said guidelines in the training for their authorities and personnel involved in assisting victims of gender-based violence.\n5. Awareness, training and education programs on women's human rights and eradication of gender-based violence for personnel of State bodies, especially those who interact with victims.",
+      "rationale": "The framework provides for development of education and training programs on human rights, discrimination and gender-based violence for State Administration personnel, and directs competent bodies/services to consider these guidelines in training authorities and personnel assisting victims, meeting the requirement for mandated training/capacity building for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Ministerio de la Mujer y la Equidad de Género entregará a las autoridades competentes orientaciones, recomendaciones y directrices para el desarrollo de programas de educación y capacitaciones para la ciudadanía y para el personal de la Administración del Estado que se desempeñen en su cargo en calidad de funcionarios públicos o en virtud de contrataciones a honorarios o de contratos de trabajo, sobre derechos humanos, discriminación y violencia de género, de conformidad con lo establecido en la letra o) del artículo Ley 21675\n\nLos órganos y servicios competentes considerarán dichas orientaciones en las capacitaciones para sus autoridades y personal vinculado a la atención de las víctimas de violencia de género.\n\n5. Programas de sensibilización, capacitación y formación sobre derechos humanos de las mujeres y erradicación de la violencia de género para el personal de los órganos del Estado, especialmente, de aquellos que interactúan con las víctimas.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "Likewise, it must evaluate it, monitor its implementation and propose modifications, which shall be presented to said Commission.\n1. Approve the National Action Plan against Gender-Based Violence and its modifications, and monitor progress in its compliance and evaluation.\n- The Ministry of Women and Gender Equity, in the month of March of the four years following the publication of this law, shall deliver an annual report on the state of progress of its implementation.",
+      "rationale": "The text assigns the Ministry of Women and Gender Equity responsibility to evaluate the National Plan and monitor its implementation, gives the Commission a function to monitor progress in compliance/evaluation of the Plan, and requires an annual implementation progress report—together constituting specific monitoring/evaluation and reporting mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, deberá evaluarlo, hacer seguimiento a su implementación y proponer modificaciones, las que serán presentadas ante dicha Comisión.\n\n1. Aprobar el Plan Nacional de Acción contra la Violencia de Género y sus modificaciones, y conocer el avance en su cumplimiento y evaluación.\n\n- El Ministerio de la Mujer y la Equidad de Género, en el mes de marzo de los cuatro años siguientes a la publicación de esta ley, entregará un informe anual acerca del estado de avance de su implementación.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "represented by the application of this law during the first budgetary year of its entry into force shall be financed with charge to the budget of the budgetary items of the Ministry of Women and Gender Equity, the Ministry of Health and the Ministry of Justice and Human Rights, as applicable.\nFor subsequent years the expenditure shall be financed with charge to the resources contemplated in the respective Public Sector Budget laws.",
+      "rationale": "The transitional fiscal provisions specify that increased fiscal expenditure from applying the law will be financed from identified ministry budget items in the first year and from public sector budget laws in subsequent years, which functions as a binding funding/allocation provision tied to implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo al presupuesto de las partidas presupuestarias del Ministerio de la Mujer y la Equidad de Género, del Ministerio de Salud y del Ministerio de Justicia y Derechos Humanos, según corresponda.\n\nPara los años posteriores el gasto se financiará con cargo a los recursos que se contemplen en las respectivas leyes de Presupuestos del Sector Público.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "There shall be an Inter-Institutional Coordination Commission to Address Gender-Based Violence, hereinafter \"the Commission\", which shall be responsible for coordination at the national level of measures adopted by the State for the prevention, sanction and eradication of gender-based violence and the care, protection and reparation of its victims.",
+      "rationale": "The text establishes an Inter-Institutional Coordination Commission responsible for national-level coordination of measures including care, protection and reparation of victims, which constitutes a designated institutional mechanism coordinating multi-sector victim-support responses (even if not a physical one-stop center).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Existirá una Comisión de Articulación Interinstitucional para Abordar la Violencia de Género, en adelante \"la Comisión\", a la que le corresponderá la coordinación a nivel nacional de las medidas adoptadas por el Estado para la prevención, sanción y erradicación de la violencia de género y la atención, protección y reparación de las víctimas de ésta.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The Investigative Police of Chile, the Carabineros de Chile, the Public Prosecutor's Office, the Chilean Gendarmerie and the competent courts of justice shall provide all communication channels and necessary conditions so that victims of gender-based violence can report, in an expeditious and timely manner, any breach of measures or proceedings decreed in their favor by a court of the Republic, in order to ensure their compliance.",
+      "rationale": "The framework requires police/prosecutorial bodies to provide communication channels and necessary conditions so victims can report breaches of court-ordered measures in an expeditious and timely manner, which is an operative reporting/help-seeking mechanism linked to gender-based violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Policía de Investigaciones de Chile, Carabineros de Chile, el Ministerio Público, Gendarmería de Chile y los tribunales de justicia competentes deberán proveer de todos los canales de comunicación y condiciones necesarias para que las víctimas de violencia de género puedan informar, de forma expedita y oportuna, cualquier incumplimiento de medidas o diligencias decretadas a su favor por un tribunal de la República, a efectos de velar por su cumplimiento.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address protection measures (e.g., removing the aggressor from the shared home, protective orders) but do not establish or require shelters, safe houses, refuge accommodation, relocation, or any residential protection mechanism for victims.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1. To have legal assistance and representation.\nThe National Women's Service and Gender Equity, at the request of victims, may file judicial actions, assume sponsorship and representation of women victims of acts of gender-based violence.",
+      "rationale": "Victims are expressly granted the right to legal assistance and representation, and the National Women's Service and Gender Equity is empowered to assume sponsorship and representation of women victims, constituting an operative legal assistance mechanism for VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Contar con asistencia y representación judicial.\n\nEl Servicio Nacional de la Mujer y la Equidad de Género, a requerimiento de las víctimas, podrá interponer acciones judiciales, asumir el patrocinio y representación de las mujeres víctimas de los hechos de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "Likewise, they must develop and implement protocols, guidelines and referrals for the comprehensive care of victims of gender-based violence.",
+      "rationale": "The health sector is required to develop and implement protocols, guidelines and referrals for comprehensive care of victims of gender-based violence, which is an operative health-service response specifically linked to VAW/GBV victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, deberán desarrollar e implementar protocolos, pautas y derivaciones para la atención integral de las víctimas de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "The Ministry of Women and Gender Equity, within its competences and through the National Service for Women and Gender Equity, shall implement psychosocial support services for victims of gender-based violence.",
+      "rationale": "The Ministry of Women and Gender Equity, through the National Service for Women and Gender Equity, must implement psychosocial support services for victims of gender-based violence, directly providing psychosocial/psychological support within the victim-support framework.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Ministerio de la Mujer y la Equidad de Género, dentro de sus competencias y a través del Servicio Nacional de la Mujer y la Equidad de Género, implementará servicios de acompañamiento psicosocial para las víctimas de violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, chaplains, faith-based institutions, or any religious/spiritual counselling or guidance as part of victim services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "7. Provide services and accompaniment for the physical, psychological and social reparation of victims.\n8. Adopt measures to strengthen the economic autonomy Law 21675 of victims.",
+      "rationale": "The framework sets objectives for measures that include services and accompaniment for physical, psychological and social reparation of victims and measures to strengthen victims’ economic autonomy, which are longer-term recovery/reintegration supports linked specifically to victims of gender-based violence.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.68,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.68
+      },
+      "evidence_verified": true,
+      "evidence_original": "7. Proveer de servicios y acompañamiento para la reparación física, psicológica y social de las víctimas.\n\n8. Adoptar medidas para fortalecer la autonomía Ley 21675 económica de las víctimas.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "5. Attendance at psychosocial intervention programs for reeducation on violence, therapeutic programs or family counseling.",
+      "rationale": "Courts may impose, as ancillary measures in gender-based violence cases, attendance at psychosocial intervention programs for reeducation on violence (and related therapeutic/family counseling), which constitutes an operative perpetrator-focused behaviour-change/intervention program.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. La asistencia a programas de intervención psicosocial de reeducación de la violencia, terapéuticos o de orientación familiar.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "1. Training and dissemination and awareness campaigns on women's rights and the arbitrary discriminations that affect them, as well as activities that educate on the eradication of gender-based violence and the stigmatization and difficulties suffered by its victims.",
+      "rationale": "The policy’s operative prevention measures explicitly include training, dissemination, and awareness campaigns, and educational activities aimed at eradicating gender-based violence and addressing harms suffered by victims, which directly constitutes information/education/awareness about violence against women as a primary prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Capacitaciones y campañas de difusión y sensibilización sobre los derechos de las mujeres y las discriminaciones arbitrarias que les afectan, así como actividades que eduquen sobre la erradicación de la violencia de género y la estigmatización y dificultades que sufren sus víctimas.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "1. Training and dissemination and awareness campaigns on women's rights and the arbitrary discriminations that affect them, as well as activities that educate on the eradication of gender-based violence and the stigmatization and difficulties suffered by its victims.",
+      "rationale": "Within the operative prevention measures, the framework explicitly includes training, dissemination, and awareness campaigns on women’s rights and discrimination affecting them, which are educational/awareness activities about women’s rights as part of prevention measures for gender-based violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Capacitaciones y campañas de difusión y sensibilización sobre los derechos de las mujeres y las discriminaciones arbitrarias que les afectan, así como actividades que eduquen sobre la erradicación de la violencia de género y la estigmatización y dificultades que sufren sus víctimas.",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text includes training, dissemination, and awareness campaigns related to women’s rights and eradication of gender-based violence, none of the candidate sentences explicitly state that the information/education activities concern laws, regulations, policies, or legal protections related to violence against women; references to “normative content” are not clearly framed as public legal-awareness about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "The Ministry of Education shall promote the principles of gender equality and non-discrimination, as well as the prevention of gender-based violence.",
+      "rationale": "The framework assigns responsibilities to education authorities (Ministry of Education) to promote prevention of gender-based violence, explicitly identifying the education sector as a vehicle for prevention, which meets the criterion of education/educational institutions being used as a primary prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Ministerio de Educación promoverá los principios de igualdad de género y no discriminación, así como la prevención de la violencia de género.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss prevention measures, stereotype change, and awareness activities in general terms, but do not explicitly target or engage men or boys (or masculinities/gender norms among men/boys) in prevention activities aimed at preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Additionally, the Commission, through its chair, ex officio or at the request of any of its members, may convene institutions or autonomous bodies with competence in the matters it handles, as well as representatives of civil society or male and female experts in the matter.",
+      "rationale": "The framework creates an inter-institutional commission on gender-based violence and expressly authorises it to convene representatives of civil society, establishing an operative mechanism for civil society engagement in VAW-related coordination.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Adicionalmente, la Comisión, a través de su presidencia, de oficio o a petición de alguno de sus integrantes, podrá convocar a las instituciones o a los órganos autónomos con competencias en las materias que ella conoce, así como a representantes de la sociedad civil o a expertas y expertos en la materia.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided operative provisions mention cooperation or engagement with religious organisations/leaders or traditional/cultural organisations/leaders in relation to preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "Educational establishments recognized by the State shall promote non-sexist education with gender equality and consider in their internal regulations and protocols the promotion of equality in dignity and rights and the prevention of gender-based violence in all its forms.\nIn addition to the prevention measures established in Law No. 21.369, which regulates sexual harassment, violence and gender discrimination in the field of higher education, higher education institutions shall incorporate contents on human rights and prevention of gender-based violence and discrimination, in accordance with the provisions of paragraph e) of Article 5 of said law.",
+      "rationale": "The framework assigns explicit VAW-prevention responsibilities to educational establishments and higher education institutions (e.g., incorporating prevention content and addressing prevention through internal regulations/protocols), which constitutes substantive engagement of education institutions in VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los establecimientos educacionales reconocidos por el Estado deberán promover una educación no sexista y con igualdad de gé nero y considerar en sus reglamentos internos y protocolos la promoción de la igualdad en dignidad y derechos y la prevención de la violencia de género en todas sus formas.\n\nAdemás de las medida s de prevención establecidas en la ley Nº21.369, que regula el acoso sexual, la violencia y la discriminación de género en el ámbito de la educación superior, las instituciones de educación superior deberán incorporar contenidos de derechos humanos y de prevención contra la violencia y discriminación de género, de conformidad con lo dispuesto en la letra e) del artículo 5 de dicha ley.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "Yes",
+      "evidence": "Likewise, it shall be within its competence to maintain cooperative relationships with international organizations dedicated to women's human rights and gender equity, without prejudice to the powers corresponding to the Ministry of Foreign Affairs, in the terms indicated in subsection h) of Article 3 of Law No. 20,820.",
+      "rationale": "An operative provision assigns the Ministry of Women and Gender Equity competence to maintain cooperative relationships with international organizations dedicated to women's human rights and gender equity, which is a form of authorised collaboration relevant to VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, será de su co mpetencia mantener vínculos de cooperación con organismos internacionales dedicados a los derechos humanos de las mujeres y la equidad de género, sin perjuicio de las atribuciones que le correspondan al Ministerio de Relaciones Exteriores, en los términos señalados en la letra h) del artículo 3 de la ley N°20.820.",
+      "evidence_original_aligned": true
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "The State through the competent bodies shall promote that the social media respect and foster equality in dignity and rights of all persons and the eradication of gender-based violence against women.\nIn particular, the National Television Council, in the exercise of its functions, shall ensure that free reception television broadcasting services and limited television services adopt measures to comply with the objectives of this law and with the provisions of the fourth paragraph of Article 1 of Law No. 18.838, which creates the National Television Council.",
+      "rationale": "The framework establishes specific obligations in the media sector, including state promotion of media conduct aligned with eradicating VAW and oversight responsibilities for television services, indicating substantive engagement with media actors on VAW-related objectives.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Estado a través de los órganos competentes promoverá que los medios de comunicación social respeten y fomenten la igualdad en dignidad y derechos de todas las personas y la erradicación de la violencia de género contra las mujeres.\n\nEn particular, el Consejo Nacional de Televisión, en el ejercicio de sus funciones, deberá velar porque los servicios de radiodifusión televisiva de libre recepción y los servicios limitados de televisión adopten medidas para dar cumplimiento a los objetivos de esta ley y a lo establecido en el inciso cuarto del artículo 1 de la ley N°18.838, que crea el Consejo Nacional de Televisión.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include general prevention measures and references to community spaces, but they do not establish a mechanism requiring or authorising community/public participation or collaboration in VAW prevention or response (beyond general state actions).",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "In cases where there is a judicial or administrative process for gender-based violence in the workplace, the employer, whether public or private, shall adopt the necessary measures to protect the complainant, reduce or eliminate secondary victimization and prevent retaliation, for the protection of the persons involved.",
+      "rationale": "The framework imposes VAW-related duties on employers (including private employers) to adopt protective measures in cases of workplace gender-based violence, which constitutes substantive private-sector involvement in response/protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "En los casos en que exista un proceso judicial o administrativo por violencia de género en sede laboral, el empleador, sea éste público o privado, deberá adoptar las medidas necesarias para proteger a la denunciante, reducir o eliminar la victimización secundaria y evitar represalias, para la protección de las personas involucradas.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited funding provisions refer to national-level budgets (ministries, Public Treasury, Public Sector Budget laws) and to fines benefiting a regional government, but none explicitly identify a local/municipal government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "represented by the application of this law during the first budgetary year of its entry into force shall be financed with charge to the budget of the budgetary items of the Ministry of Women and Gender Equity, the Ministry of Health and the Ministry of Justice and Human Rights, as applicable.\nMinistry of Finance, with charge to the budgetary item of the Public Treasury, may supplement said budget in the portion of the expenditure that cannot be financed with said resources.\nFor subsequent years the expenditure shall be financed with charge to the resources contemplated in the respective Public Sector Budget laws.",
+      "rationale": "The policy explicitly states that increased fiscal expenditure will be financed from the budgets of national ministries, may be supplemented by the Public Treasury, and will be financed in subsequent years through Public Sector Budget laws—i.e., national government budget sources.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo al presupuesto de las partidas presupuestarias del Ministerio de la Mujer y la Equidad de Género, del Ministerio de Salud y del Ministerio de Justicia y Derechos Humanos, según corresponda.\n\nMinisterio de Hacienda, con cargo a la partida presupuestaria del Tesoro Público, podrá suplementar dicho presupuesto en la parte del gasto que no se pueda financiar con los referidos recursos.\n\nPara los años posteriores el gasto se financiará con cargo a los recursos que se contemplen en las respectivas leyes de Presupuestos del Sector Público.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "Likewise, it shall be within its competence to maintain cooperative relationships with international organizations dedicated to women's human rights and gender equity, without prejudice to the powers corresponding to the Ministry of Foreign Affairs, in the terms indicated in subsection h) of Article 3 of Law No. 20,820.",
+      "rationale": "The policy explicitly provides for maintaining cooperative relationships with international organizations dedicated to women's human rights and gender equity, which constitutes explicit international involvement/support under the coding rules (even without specifying funding amounts).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, será de su co mpetencia mantener vínculos de cooperación con organismos internacionales dedicados a los derechos humanos de las mujeres y la equidad de género, sin perjuicio de las atribuciones que le correspondan al Ministerio de Relaciones Exteriores, en los términos señalados en la letra h) del artículo 3 de la ley N°20.820.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences identify domestic public budgets (ministries, Public Treasury, Public Sector Budget laws) and a fine allocated to a regional government, but do not specify any distinct non-governmental or alternative legal funding source category that would qualify as “other legal sources” of funding/budget.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only subnational funding reference is a fine paid for the benefit of the regional government; the excerpts do not mention a provincial government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 32,
+    "resolved": 32,
+    "rate": 1.0
+  }
+}

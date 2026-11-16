@@ -1,0 +1,945 @@
+{
+  "policy_file": "GRC_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:14:24.942796+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "1. domestic violence, the commission of a criminal act, against a member of the family, in accordance with articles 6, 7, 8 and 9 of this law and articles 299 and 311 of the Penal Code.\nThe exercise of violence of any form among family members is prohibited.\n1. In case of commission of a crime of domestic violence, it is possible, if under the specific circumstances it is deemed necessary for the protection of the physical and mental health of the victim, to impose on the accused by the competent criminal court to which he is referred for trial or by the competent investigator or by the judicial council and for as long as required, the restrictive condition of his removal from the family residence, his relocation, the prohibition to approach the victim's residence or workplace, residences of close relatives, children's educational establishments and shelters.",
+      "rationale": "The text explicitly defines domestic violence and related protected persons/victims, prohibits violence among family members, and provides operative criminal/court protective measures (e.g., removal from residence and no-approach conditions) and victim assistance entitlements—meeting the substantive coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. ενδοοικογενειακή βία, η τέλεση αξιόποινης πράξης, σε βάρος μέλους της οικογένειας, σύμφωνα με τα άρθρα 6, 7, 8 και 9 του παρόντος και τα άρθρα 299 και 311 του Ποινικού Κώδικα.\n\nΗ άσκηση βίας κάθε μορφής μεταξύ των μελών της οικογένειας απαγορεύεται.\n\n1. Σε περίπτωση διαπράξεως εγκλήματος ενδοοικογενειακής βίας είναι δυνατόν, αν υπό τις συγκεκριμένες συνθήκες κρίνεται απαραίτητο για την προστασία της σωματικής και ψυχικής υγείας του θύματος, να επιβληθεί στον κατηγορούμενο από το αρμόδιο ποινικό δικαστήριο στο οποίο παραπέμπεται να δικασθεί ή από τον αρμόδιο ανακριτή ή από το δικαστικό συμβούλιο και για όσο χρονικό διάστημα απαιτείται, ο περιοριστικός όρος της απομάκρυνσης του από την οικογενειακή κατοικία, η μετοίκηση του, η απαγόρευση να προσεγγίζει τους χώρους κατοικίας ή και εργασίας του θύματος, κατοικίες στενών συγγενών του, τα εκπαιδευτήρια των παιδιών και ξενώνες φιλοξενίας.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "1. A family member who offends the dignity of another member thereof, with particularly humiliating words or acts relating to their sexual life, is punished by imprisonment up to two years.",
+      "rationale": "The framework criminalises conduct involving humiliating words or acts relating to a victim’s sexual life within the family context, which constitutes an operative prohibition/punishment of a sexual-violence/sexual-abuse-related act under the indicator’s bundled definition (including sexual harassment/abuse).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Το μέλος της οικογένειας το οποίο προσβάλλει την αξιοπρέπεια άλλου μέλους της, με ιδιαίτερα ταπεινωτικό λόγο ή έργο που ανάγεται στη γενετήσια ζωή του, τιμωρείται με φυλάκιση μέχρι δύο ετών.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. A family member who causes bodily injury or harm to the health of another member thereof, within the meaning of sentence\nIn case of exercise of physical violence against a minor, as a means of discipline in the context of their upbringing, article 1532 of the Civil Code applies.",
+      "rationale": "The text contains operative provisions addressing physical violence/bodily injury (criminal punishment for causing bodily injury/harm to health) and explicitly references physical violence against a minor, satisfying substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Το μέλος της οικογένειας το οποίο προξενεί σε άλλο μέλος αυτής σωματική κάκωση ή βλάβη της υγείας του, υπό την έννοια του εδαφίου α' της παρ.\n\nΕπί ασκήσεως σωματικής βίας σε βάρος ανηλίκου, ως μέσου σωφρονισμού στο πλαίσιο της ανατροφής του, εφαρμόζεται το άρθρο 1532 του Αστικού Κώδικα.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "2. A family member who causes fear or anxiety to another family member, by threatening them with violence or other unlawful act or omission, is punished by imprisonment.\n4. If the act of the first paragraph constitutes systematic infliction of severe physical pain or physical exhaustion, dangerous to health, or mental pain capable of causing serious mental harm, especially through prolonged isolation of the victim, imprisonment is imposed.",
+      "rationale": "The framework criminalises threatening conduct that causes fear or anxiety and also criminalises conduct causing mental pain capable of causing serious mental harm, which are operative provisions addressing psychological/emotional harm.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Το μέλος της οικογένειας το οποίο προκαλεί τρόμο ή ανησυχία σε άλλο μέλος της οικογένειας, απειλώντας το με βία ή άλλη παράνομη πράξη ή παράλειψη, τιμωρείται με φυλάκιση.\n\n4. Αν η πράξη της πρώτης παραγράφου συνιστά μεθοδευμένη πρόκληση έντονου σωματικού πόνου ή σωματικής εξάντλησης, επικίνδυνης για την υγεία, ή ψυχικού πόνου, ικανού να επιφέρει σοβαρή ψυχική βλάβη, ιδίως με την παρατεταμένη απομόνωση του θύματος, επιβάλλεται κάθειρξη.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences define, prohibit, or otherwise identify economic violence/abuse, financial deprivation, exploitation, or neglect as a form of violence, nor do they create specific legal consequences tied to economic abuse. References to material assistance or indigence relate to victim support/costs, not economic violence as a form of abuse.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention or regulate early/child marriage, FGM/cutting, honour crimes, female infanticide, or any similar harmful practice, nor do they include prevention/protection measures specifically tied to such practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of femicide/feminicide, gender-motivated killing of women, or any equivalent term, and do not establish femicide-specific aggravation, classification, or monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence offenses and procedures but do not mention trafficking in persons/human trafficking, trafficking-related exploitation, or trafficking victims as a protected group or service target.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not reference sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes. The sexual-life-related dignity offense does not establish a sexual exploitation/slavery nexus as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention cyber/online/digital forms of violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) or define/prohibit technology-facilitated violence. The provisions shown concern offline domestic violence crimes and procedures.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(b) of the above provision, is punished by imprisonment of at least one year.",
+      "rationale": "The framework contains operative criminal provisions defining domestic-violence conduct and attaching imprisonment sanctions (e.g., bodily injury/harm by a family member punished by imprisonment of at least one year). This meets the requirement of at least one form of violence being a criminal offence with a specified criminal penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1 του άρθρου 308 του Ποινικού Κώδικα, ή με συνεχή συμπεριφορά προξενεί εντελώς ελαφρά κάκωση ή βλάβη της υγείας του, με την έννοια του εδαφίου β' της παραπάνω διάταξης, τιμωρείται με φυλάκιση, τουλάχιστον, ενός έτους.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text provides for imposing restrictive conditions (removal from residence, prohibition to approach) by a competent criminal court/investigator/judicial council and indicates when the condition ceases, but it does not specify who may apply for such an order and does not define consequences for breach. Because the coding rules require all four elements (applicant, issuing authority, duration, and breach consequence) for a substantive ‘Yes’, and the alternative ‘Referenced only’ requires only a general protection statement (whereas here there is a mechanism but missing required elements), the criterion is not satisfied on the provided sentences.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention obligations of police authorities in handling domestic-violence cases (e.g., confidentiality and informing victims about assistance), but they do not designate or mandate any specific specialised unit/desk/division within police services for VAW victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text refers to competent criminal courts/investigators/judicial councils and general criminal procedure provisions, including criminal mediation, but it does not establish a specialised court/chamber, designate specialised judicial officers, or create an expedited/specialised judicial procedure specifically for VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a provision stating that Penal Code rape-related articles are replaced, but they do not provide the operative content of those replacements or any explicit statement that rape/sexual assault applies within marriage or that spousal status is not a defence. The domestic-violence provisions and references to spouses in the definition of family are insufficient under the coding rules to infer criminalisation of marital rape or removal of a spousal exemption.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "2. Police authorities that handle, within the framework of their responsibilities, cases of domestic violence are obliged, if the victim so requests, to inform the victim and the above entities, so that the necessary assistance, as the case may be, is provided immediately.",
+      "rationale": "The text obliges police authorities to inform both the victim and specified assistance-providing entities so that assistance is provided immediately, which establishes an inter-agency/service coordination/referral process between police and victim-support entities.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Οι αστυνομικές αρχές που επιλαμβάνονται, στο πλαίσιο των αρμοδιοτήτων τους, υποθέσεων ενδοοικογενειακής βίας υποχρεούνται, εφόσον το ζητήσει το θύμα, να ενημερώσουν αυτό και τους παραπάνω φορείς, ώστε να παρασχεθεί αμέσως η απαραίτητη, κατά περίπτωση, αρωγή.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address victim assistance, confidentiality, criminal procedure steps, and reporting to authorities, but do not establish or require any system/entity duty to collect, record, monitor, report, manage, or exchange data on domestic violence cases or victims (registration in criminal record is not framed as VAW data collection/monitoring).",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming or establish any gender-mainstreaming mechanism (working group, focal point, planning/budgeting integration) for implementing violence-related policies or programs.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate or provide for training/capacity building for implementing personnel. References to counseling-therapeutic programs concern alleged perpetrators, not government/service-provider training, and other provisions concern procedures and service delivery without training requirements.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention monitoring or evaluation of implementation or service delivery, nor do they establish any M&E mechanism, reporting requirement, or responsible body for assessing implementation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide for victim assistance and other procedural/criminal measures but do not include any operative provision requiring allocation of budget/funding or establishing a funding mechanism/source for implementation of response or prevention.",
+      "coverage": null,
+      "confidence": 0.89,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.89
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe victims’ entitlement to moral/material assistance from various entities and an obligation for police to inform victims and those entities, but they do not establish or recognize a designated integrated/one-stop/multidisciplinary service mechanism or coordinating unit responsible for delivering multiple services through a single mechanism.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences describe police handling domestic violence cases and informing victims about assistance entities, and mandatory reporting by school officials to prosecutors/police, but they do not establish a victim-facing reporting mechanism/service (e.g., hotline/helpline/complaint channel) for victims to report or seek emergency support; the school reporting duty is inter-institutional/third-party reporting rather than a victim-access mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. In case of commission of a crime of domestic violence, it is possible, if under the specific circumstances it is deemed necessary for the protection of the physical and mental health of the victim, to impose on the accused by the competent criminal court to which he is referred for trial or by the competent investigator or by the judicial council and for as long as required, the restrictive condition of his removal from the family residence, his relocation, the prohibition to approach the victim's residence or workplace, residences of close relatives, children's educational establishments and shelters.",
+      "rationale": "The framework provides for protective measures including removal/relocation of the accused and prohibitions on approaching specified places including shelters, which constitutes an operative provision for relocation/residential protection as a safety measure in domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Σε περίπτωση διαπράξεως εγκλήματος ενδοοικογενειακής βίας είναι δυνατόν, αν υπό τις συγκεκριμένες συνθήκες κρίνεται απαραίτητο για την προστασία της σωματικής και ψυχικής υγείας του θύματος, να επιβληθεί στον κατηγορούμενο από το αρμόδιο ποινικό δικαστήριο στο οποίο παραπέμπεται να δικασθεί ή από τον αρμόδιο ανακριτή ή από το δικαστικό συμβούλιο και για όσο χρονικό διάστημα απαιτείται, ο περιοριστικός όρος της απομάκρυνσης του από την οικογενειακή κατοικία, η μετοίκηση του, η απαγόρευση να προσεγγίζει τους χώρους κατοικίας ή και εργασίας του θύματος, κατοικίες στενών συγγενών του, τα εκπαιδευτήρια των παιδιών και ξενώνες φιλοξενίας.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text provides for victims to receive moral/material assistance and grants the benefit of indigence for court costs in certain precautionary-measures proceedings, but it does not explicitly provide legal aid/assistance/advice/representation to victims of domestic violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "a) may order the conduct of a medical expert examination on the alleged victim, in order to investigate the validity of the complaint regarding the commission of the act against them,",
+      "rationale": "The framework authorizes the prosecutor to order a medical expert examination of the alleged victim in the context of a preliminary investigation, which is an operative provision linking medical examination services to domestic-violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "2 του Κώδικα Ποινικής Δικονομίας.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "1. Victims of domestic violence are entitled to moral support and necessary material assistance from legal entities of public or private law, which operate specifically for these purposes under the supervision of the Ministry of Health and Social Solidarity, and from social services of local government organizations.",
+      "rationale": "Victims are entitled to “moral support” and assistance from entities operating specifically for these purposes, which constitutes provision/recognition of psychosocial support within victim assistance (even though the specific modalities are not detailed).",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Τα θύματα ενδοοικογενειακής βίας δικαιούνται ηθικής συμπαράστασης και της αναγκαίας υλικής συνδρομής από νομικά πρόσωπα δημοσίου ή ιδιωτικού δικαίου, που λειτουργούν ειδικά για τους σκοπούς αυτούς υπό την εποπτεία του Υπουργείου Υγείας και Κοινωνικής Αλληλεγγύης, και από κοινωνικές υπηρεσίες των οργανισμών τοπικής αυτοδιοίκησης.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention religious leaders, faith-based institutions, pastoral care, or any religious/spiritual counselling or guidance as part of victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate assistance (moral/material assistance; police informing; protective restrictions) and procedural supports (e.g., indigence for court costs), but do not establish longer-term recovery/rehabilitation/reintegration measures such as vocational, economic, housing, or reintegration support for victims.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "b) to attend a special counseling-therapeutic program for combating domestic violence at a public provider, at any place and for as long as this is deemed necessary by the competent therapists.",
+      "rationale": "As a precondition for commencing criminal mediation, the alleged perpetrator must agree to attend a special counseling-therapeutic program for combating domestic violence at a public provider, which is an operative perpetrator-focused intervention/behaviour-change measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "β) να παρακολουθήσει ειδικό συμβουλευτικό - θεραπευτικό πρόγραμμα για την αντιμετώπιση της ενδοοικογενειακής βίας σε δημόσιο φορέα, σε όποιον τόπο και για όσο χρονικό διάστημα κρίνεται τούτο αναγκαίο από τους αρμόδιους θεραπευτές.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on criminalization of domestic violence, victim assistance, confidentiality, reporting obligations for teachers, and criminal mediation/counseling-therapeutic programs for offenders. None of the candidate sentences explicitly require or provide public information, awareness-raising, communication, campaigns, or education activities specifically about violence against women/domestic violence as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence and set out criminal, procedural, and victim-support measures, but do not include any operative provisions requiring information/education/awareness activities about gender equality or women's rights, nor do they link such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text establishes legal rules on domestic violence and includes a duty for police to inform victims so assistance can be provided, it does not provide for dissemination or public education/awareness about laws and policies on violence against women/domestic violence as a prevention strategy, nor does it specify legal-awareness activities about VAW legal protections for the public or communities.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The references to educational settings concern (1) prohibiting an accused from approaching children's educational establishments as a protective/restrictive condition and (2) mandatory reporting duties for teachers/school heads when domestic violence against a student is learned. These are response/protection/reporting measures, not education-based prevention measures (e.g., curricula, school programmes, or education improvements explicitly linked to preventing violence against women).",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially related measure is an offender counseling-therapeutic program as part of criminal mediation, which is a post-incident perpetrator-focused intervention rather than a primary prevention activity engaging men and boys (or addressing masculinities/gender norms) to prevent violence against women before it occurs. No other cited sentences establish prevention programmes targeting men or boys.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "1. Victims of domestic violence are entitled to moral support and necessary material assistance from legal entities of public or private law, which operate specifically for these purposes under the supervision of the Ministry of Health and Social Solidarity, and from social services of local government organizations.\n2. Police authorities that handle, within the framework of their responsibilities, cases of domestic violence are obliged, if the victim so requests, to inform the victim and the above entities, so that the necessary assistance, as the case may be, is provided immediately.",
+      "rationale": "The policy provides that victims are entitled to support and assistance from public or private legal entities operating for these purposes, and obliges police to inform the victim and those entities so assistance is provided. This establishes an operative role for non-state (private-law) entities in victim assistance and a referral/information linkage by police, which constitutes collaboration/engagement in response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Τα θύματα ενδοοικογενειακής βίας δικαιούνται ηθικής συμπαράστασης και της αναγκαίας υλικής συνδρομής από νομικά πρόσωπα δημοσίου ή ιδιωτικού δικαίου, που λειτουργούν ειδικά για τους σκοπούς αυτούς υπό την εποπτεία του Υπουργείου Υγείας και Κοινωνικής Αλληλεγγύης, και από κοινωνικές υπηρεσίες των οργανισμών τοπικής αυτοδιοίκησης.\n\n2. Οι αστυνομικές αρχές που επιλαμβάνονται, στο πλαίσιο των αρμοδιοτήτων τους, υποθέσεων ενδοοικογενειακής βίας υποχρεούνται, εφόσον το ζητήσει το θύμα, να ενημερώσουν αυτό και τους παραπάνω φορείς, ώστε να παρασχεθεί αμέσως η απαραίτητη, κατά περίπτωση, αρωγή.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any mechanism for engaging such actors in prevention of or response to domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "1. A teacher of primary or secondary education who, in the performance of their educational work, learns or ascertains in any way that a crime of domestic violence has been committed against a student, informs, without delay, the head of the school unit.\nThe head of the school unit reports, immediately, the punishable act to the competent prosecutor, in accordance with the provisions of paragraph 1 of Article 37 of the Code of Criminal Procedure, or to the nearest police authority.",
+      "rationale": "The policy assigns specific responsibilities within the school setting: teachers must inform the head of the school unit upon learning of domestic violence against a student, and the head must report to the prosecutor or police. This is an operative provision involving education institutions in the response/referral pathway for domestic violence cases affecting students.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Εκπαιδευτικός της πρωτοβάθμιας ή δευτεροβάθμιας εκπαίδευσης ο οποίος, κατά την εκτέλεση του εκπαιδευτικού του έργου, με οποιονδήποτε τρόπο πληροφορείται ή διαπιστώνει ότι έχει διαπραχθεί σε βάρος μαθητή έγκλημα ενδοοικογενειακής βίας, ενημερώνει, χωρίς καθυστέρηση, τον διευθυντή της σχολικής μονάδας.\n\nΟ διευθυντής της σχολικής μονάδας ανακοινώνει, αμέσως, την αξιόποινη πράξη στον αρμόδιο εισαγγελέα, σύμφωνα με τις διατάξεις της παραγράφου 1 του άρθρου 37 του Κώδικα Ποινικής Δικονομίας, ή στην πλησιέστερη αστυνομική αρχή.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no reference to international organisations or any cooperation/coordination mechanism with them concerning domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations/actors or establish any media-related partnership, guideline, or mechanism for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines “family or community” for purposes of the law and provides for assistance by public/private legal entities and local government social services, it does not establish community/public participation, mobilisation, or collaboration mechanisms involving communities or members of the public in VAW prevention or response (beyond institutional duties).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "1. Victims of domestic violence are entitled to moral support and necessary material assistance from legal entities of public or private law, which operate specifically for these purposes under the supervision of the Ministry of Health and Social Solidarity, and from social services of local government organizations.\n2. Police authorities that handle, within the framework of their responsibilities, cases of domestic violence are obliged, if the victim so requests, to inform the victim and the above entities, so that the necessary assistance, as the case may be, is provided immediately.",
+      "rationale": "The policy provides that victims are entitled to assistance from legal entities of public or private law operating for these purposes, and requires police to inform the victim and those entities so assistance is provided. This creates an operative role for private-law entities (which can include private-sector actors) in delivering victim assistance and links them to police referral/information duties.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Τα θύματα ενδοοικογενειακής βίας δικαιούνται ηθικής συμπαράστασης και της αναγκαίας υλικής συνδρομής από νομικά πρόσωπα δημοσίου ή ιδιωτικού δικαίου, που λειτουργούν ειδικά για τους σκοπούς αυτούς υπό την εποπτεία του Υπουργείου Υγείας και Κοινωνικής Αλληλεγγύης, και από κοινωνικές υπηρεσίες των οργανισμών τοπικής αυτοδιοίκησης.\n\n2. Οι αστυνομικές αρχές που επιλαμβάνονται, στο πλαίσιο των αρμοδιοτήτων τους, υποθέσεων ενδοοικογενειακής βίας υποχρεούνται, εφόσον το ζητήσει το θύμα, να ενημερώσουν αυτό και τους παραπάνω φορείς, ώστε να παρασχεθεί αμέσως η απαραίτητη, κατά περίπτωση, αρωγή.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences mention that victims may receive assistance from social services of local government organizations, but they do not specify any funding or budget source coming from a local government budget.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference ministries and other state bodies (e.g., supervision by a ministry) but do not mention any national government budget allocation or funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, or any other explicit international support mechanism related to domestic violence measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences describe assistance entitlements and procedural/legal provisions (e.g., indigence/benefit for court costs), but they do not identify any funding or budget sources from other legal sources.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention provincial/regional government budgets or any funding source attributable to a provincial level of government.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 13,
+    "resolved": 13,
+    "rate": 1.0
+  }
+}

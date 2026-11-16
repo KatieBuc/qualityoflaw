@@ -1,9 +1,9 @@
 {
   "experiment_name": "first-full-run",
-  "status": "completed",
+  "status": "completed_with_errors",
   "timestamps": {
     "created_at": "2026-10-27T05:24:05.771857+00:00",
-    "updated_at": "2026-11-07T15:35:56.256476+00:00"
+    "updated_at": "2026-11-13T19:46:40.356637+00:00"
   },
   "config": {
     "translation_model": "claude-sonnet-4-5",
@@ -67,48 +67,48 @@
   },
   "file_counts": {
     "extract": {
-      "total": 228,
-      "succeeded": 0,
+      "total": 256,
+      "succeeded": 256,
       "updated": 0,
       "edited_kept": 0,
-      "skipped": 228,
+      "skipped": 0,
       "failed": 0,
       "unsupported": 0
     },
     "txt_to_md": {
-      "total": 228,
-      "succeeded": 14,
-      "skipped": 166,
+      "total": 484,
+      "succeeded": 207,
+      "skipped": 180,
       "failed": 0,
-      "no_structure": 48
+      "no_structure": 97
     },
     "translation_md": {
-      "total": 180,
-      "succeeded": 14,
-      "skipped": 166,
-      "failed": 0
+      "total": 387,
+      "succeeded": 68,
+      "skipped": 318,
+      "failed": 1
     },
     "md_to_text": {
-      "total": 166,
-      "succeeded": 0,
+      "total": 386,
+      "succeeded": 181,
       "skipped": 146,
-      "failed": 20,
+      "failed": 59,
       "clauses_lost": 0,
-      "repaired": 0,
-      "source_unaligned": 0
+      "repaired": 30,
+      "source_unaligned": 4
     },
     "storage": {
-      "total": 146,
-      "succeeded": 0,
+      "total": 327,
+      "succeeded": 181,
       "skipped": 146,
       "failed": 0
     },
     "evaluation": {
-      "total": 146,
-      "succeeded": 34,
+      "total": 327,
+      "succeeded": 181,
       "failed": 0,
-      "skipped": 112,
-      "saved_reports": 34
+      "skipped": 146,
+      "saved_reports": 181
     },
     "quality_check": {
       "total": 228,
@@ -123,14 +123,14 @@
       "skipped": 1
     },
     "validate": {
-      "total": 346,
-      "succeeded": 156,
-      "skipped": 166,
-      "failed": 24
+      "total": 773,
+      "succeeded": 327,
+      "skipped": 386,
+      "failed": 60
     }
   },
   "failures": {
-    "translation": 25,
+    "translation": 69,
     "translation_qa": 0,
     "storage": 0,
     "evaluation": 0,
@@ -139,26 +139,26 @@
   },
   "token_usage": {
     "translation_md": {
-      "prompt_tokens": 1415628,
-      "completion_tokens": 1343048,
-      "total_tokens": 2758676
+      "prompt_tokens": 5257326,
+      "completion_tokens": 7266283,
+      "total_tokens": 12523609
     },
     "evaluation": {
-      "prompt_tokens": 21151791,
-      "completion_tokens": 176756,
-      "total_tokens": 21328547
+      "prompt_tokens": 98608203,
+      "completion_tokens": 916352,
+      "total_tokens": 99524555
     }
   },
   "timing_seconds": {
-    "total": 7488.83,
-    "extract": 4.03,
-    "txt_to_md": 16.14,
-    "translation_md": 6840.82,
-    "md_to_text": 1.06,
-    "storage": 0.04,
-    "evaluation": 7479.67,
+    "total": 26235.53,
+    "extract": 10475.59,
+    "txt_to_md": 188.19,
+    "translation_md": 16042.11,
+    "md_to_text": 17.28,
+    "storage": 182.08,
+    "evaluation": 25998.08,
     "quality_check": 57.56,
     "human_review": 0.01,
-    "validate": 6.56
+    "validate": 15.51
   }
 }

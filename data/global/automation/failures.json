@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-07T14:31:18.225874+00:00",
+  "updated_at": "2026-11-13T12:29:57.109545+00:00",
   "translation": [
     {
       "filename": "141. Rwanda - DomViol - Kinyarwanda.txt",
@@ -67,6 +67,16 @@
       "at": "2026-11-02T12:23:39.578179+00:00"
     },
     {
+      "filename": "TLS_2.cleaned.md",
+      "error_type": "APITimeoutError",
+      "message": "Request timed out.",
+      "details": {
+        "message": "Request timed out."
+      },
+      "attempts": 3,
+      "at": "2026-11-12T15:16:42.635578+00:00"
+    },
+    {
       "filename": "105. Mali - DomViol - French.txt",
       "policy_file": "105. Mali - DomViol - French.txt",
       "error_type": "HeaderMismatch",
@@ -77,7 +87,7 @@
         "translated_headings": 1484
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:04.900618+00:00"
+      "at": "2026-11-13T12:29:40.434666+00:00"
     },
     {
       "filename": "110. Mexico - DomViol - Spanish.txt",
@@ -90,7 +100,7 @@
         "translated_headings": 967
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:04.960150+00:00"
+      "at": "2026-11-13T12:29:40.504122+00:00"
     },
     {
       "filename": "116. Mozambique - DomViol - Portuguese (b).txt",
@@ -103,7 +113,7 @@
         "translated_headings": 480
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.027640+00:00"
+      "at": "2026-11-13T12:29:40.577798+00:00"
     },
     {
       "filename": "120. Netherlands - DomViol - Dutch (a) - html.txt",
@@ -116,7 +126,7 @@
         "translated_headings": 19
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.066708+00:00"
+      "at": "2026-11-13T12:29:40.635422+00:00"
     },
     {
       "filename": "126. Norway - DomViol - Norwegian - html.txt",
@@ -129,7 +139,7 @@
         "translated_headings": 459
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.106518+00:00"
+      "at": "2026-11-13T12:29:40.691889+00:00"
     },
     {
       "filename": "132. Paraguay - DomViol - Spanish.txt",
@@ -142,7 +152,7 @@
         "translated_headings": 531
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.155133+00:00"
+      "at": "2026-11-13T12:29:40.832586+00:00"
     },
     {
       "filename": "145. Senegal - DomViol - French.txt",
@@ -155,7 +165,33 @@
         "translated_headings": 337
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.194710+00:00"
+      "at": "2026-11-13T12:29:40.965953+00:00"
+    },
+    {
+      "filename": "16. Belgium - DomViol - French (a).txt",
+      "policy_file": "16. Belgium - DomViol - French (a).txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 315, translation 308",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 315,
+        "translated_headings": 308
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:41.115519+00:00"
+    },
+    {
+      "filename": "172. Togo - DomViol - French.txt",
+      "policy_file": "172. Togo - DomViol - French.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 905, translation 961",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 905,
+        "translated_headings": 961
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:41.257468+00:00"
     },
     {
       "filename": "176. Turkiye - DomViol - Turkish (a).txt",
@@ -168,7 +204,7 @@
         "translated_headings": 379
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.243092+00:00"
+      "at": "2026-11-13T12:29:41.325112+00:00"
     },
     {
       "filename": "178. Ukraine - DomViol - Ukrainian (b) - html.txt",
@@ -181,7 +217,7 @@
         "translated_headings": 554
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.301182+00:00"
+      "at": "2026-11-13T12:29:41.422431+00:00"
     },
     {
       "filename": "185. Venezuela - DomViol - Spanish (a).txt",
@@ -194,7 +230,7 @@
         "translated_headings": 30
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.356178+00:00"
+      "at": "2026-11-13T12:29:41.555291+00:00"
     },
     {
       "filename": "185. Venezuela - DomViol - Spanish (b).txt",
@@ -207,7 +243,33 @@
         "translated_headings": 247
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.405446+00:00"
+      "at": "2026-11-13T12:29:41.604651+00:00"
+    },
+    {
+      "filename": "19. Bhutan - DomViol - Bhutanese.txt",
+      "policy_file": "19. Bhutan - DomViol - Bhutanese.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 102, translation 104",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 102,
+        "translated_headings": 104
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:41.664558+00:00"
+    },
+    {
+      "filename": "2. Albania - DomViol - Albanian (b).txt",
+      "policy_file": "2. Albania - DomViol - Albanian (b).txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 547, translation 546",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 547,
+        "translated_headings": 546
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:41.789277+00:00"
     },
     {
       "filename": "20. Bolivia - DomViol - Spanish (a) - html.txt",
@@ -220,7 +282,7 @@
         "translated_headings": 78
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.459080+00:00"
+      "at": "2026-11-13T12:29:41.851156+00:00"
     },
     {
       "filename": "39. Congo, Rep - DomViol - French.txt",
@@ -233,7 +295,7 @@
         "translated_headings": 322
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.520336+00:00"
+      "at": "2026-11-13T12:29:41.916686+00:00"
     },
     {
       "filename": "42. Croatia - DomViol - Croatian (a) - html.txt",
@@ -246,7 +308,7 @@
         "translated_headings": 34
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.549994+00:00"
+      "at": "2026-11-13T12:29:41.968491+00:00"
     },
     {
       "filename": "44. Czechia - DomViol - Czech (b) - html.txt",
@@ -259,7 +321,7 @@
         "translated_headings": 41
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.611318+00:00"
+      "at": "2026-11-13T12:29:42.039028+00:00"
     },
     {
       "filename": "59. France - DomViol - French - html.txt",
@@ -272,7 +334,7 @@
         "translated_headings": 25
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.665904+00:00"
+      "at": "2026-11-13T12:29:42.103138+00:00"
     },
     {
       "filename": "90. Kosovo - DomViol - Albanian.txt",
@@ -285,7 +347,7 @@
         "translated_headings": 78
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.725125+00:00"
+      "at": "2026-11-13T12:29:42.637648+00:00"
     },
     {
       "filename": "94. Latvia - DomViol - Latvian (a).txt",
@@ -298,7 +360,7 @@
         "translated_headings": 385
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.768761+00:00"
+      "at": "2026-11-13T12:29:42.711251+00:00"
     },
     {
       "filename": "94. Latvia - DomViol - Latvian (b).txt",
@@ -311,7 +373,7 @@
         "translated_headings": 716
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.843220+00:00"
+      "at": "2026-11-13T12:29:42.796588+00:00"
     },
     {
       "filename": "99. Lithuania - DomViol - Lithuanian (b).txt",
@@ -324,7 +386,514 @@
         "translated_headings": 408
       },
       "attempts": 1,
-      "at": "2026-11-05T16:29:05.898851+00:00"
+      "at": "2026-11-13T12:29:42.861776+00:00"
+    },
+    {
+      "filename": "ALB_2.txt",
+      "policy_file": "ALB_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 547, translation 546",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 547,
+        "translated_headings": 546
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:43.004668+00:00"
+    },
+    {
+      "filename": "BEL_1.txt",
+      "policy_file": "BEL_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 315, translation 282",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 315,
+        "translated_headings": 282
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:44.280333+00:00"
+    },
+    {
+      "filename": "BEL_2.txt",
+      "policy_file": "BEL_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 892, translation 891",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 892,
+        "translated_headings": 891
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:44.345739+00:00"
+    },
+    {
+      "filename": "BOL_3.txt",
+      "policy_file": "BOL_3.txt",
+      "error_type": "SourceAlignmentPartial",
+      "message": "1/800 sections have no original-language text (structure drift); evidence_original will be missing for those",
+      "details": {
+        "step": "md_to_text",
+        "unpaired": 1,
+        "total": 800
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:45.468784+00:00"
+    },
+    {
+      "filename": "BRA_1.txt",
+      "policy_file": "BRA_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 917, translation 918",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 917,
+        "translated_headings": 918
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:45.539790+00:00"
+    },
+    {
+      "filename": "BTN_1.txt",
+      "policy_file": "BTN_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 102, translation 101",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 102,
+        "translated_headings": 101
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:45.769162+00:00"
+    },
+    {
+      "filename": "CAF_1.txt",
+      "policy_file": "CAF_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 27, translation 25",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 27,
+        "translated_headings": 25
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:45.869184+00:00"
+    },
+    {
+      "filename": "COG_1.txt",
+      "policy_file": "COG_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 323, translation 319",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 323,
+        "translated_headings": 319
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:46.350616+00:00"
+    },
+    {
+      "filename": "CPV_2.txt",
+      "policy_file": "CPV_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 1089, translation 1142",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 1089,
+        "translated_headings": 1142
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:46.609124+00:00"
+    },
+    {
+      "filename": "CYP_2.txt",
+      "policy_file": "CYP_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 66, translation 65",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 66,
+        "translated_headings": 65
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:46.945613+00:00"
+    },
+    {
+      "filename": "CZE_2.txt",
+      "policy_file": "CZE_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 4, translation 20",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 4,
+        "translated_headings": 20
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:47.074359+00:00"
+    },
+    {
+      "filename": "DJI_1.txt",
+      "policy_file": "DJI_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading hierarchy differs at heading 2526: source level 4, translation level 2",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 3594,
+        "translated_headings": 3594
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:47.205753+00:00"
+    },
+    {
+      "filename": "DNK_1.txt",
+      "policy_file": "DNK_1.txt",
+      "error_type": "SourceAlignmentPartial",
+      "message": "2/401 sections have no original-language text (structure drift); evidence_original will be missing for those",
+      "details": {
+        "step": "md_to_text",
+        "unpaired": 2,
+        "total": 401
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:47.418247+00:00"
+    },
+    {
+      "filename": "DOM_1.txt",
+      "policy_file": "DOM_1.txt",
+      "error_type": "SourceAlignmentPartial",
+      "message": "1/630 sections have no original-language text (structure drift); evidence_original will be missing for those",
+      "details": {
+        "step": "md_to_text",
+        "unpaired": 1,
+        "total": 630
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:47.607816+00:00"
+    },
+    {
+      "filename": "HND_1.txt",
+      "policy_file": "HND_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 590, translation 614",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 590,
+        "translated_headings": 614
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:49.745579+00:00"
+    },
+    {
+      "filename": "HRV_2.txt",
+      "policy_file": "HRV_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 386, translation 389",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 386,
+        "translated_headings": 389
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:49.962212+00:00"
+    },
+    {
+      "filename": "HUN_2.txt",
+      "policy_file": "HUN_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 465, translation 466",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 465,
+        "translated_headings": 466
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:50.034362+00:00"
+    },
+    {
+      "filename": "LTU_2.txt",
+      "policy_file": "LTU_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 389, translation 432",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 389,
+        "translated_headings": 432
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:51.271573+00:00"
+    },
+    {
+      "filename": "LVA_1.txt",
+      "policy_file": "LVA_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 386, translation 388",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 386,
+        "translated_headings": 388
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:51.452001+00:00"
+    },
+    {
+      "filename": "LVA_2.txt",
+      "policy_file": "LVA_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 713, translation 721",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 713,
+        "translated_headings": 721
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:51.516414+00:00"
+    },
+    {
+      "filename": "MEX_1.txt",
+      "policy_file": "MEX_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 917, translation 918",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 917,
+        "translated_headings": 918
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:51.896099+00:00"
+    },
+    {
+      "filename": "MEX_4.txt",
+      "policy_file": "MEX_4.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 748, translation 781",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 748,
+        "translated_headings": 781
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:52.104639+00:00"
+    },
+    {
+      "filename": "MKD_1.txt",
+      "policy_file": "MKD_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 113, translation 119",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 113,
+        "translated_headings": 119
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:52.196814+00:00"
+    },
+    {
+      "filename": "MLI_1.txt",
+      "policy_file": "MLI_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 1486, translation 1484",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 1486,
+        "translated_headings": 1484
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:52.377962+00:00"
+    },
+    {
+      "filename": "MLT_2.txt",
+      "policy_file": "MLT_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 179, translation 178",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 179,
+        "translated_headings": 178
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:52.509574+00:00"
+    },
+    {
+      "filename": "MOZ_2.txt",
+      "policy_file": "MOZ_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 467, translation 471",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 467,
+        "translated_headings": 471
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:52.824906+00:00"
+    },
+    {
+      "filename": "PAN_1.txt",
+      "policy_file": "PAN_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 91, translation 114",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 91,
+        "translated_headings": 114
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:53.825538+00:00"
+    },
+    {
+      "filename": "PAN_3.txt",
+      "policy_file": "PAN_3.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 716, translation 737",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 716,
+        "translated_headings": 737
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:53.904620+00:00"
+    },
+    {
+      "filename": "RWA_1.txt",
+      "policy_file": "RWA_1.txt",
+      "error_type": "SourceAlignmentPartial",
+      "message": "28/56 sections have no original-language text (structure drift); evidence_original will be missing for those",
+      "details": {
+        "step": "md_to_text",
+        "unpaired": 28,
+        "total": 56
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:54.761917+00:00"
+    },
+    {
+      "filename": "SEN_1.txt",
+      "policy_file": "SEN_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 343, translation 351",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 343,
+        "translated_headings": 351
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:54.868604+00:00"
+    },
+    {
+      "filename": "SVN_2.txt",
+      "policy_file": "SVN_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 109, translation 132",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 109,
+        "translated_headings": 132
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:55.536500+00:00"
+    },
+    {
+      "filename": "TCD_2.txt",
+      "policy_file": "TCD_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 695, translation 701",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 695,
+        "translated_headings": 701
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:55.761882+00:00"
+    },
+    {
+      "filename": "TGO_1.txt",
+      "policy_file": "TGO_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 905, translation 961",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 905,
+        "translated_headings": 961
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:55.898481+00:00"
+    },
+    {
+      "filename": "TUR_1.txt",
+      "policy_file": "TUR_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 349, translation 376",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 349,
+        "translated_headings": 376
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:56.192550+00:00"
+    },
+    {
+      "filename": "UKR_2.txt",
+      "policy_file": "UKR_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 533, translation 543",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 533,
+        "translated_headings": 543
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:56.565065+00:00"
+    },
+    {
+      "filename": "URY_1.txt",
+      "policy_file": "URY_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 5, translation 6",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 5,
+        "translated_headings": 6
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:56.620720+00:00"
+    },
+    {
+      "filename": "URY_2.txt",
+      "policy_file": "URY_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 13, translation 14",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 13,
+        "translated_headings": 14
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:56.675314+00:00"
+    },
+    {
+      "filename": "USA_1.txt",
+      "policy_file": "USA_1.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 397, translation 396",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 397,
+        "translated_headings": 396
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:56.810512+00:00"
+    },
+    {
+      "filename": "VEN_2.txt",
+      "policy_file": "VEN_2.txt",
+      "error_type": "HeaderMismatch",
+      "message": "Markdown headers do not match: heading count differs: source 248, translation 245",
+      "details": {
+        "step": "md_to_text",
+        "source_headings": 248,
+        "translated_headings": 245
+      },
+      "attempts": 1,
+      "at": "2026-11-13T12:29:57.109507+00:00"
     }
   ],
   "translation_qa": [],

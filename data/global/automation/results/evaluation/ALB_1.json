@@ -1,0 +1,975 @@
+{
+  "policy_file": "ALB_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T13:15:33.946470+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "2. \"Domestic violence\" is any act of violence, as defined in point 1, of this article, which occurs within the family or household unit, exercised between family members, as defined in point 7, of this article, who are or have been in a family relationship, regardless of the fact whether the abuser shares or has shared the same residence with the victim.\n1. The court, as a protective measure against domestic violence, immediately orders the removal of the abuser from the residence for a specified period of time, when the victim and the abuser live in the same shelter.",
+      "rationale": "The text contains an operative definition of “Domestic violence” and provides operative protective measures ordered by the court specifically “against domestic violence,” which constitutes substantive legal coverage (not merely a preambular reference).",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "2.“Dhunënëfamilje”ështëçdoaktdhune,ipërcaktuarsipaspikës1,tëkëtijneni,qëndodh brenda familjes ose njësisë shtëpiake, e ushtruar ndërmjet pjesëtarëve të familjes, të përcaktuar në pikën 7, të këtij neni, që janë ose kanë qenë në marrëdhënie familjare, pavarësisht nga fakti nëse dhunuesindanosekandarëtënjëjtënbanesëmeviktimën.\n\n1. Gjykata, si masë mbrojtëse të dhunës në familje, urdhëron menjëherë largimin e dhunuesit nga banesa për një afat kohor të caktuar, kur viktima dhe dhunuesi banojnë në të njëjtën strehë.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "c) provides for the establishment of crisis management centers for cases of sexual violence, to ensure the possibility of functioning of rooms that serve for emergencies at hospitals where the victim is treated.",
+      "rationale": "The framework includes an operative duty for the health ministry to establish crisis management centers for cases of sexual violence, which is a substantive response/service measure addressing sexual violence within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) parashikon ngritjen e qendrave të menaxhimit të krizës, për rastet e dhunës seksuale, që të sigurojnë mundësinë e funksionimit të dhomave, që shërbejnë për emergjenca pranë spitaleve ku viktima trajtohet.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. \"Violence\" is any action or inaction of one person against another person, which results in harm to physical, moral, psychological, sexual, social, economic integrity.",
+      "rationale": "The operative definition of “Violence” explicitly includes harm to “physical” integrity, thereby substantively covering physical violence within the scope of the law’s operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. “Dhunë” është çdo veprim ose mosveprim i një personi ndaj një personi tjetër, që sjell si pasojëcenimtëintegritetitfizik,moral,psikologjik,seksual,social,ekonomik.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "1. \"Violence\" is any action or inaction of one person against another person, which results in harm to physical, moral, psychological, sexual, social, economic integrity.",
+      "rationale": "The operative definition of “Violence” explicitly includes harm to “psychological” integrity, which substantively addresses psychological violence within the framework’s scope provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. “Dhunë” është çdo veprim ose mosveprim i një personi ndaj një personi tjetër, që sjell si pasojëcenimtëintegritetitfizik,moral,psikologjik,seksual,social,ekonomik.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "1. \"Violence\" is any action or inaction of one person against another person, which results in harm to physical, moral, psychological, sexual, social, economic integrity.",
+      "rationale": "The operative definition of “Violence” includes harm to “economic” integrity, which constitutes substantive inclusion of economic harm/abuse as a form of violence covered by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. “Dhunë” është çdo veprim ose mosveprim i një personi ndaj një personi tjetër, që sjell si pasojëcenimtëintegritetitfizik,moral,psikologjik,seksual,social,ekonomik.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no mention of harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor any operative provisions addressing them.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish any femicide-specific prevention, monitoring, or aggravation provisions.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention human trafficking/trafficking in persons or trafficking victims, and the provisions shown focus on domestic violence mechanisms without trafficking-specific definitions, prohibitions, or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While “sexual violence” is mentioned (e.g., crisis management centers), the provided text does not mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not reference cyber/online/digital forms of violence (e.g., cyber harassment, online sexual exploitation) or define/prohibit technology-facilitated violence; they address domestic violence generally without a technology nexus.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "c) notice that violation of the court decision on issuing the immediate protection order constitutes a criminal offense, within the meaning of article 320 of the Criminal Code; ç) Repealed;",
+      "rationale": "The text specifies that violation of an immediate protection order constitutes a criminal offense under the Criminal Code, establishing a criminal consequence linked to domestic-violence-related protective measures (even though it does not define underlying violence offences or penalties for violence itself).",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) njoftimin se shkelja e vendimit të gjykatës për lëshimin e urdhrit të menjëhershëm të mbrojtjes përbën vepër penale, në kuptim të nenit 320 të Kodit Penal; ç) Shfuqizuar;",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. The request for a protection order may be submitted by:\n1. The competent authority for the issuance of protection orders in the case of domestic violence is the court of general jurisdiction of the first instance.\nb) the duration of the measure, which cannot be longer than 12 months, but with the right of extension;\nc) notification that violation of the protection order, issued by court decision, constitutes a criminal offense within the meaning of article 320 of the Penal Code; ç) notification of the right to appeal against the protection order.",
+      "rationale": "The framework provides a protection order mechanism with (i) who may apply (victim, lawyer/representative, police/prosecution), (ii) issuing authority (court of general jurisdiction of first instance), (iii) duration (up to 12 months with extension), and (iv) a defined consequence for breach (breach constitutes a criminal offense).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Kërkesën për urdhër mbrojtjeje mundta paraqesin:\n\n1. Organi kompetent për lëshimin e urdhrave mbrojtës në rastin e dhunës në familje është gjykata e juridiksionit të përgjithshëm e shkallës së parë.\n\nb) kohëzgjatjen e masës, e cila nuk mund të jetë më e gjatë se 12 muaj, por me të drejtë shtyrjeje;\n\nc) njoftimin se shkelja e urdhrit të mbrojtjes, të lëshuar me vendim gjykate, përbën vepër penale në kuptim të nenit 320 të Kodit Penal; ç) njoftimin për të drejtën e ankimit ndajurdhrit të mbrojtjes.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "a) establishment of special sectors for the prevention and fight against domestic violence at police directorates;",
+      "rationale": "The text mandates the establishment of special sectors at police directorates for prevention and fight against domestic violence, which constitutes a designated specialised unit within police services for handling such cases.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) krijimin e sektorëve të veçantë për parandalimin dhe luftën kundër dhunës në familje pranë drejtorive të policisë;",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "a) of a minor, within 24 hours after submission of the request;\nb) of other subjects of violence in family relationships, within 48 hours after submission of the request.",
+      "rationale": "The framework establishes an expedited judicial procedure for immediate protection orders, requiring the court to decide within 24 hours for minors and within 48 hours for other subjects, which is a special/fast-track procedure for domestic-violence-related cases.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) të një të mituri, brenda 24 orëve pas parashtrimit të kërkesës;\n\nb) të subjekteve të tjera të dhunës në marrëdhëniet familjare, brenda 48 orëve pas parashtrimit të kërkesës.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define domestic violence broadly and include spouses/intimate partners as family members, but they do not expressly criminalise marital rape, state that rape/sexual assault provisions apply regardless of marital status, or remove any spousal exemption from criminal liability for sexual violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "5. \"Coordinated Mechanism for Referral of domestic violence cases\" (hereinafter MKR) is the organized network of responsible institutions at local level for prevention, protection, support and rehabilitation of victims of domestic violence.\n8. The mechanism for coordinating the work between responsible authorities for referral of cases of violence in family relations, as well as the manner of its procedure for support and rehabilitation of victims of violence are determined by decision of the Council of Ministers.",
+      "rationale": "The text defines a formal coordinated referral mechanism as an organized network of responsible institutions at local level, and further specifies that the coordination mechanism and its procedures are determined by a Council of Ministers decision, indicating an established coordination mechanism rather than a mere aspiration to coordinate.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. “Mekanizmi i Koordinuar i Referimit të rasteve të dhunës në familje” (më poshtë MKR) është rrjeti i organizuar i institucioneve përgjegjëse në nivel vendor për parandalimin, mbrojtjen, mbështetjendherehabilitimineviktimavetëdhunësnëfamilje.\n\n8. Mekanizmi i bashkërendimit të punës ndërmjet autoriteteve përgjegjëse për referimin e rasteve të dhunës në marrëdhëniet familjare, si dhe mënyra e procedimit të tij për mbështetjen dhe rehabilitimin e viktimave të dhunës përcaktohen me vendim të Këshillit të Ministrave.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "d) coordinating work on collecting and compiling statistical data on domestic violence cases, including analysis, publication and annual reporting to the responsible parliamentary committee/subcommittee for gender equality issues and prevention of violence against women.\nc) to record domestic violence cases in the relevant medical documentation approved by the Ministry of Health; ç) to provide the victim also with the relevant medical report;\nc) supervises the functioning of the system of providing legal aid to victims of domestic violence, according to the rules defined by the legislation in force for legal aid guaranteed by the state; ç) cooperates with the High Judicial Council to define rules for the creation of a special database for domestic violence cases in courts and ensures the unification of the registration of these cases;",
+      "rationale": "The framework assigns explicit duties to collect/compile statistical data on domestic violence cases (including analysis, publication, and annual reporting), requires recording domestic violence cases in medical documentation, and refers to defining rules for creating a special database for domestic violence cases in courts—together meeting the requirement to mandate and assign responsibility for data collection/management functions.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "d)bashkërendiminepunëspërmbajtjendhembledhjenetëdhënavestatistikore,përrastete dhunës në familje, duke përfshirë dhe analizimin, publikimin dhe raportimin vjetor pranë komisionit përgjegjës parlamentar/nënkomisionin për çështjet e barazisë gjinore dhe të parandalimit të dhunës ndajgrave.\n\nc) për të evidentuar rastet e dhunës në familje në dokumentacionin përkatës mjekësor të miratuar nga Ministria e Shëndetësisë; ç) për të pajisur edhe viktimën me raportin mjekësor përkatës;\n\nc) mbikëqyr funksionimin e sistemit të ofrimit të ndihmës juridike për viktimat e dhunës në familje, sipas rregullave të përcaktuara nga legjislacioni në fuqi për ndihmën juridike të garantuar nga shteti; ç)bashkëpunonmeKëshillineLartëGjyqësor,përpërcaktiminerregullavepërkrijiminenjë baze të dhënash të posaçme për çështjet e dhunës në familje në gjykata dhe siguron unifikimin e regjistrimittëkëtyreçështjeve;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references a ministry responsible for gender equality issues and combating domestic violence, none of the provided sentences explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, or mainstreaming in planning/budgeting) for implementing VAW policies/programs.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "b) training of State Police employees who will handle domestic violence cases, with the aim of increasing capacities in identifying domestic violence cases, risk assessment and interviewing the victim and the abuser, and with other aspects related to the implementation of the obligations provided by this law; b/1) approval, by joint instruction with the ministry responsible for gender equality issues and the fight against domestic violence, of the model and procedures for risk assessment for domestic violence cases.\na) organizes training and specialization for medical staff, psychologists and social workers in the field of domestic violence, also preparing a list of trained and specialized professionals in this field, in cooperation with orders established according to legislation in force;\nc) supporting the establishment of support structures, in cooperation with the referral mechanism, for coordination, implementation, monitoring and evaluation of policies and measures to prevent and combat all forms of violence, as well as providing them with all necessary infrastructure, in accordance also with the principle of \"reasonable accommodation\", which serves to support and fulfill all needs for victims of domestic violence, including financial assistance, as well as medical and social services, according to legislation in force; ç) organizing training for prevention and treatment of domestic violence issues for social service workers who provide services at every local government unit, State Police structures, medical staff and for employees of licensed NGOs for providing social services.",
+      "rationale": "The framework explicitly mandates or provides for training/capacity building for implementing personnel, including training State Police employees handling domestic violence cases, organizing training/specialization for medical staff/psychologists/social workers, and organizing training for social service workers, police structures, medical staff, and NGO employees providing social services.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) trajnimin e punonjësve të Policisë së Shtetit, që do të trajtojnë rastet e dhunës në familje, me qëllim rritjen e kapaciteteve në identifikimin e rasteve të dhunës në familje, vlerësimin e riskut dhe intervistimin e viktimës e të dhunuesit dhe me aspekte të tjera të lidhura me zbatimin e detyrimeve të parashikuara nga ky ligj; b/1) miratimin, me udhëzim të përbashkët me ministrinë përgjegjëse për çështjet e barazisë gjinore dhe luftës kundër dhunës në familje, të modelit dhe të procedurave për vlerësimin e riskut për rastet e dhunës në familje.\n\nMinistriapërgjegjësepërshëndetësinëkryenedhekëtodetyra: a)organizontrajnimedhespecializimepërstafinmjekësor,psikologjiketëpunonjësvesociale në fushën e dhunës në familje, duke përgatitur edhe një listë të profesionistëve të trajnuar e të specializuarnëkëtofusha,nëbashkëpunimmeurdhratengritursipaslegjislacionitnëfuqi;\n\nc) mbështetjen në ngritjen e strukturave ndihmëse, në bashkëpunim me mekanizmin e referimit, për bashkërendimin, zbatimin, monitorimin dhe vlerësimin e politikave e të masave për të parandaluar dhe luftuar të gjitha format e dhunës, si dhe plotësimin e tyre me gjithë infrastrukturën e nevojshme, në përputhje edhe me parimin e “përshtatjes së arsyeshme”, që shërben për një mbështetje e plotësim të të gjitha nevojave për viktimat e dhunës në familje, përfshirë këtu asistencë financiare,sidheshërbimemjekësoreesociale,sipaslegjislacionitnëfuqi; ç) organizimin e trajnimeve për parandalimin dhe trajtimin e çështjeve të dhunës në familje për punonjësit e shërbimeve sociale, të cilët ofrojnë shërbime, pranë çdo njësie të vetëqeverisjes vendore,strukturatePolicisësëShtetit,stafitmjekësordhepërpunonjësiteOJF-vetëlicencuarapër ofrimin e shërbimeve sociale.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "c) supporting the establishment of support structures, in cooperation with the referral mechanism, for coordination, implementation, monitoring and evaluation of policies and measures to prevent and combat all forms of violence, as well as providing them with all necessary infrastructure, in accordance also with the principle of \"reasonable accommodation\", which serves to support and fulfill all needs for victims of domestic violence, including financial assistance, as well as medical and social services, according to legislation in force; ç) organizing training for prevention and treatment of domestic violence issues for social service workers who provide services at every local government unit, State Police structures, medical staff and for employees of licensed NGOs for providing social services.\ni) coordinating and monitoring the establishment and functioning of social care services for victims of domestic violence, to be provided at local government units.\n3/1 During the duration of the court decision for the IPO/PO, the office of social services of the local self-government unit monitors the respect of the protection order by the parties and every 60 days prepares a report, for which, in each case, it notifies the State Police.",
+      "rationale": "The text includes operative provisions that assign monitoring functions related to implementation/service delivery: it references monitoring and evaluation of policies and measures, assigns coordination/monitoring of establishment and functioning of social care services, and requires the local social services office to monitor respect of protection orders and prepare periodic reports (every 60 days) notifying the State Police.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) mbështetjen në ngritjen e strukturave ndihmëse, në bashkëpunim me mekanizmin e referimit, për bashkërendimin, zbatimin, monitorimin dhe vlerësimin e politikave e të masave për të parandaluar dhe luftuar të gjitha format e dhunës, si dhe plotësimin e tyre me gjithë infrastrukturën e nevojshme, në përputhje edhe me parimin e “përshtatjes së arsyeshme”, që shërben për një mbështetje e plotësim të të gjitha nevojave për viktimat e dhunës në familje, përfshirë këtu asistencë financiare,sidheshërbimemjekësoreesociale,sipaslegjislacionitnëfuqi; ç) organizimin e trajnimeve për parandalimin dhe trajtimin e çështjeve të dhunës në familje për punonjësit e shërbimeve sociale, të cilët ofrojnë shërbime, pranë çdo njësie të vetëqeverisjes vendore,strukturatePolicisësëShtetit,stafitmjekësordhepërpunonjësiteOJF-vetëlicencuarapër ofrimin e shërbimeve sociale.\n\ni) koordinimin dhe monitorimin e ngritjes dhe të funksionimit të shërbimeve të përkujdesjes shoqërore për viktimat e dhunës në familje, që do të ofrohen pranë njësive të vetëqeverisjes vendore.\n\n3/1 Gjatë kohëzgjatjes së vendimit gjyqësor për UMM/UM-në, zyra e shërbimeve sociale të njësisë së vetëqeverisjes vendore monitoron respektimin e urdhrit të mbrojtjes nga palët dhe çdo 60 ditë përgatit një raport, për të cilin, në çdo rast, vë në dijeni Policinë e Shtetit.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "The ministry responsible for housing issues supports with funding the local self-government units for providing specialized housing, according to the legislation in force for social housing.",
+      "rationale": "The text states that the ministry responsible for housing issues supports local self-government units with funding to provide specialized housing, which constitutes an operative funding provision supporting implementation of protection-related services (specialized housing) under the domestic violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ministriapërgjegjësepërçështjetestrehimit,mbështetmefinancimenjësitëevetëqeverisjes vendorepërsiguriminebanesavetëspecializuara,sipaslegjislacionitnëfuqipërstrehiminsocial.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "5. \"Coordinated Mechanism for Referral of domestic violence cases\" (hereinafter MKR) is the organized network of responsible institutions at local level for prevention, protection, support and rehabilitation of victims of domestic violence.\n8. The mechanism for coordinating the work between responsible authorities for referral of cases of violence in family relations, as well as the manner of its procedure for support and rehabilitation of victims of violence are determined by decision of the Council of Ministers.",
+      "rationale": "The framework defines a \"Coordinated Mechanism for Referral of domestic violence cases\" as an organized network of responsible institutions for prevention, protection, support and rehabilitation, and further provides that the mechanism for coordinating work between responsible authorities for referral and support/rehabilitation is determined by a Council of Ministers decision—together recognizing an integrated/coordinated service mechanism for victims of domestic violence (with special attention to women elsewhere in the law).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. “Mekanizmi i Koordinuar i Referimit të rasteve të dhunës në familje” (më poshtë MKR) është rrjeti i organizuar i institucioneve përgjegjëse në nivel vendor për parandalimin, mbrojtjen, mbështetjendherehabilitimineviktimavetëdhunësnëfamilje.\n\n8. Mekanizmi i bashkërendimit të punës ndërmjet autoriteteve përgjegjëse për referimin e rasteve të dhunës në marrëdhëniet familjare, si dhe mënyra e procedimit të tij për mbështetjen dhe rehabilitimin e viktimave të dhunës përcaktohen me vendim të Këshillit të Ministrave.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "1. In case of domestic violence, the victim may address by means of a request to the nearest police station (of the area where he/she lives or is located), the respective local unit (commune, municipality), the health center of the area where he/she lives or is located, or with a request-complaint to the district court of his/her residence, his/her location or that of the abuser, to take the necessary measures.\n2. The responsible authorities have the obligation to respond to every notification made by the victim or other persons indicated in this law, in cases of violence or threat of violence or also in cases of violation of the protection order or immediate protection order.",
+      "rationale": "The law provides an operative help-seeking/reporting pathway by specifying that victims may address requests to the nearest police station, local unit, health center, or court, and it obligates responsible authorities to respond to every notification made by the victim or other persons, indicating a designated mechanism for receiving reports/requests and triggering assistance/protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Në rast të dhunës në familje, viktima mund t’i drejtohet me anë të një kërkese stacionit të policisë më të afërt (të zonës ku banon ose ndodhet), njësisë përkatëse vendore (komunë, bashki), qendrës shëndetësore të zonës ku banon apo ndodhet ose me kërkesë-padi gjykatës së rrethit të vendbanimit, vendndodhjes së sajose të dhunuesit, për të marrë masat e nevojshme.\n\n2. Autoritetet përgjegjëse kanë detyrimin t’i përgjigjen çdo njoftimi të bërë nga viktima apo personat e tjerë të treguar në këtë ligj, në rastet e dhunës apo kërcënimit për dhunë ose dhe në rastet e shkeljes së urdhrit të mbrojtjes apo urdhrit të menjëhershëm të mbrojtjes.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "2. This protection implies assistance for temporary shelter, transport towards safe shelter or towards requested services, accompaniment towards emergency or necessary medical services or towards protection services for domestic violence victims.\nd) by immediately prohibiting the defendant (abuser) from approaching the house, workplace, residence of the family of origin or residence of the future couple or other persons and furthermore the children's school, or places which are frequented more by the victim, except in cases when the frequenting is done for work reasons; dh) by immediately placing the victim or victims and minors in temporary shelters, taking into account in each case the highest interest, that of the minor;",
+      "rationale": "The framework explicitly includes assistance for temporary shelter and transport to safe shelter as part of guaranteed protection, and it provides for placing victims (and minors) in temporary shelters as a protective measure, thereby providing for shelter/safe accommodation for victims of domestic violence (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Kjo mbrojtje nënkupton asistencën për strehim të përkohshëm, transportin drejt një strehimi të sigurt ose drejt shërbimeve të kërkuara, shoqërimin drejt urgjencës ose shërbimeve mjekësoretëdomosdoshmeosepranëshërbimevetëmbrojtjessëviktimavetëdhunësnëfamilje.\n\nd) duke ndaluar menjëherë të paditurin (dhunuesin) që t’i afrohet shtëpisë, vendit të punës, banesës së familjes së origjinës apo banesës së çiftit të ardhshëm ose të personave të tjerë dhe për më tepër shkollës së fëmijëve, ose vendeve të cilat frekuentohen më tepër nga viktima, me përjashtim të rasteve kur frekuentimibëhet për arsye pune; dh) duke vendosur menjëherë viktimën ose viktimat dhe të miturit në strehime të përkohshme, duke mbajtur parasysh në çdo rast interesin më të lartë, atë të të miturit;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "3. For the drafting of the lawsuit, preparation of documents and representation in the court proceedings, the applicant is assisted by a lawyer who provides secondary legal aid, in accordance with the conditions and rules provided by the legislation in force for legal aid guaranteed by the state.\nc) supervises the functioning of the system of providing legal aid to victims of domestic violence, according to the rules defined by the legislation in force for legal aid guaranteed by the state; ç) cooperates with the High Judicial Council to define rules for the creation of a special database for domestic violence cases in courts and ensures the unification of the registration of these cases;",
+      "rationale": "The law provides that applicants are assisted by a lawyer providing secondary legal aid for drafting documents and representation in court proceedings, and it also assigns the justice ministry a role in supervising the functioning of the legal aid system for victims of domestic violence, establishing legal assistance/legal aid for victims (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Për hartimin e kërkesëpadisë, përgatitjen e akteve dhe përfaqësimin në procesin gjyqësor, kërkuesi asistohet nga një avokat që ofron ndihmën juridike dytësore, në përputhje me kushtet dhe rregullat e parashikuara nga legjislacioni në fuqi për ndihmën juridike të garantuar nga shteti.\n\nc) mbikëqyr funksionimin e sistemit të ofrimit të ndihmës juridike për viktimat e dhunës në familje, sipas rregullave të përcaktuara nga legjislacioni në fuqi për ndihmën juridike të garantuar nga shteti; ç)bashkëpunonmeKëshillineLartëGjyqësor,përpërcaktiminerregullavepërkrijiminenjë baze të dhënash të posaçme për çështjet e dhunës në familje në gjykata dhe siguron unifikimin e regjistrimittëkëtyreçështjeve;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "The ministry responsible for health ensures medical assistance in the family, in emergency services, family doctor and in health centers at local self-government units:\na) to provide at all times medical, social and psychological assistance to victims of domestic violence;\nc) provides for the establishment of crisis management centers for cases of sexual violence, to ensure the possibility of functioning of rooms that serve for emergencies at hospitals where the victim is treated.",
+      "rationale": "The framework assigns the ministry responsible for health duties to ensure medical assistance and examinations for victims of domestic violence, including provision of medical reports and referral, and it provides for establishment of crisis management centers for cases of sexual violence, demonstrating an operative health/medical response linked to violence victims.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Ministria përgjegjëse për shëndetësinë siguron ndihmën mjekësore në familje, në shërbimet e urgjencës, të mjekut të familjes dhe në qendrat shëndetësore pranë njësive të vetëqeverisjes vendore:\n\na) për të ofruar në çdo kohë ndihmë mjekësore, sociale e psikologjike për viktimat e dhunës në familje;\n\nc) parashikon ngritjen e qendrave të menaxhimit të krizës, për rastet e dhunës seksuale, që të sigurojnë mundësinë e funksionimit të dhomave, që shërbejnë për emergjenca pranë spitaleve ku viktima trajtohet.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "a) to provide at all times medical, social and psychological assistance to victims of domestic violence;\ndh) preparation by the social worker for domestic violence issues at the local self-government unit and the needs assessment and referral unit, in cooperation with the Coordinated Mechanism for Referral of domestic violence cases, of an individual intervention plan that contains the measures and necessary services to be taken to protect the victim from ongoing violence, provision of immediate services and minimization of the consequences of violence and a report on the mental health and psychosocial condition of the victim.\nk) by ordering competent bodies, social services of the respective units of local self-government and/or organizations that provide services, that, as appropriate, support with psychosocial, health and financial assistance persons abused in the family, as well as to monitor compliance with protection orders by the parties, submitting relevant reports to the local coordinator for referral of cases of violence in family relationships;",
+      "rationale": "The law includes psychological assistance for victims of domestic violence within health-sector duties, requires an individual intervention plan (prepared by a social worker in cooperation with the referral mechanism) including a report on the victim’s mental health and psychosocial condition, and allows protective measures ordering psychosocial support—together providing psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) për të ofruar në çdo kohë ndihmë mjekësore, sociale e psikologjike për viktimat e dhunës në familje;\n\ndh) hartimit nga punonjësi social për çështjet e dhunës në familje pranë njësisë së vetëqeverisjes vendore dhe njësisë së vlerësimit të nevojave e referimit, në bashkëpunim me Mekanizmin e Koordinuar të Referimit të rasteve të dhunës në familje, të një plani individual të ndërhyrjes që përmban masat dhe shërbimet e nevojshme që duhen marrë për të mbrojtur viktimën nga dhuna në vazhdimësi, ofrimin e shërbimeve të menjëhershme dhe minimizimin e pasojave të dhunës dhe të një raportipër shëndetin mendor e gjendjen psikosociale të viktimës.\n\nk)dukeurdhëruarorganetkompetente,shërbimetsocialetënjësivepërkatësetëvetëqeverisjes vendore dhe/ose organizatat që ofrojnë shërbime, që, sipas rastit, të mbështesin me ndihmë psikosociale, shëndetësore e financiare personat e dhunuar në familje, si dhe të monitorojnë respektimineurdhravetëmbrojtjesngapalët,dukeparaqiturraportetpërkatësepërparakoordinatorit vendorpërreferiminerastevetëdhunësnëmarrëdhënietfamiljare;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "b) establishment of social and rehabilitation centers for victims and provision of services for them; coordination of work with existing centers, giving priority to centers specialized in the respective fields and emergency centers for immediate treatment of domestic violence victims;\nll) by including the victim of domestic violence in rehabilitation programs; m) repealed m/1) repealed",
+      "rationale": "The framework provides for establishment of social and rehabilitation centers for victims and provision of services for them, and it also includes the possibility of including the victim in rehabilitation programs as a protective measure, indicating longer-term recovery/rehabilitation support for victims of domestic violence (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) ngritjen e qendrave sociale e të rehabilitimit për viktimat dhe ofrimin e shërbimeve për to; koordinimin e punës me qendrat ekzistuese, duke u dhënë përparësi qendrave të specializuara në fushat përkatëse dhe qendrave të emergjencës për trajtimin e menjëhershëm të viktimave të dhunës nëfamilje;\n\nll) duke përfshirë viktimën e dhunës në familje në programe rehabilitimi; m)shfuqizuar m/1)shfuqizuar",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "1. In the protection order, issued by court decision, the perpetrator is ordered to participate in psychosocial rehabilitation programs and/or in parenting skills programs, organized by public or private entities.",
+      "rationale": "The law provides that, in a protection order, the perpetrator is ordered to participate in psychosocial rehabilitation programs and/or parenting skills programs, which are perpetrator-focused intervention/rehabilitation programmes linked to domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Në urdhrin e mbrojtjes, të lëshuar me vendim gjykate, urdhërohet dhunuesi të marrë pjesë në programe rehabilitimi psikosociale dhe/ose në programe të aftësimit prindëror, të organizuara nga subjekte publike ose private.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "f) taking measures for educating the younger generation with mentalities and rules of good behavior, as well as prohibition of violence in family relations;\nb) prepares school textbooks and other supplementary materials for educating pupils and/or students with the mindsets of prohibiting violence in family relationships;",
+      "rationale": "The text includes operative duties to educate the younger generation and to develop educational materials aimed at prohibiting violence in family relationships, which is a form of violence affecting women and is framed within the law’s prevention purpose.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "f) marrjen e masave për edukimin e brezit të ri me mendësitë dhe rregullat e sjelljes së mirë, sidhe të ndalimit të dhunës në marrëdhëniet familjare;\n\nb) përgatit tekste shkollore dhe materiale të tjera plotësuese për edukimin e nxënësve dhe/ose studentëve me mendësitë e ndalimit të dhunës në marrëdhëniet familjare;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on domestic violence prevention, training of professionals, and educating youth to prohibit violence in family relationships, but they do not require information/education activities specifically about gender equality, equal rights of women and men, or women’s rights, nor do they explicitly link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes informing victims about measures to be taken under the law and institutions to contact, it does not provide for public dissemination/education about laws and policies on violence against women/domestic violence as a primary prevention strategy; it is framed as victim information in response/protection rather than public legal-awareness prevention.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "a) drafts curricula for secondary and higher schools on family conduct rules;\nb) prepares school textbooks and other supplementary materials for educating pupils and/or students with the mindsets of prohibiting violence in family relationships;",
+      "rationale": "The framework assigns responsibilities to education authorities to draft curricula and prepare textbooks/materials aimed at educating students with mindsets prohibiting violence in family relationships, explicitly using formal education content as a prevention-oriented measure.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) harton programet mësimore për shkollat e mesme dhe të larta për rregullat e sjelljes në familje;\n\nb) përgatit tekste shkollore dhe materiale të tjera plotësuese për edukimin e nxënësve dhe/ose studentëve me mendësitë e ndalimit të dhunës në marrëdhëniet familjare;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include prevention activities specifically targeting men or boys (e.g., programmes engaging men/boys, masculinity or gender-norm change). References to “younger generation” or to abusers are not framed as engaging men/boys specifically to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "e) supporting and supervising the creation of rehabilitation centers for perpetrators of domestic violence; ë) licensing various NGOs that will provide social services for victims and abusers;",
+      "rationale": "The text includes an operative provision assigning the main responsible authority the duty of licensing NGOs that will provide social services for victims and abusers, which establishes a formal mechanism for NGO participation in the response to domestic violence (a form of VAW).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) mbështetjen dhe mbikëqyrjen e krijimit të qendrave të rehabilitimit për shkaktarët e dhunës në marrëdhëniet familjare; ë) licencimin e OJF-ve të ndryshme që do të ofrojnë shërbime sociale për viktimat dhe dhunuesit;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no mention of religious leaders/organisations or traditional/cultural leaders/organisations being engaged, partnered with, or included in any formal mechanism related to preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "a) drafts curricula for secondary and higher schools on family conduct rules;\nb) prepares school textbooks and other supplementary materials for educating pupils and/or students with the mindsets of prohibiting violence in family relationships;",
+      "rationale": "The operative provisions assign the ministry responsible for education duties to draft curricula for secondary and higher schools and prepare textbooks/materials aimed at educating pupils/students with mindsets prohibiting violence in family relationships, establishing engagement with education institutions for prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) harton programet mësimore për shkollat e mesme dhe të larta për rregullat e sjelljes në familje;\n\nb) përgatit tekste shkollore dhe materiale të tjera plotësuese për edukimin e nxënësve dhe/ose studentëve me mendësitë e ndalimit të dhunës në marrëdhëniet familjare;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant reference is that the law is based on international conventions; this cites international instruments but does not establish or require cooperation with international organisations or create an operative collaboration mechanism.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention media organisations, journalists, broadcasters, or any media engagement mechanism for awareness-raising or prevention/response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text allows any person to notify authorities of domestic violence, the coding rules specify not to infer community engagement merely from reporting provisions, and there is no operative mechanism establishing community participation or collaboration in prevention/response.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions that rehabilitation programs may be organized by public or private entities and that employers may be ordered to pay amounts to beneficiaries, but it does not establish or require collaboration/engagement with businesses or private-sector actors as partners in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe duties of local self-government units and mention that a ministry may fund local units, but they do not specify local government budget as a funding/budget source (i.e., no statement that local units fund activities from their own budgets).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "b) financing or co-financing projects that aim to protect and consolidate the family, as well as care for victims of domestic violence;",
+      "rationale": "The policy assigns the main responsible national authority a duty to finance or co-finance projects for protection/care of domestic violence victims, indicating national-level government funding as a source.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) financimin ose bashkëfinancimin e projekteve, të cilat kanë për qëllim mbrojtjen dhe konsolidimin e familjes, sidhe kujdesin ndajviktimave të dhunës në marrëdhëniet familjare;",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "1. This law is based on the principles enshrined in the Constitution of the Republic of Albania, in the United Nations Convention \"On the Elimination of All Forms of Discrimination against Women\", the Council of Europe Convention \"On preventing and combating violence against women and domestic violence\" and other international acts ratified by the Republic of Albania.",
+      "rationale": "The policy references UN and Council of Europe conventions as part of the law’s applicable international legal basis, which meets the coding rule allowing international institutions/mechanisms as part of the legal foundation to count as international involvement, even without explicit funding details.",
+      "coverage": "Referenced only",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Ky ligj bazohet në parimet e sanksionuara në Kushtetutën e Republikës së Shqipërisë, në Konventën e Organizatës së Kombeve të Bashkuara “Për eliminimin e të gjitha formave të diskriminimit ndaj grave”, Konventën e Këshillit të Evropës, “Për parandalimin dhe luftën kundër dhunës ndaj grave dhe dhunës në familje” dhe në aktet e tjera ndërkombëtare të ratifikuara nga RepublikaeShqipërisë.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions financing/co-financing and ministry funding support, it does not identify any distinct 'other legal sources' of funding (e.g., earmarked funds, fees, fines, private sector, or other non-budget legal revenue sources) as a budget/funding source.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not mention any provincial/regional government budget as a funding source; they refer to national ministries and local self-government units, but not an intermediate provincial budget level.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 28,
+    "resolved": 28,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "policy_file": "POL_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:27:28.000822+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "2) domestic violence – this shall mean a single or repeated intentional act or omission violating the rights or personal interests of the persons referred to in point 1, in particular exposing those persons to danger of loss of life, health, violating their dignity, bodily integrity, freedom, including sexual freedom, causing damage to their physical or mental health, as well as causing suffering and moral harm to persons affected by violence.\n1. A person affected by domestic violence shall be provided with free assistance, in particular in the form of:\n1. If a family member jointly occupying a dwelling, by their behavior consisting of the use of domestic violence, makes cohabitation particularly burdensome, the person affected by violence may demand that the court oblige them to vacate the dwelling.",
+      "rationale": "The text contains an operative definition of “domestic violence” and establishes operative measures and remedies, including free assistance for persons affected and a court-ordered obligation for the perpetrator to vacate the dwelling.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) przemocy w rodzinie – należy przez to rozumieć jednorazowe albo powtarzające się umyślne działanie lub zaniechanie naruszające prawa lub dobra osobiste osób wymienionych w pkt 1, w szczególności narażające te osoby na niebezpieczeństwo utraty życia, zdrowia, naruszające ich godność, nietykalność cielesną, wolność, w tym seksualną, powodujące szkody na ich zdrowiu fizycznym lub psychicznym, a także wywołujące cierpienia i krzywdy moralne u osób dotkniętych przemocą.\n\n1. Osobie dotkniętej przemocą w rodzinie udziela się bezpłatnej pomocy, w szczególności w formie:\n\n1. Jeżeli członek rodziny wspólnie zajmujący mieszkanie, swoim zachowaniem polegającym na stosowaniu przemocy w rodzinie czyni szczególnie uciążliwym wspólne zamieszkiwanie, osoba dotknięta przemocą może żądać, aby sąd zobowiązał go do opuszczenia mieszkania.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual violence/rape/sexual assault/sexual abuse/sexual harassment as such, nor do they define or list sexual violence as a covered category with legal consequences; the only related phrase is “including sexual freedom” within the definition of domestic violence, which does not explicitly identify sexual violence as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not explicitly mention physical violence/assault/battery/bodily harm as a form/category of violence; references to “bodily integrity” and “bodily harm” appear within the domestic-violence context but do not explicitly identify physical violence as required by the indicator’s rules.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not explicitly mention psychological/emotional/mental violence or abuse as a form/category of violence; while “psychological” appears as a type of counselling and “mental health” appears in the domestic-violence definition, this does not explicitly identify psychological violence as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.68,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.68
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention economic/financial abuse, economic exploitation, deprivation of resources, or neglect as a form of violence, nor do they link economic control to violence against women; housing assistance is mentioned but not framed as economic violence/abuse.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of harmful practices such as child/early marriage, FGM, honour crimes, or female infanticide, and no operative provisions addressing such practices.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they include any related aggravating-factor, prevention, or monitoring provisions specific to femicide.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention human trafficking/trafficking in persons or trafficking victims, and do not define, prohibit, or provide services specific to trafficking.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation or sexual slavery (or equivalent terms), and do not connect any exploitation concept to a sexual purpose.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention cyber/online/digital forms of violence or harassment; they concern domestic-violence programs, procedures, and administrative provisions without any technology-facilitated violence component.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define “domestic violence” and reference the Penal Code and ex officio prosecuted crimes, but they do not define any specific VAW/domestic-violence offence elements as a criminal offence with an attached sanction (imprisonment/fine/other criminal penalty), nor do they even generally state that domestic violence is punishable. The text focuses on assistance measures, reporting duties, civil court eviction, and procedural/administrative mechanisms.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions protection measures such as preventing the perpetrator from using shared accommodation and prohibiting contact/approaching, and it provides a civil court mechanism to oblige a violent family member to vacate a dwelling. However, the retrieved sentences do not specify all required elements for a protection/restraining order under the coding rules—particularly a defined duration and a defined consequence for breach. Therefore, the criterion is not met on the provided excerpts.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Police are mentioned as recipients of notifications and as participants in the “Blue Cards” procedure and interdisciplinary teams, but no sentence designates or mandates a specific specialised unit/desk/division within police services for VAW/domestic-violence victims, nor even a general statement that police must provide adequate services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference courts in general (e.g., a victim may demand the court order a perpetrator to vacate a dwelling; guardianship court notification; court action on probation-related motions), including some timing language for a hearing. But they do not establish a specialised court/chamber/judicial officer for VAW cases or a specialised/fast-track judicial procedure specifically for VAW beyond ordinary court handling described here.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a broad definition of domestic violence that mentions “sexual freedom,” but there is no operative provision expressly criminalising rape/sexual violence within marriage, stating that spousal status is not a defence, or otherwise removing a marital exemption for sexual offences. Under the coding rules, general references to sexual freedom within domestic violence are insufficient.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "2. The interdisciplinary team is established by the commune head, mayor or city president.\n3. The interdisciplinary team consists of representatives of:\n2. The task of the interdisciplinary team is to integrate and coordinate the activities of entities referred to in Article 9a paragraphs 3 and 5, and specialists in the field of preventing domestic violence, in particular by:",
+      "rationale": "The framework establishes a formal multi-agency coordination mechanism via an interdisciplinary team created by the municipality executive, composed of multiple sectors (e.g., social assistance, police, education, health care, NGOs), with an explicit mandate to integrate and coordinate activities of relevant entities.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Zespół interdyscyplinarny powołuje wójt, burmistrz albo prezydent miasta.\n\n3. W skład zespołu interdyscyplinarnego wchodzą przedstawiciele:\n\n2. Zadaniem zespołu interdyscyplinarnego jest integrowanie i koordynowanie działań podmiotów, o których mowa w art. 9a ust. 3 i 5, oraz specjalistów w zakresie przeciwdziałania przemocy w rodzinie, w szczególności przez:",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1.2) Members of the interdisciplinary team and working groups to the extent necessary for the implementation\nof tasks referred to in Art. 9b, process data:\n6.3) The administrator of data processed on the basis of the provisions of this Article is the social welfare center providing organizational and technical support to the interdisciplinary team.",
+      "rationale": "The framework assigns responsibility for processing and administering personal data related to domestic violence cases by specifying that members of interdisciplinary teams/working groups process defined categories of data and designating the social welfare center as the data administrator for such processing.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "1.2) Członkowie zespołu interdyscyplinarnego oraz grup roboczych w zakresie niezbędnym do realizacji\n\nzadań, o których mowa w art. 9b, przetwarzają dane:\n\n6.3) Administratorem danych przetwarzanych na podstawie przepisów niniejszego artykułu jest ośrodek pomocy społecznej zapewniający obsługę organizacyjno-techniczną zespołu interdyscyplinarnego.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish domestic-violence programs, coordinators, and monitoring/coordination bodies, but do not explicitly require or establish gender mainstreaming as an institutional mechanism (nor a gender mainstreaming focal point/working group) for implementing women’s protection or VAW policies.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "4) organizing training for persons implementing tasks related to preventing domestic violence.\n5) developing and issuing at least once every two years guidelines for conducting training in the field of preventing domestic violence;",
+      "rationale": "The framework provides for training for implementing personnel by assigning the voivodeship self-government the task of organizing training for persons implementing domestic-violence-related tasks, and by requiring the minister to develop and issue guidelines for conducting training in preventing domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) organizowanie szkoleń dla osób realizujących zadania związane z przeciwdziałaniem przemocy w rodzinie.\n\n5) opracowanie oraz wydawanie co najmniej raz na dwa lata wytycznych do prowadzenia szkoleń w zakresie przeciwdziałania przemocy w rodzinie;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "1. A Monitoring Team for Counteracting Domestic Violence is established, hereinafter referred to as the \"Team\", as an opinion-giving and advisory body to the minister competent for social security.\n2) monitoring actions in the field of counteracting domestic violence;\nThe Council of Ministers submits annually to the Sejm and Senate of the Republic of Poland, by",
+      "rationale": "The framework establishes a specific monitoring mechanism (a Monitoring Team) with monitoring tasks, and also requires formal reporting on implementation of the National Program to the legislature, which together constitute an institutionalized monitoring/reporting arrangement for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Tworzy się Zespół Monitorujący do spraw Przeciwdziałania Przemocy w Rodzinie, zwany dalej „Zespołem”, jako organ opiniodawczo-doradczy ministra właściwego do spraw zabezpieczenia społecznego.\n\n2) monitorowanie działań w zakresie przeciwdziałania przemocy w rodzinie;\n\nRada Ministrów składa corocznie Sejmowi i Senatowi Rzeczypospolitej Polskiej, w terminie do dnia",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "5. Funds for the implementation and service of the tasks referred to in paragraph 4 are provided by the state budget.",
+      "rationale": "The framework contains a binding provision specifying that funds for implementation and servicing of certain domestic-violence-related tasks are provided by the state budget, which constitutes a required budget/funding allocation from a specified source.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Środki na realizację i obsługę zadań, o których mowa w ust. 4, zapewnia budżet państwa.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "2. The task of the interdisciplinary team is to integrate and coordinate the activities of entities referred to in Article 9a paragraphs 3 and 5, and specialists in the field of preventing domestic violence, in particular by:\n1) developing and implementing an assistance plan in individual cases of domestic violence;",
+      "rationale": "The Act establishes an interdisciplinary team whose task is to integrate and coordinate the activities of multiple entities involved in domestic-violence prevention/response, and working groups develop and implement an assistance plan in individual cases—together constituting an operative, multidisciplinary coordination mechanism for victim support (even if not framed as a single physical one-stop center).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Zadaniem zespołu interdyscyplinarnego jest integrowanie i koordynowanie działań podmiotów, o których mowa w art. 9a ust. 3 i 5, oraz specjalistów w zakresie przeciwdziałania przemocy w rodzinie, w szczególności przez:\n\n1) opracowanie i realizacja planu pomocy w indywidualnych przypadkach wystąpienia przemocy w rodzinie;",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "4. Initiation of the \"Blue Cards\" procedure takes place by completing the \"Blue Card\" form in the case of suspicion, in the course of official or professional activities, of the use of violence against family members or as a result of a report made by a family member or by a person witnessing domestic violence.",
+      "rationale": "The Act provides an operative reporting mechanism via initiation of the \"Blue Cards\" procedure, which can be triggered by a report made by a family member (including the affected person) or a witness, creating a formal channel to report domestic violence and trigger intervention.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Wszczęcie procedury „Niebieskie Karty” następuje przez wypełnienie formularza „Niebieska Karta” w przypadku powzięcia, w toku prowadzonych czynności służbowych lub zawodowych, podejrzenia stosowania przemocy wobec członków rodziny lub w wyniku zgłoszenia dokonanego przez członka rodziny lub przez osobę będącą świadkiem przemocy w rodzinie.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "4) providing a person affected by domestic violence with safe shelter in a specialised support centre for victims of domestic violence;",
+      "rationale": "The Act explicitly provides for safe shelter for a person affected by domestic violence in a specialised support centre, which is an accommodation-based protection measure for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) zapewnienia osobie dotkniętej przemocą w rodzinie bezpiecznego schronienia w specjalistycznym ośrodku wsparcia dla ofiar przemocy w rodzinie;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1) medical, psychological, legal, social, vocational and family counselling;",
+      "rationale": "The Act provides that a person affected by domestic violence shall receive free assistance including legal counselling, which constitutes an operative legal-assistance service for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) poradnictwa medycznego, psychologicznego, prawnego, socjalnego, zawodowego i rodzinnego;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1) medical, psychological, legal, social, vocational and family counselling;\n5) medical examination to determine the causes and type of bodily harm related to the use of domestic violence and issuing a medical certificate in this regard;",
+      "rationale": "The Act provides medical-related assistance to persons affected by domestic violence, including medical counselling and a medical examination to determine bodily harm related to domestic violence (with issuance of a medical certificate), which are explicit violence-linked health services.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) poradnictwa medycznego, psychologicznego, prawnego, socjalnego, zawodowego i rodzinnego;\n\n5) badania lekarskiego w celu ustalenia przyczyn i rodzaju uszkodzeń ciała związanych z użyciem przemocy w rodzinie oraz wydania zaświadczenia lekarskiego w tym przedmiocie;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "1) medical, psychological, legal, social, vocational and family counselling;\n2) crisis intervention and support;",
+      "rationale": "The Act provides free assistance to persons affected by domestic violence including psychological counselling and crisis intervention/support, which are psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.91,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.91
+      },
+      "coverage_confidence": 0.89,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.89
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) poradnictwa medycznego, psychologicznego, prawnego, socjalnego, zawodowego i rodzinnego;\n\n2) interwencji kryzysowej i wsparcia;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act mentions cooperation with churches and religious associations in providing assistance, the candidate sentences do not expressly provide religious/spiritual counselling, pastoral care, or faith-based guidance as a victim-support service.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "1) medical, psychological, legal, social, vocational and family counselling;\n6) providing a person affected by domestic violence who has no legal title to the premises occupied jointly with the perpetrator of violence with assistance in obtaining housing.",
+      "rationale": "The Act provides assistance that goes beyond immediate emergency response, including vocational counselling and assistance in obtaining housing for persons affected by domestic violence, which are longer-term recovery/reintegration supports.",
+      "coverage": "Substantive",
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) poradnictwa medycznego, psychologicznego, prawnego, socjalnego, zawodowego i rodzinnego;\n\n6) zapewnienia osobie dotkniętej przemocą w rodzinie, która nie ma tytułu prawnego do zajmowanego wspólnie ze sprawcą przemocy lokalu, pomocy w uzyskaniu mieszkania.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "2) developing and implementing correctional and educational programs for persons using domestic violence.",
+      "rationale": "The Act assigns responsibility for developing and implementing correctional and educational programs for persons using domestic violence, which are perpetrator-focused behaviour-change/intervention programmes.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) opracowywanie i realizacja programów oddziaływań korekcyjno-edukacyjnych dla osób stosujących przemoc w rodzinie.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "3) raising public awareness about the causes and effects of domestic violence and promoting educational methods without the use of violence;",
+      "rationale": "The operative provisions require a national program to include raising public awareness about the causes and effects of domestic violence and promoting educational methods without violence, which constitutes an explicit awareness/education activity directed at violence (domestic violence) as a prevention-related measure.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) podnoszenia świadomości społecznej na temat przyczyn i skutków przemocy w rodzinie oraz promowania metod wychowawczych bez użycia przemocy;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on domestic violence prevention, awareness of its causes/effects, and assistance options, but do not provide education/awareness activities specifically about gender equality, women’s rights, or non-discrimination against women, nor link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes dissemination of information about assistance possibilities and raising awareness about domestic violence generally, it does not specify that the information/education concerns laws, regulations, policies, or legal protections related to violence against women/domestic violence, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention educational activities (e.g., promoting educational methods without violence; educational activities to strengthen parental competences) but do not explicitly identify formal education institutions, curricula, teaching materials, or education-system quality improvements as a prevention measure for violence against women; the references are general and family-focused rather than school/curriculum-based VAW prevention.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text provides for correctional and educational interventions toward persons using domestic violence, but it does not establish primary prevention activities that explicitly engage men and boys (as men/boys) to prevent violence against women or to change masculinities/gender norms; perpetrator-focused interventions after violence are explicitly excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "1. Government and local government administration bodies cooperate with non-governmental organizations and churches and religious associations in the field of providing assistance to persons affected by violence, influencing persons using violence and raising public awareness of the causes and effects of domestic violence.",
+      "rationale": "The cited provision explicitly requires government and local government bodies to cooperate with non-governmental organizations in providing assistance to persons affected by violence, influencing perpetrators, and raising public awareness about domestic violence, which constitutes an operative collaboration mechanism linked to prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Organy administracji rządowej i samorządowej współdziałają z organizacjami pozarządowymi oraz kościołami i związkami wyznaniowymi w zakresie udzielania pomocy osobom dotkniętym przemocą, oddziaływania na osoby stosujące przemoc oraz podnoszenia świadomości społecznej na temat przyczyn i skutków przemocy w rodzinie.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "Yes",
+      "evidence": "1. Government and local government administration bodies cooperate with non-governmental organizations and churches and religious associations in the field of providing assistance to persons affected by violence, influencing persons using violence and raising public awareness of the causes and effects of domestic violence.",
+      "rationale": "The framework contains an operative provision stating that government and local government bodies cooperate with churches and religious associations in assistance, perpetrator influence, and awareness-raising regarding domestic violence, meeting the criterion for substantive engagement with religious organizations on VAW-related prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Organy administracji rządowej i samorządowej współdziałają z organizacjami pozarządowymi oraz kościołami i związkami wyznaniowymi w zakresie udzielania pomocy osobom dotkniętym przemocą, oddziaływania na osoby stosujące przemoc oraz podnoszenia świadomości społecznej na temat przyczyn i skutków przemocy w rodzinie.",
+      "evidence_original_aligned": true
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While education is mentioned as a sector represented in interdisciplinary teams and in the Blue Cards procedure, the candidate sentences do not explicitly establish or require engagement/collaboration with education institutions (e.g., schools/universities) as institutions, nor do they set out a partnership mechanism between government and education institutions for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international organisations or establish any cooperation mechanism with international or regional bodies concerning violence against women/domestic violence; references are limited to domestic actors and internal structures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to raising public awareness and disseminating information, but they do not identify media organisations/actors as partners or establish any media-specific engagement mechanism related to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a recommendation that witnesses should notify authorities/another entity, and they include general awareness-raising provisions, but they do not establish community/public participation mechanisms or identify communities/members of the public as partners in prevention/response beyond reporting (which the coding rules exclude as sufficient).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private companies, or other private-sector actors, nor do they establish any public-private collaboration mechanism related to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe tasks assigned to municipalities, districts, and voivodeship self-government, and mention state financial support, but they do not explicitly identify local government budgets (e.g., municipal/district/voivodeship budgets) as a funding source.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "5. Funds for the implementation and service of the tasks referred to in paragraph 4 are provided by the state budget.\n3. Members of the Team are entitled to leave from work to participate in Team meetings and are entitled to reimbursement of travel costs from the state budget from the part administered by the minister competent for social security.",
+      "rationale": "The policy explicitly states that funds for certain government administration tasks are provided by the state budget and also provides for reimbursement of travel costs from the state budget, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Środki na realizację i obsługę zadań, o których mowa w ust. 4, zapewnia budżet państwa.\n\n3. Członkowie Zespołu korzystają ze zwolnień w pracy w celu uczestniczenia w posiedzeniach Zespołu i przysługuje im zwrot kosztów podróży ze środków budżetu państwa z części, której dysponentem jest minister właściwy do spraw zabezpieczenia społecznego.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference domestic institutions and funding (e.g., state budget, minister financing) and cooperation with domestic NGOs/churches, but do not explicitly mention any international donors, foreign aid, UN agencies, international organizations, or other international assistance for domestic violence/VAW measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text mentions state budget funding and describes tasks and cooperation mechanisms, but it does not identify any other legal sources of funding (e.g., earmarked funds, private sector, fees, special funds) as explicit budget/funding sources.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text assigns tasks to the voivodeship self-government, it does not explicitly state that a provincial/voivodeship budget is a funding source; the only explicit budget source mentioned is the state budget.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 18,
+    "resolved": 18,
+    "rate": 1.0
+  }
+}

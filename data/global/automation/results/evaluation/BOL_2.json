@@ -1,0 +1,993 @@
+{
+  "policy_file": "BOL_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:17:33.229785+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(FAMILY OR DOMESTIC VIOLENCE).",
+      "rationale": "The framework explicitly criminalises “Family or Domestic Violence” as a named offense in the Criminal Code, defining covered relationships and prescribing imprisonment, which is an operative, legally consequential provision.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "(VIOLENCIA FAMILIAR O DOMÉSTICA).",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(VIOLACIÓN).\n(SEXUAL HARASSMENT).",
+      "rationale": "The framework includes operative criminal provisions addressing rape and sexual harassment, each with defined conduct and penalties, demonstrating substantive legal coverage of sexual violence (including harassment as bundled in this indicator).",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "(VIOLACIÓN).\n\n(ACOSO SEXUAL).",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. Physical Violence.\nIt is any action that causes injuries and/or bodily harm, internal, external or both, temporary or permanent, that manifests immediately or in the long term, using or not using physical force, weapons or any other means.",
+      "rationale": "The law’s operative classification of violence explicitly defines “Physical Violence,” establishing it as a covered form of violence against women within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Violencia Física.\n\nEs toda acción que ocasiona lesiones y/o daño corporal, interno, externo o ambos, temporal o permanente, que se manifiesta de forma inmediata o en el largo plazo, empleando o no fuerza física, armas o cualquier otro medio.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "3. Psychological Violence.\nIt is the set of systematic actions of devaluation, intimidation and control of the behavior and decisions of women, which result in the diminishment of their self-esteem, depression, psychological instability, disorientation and even suicide.",
+      "rationale": "The law explicitly defines “Psychological Violence” as a form of violence against women in its operative list of types of violence, indicating substantive legal recognition and coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Violencia Psicológica.\n\nEs el conjunto de acciones sistemáticas de desvalorización, intimidación y control del comportamiento, y decisiones de las mujeres, que tienen como consecuencia la disminución de su autoestima, depresión, inestabilidad psicológica, desorientación e incluso el suicidio.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "10. Patrimonial and Economic Violence.\nIt is any action or omission that by affecting the woman's own and/or marital property, causes damage or impairment of her patrimony, assets or resources; controls or limits her economic income and the disposition thereof, or deprives her of the indispensable means to live.\n(ECONOMIC VIOLENCE).",
+      "rationale": "The framework defines “Patrimonial and Economic Violence” as a form of violence and also criminalises “Economic Violence” with specified conduct and penalties, providing operative legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "10. Violencia Patrimonial y Económica.\n\nEs toda acción u omisión que al afectar los bienes propios y/o gananciales de la mujer, ocasiona daño o menoscabo de su patrimonio, valores o recursos; controla o limita sus ingresos económicos y la disposición de los mismos, o la priva de los medios indispensables para vivir.\n\n(VIOLENCIA ECONÓMICA).",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention or regulate early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices; references to feminicide, forced sterilization, and cultural practices appear but do not constitute the specified harmful-practices categories under the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "(FEMINICIDE).",
+      "rationale": "The framework explicitly creates and defines the criminal offense of “FEMINICIDE” with a specified penalty, which is an operative substantive provision.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "(FEMINICIDIO).",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "8. When the death is connected to the crime of trafficking or smuggling of persons;",
+      "rationale": "The framework explicitly references “trafficking or smuggling of persons” as a circumstance connected to feminicide, demonstrating that trafficking is mentioned in operative criminal-law text (even if not fully defined here).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "8. Cuando la muerte sea conexa al delito de trata o tráfico de personas;",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "2. Subjects one or more persons to forced prostitution.",
+      "rationale": "The framework criminalises conduct including “forced prostitution” within an operative criminal provision, which directly establishes a sexual-exploitation nexus.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Someta a una o más personas a prostitución forzada.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference technology only in the context of investigation methods or media obligations, and do not define, prohibit, or recognise cyber/digital/online violence as a form of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Anyone who kills a woman in any of the following circumstances shall be punished with a sentence of imprisonment of thirty (30) years without right to pardon:\nWhoever physically, psychologically or sexually assaults within the cases comprised in numerals 1 to 4 of this Article shall incur a sentence of imprisonment from two (2) to four (4) years, provided it does not constitute another crime.",
+      "rationale": "The cited provisions incorporate new criminal offences into the Criminal Code and explicitly attach imprisonment sanctions to forms of violence against women (e.g., feminicide; family/domestic violence), satisfying the requirement for at least one VAW form to be criminalised with a specified penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Se sancionará con la pena de presidio de treinta (30) años sin derecho a indulto, a quien mate a una mujer, en cualquiera de las siguientes circunstancias:\n\nQuien agrediere físicamente, psicológica o sexualmente dentro los casos comprendidos en el numeral 1 al 4 del presente Artículo incurrirá en pena de reclusión de dos (2) a cuatro (4) años, siempre que no constituya otro delito.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "The protection measures that the competent authority may issue are the following:\n5. To sanction non-compliance with judicial orders or resolutions, issued by their court;",
+      "rationale": "The framework provides for protection/restriction measures that a competent authority may issue, including restraining-type measures, and it specifies that sentencing judges can sanction non-compliance with judicial orders/resolutions. However, the candidate sentences do not clearly specify the full application process (who applies), duration, and breach consequence details required for a fully specified protection order mechanism.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las medidas de protección que podrá dictar la autoridad competente son las siguientes:\n\n5. Sancionar el incumplimiento de las órdenes o resoluciones judiciales, emitidas por su juzgado;",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "The Special Force for the Fight Against Violence is created, as a specialized body of the Bolivian Police in charge of prevention, assistance and investigation, identification and apprehension of those allegedly responsible for acts of violence towards women and the family, under the functional direction of the Public Prosecutor's Office, in coordination with public and private entities.",
+      "rationale": "The policy explicitly creates a specialized body within the Bolivian Police (Special Force for the Fight Against Violence) with a defined mandate to prevent, assist, and investigate acts of violence against women and the family, which meets the criterion for a designated specialised police unit handling VAW cases.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Se crea la Fuerza Especial de Lucha Contra la Violencia, como organismo especializado de la Policía Boliviana encargado de la prevención, auxilio e investigación, identificación y aprehensión de los presuntos responsables de hechos de violencia hacia las mujeres y la familia, bajo la dirección funcional del Ministerio Público, en coordinación con entidades públicas y privadas.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "The Council of the Magistracy shall create and implement public subject-matter courts against violence against women, according to an order of priorities and needs defined according to the caseload.\nSentencing judges on matters of violence against women have jurisdiction to:",
+      "rationale": "The framework mandates the creation and implementation of subject-matter courts against violence against women and also defines jurisdiction for sentencing judges on matters of violence against women, indicating a specialised judicial mechanism for VAW cases.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Consejo de la Magistratura creará e implementará los juzgados públicos de materia contra la violencia hacia las mujeres, conforme a un orden de prioridades y necesidades definidas de acuerdo a la carga procesal.\n\nLas juezas y jueces de sentencia en materia de violencia contra las mujeres, tienen competencia para:",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework criminalises rape generally and includes provisions referencing spouses/partners (e.g., as an aggravating circumstance or in a separate offence concerning forced acts during consensual relations), the candidate sentences do not expressly state that rape/sexual assault provisions apply within marriage or remove any spousal exemption from liability for rape. Under the coding rules, marital rape cannot be inferred from general rape criminalisation or domestic violence provisions alone.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "The Governing Entity shall be in charge of the Plurinational Comprehensive System for the Prevention, Care, Punishment and Eradication of Gender-Based Violence – SIPPASE; likewise, said Governing Entity shall coordinate the implementation of comprehensive policies for prevention, care, punishment and eradication of violence against women, both at the central level and in the Autonomous Territorial Entities.\nThe Governing Entity shall be in charge of the Plurinational Comprehensive System for the Prevention, Care, Punishment and Eradication of Gender-Based Violence – SIPPASE, which reorganizes the entire comprehensive care system for women in situations of violence and the information from public and private services, which shall be registered in a single registry on gender-based violence.",
+      "rationale": "The text designates the Ministry of Justice and Institutional Transparency as the Governing Entity responsible for coordination and places it in charge of SIPPASE, a comprehensive system that reorganizes services and information, indicating a formal institutional coordination mechanism across sectors/levels for implementing the law.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Ente Rector tendrá a su cargo el Sistema Integral Plurinacional de Prevención, Atención, Sanción y Erradicación de la Violencia en razón de Género – SIPPASE; asimismo, dicho Ente Rector coordinará la realización de políticas integrales de prevención, atención, sanción y erradicación de la violencia hacia las mujeres, tanto en el nivel central y las Entidades Territoriales Autónomas.\n\nI. El Ente Rector tendrá a su cargo el Sistema Integral Plurinacional de Prevención, Atención, Sanción y Erradicación de la Violencia en razón de Género – SIPPASE, que reorganiza todo el sistema de atención integral a las mujeres en situación de violencia y la información de los servicios públicos y privados, que se inscribirá en un registro único sobre la violencia en razón de género.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The Governing Entity shall be in charge of the Plurinational Comprehensive System for the Prevention, Care, Punishment and Eradication of Gender-Based Violence – SIPPASE, which reorganizes the entire comprehensive care system for women in situations of violence and the information from public and private services, which shall be registered in a single registry on gender-based violence.\nAll information registered in this system shall be forwarded to the National Institute of Statistics for its processing and dissemination, in accordance with jointly developed indicators, with a human rights and women's rights approach, disaggregated at least by sex, age and municipality.",
+      "rationale": "The framework establishes SIPPASE and specifies that information from public and private services will be registered in a single registry on gender-based violence, with onward transmission to the National Institute of Statistics for processing and dissemination, which constitutes an explicit data/information system and related responsibilities.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. El Ente Rector tendrá a su cargo el Sistema Integral Plurinacional de Prevención, Atención, Sanción y Erradicación de la Violencia en razón de Género – SIPPASE, que reorganiza todo el sistema de atención integral a las mujeres en situación de violencia y la información de los servicios públicos y privados, que se inscribirá en un registro único sobre la violencia en razón de género.\n\nToda la información registrada en este sistema, será derivada al Instituto Nacional de Estadística para su procesamiento y difusión, conforme a indicadores elaborados de forma conjunta, con enfoque de derechos humanos y de las mujeres, desagregados al menos por sexo, edad y municipio.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference gender equality, gender equity, and use of a gender approach in specific sectors (e.g., education curriculum; health protocols) and define gender-sensitive budgets, but they do not explicitly establish or require gender mainstreaming as an institutional implementation mechanism (e.g., mainstreaming mandate, focal points, or mainstreaming coordination structure).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The Organs of the State, the Public Prosecutor's Office and Forensic Investigations Institute, the Bolivian Police, the Ombudsman's Office, the Armed Forces, the Attorney General's Office, the Plurinational School of Public Management, the State School of Judges, the Autonomous Territorial Entities and all other public entities or those providing public services, within the scope of their respective competences, shall adopt and develop specific training programs relating to the culture against violence, equality and non-discrimination based on sex and on gender equity, among others, which must be permanently updated and shall be applied to all personnel, regardless of their hierarchy, without exception and with mandatory character.",
+      "rationale": "The framework mandates that state organs and multiple public entities adopt and develop specific, mandatory training programs (permanently updated and applied to all personnel), which directly constitutes required training/capacity building for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los Órganos del Estado, el Ministerio Público e Instituto de Investigaciones Forenses, la Policía Boliviana, la Defensoría del Pueblo, las Fuerzas Armadas, la Procuraduría General del Estado, la Escuela de Gestión Pública Plurinacional, la Escuela de Jueces del Estado, las Entidades Territoriales Autónomas y toda otra entidad pública o que preste servicios públicos, en el ámbito de sus respectivas competencias, adoptarán y desarrollarán programas de formación específica relativos a la cultura contra la violencia, igualdad y no discriminación por razón de sexo y sobre equidad de género, entre otros, los cuales deberán ser permanentemente actualizados y serán aplicados a todo el personal, independientemente de su jerarquía, sin excepción y con carácter obligatorio.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The Ministry of Justice and Institutional Transparency, within the framework of its competences and powers, is the Governing Entity responsible for coordination, articulation and monitoring of the effective application and compliance with this Law.\nThe Ministry of Justice and Institutional Transparency shall submit an annual report to the Plurinational Legislative Assembly on the progress and compliance with this Law.",
+      "rationale": "The framework assigns the Governing Entity responsibility for monitoring effective application and compliance with the law and requires submission of an annual report to the Plurinational Legislative Assembly on progress and compliance, establishing a concrete monitoring/reporting mechanism for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Ministerio de Justicia y Transparencia Institucional, en el marco de sus competencias y atribuciones es el Ente Rector responsable de coordinación, articulación y vigilancia de la aplicación efectiva y cumplimiento de la presente Ley.\n\nMinisterio de Justicia y Transparencia Institucional, rendirá un informe anual ante la Asamblea Legislativa Plurinacional, sobre el avance y cumplimiento de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "I. Make the necessary adjustments in their institutional budgets for the 2013 fiscal year; additionally, the General Treasury of the Nation shall allocate resources to central level entities, according to financial availability and in accordance with established deadlines.\nFor subsequent fiscal years, the General Treasury of the Nation shall allocate necessary and sufficient resources to central level entities, according to financial availability for the comprehensive implementation of this Law.",
+      "rationale": "The transitory provisions require budget adjustments by public institutions and specify that the General Treasury of the Nation shall allocate resources to central level entities (including for subsequent fiscal years) for comprehensive implementation of the law, which is a binding national-level funding allocation requirement.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Realizar los ajustes necesarios en sus presupuestos institucionales de la gestión 2013; adicionalmente, el Tesoro General de la Nación asignará recursos a las entidades del nivel central, de acuerdo a disponibilidad financiera y de acuerdo a los plazos establecidos.\n\nPara las gestiones posteriores, el Tesoro General de la Nación asignará recursos necesarios y suficientes a las entidades del nivel central, de acuerdo a disponibilidad financiera para la aplicación integral de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "The Integrated Plurinational Justice Services dependent on the Ministry of Justice and Institutional Transparency, which receive complaints and provide guidance and free legal representation, must apply a human rights approach to women in situations of violence.",
+      "rationale": "The framework establishes and describes an institutional mechanism (“Integrated Plurinational Justice Services”) that receives complaints and provides multiple services (guidance and free legal representation) with a specific human-rights approach for women in situations of violence, meeting the criterion for an integrated/coordinated service mechanism in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Los Servicios Integrados de Justicia Plurinacional dependientes del Ministerio de Justicia y Transparencia Institucional, reciben denuncias y brindan orientación y patrocinio legal gratuito, deberán aplicar un enfoque de derechos humanos a mujeres en situación de violencia.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The Special Force for the Fight Against Violence, at its level of care and receipt of complaints, shall have the following functions:\n1. Receive complaints from women in situations of violence or from third parties who know of the fact.",
+      "rationale": "The framework creates a designated complaint-receipt mechanism within the Special Force for the Fight Against Violence (“Platform for care and receipt of complaints”) and assigns it the function to receive complaints from women in situations of violence, which constitutes an operative reporting/help-seeking mechanism (even without a hotline).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Fuerza Especial de Lucha Contra la Violencia, en su nivel de atención y recepción de denuncias, tendrá las siguientes funciones:\n\n1. Recibir denuncias de mujeres en situación de violencia o de terceros que conozcan el hecho.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "Autonomous Territorial Entities, within the framework of their competencies and financial sustainability, have the responsibility to create, equip, maintain and operate Shelters and Temporary Refuge Houses for women in situations of violence in urban and rural areas.",
+      "rationale": "The framework assigns responsibility to Autonomous Territorial Entities to create, equip, maintain, and operate shelters/temporary refuge houses for women in situations of violence, which is an operative provision establishing safe accommodation.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las Entidades Territoriales Autónomas, en el marco de sus competencias y sostenibilidad financiera, tienen la responsabilidad de crear, equipar, mantener y atender Casas de Acogida y Refugio Temporal para mujeres en situación de violencia en el área urbana y rural.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "4. Immediate, free and specialized legal guidance and assistance.",
+      "rationale": "The framework guarantees women in situations of violence “immediate, free and specialized legal guidance and assistance,” which is an operative entitlement to legal assistance for VAW victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Orientación y asistencia jurídica inmediata, gratuita y especializada.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "The Ministry of Health and Sports has the responsibility to adopt the following measures, aimed at guaranteeing women at risk or in situations of violence access to health services, their treatment and protection, as a public health problem:\n4. Guarantee that the Public Health System, short-term social security and private, respond with emergency medical and psychological care, immediate treatment for the restoration of physical and emotional health of women who are at risk and/or in situations of violence; in the provision of free healthcare for the care of women victims of violence at the time of implementation of Universal Health Insurance, with denial of care being prohibited.",
+      "rationale": "The framework assigns the Ministry of Health responsibility to ensure women at risk or in situations of violence have access to health services and requires the health system to respond with emergency medical (and psychological) care and treatment for women in situations of violence, satisfying the requirement for violence-specific health/medical services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. El Ministerio de Salud y Deportes, tiene la responsabilidad de adoptar las siguientes medidas, dirigidas a garantizar a las mujeres en situación de riesgo o de violencia, el acceso a los servicios de salud, su tratamiento y protección, como un problema de salud pública:\n\n4. Garantizar que el Sistema de Salud Público, seguro social a corto plazo y privado, responda con atención médica y psicológica de emergencia, tratamiento inmediato para el restablecimiento de la salud física y emocional de las mujeres que se encuentran en situación de riesgo y/o violencia; en la prestación de salud gratuita para la atención de mujeres víctimas de violencia al momento de la implementación del Seguro Universal de Salud, quedando prohibida la negación de atención.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2. Provide psychological, social and legal support services.\n3. Provide specialized individual and group psychological therapy with a gender approach.",
+      "rationale": "The framework mandates Municipal Comprehensive Legal Services to provide psychological support services and specialized psychological therapy for women in situations of violence, which directly provides psychosocial/psychological support in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Prestar servicios de apoyo psicológico, social y legal.\n\n3. Brindar terapia psicológica especializada individual y grupal con enfoque de género.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in providing victim support; the text focuses on legal, psychological, health, and protection services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "2. Encourage and promote the empowerment of women in situations of violence, facilitating their access to education, job training and employment.\n5. Provide women with the necessary interdisciplinary care for their physical and psychological recovery, allowing them to participate, gradually, in public, social and private life.",
+      "rationale": "The framework provides longer-term recovery and reintegration support through shelters/temporary refuges, including empowerment measures facilitating access to education/job training/employment and interdisciplinary care for physical and psychological recovery and gradual reintegration into public/social/private life.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Estimular y promover el empoderamiento de las mujeres en situación de violencia, facilitando su acceso a la educación, capacitación laboral y trabajo.\n\n5. Proporcionar a las mujeres la atención interdisciplinaria necesaria para su recuperación física y psicológica, que les permita participar, de manera gradual, en la vida pública, social y privada.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "The rehabilitation of aggressors, by order of the competent jurisdictional authority, shall be ordered by express order, with the objective of promoting changes in their aggressive conduct.",
+      "rationale": "The framework provides perpetrator-focused rehabilitation by authorizing/ordering rehabilitation of aggressors by competent authority with the objective of changing aggressive conduct, which constitutes an operative perpetrator intervention/behaviour-change programme.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. La rehabilitación de los agresores, por orden de la autoridad jurisdiccional competente, será dispuesta por orden expresa, con el objetivo de promover cambios en su conducta agresiva.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Design and implementation of a national communication strategy, which includes campaigns in mass media, aimed at informing and raising awareness about the causes, forms and consequences of violence against women, as well as deconstructing patriarchal stereotypes of subordination and devaluation of women, considering cultural diversity and allocating for this purpose the same resources it assigns to advertising on strategic issues for national development.",
+      "rationale": "The policy includes an operative requirement to design and implement a national communication strategy with mass media campaigns aimed at informing and raising awareness about the causes, forms, and consequences of violence against women, which is a primary prevention information/awareness activity specifically about VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Diseño e implementación de una estrategia nacional de comunicación, que incluya campañas en medios masivos, dirigida a informar y sensibilizar sobre las causas, formas y consecuencias de la violencia contra las mujeres, así como a desestructurar estereotipos patriarcales de subordinación y desvalorización de las mujeres, considerando la diversidad cultural y destinando para este fin los mismos recursos que asigna a la publicidad sobre temas estratégicos para el desarrollo nacional.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "The Organs of the State, the Public Prosecutor's Office and Forensic Investigations Institute, the Bolivian Police, the Ombudsman's Office, the Armed Forces, the Attorney General's Office, the Plurinational School of Public Management, the State School of Judges, the Autonomous Territorial Entities and all other public entities or those providing public services, within the scope of their respective competences, shall adopt and develop specific training programs relating to the culture against violence, equality and non-discrimination based on sex and on gender equity, among others, which must be permanently updated and shall be applied to all personnel, regardless of their hierarchy, without exception and with mandatory character.",
+      "rationale": "The framework requires public entities to adopt and develop mandatory training programs relating to equality, non-discrimination based on sex, and gender equity, framed as part of the law’s prevention approach to violence against women, thus constituting prevention-oriented education about gender equality/women’s rights.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los Órganos del Estado, el Ministerio Público e Instituto de Investigaciones Forenses, la Policía Boliviana, la Defensoría del Pueblo, las Fuerzas Armadas, la Procuraduría General del Estado, la Escuela de Gestión Pública Plurinacional, la Escuela de Jueces del Estado, las Entidades Territoriales Autónomas y toda otra entidad pública o que preste servicios públicos, en el ámbito de sus respectivas competencias, adoptarán y desarrollarán programas de formación específica relativos a la cultura contra la violencia, igualdad y no discriminación por razón de sexo y sobre equidad de género, entre otros, los cuales deberán ser permanentemente actualizados y serán aplicados a todo el personal, independientemente de su jerarquía, sin excepción y con carácter obligatorio.",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes awareness-raising about violence against women and provides women information about procedures and mechanisms, none of the candidate sentences explicitly provide for dissemination/education specifically about laws, regulations, policies, or legal protections concerning VAW as a prevention activity (as distinct from case-related information or general awareness).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "1. Incorporate strategies and comprehensive prevention and intervention programs against violence toward women in public education policies.\n2. Incorporate the gender approach, the principles and values established in this Law, full respect for human rights and training in peaceful conflict resolution in the educational curriculum at all levels, including higher teacher training schools and universities, to contribute to a culture of respect in the family, community, school, labor and social spheres, as a daily practice.",
+      "rationale": "The Ministry of Education is assigned responsibility to incorporate prevention and intervention programs against violence toward women in public education policies and to incorporate relevant content (gender approach, principles/values, human rights, peaceful conflict resolution) into curricula at all levels to contribute to a culture of respect, explicitly positioning education/curriculum measures as part of prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Incorporar estrategias y programas de prevención e intervención integral contra la violencia hacia las mujeres en las políticas públicas de educación.\n\n2. Incorporar el enfoque de género, los principios y valores establecidos en esta Ley, el respeto pleno a los derechos humanos y la formación en resolución pacífica de conflictos en la currícula educativa en todos los niveles, incluidas las escuelas superiores de formación docente y universidades, para contribuir a una cultura de respeto en el ámbito familiar, comunitario, escolar, laboral y social, como una práctica diaria.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general prevention measures and references to women and men’s community participation in health facilities, but they do not explicitly establish prevention activities that specifically target or engage men and/or boys to change masculinities or gender norms to prevent violence against women; references to aggressor rehabilitation are excluded as post-violence response rather than primary prevention.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Social and women's organizations of civil society shall exercise social participation and oversight within the framework of the corresponding Law, participating in the design, evaluation and management of public policies for prevention, care and protection of women and the quality of specialized services, public and private that provide basic services or that administer fiscal resources at all levels of the State.\n6. Organize and design prevention and guidance campaigns for the public, through civil society organizations, in order to reduce rates of violence against women.\nIn each Department, the Public Prosecutor's Office shall have at least one team of specialized professional female and male advisors for the investigation of cases of violence against women, for which they may also request the collaboration of human rights and women's organizations and institutions.",
+      "rationale": "The cited provisions explicitly provide for civil society/women’s organisations to participate in policy design/evaluation/management and oversight related to prevention, care and protection for women in situations of violence, require prevention campaigns to be carried out through civil society organisations, and authorise prosecutors to request collaboration of human rights and women’s organisations for investigations—each constituting operative collaboration mechanisms linked to VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las organizaciones sociales y de mujeres de la sociedad civil, ejercerán la participación y control social en el marco de la Ley correspondiente, participando en el diseño, evaluación y gestión de las políticas públicas de prevención, atención y protección a las mujeres y la calidad de los servicios especializados, públicos y a los privados que presten servicios básicos o que administren recursos fiscales en todos los niveles del Estado.\n\n6. Organizar y diseñar campañas de prevención y orientación a la ciudadanía, a través de las organizaciones de la sociedad civil, con el fin de disminuir los índices de violencia contra las mujeres.\n\nEn cada Departamento el Ministerio Público contará con al menos un equipo de asesoras y asesores profesionales especializados para la investigación de casos de violencia hacia las mujeres, para lo cual podrán también solicitar la colaboración de organismos e instituciones de derechos humanos y de mujeres.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "Yes",
+      "evidence": "Indigenous native peasant and Afro-Bolivian authorities shall adopt in the communities in which they exercise their functions, the prevention measures they consider most appropriate under the three established action criteria to prevent any act of violence toward women, with their participation in its planning, execution and monitoring, respecting their rights.\n5. Indigenous native peasant authorities, when applicable.",
+      "rationale": "The framework assigns indigenous native peasant and Afro-Bolivian authorities a role in adopting community prevention measures to prevent violence toward women, and also recognises indigenous native peasant authorities as an institution that may be approached to promote complaints, linking traditional/community authorities to VAW prevention/response in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las autoridades indígena originario campesinas y afrobolivianas, adoptarán en las comunidades en las que ejercen sus funciones, las medidas de prevención que consideren más adecuadas bajo los tres criterios de acción establecidos para evitar todo acto de violencia hacia las mujeres, con la participación de éstas en su planificación, ejecución y seguimiento, respetando sus derechos.\n\n5. Autoridades indígena originario campesinas, cuando corresponda.",
+      "evidence_original_aligned": true
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "3. Create in educational units a psychological care center, with mandatory specialty in violence, in agreement with public or private universities for the psychological care of students who live in families in situations of violence.\nI. Public universities and higher education centers shall create programs and free services aimed at preventing violence against women, caring for and rehabilitating women in situations of violence, specialized and comprehensive professional counseling.",
+      "rationale": "The law requires educational units to create psychological care centres via agreements with public or private universities for care of students affected by family violence, and mandates public universities/higher education centres to create free programs and services aimed at preventing violence against women and providing care/rehabilitation—explicitly assigning education institutions roles in VAW prevention and response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Crear en las unidades educativas un centro de atención psicológica, con especialidad obligatoria en violencia, en convenio con universidades públicas o privadas para la atención psicológica de las y los estudiantes que viven en familias en situación de violencia.\n\nI. Las universidades y centros de formación superior públicos crearán programas y servicios gratuitos destinados a la prevención de la violencia hacia las mujeres, la atención y rehabilitación de mujeres en situación de violencia, asesoría profesional especializada e integral.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference international treaties/conventions as part of the constitutional framework and mention “international judicial cooperation” only in the context of judges deciding requests, but they do not establish or require collaboration with international organisations on VAW prevention or response, nor identify international organisations as partners or create a cooperation mechanism with them.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "Media outlets shall adopt the following measures:\nDesign and implementation of a national communication strategy, which includes campaigns in mass media, aimed at informing and raising awareness about the causes, forms and consequences of violence against women, as well as deconstructing patriarchal stereotypes of subordination and devaluation of women, considering cultural diversity and allocating for this purpose the same resources it assigns to advertising on strategic issues for national development.",
+      "rationale": "The law imposes specific obligations on media outlets regarding self-regulation, allocation of free space, and objective dissemination of information related to violence against women, and requires a national communication strategy including mass media campaigns to inform and raise awareness about VAW—explicitly engaging media actors in VAW prevention/awareness in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los medios de comunicación adoptarán las siguientes medidas:\n\nDiseño e implementación de una estrategia nacional de comunicación, que incluya campañas en medios masivos, dirigida a informar y sensibilizar sobre las causas, formas y consecuencias de la violencia contra las mujeres, así como a desestructurar estereotipos patriarcales de subordinación y desvalorización de las mujeres, considerando la diversidad cultural y destinando para este fin los mismos recursos que asigna a la publicidad sobre temas estratégicos para el desarrollo nacional.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "The authorities of indigenous native peasant and Afro-Bolivian communities shall adopt care and protection measures for women in situations of violence, within the framework of their competences and their own norms and procedures, with participation of women who hold positions of authority, and with community participation and social control.\nIndigenous native peasant and Afro-Bolivian authorities shall adopt in the communities in which they exercise their functions, the prevention measures they consider most appropriate under the three established action criteria to prevent any act of violence toward women, with their participation in its planning, execution and monitoring, respecting their rights.\nSocial and women's organizations of civil society shall exercise social participation and oversight within the framework of the corresponding Law, participating in the design, evaluation and management of public policies for prevention, care and protection of women and the quality of specialized services, public and private that provide basic services or that administer fiscal resources at all levels of the State.",
+      "rationale": "Operative provisions require community participation and social control in adopting care/protection measures in indigenous native peasant and Afro-Bolivian communities, assign community authorities prevention roles, and provide for social and women’s civil-society organisations to participate in design/evaluation/management of public policies and oversight of services—together establishing community/public engagement mechanisms for VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Las autoridades de las comunidades indígena originario campesinas y afrobolivianas, adoptarán medidas de atención y protección a mujeres en situación de violencia, en el marco de sus competencias y de sus normas y procedimientos propios, con participación de las mujeres que ejercen cargos de autoridad, y con participación y control social comunitario.\n\nLas autoridades indígena originario campesinas y afrobolivianas, adoptarán en las comunidades en las que ejercen sus funciones, las medidas de prevención que consideren más adecuadas bajo los tres criterios de acción establecidos para evitar todo acto de violencia hacia las mujeres, con la participación de éstas en su planificación, ejecución y seguimiento, respetando sus derechos.\n\nLas organizaciones sociales y de mujeres de la sociedad civil, ejercerán la participación y control social en el marco de la Ley correspondiente, participando en el diseño, evaluación y gestión de las políticas públicas de prevención, atención y protección a las mujeres y la calidad de los servicios especializados, públicos y a los privados que presten servicios básicos o que administren recursos fiscales en todos los niveles del Estado.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "The Special Force for the Fight Against Violence is created, as a specialized body of the Bolivian Police in charge of prevention, assistance and investigation, identification and apprehension of those allegedly responsible for acts of violence towards women and the family, under the functional direction of the Public Prosecutor's Office, in coordination with public and private entities.\nThose that are linked to the network of community promoters in the different communities that will attend and carry out the tasks of guidance, prevention and detection of cases of violence, may sign agreements with public authorities and private institutions.",
+      "rationale": "The law provides that the Special Force for the Fight Against Violence operates “in coordination with public and private entities,” and authorises Community Women’s Houses to sign agreements with public authorities and private institutions for guidance, prevention and detection tasks—constituting operative authorisation for private-sector/private-institution collaboration linked to VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Se crea la Fuerza Especial de Lucha Contra la Violencia, como organismo especializado de la Policía Boliviana encargado de la prevención, auxilio e investigación, identificación y aprehensión de los presuntos responsables de hechos de violencia hacia las mujeres y la familia, bajo la dirección funcional del Ministerio Público, en coordinación con entidades públicas y privadas.\n\nLas que están articuladas a la red de promotoras comunitarias en las distintas comunidades que atenderán y realizarán las tareas de orientación, prevención y detección de casos de violencia, podrán suscribir convenios con autoridades públicas e instituciones privadas.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "1. Organize, coordinate and strengthen Comprehensive Care Services, charged to their annual budget, as permanent support instances.",
+      "rationale": "The policy explicitly states that municipal-level services are to be organized and strengthened \"charged to their annual budget,\" which constitutes an explicit local (municipal) government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Organizar, coordinar y fortalecer Servicios de Atención Integral, con cargo a su presupuesto anual, como instancias de apoyo permanente.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "I. Make the necessary adjustments in their institutional budgets for the 2013 fiscal year; additionally, the General Treasury of the Nation shall allocate resources to central level entities, according to financial availability and in accordance with established deadlines.\nFor subsequent fiscal years, the General Treasury of the Nation shall allocate necessary and sufficient resources to central level entities, according to financial availability for the comprehensive implementation of this Law.",
+      "rationale": "The policy explicitly identifies the General Treasury of the Nation allocating resources to central level entities for implementation, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "I. Realizar los ajustes necesarios en sus presupuestos institucionales de la gestión 2013; adicionalmente, el Tesoro General de la Nación asignará recursos a las entidades del nivel central, de acuerdo a disponibilidad financiera y de acuerdo a los plazos establecidos.\n\nPara las gestiones posteriores, el Tesoro General de la Nación asignará recursos necesarios y suficientes a las entidades del nivel central, de acuerdo a disponibilidad financiera para la aplicación integral de la presente Ley.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, bilateral/multilateral cooperation, or any other explicit international support mechanism; the passages focus on domestic institutions and domestic resource allocation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "The fines shall be allocated to the Comprehensive Care Services in charge of the Autonomous Municipal Governments, who shall establish a fund and open an exclusive fiscal account for this purpose, and must allocate the resources preferentially to Shelters and Temporary Refuge and costs for health services.",
+      "rationale": "The policy specifies that fines are to be allocated to municipal comprehensive care services and placed in an exclusive fiscal account, which is a non-budgetary legal funding source (sanctions/fines) distinct from standard government budget allocations.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las multas serán destinadas a los Servicios de Atención Integral a cargo de los Gobiernos Autónomos Municipales, quienes constituirán un fondo y abrirán una cuenta fiscal exclusiva para este propósito, debiendo asignar los recursos con carácter preferente a las Casas de Acogida y Refugio Temporal y costo por servicios de salud.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference municipal budgets, autonomous territorial entities generally, and national treasury allocations, but do not explicitly identify a provincial-level government budget source.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 37,
+    "resolved": 37,
+    "rate": 1.0
+  }
+}

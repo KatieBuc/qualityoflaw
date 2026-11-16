@@ -1,0 +1,976 @@
+{
+  "policy_file": "TWN_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T19:00:02.959730+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.\n1. Prohibit the opposite party from committing acts of domestic violence against the victim or any child, youth or specific family member that witnessed the domestic violence.",
+      "rationale": "The candidate sentences include an operative definition of “Domestic violence” and provide operative protective remedies (protection orders) that prohibit domestic violence, demonstrating substantive legal coverage rather than a mere reference.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.\n\n1. Prohibit the opposite party from committing acts of domestic violence against the victim or any child, youth or specific family member that witnessed the domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\nThe centers under the previous paragraph may be combined with sexual assault prevention centers.",
+      "rationale": "The text includes operative provisions that explicitly mention “sexual assault” in connection with establishing a prevention fund and allowing domestic violence prevention centers to be combined with sexual assault prevention centers, indicating the framework addresses sexual assault within institutional/prevention arrangements (even if not defining or criminalizing it here).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n\nThe centers under the previous paragraph may be combined with sexual assault prevention centers.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.",
+      "rationale": "The operative definition of domestic violence explicitly includes conduct that is physical in nature, thereby substantively covering physical violence within the framework’s scope of regulated harm.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.\n4. Harassment: Means any language or gesture that interrupts, warns, mocks or insults any other person, or any conduct that causes a psychological scenario of fear.",
+      "rationale": "The operative definition of domestic violence includes conduct that is psychological in nature, and the Act also defines “Harassment” in terms of conduct causing fear, supporting substantive coverage of psychological violence/abuse within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.\n\n4. Harassment: Means any language or gesture that interrupts, warns, mocks or insults any other person, or any conduct that causes a psychological scenario of fear.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.",
+      "rationale": "The operative definition of domestic violence explicitly includes conduct that is “economical in nature,” which constitutes inclusion of economic abuse/violence within the framework’s definition of covered violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence: Means an act of harassment, control, threat or other illegal action conducted against any family member that is physical, psychological, or economical in nature.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence generally (prevention, protection orders, reporting, services, training, penalties) but do not mention or regulate any of the specified harmful practices (e.g., child/early marriage, FGM/C, honour crimes, female infanticide) or equivalent practices. Therefore, the framework shown does not address harmful practices as defined by the coding rules.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss domestic violence prevention, protection orders, reporting, services, and include a reference to statistics such as the number of deaths caused by domestic violence, but they do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific legal treatment or mechanisms. Under the coding rules, absence of the term/concept means Code No.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are from a domestic violence framework (definitions, protection orders, reporting, confidentiality, services) and do not mention human trafficking/trafficking in persons or trafficking victims, nor define/prohibit trafficking-related exploitation. The presence of general victim protection and services without trafficking references is explicitly insufficient under the coding rules.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any sexual-exploitation nexus. References to “sexual intimacy” relate to defining an intimate relationship, not exploitation. General domestic violence provisions and services without a sexual exploitation/slavery component must be coded No per the rules.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference the Internet and other media in the context of restricting publication/reporting of victim-identifying information and imposing fines for breaches, and reference electronic communications devices in the definition of stalking. However, they do not define, prohibit, or criminalise technology-facilitated violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) as a form of violence; rather, they concern media confidentiality and general stalking modalities. The coding rules specify that such service/technology references are not sufficient for inclusion.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "The breach of any of the following court rulings rendered in accordance with the first paragraph of Article 14 or the third paragraph of Article 16 is a violation of protection order referred to in this Act and shall be penalized by a term of imprisonment of no more than three years, short-term imprisonment and/or a fine of not more than NT$100,000:",
+      "rationale": "The framework provides a specific criminal sanction (imprisonment and/or fine) for violation of certain protection-order rulings, which are directly tied to prohibitions on domestic violence and related conduct, thereby establishing criminal penalties connected to violence against women/domestic violence within the act’s scope.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "The breach of any of the following court rulings rendered in accordance with the first paragraph of Article 14 or the third paragraph of Article 16 is a violation of protection order referred to in this Act and shall be penalized by a term of imprisonment of no more than three years, short-term imprisonment and/or a fine of not more than NT$100,000:",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "A victim may file a petition with the court for an ordinary protection order or temporary protection order.\nAn ordinary protection order is valid for two years or less and shall become effective from the time of issuance.\nThe breach of any of the following court rulings rendered in accordance with the first paragraph of Article 14 or the third paragraph of Article 16 is a violation of protection order referred to in this Act and shall be penalized by a term of imprisonment of no more than three years, short-term imprisonment and/or a fine of not more than NT$100,000:",
+      "rationale": "The text specifies who may apply for protection orders (victim), provides the issuing authority (court), sets a defined duration for ordinary protection orders, and establishes a criminal consequence for breach of specified protection-order rulings.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "A victim may file a petition with the court for an ordinary protection order or temporary protection order.\n\nAn ordinary protection order is valid for two years or less and shall become effective from the time of issuance.\n\nThe breach of any of the following court rulings rendered in accordance with the first paragraph of Article 14 or the third paragraph of Article 16 is a violation of protection order referred to in this Act and shall be penalized by a term of imprisonment of no more than three years, short-term imprisonment and/or a fine of not more than NT$100,000:",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police measures in handling domestic violence cases and the establishment of domestic violence prevention centers by municipal/county authorities, but they do not designate a specific specialised unit/desk/division within police services for victims of violence against women.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "In an area with a juvenile and family court, the district court under the previous paragraph refers to the juvenile and family court.",
+      "rationale": "The framework designates that, where available, the juvenile and family court (a specific court structure within the district court) has jurisdiction over protection-order petitions, indicating a specialised court mechanism for these domestic-violence-related proceedings.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "In an area with a juvenile and family court, the district court under the previous paragraph refers to the juvenile and family court.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital exemption for sexual violence. The passages focus on domestic violence procedures, protection orders, and intimate-relationship coverage for certain protections, without addressing marital rape or spousal exemption in sexual-offence liability.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "The municipal and county (city) competent authorities shall consolidate the activities and manpower of its police, education, health, social policy, civil administration, household registration, and labor and news departments and agencies, establish domestic violence prevention centers, and coordinate with relevant judicial and immigration authorities to perform the following matters:",
+      "rationale": "The framework establishes a formal multi-agency coordination mechanism at municipal/county level by requiring competent authorities to consolidate multiple departments/agencies, establish domestic violence prevention centers, and coordinate with judicial and immigration authorities—constituting an institutional coordination mechanism rather than a mere general call to cooperate.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "The municipal and county (city) competent authorities shall consolidate the activities and manpower of its police, education, health, social policy, civil administration, household registration, and labor and news departments and agencies, establish domestic violence prevention centers, and coordinate with relevant judicial and immigration authorities to perform the following matters:",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "7. Consolidated establishment and management of an electronic database of cases of domestic violence for use by judges, prosecutors, police, doctors, nursing staff, psychologists, social workers and other government authorities, while keeping the victims' identities confidential.\nThe central competent authority shall determine the rules for the establishment, management and use of the electronic database under Subparagraph 7 of the first paragraph.",
+      "rationale": "The framework mandates the establishment and management of an electronic database of domestic violence cases and assigns the central competent authority responsibility to set rules for its establishment, management, and use, which directly constitutes a required data/information system and responsible entity.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "7. Consolidated establishment and management of an electronic database of cases of domestic violence for use by judges, prosecutors, police, doctors, nursing staff, psychologists, social workers and other government authorities, while keeping the victims’ identities confidential.\n\nThe central competent authority shall determine the rules for the establishment, management and use of the electronic database under Subparagraph 7 of the first paragraph.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include gender representation requirements (e.g., minimum representation by each gender) but do not explicitly require or establish gender mainstreaming as an institutional mechanism for implementing violence against women/women’s protection policies and programs.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The social administration competent authority shall provide on-the-job education concerning domestic violence prevention to social workers, family day care providers, childcare personnel, daily-life guidance personnel and other relevant social administration personnel.\nThe police competent authority shall provide on-the-job education concerning domestic violence prevention to police personnel.\nThe Judicial Yuan and the Ministry of Justice shall provide on-the-job education concerning domestic violence prevention to relevant judicial personnel.",
+      "rationale": "The framework explicitly mandates on-the-job education/training on domestic violence prevention for multiple categories of implementing personnel (social administration personnel, police, and judicial personnel), satisfying the requirement for training/capacity building for officials and service providers responsible for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "The social administration competent authority shall provide on-the-job education concerning domestic violence prevention to social workers, family day care providers, childcare personnel, daily-life guidance personnel and other relevant social administration personnel.\n\nThe police competent authority shall provide on-the-job education concerning domestic violence prevention to police personnel.\n\nThe Judicial Yuan and the Ministry of Justice shall provide on-the-job education concerning domestic violence prevention to relevant judicial personnel.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "9. Investigation and analysis of issues of domestic violence, current status of prevention and requirements shall be conducted every four years.",
+      "rationale": "The framework requires periodic investigation and analysis of domestic violence issues and the status/requirements of prevention every four years, which functions as a structured monitoring/evaluation requirement for implementation context (even if not a detailed indicator framework).",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "9. Investigation and analysis of issues of domestic violence, current status of prevention and requirements shall be conducted every four years.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n1. Government budget allocation.",
+      "rationale": "The framework creates a dedicated fund to reinforce domestic violence/sexual assault prevention work and specifies government budget allocation as a source of that fund, establishing a formal funding mechanism tied to implementation/prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n\n1. Government budget allocation.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "The municipal and county (city) competent authorities shall consolidate the activities and manpower of its police, education, health, social policy, civil administration, household registration, and labor and news departments and agencies, establish domestic violence prevention centers, and coordinate with relevant judicial and immigration authorities to perform the following matters:\n2. Provision of a 24-hour emergency rescue service, assistance with medical visits, injury certification, evidence collection and emergency placements.\n3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.\n4. Provision of short-term, mid-term and long-term shelter placements for the victims and their minors.\n5. Provision or referral of physical and mental treatment, counseling, social and psychological evaluation and disposition for the victims and the children, youth or family members who have witnessed domestic violence and who need these services.\n7. Follow-up and management of referral service cases.",
+      "rationale": "The framework mandates municipal/county authorities to consolidate multiple departments, establish domestic violence prevention centers, and provide/coordinate multiple victim services (hotline, emergency rescue/medical assistance, legal/financial aid, shelter, counselling, and follow-up case management), which constitutes an integrated/multidisciplinary service mechanism for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "The municipal and county (city) competent authorities shall consolidate the activities and manpower of its police, education, health, social policy, civil administration, household registration, and labor and news departments and agencies, establish domestic violence prevention centers, and coordinate with relevant judicial and immigration authorities to perform the following matters:\n\n2. Provision of a 24-hour emergency rescue service, assistance with medical visits, injury certification, evidence collection and emergency placements.\n\n3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.\n\n4. Provision of short-term, mid-term and long-term shelter placements for the victims and their minors.\n\n5. Provision or referral of physical and mental treatment, counseling, social and psychological evaluation and disposition for the victims and the children, youth or family members who have witnessed domestic violence and who need these services.\n\n7. Follow-up and management of referral service cases.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "1. Provision of a 24-hour hotline service.",
+      "rationale": "The framework requires domestic violence prevention centers to provide a 24-hour hotline service, which is a mechanism through which victims can seek assistance/emergency support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Provision of a 24-hour hotline service.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "4. Provision of short-term, mid-term and long-term shelter placements for the victims and their minors.",
+      "rationale": "The framework requires domestic violence prevention centers to provide short-, mid-, and long-term shelter placements for victims and their minors, establishing accommodation-based protection for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Provision of short-term, mid-term and long-term shelter placements for the victims and their minors.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.",
+      "rationale": "The framework includes within the mandated functions of domestic violence prevention centers the provision or referral of legal services to victims, which constitutes legal assistance within a victim-support mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "No medical institution shall refuse treatment for any victim of domestic violence or refuse to issue any certificate of verification of injury diagnosis without justification.",
+      "rationale": "The framework explicitly requires medical institutions not to refuse treatment for any victim of domestic violence and not to refuse to issue injury diagnosis verification without justification, establishing a violence-linked medical response for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "No medical institution shall refuse treatment for any victim of domestic violence or refuse to issue any certificate of verification of injury diagnosis without justification.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "5. Provision or referral of physical and mental treatment, counseling, social and psychological evaluation and disposition for the victims and the children, youth or family members who have witnessed domestic violence and who need these services.",
+      "rationale": "The framework mandates domestic violence prevention centers to provide or refer victims to counselling and social/psychological evaluation and disposition, which are psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Provision or referral of physical and mental treatment, counseling, social and psychological evaluation and disposition for the victims and the children, youth or family members who have witnessed domestic violence and who need these services.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or religious personnel providing support to victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.\n4. Accommodation costs and housing rental.\nThe labor competent authority shall provide preparatory employment or supporting employment services to the victims of domestic violence who wish to be employed but who do not have sufficient working capabilities.",
+      "rationale": "The framework provides longer-term support measures for victims, including vocational training/employment services via prevention centers, subsidies for accommodation costs and housing rental, and preparatory/supporting employment services—measures linked to recovery and reintegration.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Provision or referral of financial aid, legal services, education services and lodging assistance to the victims, including provision of stage-by-stage, supportive and diversified vocational training and employment services.\n\n4. Accommodation costs and housing rental.\n\nThe labor competent authority shall provide preparatory employment or supporting employment services to the victims of domestic violence who wish to be employed but who do not have sufficient working capabilities.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "The central health competent authority shall establish the regulations regarding domestic violence offender treatment programs, including the following:\nThe Ministry of Justice shall establish and enforce disposition programs for sentenced persons who have committed offenses of domestic violence or who have breached protection orders.\n10. Order the opposite party to complete an offender treatment program.",
+      "rationale": "The framework establishes offender treatment/disposition programs through competent authorities and the Ministry of Justice, and authorizes courts to order completion of an offender treatment program, constituting perpetrator-focused intervention/rehabilitation programming.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "The central health competent authority shall establish the regulations regarding domestic violence offender treatment programs, including the following:\n\nThe Ministry of Justice shall establish and enforce disposition programs for sentenced persons who have committed offenses of domestic violence or who have breached protection orders.\n\n10. Order the opposite party to complete an offender treatment program.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "3. Education competent authority: Education of prevention against domestic violence in all levels of schools, assistance measures for children and youths who have witnessed domestic violence, protection of the interest of victims of domestic violence, the education rights of their children and other related matters.\nThe municipal and county (city) competent authorities shall provide medical institutions, public and private elementary schools and household registration authorities with information about domestic violence prevention so that the medical institutions, public and private elementary schools and household registration authorities can provide such relevant information to parents of newborns, parents of new students registering with elementary schools, persons of marriage registration or birth registration.",
+      "rationale": "The cited provisions explicitly require education and provision of information on preventing domestic violence, including school-based prevention education and dissemination of domestic violence prevention information to parents via institutions. These are operative prevention-related education/information measures (even though framed around domestic violence rather than explicitly ‘violence against women’).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Education competent authority: Education of prevention against domestic violence in all levels of schools, assistance measures for children and youths who have witnessed domestic violence, protection of the interest of victims of domestic violence, the education rights of their children and other related matters.\n\nThe municipal and county (city) competent authorities shall provide medical institutions, public and private elementary schools and household registration authorities with information about domestic violence prevention so that the medical institutions, public and private elementary schools and household registration authorities can provide such relevant information to parents of newborns, parents of new students registering with elementary schools, persons of marriage registration or birth registration.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on domestic violence prevention education, training, and information. None explicitly require or provide education/awareness activities about gender equality or women’s rights, nor do they link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes education on domestic violence prevention and materials about victims’ rights/remedies/services, it does not specify dissemination or education about laws, regulations, or policies concerning violence against women/domestic violence as such (i.e., legal-awareness about the legal framework). The provisions are framed as service information for victims rather than public/legal education about the laws/policies themselves.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "High schools or lower level schools should have at least 4 hours of domestic violence prevention courses every school year.\n3. Education competent authority: Education of prevention against domestic violence in all levels of schools, assistance measures for children and youths who have witnessed domestic violence, protection of the interest of victims of domestic violence, the education rights of their children and other related matters.",
+      "rationale": "The framework explicitly assigns the education authority responsibility for prevention education in schools and requires schools (high schools or lower) to provide a minimum number of hours of domestic violence prevention courses each year, clearly identifying formal education/curricula as a prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "High schools or lower level schools should have at least 4 hours of domestic violence prevention courses every school year.\n\n3. Education competent authority: Education of prevention against domestic violence in all levels of schools, assistance measures for children and youths who have witnessed domestic violence, protection of the interest of victims of domestic violence, the education rights of their children and other related matters.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general domestic violence prevention education, training, and offender treatment programs, but none explicitly target men or boys for primary prevention, nor do they address masculinities or gender-norm change among men/boys as a prevention strategy.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "To perform the activities under the previous paragraph, the central competent authority should invite (assign) scholars and experts and representatives of private organizations and relevant authorities to provide advice.\nThe municipal or county (city) competent authority shall establish or mandate a private organization to establish a service location to handle domestic violence cases in the local district court.",
+      "rationale": "The policy includes operative provisions requiring/authorising involvement of non-governmental (private) organisations in domestic violence work: it provides for inviting representatives of private organizations to advise on implementation activities, and it requires local authorities to establish or mandate a private organization to establish a court-based service location for handling domestic violence cases. These constitute formal mechanisms for civil society/NGO participation in response activities.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "To perform the activities under the previous paragraph, the central competent authority should invite (assign) scholars and experts and representatives of private organizations and relevant authorities to provide advice.\n\nThe municipal or county (city) competent authority shall establish or mandate a private organization to establish a service location to handle domestic violence cases in the local district court.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention religious organisations/leaders or traditional/cultural organisations/leaders as actors to be engaged in domestic violence prevention or response. A reference to respecting diversified cultures is not an engagement mechanism with religious/traditional leaders.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "In conducting visits and investigations, the competent authority or the mandated authority (institution) or organization may seek assistance from the police department, medical (healthcare) institutions, schools, condominium management committees and other relevant authorities (institutions), who shall provide cooperation.\nThe municipal and county (city) competent authorities shall provide medical institutions, public and private elementary schools and household registration authorities with information about domestic violence prevention so that the medical institutions, public and private elementary schools and household registration authorities can provide such relevant information to parents of newborns, parents of new students registering with elementary schools, persons of marriage registration or birth registration.",
+      "rationale": "The policy contains operative provisions that involve education institutions in domestic violence response/prevention: authorities may seek assistance from schools during investigations, and local authorities must provide elementary schools with domestic-violence-prevention information so schools can disseminate it to parents. These establish collaboration/assigned roles for education institutions in prevention/response activities.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "In conducting visits and investigations, the competent authority or the mandated authority (institution) or organization may seek assistance from the police department, medical (healthcare) institutions, schools, condominium management committees and other relevant authorities (institutions), who shall provide cooperation.\n\nThe municipal and county (city) competent authorities shall provide medical institutions, public and private elementary schools and household registration authorities with information about domestic violence prevention so that the medical institutions, public and private elementary schools and household registration authorities can provide such relevant information to parents of newborns, parents of new students registering with elementary schools, persons of marriage registration or birth registration.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish or mention cooperation with international organisations regarding domestic violence/VAW. The provisions shown focus on domestic authorities, private organisations, and other institutions, without any international collaboration mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences regulate media conduct (e.g., prohibiting publication of identifying information and imposing fines) but do not establish or require engagement/collaboration with media actors for prevention campaigns, awareness-raising, or coordinated response. Regulation alone is excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish community/public participation mechanisms in domestic violence prevention or response. While they mention institutions like condominium management committees and reporting duties for certain professionals, these are not framed as community mobilisation/participation mechanisms, and the rules caution against inferring community engagement from reporting/compliance provisions.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text mentions “public and private institutions” and includes labor/employment services for victims, the candidate sentences do not explicitly establish or require cooperation with businesses/employers/private-sector actors as partners in domestic violence prevention or response. References to private organizations in advisory/service-location contexts are civil-society oriented and do not clearly constitute private-sector/business engagement under this criterion.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited funding source is a fund established by the central competent authority with sources including a generic “government budget allocation,” but the text does not explicitly specify local/municipal/county government budget as a funding source for the fund or other measures. References to municipal/county authorities issuing subsidies describe activities, not an explicit local budget funding source.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n1. Government budget allocation.",
+      "rationale": "The policy establishes a fund by the central competent authority and explicitly lists “Government budget allocation” as a source of that fund, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n\n1. Government budget allocation.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences list domestic funding sources (government budget allocation, payments, profits, donations, fines) and domestic institutional roles, but do not mention any international organizations, foreign governments, donors, UN agencies, or international assistance/cooperation as support or funding.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "2. Payment for deferred prosecution.\n3. Payment for plea bargaining.\n6. Fines imposed in accordance with this Act.",
+      "rationale": "The policy specifies non-budget legal/administrative revenue sources for the fund, including payments for deferred prosecution, payments for plea bargaining, and fines imposed under the Act, which qualify as other legal sources of funding.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Payment for deferred prosecution.\n\n3. Payment for plea bargaining.\n\n6. Fines imposed in accordance with this Act.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention any provincial level government budget or provincial government as a funding source. They refer to central and municipal/county authorities and generic “government budget allocation” without specifying a provincial budget.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 27,
+    "resolved": 27,
+    "rate": 1.0
+  }
+}

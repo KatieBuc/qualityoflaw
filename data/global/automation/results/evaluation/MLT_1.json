@@ -1,0 +1,983 @@
+{
+  "policy_file": "MLT_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:45:23.555108+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "\"Commission\" means the Commission established by article 6; \"Convention\" means the Council of Europe Convention on Prevention and Combating of Violence against Women and Domestic Violence, concluded in Istanbul on the 11th May, 2011; \"domestic violence\" means all acts or omissions including verbal, physical, sexual, psychological or economic violence causing physical and, or moral harm or suffering, including threats of such acts or omissions, coercion, or arbitrary deprivation of liberty, that occur within the family or domestic unit, whether or not the perpetrator shares or has shared the same residence with the victim, and shall include children who are witnesses of violence within the family or domestic unit; \"family or domestic unit\" includes:",
+      "rationale": "The framework includes an operative definition of “domestic violence” that specifies covered acts and the family/domestic-unit context, indicating substantive legal coverage rather than a mere preambular mention.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"Commission\" means the Commission established by article 6; \"Convention\" means the Council of Europe Convention on Prevention and Combating of Violence against Women and Domestic Violence, concluded in Istanbul on the 11th May, 2011; \"domestic violence\" means all acts or omissions including verbal, physical, sexual, psychological or economic violence causing physical and, or moral harm or suffering, including threats of such acts or omissions, coercion, or arbitrary deprivation of liberty, that occur within the family or domestic unit, whether or not the perpetrator shares or has shared the same residence with the victim, and shall include children who are witnesses of violence within the family or domestic unit; \"family or domestic unit\" includes:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "1. Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a engaging in non-consensual vaginal, anal or oral penetration of a sexual nature of the body of another person with any bodily part or object; b engaging in other non-consensual acts of a sexual nature with a person; c causing another person to engage in non-consensual acts of a sexual nature with a third person.",
+      "rationale": "The framework contains an operative provision requiring criminalisation of sexual violence (including rape) through specified non-consensual sexual acts, which is substantive legal treatment of sexual violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a engaging in non-consensual vaginal, anal or oral penetration of a sexual nature of the body of another person with any bodily part or object; b engaging in other non-consensual acts of a sexual nature with a person; c causing another person to engage in non-consensual acts of a sexual nature with a third person.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of committing acts of physical violence against another person is criminalised.",
+      "rationale": "The framework explicitly requires criminalisation of intentional acts of physical violence against another person, which is a direct substantive legal provision addressing physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of committing acts of physical violence against another person is criminalised.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of seriously impairing a person's psychological integrity through coercion or threats is criminalised.",
+      "rationale": "The framework explicitly requires criminalisation of conduct impairing a person’s psychological integrity through coercion or threats, constituting substantive coverage of psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of seriously impairing a person’s psychological integrity through coercion or threats is criminalised.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "For the purpose of this Convention: a \"violence against women\" is understood as a violation of human rights and a form of discrimination against women and shall mean all acts of gender-based violence that result in, or are likely to result in, physical, sexual, psychological or economic harm or suffering to women, including threats of such acts, coercion or arbitrary deprivation of liberty, whether occurring in public or in private life; b \"domestic violence\" shall mean all acts of physical, sexual, psychological or economic violence that occur within the family or domestic unit or between former or current spouses or partners, whether or not the perpetrator shares or has shared the same residence with the victim; c \"gender\" shall mean the socially constructed roles, behaviours, activities and attributes that a given society considers appropriate for women and men; d \"gender-based violence against women\" shall mean violence that is directed against a woman because she is a woman or that affects women disproportionately; e \"victim\" shall mean any natural person who is subject to the conduct specified in points a and b; f \"women\" includes girls under the age of 18.",
+      "rationale": "The framework’s operative definition of violence against women includes “economic harm or suffering,” and domestic violence is also defined to include “economic violence,” indicating economic violence is recognised as a form of violence within operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "For the purpose of this Convention: a \"violence against women\" is understood as a violation of human rights and a form of discrimination against women and shall mean all acts of gender-based violence that result in, or are likely to result in, physical, sexual, psychological or economic harm or suffering to women, including threats of such acts, coercion or arbitrary deprivation of liberty, whether occurring in public or in private life; b \"domestic violence\" shall mean all acts of physical, sexual, psychological or economic violence that occur within the family or domestic unit or between former or current spouses or partners, whether or not the perpetrator shares or has shared the same residence with the victim; c \"gender\" shall mean the socially constructed roles, behaviours, activities and attributes that a given society considers appropriate for women and men; d \"gender-based violence against women\" shall mean violence that is directed against a woman because she is a woman or that affects women disproportionately; e \"victim\" shall mean any natural person who is subject to the conduct specified in points a and b; f \"women\" includes girls under the age of 18.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a excising, infibulating or performing any other mutilation to the whole or any part of a woman's labia majora, labia minora or clitoris; b coercing or procuring a woman to undergo any of the acts listed in point a; c inciting, coercing or procuring a girl to undergo any of the acts listed in point a.\n1. Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of forcing an adult or a child to enter into a marriage is criminalised.\n1. Parties shall take the necessary legislative or other measures to ensure that, in criminal proceedings initiated following the commission of any of the acts of violence covered by the scope of this Convention, culture, custom, religion, tradition or so-called \"honour\" shall not be regarded as justification for such acts.",
+      "rationale": "The framework includes operative provisions requiring criminalisation of female genital mutilation and forced marriage, and it also addresses so-called “honour” as an unacceptable justification in criminal proceedings, together constituting substantive coverage of harmful practices.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a excising, infibulating or performing any other mutilation to the whole or any part of a woman’s labia majora, labia minora or clitoris; b coercing or procuring a woman to undergo any of the acts listed in point a; c inciting, coercing or procuring a girl to undergo any of the acts listed in point a.\n\n1. Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of forcing an adult or a child to enter into a marriage is criminalised.\n\n1. Parties shall take the necessary legislative or other measures to ensure that, in criminal proceedings initiated following the commission of any of the acts of violence covered by the scope of this Convention, culture, custom, religion, tradition or so-called \"honour\" shall not be regarded as justification for such acts.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided candidate sentences mention femicide/feminicide, gender-motivated killing of women, or an equivalent term, nor do they establish femicide-specific provisions, aggravators, or monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided candidate sentences do not mention human trafficking/trafficking in persons or trafficking victims, and do not define, prohibit, criminalise, or provide trafficking-specific protections or services.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address sexual violence/rape and other violence categories but do not mention sexual exploitation, sexual slavery, exploitation for sexual purposes, or prostitution obtained through coercion, so the required sexual-exploitation nexus is absent.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to the ICT sector’s participation and to harmful sexual/violent content in the information environment, but they do not define, prohibit, or otherwise recognise cyber/digital/online violence as a form of violence with legal consequences; references to communication technologies are about procedure/service delivery rather than technology-facilitated violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1. Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a engaging in non-consensual vaginal, anal or oral penetration of a sexual nature of the body of another person with any bodily part or object; b engaging in other non-consensual acts of a sexual nature with a person; c causing another person to engage in non-consensual acts of a sexual nature with a third person.",
+      "rationale": "The framework contains operative provisions requiring that specific forms of violence against women (e.g., sexual violence/rape) be criminalised, which establishes criminal penalties in the sense of creating criminal offences (even if specific sentencing ranges are not shown in the provided sentences).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take the necessary legislative or other measures to ensure that the following intentional conducts are criminalised: a engaging in non-consensual vaginal, anal or oral penetration of a sexual nature of the body of another person with any bodily part or object; b engaging in other non-consensual acts of a sexual nature with a person; c causing another person to engage in non-consensual acts of a sexual nature with a third person.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. Parties shall take the necessary legislative or other measures to ensure that appropriate restraining or protection orders are available to victims of all forms of violence covered by the scope of this Convention.\nissued for a specified period or until modified or discharged;\n3. Parties shall take the necessary legislative or other measures to ensure that breaches of restraining or protection orders issued pursuant to paragraph 1 shall be subject to effective, proportionate and dissuasive criminal or other legal sanctions.",
+      "rationale": "The framework provides for restraining/protection orders, specifies that they are issued for a specified period (or until modified/discharged), and states that breaches are subject to criminal or other legal sanctions. However, the provided sentences do not specify who applies or the issuing authority, so the mechanism is not fully procedurally specified per the substantive coding rule.",
+      "coverage": "Referenced only",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take the necessary legislative or other measures to ensure that appropriate restraining or protection orders are available to victims of all forms of violence covered by the scope of this Convention.\n\nissued for a specified period or until modified or discharged;\n\n3. Parties shall take the necessary legislative or other measures to ensure that breaches of restraining or protection orders issued pursuant to paragraph 1 shall be subject to effective, proportionate and dissuasive criminal or other legal sanctions.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to law enforcement agencies responding and to training for professionals, but they do not designate or mandate a specific specialised unit/desk/division within police services for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences require timely investigations/judicial proceedings and victim-protection measures during proceedings, but they do not establish or mandate a specialised court, chamber, designated judicial officer, or specialised/fast-track judicial procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "Yes",
+      "evidence": "3. Parties shall take the necessary legislative or other measures to ensure that the provisions of paragraph 1 also apply to acts committed against former or current spouses or partners as recognised by internal law.",
+      "rationale": "The framework expressly states that the sexual-violence/rape provisions apply to acts committed against former or current spouses or partners, which directly removes any spousal exemption for sexual violence within marriage/intimate partnerships.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Parties shall take the necessary legislative or other measures to ensure that the provisions of paragraph 1 also apply to acts committed against former or current spouses or partners as recognised by internal law.",
+      "evidence_original_aligned": true
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1. Parties shall designate or establish one or more official bodies responsible for the co-ordination, implementation, monitoring and evaluation of policies and measures to prevent and combat all forms of violence covered by this Convention.",
+      "rationale": "The framework requires Parties to designate or establish official bodies responsible for coordination (as well as implementation, monitoring and evaluation) of policies and measures to prevent and combat violence, which constitutes a formal institutional coordination mechanism across relevant actors.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall designate or establish one or more official bodies responsible for the co-ordination, implementation, monitoring and evaluation of policies and measures to prevent and combat all forms of violence covered by this Convention.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(h) to comprehensively collect and collate relevant disaggregated statistical data at regular intervals on cases of all forms of violence covered by the scope of this Act from the",
+      "rationale": "The framework assigns an explicit responsibility to an entity (the Commission) to collect and collate disaggregated statistical data at regular intervals on cases of violence covered by the Act, which meets the requirement to mandate/assign responsibility for data collection and management on violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(h) to comprehensively collect and collate relevant disaggregated statistical data at regular intervals on cases of all forms of violence covered by the scope of this Act from the",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text requires inclusion of a gender perspective and promotes equality policies, it does not establish or require a specific gender mainstreaming mechanism (e.g., mainstreaming focal points, working groups, or integration into planning/budgeting as an institutional mechanism) as defined by the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "1. Parties shall provide or strengthen appropriate training for the relevant professionals dealing with victims or perpetrators of all acts of violence covered by the scope of this Convention, on the prevention and detection of such violence, equality between women and men, the needs and rights of victims, as well as on how to prevent secondary victimisation.",
+      "rationale": "The framework explicitly mandates provision/strengthening of training for relevant professionals dealing with victims or perpetrators of covered violence, which is a direct training requirement for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall provide or strengthen appropriate training for the relevant professionals dealing with victims or perpetrators of all acts of violence covered by the scope of this Convention, on the prevention and detection of such violence, equality between women and men, the needs and rights of victims, as well as on how to prevent secondary victimisation.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "(b) to monitor and oversee the effective implementation of the Action Plan developed by Government in accordance with article 5;",
+      "rationale": "The framework assigns a responsible body (the Commission) the function to monitor and oversee implementation of the government Action Plan, which constitutes an operative monitoring mechanism for policy implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) to monitor and oversee the effective implementation of the Action Plan developed by Government in accordance with article 5;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(c) allocate appropriate financial and human resources for the adequate implementation of this Action Plan to prevent and combat all forms of gender-based violence and domestic violence, including those actions carried out by nongovernmental organisations, agencies and civil society;",
+      "rationale": "The framework requires the public administration to allocate appropriate financial and human resources for implementation of the Action Plan to prevent and combat gender-based and domestic violence, which is a binding funding allocation requirement for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) allocate appropriate financial and human resources for the adequate implementation of this Action Plan to prevent and combat all forms of gender-based violence and domestic violence, including those actions carried out by nongovernmental organisations, agencies and civil society;",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "2. Parties shall take the necessary legislative or other measures, in accordance with internal law, to ensure that there are appropriate mechanisms to provide for effective co-operation between all relevant state agencies, including the judiciary, public prosecutors, law enforcement agencies, local and regional authorities as well as non-governmental organisations and other relevant organisations and entities, in protecting and supporting victims and witnesses of all forms of violence covered by the scope of this Convention, including by referring to general and specialist support services as detailed in Articles 20 and 22 of this Convention.",
+      "rationale": "The text requires Parties to ensure “appropriate mechanisms” for effective cooperation between relevant state agencies and NGOs in protecting and supporting victims, including referral to support services, which constitutes an operative coordinated/integrated service mechanism for victims of violence (including women victims within the Convention’s scope).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Parties shall take the necessary legislative or other measures, in accordance with internal law, to ensure that there are appropriate mechanisms to provide for effective co-operation between all relevant state agencies, including the judiciary, public prosecutors, law enforcement agencies, local and regional authorities as well as non-governmental organisations and other relevant organisations and entities, in protecting and supporting victims and witnesses of all forms of violence covered by the scope of this Convention, including by referring to general and specialist support services as detailed in Articles 20 and 22 of this Convention.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Parties shall take the necessary legislative or other measures to set up state-wide round-the-clock (24/7) telephone helplines free of charge to provide advice to callers, confidentially or with due regard for their anonymity, in relation to all forms of violence covered by the scope of this Convention.",
+      "rationale": "The framework mandates the establishment of state-wide 24/7 telephone helplines free of charge to provide advice related to all forms of violence covered by the Convention, which is a direct help-seeking/emergency support mechanism for victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall take the necessary legislative or other measures to set up state-wide round-the-clock (24/7) telephone helplines free of charge to provide advice to callers, confidentially or with due regard for their anonymity, in relation to all forms of violence covered by the scope of this Convention.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "setting-up of appropriate, easily accessible shelters in sufficient numbers to provide safe accommodation for and to reach out pro-actively to victims, especially women and their children.",
+      "rationale": "The framework requires legislative/other measures to provide for the setting-up of shelters offering safe accommodation for victims, especially women and their children, which directly establishes shelter-based protection.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "setting-up of appropriate, easily accessible shelters in sufficient numbers to provide safe accommodation for and to reach out pro-actively to victims, especially women and their children.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "Parties shall provide for the right to legal assistance and to free legal aid for victims under the conditions provided by their internal law.",
+      "rationale": "The framework provides for the right to legal assistance and to free legal aid for victims (under internal-law conditions), which is an operative entitlement to legal assistance for victims of violence covered by the Convention (including women victims).",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall provide for the right to legal assistance and to free legal aid for victims under the conditions provided by their internal law.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "2. Parties shall take the necessary legislative or other measures to ensure that victims have access to health care and social services and that services are adequately resourced and professionals are trained to assist victims and refer them to the appropriate services.",
+      "rationale": "The framework requires measures ensuring victims have access to health care and social services, explicitly linking health-care access to victims’ recovery from violence, which satisfies provision of health/medical services for victims/survivors of violence (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Parties shall take the necessary legislative or other measures to ensure that victims have access to health care and social services and that services are adequately resourced and professionals are trained to assist victims and refer them to the appropriate services.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "These measures should include, when necessary, services such as legal and psychological counselling, financial assistance, housing, education, training and assistance in finding employment.",
+      "rationale": "The framework specifies that measures facilitating victims’ recovery from violence should include psychological counselling when necessary, which is an operative provision for psychosocial/psychological support services for victims (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "These measures should include, when necessary, services such as legal and psychological counselling, financial assistance, housing, education, training and assistance in finding employment.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish or assign any religious/spiritual counselling, pastoral care, or faith-based victim-support service; references to religion appear only in non-discrimination/‘honour’ contexts, not as counselling/support services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "1. Parties shall take the necessary legislative or other measures to ensure that victims have access to services facilitating their recovery from violence.\nThese measures should include, when necessary, services such as legal and psychological counselling, financial assistance, housing, education, training and assistance in finding employment.",
+      "rationale": "The framework requires measures to ensure victims have access to services facilitating recovery from violence and lists longer-term supports such as financial assistance, housing, education, training, and employment assistance, which are recovery/reintegration supports for victims (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take the necessary legislative or other measures to ensure that victims have access to services facilitating their recovery from violence.\n\nThese measures should include, when necessary, services such as legal and psychological counselling, financial assistance, housing, education, training and assistance in finding employment.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "1. Parties shall take the necessary legislative or other measures to set up or support programmes aimed at teaching perpetrators of domestic violence to adopt nonviolent behaviour in interpersonal relationships with a view to preventing further violence and changing violent behavioural patterns.\n2. Parties shall take the necessary legislative or other measures to set up or support treatment programmes aimed at preventing perpetrators, in particular sex offenders, from re-offending.",
+      "rationale": "The framework mandates setting up or supporting programmes to teach perpetrators of domestic violence nonviolent behaviour and treatment programmes to prevent re-offending (including for sex offenders), which are perpetrator-focused intervention/behaviour-change programmes.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take the necessary legislative or other measures to set up or support programmes aimed at teaching perpetrators of domestic violence to adopt nonviolent behaviour in interpersonal relationships with a view to preventing further violence and changing violent behavioural patterns.\n\n2. Parties shall take the necessary legislative or other measures to set up or support treatment programmes aimed at preventing perpetrators, in particular sex offenders, from re-offending.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "1. Parties shall promote or conduct, on a regular basis and at all levels, awareness-raising campaigns or programmes, including in co-operation with national human rights institutions and equality bodies, civil society and non-governmental organisations, especially women's organisations, where appropriate, to increase awareness and understanding among the general public of the different manifestations of all forms of violence covered by the scope of this Convention, their consequences on children and the need to prevent such violence.\n2. Parties shall ensure the wide dissemination among the general public of information on measures available to prevent acts of violence covered by the scope of this Convention.",
+      "rationale": "The cited provisions explicitly require regular awareness-raising campaigns/programmes about forms of violence covered by the Convention and dissemination of information on measures to prevent such violence, directly linking information/awareness activities to preventing violence against women/domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall promote or conduct, on a regular basis and at all levels, awareness-raising campaigns or programmes, including in co-operation with national human rights institutions and equality bodies, civil society and non-governmental organisations, especially women’s organisations, where appropriate, to increase awareness and understanding among the general public of the different manifestations of all forms of violence covered by the scope of this Convention, their consequences on children and the need to prevent such violence.\n\n2. Parties shall ensure the wide dissemination among the general public of information on measures available to prevent acts of violence covered by the scope of this Convention.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes education content on equality between women and men and non-stereotyped gender roles, the candidate sentences do not explicitly link these gender-equality/women’s-rights educational activities to the prevention of violence against women as required by the coding rules for this indicator.",
+      "coverage": null,
+      "confidence": 0.63,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.63
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss awareness-raising about manifestations of violence and dissemination of information on measures to prevent acts of violence, but they do not specify dissemination/education about laws, regulations, policies, or legal protections concerning violence against women, which is required for this criterion.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "1. Parties shall take, where appropriate, the necessary steps to include teaching material on issues such as equality between women and men, non-stereotyped gender roles, mutual respect, non-violent conflict resolution in interpersonal relationships, gender-based violence against women and the right to personal integrity, adapted to the evolving capacity of learners, in formal curricula and at all levels of education.",
+      "rationale": "The education provision requires inclusion of teaching material (in formal curricula at all levels) on gender-based violence against women and related topics, explicitly identifying curricula/education content as part of the Convention’s prevention framework.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall take, where appropriate, the necessary steps to include teaching material on issues such as equality between women and men, non-stereotyped gender roles, mutual respect, non-violent conflict resolution in interpersonal relationships, gender-based violence against women and the right to personal integrity, adapted to the evolving capacity of learners, in formal curricula and at all levels of education.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "Yes",
+      "evidence": "4. Parties shall take the necessary measures to encourage all members of society, especially men and boys, to contribute actively to preventing all forms of violence covered by the scope of this Convention.",
+      "rationale": "The provision explicitly calls for encouraging all members of society, especially men and boys, to contribute actively to preventing all forms of violence covered by the Convention, which constitutes an operative prevention measure engaging men and boys.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Parties shall take the necessary measures to encourage all members of society, especially men and boys, to contribute actively to preventing all forms of violence covered by the scope of this Convention.",
+      "evidence_original_aligned": true
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Parties shall recognise, encourage and support, at all levels, the work of relevant non-governmental organisations and of civil society active in combating violence against women and establish effective co-operation with these organisations.",
+      "rationale": "The text contains an operative provision requiring Parties to “recognise, encourage and support” relevant NGOs/civil society active in combating violence against women and to “establish effective co-operation” with them, which directly establishes collaboration mechanisms for VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Parties shall recognise, encourage and support, at all levels, the work of relevant non-governmental organisations and of civil society active in combating violence against women and establish effective co-operation with these organisations.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention religion/culture/tradition only in the context of rejecting them as justifications for violence, and otherwise discuss cooperation with NGOs/civil society. None of the sentences establish or require engagement with religious leaders/organisations or traditional/cultural leaders/organisations in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "(n) to collaborate with the educational authorities to educate students on the forms of violence covered by this Act",
+      "rationale": "The text includes an operative provision requiring collaboration with educational authorities to educate students on forms of violence covered by the Act and preventive measures, which constitutes engagement with the education sector for VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "(n) to collaborate with the educational authorities to educate students on the forms of violence covered by this Act",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references international cooperation between Parties and includes reporting to Council of Europe bodies (e.g., GREVIO), the candidate sentences do not clearly establish a national legal requirement/mechanism for collaboration with an international organisation as such (beyond treaty-based monitoring/reporting language). Under the coding rule, ratification/participation in an international instrument alone is not sufficient.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "1. Parties shall encourage the private sector, the information and communication technology sector and the media, with due respect for freedom of expression and their independence, to participate in the elaboration and implementation of policies and to set guidelines and self-regulatory standards to prevent violence against women and to enhance respect for their dignity.\n(o) to provide guidelines to the media in relation to the prevention of the forms of violence covered by the scope of this Act.",
+      "rationale": "The text includes operative provisions encouraging the media to participate in policy elaboration/implementation and to set guidelines/self-regulatory standards to prevent violence against women, and also provides for guidelines to the media related to prevention of violence covered by the Act—both establishing media engagement for VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall encourage the private sector, the information and communication technology sector and the media, with due respect for freedom of expression and their independence, to participate in the elaboration and implementation of policies and to set guidelines and self-regulatory standards to prevent violence against women and to enhance respect for their dignity.\n\n(o) to provide guidelines to the media in relation to the prevention of the forms of violence covered by the scope of this Act.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "4. Parties shall take the necessary measures to encourage all members of society, especially men and boys, to contribute actively to preventing all forms of violence covered by the scope of this Convention.",
+      "rationale": "The text explicitly provides for engaging “all members of society, especially men and boys,” to contribute actively to preventing violence, which constitutes a framework-level provision for public/community participation in VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Parties shall take the necessary measures to encourage all members of society, especially men and boys, to contribute actively to preventing all forms of violence covered by the scope of this Convention.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "1. Parties shall encourage the private sector, the information and communication technology sector and the media, with due respect for freedom of expression and their independence, to participate in the elaboration and implementation of policies and to set guidelines and self-regulatory standards to prevent violence against women and to enhance respect for their dignity.",
+      "rationale": "The text includes an operative provision encouraging the private sector (including ICT sector) to participate in elaboration and implementation of policies and to set guidelines/self-regulatory standards to prevent violence against women, which establishes private-sector engagement for VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall encourage the private sector, the information and communication technology sector and the media, with due respect for freedom of expression and their independence, to participate in the elaboration and implementation of policies and to set guidelines and self-regulatory standards to prevent violence against women and to enhance respect for their dignity.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences discuss ministerial responsibility for securing funds, public finance management, and general references to local/regional authorities in cooperation, but none explicitly identify local government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "(1) The Minister shall be responsible for securing adequate funds for the actual and effective performance of the functions as set out in article 13.\n(c) allocate appropriate financial and human resources for the adequate implementation of this Action Plan to prevent and combat all forms of gender-based violence and domestic violence, including those actions carried out by nongovernmental organisations, agencies and civil society;",
+      "rationale": "The policy assigns the Minister responsibility for securing adequate funds and requires the public administration to allocate financial and human resources for implementing the Action Plan, indicating national-level government funding.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) The Minister shall be responsible for securing adequate funds for the actual and effective performance of the functions as set out in article 13.\n\n(c) allocate appropriate financial and human resources for the adequate implementation of this Action Plan to prevent and combat all forms of gender-based violence and domestic violence, including those actions carried out by nongovernmental organisations, agencies and civil society;",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "1. Parties shall co-operate with each other, in accordance with the provisions of this Convention, and through the application of relevant international and regional instruments on co-operation in civil and criminal matters, arrangements agreed on the basis of uniform or reciprocal legislation and internal laws, to the widest extent possible, for the purpose of: a preventing, combating and prosecuting all forms of violence covered by the scope of this Convention; b protecting and providing assistance to victims; c investigations or proceedings concerning the offences established in accordance with this Convention;\n4. Parties shall endeavour to integrate, where appropriate, the prevention and the fight against violence against women and domestic violence in assistance programmes for development provided for the benefit of third States, including by entering into bilateral and multilateral agreements with third States with a view to facilitating the protection of victims in accordance with Article 18, paragraph 5.",
+      "rationale": "The text explicitly provides for international co-operation between Parties to prevent and combat violence and to protect/assist victims, and refers to integrating prevention and the fight against violence into development assistance programmes via bilateral/multilateral agreements—an explicit international assistance/cooperation component.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Parties shall co-operate with each other, in accordance with the provisions of this Convention, and through the application of relevant international and regional instruments on co-operation in civil and criminal matters, arrangements agreed on the basis of uniform or reciprocal legislation and internal laws, to the widest extent possible, for the purpose of: a preventing, combating and prosecuting all forms of violence covered by the scope of this Convention; b protecting and providing assistance to victims; c investigations or proceedings concerning the offences established in accordance with this Convention;\n\n4. Parties shall endeavour to integrate, where appropriate, the prevention and the fight against violence against women and domestic violence in assistance programmes for development provided for the benefit of third States, including by entering into bilateral and multilateral agreements with third States with a view to facilitating the protection of victims in accordance with Article 18, paragraph 5.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages mention ministerial funding, public finance management rules, and tax exemption, but do not specify alternative/other legal funding sources (e.g., earmarked funds, fines, levies, private sector contributions, or other non-government budget sources) as budget sources.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention provincial government budgets as a funding source; they refer to ministerial funding responsibilities and general cooperation with local/regional authorities without specifying provincial budget allocations.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 32,
+    "resolved": 32,
+    "rate": 1.0
+  }
+}

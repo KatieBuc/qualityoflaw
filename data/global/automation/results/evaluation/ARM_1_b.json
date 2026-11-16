@@ -1,0 +1,975 @@
+{
+  "policy_file": "ARM_1_b.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T13:13:03.568124+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "1. For the purposes of this law the \"violence within the family\" shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n3. The protection order is issued to protect the victim of violence within the family and persons under the victim's care and prevent new acts of violence within the family.",
+      "rationale": "The policy contains operative provisions defining and regulating “violence within the family” and establishes protective measures (e.g., protection orders) for victims of violence within the family, which meets the criterion for substantive domestic/family violence coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. For the purposes of this law the “violence within the family” shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n\n3. The protection order is issued to protect the victim of violence within the family and persons under the victim’s care and prevent new acts of violence within the family.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "1. For the purposes of this law the \"violence within the family\" shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n2) Sexual violence – offences against sexual integrity and sexual freedom stipulated in the Republic of Armenia Criminal Code;",
+      "rationale": "Sexual violence is explicitly included as a form of “violence within the family,” and the law specifies sexual violence as offences against sexual integrity and sexual freedom, indicating operative coverage as a covered category of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. For the purposes of this law the “violence within the family” shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n\n2) Sexual violence – offences against sexual integrity and sexual freedom stipulated in the Republic of Armenia Criminal Code;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. For the purposes of this law the \"violence within the family\" shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n1) Physical violence – battering stipulated in the Republic of Armenia Criminal Code and other acts of violence, intentional infliction of health impairment, unlawful deprivation of liberty, intentional infliction of severe physical pain;",
+      "rationale": "Physical violence is explicitly included in the operative definition of violence within the family and further described as including battering and other acts causing harm, satisfying substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. For the purposes of this law the “violence within the family” shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n\n1) Physical violence – battering stipulated in the Republic of Armenia Criminal Code and other acts of violence, intentional infliction of health impairment, unlawful deprivation of liberty, intentional infliction of severe physical pain;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "1. For the purposes of this law the \"violence within the family\" shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n3) Psychological violence – intentional infliction of severe mental suffering, including a genuine threat of physical, sexual or economic violence, intentional and regular acts resulting in a justified fear in person for his/her or a family member's personal safety, regular violation of human dignity, extreme social isolation, forced abortion;",
+      "rationale": "Psychological violence is expressly included in the operative definition and is further described (e.g., severe mental suffering, threats, isolation), indicating substantive legal recognition as a covered form of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. For the purposes of this law the “violence within the family” shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n\n3) Psychological violence – intentional infliction of severe mental suffering, including a genuine threat of physical, sexual or economic violence, intentional and regular acts resulting in a justified fear in person for his/her or a family member’s personal safety, regular violation of human dignity, extreme social isolation, forced abortion;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "1. For the purposes of this law the \"violence within the family\" shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n4) Economic violence – forcing a person into material dependence or controlling that person by depriving the latter of vital means of existence (food, clothing, housing, medicine), by unlawfully limiting the rights to possess, dispose or use property solely or jointly owned by the person, by restricting the rights of the person to education or free choice of employment;",
+      "rationale": "Economic violence is explicitly included as a form of violence within the family and is defined in operative text (e.g., controlling by depriving vital means, restricting property/education/employment), meeting substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. For the purposes of this law the “violence within the family” shall mean an act of physical, sexual, psychological or economic violence occurring between the family members as well as an act of negligence.\n\n4) Economic violence – forcing a person into material dependence or controlling that person by depriving the latter of vital means of existence (food, clothing, housing, medicine), by unlawfully limiting the rights to possess, dispose or use property solely or jointly owned by the person, by restricting the rights of the person to education or free choice of employment;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor do they include operative provisions targeting such practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they provide femicide-specific prevention/monitoring measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on violence within the family and related protection/confidentiality measures and do not mention trafficking in persons or trafficking-related exploitation.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references “sexual violence” within the family, none of the candidate sentences mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not recognize cyber/online/digital forms of violence; references to communication channels (e.g., hotline) are service-delivery related and do not constitute technology-facilitated violence provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1. Intentional failure by the perpetrator of violence within the family to implement the requirements stipulated in article 7, paragraph 3, clauses 1 to 4 and article 8, paragraph 5, clauses 1 to 4 of the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family shall entail a fine in the amount of three to five hundredfold of the minimum wage or detention for the term of one to three months or imprisonment for a maximum term of six months.",
+      "rationale": "The framework establishes a criminal offence for intentional failure to comply with emergency intervention/protection orders and specifies criminal sanctions (fine, detention, or imprisonment), which are mechanisms tied to family violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "“Article 353.1: Intentional failure to implement the emergency intervention order or the protection order 1. “Intentional failure by the perpetrator of violence within the family to implement requirements stipulated in article 7, section 3, clauses 1 to 4 and article 8, section 5, clauses 1 to 4 of the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family shall entail a fine in the amount from three to five hundredfold of the minimum wage or detention for the term of one to three months or imprisonment for a maximum term of six months.”",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. The victim or alleged victim of violence within the family or the support center with the consent of the latter may submit to the court an application for protection order.\n4. The protection order is issued for a period of up to 6 months and can be extended by the court for up to 3 months twice on the basis of a well-grounded application justifying the need for such extension.\n11. Failure to comply to requirements of the protection order by the perpetrator of violence within the family shall entail liability under the law.\n1. Intentional failure by the perpetrator of violence within the family to implement the requirements stipulated in article 7, paragraph 3, clauses 1 to 4 and article 8, paragraph 5, clauses 1 to 4 of the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family shall entail a fine in the amount of three to five hundredfold of the minimum wage or detention for the term of one to three months or imprisonment for a maximum term of six months.",
+      "rationale": "The provisions specify who may apply (victim/alleged victim or support center with consent), the issuing authority (court), the order’s duration, and a defined consequence for breach (criminal penalty for failure to implement the protection order).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. The victim or alleged victim of violence within the family or the support center with the consent of the latter may submit to the court an application for protection order.\n\n4. The protection order is issued for a period of up to 6 months and can be extended by the court for up to 3 months twice on the basis of a well-grounded application justifying the need for such extension.\n\n11. Failure to comply to requirements of the protection order by the perpetrator of violence within the family shall entail liability under the law.\n\n“Article 353.1: Intentional failure to implement the emergency intervention order or the protection order 1. “Intentional failure by the perpetrator of violence within the family to implement requirements stipulated in article 7, section 3, clauses 1 to 4 and article 8, section 5, clauses 1 to 4 of the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family shall entail a fine in the amount from three to five hundredfold of the minimum wage or detention for the term of one to three months or imprisonment for a maximum term of six months.”",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "1) Facilitate the operation of a specialized unit for prevention of violence within the family and protection of victims of violence within the family.\n7) Competent police officer – a police officer of specialized unit for prevention of violence within the family and protection of victims of violence within the family;",
+      "rationale": "The text mandates/facilitates operation of a specialized police unit for prevention of family violence and protection of victims, and defines a “competent police officer” as an officer of that specialized unit, indicating an established designated unit with a defined mandate.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) Facilitate the operation of a specialized unit for prevention of violence within the family and protection of victims of violence within the family.\n\n7) Competent police officer – a police officer of specialized unit for prevention of violence within the family and protection of victims of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "2. If an appeal is filed against an emergency intervention order specified in the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family, the court shall make one of the decisions listed in article 77, paragraph 1 of this Code within 36 hours after receiving the application.\n4. The court shall review an appeal against an emergency intervention order specified in the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family and render a substantive judgment within 48 hours after the admission of the application.",
+      "rationale": "The framework provides an expedited/special procedure for appeals of emergency intervention orders, including strict timelines (decision within 36 hours; substantive judgment within 48 hours), which constitutes a specialised judicial procedure for these violence-within-family protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. If an appeal is launched against an emergency intervention order specified in the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family, the court shall make one of the decisions listed in article 77, section 1 of this Code within 36 hours after receiving the application.\n\n4. The court shall review an appeal against an emergency intervention order specified in the Republic of Armenia Law on Prevention of Violence within the Family, Protection of Victims of Violence within the Family and Restoration of Peace in the Family and make a substantive judgment within 48 hours after the admission of the application.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines “violence within the family” to include sexual violence and references sexual offences in the Criminal Code, it does not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a spousal exemption for sexual violence as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "2. A Violence in the Family Prevention Council operates under the Head of the Competent Authority and provides to the latter recommendations on the national strategy for prevention of violence within the family, programs deriving from the strategy, legislative reforms, public awareness activities and other issues.\n1) representatives from the Executive, the Police, the Republic of Armenia Investigative Committee, the Prosecutor's Office;\n4. The Government shall set forth the procedure for forming the Council and its functions, and the Republic of Armenia Prime Minister shall approve its membership.",
+      "rationale": "The framework establishes a formal multi-stakeholder coordination mechanism via a Violence in the Family Prevention Council operating under the Competent Authority, with specified membership across government bodies and a government-set procedure for its formation and functions.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. A Violence in the Family Prevention Council operates under the Head of the Competent Authority and provides to the latter recommendations on the national strategy for prevention of violence within the family, programs deriving from the strategy, legislative reforms, public awareness activities and other issues.\n\n1) representatives from the Executive, the Police, the Republic of Armenia Investigative Committee, the Prosecutor’s Office;\n\n4. The Government shall set forth the procedure for forming the Council and its functions, and the Republic of Armenia Prime Minister shall approve its membership.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "2) Facilitate centralized registration of family violence cases following the procedure established by the Government decree and include information from the Police, Investigative Committee, Special Investigation Service, the Prosecutor's Office and the Republic of Armenia Judicial Department as well as data not registered by them and provided by support centers, guardianship and trusteeship bodies, and the National Competent Executive Authorities for education and healthcare; compile and annually publish relevant case statistics on its official website;\n7) Submit statistics it maintains on cases of violence within the family to the Competent Authority.\n4) Review root causes and conditions of violence within the family, manage statistics of cases of violence within the family and submit the results to the Competent Authority;",
+      "rationale": "The framework assigns explicit responsibilities for centralized registration of family violence cases, compilation and publication of case statistics, and submission/management of statistics by police and support centers to the Competent Authority, constituting a mandated data collection and reporting system.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) Facilitate centralized registration of family violence cases following the procedure established by the Government decree and include information from the Police, Investigative Committee, Special Investigation Service, the Prosecutor’s Office and the Republic of Armenia Judicial Department as well as data not registered by them and provided by support centers, guardianship and trusteeship bodies, and the National Competent Executive Authorities for education and healthcare; compile and annually publish relevant case statistics on its official website;\n\n7) Submit statistics it maintains on cases of violence within the family to the Competent Authority.\n\n4) Review root causes and conditions of violence within the family, manage statistics of cases of violence within the family and submit the results to the Competent Authority;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe institutional roles, coordination, and general principles (including non-discrimination), but do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming mandate, focal points, or gender mainstreaming structures).",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "4) Arrange regular trainings on prevention of violence within the family and protection of victims of violence within the family for its relevant officers; facilitate participation of its relevant officers in trainings organized by other bodies and organizations;\n6) Arrange regular trainings for staff of support centers and shelters and cooperate in this field with relevant nongovernmental organizations;\n5. Competent authorities referred to in this law shall arrange the required training on the application of protection measures and the provision of social services stipulated in this law before the entry into force of the relevant provisions.",
+      "rationale": "The framework mandates regular trainings for relevant police officers and for staff of support centers and shelters, and also requires competent authorities to arrange required training on applying protection measures and providing social services before relevant provisions enter into force.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) Arrange regular trainings on prevention of violence within the family and protection of victims of violence within the family for its relevant officers; facilitate participation of its relevant officers in trainings organized by other bodies and organizations;\n\n6) Arrange regular trainings for staff of support centers and shelters and cooperate in this field with relevant nongovernmental organizations;\n\n5. Competent authorities referred to in this law shall arrange required trainings on application of protection measures and provision of social services stipulated in this law before the effectiveness of relevant provisions.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "10) Establish the monitoring procedure for prevention of violence within the family by adults in the scope preventive registration;",
+      "rationale": "The framework establishes a monitoring procedure related to prevention of violence within the family (in the context of preventive registration), assigning the Competent Authority responsibility to establish that monitoring procedure.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "10) Establish the monitoring procedure for prevention of violence within the family by adults in the scope preventive registration;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.",
+      "rationale": "The framework provides that support centers and shelters shall be financed by founders and the state budget (in cases stipulated by law) and other lawful sources, indicating a legal basis for state-budget financing of response institutions.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "rationale": "The framework establishes a designated victim-support mechanism (“support center”) that is mandated to arrange multiple services (including psychological and legal assistance and other necessary services) for victims of violence within the family, which constitutes an integrated/multi-service mechanism in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "7) Regularly publish publicly available list of communication channels (including the phone numbers of a free \"Hotline\" service for victims of violence within the family that support centers must have) that the victims of violence within the family, the members of their family and others can use to immediately contact an employee of the support center or a relevant specialist engaged by the center to receive pro bono necessary help (in case of people with disabilities this help shall also be accessible for them);",
+      "rationale": "The framework requires publication of communication channels including phone numbers of a free hotline service for victims of violence within the family, enabling victims and others to immediately contact support center staff/specialists to receive necessary help, which is an operative help-seeking/reporting mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "7) Regularly publish publicly available list of communication channels (including the phone numbers of a free “Hotline” service for victims of violence within the family that support centers must have) that the victims of violence within the family, the members of their family and others can use to immediately contact an employee of the support center or a relevant specialist engaged by the center to receive pro bono necessary help (in case of people with disabilities this help shall also be accessible for them);",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. The state shall undertake necessary measures to guarantee the existence and operation of shelters.",
+      "rationale": "The framework explicitly provides for shelters by requiring the state to undertake measures to guarantee their existence and operation, which is an operative provision establishing accommodation-based protection for victims of violence within the family.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. The state shall undertake necessary measures to guarantee the existence and operation of shelters.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "rationale": "The framework mandates that the support center arrange provision of free and necessary legal assistance to victims of violence within the family, constituting an operative legal assistance mechanism for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1) provide free primary healthcare to victims of violence within the family, set forth the procedure for registration of information about persons seeking medical assistance as a result of violence within the family and the criteria for notifying the Police, the Republic of Armenia Investigative Committee or the Prosecutor's Office about the cases of violence within the family;",
+      "rationale": "The framework assigns the national healthcare authority responsibility to provide free primary healthcare to victims of violence within the family, explicitly linking health services to violence victims in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) provide free primary healthcare to victims of violence within the family, set forth the procedure for registration of information about persons seeking medical assistance as a result of violence within the family and the criteria for notifying the Police, the Republic of Armenia Investigative Committee or the Prosecutor’s Office about the cases of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "rationale": "The framework requires the support center to arrange provision of free and necessary psychological assistance to victims of violence within the family, which directly provides psychosocial/psychological support services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) Arrange provision of free and necessary psychological and legal assistance and other necessary services to the victims of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, or any religious/spiritual counselling or guidance as part of victim support services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "8) Assist the victims of violence within the family in finding job and receiving social assistance from the state or relevant organizations;",
+      "rationale": "The framework assigns the support center responsibility to assist victims in finding a job and receiving social assistance, which are longer-term recovery/reintegration supports linked specifically to victims of violence within the family.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "8) Assist the victims of violence within the family in finding job and receiving social assistance from the state or relevant organizations;",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "4. The police officer shall send a copy of the well-grounded warning decision issued to the support center of the permanent residence of the perpetrator of violence within the family which shall as soon as possible offer rehabilitation program services to the perpetrator of violence within the family to prevent new acts of violence.",
+      "rationale": "The framework provides perpetrator-focused rehabilitation programming by requiring that, after a warning, the police send a copy to the support center which must offer rehabilitation program services to the perpetrator to prevent new acts of violence, establishing an operative perpetrator intervention/rehabilitation mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. The police officer shall send a copy of the well-grounded warning decision issued to the support center of the permanent residence of the perpetrator of violence within the family which shall as soon as possible offer rehabilitation program services to the perpetrator of violence within the family to prevent new acts of violence.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "In this area the aforementioned authorities also participate in creating public awareness and providing social and material assistance to victims of violence within the family.\n2) Review curricula with a view to prevent violence within the family and exclude the encouragement of violence within the family in textbooks and teaching materials, include into curricula topics on the nature of violence within the family and its impact on family and society, and on values of a traditional family.",
+      "rationale": "The text includes operative provisions requiring public awareness activities and curriculum content explicitly aimed at preventing violence within the family, including creating public awareness and including topics on the nature and impact of violence within the family in curricula as a prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "In this area the aforementioned authorities also participate in creating public awareness and providing social and material assistance to victims of violence within the family.\n\n2) Review curricula with a view to prevent violence within the family and exclude the encouragement of violence within the family in textbooks and teaching materials, include into curricula topics on the nature of violence within the family and its impact on family and society, and on values of a traditional family.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework mentions non-discrimination/equal rights as a principle and includes awareness/curriculum measures related to preventing violence within the family, none of the provided sentences explicitly require information/education/awareness activities specifically about gender equality or women's rights, nor do they explicitly link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include awareness-raising and training related to violence within the family and informing victims about their rights/services, but they do not specify dissemination or public education about laws, regulations, policies, or legal protections concerning violence against women/family violence as such (i.e., legal-awareness about the legal framework itself).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "1) Conduct regular trainings for teachers and educators on their role in prevention of violence within the family and procedure for notifying relevant authorities about the cases of violence within the family;\n2) Review curricula with a view to prevent violence within the family and exclude the encouragement of violence within the family in textbooks and teaching materials, include into curricula topics on the nature of violence within the family and its impact on family and society, and on values of a traditional family.",
+      "rationale": "The framework assigns responsibilities to the education authority to conduct trainings for teachers on their role in prevention and to review curricula to prevent violence within the family, including removing encouragement of violence and adding curricular topics on the nature and impact of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) Conduct regular trainings for teachers and educators on their role in prevention of violence within the family and procedure for notifying relevant authorities about the cases of violence within the family;\n\n2) Review curricula with a view to prevent violence within the family and exclude the encouragement of violence within the family in textbooks and teaching materials, include into curricula topics on the nature of violence within the family and its impact on family and society, and on values of a traditional family.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish prevention activities specifically engaging men or boys (e.g., targeted programmes, positive masculinity, or gender-norm change). References to perpetrators/rehabilitation or general prevention structures are not framed as engaging men and boys as a primary prevention strategy.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "2) representatives of nongovernmental organizations;",
+      "rationale": "The framework establishes an operative coordination mechanism (the Violence in the Family Prevention Council) that includes representatives of nongovernmental organizations as members, indicating formal engagement of NGOs in prevention-related strategy and related activities.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) representatives of nongovernmental organizations;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference “traditional values” in the principles/curricula context, but do not establish or require any engagement or collaboration with religious or traditional/cultural organisations or leaders in preventing or responding to violence.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "1) Conduct regular trainings for teachers and educators on their role in prevention of violence within the family and procedure for notifying relevant authorities about the cases of violence within the family;",
+      "rationale": "The framework assigns an operative role connected to education institutions by requiring regular trainings for teachers and educators on prevention of violence within the family and notification procedures, which constitutes engagement with the education sector in prevention/response activities.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) Conduct regular trainings for teachers and educators on their role in prevention of violence within the family and procedure for notifying relevant authorities about the cases of violence within the family;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international organisations or establish any cooperation mechanism with them related to violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only media-related provision prohibits disclosure of victim-identifying information through media; it regulates media disclosure rather than establishing or requiring collaboration/engagement with media actors for prevention, awareness, or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish community/public participation mechanisms. References to “public awareness” are framed as actions by state/local authorities, and mentions of civil society relate to NGOs rather than communities or the public as such.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any public-private collaboration mechanism linked to preventing or responding to violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe funding from founders, the state/Government budget, donations, and other lawful sources, and note that shelters may be founded by local authorities. However, none of the candidate sentences explicitly identify a local government/municipal budget as a funding source (as opposed to local authorities as founders).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.\nThe account is replenished by allocations from the Government budget, donations from natural persons and legal entities and other lawful sources;",
+      "rationale": "The policy explicitly states that support centers and shelters may be financed by the state budget, and that a temporary assistance account is replenished by allocations from the Government budget, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.\n\nThe account is replenished by allocations from the Government budget, donations from natural persons and legal entities and other lawful sources;",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss domestic funding sources (Government budget, donations, other lawful sources) and cooperation with nongovernmental organizations, but do not mention any international organizations, donors, foreign governments, UN agencies, or other explicit international assistance or funding.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "The account is replenished by allocations from the Government budget, donations from natural persons and legal entities and other lawful sources;\n1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.",
+      "rationale": "Beyond government/state budget financing, the policy explicitly includes donations from natural persons and legal entities and \"other lawful sources\" / \"other sources of financing permitted under the law\" as funding sources, which qualifies as other legal sources.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "The account is replenished by allocations from the Government budget, donations from natural persons and legal entities and other lawful sources;\n\n1. Support centers and shelters shall be financed by their founders, the state budget in cases stipulated by this law and the Republic of Armenia legislation, and other sources of financing permitted under the law.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention state/Government budget funding and other lawful sources, but do not explicitly reference any provincial/regional government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 28,
+    "resolved": 28,
+    "rate": 1.0
+  }
+}

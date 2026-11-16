@@ -1,0 +1,973 @@
+{
+  "policy_file": "PHL_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:13:43.825615+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(a) \"Violence against women and their children\" refers to any act or a series of acts committed by any person against a woman who is his wife, former wife, or against a woman with whom the person has or had a sexual or dating relationship, or with whom he has a common child, or against her child whether legitimate or illegitimate, within or without the family abode, which result in or is likely to result in physical, sexual, psychological harm or suffering, or economic abuse including threats of such acts, battery, assault, coercion, harassment or arbitrary deprivation of liberty.",
+      "rationale": "The Act defines violence against women and their children in the context of intimate/dating/spousal relationships and within or without the family abode, establishing an operative legal definition that covers domestic/intimate-partner violence and triggers criminal and protective measures under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) “Violence against women and their children” refers to any act or a series of acts committed by any person against a woman who is his wife, former wife, or against a woman with whom the person has or had a sexual or dating relationship, or with whom he has a common child, or against her child whether legitimate or illegitimate, within or without the family abode, which result in or is likely to result in physical, sexual, psychological harm or suffering, or economic abuse including threats of such acts, battery, assault, coercion, harassment or arbitrary deprivation of liberty.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "B. \"Sexual violence\" refers to an act which is sexual in nature, committed against a woman or her child.\na) rape, sexual harassment, acts of lasciviousness, treating a woman or her child as a sex object, making demeaning and sexually suggestive remarks, physically attacking the sexual parts of the victim's body, forcing her/him to watch obscene publications and indecent shows or forcing the woman or her child to do indecent acts and/or make films thereof, forcing the wife and mistress/lover to live in the conjugal home or sleep together in the same room with the abuser;",
+      "rationale": "The Act explicitly defines “Sexual violence” and provides an operative list of included acts (e.g., rape and sexual harassment), indicating sexual violence is a covered form of violence with legal consequences under the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "B. “Sexual violence” refers to an act which is sexual in nature, committed against a woman or her child.\n\na) rape, sexual harassment, acts of lasciviousness, treating a woman or her child as a sex object, making demeaning and sexually suggestive remarks, physically attacking the sexual parts of the victim’s body, forcing her/him to watch obscene publications and indecent shows or forcing the woman or her child to do indecent acts and/or make films thereof, forcing the wife and mistress/lover to live in the conjugal home or sleep together in the same room with the abuser;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "A. \"Physical Violence\" refers to acts that include bodily or physical harm;\n(a) Causing physical harm to the woman or her child;",
+      "rationale": "The Act includes an operative definition of “Physical Violence” and criminalizes acts causing physical harm as part of the crime of violence against women and their children, demonstrating substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "A. “Physical Violence” refers to acts that include bodily or physical harm;\n\n(a) Causing physical harm to the woman or her child;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "C. \"Psychological violence\" refers to acts or omissions causing or likely to cause mental or emotional suffering of the victim such as but not limited to intimidation, harassment, stalking, damage to property, public ridicule or humiliation, repeated verbal abuse and marital infidelity.\n(i) Causing mental or emotional anguish, public ridicule or humiliation to the woman or her child, including, but not limited to, repeated verbal and emotional abuse, and denial of financial support or custody of minor children of access to the woman's child/children.",
+      "rationale": "The Act defines “Psychological violence” and includes acts causing mental or emotional anguish as part of the criminalized acts of violence against women and their children, establishing substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "C. “Psychological violence” refers to acts or omissions causing or likely to cause mental or emotional suffering of the victim such as but not limited to intimidation, harassment, stalking, damage to property, public ridicule or humiliation, repeated verbal abuse and marital infidelity.\n\n(i) Causing mental or emotional anguish, public ridicule or humiliation to the woman or her child, including, but not limited to, repeated verbal and emotional abuse, and denial of financial support or custody of minor children of access to the woman’s child/children.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "D. \"Economic abuse\" refers to acts that make or attempt to make a woman financially dependent which includes, but is not limited to the following:\n1. withdrawal of financial support or preventing the victim from engaging in any legitimate profession, occupation, business or activity, except in cases wherein the other spouse/partner objects on valid, serious and moral grounds as defined in Article 73 of the Family Code;",
+      "rationale": "The Act defines “Economic abuse” as acts making or attempting to make a woman financially dependent, including withdrawal of financial support and preventing engagement in legitimate work, which substantively addresses economic violence/abuse as a form of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "D. “Economic abuse” refers to acts that make or attempt to make a woman financially dependent which includes, but is not limited to the following:\n\n1. withdrawal of financial support or preventing the victim from engaging in any legitimate profession, occupation, business or activity, except in cases wherein the other spouse/partner objects on valid, serious and moral grounds as defined in Article 73 of the Family Code;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no mention of harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor any operative provisions targeting such practices.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish femicide-specific definitions, aggravating factors, or monitoring/prevention mechanisms.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference trafficking in persons/human trafficking or trafficking victims; references to prostitution appear only within the definition of sexual violence and are not framed as trafficking or trafficking-related exploitation.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "c) Prostituting the woman or child.",
+      "rationale": "The Act’s operative definition of sexual violence explicitly includes “Prostituting the woman or child,” which constitutes a specific sexual-exploitation nexus (use of a person for prostitution) within the covered forms of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Prostituting the woman or child.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention cyber/online/digital abuse, cyber harassment, online sexual exploitation, or other technology-facilitated forms of violence; the text addresses violence generally without a technology-specific nexus.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "- The crime of violence against women and their children, under Section 5 hereof shall be punished according to the following rules:\nIf these acts resulted in mutilation, it shall be punishable in accordance with the Revised Penal Code; those constituting serious physical injuries shall have the penalty of prison mayor; those constituting less serious physical injuries shall be punished by prision correccional; and those constituting slight physical injuries shall be punished by arresto mayor.\n(a) pay a fine in the amount of not less than One hundred thousand pesos (P100,000.00) but not more than three hundred thousand pesos (300,000.00);",
+      "rationale": "The candidate sentences explicitly state that the crime of violence against women and their children shall be punished, and specify criminal sanctions including imprisonment terms (e.g., prision mayor/correccional, arresto mayor) and a fine range, satisfying the requirement for an attached criminal penalty for VAW acts.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "- The crime of violence against women and their children, under Section 5 hereof shall be punished according to the following rules:\n\nIf these acts resulted in mutilation, it shall be punishable in accordance with the Revised Penal Code; those constituting serious physical injuries shall have the penalty of prison mayor; those constituting less serious physical injuries shall be punished by prision correccional; and those constituting slight physical injuries shall be punished by arresto mayor.\n\n(a) pay a fine in the amount of not less than One hundred thousand pesos (P100,000.00) but not more than three hundred thousand pesos (300,000.00);",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "– A petition for protection order may be filed by any of the following:\n– Temporary Protection Orders (TPOs) refers to the protection order issued by the court on the date of filing of the application after ex parte determination that such order should be issued.\nA court may grant in a TPO any, some or all of the reliefs mentioned in this Act and shall be effective for thirty (30) days.\n– All TPOs and PPOs issued under this Act shall be enforceable anywhere in the Philippines and a violation thereof shall be punishable with a fine ranging from Five Thousand Pesos (P5,000.00) to Fifty Thousand Pesos (P50,000.00) and/or imprisonment of six (6) months.",
+      "rationale": "The sentences specify who may file a petition for protection orders, that courts issue temporary protection orders, the TPO duration (30 days), and that violation is punishable by fine and/or imprisonment, meeting the substantive elements required by the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "– A petition for protection order may be filed by any of the following:\n\n– Temporary Protection Orders (TPOs) refers to the protection order issued by the court on the date of filing of the application after ex parte determination that such order should be issued.\n\nA court may grant in a TPO any, some or all of the reliefs mentioned in this Act and shall be effective for thirty (30) days.\n\n– All TPOs and PPOs issued under this Act shall be enforceable anywhere in the Philippines and a violation thereof shall be punishable with a fine ranging from Five Thousand Pesos (P5,000.00) to Fifty Thousand Pesos (P50,000.00) and/or imprisonment of six (6) months.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "(e) police officers, preferably those in charge of women and children's desks;",
+      "rationale": "The text references police officers, preferably those in charge of women and children's desks, in the context of who may file petitions for protection orders. This indicates the existence of a designated desk within police services, but does not, in the provided sentences, set out an operative mandate establishing or requiring such a unit or defining its functions for handling VAW cases.",
+      "coverage": "Referenced only",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(e) police officers, preferably those in charge of women and children’s desks;",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "- The Regional Trial Court designated as a Family Court shall have original and exclusive jurisdiction over cases of violence against women and their children under this law.",
+      "rationale": "The provision assigns original and exclusive jurisdiction over VAWC cases to the Regional Trial Court designated as a Family Court, which constitutes a designated specialised judicial mechanism for these cases.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "- The Regional Trial Court designated as a Family Court shall have original and exclusive jurisdiction over cases of violence against women and their children under this law.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines sexual violence and includes rape among examples, none of the candidate sentences expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption for rape/sexual offences as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "In pursuance of the abovementioned policy, there is hereby established an Inter-Agency Council on Violence Against Women and their children, hereinafter known as the Council, which shall be composed of the following agencies:",
+      "rationale": "The text establishes a formal inter-agency council composed of multiple government agencies to address violence against women and their children, which constitutes an institutional coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "In pursuance of the abovementioned policy, there is hereby established an Inter-Agency Council on Violence Against Women and their children, hereinafter known as the Council, which shall be composed of the following agencies:",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(a) properly document any of the victim's physical, emotional or psychological injuries;\n(b) properly record any of victim's suspicions, observations and circumstances of the examination or visit;",
+      "rationale": "The framework assigns healthcare providers explicit duties to document and record victims’ injuries and related examination circumstances, which is an operative requirement to collect and record case-related information.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) properly document any of the victim’s physical, emotional or psychological injuries;\n\n(b) properly record any of victim’s suspicions, observations and circumstances of the examination or visit;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference women’s rights and the use of Gender and Development (GAD) budgets, but they do not explicitly require or establish gender mainstreaming as an institutional implementation mechanism (nor create a gender mainstreaming focal point/working group).",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "– All agencies involved in responding to violence against women and their children cases shall be required to undergo education and training to acquaint them with:\nIt shall be the duty of the concerned government agencies and LGU's to ensure the sustained education and training of their officers and personnel on the prevention of violence against women and their children under the Act.",
+      "rationale": "The framework mandates education and training for agencies responding to VAWC cases and imposes a duty on government agencies/LGUs to ensure sustained training of their officers and personnel, meeting the criterion for required capacity building of implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "– All agencies involved in responding to violence against women and their children cases shall be required to undergo education and training to acquaint them with:\n\nIt shall be the duty of the concerned government agencies and LGU’s to ensure the sustained education and training of their officers and personnel on the prevention of violence against women and their children under the Act.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The Council will also serve as the monitoring body as regards to VAW initiatives.",
+      "rationale": "The framework designates the Inter-Agency Council as a monitoring body for VAW initiatives, establishing a responsible entity for monitoring implementation-related initiatives.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "The Council will also serve as the monitoring body as regards to VAW initiatives.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Funding – The amount necessary to implement the provisions of this Act shall be included in the annual General Appropriations Act (GAA).\nThe Gender and Development (GAD) Budget of the mandated agencies and LGU's shall be used to implement services for victim of violence against women and their children.",
+      "rationale": "The framework contains an operative funding provision requiring that amounts necessary to implement the Act be included in the annual General Appropriations Act and specifying use of GAD budgets for mandated agencies/LGUs to implement victim services.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Funding – The amount necessary to implement the provisions of this Act shall be included in the annual General Appropriations Act (GAA).\n\nThe Gender and Development (GAD) Budget of the mandated agencies and LGU’s shall be used to implement services for victim of violence against women and their children.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions enumerate victims’ rights to individual services (legal assistance, support services) and establish an inter-agency council for programs/monitoring, but they do not explicitly establish/mandate/recognise a one-stop/integrated service mechanism or a designated multidisciplinary service unit that coordinates multiple victim services through a specific mechanism. The inter-agency council is for program formulation/monitoring rather than an integrated victim service delivery mechanism.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "– Violence against women and their children shall be considered a public offense which may be prosecuted upon the filing of a complaint by any citizen having personal knowledge of the circumstances involving the commission of the crime.",
+      "rationale": "The framework provides an operative complaint mechanism by specifying that VAWC is a public offense prosecutable upon filing of a complaint by any citizen with personal knowledge, which constitutes a designated mechanism for receiving complaints/reports (via the criminal complaint process), even though it does not establish a hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "– Violence against women and their children shall be considered a public offense which may be prosecuted upon the filing of a complaint by any citizen having personal knowledge of the circumstances involving the commission of the crime.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "– The DSWD, and LGU's shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "rationale": "The framework mandates that DSWD and LGUs provide victims temporary shelters, which is an operative requirement for safe accommodation/residential protection for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "– The DSWD, and LGU’s shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "(b) to avail of legal assistance form the PAO of the Department of Justice (DOJ) or any public legal assistance office;\n– If the woman or her child requests in the applications for a protection order for the appointment of counsel because of lack of economic means to hire a counsel de parte, the court shall immediately direct the Public Attorney's Office (PAO) to represent the petitioner in the hearing on the application.",
+      "rationale": "Victims are expressly granted the right to avail of legal assistance from PAO or other public legal assistance offices, and the court must direct PAO to represent a woman or child petitioner for a protection order when requested due to lack of means—both are operative legal aid/representation provisions for VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) to avail of legal assistance form the PAO of the Department of Justice (DOJ) or any public legal assistance office;\n\n– If the woman or her child requests in the applications for a protection order for the appointment of counsel because of lack of economic means to hire a counsel de parte, the court shall immediately direct the Public Attorney’s Office (PAO) to represent the petitioner in the hearing on the application.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "The DOH shall provide medical assistance to victims.",
+      "rationale": "The framework assigns the Department of Health responsibility to provide medical assistance to victims, which is an operative provision linking health services to VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "The DOH shall provide medical assistance to victims.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "– The DSWD, and LGU's shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "rationale": "The framework mandates that DSWD and LGUs provide counseling and psycho-social services (and related recovery/rehabilitation programs) to victims, which directly provides psychosocial/psychological support services for VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "– The DSWD, and LGU’s shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention religious leaders, pastoral care, spiritual guidance, or faith-based counselling/support as part of victim services or any mandated mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "– The DSWD, and LGU's shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "rationale": "The framework mandates recovery and rehabilitation programs and livelihood assistance for victims (in addition to shelters and counselling), which are longer-term support measures aimed at recovery/reintegration.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "– The DSWD, and LGU’s shall provide the victims temporary shelters, provide counseling, psycho-social services and /or, recovery, rehabilitation programs and livelihood assistance.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "– The DSWD shall provide rehabilitative counseling and treatment to perpetrators towards learning constructive ways of coping with anger and emotional outbursts and reforming their ways.\nWhen necessary, the offender shall be ordered by the Court to submit to psychiatric treatment or confinement.",
+      "rationale": "The framework provides perpetrator-focused rehabilitative counselling and treatment through DSWD and allows court-ordered psychiatric treatment or confinement when necessary, constituting operative perpetrator intervention/rehabilitation programming.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "– The DSWD shall provide rehabilitative counseling and treatment to perpetrators towards learning constructive ways of coping with anger and emotional outbursts and reforming their ways.\n\nWhen necessary, the offender shall be ordered by the Court to submit to psychiatric treatment or confinement.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Duties of Other Government Agencies and LGUs – Other government agencies and LGUs shall establish programs such as, but not limited to, education and information campaign and seminars or symposia on the nature, causes, incidence and consequences of such violence particularly towards educating the public on its social impacts.\nIt shall be the duty of the concerned government agencies and LGU's to ensure the sustained education and training of their officers and personnel on the prevention of violence against women and their children under the Act.",
+      "rationale": "The cited operative provisions require government agencies/LGUs to establish education and information campaigns and to ensure sustained education/training specifically on the prevention of violence against women and their children, which directly meets the criterion for primary prevention information/education about VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Duties of Other Government Agencies and LGUs – Other government agencies and LGUs shall establish programs such as, but not limited to, education and information campaign and seminars or symposia on the nature, causes, incidence and consequences of such violence particularly towards educating the public on its social impacts.\n\nIt shall be the duty of the concerned government agencies and LGU’s to ensure the sustained education and training of their officers and personnel on the prevention of violence against women and their children under the Act.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide education and information campaigns about violence against women and their children and training on prevention/response, but they do not explicitly require or provide educational/awareness activities specifically about gender equality, non-discrimination, or women's rights as a prevention strategy for VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "the legal rights of, and remedies available to, victims of violence against women and their children;\n(e) provide the victim immediate and adequate notice of rights and remedies provided under this Act, and services available to them.",
+      "rationale": "The cited provisions require education/training that includes victims’ legal rights and remedies, and require healthcare providers to provide notice of rights and remedies under the Act. These are operative legal-awareness measures concerning legal protections related to VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "the legal rights of, and remedies available to, victims of violence against women and their children;\n\n(e) provide the victim immediate and adequate notice of rights and remedies provided under this Act, and services available to them.",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes education campaigns and training on VAW prevention/response, it does not explicitly identify formal education systems (schools, curricula, teaching materials, educational institutions, or education-quality improvements) as a prevention measure for violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe general public education campaigns and agency training on VAW, but do not include any explicit prevention activities that specifically target or engage men and/or boys (e.g., masculinity or gender-norm change programmes) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "(h) immediately report the call for assessment or assistance of the DSWD, social Welfare Department of LGUs or accredited non-government organizations (NGOs).\n– Within six (6) months from the approval of this Act, the DOJ, the NCRFW, the DSWD, the DILG, the DOH, and the PNP, and three (3) representatives from NGOs to be identified by the NCRFW, shall promulgate the Implementing Rules and Regulations (IRR) of this Act.",
+      "rationale": "The candidate sentences include operative provisions that explicitly involve NGOs in the VAW response framework: law enforcers must report for assistance to accredited NGOs, and NGO representatives are included in promulgating the Act’s implementing rules and regulations. This constitutes formal engagement/collaboration mechanisms linked to VAW prevention/response and implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(h) immediately report the call for assessment or assistance of the DSWD, social Welfare Department of LGUs or accredited non-government organizations (NGOs).\n\n– Within six (6) months from the approval of this Act, the DOJ, the NCRFW, the DSWD, the DILG, the DOH, and the PNP, and three (3) representatives from NGOs to be identified by the NCRFW, shall promulgate the Implementing Rules and Regulations (IRR) of this Act.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any mechanism for engaging such actors in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text refers to education and information campaigns and includes the Department of Education as a government agency, it does not identify schools, universities, or other education institutions as partners/participants, nor does it establish collaboration mechanisms with education institutions for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference international human rights instruments (e.g., UDHR, CEDAW, CRC) as part of policy context, but do not establish or require cooperation with any international organisation or create an operative collaboration mechanism concerning VAW.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention education/information campaigns and confidentiality rules affecting publication of victim-identifying information, but they do not identify media organisations/actors as partners nor establish any media engagement mechanism for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes public education campaigns and allows prosecution upon complaint by any citizen, but the coding rules exclude inferring community engagement merely from reporting/prosecution provisions. The candidate sentences do not establish community participation, mobilisation, or a community-based collaboration mechanism for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with employers, businesses, or other private-sector actors for VAW prevention or response. References to an employer withholding income for support are not framed as private-sector engagement/partnership in VAW measures under the coding rules.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "The Gender and Development (GAD) Budget of the mandated agencies and LGU's shall be used to implement services for victim of violence against women and their children.",
+      "rationale": "The policy explicitly states that the Gender and Development (GAD) Budget of mandated agencies and LGUs shall be used to implement services for victims, which constitutes a local government (LGU) budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "The Gender and Development (GAD) Budget of the mandated agencies and LGU’s shall be used to implement services for victim of violence against women and their children.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Funding – The amount necessary to implement the provisions of this Act shall be included in the annual General Appropriations Act (GAA).",
+      "rationale": "The policy specifies that the amount necessary to implement the Act shall be included in the annual General Appropriations Act (GAA), which is a national government budget mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Funding – The amount necessary to implement the provisions of this Act shall be included in the annual General Appropriations Act (GAA).",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international references are to international human rights instruments (e.g., Universal Declaration of Human Rights, CEDAW, CRC), which indicate legal foundations but do not mention any international funding, donor support, assistance, partnerships, or international organizational involvement in implementation.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences identify funding through the national GAA and through GAD budgets of agencies/LGUs, but do not specify any other distinct legal funding sources (e.g., earmarked funds, special funds, trust funds, private sector levies, or other non-GAA/non-LGU budget sources).",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy mentions LGUs generally and their GAD budgets, it does not explicitly identify provincial government budgets (as distinct from other LGU levels) as a funding source in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 27,
+    "resolved": 27,
+    "rate": 1.0
+  }
+}

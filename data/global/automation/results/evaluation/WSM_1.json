@@ -1,0 +1,947 @@
+{
+  "policy_file": "WSM_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T19:25:54.861613+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "\"domestic violence\" means,:\nProtection orders available to the Court – The Court may, in issuing a protection order under section 5, 6 or 7 prohibit the respondent from:",
+      "rationale": "The Act contains operative definitions of “domestic violence” and establishes protection orders that can prohibit committing acts of domestic violence, indicating substantive legal coverage (not merely a preambular mention).",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "(g) they share or recently shared the same residence. “domestic violence” means,:\n\n9. Protection orders available to the Court – The Court may, in issuing a protection order under section 5, 6 or 7 prohibit the respondent from:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "\"domestic violence\" means,:\n\"sexual abuse\" means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity and privacy of the complainant without his or her free will or consent; \"social worker\" means any person holding a minimum qualification of a bachelor's degree in Social Work or its equivalent and has undertaken relevant social work for a term of not less than 2 years; \"stalking\" means repeatedly following, pursuing, or accosting the complainant; \"Village Representative\" means any Sui o le Nu'u, Sui Tamaitai o le Nu'u, or a minister of religion living within the relevant village.",
+      "rationale": "Sexual abuse is explicitly included as a form of domestic violence in the operative definition, and “sexual abuse” is itself defined, which constitutes substantive legal coverage of sexual violence within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "(g) they share or recently shared the same residence. “domestic violence” means,:\n\n(a) providing counselling services and has undertaken specific and recognised training in counselling approved by the Minister; or (b) who has obtained a recognised qualification in providing counselling services from any institution or training service provider approved by the Minister. “Registrar” means a Registrar or Assistant Registrar of the District Court or the Supreme Court; “respondent” means any person who is or has been in a domestic relationship with a complainant and who has committed or allegedly committed an act of domestic violence against the complainant; “relevant Police station” means the Domestic Violence Unit of the Samoa Police Service or any station, unit or division of the Samoa Police Service, as may be nominated by the Minister of Police in writing from time to time; “sexual abuse” means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity and privacy of the complainant without his or her free will or consent; “social worker” means any person holding a minimum qualification of a bachelor’s degree in Social Work or its equivalent and has undertaken relevant social work for a term of not less than 2 years; “stalking” means repeatedly following, pursuing, or accosting the complainant; “Village Representative” means any Sui o le Nu’u, Sui Tamaitai o le Nu’u, or a minister of religion living within the relevant village.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(a) physical abuse;\n\"intimidation\" means uttering or conveying a threat, or causing a complainant to receive a threat, which induces fear; \"interim protection order\" means an Order of the Court issued under section 5; \"media\" means any person or body of persons responsible for the operation of a newspaper, magazine, public website or broadcasting station, and includes any radio or television station; \"Minister\" means the Minister of Justice and Courts Administration; \"Ministry\" means the Ministry of Justice and Courts Administration; Family Safety Act 2013 5 \"physical abuse\" means any act or threatened act of physical violence, injury, torture, or inhumane punishment towards a complainant; \"Police Officer\" means any sworn member of the Samoa Police Service; \"protection order\" means an order issued under sections 6 or \"qualified counsellor\" means any person:",
+      "rationale": "Physical abuse is explicitly included as a form of domestic violence and is defined in operative provisions, meeting the criterion for substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) physical abuse;\n\n“intimidation” means uttering or conveying a threat, or causing a complainant to receive a threat, which induces fear; “interim protection order” means an Order of the Court issued under section 5; “media” means any person or body of persons responsible for the operation of a newspaper, magazine, public website or broadcasting station, and includes any radio or television station; “Minister” means the Minister of Justice and Courts Administration; “Ministry” means the Ministry of Justice and Courts Administration; Family Safety Act 2013 5 “physical abuse” means any act or threatened act of physical violence, injury, torture, or inhumane punishment towards a complainant;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(c) emotional, verbal and psychological abuse;\n\"emotional, verbal and psychological abuse\" means a pattern of degrading or humiliating conduct towards a complainant, including:",
+      "rationale": "The Act includes “emotional, verbal and psychological abuse” within the operative definition of domestic violence and provides an operative definition of that abuse, satisfying substantive coverage of psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) emotional, verbal and psychological abuse;\n\n“emotional, verbal and psychological abuse” means a pattern of degrading or humiliating conduct towards a complainant, including:",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include emergency monetary relief and financial-related conditions in protection orders, but they do not define or identify economic abuse/neglect/exploitation as a form of violence or abuse, nor otherwise frame deprivation of resources as violence against women as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor do they establish minimum-age or protective rules targeting such practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they create femicide-specific aggravating factors, definitions, or monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence and related procedures but do not mention trafficking in persons/human trafficking or trafficking victims, nor do they define, prohibit, or provide trafficking-specific protections.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While “sexual abuse” is defined and included under domestic violence, the candidate sentences do not reference sexual exploitation, sexual slavery, forced prostitution, or any explicit sexual-exploitation nexus required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only technology-related reference is within the definition of harassment (calls/texts/internet), but it is framed as general harassment conduct rather than explicitly recognising or defining technology-facilitated violence (e.g., cyber violence/cyber harassment) as such; the coding rules require explicit recognition of technology-facilitated violence as a form/category of violence.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Breach of protection order – (1) A respondent who breaches a protection order issued under this Act shall:\n(a) if the breach involves the further physical or sexual abuse of the complainant, be imprisoned for a term not exceeding 6 months;\n(c) in an affidavit required to be provided under any provision of this Act, wilfully makes a false statement in a material respect,– commits an offence and is, upon conviction, be liable to a fine not exceeding 20 penalty units or imprisonment not exceeding 2 years, or both.",
+      "rationale": "The text establishes criminal consequences connected to domestic-violence-related conduct, including imprisonment for breach of a protection order where the breach involves further physical or sexual abuse, and a general offence with specified penalties for contravening orders/obligations under the Act. These are operative provisions specifying criminal penalties (imprisonment/fines) in the domestic violence context.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "11. Breach of protection order – (1) A respondent who breaches a protection order issued under this Act shall:\n\n(a) if the breach involves the further physical or sexual abuse of the complainant, be imprisoned for a term not exceeding 6 months;\n\n(c) in an affidavit required to be provided under any provision of this Act, wilfully makes a false statement in a material respect,– commits an offence and is, upon conviction, be liable to a fine not exceeding 20 penalty units or imprisonment not exceeding 2 years, or both.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "4. Application for protection order – (1) A complainant or a person acting on behalf of a complainant under subsection (3) may apply to the Court for a protection order under the provisions of this Act.\nInterim protection orders – (1) The Court shall as soon as is reasonably possible consider an application made under section 4.\n(4) A protection order issued in terms of this section remains in force until it is set aside, and the execution of such order shall not be automatically suspended upon the noting of an appeal.\nBreach of protection order – (1) A respondent who breaches a protection order issued under this Act shall:\n(a) if the breach involves the further physical or sexual abuse of the complainant, be imprisoned for a term not exceeding 6 months;",
+      "rationale": "The framework sets out who may apply for a protection order (complainant or person acting on their behalf), identifies the issuing authority (the Court), specifies duration (remains in force until set aside), and provides consequences for breach including imprisonment. This meets the substantive coding requirements for a protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Application for protection order – (1) A complainant or a person acting on behalf of a complainant under subsection (3) may apply to the Court for a protection order under the provisions of this Act.\n\n5. Interim protection orders – (1) The Court shall as soon as is reasonably possible consider an application made under section 4.\n\n(4) A protection order issued in terms of this section remains in force until it is set aside, and the execution of such order shall not be automatically suspended upon the noting of an appeal. (5) In issuing an order under this section, the Court may issue any direction to ensure that the complainant’s physical address is not disclosed in any manner which may endanger the safety, health or wellbeing of the complainant. 8. Court procedures for protection of complainant-(1) The\n\n11. Breach of protection order – (1) A respondent who breaches a protection order issued under this Act shall:\n\n(a) if the breach involves the further physical or sexual abuse of the complainant, be imprisoned for a term not exceeding 6 months;",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "\"Registrar\" means a Registrar or Assistant Registrar of the District Court or the Supreme Court; \"respondent\" means any person who is or has been in a domestic relationship with a complainant and who has committed or allegedly committed an act of domestic violence against the complainant; \"relevant Police station\" means the Domestic Violence Unit of the Samoa Police Service or any station, unit or division of the Samoa Police Service, as may be nominated by the Minister of Police in writing from time to time;",
+      "rationale": "The text defines a \"relevant Police station\" as the \"Domestic Violence Unit of the Samoa Police Service\" (or another nominated station/unit/division), which indicates a designated unit within police services for domestic violence matters. While the mandate details are limited in the retrieved sentence, the explicit designation of a Domestic Violence Unit supports inclusion.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "“Registrar” means a Registrar or Assistant Registrar of the District Court or the Supreme Court; “respondent” means any person who is or has been in a domestic relationship with a complainant and who has committed or allegedly committed an act of domestic violence against the complainant; “relevant Police station” means the Domestic Violence Unit of the Samoa Police Service or any station, unit or division of the Samoa Police Service, as may be nominated by the Minister of Police in writing from time to time; “sexual abuse” means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity and privacy of the complainant without his or her free will or consent; “social worker” means any person holding a minimum qualification of a bachelor’s degree in Social Work or its equivalent and has undertaken relevant social work for a term of not less than 2 years; “stalking” means repeatedly following, pursuing, or accosting the complainant; “Village Representative” means any Sui o le Nu’u, Sui Tamaitai o le Nu’u, or a minister of religion living within the relevant village. 3. Act to bind the Government – This Act binds the Government.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe procedures for protection-order proceedings (e.g., evidentiary rules, privacy/publication restrictions, and application logistics) but do not designate a specialised court/chamber, specialised judicial officer, or an explicitly specialised/fast-track judicial mechanism for VAW cases as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences define domestic relationships and domestic violence (including sexual abuse) and set out protection-order and policing provisions, but they do not expressly criminalise rape within marriage, state that marriage is not a defence, or otherwise remove a spousal exemption for sexual offences. Under the coding rules, domestic violence/sexual abuse references alone are insufficient to code Yes.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "20. Police Officers to assist Registrar – (1) All Police Officers enlisted in the relevant Police Station shall:",
+      "rationale": "The Act includes an operative provision requiring police officers at the relevant police station to cooperate with the Registrar and assist with tasks related to serving applications/orders, which constitutes an explicit inter-agency cooperation requirement (police–court/registrar) supporting implementation.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "20. Police Officers to assist Registrar – (1) All Police Officers enlisted in the relevant Police Station shall:",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe duties to assist victims, prosecute, cooperate with the Registrar, and general court procedures, but do not establish or require any system/entity to collect, record, monitor, report, manage, or exchange data on domestic violence cases or victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain non-discrimination language and operational duties for police/courts, but do not mention gender mainstreaming or establish/require any gender mainstreaming mechanism (e.g., focal points, working groups, integration into planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only training-related content is definitional (qualifications/training for a “qualified counsellor”), which describes staff qualifications rather than mandating training/capacity building for implementing officials or service providers. No operative provision requires training or capacity building.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention monitoring and evaluation of implementation or service delivery, nor do they establish any M&E mechanism or reporting requirement for assessing implementation of the Act.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any provision requiring allocation of budget/funding or establishing a funding mechanism for implementation of domestic violence response or prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define terms and set out police duties to assist (including arranging shelter, medical treatment, and counselling) and court/protection-order procedures, but they do not establish, mandate, or recognise a designated integrated/one-stop/multidisciplinary service mechanism or coordinating unit for women victims/survivors of violence. References to arranging multiple services are framed as individual police assistance duties rather than an institutional integrated service mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "15. Duty to assist and inform complainant of rights – (1) Subject to subsection (2), and in addition to other duties of a Police Officer, a Police Officer who receives a report of domestic violence by any person shall at the earliest opportunity render any assistance to the complainant without any discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth, disability 14 Family Safety Act 2013 or other status and guarantee to all persons equal and effective protection as may be required in the circumstances.",
+      "rationale": "The framework assigns police officers a role in receiving reports of domestic violence (“receives a report of domestic violence by any person”) and links that report to an obligation to render assistance, which constitutes an operative reporting/complaint-receipt mechanism via the police.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "15. Duty to assist and inform complainant of rights – (1) Subject to subsection (2), and in addition to other duties of a Police Officer, a Police Officer who receives a report of domestic violence by any person shall at the earliest opportunity render any assistance to the complainant without any discrimination on any ground such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth, disability 14 Family Safety Act 2013 or other status and guarantee to all persons equal and effective protection as may be required in the circumstances.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(a) where necessary, make arrangements for the complainant and the complainant's dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and",
+      "rationale": "An operative duty requires police, where necessary, to make arrangements for the complainant and dependants to find a suitable shelter, which provides for access to safe accommodation as part of the response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) where necessary, make arrangements for the complainant and the complainant’s dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences mention legal counsel in the context of representation and procedural steps (e.g., when a complainant is not represented, the Registrar informs them of procedures; applications may be brought by legal counsel), but they do not establish legal aid/legal assistance services or an entitlement/duty to provide legal representation or advice to victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(a) where necessary, make arrangements for the complainant and the complainant's dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and",
+      "rationale": "The police duty to assist includes, where necessary, making arrangements for the complainant to obtain medical treatment, which is an operative provision linking medical services to domestic-violence complainants.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) where necessary, make arrangements for the complainant and the complainant’s dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(a) where necessary, make arrangements for the complainant and the complainant's dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and\n2. Interpretation – In this Act, unless the contrary intention appears: \"authorised counselling agency\" means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; \"arms\" means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; \"child\" means any person under the age of 18 years; \"Child Welfare Officer\" means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; \"Commissioner\" means the Commissioner of the Samoa Police Service; \"complainant\" means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; \"Court\" means the District Court of Samoa; \"dependants\" includes children and other members of the complainant's family dependant on the complainant in any way; Family Safety Act 2013 3 \"domestic relationship\" means a relationship between a complainant and a respondent in any of the following ways:",
+      "rationale": "The Act defines an “authorised counselling agency” providing counselling to victims and perpetrators of domestic violence, and police are required (where needed) to make arrangements for the complainant to obtain counselling services. These are operative links to counselling/psychosocial support for DV victims.",
+      "coverage": "Substantive",
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) where necessary, make arrangements for the complainant and the complainant’s dependants to find a suitable shelter, to obtain medical treatment or counselling service where needed; and\n\n2. Interpretation – In this Act, unless the contrary intention appears: “authorised counselling agency” means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; “arms” means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; “child” means any person under the age of 18 years; “Child Welfare Officer” means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; “Commissioner” means the Commissioner of the Samoa Police Service; “complainant” means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; “Court” means the District Court of Samoa; “dependants” includes children and other members of the complainant’s family dependant on the complainant in any way; Family Safety Act 2013 3 “domestic relationship” means a relationship between a complainant and a respondent in any of the following ways:",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While religion is referenced as a non-discrimination ground and “Village Representative” includes a minister of religion, the cited provisions do not establish or provide religious/spiritual counselling, pastoral care, or faith-based victim-support services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate protection and response (police assistance, shelter/medical/counselling arrangements, protection orders, and emergency monetary relief defined as compensation for losses at the time of issuing a protection order). They do not establish longer-term recovery, rehabilitation, reintegration, livelihood, or other sustained support measures for victims/survivors.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "2. Interpretation – In this Act, unless the contrary intention appears: \"authorised counselling agency\" means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; \"arms\" means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; \"child\" means any person under the age of 18 years; \"Child Welfare Officer\" means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; \"Commissioner\" means the Commissioner of the Samoa Police Service; \"complainant\" means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; \"Court\" means the District Court of Samoa; \"dependants\" includes children and other members of the complainant's family dependant on the complainant in any way; Family Safety Act 2013 3 \"domestic relationship\" means a relationship between a complainant and a respondent in any of the following ways:",
+      "rationale": "The Act defines an “authorised counselling agency” as providing counselling to both victims and perpetrators of domestic violence, which constitutes an operative provision recognising a perpetrator-focused counselling intervention/programme (even if not mandatory).",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Interpretation – In this Act, unless the contrary intention appears: “authorised counselling agency” means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; “arms” means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; “child” means any person under the age of 18 years; “Child Welfare Officer” means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; “Commissioner” means the Commissioner of the Samoa Police Service; “complainant” means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; “Court” means the District Court of Samoa; “dependants” includes children and other members of the complainant’s family dependant on the complainant in any way; Family Safety Act 2013 3 “domestic relationship” means a relationship between a complainant and a respondent in any of the following ways:",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions require police/registrar to provide information to an individual complainant about remedies under the Act and the right to lodge a criminal complaint. This is case-handling/victim-rights information after a report, not an operative requirement for public awareness, campaigns, or education activities directed at preventing violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a non-discrimination clause for police assistance and requirements to inform complainants about procedures/remedies under the Act. None of the sentences require or provide education/awareness activities about gender equality or women’s rights, nor do they link such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act requires police/registrar to provide information to complainants about remedies under the Act and the right to lodge a criminal complaint, the criterion requires primary prevention activities (e.g., dissemination/public education) about VAW laws/policies aimed at communities or the public. The cited sentences are limited to informing individual complainants in the course of responding to reported domestic violence, not prevention-oriented dissemination or awareness-raising about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not identify education systems, curricula, or educational institutions as measures to prevent violence against women. References to a “teacher” appear only as a person who may bring an application on behalf of a complainant, which is not an education-based prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish prevention programmes or activities that specifically engage men or boys to prevent violence against women or to change harmful gender norms/masculinities. The text focuses on protection orders, police duties, and sentencing considerations.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "2. Interpretation – In this Act, unless the contrary intention appears: \"authorised counselling agency\" means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; \"arms\" means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; \"child\" means any person under the age of 18 years; \"Child Welfare Officer\" means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; \"Commissioner\" means the Commissioner of the Samoa Police Service; \"complainant\" means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; \"Court\" means the District Court of Samoa; \"dependants\" includes children and other members of the complainant's family dependant on the complainant in any way; Family Safety Act 2013 3 \"domestic relationship\" means a relationship between a complainant and a respondent in any of the following ways:\n(a) have the matter referred to an authorised counselling agency and from there monitor progress of such an arrangement; or",
+      "rationale": "The Act defines an \"authorised counselling agency\" broadly as an organisation/association/body/group approved by the Minister, creating a formal mechanism for non-state organisations to provide counselling services in domestic violence matters. It also authorises police to refer domestic violence matters to an authorised counselling agency and monitor progress, which operationalises collaboration with such organisations in response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Interpretation – In this Act, unless the contrary intention appears: “authorised counselling agency” means any organisation, association, incorporated body, person or group of persons or agency with qualified counsellors providing counselling to victims and perpetrators of domestic violence approved by the Minister of Justice and Courts Administration; “arms” means a gun, pistol, rifle or any firearm, whether lawful or unlawful as are regulated under the Arms Ordinance 1960; “child” means any person under the age of 18 years; “Child Welfare Officer” means any person appointed as a child welfare officer under section 15 of the Infants Ordinance 1961; “Commissioner” means the Commissioner of the Samoa Police Service; “complainant” means any person without distinction of any kind such as race, sex, language, religion, political or other opinion, national or social origin, property, birth, disability or other status who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, and includes any child in the care of the complainant; “Court” means the District Court of Samoa; “dependants” includes children and other members of the complainant’s family dependant on the complainant in any way; Family Safety Act 2013 3 “domestic relationship” means a relationship between a complainant and a respondent in any of the following ways:\n\n(a) have the matter referred to an authorised counselling agency and from there monitor progress of such an arrangement; or",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions \"custom or religion\" only as part of defining domestic relationships, and defines \"Village Representative\" (including a minister of religion) as a category of person who may bring an application on behalf of a complainant. However, the candidate sentences do not establish or require engagement/collaboration with religious or traditional leaders/organisations for prevention or response to violence against women (e.g., no partnership, coordination, awareness-raising, referral mechanism assigned to them as actors).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although \"teacher\" is listed among persons who may bring an application on behalf of a complainant, the candidate sentences do not establish or require engagement or collaboration with education institutions (schools, universities, etc.) as institutions in VAW prevention or response, nor do they assign institutional responsibilities or create coordination mechanisms with education institutions.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no provisions establishing or requiring cooperation with international organisations on violence against women/domestic violence, and do not set out any mechanism for technical assistance, joint programmes, or coordination with international bodies.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act defines \"media\" and restricts publication of identifying information about parties to proceedings, the candidate sentences do not establish or require engagement/collaboration with media actors for prevention, awareness-raising, education, or response to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish community participation or collaboration mechanisms for preventing or responding to violence against women/domestic violence. References to \"Village Representative\" and allowing \"any person\" to report domestic violence do not, on their own, create a community engagement framework as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any public-private partnership mechanisms related to preventing or responding to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe definitions, administrative responsibility, duties of police, court procedures, fees, and regulations, but do not mention any funding or budget source from local government budgets.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference that the Act binds the Government and is administered by a Ministry, and include provisions on fees and regulations, but they do not specify any national government budget allocation or funding source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences there is no explicit mention of international assistance, donors, UN agencies, foreign governments, development partners, or any international funding/support arrangements related to implementation or services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on legal procedures, protection orders, offences, fees, and regulations, but do not identify any funding or budget sources from other legal sources (e.g., earmarked funds, levies, fines as funding streams, trust funds, or similar).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention provincial-level budgets or any provincial government funding source; they address administration, duties, court orders, and related legal provisions only.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 14,
+    "resolved": 14,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "policy_file": "TUR_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:56:45.319721+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "b) Domestic violence: means all kinds of physical, sexual, psychological and economic violence that occurs among the victim of violence and the perpetrator of violence and family members or other persons considered as family members in the family or household, even if they do not share the same household,",
+      "rationale": "The law contains an operative definition of “Domestic violence,” explicitly covering violence occurring among family/household members, which constitutes substantive legal coverage under the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Ev içi şiddet: Şiddet mağduru ve şiddet uygulayanla aynı haneyi paylaşmasa da aile veya hanede ya da aile mensubu sayılan diğer kişiler arasında meydana gelen her türlü fiziksel, cinsel, psikolojik ve ekonomik şiddeti,",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "d) Violence: means all kinds of physical, sexual, psychological, verbal or economic attitudes and behaviors occurring in social, public or private spheres, including actions that result or are likely to result in physical, sexual, psychological or economic harm or suffering to the person, threats and coercion in this regard, or arbitrary restriction of freedom,",
+      "rationale": "The operative definition of “Violence” explicitly includes sexual attitudes and behaviors, indicating sexual violence is covered as a category of violence with legal consequences under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) Şiddet: Kişinin, fiziksel, cinsel, psikolojik veya ekonomik açıdan zarar görmesiyle veya acı çekmesiyle sonuçlanan veya sonuçlanması muhtemel hareketleri, buna yönelik tehdit ve baskıyı ya da özgürlüğün keyfî engellenmesini de içeren, toplumsal, kamusal veya özel alanda meydana gelen fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı,",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "d) Violence: means all kinds of physical, sexual, psychological, verbal or economic attitudes and behaviors occurring in social, public or private spheres, including actions that result or are likely to result in physical, sexual, psychological or economic harm or suffering to the person, threats and coercion in this regard, or arbitrary restriction of freedom,",
+      "rationale": "The operative definition of “Violence” explicitly includes physical attitudes and behaviors, thereby substantively covering physical violence within the law’s scope.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) Şiddet: Kişinin, fiziksel, cinsel, psikolojik veya ekonomik açıdan zarar görmesiyle veya acı çekmesiyle sonuçlanan veya sonuçlanması muhtemel hareketleri, buna yönelik tehdit ve baskıyı ya da özgürlüğün keyfî engellenmesini de içeren, toplumsal, kamusal veya özel alanda meydana gelen fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı,",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "d) Violence: means all kinds of physical, sexual, psychological, verbal or economic attitudes and behaviors occurring in social, public or private spheres, including actions that result or are likely to result in physical, sexual, psychological or economic harm or suffering to the person, threats and coercion in this regard, or arbitrary restriction of freedom,",
+      "rationale": "The operative definition of “Violence” explicitly includes psychological attitudes and behaviors, meeting the criterion for substantive coverage of psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) Şiddet: Kişinin, fiziksel, cinsel, psikolojik veya ekonomik açıdan zarar görmesiyle veya acı çekmesiyle sonuçlanan veya sonuçlanması muhtemel hareketleri, buna yönelik tehdit ve baskıyı ya da özgürlüğün keyfî engellenmesini de içeren, toplumsal, kamusal veya özel alanda meydana gelen fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı,",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "d) Violence: means all kinds of physical, sexual, psychological, verbal or economic attitudes and behaviors occurring in social, public or private spheres, including actions that result or are likely to result in physical, sexual, psychological or economic harm or suffering to the person, threats and coercion in this regard, or arbitrary restriction of freedom,",
+      "rationale": "The operative definition of “Violence” explicitly includes economic attitudes and behaviors, which substantively addresses economic violence as a form of violence under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) Şiddet: Kişinin, fiziksel, cinsel, psikolojik veya ekonomik açıdan zarar görmesiyle veya acı çekmesiyle sonuçlanan veya sonuçlanması muhtemel hareketleri, buna yönelik tehdit ve baskıyı ya da özgürlüğün keyfî engellenmesini de içeren, toplumsal, kamusal veya özel alanda meydana gelen fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı,",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor do they establish specific operative measures targeting such practices.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they include femicide-specific prevention/monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of human trafficking/trafficking in persons or trafficking victims as a protected group, and do not define or prohibit trafficking-related exploitation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the law defines violence to include sexual harm, none of the candidate sentences refer to sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not recognize cyber/online/digital forms of violence as a category of violence; references are limited to general measures and technical monitoring tools without identifying technology-facilitated violence.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "is subject to coercive imprisonment from three days to ten days by court order according to the nature of the violated measure and the severity of the violation, even if the act constitutes a crime, in case they act contrary to the requirements of this decision.",
+      "rationale": "The text provides for a court-ordered coercive imprisonment sanction when a perpetrator violates a measure decision issued under the law, which is a criminal-type penalty (imprisonment) attached to conduct arising in the VAW protection framework (breach of protective/preventive measures). However, the excerpts do not define underlying VAW acts (e.g., assault/rape) as criminal offences with penalties; the sanction is specifically for violation of measure decisions.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "uygulayan, bu kararın gereklerine aykırı hareket etmesi hâlinde, fiili bir suç oluştursa bile ihlal edilen tedbirin niteliğine ve aykırılığın ağırlığına göre hâkim kararıyla üç günden on güne kadar zorlama hapsine tabi tutulur.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "ARTICLE 8 – (1) The measure decision is issued upon the request of the concerned person, the application of the Ministry or law enforcement officials or\nMeasure decisions may be requested from the most quickly and easily accessible local judge, civil administrator or law enforcement unit.\n(2) The measure decision may be issued for a maximum of six months initially.\nis subject to coercive imprisonment from three days to ten days by court order according to the nature of the violated measure and the severity of the violation, even if the act constitutes a crime, in case they act contrary to the requirements of this decision.",
+      "rationale": "The candidate sentences specify (i) who may request a measure decision (concerned person, Ministry, law enforcement, prosecutor), (ii) where it may be requested/issuing authorities (local judge, civil administrator, law enforcement unit), (iii) duration (maximum six months initially), and (iv) a defined consequence for breach (coercive imprisonment by court order). This meets the substantive coding requirements for a protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "MADDE 8 – (1) Tedbir kararı, ilgilinin talebi, Bakanlık veya kolluk görevlileri ya da\n\nTedbir kararları en çabuk ve en kolay ulaşılabilecek yer hâkiminden, mülkî amirden ya da kolluk biriminden talep edilebilir.\n\n(2) Tedbir kararı ilk defasında en çok altı ay için verilebilir.\n\nuygulayan, bu kararın gereklerine aykırı hareket etmesi hâlinde, fiili bir suç oluştursa bile ihlal edilen tedbirin niteliğine ve aykırılığın ağırlığına göre hâkim kararıyla üç günden on güne kadar zorlama hapsine tabi tutulur.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts discuss law enforcement duties and trained personnel, and define/describe violence prevention and monitoring centers, but they do not designate a specific specialised unit/desk/division within police services dedicated to handling VAW cases. General references to trained personnel in law enforcement are insufficient under the coding rules without a named unit.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines “judge” as the family court judge and provides procedures for objections to measure decisions, but it does not establish a specialised court/chamber or a specialised/expedited judicial procedure specifically for VAW cases beyond ordinary assignment to existing courts. No operative provision mandates a specialised VAW court or dedicated judicial mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence broadly to include sexual violence, but they do not expressly criminalise marital rape, state that spousal status is not a defence, or otherwise remove a spousal exemption from criminal liability for sexual violence. The excerpts also do not clarify that rape/sexual assault provisions apply irrespective of marital status, which is required for a “Yes.”",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "coordination is carried out by the Ministry.",
+      "rationale": "The framework designates the Ministry as responsible for carrying out inter-institutional coordination in implementing the law, which constitutes a formal coordination arrangement across institutions for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "koordinasyon Bakanlık tarafından gerçekleştirilir.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "a) To establish an information bank by collecting data regarding the issuance and implementation of protective and preventive measure decisions and coercive imprisonment, to keep records of measure decisions.",
+      "rationale": "The framework assigns violence prevention and monitoring centers the duty to establish an information bank by collecting data and keeping records on issuance/implementation of protective and preventive measures and coercive imprisonment, which is an explicit data collection/recording function.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Koruyucu ve önleyici tedbir kararları ile zorlama hapsinin verilmesine ve uygulanmasına ilişkin veri toplayarak bilgi bankası oluşturmak, tedbir kararlarının sicilini tutmak.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference being sensitive to gender equality and include training on women's human rights and gender equality, but they do not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., mainstreaming mandate, focal points, or mainstreaming integration into planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "(5) All public institutions and organizations and professional organizations with the status of public institutions ensure that their personnel and members participate in training programs on women's human rights and gender equality, which will be prepared and coordinated by the Ministry for the purpose of effective implementation of this Law.",
+      "rationale": "The framework requires public institutions and certain professional organizations to ensure their personnel and members participate in training programs (prepared/coordinated by the Ministry) for effective implementation of the law, which is a mandate for capacity building of implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(5) Tüm kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşları, personel ve üyelerinin bu Kanunun etkin bir biçimde uygulanması amacıyla Bakanlığın hazırlayıp koordine edeceği, kadının insan hakları ile kadın erkek eşitliği konusunda eğitim programlarına katılmasını sağlar.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "c) To monitor the results of the implementation of measure decisions and their effects on persons.",
+      "rationale": "The framework assigns violence prevention and monitoring centers a duty to monitor the results of implementation of measure decisions and their effects on persons, which constitutes an operative monitoring function tied to implementation outcomes.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Tedbir kararlarının uygulanmasının sonuçlarını ve kişiler üzerindeki etkilerini izlemek.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(2) These payments are covered from the appropriation allocated for temporary financial assistance in the Ministry budget.",
+      "rationale": "The framework specifies that temporary financial assistance payments decided under the law are covered from an appropriation allocated in the Ministry budget, which is a concrete funding source/appropriation for implementation of a response service under the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Bu ödemeler, Bakanlık bütçesine, geçici maddi yardımlar için konulan ödenekten karşılanır.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "ARTICLE 14 – (1) The Ministry establishes violence prevention and monitoring centers where necessary expert personnel serve and preferably female\nb) To coordinate shelter, temporary financial assistance, health, legal aid services and other services provided to the protected person.",
+      "rationale": "The law establishes violence prevention and monitoring centers and assigns them responsibility to coordinate multiple victim services (including shelter, financial assistance, health and legal aid), which constitutes an integrated/multiservice mechanism for victims of violence (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "MADDE 14 – (1) Bakanlık, gerekli uzman personelin görev yaptığı ve tercihen kadın\n\nb) Korunan kişiye verilen barınma, geçici maddi yardım, sağlık, adlî yardım hizmetleri ve diğer hizmetleri koordine etmek.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "d) To ensure the expansion of the call center established within the Ministry in accordance with the purpose of this Law and the monitoring of applications made.\nMeasure decisions may be requested from the most quickly and easily accessible local judge, civil administrator or law enforcement unit.",
+      "rationale": "The framework provides operative mechanisms for seeking help: it refers to a Ministry call center (with expansion and monitoring of applications) and specifies that measure decisions may be requested from accessible local authorities/law enforcement units, enabling victims to seek assistance and protection through designated channels.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "d) Bakanlık bünyesinde kurulan çağrı merkezinin bu Kanunun amacına uygun olarak yaygınlaştırılması ve yapılan müracaatların izlenmesini sağlamak.\n\nTedbir kararları en çabuk ve en kolay ulaşılabilecek yer hâkiminden, mülkî amirden ya da kolluk biriminden talep edilebilir.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(6) Persons for whom it is decided to provide shelter are placed in facilities belonging to the Ministry or under the supervision and control of the Ministry.\nIn cases where shelters are insufficient, protected persons may be temporarily accommodated in social facilities, dormitories or similar places belonging to public institutions and organizations upon the request of the civil governor, in urgent cases law enforcement or the Ministry.",
+      "rationale": "The law provides for shelter placement in Ministry facilities and allows temporary accommodation in other public facilities when shelters are insufficient, establishing safe accommodation/residential protection for protected persons (including women victims of violence).",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(6) Hakkında barınma yeri sağlanmasına karar verilen kişiler, Bakanlığa ait veya Bakanlığın gözetim ve denetimi altında bulunan yerlere yerleştirilir.\n\nBarınma yerlerinin yetersiz kaldığı hâllerde korunan kişiler; mülkî amirin, acele hâllerde kolluğun veya Bakanlığın talebi üzerine kamu kurum ve kuruluşlarına ait sosyal tesis, yurt veya benzeri yerlerde geçici olarak barındırılabilir.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "b) To coordinate shelter, temporary financial assistance, health, legal aid services and other services provided to the protected person.",
+      "rationale": "The law includes legal aid services as part of the support services coordinated by violence prevention and monitoring centers for protected persons, indicating an operative legal assistance component within the victim-support mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Korunan kişiye verilen barınma, geçici maddi yardım, sağlık, adlî yardım hizmetleri ve diğer hizmetleri koordine etmek.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "b) To coordinate shelter, temporary financial assistance, health, legal aid services and other services provided to the protected person.\nARTICLE 19 – (1) Among persons for whom a protective measure decision has been issued in accordance with the provisions of this Law, those who are not general health insurance holders and do not fall within the scope of persons whom the general health insurance holder is obliged to support, or who cannot actually benefit from general health insurance due to general health insurance premium debt, or who do not have the right to benefit from treatment assistance pursuant to other legislation provisions; during the continuation of these situations, are considered general health insurance holders without being subjected to an income test, within the scope of sub-clause (1) of clause (c) of the first paragraph of Article 60 of Law No. 5510 dated 31/5/2006 on Social Insurances and General Health Insurance.",
+      "rationale": "Health services are expressly included among services coordinated for protected persons, and the law provides health insurance coverage for persons with protective measure decisions, linking health access directly to victims/protected persons under the violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Korunan kişiye verilen barınma, geçici maddi yardım, sağlık, adlî yardım hizmetleri ve diğer hizmetleri koordine etmek.\n\nMADDE 19 – (1) Bu Kanun hükümlerine göre hakkında koruyucu tedbir kararı verilen kişilerden genel sağlık sigortalısı olmayan ve genel sağlık sigortalısının bakmakla yükümlü olduğu kişi kapsamına da girmeyen veya genel sağlık sigortası prim borcu sebebiyle fiilen genel sağlık sigortasından yararlanamayan ya da diğer mevzuat hükümleri gereğince tedavi yardımından yararlanma hakkı bulunmayanlar; bu hâllerin devamı süresince, 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 60 ıncı maddesinin birinci fıkrasının (c) bendinin (1) numaralı alt bendi kapsamında, gelir testine tabi tutulmaksızın genel sağlık sigortalısı sayılır.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "ç) To provide assistance and counseling in solving psycho-social and economic problems.",
+      "rationale": "The law provides for assistance and counseling in solving psycho-social problems for protected persons through violence prevention and monitoring centers, which constitutes psychosocial support services for victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "ç) Psiko-sosyal ve ekonomik sorunların çözümünde yardım ve danışmanlık yapmak.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, or spiritual/pastoral counselling as a service for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "a) To provide guidance to the person on their rights, institutions from which they can receive support, job finding and similar matters and to carry out activities for their participation in vocational training courses.\nf) To provide necessary guidance on the provision of financial support pursuant to the provisions of the Law on the Encouragement of Social Assistance and Solidarity numbered 3294 dated 29/5/1986.",
+      "rationale": "The framework includes longer-term support elements for protected persons such as job-finding guidance and participation in vocational training courses, and guidance on accessing financial support, which are recovery/reintegration-oriented measures within the victim-support mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Kişiye hakları, destek alabilecekleri kurumlar, iş bulma ve benzeri konularda rehberlik etmek ve meslek edindirme kurslarına katılmasına yönelik faaliyetlerde bulunmak.\n\nf) 29/5/1986 tarihli ve 3294 sayılı Sosyal Yardımlaşma ve Dayanışmayı Teşvik Kanunu hükümleri uyarınca maddi destek sağlanması konusunda gerekli rehberliği yapmak.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "1) Participation in education and rehabilitation programs aimed at changing attitudes and behaviors by providing awareness on anger management, coping with stress, and violence prevention,\n2) Examination or treatment at a health institution in case of alcohol, drug, volatile or stimulant substance addiction or mental disorder,",
+      "rationale": "The law provides perpetrator-focused services through violence prevention and monitoring centers, including participation in education/rehabilitation programs aimed at changing attitudes and behaviors and examination/treatment at health institutions, which are intervention/rehabilitation measures for perpetrators.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) Öfke kontrolü, stresle başa çıkma, şiddeti önlemeye yönelik farkındalık sağlayarak tutum ve davranış değiştirmeyi hedefleyen eğitim ve rehabilitasyon programlarına katılmasına,\n\n2) Alkol, uyuşturucu, uçucu veya uyarıcı madde bağımlılığının ya da ruhsal bozukluğunun olması hâlinde, bir sağlık kuruluşunda muayene veya tedavi olmasına,",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "(3) The Turkish Radio and Television Corporation and private television organizations and radios broadcasting nationally, regionally and locally are obliged to broadcast informational materials prepared or commissioned by the Ministry on women's participation in working life, mechanisms for combating violence especially regarding women and children, and similar policies, for at least ninety minutes per month.",
+      "rationale": "The framework includes an operative requirement for national and local broadcasters to air informational materials on mechanisms for combating violence, explicitly including women, which constitutes public information/communication activity directed at violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Türkiye Radyo ve Televizyon Kurumu ile ulusal, bölgesel ve yerel yayın yapan özel televizyon kuruluşları ve radyolar, ayda en az doksan dakika kadınların çalışma yaşamına katılımı, özellikle kadın ve çocukla ilgili olmak üzere şiddetle mücadele mekanizmaları ve benzeri politikalar konusunda Bakanlık tarafından hazırlanan ya da hazırlattırılan bilgilendirme materyallerini yayınlamak zorundadır.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework requires training and school courses on women's human rights and gender equality, the candidate sentences do not explicitly link these educational activities to the prevention of violence against women, which is required by the coding rules for this criterion.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include public informational broadcasts about mechanisms for combating violence and other services, but they do not specify dissemination or education about laws, regulations, policies, or legal protections related to violence against women; therefore the required legal-awareness component is not met.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The framework includes education/training on women's human rights and gender equality and mentions violence-prevention awareness in rehabilitation/education programs, but the candidate sentences do not explicitly identify formal education institutions/curricula as a measure to prevent violence against women (i.e., no explicit linkage of curricula/education institutions to VAW prevention as required).",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to activities for perpetrators (e.g., participation in education/rehabilitation programs with awareness on violence prevention), but they do not explicitly engage men and boys as a target group for primary prevention or address masculinities/gender norms among men/boys as a prevention strategy.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "e) To cooperate with relevant non-governmental organizations working for the ending of violence within the scope of this Law.",
+      "rationale": "The law assigns violence prevention and monitoring centers a function to cooperate with relevant non-governmental organizations working to end violence within the scope of the law, which is an operative provision establishing collaboration with NGOs on VAW-related prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) Bu Kanun kapsamındaki şiddetin sonlandırılması için çalışan ilgili sivil toplum kuruluşlarıyla işbirliği yapmak.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences mention cooperation with NGOs, general inter-institutional cooperation, and obtaining opinions from universities/civil society, but do not mention religious organisations/leaders or traditional/cultural organisations/leaders as actors to engage in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "Informational materials to be broadcast on television organizations and radios are prepared by Ministry units with the opinions of universities, relevant professional organizations and civil society organizations also being obtained.",
+      "rationale": "The law provides that informational materials on combating violence (especially regarding women and children) are prepared by Ministry units with the opinions of universities being obtained, which establishes an operative collaboration/consultation mechanism with an education institution (universities) linked to VAW-related awareness materials.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Televizyon kuruluşları ve radyolarda yayınlanacak bilgilendirme materyalleri, Bakanlık birimleri tarafından üniversiteler, ilgili meslek kuruluşları ve sivil toplum kuruluşlarının da görüşleri alınarak hazırlanır.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references international conventions (including the Council of Europe Convention) as a basis for implementation, but does not establish any operative cooperation mechanism with international organisations; ratification/reference to conventions alone is excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "(3) The Turkish Radio and Television Corporation and private television organizations and radios broadcasting nationally, regionally and locally are obliged to broadcast informational materials prepared or commissioned by the Ministry on women's participation in working life, mechanisms for combating violence especially regarding women and children, and similar policies, for at least ninety minutes per month.",
+      "rationale": "The law imposes an obligation on national/regional/local broadcasters (public and private TV and radio) to broadcast informational materials on mechanisms for combating violence, explicitly engaging media actors in VAW-related public information/awareness as an operative requirement.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Türkiye Radyo ve Televizyon Kurumu ile ulusal, bölgesel ve yerel yayın yapan özel televizyon kuruluşları ve radyolar, ayda en az doksan dakika kadınların çalışma yaşamına katılımı, özellikle kadın ve çocukla ilgili olmak üzere şiddetle mücadele mekanizmaları ve benzeri politikalar konusunda Bakanlık tarafından hazırlanan ya da hazırlattırılan bilgilendirme materyallerini yayınlamak zorundadır.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text states that anyone may report violence and that natural/legal persons are obliged/encouraged to cooperate generally in implementing the law, the coding rules exclude inferring community engagement merely from reporting or general compliance/assistance duties; there is no explicit mechanism for community participation/mobilisation as partners in VAW prevention/response in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only private-sector-related reference is to private television/radio broadcasters in the media provision, which is media engagement rather than a general private-sector/business partnership for VAW prevention/response; no provisions identify employers/businesses as partners or require/authorise private-sector collaboration beyond broadcasting.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences discuss funding from the Ministry’s budget appropriations and other central government-related sources (e.g., Ministry budget, Chief Public Prosecutor’s allowance), but do not mention any local/municipal government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "(2) These payments are covered from the appropriation allocated for temporary financial assistance in the Ministry budget.\n(2) In case it is decided that a person for whom a preventive measure decision has been issued in accordance with the provisions of this Law also needs to be rehabilitated or treated, the expenses for rehabilitation services not covered by general health insurance and the expenses of other health services that must be provided within the scope of rehabilitation services are covered from the relevant appropriations of the Ministry budget.\n(4) In cases where the measure decision is issued and implemented by the law enforcement chief or the protected person is at the law enforcement facility, the person is promptly delivered to the relevant provincial or district directorates of the Ministry by the law enforcement units; in case this is not possible, temporary accommodation is provided to them and their accompanying persons, with expenses to be covered from the relevant appropriation of the Ministry's budget.",
+      "rationale": "Multiple provisions explicitly state that expenses/payments are covered from appropriations in the Ministry budget, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Bu ödemeler, Bakanlık bütçesine, geçici maddi yardımlar için konulan ödenekten karşılanır.\n\n(2) Bu Kanun hükümlerine göre hakkında önleyici tedbir kararı verilen kişinin aynı zamanda rehabilitasyonunun veya tedavi edilmesinin gerekli olduğuna karar verilmesi hâlinde, genel sağlık sigortası kapsamında karşılanmayan rehabilitasyon hizmetlerine yönelik giderler ile rehabilitasyon hizmetleri kapsamında verilmesi gereken diğer sağlık hizmetlerinin giderleri Bakanlık bütçesinin ilgili tertiplerinden karşılanır.\n\n(4) Tedbir kararının, kolluk amirince verilip uygulandığı veya korunan kişinin kollukta bulunduğu hâllerde, kolluk birimleri tarafından kişi, Bakanlığın ilgili il veya ilçe müdürlüklerine ivedilikle ulaştırılır; bunun mümkün olmaması hâlinde giderleri Bakanlık bütçesinin ilgili tertibinden karşılanmak üzere kendisine ve beraberindekilere geçici olarak barınma imkânı sağlanır.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references international conventions (e.g., Council of Europe Convention) as part of the legal basis, but does not indicate any international funding, donor support, international organizational participation, or international assistance for implementation or services.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "The payments made are collected from the perpetrator of violence within one month from the date of notification.\nThe postal expenses related to the alimony collection procedures of execution directorates are covered from the flagrante delicto allowance of the Chief Public Prosecutor's Office.",
+      "rationale": "Beyond Ministry budget appropriations, the policy identifies other explicit sources/financial mechanisms: recovery/collection of payments from the perpetrator of violence and coverage of postal expenses from the flagrante delicto allowance of the Chief Public Prosecutor’s Office.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Yapılan ödemeler, şiddet uygulayandan tebliğ tarihinden itibaren bir ay içinde tahsil edilir.\n\nİcra müdürlüklerinin nafakanın tahsili işlemlerine ilişkin posta giderleri Cumhuriyet başsavcılığının suçüstü ödeneğinden karşılanır.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although provincial governors have roles in issuing measures, the cited sentences that specify funding consistently point to the Ministry’s budget (national level) and do not mention provincial government budget appropriations as a funding source.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 26,
+    "resolved": 26,
+    "rate": 1.0
+  }
+}

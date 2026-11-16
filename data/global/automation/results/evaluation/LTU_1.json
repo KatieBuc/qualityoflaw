@@ -1,0 +1,965 @@
+{
+  "policy_file": "LTU_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:04:23.672468+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "1. This Law seeks to protect persons from domestic violence, which due to its harm to society is classified as an act of public significance, to respond quickly to emerging threats, to implement preventive measures, to apply protective measures and to provide appropriate assistance.\n3. Assistance to victims of domestic violence (hereinafter – assistance) – psychological, legal, social, health care, educational, accommodation and other necessary services provided by state, municipal institutions and non-governmental organisations to victims of domestic violence.",
+      "rationale": "The candidate sentences are from an operative law specifically on protection from domestic violence. It explicitly states the law’s purpose is to protect persons from domestic violence and provides an operative definition of assistance to victims of domestic violence, indicating legal/service consequences and institutional provision of assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Šiuo įstatymu siekiama ginti asmenis nuo smurto artimoje aplinkoje, kuris dėl jo žalos visuomenei priskiriamas prie visuomeninę reikšmę turinčių veikų, greitai reaguoti į iškilusią grėsmę, imtis prevencijos priemonių, taikyti apsaugos priemones ir teikti tinkamą pagalbą.\n\n3. Pagalba smurtą artimoje aplinkoje patyrusiems asmenims (toliau – pagalba) – psichologo, teisinės, socialinės, sveikatos priežiūros, švietimo, apgyvendinimo ir kitos būtinos paslaugos, teikiamos valstybės, savivaldybės institucijų ir nevyriausybinių organizacijų smurtą artimoje aplinkoje patyrusiems asmenims.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "5. Violence – intentional physical, psychological, sexual, economic or other impact on a person by action or inaction, as a result of which the person suffers physical, material or non-material harm.",
+      "rationale": "The law’s operative definition of “Violence” explicitly includes “sexual” impact as a covered form of violence, which is used to define the scope of domestic violence addressed by the law and triggers the law’s protection/assistance framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Smurtas – veikimu ar neveikimu asmeniui daromas tyčinis fizinis, psichinis, seksualinis, ekonominis ar kitas poveikis, dėl kurio asmuo patiria fizinę, materialinę ar neturtinę žalą.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "5. Violence – intentional physical, psychological, sexual, economic or other impact on a person by action or inaction, as a result of which the person suffers physical, material or non-material harm.",
+      "rationale": "The operative definition of “Violence” includes “physical” impact, thereby covering physical violence within the law’s scope and linking it to the law’s protective and assistance measures for domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Smurtas – veikimu ar neveikimu asmeniui daromas tyčinis fizinis, psichinis, seksualinis, ekonominis ar kitas poveikis, dėl kurio asmuo patiria fizinę, materialinę ar neturtinę žalą.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "5. Violence – intentional physical, psychological, sexual, economic or other impact on a person by action or inaction, as a result of which the person suffers physical, material or non-material harm.",
+      "rationale": "The operative definition of “Violence” includes “psychological” impact, indicating psychological violence is within the law’s covered forms of violence in the domestic context and thus within the protection/assistance framework.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Smurtas – veikimu ar neveikimu asmeniui daromas tyčinis fizinis, psichinis, seksualinis, ekonominis ar kitas poveikis, dėl kurio asmuo patiria fizinę, materialinę ar neturtinę žalą.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "5. Violence – intentional physical, psychological, sexual, economic or other impact on a person by action or inaction, as a result of which the person suffers physical, material or non-material harm.",
+      "rationale": "The operative definition of “Violence” explicitly includes “economic” impact as a covered form of violence, bringing economic violence within the law’s domestic-violence protection and assistance framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Smurtas – veikimu ar neveikimu asmeniui daromas tyčinis fizinis, psichinis, seksualinis, ekonominis ar kitas poveikis, dėl kurio asmuo patiria fizinę, materialinę ar neturtinę žalą.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/cutting, honour crimes, female infanticide, or any similar harmful practice, nor do they include operative provisions targeting such practices.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they provide femicide-specific aggravation, prevention, monitoring, or registry measures.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence generally and do not mention trafficking in persons, human trafficking, trafficking-related exploitation, or trafficking victims as a protected group or service target.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include “sexual” as a type of violence in a general definition, but they do not mention sexual exploitation, sexual slavery, forced prostitution, or any explicit sexual-exploitation nexus required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention cyber violence, online harassment, digital abuse, online sexual exploitation, or any other technology-facilitated form of violence; the text focuses on domestic violence measures without a technology-facilitated violence component.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1. Violence entails criminal liability.",
+      "rationale": "The framework explicitly states that violence entails criminal liability, establishing that domestic violence triggers criminal consequences (even though specific sanctions like imprisonment/fines are not detailed in the provided sentences).",
+      "coverage": "Referenced only",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Smurtas užtraukia baudžiamąją atsakomybę.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text provides for protective measures (e.g., vacating residence; no-approach/no-contact) and identifies a judge and timing/duration, but it does not specify a defined consequence for breach of these measures/orders, which is required for a substantive protection/restraining order mechanism under the coding rules.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe functions of police officers in domestic violence incidents and referrals to specialised assistance centres, but they do not designate or mandate any specialised unit/desk/division within the police service for handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "2. An expedited process applies to procedural actions when the circumstances of the domestic violence used are clear and the criminal case for the commission of that act must be examined in the district court.",
+      "rationale": "The framework provides for an expedited process for procedural actions in clear domestic violence circumstances, tied to examination in the district court, which constitutes a special/expedited judicial procedure for such cases.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Procesiniams veiksmams taikomas pagreitintas procesas, kai panaudoto smurto artimoje aplinkoje aplinkybės yra aiškios, o baudžiamoji byla dėl tos veikos padarymo turi būti nagrinėjama apylinkės teisme.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines domestic violence broadly (including sexual impact) and states violence entails criminal liability, but it does not expressly address marital rape, spousal exemptions, or clarify that rape/sexual-offence provisions apply within marriage/intimate partnerships as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1. Police officers, arriving at the scene of a domestic violence incident, inform the person who has experienced violence about the possibilities to receive assistance and, with his/her knowledge, report the incident to the specialised assistance centre.\n2. The specialised assistance centre, having received a report from police officers, contacts the person who has experienced violence without delay and offers him/her specialised comprehensive assistance.",
+      "rationale": "The framework sets out an inter-institutional process in which police report incidents to a specialised assistance centre, and the centre then contacts the victim to provide comprehensive assistance—functioning as a formal referral/coordination mechanism between agencies/service providers for response and assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Policijos pareigūnai, atvykę į smurto artimoje aplinkoje įvykio vietą, informuoja smurtą patyrusį asmenį apie galimybes gauti pagalbą ir su jo žinia praneša apie įvykį specializuotos pagalbos centrui.\n\n2. Specializuotos pagalbos centras, gavęs pranešimą iš policijos pareigūnų, nedelsdamas susisiekia su smurtą patyrusiu asmeniu ir jam pasiūlo specializuotą kompleksinę pagalbą.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. Upon receiving a report about domestic violence, police officers, arriving at the scene of the incident or being witnesses to that incident themselves, record data about the fact of domestic violence and commence pre-trial investigation.\n4) organise research, collection of statistical data on domestic violence and analysis of these data;",
+      "rationale": "The framework assigns explicit responsibilities to record and collect data on domestic violence, including police recording data about the fact of domestic violence and preventive measures that include collection and analysis of statistical data on domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Gavę pranešimą apie smurtą artimoje aplinkoje, policijos pareigūnai, atvykę į įvykio vietą arba patys būdami to įvykio liudininkai, užrašo duomenis apie smurto artimoje aplinkoje faktą ir pradeda ikiteisminį tyrimą.\n\n4) organizuoja tyrimus, statistinių duomenų rinkimą apie smurtą artimoje aplinkoje ir šių duomenų analizę;",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence prevention, assistance organisation, and general principles (e.g., cooperation/coordination), but do not explicitly require or establish gender mainstreaming as an institutional mechanism, nor do they set up any gender mainstreaming body, focal point, or process.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "2) organise training and professional development courses for judges, prosecutors, police officers, specialists and other persons working in the field of domestic violence prevention and assistance according to programmes prepared by the Government and its authorised institutions and municipalities, financed from state and municipal budgets and international programmes;",
+      "rationale": "The framework provides for training and professional development courses for judges, prosecutors, police officers, specialists and other persons working in domestic violence prevention and assistance, indicating capacity building for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) organizuoja teisėjų, prokurorų, policijos pareigūnų, specialistų ir kitų asmenų, dirbančių smurto artimoje aplinkoje prevencijos ir pagalbos srityje, mokymus ir kvalifikacijos kėlimo kursus pagal Vyriausybės ir jos įgaliotų institucijų bei savivaldybių parengtas programas, finansuojamas iš valstybės ir savivaldybių biudžetų ir tarptautinių programų;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "5. Police officers monitor how the court decision is being executed.",
+      "rationale": "The framework includes an explicit monitoring function: police officers monitor execution of the court decision, which constitutes a monitoring mechanism related to implementation of protective measures under the domestic violence response framework.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Policijos pareigūnai kontroliuoja, kaip vykdomas teismo sprendimas.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "– the Government) and its authorised institutions and municipalities, financed from state and municipal budgets and international programmes.\n2. The Government approves a long-term state programme for the provision and financing of assistance prepared by an institution authorised by the Government, which is financed from state and municipal budget funds and international programmes.",
+      "rationale": "The framework specifies that preventive measures and a long-term state programme for provision/financing of assistance are financed from state and municipal budget funds (and international programmes), indicating a defined funding source and programme financing structure for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "– Vyriausybė) ir jos įgaliotų institucijų bei savivaldybių parengtas programas, finansuojamas iš valstybės ir savivaldybių biudžetų ir tarptautinių programų.\n\n2. Vyriausybė tvirtina Vyriausybės įgaliotos institucijos parengtą ilgalaikę valstybinę pagalbos teikimo ir finansavimo programą, kuri finansuojama iš valstybės ir savivaldybių biudžetų lėšų ir tarptautinių programų.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "8. Specialised comprehensive assistance to victims of violence (hereinafter – specialised comprehensive assistance) – comprehensive assistance provided by specialised assistance centres in cases of domestic violence to overcome critical conditions, specialised psychological, legal and other assistance.\n9. Specialised assistance centre – an institution performing public functions, providing specialised comprehensive assistance to victims of violence.\n4. Specialised assistance centres provide specialised comprehensive assistance.",
+      "rationale": "The law defines “specialised assistance centres” that provide “specialised comprehensive assistance” (i.e., multiple forms of assistance) to victims of domestic violence, and states that these centres provide such comprehensive assistance, which constitutes an integrated/multidisciplinary service mechanism (even if not women-specific).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "8. Specializuota kompleksinė pagalba smurtą patyrusiems asmenims (toliau – specializuota kompleksinė pagalba) – specializuotos pagalbos centrų teikiama kompleksinė pagalba smurto artimoje aplinkoje atveju įveikiant kritinę būklę, specializuota psichologo, teisinė ir kita pagalba.\n\n9. Specializuotos pagalbos centras – viešąsias funkcijas atliekanti institucija, teikianti specializuotą kompleksinę pagalbą smurtą patyrusiems asmenims.\n\n4. Specializuotos pagalbos centrai teikia specializuotą kompleksinę pagalbą.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "1. Upon receiving a report about domestic violence, police officers, arriving at the scene of the incident or being witnesses to that incident themselves, record data about the fact of domestic violence and commence pre-trial investigation.",
+      "rationale": "The framework establishes an operative reporting mechanism: police receive reports of domestic violence and commence investigation, which functions as a designated authority for receiving reports/complaints and initiating response.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Gavę pranešimą apie smurtą artimoje aplinkoje, policijos pareigūnai, atvykę į įvykio vietą arba patys būdami to įvykio liudininkai, užrašo duomenis apie smurto artimoje aplinkoje faktą ir pradeda ikiteisminį tyrimą.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or recognise shelters/safe houses or require provision of emergency/temporary accommodation for victims; references to “accommodation” appear only as part of a general definition of assistance and as information for abusers about accommodation services, not as a shelter/residential protection mechanism for victims.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "3. Assistance to victims of domestic violence (hereinafter – assistance) – psychological, legal, social, health care, educational, accommodation and other necessary services provided by state, municipal institutions and non-governmental organisations to victims of domestic violence.",
+      "rationale": "The law’s operative definition of assistance to victims explicitly includes “legal” services provided to victims of domestic violence, indicating legal assistance is part of the victim-support services contemplated by the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Pagalba smurtą artimoje aplinkoje patyrusiems asmenims (toliau – pagalba) – psichologo, teisinės, socialinės, sveikatos priežiūros, švietimo, apgyvendinimo ir kitos būtinos paslaugos, teikiamos valstybės, savivaldybės institucijų ir nevyriausybinių organizacijų smurtą artimoje aplinkoje patyrusiems asmenims.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "3. Assistance to victims of domestic violence (hereinafter – assistance) – psychological, legal, social, health care, educational, accommodation and other necessary services provided by state, municipal institutions and non-governmental organisations to victims of domestic violence.",
+      "rationale": "The operative definition of assistance to victims explicitly includes “health care” services provided to victims of domestic violence, linking health services to victim support under the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Pagalba smurtą artimoje aplinkoje patyrusiems asmenims (toliau – pagalba) – psichologo, teisinės, socialinės, sveikatos priežiūros, švietimo, apgyvendinimo ir kitos būtinos paslaugos, teikiamos valstybės, savivaldybės institucijų ir nevyriausybinių organizacijų smurtą artimoje aplinkoje patyrusiems asmenims.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "3. Assistance to victims of domestic violence (hereinafter – assistance) – psychological, legal, social, health care, educational, accommodation and other necessary services provided by state, municipal institutions and non-governmental organisations to victims of domestic violence.",
+      "rationale": "The operative definition of assistance to victims explicitly includes “psychological” services for victims of domestic violence, which covers psychosocial/psychological counselling/support.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Pagalba smurtą artimoje aplinkoje patyrusiems asmenims (toliau – pagalba) – psichologo, teisinės, socialinės, sveikatos priežiūros, švietimo, apgyvendinimo ir kitos būtinos paslaugos, teikiamos valstybės, savivaldybės institucijų ir nevyriausybinių organizacijų smurtą artimoje aplinkoje patyrusiems asmenims.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based support, or any role for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe assistance and specialised comprehensive assistance in general terms but do not establish rehabilitation, reintegration, resocialisation, livelihood/economic support, or other longer-term recovery measures for victims; the text focuses on assistance/protection without specifying long-term recovery supports.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include prevention measures (e.g., public education, training, courses on peaceful conflict resolution) and protective measures/sanctions, but do not establish perpetrator-focused intervention/rehabilitation/treatment/behaviour-change programmes or referral to such programmes for abusers.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "1) organise public education and information campaigns promoting non-tolerance of violence;",
+      "rationale": "The operative prevention provisions list preventive measures that include organising public education and information campaigns promoting non-tolerance of violence, explicitly framed as measures to prevent domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) organizuoja visuomenės švietimo ir informavimo kampanijas, skatinančias netoleruoti smurto;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe prevention of domestic violence through campaigns and legal education about domestic violence acts and consequences, but do not provide education/awareness activities specifically about gender equality or women’s rights, nor link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "3) organise public legal education about acts that are considered domestic violence, the legal consequences of these acts and the inevitability of liability for their commission;",
+      "rationale": "The prevention measures include public legal education about acts considered domestic violence and their legal consequences and liability, which constitutes legal-awareness activity about the legal framework relating to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) organizuoja visuomenės teisinį švietimą apie veikas, kurios laikomos smurtu artimoje aplinkoje, šių veikų teisines pasekmes ir atsakomybės už jų padarymą neišvengiamumą;",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions public education campaigns and training courses, it does not explicitly identify formal education systems (schools, curricula, educational institutions, or education quality improvements) as a prevention measure for violence against women/domestic violence, as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general prevention measures (public campaigns, professional training, legal education, conflict-resolution courses) but do not explicitly target or engage men and boys, nor address masculinities or harmful gender norms among men/boys as a violence-prevention strategy.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "1. State and municipal institutions, establishments and non-governmental organisations, according to their competence, develop and implement measures aimed at preventing domestic violence, and implement the requirements of this and other legal acts.\nThe Government finances preventive activities carried out by non-governmental organisations.\nSpecialised assistance centres are established giving priority to non-governmental organisations.",
+      "rationale": "The operative provisions explicitly include non-governmental organisations as actors that develop and implement domestic violence prevention measures, provide for government financing of NGO preventive activities, and establish specialised assistance centres giving priority to NGOs—together constituting formal participation and support mechanisms for NGOs in prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Valstybės ir savivaldybių institucijos, įstaigos ir nevyriausybinės organizacijos pagal kompetenciją rengia ir įgyvendina priemones, kuriomis siekiama užkirsti kelią smurtui artimoje aplinkoje, vykdo šio ir kitų teisės aktų reikalavimus.\n\nVyriausybė finansuoja nevyriausybinių organizacijų atliekamą prevencinę veiklą.\n\nSpecializuotos pagalbos centrai steigiami prioritetą teikiant nevyriausybinėms organizacijoms.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention non-governmental organisations and exclude entities whose purpose is only religious, but do not establish or require any engagement or collaboration with religious or traditional/cultural organisations or leaders in relation to domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text refers to public education campaigns, training courses, and research, it does not identify schools, universities, or other education institutions as partners/participants, nor does it establish a coordination mechanism with education institutions for domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference is that programmes may be financed from \"international programmes,\" which does not establish cooperation with international organisations or create an operative collaboration mechanism with such organisations on domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions on public education and information campaigns, but they do not mention media organisations/actors or establish any media-specific partnership, responsibilities, or engagement mechanism related to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references general principles (including participation) and public education/information campaigns, but it does not establish community/public participation mechanisms or identify communities/community organisations as partners in domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private companies, or other private-sector actors, nor do they establish any private-sector engagement mechanism for domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "2. The Government approves a long-term state programme for the provision and financing of assistance prepared by an institution authorised by the Government, which is financed from state and municipal budget funds and international programmes.",
+      "rationale": "The policy explicitly states that the long-term programme for provision and financing of assistance is financed from “state and municipal budget funds,” which includes local/municipal government budget sources.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Vyriausybė tvirtina Vyriausybės įgaliotos institucijos parengtą ilgalaikę valstybinę pagalbos teikimo ir finansavimo programą, kuri finansuojama iš valstybės ir savivaldybių biudžetų lėšų ir tarptautinių programų.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "2. The Government approves a long-term state programme for the provision and financing of assistance prepared by an institution authorised by the Government, which is financed from state and municipal budget funds and international programmes.",
+      "rationale": "The policy explicitly identifies “state ... budget funds” as a financing source for the long-term state programme for assistance, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Vyriausybė tvirtina Vyriausybės įgaliotos institucijos parengtą ilgalaikę valstybinę pagalbos teikimo ir finansavimo programą, kuri finansuojama iš valstybės ir savivaldybių biudžetų lėšų ir tarptautinių programų.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "2. The Government approves a long-term state programme for the provision and financing of assistance prepared by an institution authorised by the Government, which is financed from state and municipal budget funds and international programmes.",
+      "rationale": "The policy explicitly includes “international programmes” as a financing source for the long-term programme for provision and financing of assistance, which meets the criterion for international support/funding even without naming specific donors or organizations.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Vyriausybė tvirtina Vyriausybės įgaliotos institucijos parengtą ilgalaikę valstybinę pagalbos teikimo ir finansavimo programą, kuri finansuojama iš valstybės ir savivaldybių biudžetų lėšų ir tarptautinių programų.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences identify financing from state budgets, municipal budgets, and international programmes, but do not mention any additional/other legal funding sources beyond these categories.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention state and municipal budgets, but do not reference provincial-level government budgets or provinces as a distinct funding source.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 23,
+    "resolved": 23,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,959 @@
+{
+  "policy_file": "BLR_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T13:56:44.494560+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "The following basic terms and their definitions are used in this Law: close relatives – parents, children, adopters, adopted children, siblings, grandfather, grandmother, grandchildren, as well as spouse; actions of a psychological nature – impact on the psyche of a citizen of the Republic of Belarus, foreign citizen and stateless person (hereinafter, unless otherwise specified, – citizen) by means of threat, humiliation of honor and dignity, commission of other immoral actions that objectively give the citizen grounds to fear for his or her safety or the safety of persons close to him or her; actions of a sexual nature – encroachment on sexual freedom or sexual integrity; actions of a physical nature – infliction of bodily injury, pain, torment, beating; domestic violence – intentional unlawful or immoral actions of a physical, psychological or sexual nature by close relatives, former spouses, citizens having a common child (children), or other citizens who live (lived) together and maintain (maintained) a common household, in relation to each other, causing physical and (or) mental suffering; individual prevention of offenses – activity of subjects of prevention of offenses to provide corrective influence on a citizen in order to prevent the commission of offenses, carried out in accordance with this Law and other legislative acts; general prevention of offenses – activity of subjects of prevention of offenses to identify the causes of offenses and conditions conducive to their commission, and to take measures to eliminate them, to influence social processes and phenomena in order to prevent unlawful behavior of citizens, carried out in accordance with this Law and other legislative acts; victim of domestic violence – a citizen who has suffered physical and (or) mental suffering as a result of domestic violence; offense – unlawful culpable action (inaction) for which criminal or administrative liability is provided; prevention of offenses – activity of applying measures of general and (or) individual prevention of offenses by subjects of prevention of offenses in accordance with this Law and other legislative acts; preventive measure – a set of actions of a subject of prevention of offenses, organized and conducted by it within the framework of general and (or) individual prevention of offenses.\nA protective order is the establishment of temporary prohibitions on certain actions and obligations for a citizen who has committed domestic violence, for the protection of the life and health of the victim of domestic violence.\nVictims of domestic violence and other offenses, regardless of registration at place of residence and giving consent to transfer of information about domestic violence, have the right in accordance with legislation to receive: protection and prompt response in all cases of offenses committed against them; full and comprehensive information about types of assistance provided within the competence by state bodies and other organizations; free of charge psychological assistance, social services in the form of urgent social service, including temporary shelter services; free medical and legal assistance; access to education, including for minor children residing with them.",
+      "rationale": "The text contains an operative definition of “domestic violence,” establishes protective orders for protection of victims, and sets out rights/services for victims of domestic violence, which together constitute substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "В настоящем Законе применяются следующие основные термины и их определения: близкие родственники – родители, дети, усыновители (удочерители), усыновленные (удочеренные), родные братья и сестры, дед, бабка, внуки, а также супруг (супруга); действия психологического характера – воздействие на психику гражданина Республики Беларусь, иностранного гражданина и лица без гражданства (далее, если не определено иное, – гражданин) посредством угрозы, унижения чести и достоинства, совершения иных аморальных действий, которые объективно дают основания гражданину опасаться за свою безопасность или безопасность близких ему лиц; действия сексуального характера – посягательство на половую свободу или половую неприкосновенность; действия физического характера – причинение телесного повреждения, боли, мучений, нанесение побоев; домашнее насилие – умышленные противоправные либо аморальные действия физического, психологического или сексуального характера близких родственников, бывших супругов, граждан, имеющих общего ребенка (детей), либо иных граждан, которые проживают (проживали) совместно и ведут (вели) общее хозяйство, по отношению друг к другу, причиняющие физические и (или) психические страдания; индивидуальная профилактика правонарушений – деятельность субъектов профилактики правонарушений по оказанию корректирующего воздействия на гражданина в целях недопущения совершения правонарушений, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; общая профилактика правонарушений – деятельность субъектов профилактики правонарушений по выявлению причин правонарушений и условий, способствующих их совершению, и принятию мер по их устранению, воздействию на социальные процессы и явления в целях недопущения противоправного поведения граждан, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; пострадавший от домашнего насилия – гражданин, которому в результате совершения домашнего насилия причинены физические и (или) психические страдания; правонарушение – противоправное виновное действие (бездействие), за совершение которого предусмотрена уголовная или административная ответственность; профилактика правонарушений – деятельность по применению мер общей и (или) индивидуальной профилактики правонарушений субъектами профилактики правонарушений в соответствии с настоящим Законом и другими актами законодательства; профилактическое мероприятие – совокупность действий субъекта профилактики правонарушений, организованных и проводимых им в рамках общей и (или) индивидуальной профилактики правонарушений.\n\nЗащитное предписание – установление гражданину, совершившему домашнее насилие, временных запретов на совершение определенных действий и обязанности для защиты жизни и здоровья пострадавшего от домашнего насилия.\n\nПострадавшие от домашнего насилия, иных правонарушений вне зависимости от регистрации по месту жительства и дачи согласия о передаче информации о домашнем насилии вправе в соответствии с законодательством получить: защиту и оперативное реагирование во всех случаях совершения в отношении них правонарушений; полную и исчерпывающую информацию о видах оказываемой в пределах компетенции государственными органами и иными организациями помощи; безвозмездно психологическую помощь, социальные услуги в форме срочного социального обслуживания, в том числе услуги временного приюта; бесплатно медицинскую, юридическую помощь; доступ к образованию, в том числе проживающих совместно с ними несовершеннолетних детей.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define “actions of a sexual nature” and reference crimes against sexual integrity/freedom in the context of domestic violence procedures, but they do not explicitly define, prohibit, criminalise, or otherwise address “sexual violence/rape/sexual assault/sexual abuse/sexual harassment” as such, nor list sexual violence as a covered category with legal/service consequences independent of domestic violence framing.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "The following basic terms and their definitions are used in this Law: close relatives – parents, children, adopters, adopted children, siblings, grandfather, grandmother, grandchildren, as well as spouse; actions of a psychological nature – impact on the psyche of a citizen of the Republic of Belarus, foreign citizen and stateless person (hereinafter, unless otherwise specified, – citizen) by means of threat, humiliation of honor and dignity, commission of other immoral actions that objectively give the citizen grounds to fear for his or her safety or the safety of persons close to him or her; actions of a sexual nature – encroachment on sexual freedom or sexual integrity; actions of a physical nature – infliction of bodily injury, pain, torment, beating; domestic violence – intentional unlawful or immoral actions of a physical, psychological or sexual nature by close relatives, former spouses, citizens having a common child (children), or other citizens who live (lived) together and maintain (maintained) a common household, in relation to each other, causing physical and (or) mental suffering; individual prevention of offenses – activity of subjects of prevention of offenses to provide corrective influence on a citizen in order to prevent the commission of offenses, carried out in accordance with this Law and other legislative acts; general prevention of offenses – activity of subjects of prevention of offenses to identify the causes of offenses and conditions conducive to their commission, and to take measures to eliminate them, to influence social processes and phenomena in order to prevent unlawful behavior of citizens, carried out in accordance with this Law and other legislative acts; victim of domestic violence – a citizen who has suffered physical and (or) mental suffering as a result of domestic violence; offense – unlawful culpable action (inaction) for which criminal or administrative liability is provided; prevention of offenses – activity of applying measures of general and (or) individual prevention of offenses by subjects of prevention of offenses in accordance with this Law and other legislative acts; preventive measure – a set of actions of a subject of prevention of offenses, organized and conducted by it within the framework of general and (or) individual prevention of offenses.",
+      "rationale": "The law includes an operative definition of “actions of a physical nature” (bodily injury, pain, beating), which constitutes substantive coverage of physical violence as a defined category of harmful conduct.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "В настоящем Законе применяются следующие основные термины и их определения: близкие родственники – родители, дети, усыновители (удочерители), усыновленные (удочеренные), родные братья и сестры, дед, бабка, внуки, а также супруг (супруга); действия психологического характера – воздействие на психику гражданина Республики Беларусь, иностранного гражданина и лица без гражданства (далее, если не определено иное, – гражданин) посредством угрозы, унижения чести и достоинства, совершения иных аморальных действий, которые объективно дают основания гражданину опасаться за свою безопасность или безопасность близких ему лиц; действия сексуального характера – посягательство на половую свободу или половую неприкосновенность; действия физического характера – причинение телесного повреждения, боли, мучений, нанесение побоев; домашнее насилие – умышленные противоправные либо аморальные действия физического, психологического или сексуального характера близких родственников, бывших супругов, граждан, имеющих общего ребенка (детей), либо иных граждан, которые проживают (проживали) совместно и ведут (вели) общее хозяйство, по отношению друг к другу, причиняющие физические и (или) психические страдания; индивидуальная профилактика правонарушений – деятельность субъектов профилактики правонарушений по оказанию корректирующего воздействия на гражданина в целях недопущения совершения правонарушений, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; общая профилактика правонарушений – деятельность субъектов профилактики правонарушений по выявлению причин правонарушений и условий, способствующих их совершению, и принятию мер по их устранению, воздействию на социальные процессы и явления в целях недопущения противоправного поведения граждан, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; пострадавший от домашнего насилия – гражданин, которому в результате совершения домашнего насилия причинены физические и (или) психические страдания; правонарушение – противоправное виновное действие (бездействие), за совершение которого предусмотрена уголовная или административная ответственность; профилактика правонарушений – деятельность по применению мер общей и (или) индивидуальной профилактики правонарушений субъектами профилактики правонарушений в соответствии с настоящим Законом и другими актами законодательства; профилактическое мероприятие – совокупность действий субъекта профилактики правонарушений, организованных и проводимых им в рамках общей и (или) индивидуальной профилактики правонарушений.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "The following basic terms and their definitions are used in this Law: close relatives – parents, children, adopters, adopted children, siblings, grandfather, grandmother, grandchildren, as well as spouse; actions of a psychological nature – impact on the psyche of a citizen of the Republic of Belarus, foreign citizen and stateless person (hereinafter, unless otherwise specified, – citizen) by means of threat, humiliation of honor and dignity, commission of other immoral actions that objectively give the citizen grounds to fear for his or her safety or the safety of persons close to him or her; actions of a sexual nature – encroachment on sexual freedom or sexual integrity; actions of a physical nature – infliction of bodily injury, pain, torment, beating; domestic violence – intentional unlawful or immoral actions of a physical, psychological or sexual nature by close relatives, former spouses, citizens having a common child (children), or other citizens who live (lived) together and maintain (maintained) a common household, in relation to each other, causing physical and (or) mental suffering; individual prevention of offenses – activity of subjects of prevention of offenses to provide corrective influence on a citizen in order to prevent the commission of offenses, carried out in accordance with this Law and other legislative acts; general prevention of offenses – activity of subjects of prevention of offenses to identify the causes of offenses and conditions conducive to their commission, and to take measures to eliminate them, to influence social processes and phenomena in order to prevent unlawful behavior of citizens, carried out in accordance with this Law and other legislative acts; victim of domestic violence – a citizen who has suffered physical and (or) mental suffering as a result of domestic violence; offense – unlawful culpable action (inaction) for which criminal or administrative liability is provided; prevention of offenses – activity of applying measures of general and (or) individual prevention of offenses by subjects of prevention of offenses in accordance with this Law and other legislative acts; preventive measure – a set of actions of a subject of prevention of offenses, organized and conducted by it within the framework of general and (or) individual prevention of offenses.",
+      "rationale": "The law provides an operative definition of “actions of a psychological nature” (threats, humiliation, other immoral actions causing fear), which substantively addresses psychological violence/abuse as a defined category.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "В настоящем Законе применяются следующие основные термины и их определения: близкие родственники – родители, дети, усыновители (удочерители), усыновленные (удочеренные), родные братья и сестры, дед, бабка, внуки, а также супруг (супруга); действия психологического характера – воздействие на психику гражданина Республики Беларусь, иностранного гражданина и лица без гражданства (далее, если не определено иное, – гражданин) посредством угрозы, унижения чести и достоинства, совершения иных аморальных действий, которые объективно дают основания гражданину опасаться за свою безопасность или безопасность близких ему лиц; действия сексуального характера – посягательство на половую свободу или половую неприкосновенность; действия физического характера – причинение телесного повреждения, боли, мучений, нанесение побоев; домашнее насилие – умышленные противоправные либо аморальные действия физического, психологического или сексуального характера близких родственников, бывших супругов, граждан, имеющих общего ребенка (детей), либо иных граждан, которые проживают (проживали) совместно и ведут (вели) общее хозяйство, по отношению друг к другу, причиняющие физические и (или) психические страдания; индивидуальная профилактика правонарушений – деятельность субъектов профилактики правонарушений по оказанию корректирующего воздействия на гражданина в целях недопущения совершения правонарушений, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; общая профилактика правонарушений – деятельность субъектов профилактики правонарушений по выявлению причин правонарушений и условий, способствующих их совершению, и принятию мер по их устранению, воздействию на социальные процессы и явления в целях недопущения противоправного поведения граждан, осуществляемая в соответствии с настоящим Законом и другими актами законодательства; пострадавший от домашнего насилия – гражданин, которому в результате совершения домашнего насилия причинены физические и (или) психические страдания; правонарушение – противоправное виновное действие (бездействие), за совершение которого предусмотрена уголовная или административная ответственность; профилактика правонарушений – деятельность по применению мер общей и (или) индивидуальной профилактики правонарушений субъектами профилактики правонарушений в соответствии с настоящим Законом и другими актами законодательства; профилактическое мероприятие – совокупность действий субъекта профилактики правонарушений, организованных и проводимых им в рамках общей и (или) индивидуальной профилактики правонарушений.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence only in physical/psychological/sexual terms and provide general victim services, but do not mention economic violence/abuse/exploitation/financial control or neglect as a form of violence against women or as a covered category with legal consequences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor any operative prevention/protection measures specific to such practices.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish femicide-specific prevention/monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to “illicit trafficking” of narcotic drugs and to illegal migration/extremism, but do not mention trafficking in persons/human trafficking or trafficking victims, nor define or address trafficking-related exploitation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a definition of “actions of a sexual nature” and domestic violence provisions, but do not mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, nor provide any sexual-exploitation-specific legal consequences or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference the Internet/email/SMS only as communication channels (e.g., for summons or restricting contact via protective orders) and describe information systems/registries, but do not recognise or prohibit cyber violence/online harassment/online sexual exploitation or similar technology-facilitated violence as a form of violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence and related terms and repeatedly reference the possibility of bringing a perpetrator to administrative or criminal liability, but they do not define any specific VAW act as a criminal offence with an attached sanction (imprisonment/fine range/other criminal penalty), nor do they even generally state that domestic violence is punishable by law. References to the Criminal Code and to preparing materials for liability are procedural and do not establish a criminal penalty within the provided text.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "A protective order is the establishment of temporary prohibitions on certain actions and obligations for a citizen who has committed domestic violence, for the protection of the life and health of the victim of domestic violence.\nA protective order is applied or extended by an authorized official of an internal affairs body with the written consent of the adult victim (victims) of domestic violence, taking into account an assessment of the probability of continuation or repeated commission of domestic violence, occurrence of grave or especially grave consequences of its commission, including the death of the victim of domestic violence (hereinafter – the risk of domestic violence).\nThe prohibitions and obligation specified in parts three and four of this Article are established for a period of up to fifteen days from the moment of announcement of the protective order to the citizen to whom it is applied.\nA protective order may be applied to a citizen who has committed domestic violence and in relation to whom in connection with this: preparation is being carried out for consideration of a case of an administrative offense of intentional infliction of bodily injury and other violent actions or of violation of a protective order; a check is being conducted in accordance with the requirements of criminal procedure legislation or a criminal case has been initiated regarding a crime against life and health, sexual integrity or sexual freedom, or personal freedom, honor and dignity.",
+      "rationale": "The text establishes a protective order mechanism, specifies the issuing authority (authorized official/head of an internal affairs body), indicates how it is applied/extended (including victim consent conditions), provides duration limits (up to 15 days, extendable up to 30), and references violation of a protective order as a basis for administrative-offense proceedings, indicating a defined consequence for breach.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Защитное предписание – установление гражданину, совершившему домашнее насилие, временных запретов на совершение определенных действий и обязанности для защиты жизни и здоровья пострадавшего от домашнего насилия.\n\nЗащитное предписание применяется либо продлевается уполномоченным должностным лицом органа внутренних дел с письменного согласия совершеннолетнего пострадавшего (пострадавших) от домашнего насилия с учетом оценки вероятности продолжения либо повторного совершения домашнего насилия, наступления тяжких либо особо тяжких последствий его совершения, в том числе смерти пострадавшего от домашнего насилия (далее – риск домашнего насилия).\n\nЗапреты и обязанность, указанные в частях третьей и четвертой настоящей статьи, устанавливаются на срок до пятнадцати суток с момента объявления защитного предписания гражданину, в отношении которого оно применено.\n\nЗащитное предписание может применяться к гражданину, совершившему домашнее насилие и в отношении которого в связи с этим: осуществляется подготовка к рассмотрению дела об административном правонарушении об умышленном причинении телесного повреждения и иных насильственных действиях либо о нарушении защитного предписания; проводится проверка в соответствии с требованиями уголовно-процессуального законодательства либо возбуждено уголовное дело о преступлении против жизни и здоровья, половой неприкосновенности или половой свободы либо личной свободы, чести и достоинства.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences assign responsibilities to internal affairs bodies regarding receiving reports, suppressing domestic violence, and preparing materials for liability, but they do not designate any specialised police unit/desk/division for VAW victims, nor do they reference such a unit in general terms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention victims’ rights and general references to courts (e.g., representation in court; appeal to court), but they do not establish or mandate any specialised court, chamber, judicial officer, or specialised/expedited judicial procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence to include actions of a sexual nature and define close relatives to include spouses, but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a spousal exemption from criminal liability for sexual violence. Under the coding rules, such general definitions are insufficient to infer marital rape criminalisation.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies in the field of prevention of domestic violence: ensure the planned and systematic conduct of preventive measures for the prevention of domestic violence, take measures to study and comprehensively respond to requests of citizens taking into account local features; create inter-agency councils for providing assistance to victims of domestic violence in the relevant territory, which determine the procedure for implementing a set of measures for providing assistance to victims of domestic violence within the framework of inter-agency cooperation protocols in accordance with the model regulation on the inter-agency council for providing assistance to victims of domestic violence, approved by the Council of Ministers of the Republic of Belarus, and the model form of the inter-agency cooperation protocol, established by the Council of Ministers of the Republic of Belarus; if necessary, protect the rights of a victim of domestic violence recognised by the court as legally incapable or of limited legal capacity, and represent his or her interests in state bodies or in court; promote the development of cooperation with other organisations and citizens in activities for the prevention of domestic violence; make decisions on the creation of state organisations, their structural subdivisions for the round-the-clock provision of temporary shelter services to victims of domestic violence, the provision of social, psychological and other assistance to them, and also take, if necessary, in the manner established by the Council of Ministers of the Republic of Belarus, measures to provide places of temporary stay for citizens in respect of whom a protective order has been applied; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of data on the provision of assistance to victims of domestic violence, on measures taken in respect of citizens who have committed domestic violence.",
+      "rationale": "The framework establishes a formal inter-agency coordination mechanism by requiring local executive and administrative bodies to create inter-agency councils for assisting victims of domestic violence, including procedures and protocols for inter-agency cooperation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы в сфере предупреждения домашнего насилия: обеспечивают плановость и системность проведения профилактических мероприятий по предупреждению домашнего насилия, принимают меры по изучению и комплексному реагированию на запросы граждан с учетом местных особенностей; на соответствующей территории создают межведомственные советы по оказанию помощи пострадавшим от домашнего насилия, которые определяют порядок реализации комплекса мер по оказанию помощи пострадавшим от домашнего насилия в рамках протоколов межведомственного взаимодействия в соответствии с примерным положением о межведомственном совете по оказанию помощи пострадавшим от домашнего насилия, утверждаемым Советом Министров Республики Беларусь, и примерной формой протокола межведомственного взаимодействия, устанавливаемой Советом Министров Республики Беларусь; при необходимости защищают права пострадавшего от домашнего насилия, признанного судом недееспособным либо ограниченно дееспособным, и представляют его интересы в государственных органах или в суде; способствуют развитию сотрудничества с иными организациями и гражданами в деятельности по предупреждению домашнего насилия; принимают решения о создании государственных организаций, их структурных подразделений по круглосуточному оказанию пострадавшим от домашнего насилия услуг временного приюта, оказанию им социальной, психологической и иной помощи, а также принимают при необходимости в порядке, установленном Советом Министров Республики Беларусь, меры по обеспечению местами временного пребывания граждан, в отношении которых применено защитное предписание; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ данных об оказании помощи пострадавшим от домашнего насилия, о мерах, принятых в отношении граждан, совершивших домашнее насилие.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The register of information on facts of domestic violence is a state information system designed for the collection, processing, registration, accumulation, storage and use of information on facts of domestic violence.\nThe functioning of the register of information on facts of domestic violence is ensured by the Ministry of Internal Affairs, which is its owner.",
+      "rationale": "The framework creates a state information system (a register) for collecting, processing, storing, and using information on domestic violence and assigns the Ministry of Internal Affairs responsibility for ensuring its functioning.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Реестр информации о фактах домашнего насилия – государственная информационная система, предназначенная для сбора, обработки, регистрации, накопления, сохранения и использования информации о фактах домашнего насилия.\n\nФункционирование реестра информации о фактах домашнего насилия обеспечивается Министерством внутренних дел, являющимся его владельцем.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, working groups, or integration into planning/budgeting). References to victims’ rights and age/gender considerations for minors do not constitute gender mainstreaming.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies, internal affairs bodies, procuracy bodies, bodies for labour, employment and social protection, social service institutions, healthcare management bodies, state healthcare organisations, education management bodies, educational institutions in the field of prevention of domestic violence within their competence: take measures to form a negative attitude of society towards domestic violence, to identify and eliminate the causes and conditions conducive to it; conduct information and educational work on the prevention of domestic violence; ensure the training, retraining and advanced training of specialists of the subjects of crime prevention, including in the field of inter-agency cooperation; organise the implementation (implement) of educational programmes of training courses (lectures, thematic seminars, practical sessions, trainings, officer courses and other types of training courses) for specialists of the subjects of crime prevention; inform victims of domestic violence about organisations where they can be provided with assistance; conduct sectoral and cross-sectoral research on the state, causes and conditions of the spread of domestic violence, the effectiveness of legislation and the practice of its application; provide assistance in conducting a free \"hotline\" for counselling victims of domestic violence.",
+      "rationale": "The framework explicitly requires relevant bodies to ensure training, retraining, and advanced training of specialists involved in prevention (including inter-agency cooperation) and to organize implementation of training programs for specialists.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы, органы внутренних дел, органы прокуратуры, органы по труду, занятости и социальной защите, учреждения социального обслуживания, органы управления здравоохранением, государственные организации здравоохранения, органы управления образованием, учреждения образования в сфере предупреждения домашнего насилия в пределах своей компетенции: принимают меры по формированию негативного отношения общества к домашнему насилию, выявлению и устранению причин и условий, ему способствующих; проводят информационно-просветительскую работу по предупреждению домашнего насилия; обеспечивают подготовку, переподготовку и повышение квалификации специалистов субъектов профилактики правонарушений, в том числе в области межведомственного взаимодействия; организуют реализацию (реализуют) образовательных программ обучающих курсов (лекториев, тематических семинаров, практикумов, тренингов, офицерских курсов и иных видов обучающих курсов) для специалистов субъектов профилактики правонарушений; информируют пострадавших от домашнего насилия об организациях, в которых им может быть оказана помощь; проводят отраслевые и межотраслевые исследования состояния, причин и условий распространения домашнего насилия, эффективности законодательства и практики его применения; оказывают содействие в проведении бесплатной «горячей линии» по вопросу консультирования пострадавших от домашнего насилия.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions accounting/analysis of data and monitoring compliance with protective orders, it does not establish a monitoring-and-evaluation mechanism for implementation of violence against women policy or service delivery (e.g., an M&E framework, evaluation process, or designated body to assess implementation).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited financing provision states that prevention activities are financed from republican and local budgets and other sources, but it does not create a binding requirement to allocate a budget specifically for violence against women/domestic violence response or prevention implementation; it describes funding sources generally rather than mandating allocation.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies in the field of prevention of domestic violence: ensure the planned and systematic conduct of preventive measures for the prevention of domestic violence, take measures to study and comprehensively respond to requests of citizens taking into account local features; create inter-agency councils for providing assistance to victims of domestic violence in the relevant territory, which determine the procedure for implementing a set of measures for providing assistance to victims of domestic violence within the framework of inter-agency cooperation protocols in accordance with the model regulation on the inter-agency council for providing assistance to victims of domestic violence, approved by the Council of Ministers of the Republic of Belarus, and the model form of the inter-agency cooperation protocol, established by the Council of Ministers of the Republic of Belarus; if necessary, protect the rights of a victim of domestic violence recognised by the court as legally incapable or of limited legal capacity, and represent his or her interests in state bodies or in court; promote the development of cooperation with other organisations and citizens in activities for the prevention of domestic violence; make decisions on the creation of state organisations, their structural subdivisions for the round-the-clock provision of temporary shelter services to victims of domestic violence, the provision of social, psychological and other assistance to them, and also take, if necessary, in the manner established by the Council of Ministers of the Republic of Belarus, measures to provide places of temporary stay for citizens in respect of whom a protective order has been applied; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of data on the provision of assistance to victims of domestic violence, on measures taken in respect of citizens who have committed domestic violence.",
+      "rationale": "The framework provides for an institutional coordination mechanism by requiring local executive and administrative bodies to create inter-agency councils for providing assistance to victims of domestic violence, including determining procedures for implementing a set of assistance measures via inter-agency cooperation protocols. This constitutes a designated multidisciplinary/integrated service mechanism rather than isolated services.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы в сфере предупреждения домашнего насилия: обеспечивают плановость и системность проведения профилактических мероприятий по предупреждению домашнего насилия, принимают меры по изучению и комплексному реагированию на запросы граждан с учетом местных особенностей; на соответствующей территории создают межведомственные советы по оказанию помощи пострадавшим от домашнего насилия, которые определяют порядок реализации комплекса мер по оказанию помощи пострадавшим от домашнего насилия в рамках протоколов межведомственного взаимодействия в соответствии с примерным положением о межведомственном совете по оказанию помощи пострадавшим от домашнего насилия, утверждаемым Советом Министров Республики Беларусь, и примерной формой протокола межведомственного взаимодействия, устанавливаемой Советом Министров Республики Беларусь; при необходимости защищают права пострадавшего от домашнего насилия, признанного судом недееспособным либо ограниченно дееспособным, и представляют его интересы в государственных органах или в суде; способствуют развитию сотрудничества с иными организациями и гражданами в деятельности по предупреждению домашнего насилия; принимают решения о создании государственных организаций, их структурных подразделений по круглосуточному оказанию пострадавшим от домашнего насилия услуг временного приюта, оказанию им социальной, психологической и иной помощи, а также принимают при необходимости в порядке, установленном Советом Министров Республики Беларусь, меры по обеспечению местами временного пребывания граждан, в отношении которых применено защитное предписание; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ данных об оказании помощи пострадавшим от домашнего насилия, о мерах, принятых в отношении граждан, совершивших домашнее насилие.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies, internal affairs bodies, procuracy bodies, bodies for labour, employment and social protection, social service institutions, healthcare management bodies, state healthcare organisations, education management bodies, educational institutions in the field of prevention of domestic violence within their competence: take measures to form a negative attitude of society towards domestic violence, to identify and eliminate the causes and conditions conducive to it; conduct information and educational work on the prevention of domestic violence; ensure the training, retraining and advanced training of specialists of the subjects of crime prevention, including in the field of inter-agency cooperation; organise the implementation (implement) of educational programmes of training courses (lectures, thematic seminars, practical sessions, trainings, officer courses and other types of training courses) for specialists of the subjects of crime prevention; inform victims of domestic violence about organisations where they can be provided with assistance; conduct sectoral and cross-sectoral research on the state, causes and conditions of the spread of domestic violence, the effectiveness of legislation and the practice of its application; provide assistance in conducting a free \"hotline\" for counselling victims of domestic violence.\nInternal affairs bodies in the field of prevention of domestic violence: receive and consider statements and reports on the commission of domestic violence, take measures to suppress it, prepare materials for making decisions in the established manner on bringing citizens who have committed domestic violence to administrative or criminal liability, on recognising them as persons of limited legal capacity; organise the conduct of preventive measures for the prevention of domestic violence; inform guardianship and trusteeship bodies of the identification of facts of domestic violence against minors, citizens recognised by the court as legally incapable or of limited legal capacity; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of information on facts of domestic violence.",
+      "rationale": "The framework includes an operative provision supporting a free hotline for counselling victims of domestic violence and also assigns internal affairs bodies the function of receiving and considering statements and reports of domestic violence, which together constitute mechanisms through which victims can seek help and report violence.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы, органы внутренних дел, органы прокуратуры, органы по труду, занятости и социальной защите, учреждения социального обслуживания, органы управления здравоохранением, государственные организации здравоохранения, органы управления образованием, учреждения образования в сфере предупреждения домашнего насилия в пределах своей компетенции: принимают меры по формированию негативного отношения общества к домашнему насилию, выявлению и устранению причин и условий, ему способствующих; проводят информационно-просветительскую работу по предупреждению домашнего насилия; обеспечивают подготовку, переподготовку и повышение квалификации специалистов субъектов профилактики правонарушений, в том числе в области межведомственного взаимодействия; организуют реализацию (реализуют) образовательных программ обучающих курсов (лекториев, тематических семинаров, практикумов, тренингов, офицерских курсов и иных видов обучающих курсов) для специалистов субъектов профилактики правонарушений; информируют пострадавших от домашнего насилия об организациях, в которых им может быть оказана помощь; проводят отраслевые и межотраслевые исследования состояния, причин и условий распространения домашнего насилия, эффективности законодательства и практики его применения; оказывают содействие в проведении бесплатной «горячей линии» по вопросу консультирования пострадавших от домашнего насилия.\n\nОрганы внутренних дел в сфере предупреждения домашнего насилия: осуществляют прием и рассмотрение заявлений и сообщений о совершении домашнего насилия, принимают меры по его пресечению, осуществляют подготовку материалов для принятия в установленном порядке решений о привлечении граждан, совершивших домашнее насилие, к административной или уголовной ответственности, о признании их ограниченно дееспособными; организуют проведение профилактических мероприятий по предупреждению домашнего насилия; информируют органы опеки и попечительства о выявлении фактов домашнего насилия в отношении несовершеннолетних, граждан, признанных судом недееспособными либо ограниченно дееспособными; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ информации о фактах домашнего насилия.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "Victims of domestic violence and other offenses, regardless of registration at place of residence and giving consent to transfer of information about domestic violence, have the right in accordance with legislation to receive: protection and prompt response in all cases of offenses committed against them; full and comprehensive information about types of assistance provided within the competence by state bodies and other organizations; free of charge psychological assistance, social services in the form of urgent social service, including temporary shelter services; free medical and legal assistance; access to education, including for minor children residing with them.\nLocal executive and administrative bodies in the field of prevention of domestic violence: ensure the planned and systematic conduct of preventive measures for the prevention of domestic violence, take measures to study and comprehensively respond to requests of citizens taking into account local features; create inter-agency councils for providing assistance to victims of domestic violence in the relevant territory, which determine the procedure for implementing a set of measures for providing assistance to victims of domestic violence within the framework of inter-agency cooperation protocols in accordance with the model regulation on the inter-agency council for providing assistance to victims of domestic violence, approved by the Council of Ministers of the Republic of Belarus, and the model form of the inter-agency cooperation protocol, established by the Council of Ministers of the Republic of Belarus; if necessary, protect the rights of a victim of domestic violence recognised by the court as legally incapable or of limited legal capacity, and represent his or her interests in state bodies or in court; promote the development of cooperation with other organisations and citizens in activities for the prevention of domestic violence; make decisions on the creation of state organisations, their structural subdivisions for the round-the-clock provision of temporary shelter services to victims of domestic violence, the provision of social, psychological and other assistance to them, and also take, if necessary, in the manner established by the Council of Ministers of the Republic of Belarus, measures to provide places of temporary stay for citizens in respect of whom a protective order has been applied; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of data on the provision of assistance to victims of domestic violence, on measures taken in respect of citizens who have committed domestic violence.",
+      "rationale": "The framework explicitly includes temporary shelter services as part of urgent social services available to victims, and further authorizes local executive and administrative bodies to create state organizations/structural subdivisions for round-the-clock temporary shelter services and to provide places of temporary stay for persons subject to protective orders.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "Пострадавшие от домашнего насилия, иных правонарушений вне зависимости от регистрации по месту жительства и дачи согласия о передаче информации о домашнем насилии вправе в соответствии с законодательством получить: защиту и оперативное реагирование во всех случаях совершения в отношении них правонарушений; полную и исчерпывающую информацию о видах оказываемой в пределах компетенции государственными органами и иными организациями помощи; безвозмездно психологическую помощь, социальные услуги в форме срочного социального обслуживания, в том числе услуги временного приюта; бесплатно медицинскую, юридическую помощь; доступ к образованию, в том числе проживающих совместно с ними несовершеннолетних детей.\n\nМестные исполнительные и распорядительные органы в сфере предупреждения домашнего насилия: обеспечивают плановость и системность проведения профилактических мероприятий по предупреждению домашнего насилия, принимают меры по изучению и комплексному реагированию на запросы граждан с учетом местных особенностей; на соответствующей территории создают межведомственные советы по оказанию помощи пострадавшим от домашнего насилия, которые определяют порядок реализации комплекса мер по оказанию помощи пострадавшим от домашнего насилия в рамках протоколов межведомственного взаимодействия в соответствии с примерным положением о межведомственном совете по оказанию помощи пострадавшим от домашнего насилия, утверждаемым Советом Министров Республики Беларусь, и примерной формой протокола межведомственного взаимодействия, устанавливаемой Советом Министров Республики Беларусь; при необходимости защищают права пострадавшего от домашнего насилия, признанного судом недееспособным либо ограниченно дееспособным, и представляют его интересы в государственных органах или в суде; способствуют развитию сотрудничества с иными организациями и гражданами в деятельности по предупреждению домашнего насилия; принимают решения о создании государственных организаций, их структурных подразделений по круглосуточному оказанию пострадавшим от домашнего насилия услуг временного приюта, оказанию им социальной, психологической и иной помощи, а также принимают при необходимости в порядке, установленном Советом Министров Республики Беларусь, меры по обеспечению местами временного пребывания граждан, в отношении которых применено защитное предписание; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ данных об оказании помощи пострадавшим от домашнего насилия, о мерах, принятых в отношении граждан, совершивших домашнее насилие.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "Victims of domestic violence and other offenses, regardless of registration at place of residence and giving consent to transfer of information about domestic violence, have the right in accordance with legislation to receive: protection and prompt response in all cases of offenses committed against them; full and comprehensive information about types of assistance provided within the competence by state bodies and other organizations; free of charge psychological assistance, social services in the form of urgent social service, including temporary shelter services; free medical and legal assistance; access to education, including for minor children residing with them.",
+      "rationale": "The framework expressly provides that victims of domestic violence and other offenses have the right to receive legal assistance (specified as free legal assistance) as part of the assistance they can access.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Пострадавшие от домашнего насилия, иных правонарушений вне зависимости от регистрации по месту жительства и дачи согласия о передаче информации о домашнем насилии вправе в соответствии с законодательством получить: защиту и оперативное реагирование во всех случаях совершения в отношении них правонарушений; полную и исчерпывающую информацию о видах оказываемой в пределах компетенции государственными органами и иными организациями помощи; безвозмездно психологическую помощь, социальные услуги в форме срочного социального обслуживания, в том числе услуги временного приюта; бесплатно медицинскую, юридическую помощь; доступ к образованию, в том числе проживающих совместно с ними несовершеннолетних детей.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "Victims of domestic violence and other offenses, regardless of registration at place of residence and giving consent to transfer of information about domestic violence, have the right in accordance with legislation to receive: protection and prompt response in all cases of offenses committed against them; full and comprehensive information about types of assistance provided within the competence by state bodies and other organizations; free of charge psychological assistance, social services in the form of urgent social service, including temporary shelter services; free medical and legal assistance; access to education, including for minor children residing with them.",
+      "rationale": "The framework explicitly provides victims of domestic violence and other offenses the right to receive medical assistance (specified as free medical assistance), directly linking health services to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Пострадавшие от домашнего насилия, иных правонарушений вне зависимости от регистрации по месту жительства и дачи согласия о передаче информации о домашнем насилии вправе в соответствии с законодательством получить: защиту и оперативное реагирование во всех случаях совершения в отношении них правонарушений; полную и исчерпывающую информацию о видах оказываемой в пределах компетенции государственными органами и иными организациями помощи; безвозмездно психологическую помощь, социальные услуги в форме срочного социального обслуживания, в том числе услуги временного приюта; бесплатно медицинскую, юридическую помощь; доступ к образованию, в том числе проживающих совместно с ними несовершеннолетних детей.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Victims of domestic violence and other offenses, regardless of registration at place of residence and giving consent to transfer of information about domestic violence, have the right in accordance with legislation to receive: protection and prompt response in all cases of offenses committed against them; full and comprehensive information about types of assistance provided within the competence by state bodies and other organizations; free of charge psychological assistance, social services in the form of urgent social service, including temporary shelter services; free medical and legal assistance; access to education, including for minor children residing with them.",
+      "rationale": "The framework explicitly provides victims of domestic violence and other offenses the right to receive psychological assistance, which constitutes psychosocial/psychological support services for victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Пострадавшие от домашнего насилия, иных правонарушений вне зависимости от регистрации по месту жительства и дачи согласия о передаче информации о домашнем насилии вправе в соответствии с законодательством получить: защиту и оперативное реагирование во всех случаях совершения в отношении них правонарушений; полную и исчерпывающую информацию о видах оказываемой в пределах компетенции государственными органами и иными организациями помощи; безвозмездно психологическую помощь, социальные услуги в форме срочного социального обслуживания, в том числе услуги временного приюта; бесплатно медицинскую, юридическую помощь; доступ к образованию, в том числе проживающих совместно с ними несовершеннолетних детей.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, pastoral care, or any religious/spiritual counselling or guidance as a victim-support service; references to values or general principles do not establish such support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate protection and access to services (including shelter, medical, legal, psychological assistance, and education access) and on coordination mechanisms, but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., livelihood, employment, vocational training, or reintegration support) specifically for victims/survivors of domestic violence.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "A correctional program is a set of measures for providing psychological assistance to a citizen who has committed domestic violence, aimed at correcting (adjusting) the citizen's behavior, developing skills of non-violent communication, and preventing the repeated commission of domestic violence.",
+      "rationale": "The framework establishes a correctional program specifically for citizens who have committed domestic violence, defined as a set of measures providing psychological assistance aimed at correcting behavior, developing non-violent communication skills, and preventing repeated domestic violence—i.e., a perpetrator-focused behaviour-change intervention.",
+      "coverage": "Substantive",
+      "confidence": 0.91,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.91
+      },
+      "coverage_confidence": 0.89,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.89
+      },
+      "evidence_verified": true,
+      "evidence_original": "Коррекционная программа – комплекс мероприятий по оказанию психологической помощи гражданину, совершившему домашнее насилие, направленных на исправление (корректировку) поведения гражданина, формирование у него навыков ненасильственной коммуникации, предотвращение повторного совершения домашнего насилия.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions require information and educational work on preventing domestic violence and forming negative societal attitudes toward domestic violence, but they do not explicitly address violence against women or gender-based violence specifically. Under the coding rules, domestic violence prevention information/education without an explicit link to violence against women does not satisfy this criterion.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe general legal education and information activities about offense prevention and personal/property security, and also information/education on preventing domestic violence. None explicitly require education/awareness about gender equality or women’s rights, nor do they link such education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes information and educational work on preventing domestic violence and general legal education on offense prevention, it does not specify dissemination or education about laws/policies/legal protections related to violence against women (or even domestic violence laws specifically). The references to studying effectiveness of legislation are research-oriented, not public legal-awareness dissemination.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although education management bodies and educational institutions are listed among actors and there is mention of educational programmes/training courses for specialists and information/educational work on domestic violence prevention, the excerpts do not explicitly identify formal education institutions/curricula/quality-of-education improvements as a prevention measure for violence against women specifically (or even specify school curricula). The linkage is to domestic violence generally and to specialist training, not education-as-curriculum to prevent VAW.",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss general prevention of domestic violence and correctional programs for perpetrators, but do not include any explicit prevention activities that target or engage men and boys (e.g., programmes aimed at changing male norms/behaviours) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies in the field of prevention of domestic violence: ensure the planned and systematic conduct of preventive measures for the prevention of domestic violence, take measures to study and comprehensively respond to requests of citizens taking into account local features; create inter-agency councils for providing assistance to victims of domestic violence in the relevant territory, which determine the procedure for implementing a set of measures for providing assistance to victims of domestic violence within the framework of inter-agency cooperation protocols in accordance with the model regulation on the inter-agency council for providing assistance to victims of domestic violence, approved by the Council of Ministers of the Republic of Belarus, and the model form of the inter-agency cooperation protocol, established by the Council of Ministers of the Republic of Belarus; if necessary, protect the rights of a victim of domestic violence recognised by the court as legally incapable or of limited legal capacity, and represent his or her interests in state bodies or in court; promote the development of cooperation with other organisations and citizens in activities for the prevention of domestic violence; make decisions on the creation of state organisations, their structural subdivisions for the round-the-clock provision of temporary shelter services to victims of domestic violence, the provision of social, psychological and other assistance to them, and also take, if necessary, in the manner established by the Council of Ministers of the Republic of Belarus, measures to provide places of temporary stay for citizens in respect of whom a protective order has been applied; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of data on the provision of assistance to victims of domestic violence, on measures taken in respect of citizens who have committed domestic violence.\nOther organisations in the field of prevention of domestic violence have the right in accordance with legislation and their charters: to take part in the conduct of correctional programmes, preventive measures for the prevention of domestic violence; to provide temporary shelter services to victims of domestic violence; to provide social, psychological, legal and other assistance to victims of domestic violence; to organise the conduct of a free \"hotline\" for counselling victims of domestic violence; to conduct other preventive measures for the prevention of domestic violence.",
+      "rationale": "The framework contains operative provisions on domestic violence prevention that (i) require local executive/administrative bodies to promote cooperation with other organisations and citizens in domestic violence prevention activities, and (ii) explicitly recognises that “other organisations” may participate in domestic-violence-related preventive measures and provide shelters, hotlines, and other assistance—functions consistent with civil society/NGO engagement in response and prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы в сфере предупреждения домашнего насилия: обеспечивают плановость и системность проведения профилактических мероприятий по предупреждению домашнего насилия, принимают меры по изучению и комплексному реагированию на запросы граждан с учетом местных особенностей; на соответствующей территории создают межведомственные советы по оказанию помощи пострадавшим от домашнего насилия, которые определяют порядок реализации комплекса мер по оказанию помощи пострадавшим от домашнего насилия в рамках протоколов межведомственного взаимодействия в соответствии с примерным положением о межведомственном совете по оказанию помощи пострадавшим от домашнего насилия, утверждаемым Советом Министров Республики Беларусь, и примерной формой протокола межведомственного взаимодействия, устанавливаемой Советом Министров Республики Беларусь; при необходимости защищают права пострадавшего от домашнего насилия, признанного судом недееспособным либо ограниченно дееспособным, и представляют его интересы в государственных органах или в суде; способствуют развитию сотрудничества с иными организациями и гражданами в деятельности по предупреждению домашнего насилия; принимают решения о создании государственных организаций, их структурных подразделений по круглосуточному оказанию пострадавшим от домашнего насилия услуг временного приюта, оказанию им социальной, психологической и иной помощи, а также принимают при необходимости в порядке, установленном Советом Министров Республики Беларусь, меры по обеспечению местами временного пребывания граждан, в отношении которых применено защитное предписание; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ данных об оказании помощи пострадавшим от домашнего насилия, о мерах, принятых в отношении граждан, совершивших домашнее насилие.\n\nИные организации в сфере предупреждения домашнего насилия имеют право в соответствии с законодательством и их уставами: принимать участие в проведении коррекционных программ, профилактических мероприятий по предупреждению домашнего насилия; оказывать услуги временного приюта пострадавшим от домашнего насилия; оказывать социальную, психологическую, юридическую и иную помощь пострадавшим от домашнего насилия; организовывать проведение бесплатной «горячей линии» по вопросу консультирования пострадавших от домашнего насилия; проводить иные профилактические мероприятия по предупреждению домашнего насилия.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant reference is to “traditional family values” and to customs/beliefs/traditions as not justifying offenses, but there is no operative provision establishing or authorising collaboration with religious or traditional/cultural organisations or leaders in preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies, internal affairs bodies, procuracy bodies, bodies for labour, employment and social protection, social service institutions, healthcare management bodies, state healthcare organisations, education management bodies, educational institutions in the field of prevention of domestic violence within their competence: take measures to form a negative attitude of society towards domestic violence, to identify and eliminate the causes and conditions conducive to it; conduct information and educational work on the prevention of domestic violence; ensure the training, retraining and advanced training of specialists of the subjects of crime prevention, including in the field of inter-agency cooperation; organise the implementation (implement) of educational programmes of training courses (lectures, thematic seminars, practical sessions, trainings, officer courses and other types of training courses) for specialists of the subjects of crime prevention; inform victims of domestic violence about organisations where they can be provided with assistance; conduct sectoral and cross-sectoral research on the state, causes and conditions of the spread of domestic violence, the effectiveness of legislation and the practice of its application; provide assistance in conducting a free \"hotline\" for counselling victims of domestic violence.\nEducation management bodies in the field of prevention of domestic violence provide methodological support for the activities of educational institutions on issues of prevention of domestic violence and provision of assistance to minors.",
+      "rationale": "Education management bodies and educational institutions are explicitly listed among competent actors for prevention of domestic violence and assigned roles such as conducting information/educational work and receiving methodological support for domestic-violence prevention and assistance to minors, which constitutes an operative assignment of responsibilities to education institutions in DV prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы, органы внутренних дел, органы прокуратуры, органы по труду, занятости и социальной защите, учреждения социального обслуживания, органы управления здравоохранением, государственные организации здравоохранения, органы управления образованием, учреждения образования в сфере предупреждения домашнего насилия в пределах своей компетенции: принимают меры по формированию негативного отношения общества к домашнему насилию, выявлению и устранению причин и условий, ему способствующих; проводят информационно-просветительскую работу по предупреждению домашнего насилия; обеспечивают подготовку, переподготовку и повышение квалификации специалистов субъектов профилактики правонарушений, в том числе в области межведомственного взаимодействия; организуют реализацию (реализуют) образовательных программ обучающих курсов (лекториев, тематических семинаров, практикумов, тренингов, офицерских курсов и иных видов обучающих курсов) для специалистов субъектов профилактики правонарушений; информируют пострадавших от домашнего насилия об организациях, в которых им может быть оказана помощь; проводят отраслевые и межотраслевые исследования состояния, причин и условий распространения домашнего насилия, эффективности законодательства и практики его применения; оказывают содействие в проведении бесплатной «горячей линии» по вопросу консультирования пострадавших от домашнего насилия.\n\nОрганы управления образованием в сфере предупреждения домашнего насилия осуществляют методическое обеспечение деятельности учреждений образования по вопросам предупреждения домашнего насилия и оказания помощи несовершеннолетним.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references international treaties as part of the legal regulation hierarchy, but it does not establish any operative mechanism or requirement to cooperate with international organisations specifically on domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework mentions placing information in state mass media and assigns general prevention-related roles to state media editorial offices, the cited provisions do not link media engagement specifically to domestic violence/VAW prevention or response (the domestic violence article does not mention media). Under the coding rules, general media-related prevention provisions without a VAW/DV link are insufficient.",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "Local executive and administrative bodies in the field of prevention of domestic violence: ensure the planned and systematic conduct of preventive measures for the prevention of domestic violence, take measures to study and comprehensively respond to requests of citizens taking into account local features; create inter-agency councils for providing assistance to victims of domestic violence in the relevant territory, which determine the procedure for implementing a set of measures for providing assistance to victims of domestic violence within the framework of inter-agency cooperation protocols in accordance with the model regulation on the inter-agency council for providing assistance to victims of domestic violence, approved by the Council of Ministers of the Republic of Belarus, and the model form of the inter-agency cooperation protocol, established by the Council of Ministers of the Republic of Belarus; if necessary, protect the rights of a victim of domestic violence recognised by the court as legally incapable or of limited legal capacity, and represent his or her interests in state bodies or in court; promote the development of cooperation with other organisations and citizens in activities for the prevention of domestic violence; make decisions on the creation of state organisations, their structural subdivisions for the round-the-clock provision of temporary shelter services to victims of domestic violence, the provision of social, psychological and other assistance to them, and also take, if necessary, in the manner established by the Council of Ministers of the Republic of Belarus, measures to provide places of temporary stay for citizens in respect of whom a protective order has been applied; organise, within their competence, the conduct of correctional programmes; carry out accounting, generalisation, systematisation and analysis of data on the provision of assistance to victims of domestic violence, on measures taken in respect of citizens who have committed domestic violence.",
+      "rationale": "An operative provision on domestic violence prevention requires local executive and administrative bodies to “promote the development of cooperation with other organisations and citizens” in activities for the prevention of domestic violence, which establishes public/community engagement linked directly to DV prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Местные исполнительные и распорядительные органы в сфере предупреждения домашнего насилия: обеспечивают плановость и системность проведения профилактических мероприятий по предупреждению домашнего насилия, принимают меры по изучению и комплексному реагированию на запросы граждан с учетом местных особенностей; на соответствующей территории создают межведомственные советы по оказанию помощи пострадавшим от домашнего насилия, которые определяют порядок реализации комплекса мер по оказанию помощи пострадавшим от домашнего насилия в рамках протоколов межведомственного взаимодействия в соответствии с примерным положением о межведомственном совете по оказанию помощи пострадавшим от домашнего насилия, утверждаемым Советом Министров Республики Беларусь, и примерной формой протокола межведомственного взаимодействия, устанавливаемой Советом Министров Республики Беларусь; при необходимости защищают права пострадавшего от домашнего насилия, признанного судом недееспособным либо ограниченно дееспособным, и представляют его интересы в государственных органах или в суде; способствуют развитию сотрудничества с иными организациями и гражданами в деятельности по предупреждению домашнего насилия; принимают решения о создании государственных организаций, их структурных подразделений по круглосуточному оказанию пострадавшим от домашнего насилия услуг временного приюта, оказанию им социальной, психологической и иной помощи, а также принимают при необходимости в порядке, установленном Советом Министров Республики Беларусь, меры по обеспечению местами временного пребывания граждан, в отношении которых применено защитное предписание; организуют в пределах своей компетенции проведение коррекционных программ; осуществляют учет, обобщение, систематизацию и анализ данных об оказании помощи пострадавшим от домашнего насилия, о мерах, принятых в отношении граждан, совершивших домашнее насилие.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited domestic-violence provisions refer to “other organisations” generally, but do not explicitly establish or require collaboration with businesses/private-sector actors as such, nor do they assign employers/businesses a DV/VAW-related role. Other provisions about organisations/employers are general offense-prevention measures not tied to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.\nProvision of councils of public points with necessary premises, means of communication, furniture, other material and technical means, payment of utility services, communication services, operational expenses of said points is carried out at the expense of funds from respective local budgets and other sources not prohibited by the legislation of the Republic of Belarus.",
+      "rationale": "The policy explicitly states that financing/material-technical support for offense prevention activities comes from “republican and local budgets,” and separately specifies that certain operational costs for public points are covered by “respective local budgets,” which directly indicates local government budget as a funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.\n\nОбеспечение советов общественных пунктов необходимыми помещениями, средствами связи, мебелью, иными материально-техническими средствами, оплата коммунальных услуг, услуг связи, эксплуатационных расходов указанных пунктов осуществляются за счет средств соответствующих местных бюджетов и иных источников, не запрещенных законодательством Республики Беларусь.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.",
+      "rationale": "The policy explicitly identifies the “republican” budget as a source of financing for prevention of offenses activities, which corresponds to the national government budget.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any other explicit international support/funding for women’s protection/VAW measures. The only funding language refers to republican/local budgets and other sources not prohibited by legislation, without an international component.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.",
+      "rationale": "The policy states that financing is provided from republican and local budgets “as well as other sources not prohibited by legislation,” which constitutes an explicit allowance for other legally permitted funding sources beyond government budgets.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention “republican and local budgets” and “respective local budgets,” but do not explicitly identify a distinct provincial/regional government budget as a funding source. References to “regional comprehensive plans” concern planning, not budget sources.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 20,
+    "resolved": 20,
+    "rate": 1.0
+  }
+}

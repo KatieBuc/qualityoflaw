@@ -1,0 +1,939 @@
+{
+  "policy_file": "SGP_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:35:49.082827+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "), the family member on whose behalf the application is made; \"expedited order\" means an order made under section 66(1); \"family member\", in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; \"family violence\" means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; \"hurt\" means bodily pain, disease or infirmity; \"incapacitated person\" means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; \"protected person\" means a person who is protected under a protection order; \"protection order\" means an order made under section 65; \"relative\" includes a person who is related through marriage or adoption; \"shared residence\" means the premises at which the parties are, or have been, living together as members of the same household.\n65. —(1) The court may, upon satisfaction on a balance of probabilities that family violence has been committed or is likely to be committed against a family member and that it is necessary for the protection of the family member, make a protection order restraining the person against whom the order is made from using family violence against the family member.",
+      "rationale": "The text provides an operative definition of “family violence” and establishes a court-issued protection order restraining a person from using family violence against a family member, which constitutes substantive legal coverage of domestic/family violence through protective remedies.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "), the family member on whose behalf the application is made; “expedited order” means an order made under section 66(1); “family member”, in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; “family violence” means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; “hurt” means bodily pain, disease or infirmity; “incapacitated person” means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; “protected person” means a person who is protected under a protection order; “protection order” means an order made under section 65; “relative” includes a person who is related through marriage or adoption; “shared residence” means the premises at which the parties are, or have been, living together as members of the same household.\n\n65. —(1) The court may, upon satisfaction on a balance of probabilities that family violence has been committed or is likely to be committed against a family member and that it is necessary for the protection of the family member, make a protection order restraining the person against whom the order is made from using family violence against the family member.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences list offences related to prostitution/trafficking and references to “sexual penetration”/“indecent assault” only as headings in a table-of-contents style list, without any operative provisions defining, prohibiting, or criminalising sexual violence/assault/rape/harassment in the shown text.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "), the family member on whose behalf the application is made; \"expedited order\" means an order made under section 66(1); \"family member\", in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; \"family violence\" means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; \"hurt\" means bodily pain, disease or infirmity; \"incapacitated person\" means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; \"protected person\" means a person who is protected under a protection order; \"protection order\" means an order made under section 65; \"relative\" includes a person who is related through marriage or adoption; \"shared residence\" means the premises at which the parties are, or have been, living together as members of the same household.",
+      "rationale": "The operative definition of “family violence” includes acts such as causing “hurt” (defined as bodily pain, disease or infirmity) and placing a family member in fear of hurt, which substantively covers physical violence within an enforceable legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "), the family member on whose behalf the application is made; “expedited order” means an order made under section 66(1); “family member”, in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; “family violence” means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; “hurt” means bodily pain, disease or infirmity; “incapacitated person” means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; “protected person” means a person who is protected under a protection order; “protection order” means an order made under section 65; “relative” includes a person who is related through marriage or adoption; “shared residence” means the premises at which the parties are, or have been, living together as members of the same household.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "), the family member on whose behalf the application is made; \"expedited order\" means an order made under section 66(1); \"family member\", in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; \"family violence\" means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; \"hurt\" means bodily pain, disease or infirmity; \"incapacitated person\" means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; \"protected person\" means a person who is protected under a protection order; \"protection order\" means an order made under section 65; \"relative\" includes a person who is related through marriage or adoption; \"shared residence\" means the premises at which the parties are, or have been, living together as members of the same household.",
+      "rationale": "The operative definition of “family violence” includes continual harassment intended/likely to cause anguish and acts placing a family member in fear of hurt, which are forms of psychological/emotional abuse covered within the legal definition triggering protection-order remedies.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "), the family member on whose behalf the application is made; “expedited order” means an order made under section 66(1); “family member”, in relation to a person, means — a a spouse or former spouse of the person; b a child of the person, including an adopted child and a stepchild; c a father or mother of the person; d a father-in-law or mother-in-law of the person; e a brother or sister of the person; or f any other relative of the person or an incapacitated person who in the opinion of the court should, in the circumstances, in either case be regarded as a member of the family of the person; “family violence” means the commission of any of the following acts: a wilfully or knowingly placing, or attempting to place, a family member in fear of hurt; b causing hurt to a family member by such act which is known or ought to have been known would result in hurt; c wrongfully confining or restraining a family member against his or her will; d causing continual harassment with intent to cause or knowing that it is likely to cause anguish to a family member, but does not include any force lawfully used in self‑defence, or by way of correction towards a child below 21 years of age; “hurt” means bodily pain, disease or infirmity; “incapacitated person” means a person who is wholly or partially incapacitated or infirm, by reason of physical or mental disability or ill health or old age; “protected person” means a person who is protected under a protection order; “protection order” means an order made under section 65; “relative” includes a person who is related through marriage or adoption; “shared residence” means the premises at which the parties are, or have been, living together as members of the same household.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences define or identify economic abuse/exploitation/financial deprivation/neglect as a form of violence or abuse against women, nor do they link economic control or deprivation to violence-related legal consequences.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "9 Avoidance of marriages where either party is below 18",
+      "rationale": "The text includes an operative provision heading indicating avoidance of marriages where either party is below 18, which constitutes substantive legal regulation addressing early/child marriage as a harmful practice.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "9 Avoidance of marriages where either party is below 18",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent concept, nor do they indicate any homicide aggravation or femicide-specific prevention/monitoring measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "141 Traffic in women and girls",
+      "rationale": "The text explicitly references “Traffic in women and girls,” indicating trafficking is addressed within the legal framework (at least as an offence category) in the provided material.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "141 Traffic in women and girls",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts list prostitution-related offences and trafficking headings, the provided sentences do not explicitly define or prohibit “sexual exploitation” or “sexual slavery,” nor do they clearly establish a sexual-exploitation nexus beyond general prostitution/sexual penetration headings without operative content.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention cyber/online/digital abuse, cyber harassment, online sexual exploitation, or any technology-facilitated form of violence; they address family violence generally and other non-digital topics.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(8) Any person who wilfully contravenes a protection order or an expedited order or an order made by virtue of subsection (5), except an order made by virtue of subsection (5)( b",
+      "rationale": "The framework provides that wilful contravention of a protection order/expedited order is a criminal offence and specifies criminal sanctions (fine and/or imprisonment), which attaches criminal penalties to conduct connected to family violence protection mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(9) Subsection (10) applies to a protection order or an expedited order or an order made by virtue of subsection (5), except an order made by virtue of subsection (5)( b ), if the order relates to a vulnerable adult. (10)",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "65. —(1) The court may, upon satisfaction on a balance of probabilities that family violence has been committed or is likely to be committed against a family member and that it is necessary for the protection of the family member, make a protection order restraining the person against whom the order is made from using family violence against the family member.\n(2) An application for a protection order under this section, or for an expedited order under section 66, may be made — a by the family member concerned, if that family member is not below 21 years of age and is not an incapacitated person; b by a guardian or relative or person responsible for the care of the family member concerned, or by any person appointed by the Minister for the purposes of this paragraph, if that family member is below 21 years of age or is an incapacitated person; or c despite paragraphs ( a\n(3) A protection order may be made subject to such exceptions or conditions as may be specified in the order and for such term as may be specified.\n(8) Any person who wilfully contravenes a protection order or an expedited order or an order made by virtue of subsection (5), except an order made by virtue of subsection (5)( b",
+      "rationale": "The provisions establish a protection order regime: the court is the issuing authority; the text specifies who may apply; it provides that the order may be for a specified term; and it makes wilful contravention an offence with specified penalties, satisfying the required elements for a substantive protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "65. —(1) The court may, upon satisfaction on a balance of probabilities that family violence has been committed or is likely to be committed against a family member and that it is necessary for the protection of the family member, make a protection order restraining the person against whom the order is made from using family violence against the family member.\n\n(2) An application for a protection order under this section, or for an expedited order under section 66, may be made — a by the family member concerned, if that family member is not below 21 years of age and is not an incapacitated person; b by a guardian or relative or person responsible for the care of the family member concerned, or by any person appointed by the Minister for the purposes of this paragraph, if that family member is below 21 years of age or is an incapacitated person; or c despite paragraphs ( a\n\n(3) A protection order may be made subject to such exceptions or conditions as may be specified in the order and for such term as may be specified.\n\n(9) Subsection (10) applies to a protection order or an expedited order or an order made by virtue of subsection (5), except an order made by virtue of subsection (5)( b ), if the order relates to a vulnerable adult. (10)",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific police unit/desk/division for handling violence against women cases, nor do they even generally require police to provide specialised services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe protection orders issued by “the court” and an expedited order process, but they do not designate a specialised court/chamber/judicial officer for VAW cases or establish a specialised judicial procedure explicitly for VAW beyond the general protection-order mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern family violence definitions and civil protection orders (and penalties for breach), plus headings on offences against women and girls, but they do not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption for sexual offences as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are largely tables of contents/headings and provisions on offences, protection orders, and related court powers. They do not establish or require any inter-agency, cross-sectoral, or cross-jurisdictional coordination mechanism (e.g., committee, task force, referral network) for implementing prevention/protection/response to violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish or mandate a system/entity to collect, record, monitor, report, manage, or exchange data on violence against women or related cases/victims. The excerpts shown are headings and substantive provisions on offences and protection orders, without any explicit data-collection or reporting duty tied to VAW case data.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention gender mainstreaming or establish any gender mainstreaming mechanism (e.g., focal points, working groups) for implementing women’s protection or violence against women policies/programs. They focus on family violence definitions, protection orders, and other unrelated parts of the statute.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mandate or provide for training/capacity building for officials or service providers implementing violence against women measures. The only potentially related phrase is a heading fragment about a woman or girl being “trained or used for immoral purposes,” which concerns exploitation, not training of implementing personnel, and thus does not meet the criterion.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence establishes monitoring and evaluation of implementation or service delivery for violence against women, nor any reporting/assessment mechanism or responsible body for such M&E. The text shown concerns offences, protection orders, and procedural matters without M&E provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any operative provision requiring allocation of budget/funding or establishing a funding mechanism for violence against women response or prevention. The excerpts are primarily offence/protection-order provisions and general statute navigation content, without funding language.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are largely headings/table-of-contents style references to offences, protection orders, and administrative powers (e.g., establishing places of safety), but they do not explicitly establish, mandate, or recognise an integrated or multidisciplinary victim-support mechanism coordinating multiple services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe protection orders and related court processes, but do not establish or mandate any hotline/helpline, reporting channel, or designated complaint-receiving service for victims/survivors of violence. An application process for a protection order is mentioned, but no reporting/help-seeking service mechanism is established in the cited sentences.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "177 Minister may establish places of safety\n163 Women and girls in urgent need of refuge",
+      "rationale": "The text includes operative references to refuge/safe accommodation mechanisms for women and girls, including a provision titled for urgent need of refuge and a power for the Minister to establish places of safety, which constitute accommodation-based protection.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "177 Minister may establish places of safety\n\n163 Women and girls in urgent need of refuge",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish or guarantee legal aid/assistance for women victims/survivors of violence, nor identify victims of violence as eligible for legal aid. The excerpts focus on offences, protection orders, and other family law provisions without legal-aid entitlements or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not provide for medical examination, treatment, forensic services, or any health-sector responsibilities linked to victims/survivors of violence. References to \"hurt\" appear only as definitional elements within family violence provisions, not as health service obligations.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(5) A protection order may, where the court is satisfied on a balance of probabilities that it is necessary for the protection or personal safety of the applicant, provide for such orders as the court thinks fit having regard to all the circumstances of the case, including any one or more of the following orders: a the granting of the right of exclusive occupation to any protected person of the shared residence or a specified part of the shared residence by excluding the person against whom the order is made from the shared residence or specified part thereof, regardless of whether the shared residence is solely owned or leased by the person against whom the order is made or jointly owned or leased by the parties; b referring the person against whom the order is made or the protected person, or both, or their children to attend counselling provided by such body as the court may direct; c the giving of any such direction as is necessary for and incidental to the proper carrying into effect of any order made under this section.",
+      "rationale": "The protection-order provision explicitly allows the court to refer the respondent and/or protected person (and children) to attend counselling provided by a body directed by the court, which constitutes provision for counselling support in the context of family violence proceedings.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(5) A protection order may, where the court is satisfied on a balance of probabilities that it is necessary for the protection or personal safety of the applicant, provide for such orders as the court thinks fit having regard to all the circumstances of the case, including any one or more of the following orders: a the granting of the right of exclusive occupation to any protected person of the shared residence or a specified part of the shared residence by excluding the person against whom the order is made from the shared residence or specified part thereof, regardless of whether the shared residence is solely owned or leased by the person against whom the order is made or jointly owned or leased by the parties; b referring the person against whom the order is made or the protected person, or both, or their children to attend counselling provided by such body as the court may direct; c the giving of any such direction as is necessary for and incidental to the proper carrying into effect of any order made under this section.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While counselling is mentioned, the candidate sentences do not specify religious or spiritual counselling, faith-based guidance, or involvement of religious leaders/institutions in providing support to victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences focus on protection orders, offences, and some counselling referrals, but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., livelihood support, vocational training, reintegration services) specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include sanctions for contravening protection orders and allow counselling referrals, but they do not establish perpetrator-focused intervention/rehabilitation/behaviour-change programmes for perpetrators of violence against women. The counselling reference is not framed as a perpetrator programme and is not specific to perpetrators of VAW.",
+      "coverage": null,
+      "confidence": 0.68,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.68
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences list offences and procedural/protective provisions (e.g., protection orders, places of safety, counselling referrals) but do not include any operative provisions requiring or providing information, awareness-raising, communication, campaigns, or education activities specifically about violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions on equal rights within marriage and other family-law topics, but they do not establish any information/education/awareness-raising activities about gender equality or women’s rights, nor do they explicitly link any such activities to prevention of violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe offences and protective mechanisms (e.g., protection orders) but do not provide for dissemination, public legal education, awareness-raising, or communication specifically about laws/policies/legal protections concerning violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify education, educational institutions, curricula, or improvements in education quality as measures to prevent violence against women. References to programmes (e.g., parenting programme, marriage preparation programme) and counselling are not explicitly framed as education-based VAW prevention measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no operative provisions establishing prevention activities that specifically engage men and boys (e.g., programmes to change masculinities/gender norms) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, there is no mention of civil society organisations or NGOs, nor any operative provision establishing consultation, partnership, coordination, contracting, funding, or other mechanisms for NGO/CSO participation in preventing or responding to violence against women. The excerpts focus on offences, court protection orders, and procedural/administrative provisions without referencing NGOs/CSOs.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any mechanism for their engagement in VAW prevention or response. The text provided concerns offences and family protection orders without reference to these actors.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences refer to schools, universities, or other education institutions, or assign them any role in VAW prevention/response (e.g., awareness-raising, training, research, referral). The excerpts are about offences and family protection orders and do not establish education-sector collaboration.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of international organisations or any operative cooperation mechanism (technical assistance, joint programmes, information exchange) related to VAW. The excerpts are domestic legal provisions on offences and protection orders and do not reference international organisational collaboration.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify media organisations/actors as partners, nor do they establish any media engagement mechanism for VAW prevention, awareness, or victim protection. The only publication-related reference is a restriction on publication about places of safety, which is not framed as collaboration with media for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not establish or require community/public engagement mechanisms (community mobilisation, community-based programmes, public participation) for preventing or responding to VAW. They primarily set out offences and court-based protection order procedures, without identifying communities or the public as partners in implementation or prevention.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish collaboration with businesses/private-sector actors for VAW prevention or response. While there are references to employers in the context of attachment of earnings orders (maintenance enforcement), this is not framed as private-sector engagement in VAW prevention/response and does not create a partnership/participation mechanism for VAW-related measures.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are table-of-contents style headings about maintenance orders, protection orders, and other provisions. The only potentially financial reference is to earnings paid by Government or out of the Consolidated Fund, which is not a local government budget source, and there is no mention of local/municipal authority funding or budgeting.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "89 Earnings paid by Government or out of Consolidated Fund",
+      "rationale": "The policy explicitly references earnings paid by Government or out of the Consolidated Fund, which indicates a national-level government funding source (Consolidated Fund).",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "89 Earnings paid by Government or out of Consolidated Fund",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any international funding/support arrangements. References to Malaysia/Brunei/Hong Kong relate to removal/transfer provisions, not international support or funding.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify any non-governmental or alternative funding/budget sources (e.g., private sector, NGOs, earmarked funds, fees, levies, trusts) as financing mechanisms. They are primarily headings for legal provisions and do not specify funding sources beyond the government/consolidated fund reference elsewhere.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention provincial/state-level budgets or financing. The only government-related financial reference is to Government/Consolidated Fund (national), not provincial funding.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "policy_file": "8. Australia - DomViol - English (b1).txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T12:59:38.030007+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "4AB Definition of family violence etc.\n(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person's family (the family member), or causes the family member to be fearful.",
+      "rationale": "The text contains an operative statutory definition of “family violence” (an equivalent term to domestic violence) and situates it within the Act’s legal framework, satisfying the requirement for explicit identification/definition with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4AB Definition of family violence etc.\n\n(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person’s family (the family member), or causes the family member to be fearful.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(b) a sexual assault or other sexually abusive behaviour; or\n(a) an assault, including a sexual assault, of the child; or",
+      "rationale": "Sexual assault/sexually abusive behaviour is explicitly included in operative definitions (as an example of family violence and within the definition of child abuse), indicating the framework substantively covers sexual violence within legally operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) a sexual assault or other sexually abusive behaviour; or\n\n(a) an assault, including a sexual assault, of the child; or",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person's family (the family member), or causes the family member to be fearful.\n(a) an assault; or",
+      "rationale": "The Act defines “family violence” as “violent, threatening or other behaviour” and lists “an assault” as an example, which substantively captures physical violence within operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person’s family (the family member), or causes the family member to be fearful.\n\n(a) an assault; or",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person's family (the family member), or causes the family member to be fearful.\n(b) has been exposed or subjected, or is at risk of being exposed or subjected, to behaviour which psychologically harms the child; the person may notify a prescribed child welfare authority of his or her suspicion and the basis for the suspicion.",
+      "rationale": "The definition of family violence includes coercive/control behaviour causing fear, and the text also refers to behaviour that “psychologically harms the child,” indicating operative recognition of psychological harm/abuse within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) For the purposes of this Act, family violence means violent, threatening or other behaviour by a person that coerces or controls a member of the person’s family (the family member), or causes the family member to be fearful.\n\n(b) has been exposed or subjected, or is at risk of being exposed or subjected, to behaviour which psychologically harms the child; the person may notify a prescribed child welfare authority of his or her suspicion and the basis for the suspicion.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(g) unreasonably denying the family member the financial autonomy that he or she would otherwise have had; or 32 Family Law Act 1975 Compilation No. 97 Compilation date: 28/11/2023 Registered: 30/11/2023 Authorised Version C2023C00448 registered 30/11/2023 Preliminary Part I\n(h) unreasonably withholding financial support needed to meet the reasonable living expenses of the family member, or his or her child, at a time when the family member is entirely or predominantly dependent on the person for financial support; or",
+      "rationale": "Economic abuse is explicitly included as examples of family violence, including denial of financial autonomy and withholding financial support needed for living expenses, which meets the criterion for economic violence/financial abuse in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(g) unreasonably denying the family member the financial autonomy that he or she would otherwise have had; or 32 Family Law Act 1975 Compilation No. 97 Compilation date: 28/11/2023 Registered: 30/11/2023 Authorised Version C2023C00448 registered 30/11/2023 Preliminary Part I\n\n(h) unreasonably withholding financial support needed to meet the reasonable living expenses of the family member, or his or her child, at a time when the family member is entirely or predominantly dependent on the person for financial support; or",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention or regulate early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices; the excerpts focus on family violence definitions and general child/family law matters.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term or mechanism (e.g., aggravating factor, registry/observatory).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided excerpts do not mention trafficking in persons/human trafficking or trafficking victims; references are to child removal from Australia and family violence, which are not framed as trafficking.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references sexual assault and sexual activity in the context of child abuse/family violence, it does not mention sexual exploitation or sexual slavery (or coercive/commercial sexual exploitation) as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only technology-related reference concerns the court’s general duty to “make appropriate use of technology,” which is about procedure/administration and does not recognise cyber/online/digital abuse as a form of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(1) A person commits an offence if:\nPenalty: Imprisonment for 3 years.",
+      "rationale": "The candidate sentences include an operative provision creating an offence (“A person commits an offence if…”) and specifying a criminal sanction (“Penalty: Imprisonment for 3 years”). Although the offence shown relates to taking/sending a child outside Australia, it is explicitly framed with an exception tied to preventing family violence, and it is a criminal offence with imprisonment specified, satisfying the criterion’s requirement that at least one form of violence in scope is attached to a criminal penalty somewhere in the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) A person commits an offence if:\n\nPenalty: Imprisonment for 3 years.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts define “family violence order” and discuss injunctions and powers of arrest for breach of an injunction, but the candidate sentences do not specify the full required protection-order mechanism elements together (who may apply, issuing authority, duration, and defined consequence for breach) for a protection/restraining order for victims of VAW. The injunction provisions shown are framed as injunctions in relation to a child and do not provide the complete application/duration/breach-consequence package required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference police only in the context of being notified/copying orders to the head of a police force and police powers of arrest for breach of an injunction. There is no designation or mandate of a specialised police unit/desk/division for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe general family court structures, jurisdictional rules, and procedural principles (including safeguarding parties from family violence), but they do not designate a specialised court/chamber/judicial officer or a specialised/expedited procedure specifically for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a definition of family violence that lists “sexual assault or other sexually abusive behaviour” as an example, and they define de facto relationships, but they do not contain any operative provision expressly criminalising marital rape, stating that spousal status is not a defence, or otherwise removing a spousal exemption for sexual offences. Under the coding rules, general references to sexual assault or family violence are insufficient without explicit applicability to spouses/intimate partners for rape/sexual offences.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(3) As soon as practicable after making the order or granting the injunction (and no later than 14 days after making or granting it), the court must give a copy to:",
+      "rationale": "The framework requires the court to provide copies of a family violence order/injunction to multiple entities (including police leadership and a child welfare officer), which constitutes a formal, operative inter-agency coordination/notification mechanism supporting implementation and response.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) As soon as practicable after making the order or granting the injunction (and no later than 14 days after making or granting it), the court must give a copy to:",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(1) The court may make an order in child-related proceedings requiring a prescribed State or Territory agency to provide the court with the documents or information specified in the order.\n(2) The documents or information specified in the order must be documents recording, or information about, one or more of these:",
+      "rationale": "The framework authorizes the court to order prescribed State/Territory agencies to provide specified documents or information, including records about notifications and investigations of suspected family violence affecting a child. This is an operative provision enabling exchange/management of recorded information on family violence cases (at least in child-related proceedings).",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) The court may make an order in child-related proceedings requiring a prescribed State or Territory agency to provide the court with the documents or information specified in the order.\n\n(2) The documents or information specified in the order must be documents recording, or information about, one or more of these:",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention gender mainstreaming, gender mainstreaming mechanisms, or integrating gender mainstreaming into planning/budgeting/institutional responsibilities. The excerpts focus on family violence definitions and court procedures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate or provide for training, technical guidance, or capacity building for officials or service providers. They address definitions, notifications, information-sharing, and court procedures, but not training requirements.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not establish any monitoring/evaluation mechanism or reporting requirement for implementation of violence against women policy or service delivery. References to notifications, evidence, and accreditation standards are not framed as monitoring/evaluation of VAW policy implementation.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(1) As soon as practicable after the commencement of this Act, the Commonwealth Government shall take steps with a view to the making of agreements with the governments of the States providing for the creation of State courts to be known as Family Courts, being agreements under which the Commonwealth Government will provide the necessary funds for the establishment and administration of those courts (including the provision of counselling facilities for those courts).",
+      "rationale": "The framework states that the Commonwealth Government shall take steps to make agreements with States under which it will provide necessary funds for establishment and administration of Family Courts (including counselling facilities). This is an operative funding commitment, though it is not specifically earmarked for violence against women response/prevention; it is nonetheless a binding funding provision connected to court infrastructure that can support family violence matters.",
+      "coverage": "Substantive",
+      "confidence": 0.58,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.58
+      },
+      "coverage_confidence": 0.46,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.46
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) As soon as practicable after the commencement of this Act, the Commonwealth Government shall take steps with a view to the making of agreements with the governments of the States providing for the creation of State courts to be known as Family Courts, being agreements under which the Commonwealth Government will provide the necessary funds for the establishment and administration of those courts (including the provision of counselling facilities for those courts).",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define family violence and set out court procedures (e.g., risk screening, evidence, notifications, referrals to counselling/dispute resolution) but do not establish, mandate, or recognise any integrated/one-stop/multidisciplinary service mechanism providing coordinated multi-sector services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern reporting/notification within court and child-related proceedings (e.g., filing notices, informing the court, agencies providing documents to the court, mandatory notifications by professionals). They do not establish a victim-facing reporting mechanism (hotline/helpline/complaint service) through which women victims/survivors can report violence or seek emergency assistance.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address family violence definitions and court injunctions (including restraining entry to a residence) but do not provide for shelters, safe houses, crisis accommodation, relocation, or any accommodation-based protection mechanism for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include independent legal representation for a child (independent children's lawyer) and general court process provisions, but do not establish or guarantee legal aid/legal assistance for women victims/survivors of violence specifically (or victims of violence generally).",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention medical services only in contexts unrelated to violence victim services (e.g., medical expenses for pregnancy/birth; evidentiary inadmissibility for statements made during medical services after a referral). They do not require or provide medical/health services specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions provide for family counselling and court referrals to counselling/services in family law proceedings, but they are not framed as psychosocial/trauma-support services for women victims/survivors of violence (or victims of violence). The references are general to family counselling/dispute resolution rather than victim-focused psychosocial support for VAW survivors.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited provisions mention religious or spiritual counselling, pastoral care, faith-based support, or religious leaders providing support to victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on court processes, child-related orders, and some financial/maintenance mechanisms (e.g., childbearing expenses), but do not establish longer-term recovery/rehabilitation/reintegration supports (e.g., housing support, livelihood support, vocational training) specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include possible conditions in bonds such as attending family counselling or appointments with a family consultant, and community service orders in relation to contraventions, but they do not establish perpetrator-focused intervention/rehabilitation/behaviour-change programmes for perpetrators of violence against women (or violence perpetrators) as such.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define and regulate family violence and related court processes (e.g., risk screening, filing notices, court explanations of orders), but they do not establish public information, awareness-raising, communication, campaigns, or education activities specifically about violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern family violence definitions, child-related objects, and obligations to provide information about family counselling/dispute resolution and court processes. None require or provide education/awareness activities specifically about gender equality or women’s rights, nor link such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts include procedural requirements to explain certain court orders and provide prescribed information about proceedings, they do not specify dissemination or public education about laws/policies/legal protections concerning violence against women (or even family violence laws) as a prevention strategy aimed at the public or communities.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify education systems, curricula, educational institutions, or improvements in education quality as measures to prevent violence against women. References to children’s care/education are not linked to VAW prevention, and court-process explanations are not education-sector prevention measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any programmes, campaigns, training, or other primary prevention activities that specifically engage men and boys (e.g., positive masculinity or gender-norm change) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define family violence and set out court/agency procedures (e.g., risk screening, notices, evidence, consultation with States/Territories). None of the candidate sentences mention civil society organisations or NGOs, nor do they establish any mechanism for collaboration with them in relation to violence against women/family violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern definitions (including a definition of Aboriginal or Torres Strait Islander culture) and court/agency processes related to family violence and child-related proceedings. They do not establish or require engagement/collaboration with religious leaders/organisations or traditional/cultural leaders/organisations for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences address family violence definitions and court/agency procedures (risk screening, notices, evidence, referrals to counselling/dispute resolution). They do not mention schools, universities, or other education institutions as partners or participants in VAW/family-violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a table-of-contents style listing and provisions about family violence and court procedures. While there is a reference to matters related to an “international agreement or arrangement” in a contents list, there is no operative provision shown that establishes cooperation with international organisations on VAW/family violence, nor any preambular/explanatory mention of such cooperation.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations, journalists, broadcasters, or any media engagement mechanism related to preventing or responding to violence against women/family violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text includes definitions and procedures involving courts and prescribed State/Territory agencies, it does not establish community participation, community mobilisation, or collaboration with community organisations/members of the public for VAW/family-violence prevention or response. Provisions allowing non-parties to inform the court are not framed as community engagement mechanisms for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any partnership/participation mechanism involving the private sector in preventing or responding to violence against women/family violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss Commonwealth funding, money appropriated by Parliament, and agreements with State governments, but do not mention any funding or budget source from local government (e.g., municipal/city/council budgets).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "(b) part of a program; administered by or on behalf of the Commonwealth Government under which money appropriated by the Parliament is provided to organisations for the purposes of making post-separation parenting programs available.",
+      "rationale": "The text explicitly refers to programs administered by or on behalf of the Commonwealth Government where money appropriated by the Parliament is provided to organisations, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) part of a program; administered by or on behalf of the Commonwealth Government under which money appropriated by the Parliament is provided to organisations for the purposes of making post-separation parenting programs available.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference international agreements/foreign countries in relation to maintenance obligations and parentage testing requests, but do not indicate any international funding, donor support, or international assistance for women’s protection/VAW measures (or related services/program implementation).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe Commonwealth appropriations and court powers to order payments/transfers, but do not identify distinct 'other legal sources' of funding (e.g., earmarked funds, levies, fines as a funding stream, private sector, NGOs, etc.) as a budget/funding source for implementation.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages mention State governments and Commonwealth funding arrangements, but do not specify that provincial/state-level budgets are a funding source; instead, the explicit funding references are to Commonwealth provision of funds and Parliamentary appropriations.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

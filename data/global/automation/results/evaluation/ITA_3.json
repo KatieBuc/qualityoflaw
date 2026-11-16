@@ -1,0 +1,972 @@
+{
+  "policy_file": "ITA_3.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:42:49.440115+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "For the purposes of this article, domestic violence means (( one or more acts, serious or non-episodic, )) of physical, sexual, psychological or economic violence occurring within the family or family unit (( or between persons linked, currently or in the past, by a marriage bond or an affective relationship, )) regardless of whether the perpetrator of such acts shares or has shared the same residence with the victim.\n1. In cases where a fact is reported to law enforcement, (( in non-anonymous form )), which must be considered attributable (( to the offences referred to in articles 581, as well as 582, second paragraph, consummated or attempted, of the penal code, )) in the context of domestic violence, the questore, even in the absence of a complaint, may proceed, having obtained the necessary information from the investigative bodies and having heard the persons informed of the facts, to admonish the perpetrator of the act.",
+      "rationale": "The policy contains operative provisions explicitly addressing domestic violence, including a legal definition of “domestic violence” and a prevention/protective measure (police admonition by the questore) triggered by reported conduct in the context of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ai fini del presente articolo si intendono per violenza domestica (( uno o più atti, gravi ovvero non episodici, )) di violenza fisica, sessuale, psicologica o economica che si verificano all'interno della famiglia o del nucleo familiare (( o tra persone legate, attualmente o in passato, da un vincolo di matrimonio o da una relazione affettiva, )) indipendentemente dal fatto che l'autore di tali atti condivida o abbia condiviso la stessa residenza con la vittima.\n\n1. Nei casi in cui alle forze dell'ordine sia segnalato, (( in forma non anonima )), un fatto che debba ritenersi riconducibile (( ai reati di cui agli articoli 581, nonchè 582, secondo comma, consumato o tentato, del codice penale, )) nell'ambito di violenza domestica, il questore, anche in assenza di querela, può procedere, assunte le informazioni necessarie da parte degli organi investigativi e sentite le persone informate dei fatti, all'ammonimento dell'autore del fatto.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "In Article 609-ter, first paragraph, of the Criminal Code, number 5) is replaced by the following: \"5) against a person who has not completed eighteen years of age of whom the offender is the ascendant, parent, including adoptive parent, or guardian.\".\n1. The Minister delegated for equal opportunities, also making use of the Fund for policies relating to rights and equal opportunities, referred to in Article 19, paragraph 3, of Decree-Law No. 223 of 4 July 2006, converted, with amendments, by Law No. 248 of 4 August 2006, prepares, with the contribution of the relevant administrations, women's associations engaged in the fight against violence and anti-violence centres, and adopts, following agreement in the Unified Conference pursuant to Legislative Decree No. 281 of 28 August 1997, an \"Extraordinary action plan against sexual and gender-based violence\", hereinafter referred to as the \"Plan\", which must be prepared in synergy with the new European Union programming for the period 2014-2020.",
+      "rationale": "The policy substantively addresses sexual violence through operative criminal-law provisions amending sexual-violence-related offences (e.g., Article 609-ter) and also establishes an operative national action plan explicitly against sexual and gender-based violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "All'articolo 609-ter, primo comma, del codice penale, il numero 5) è sostituito dal seguente: \"5) nei confronti di persona che non ha compiuto gli anni diciotto della quale il colpevole sia l'ascendente, il genitore, anche adottivo, il tutore.\".\n\n1. Il Ministro delegato per le pari opportunità, anche avvalendosi del Fondo per le politiche relative ai diritti e alle pari opportunità, di cui all'articolo 19, comma 3, del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, elabora, con il contributo delle amministrazioni interessate, delle associazioni di donne impegnate nella lotta contro la violenza e dei centri antiviolenza, e adotta, previa intesa in sede di Conferenza unificata ai sensi del decreto legislativo 28 agosto 1997, n. 281, un «Piano d'azione straordinario contro la violenza sessuale e di genere», di seguito denominato «Piano», che deve essere predisposto in sinergia con la nuova programmazione dell'Unione europea per il periodo 2014-2020.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "For the purposes of this article, domestic violence means (( one or more acts, serious or non-episodic, )) of physical, sexual, psychological or economic violence occurring within the family or family unit (( or between persons linked, currently or in the past, by a marriage bond or an affective relationship, )) regardless of whether the perpetrator of such acts shares or has shared the same residence with the victim.",
+      "rationale": "The policy includes physical violence within an operative legal definition of domestic violence (“physical, sexual, psychological or economic violence”), which carries legal consequences through the domestic-violence prevention measures in the same article.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ai fini del presente articolo si intendono per violenza domestica (( uno o più atti, gravi ovvero non episodici, )) di violenza fisica, sessuale, psicologica o economica che si verificano all'interno della famiglia o del nucleo familiare (( o tra persone legate, attualmente o in passato, da un vincolo di matrimonio o da una relazione affettiva, )) indipendentemente dal fatto che l'autore di tali atti condivida o abbia condiviso la stessa residenza con la vittima.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "For the purposes of this article, domestic violence means (( one or more acts, serious or non-episodic, )) of physical, sexual, psychological or economic violence occurring within the family or family unit (( or between persons linked, currently or in the past, by a marriage bond or an affective relationship, )) regardless of whether the perpetrator of such acts shares or has shared the same residence with the victim.",
+      "rationale": "The policy includes psychological violence in an operative definition of domestic violence (“physical, sexual, psychological or economic violence”), which is tied to operative prevention/protection measures, thereby giving it legal effect.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ai fini del presente articolo si intendono per violenza domestica (( uno o più atti, gravi ovvero non episodici, )) di violenza fisica, sessuale, psicologica o economica che si verificano all'interno della famiglia o del nucleo familiare (( o tra persone legate, attualmente o in passato, da un vincolo di matrimonio o da una relazione affettiva, )) indipendentemente dal fatto che l'autore di tali atti condivida o abbia condiviso la stessa residenza con la vittima.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "For the purposes of this article, domestic violence means (( one or more acts, serious or non-episodic, )) of physical, sexual, psychological or economic violence occurring within the family or family unit (( or between persons linked, currently or in the past, by a marriage bond or an affective relationship, )) regardless of whether the perpetrator of such acts shares or has shared the same residence with the victim.",
+      "rationale": "The policy explicitly includes “economic violence” within an operative definition of domestic violence, which is used to trigger operative prevention/protection measures; this constitutes substantive legal recognition of economic violence as a form of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ai fini del presente articolo si intendono per violenza domestica (( uno o più atti, gravi ovvero non episodici, )) di violenza fisica, sessuale, psicologica o economica che si verificano all'interno della famiglia o del nucleo familiare (( o tra persone legate, attualmente o in passato, da un vincolo di matrimonio o da una relazione affettiva, )) indipendentemente dal fatto che l'autore di tali atti condivida o abbia condiviso la stessa residenza con la vittima.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the instrument addresses domestic violence, sexual violence, stalking, protection measures, and related procedural changes, but it does not mention or regulate any of the specified harmful practices (e.g., child/early marriage, FGM/C, honour crimes, female infanticide) in either operative provisions or contextual sections shown.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions on domestic violence, sexual violence, stalking, aggravating circumstances (e.g., pregnancy), and prevention/monitoring of gender-based violence generally, but they do not mention femicide/feminicide (or an equivalent term such as gender-motivated killing of women) nor establish femicide-specific offences, aggravators, or observatories/registries.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference various Criminal Code articles (including numbered offences) and provide measures for domestic violence and victim protection (e.g., residence permits for victims of domestic violence), but none of the candidate sentences explicitly mention human trafficking/trafficking in persons or trafficking victims, nor do they define/prohibit trafficking or provide trafficking-specific protections.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text addresses sexual violence and lists certain sexual offences by article number, the provided sentences do not explicitly mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, nor do they connect any exploitation concept to a sexual purpose as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "\"The penalty is increased if the act is committed by the spouse, including separated or divorced, or by a person who is or has been linked by a relationship to the victim or if the act is committed through computer or telematic instruments\";",
+      "rationale": "The operative provision increases penalties for stalking when committed \"through computer or telematic instruments,\" explicitly recognizing a technology-facilitated modality of violence with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "\"La pena è aumentata se il fatto è commesso dal coniuge, anche separato o divorziato, o da persona che è o è stata legata da relazione alla persona offesa ovvero se il fatto è commesso attraverso strumenti informatici o telematici\";",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "In Article 612, first paragraph, of the Criminal Code, the words: \"up to 51 euros\" are replaced by the following: \"up to 1,032 euros.\".\na) after the second paragraph, the following is inserted: \"The penalty is imprisonment from two to six years and a fine from 600 to 3,000 euros if the act is committed with (( theft or unlawful use )) of digital identity to the detriment of one or more persons.\";",
+      "rationale": "The candidate sentences include operative amendments to the Criminal Code that specify criminal sanctions (a fine amount and imprisonment plus a fine) for offences, demonstrating that at least some forms of violence relevant to VAW are subject to criminal penalties in the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "All'articolo 612, primo comma, del codice penale, le parole: \"fino a euro 51\" sono sostituite dalle seguenti: \"fino a euro 1.032.\".\n\na) dopo il secondo comma, è inserito il seguente: «La pena è della reclusione da due a sei anni e della multa da euro 600 a euro 3.000 se il fatto è commesso con (( furto o indebito utilizzo )) dell'identità digitale in danno di uno o più soggetti.»;",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text describes an emergency removal from the family home with a prohibition on approaching places frequented by the victim and references various procedural measures, the provided sentences do not specify all required elements for a protection/restraining order mechanism under the coding rules (notably, duration and a defined consequence for breach are not stated in the candidate sentences).",
+      "coverage": null,
+      "confidence": 0.63,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.63
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to police/questore actions (e.g., admonition procedures, informing perpetrators about services, and producing an annual criminological analysis) but do not designate or mandate any specialised unit/desk/division within police services dedicated to handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain procedural amendments (e.g., communications, protected examination modalities, and immediate trial following urgent removal) but do not establish or mandate a specialised court/chamber/judicial officer or a clearly designated specialised/expedited procedure specifically for VAW cases as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention spouse/intimate relationship status in the context of aggravating circumstances (e.g., for stalking or sexual-violence-related provisions) but do not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a spousal exemption for sexual violence in operative terms, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "1. The Minister delegated for equal opportunities, also making use of the Fund for policies relating to rights and equal opportunities, referred to in Article 19, paragraph 3, of Decree-Law No. 223 of 4 July 2006, converted, with amendments, by Law No. 248 of 4 August 2006, prepares, with the contribution of the relevant administrations, women's associations engaged in the fight against violence and anti-violence centres, and adopts, following agreement in the Unified Conference pursuant to Legislative Decree No. 281 of 28 August 1997, an \"Extraordinary action plan against sexual and gender-based violence\", hereinafter referred to as the \"Plan\", which must be prepared in synergy with the new European Union programming for the period 2014-2020.\nl) define a structured governance system among all levels of government, which is also based on the different experiences and good practices already implemented in local networks and in the territory.",
+      "rationale": "The framework establishes an Extraordinary action plan prepared with contributions from relevant administrations and other stakeholders, and it explicitly provides for a structured governance system among all levels of government, which constitutes a formal coordination/implementation structure for addressing violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Il Ministro delegato per le pari opportunità, anche avvalendosi del Fondo per le politiche relative ai diritti e alle pari opportunità, di cui all'articolo 19, comma 3, del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, elabora, con il contributo delle amministrazioni interessate, delle associazioni di donne impegnate nella lotta contro la violenza e dei centri antiviolenza, e adotta, previa intesa in sede di Conferenza unificata ai sensi del decreto legislativo 28 agosto 1997, n. 281, un «Piano d'azione straordinario contro la violenza sessuale e di genere», di seguito denominato «Piano», che deve essere predisposto in sinergia con la nuova programmazione dell'Unione europea per il periodo 2014-2020.\n\nl) definire un sistema strutturato di governance tra tutti i livelli di governo, che si basi anche sulle diverse esperienze e sulle buone pratiche già realizzate nelle reti locali e sul territorio.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "h) provide for a structured and periodically updated collection, at least annually, of data on the phenomenon, including the census of anti-violence centres, also through the coordination of existing databases;\n3. The Ministry of the Interior - Department of Public Security, also through the data contained in the Data Processing Centre referred to in article 8 of law 1 April 1981, no. 121, prepares annually a criminological analysis of gender-based violence which constitutes an autonomous section of the annual report to Parliament referred to in article 113 of the aforementioned law no. 121 of 1981.",
+      "rationale": "The Plan includes a purpose to provide for structured and periodically updated data collection (including census of anti-violence centres and coordination of databases), and the Ministry of the Interior is assigned responsibility to prepare an annual criminological analysis of gender-based violence using data from an existing data processing centre.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "h) prevedere una raccolta strutturata e periodicamente aggiornata, con cadenza almeno annuale, dei dati del fenomeno, ivi compreso il censimento dei centri antiviolenza, anche attraverso il coordinamento delle banche di dati già esistenti;\n\n3. Il Ministero dell'interno - Dipartimento della pubblica sicurezza, anche attraverso i dati contenuti nel Centro elaborazione dati di cui all'articolo 8 della legge 1° aprile 1981, n. 121, elabora annualmente un'analisi criminologica della violenza di genere che costituisce un'autonoma sezione della relazione annuale al Parlamento di cui all'articolo 113 della predetta legge n. 121 del 1981.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address violence prevention, training, data collection, and governance, and refer to gender discrimination and gender inequalities, but they do not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal point, or mainstreaming working group) as defined by the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "e) ensure the training of all professionals who come into contact with cases of gender-based violence or stalking;\n5. Regardless of the intervention methodologies adopted and the specific professional profiles of the operators involved, the training of professional figures in anti-violence centers and shelters promotes an integrated approach to the phenomenology of violence, in order to guarantee recognition of the different dimensions of violence suffered by persons, at the relational, physical, psychological, social, cultural and economic level.",
+      "rationale": "The framework provides for training of professionals who come into contact with cases of gender-based violence or stalking, and it also specifies that training of professional figures in anti-violence centres and shelters promotes an integrated approach—both constituting mandated/provided training for implementing/service personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) garantire la formazione di tutte le professionalità che entrano in contatto con fatti di violenza di genere o di stalking;\n\n5. Indipendentemente dalle metodologie di intervento adottate e dagli specifici profili professionali degli operatori coinvolti, la formazione delle figure professionali dei centri antiviolenza e delle case-rifugio promuove un approccio integrato alle fenomenologie della violenza, al fine di garantire il riconoscimento delle diverse dimensioni della violenza subita dalle persone, a livello relazionale, fisico, psicologico, sociale, culturale ed economico.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "3. The Minister delegated for equal opportunities shall transmit annually to the Chambers a report on the implementation of the Plan.\n6. The regions receiving the resources subject to distribution shall submit to the Minister delegated for equal opportunities, by 30 March of each year, a report concerning the initiatives adopted in the previous year using those same resources.\n7. On the basis of the information provided by the regions, the Minister delegated for equal opportunities shall submit to the Chambers, by 30 June of each year, a report on the state of use of the resources allocated pursuant to this article.",
+      "rationale": "The framework establishes concrete reporting requirements tied to implementation: the Minister delegated for equal opportunities must transmit an annual report on implementation of the Plan; regions receiving resources must submit annual reports on initiatives; and the Minister must report to the Chambers on use of allocated resources. These are operative monitoring/reporting mechanisms for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Il Ministro delegato per le pari opportunità trasmette annualmente alle Camere una relazione sull'attuazione del Piano.\n\n6. Le regioni destinatarie delle risorse oggetto di riparto presentano al Ministro delegato per le pari opportunità, entro il 30 marzo di ogni anno, una relazione concernente le iniziative adottate nell'anno precedente a valere sulle risorse medesime.\n\n7. Sulla base delle informazioni fornite dalle regioni, il Ministro delegato per le pari opportunità presenta alle Camere, entro il 30 giugno di ogni anno, una relazione sullo stato di utilizzo delle risorse stanziate ai sensi del presente articolo.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "4. For the financing of the Plan, the Fund for policies relating to rights and equal opportunities is increased by 10 million euros for the year 2013.\n1. In order to implement the provisions of Article 5, paragraph 2, letter d), of this decree, the Fund for policies relating to rights and equal opportunities, referred to in Article 19, paragraph 3, of Decree-Law No. 223 of 4 July 2006, converted, with amendments, by Law No. 248 of 4 August 2006, is increased by 10 million euros for the year 2013, by 7 million euros for the year 2014 and by 10 million euros per year starting from the year 2015.",
+      "rationale": "The framework includes operative provisions increasing a dedicated Fund for equal opportunities to finance the Plan and increasing the same Fund (with specified amounts across years) to implement actions for anti-violence centres and shelters, which constitutes binding budget/funding allocation for violence against women response/prevention implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Per il finanziamento del Piano, il Fondo per le politiche relative ai diritti e alle pari opportunità è incrementato di 10 milioni di euro per l'anno 2013.\n\n1. Al fine di dare attuazione a quanto previsto dall'articolo 5, comma 2, lettera d), del presente decreto, il Fondo per le politiche relative ai diritti e alle pari opportunità, di cui all'articolo 19, comma 3, del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, è incrementato di 10 milioni di euro per l'anno 2013, di 7 milioni di euro per l'anno 2014 e di 10 milioni di euro annui a decorrere dall'anno 2015.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "4. Anti-violence centers and shelters operate in an integrated manner with the network of territorial social-health and assistance services, taking into account the fundamental needs for the protection of persons who suffer violence, even when they perform functions of specialized services.",
+      "rationale": "The text provides an operative provision that anti-violence centers and shelters operate in an integrated manner with the territorial social-health and assistance services, which constitutes a coordinated/integrated service mechanism for victims of violence (including women victims of violence, given the defined scope of anti-violence centers).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. I centri antiviolenza e le case-rifugio operano in maniera integrata con la rete dei servizi socio-sanitari e assistenziali territoriali, tenendo conto delle necessità fondamentali per la protezione delle persone che subiscono violenza, anche qualora svolgano funzioni di servizi specialistici.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to violence being reported to law enforcement and to institutions receiving notice from the victim, but they do not establish or mandate a dedicated reporting/helpline/complaint service or a specific victim-facing reporting mechanism; they describe procedural contexts rather than creating a reporting service.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "Actions for anti-violence centers and shelters",
+      "rationale": "The framework explicitly recognises and provides for shelters (and anti-violence centers) through operative provisions addressing actions and funding for these facilities, which are accommodation-based protection mechanisms for women victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "Azioni per i centri antiviolenza e le case-rifugio",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1. The following amendments are made to the code of criminal procedure: (( 0a) to article 101, paragraph 1, the following sentences are added at the end: \"At the time of acquiring notice of a crime, the public prosecutor and the judicial police inform the victim of the crime of such right. The victim is also informed of the possibility of access to legal aid at the State's expense pursuant to article 76 of the consolidated text of legislative and regulatory provisions on court costs, referred to in the Decree of the President of the Republic of 30 May 2002, no. 115, and subsequent amendments.\"; 0b) to article 266, paragraph 1, after letter f-ter) the following is added: \"f-quater) crime provided for by article 612-bis of the criminal code\"; ))",
+      "rationale": "An operative provision requires that, when acquiring notice of a crime, the prosecutor and judicial police inform the victim of the possibility of access to state-funded legal aid, thereby providing for legal aid access for victims (including in the context of violence-related crimes).",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Al codice di procedura penale sono apportate le seguenti modificazioni: (( 0a) all'articolo 101, comma 1, sono aggiunti, in fine, i seguenti periodi: \"Al momento dell'acquisizione della notizia di reato il pubblico ministero e la polizia giudiziaria informano la persona offesa dal reato di tale facoltà. La persona offesa è altresì informata della possibilità dell'accesso al patrocinio a spese dello Stato ai sensi dell'articolo 76 del testo unico delle disposizioni legislative e regolamentari in materia di spese di giustizia, di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, e successive modificazioni.\"; 0b) all'articolo 266, comma 1, dopo la lettera f-ter) è aggiunta la seguente: \"f-quater) delitto previsto dall'articolo 612-bis del codice penale\"; ))",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions health facilities in the context of receiving notice from the victim and references integration with social-health services, but it does not establish or require provision of medical examination, treatment, or other health services specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention mental health services and family counselling centres only as services to be used for intervening with perpetrators, not as psychosocial/psychological support services provided to women victims/survivors of violence; no victim-focused counselling/trauma support service is established.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text refers to strengthening assistance/support networks for women victims and includes recovery/support actions for perpetrators, but it does not set out rehabilitation/reintegration or longer-term recovery measures (e.g., economic support, vocational training, reintegration services) specifically for women victims/survivors.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "g) promote the development and activation, throughout the national territory, of actions, based on established methodologies and consistent with specifically prepared guidelines, for the recovery and support of persons responsible for acts of violence in affective relationships, in order to promote their recovery and limit cases of recidivism;\n(( a-bis) to article 282-quater, paragraph 1, the following sentence is added at the end: \"When the defendant positively undergoes a violence prevention program organized by the local social assistance services, the service manager communicates this to the public prosecutor and the judge for evaluation pursuant to article 299, paragraph 2\"; ))",
+      "rationale": "The framework includes operative provisions promoting development/activation of actions for recovery and support of persons responsible for violence and also references a violence prevention program organized by local social assistance services for defendants, indicating perpetrator-focused intervention programming.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "g) promuovere lo sviluppo e l'attivazione, in tutto il territorio nazionale, di azioni, basate su metodologie consolidate e coerenti con linee guida appositamente predisposte, di recupero e di accompagnamento dei soggetti responsabili di atti di violenza nelle relazioni affettive, al fine di favorirne il recupero e di limitare i casi di recidiva;\n\n(( a-bis) all'articolo 282-quater, comma 1, è aggiunto, in fine, il seguente periodo: \"Quando l'imputato si sottopone positivamente ad un programma di prevenzione della violenza organizzato dai servizi socio-assistenziali del territorio, il responsabile del servizio ne dà comunicazione al pubblico ministero e al giudice ai fini della valutazione ai sensi dell'articolo 299, comma 2\"; ))",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "a) prevent the phenomenon of violence against women through information and awareness-raising of the community, strengthening the awareness of men and boys in the process of eliminating violence against women and in resolving conflicts in interpersonal relationships;\nc) promote adequate training of school personnel in relationships and against violence and gender discrimination and promote, within the framework of the national guidelines for the curriculum of nursery schools and the first cycle of education, the national guidelines for high schools and the guidelines for technical and professional institutes, in the curricular and extra-curricular teaching programme of schools of all levels, the awareness-raising, information and training of students in order to prevent violence against women and gender discrimination, also through adequate emphasis on the subject in textbooks;",
+      "rationale": "The policy establishes an \"Extraordinary action plan against sexual and gender-based violence\" that explicitly includes preventing violence against women through community information/awareness-raising and school-related awareness-raising, information and training of students to prevent violence against women. These are operative prevention provisions directly tied to VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) prevenire il fenomeno della violenza contro le donne attraverso l'informazione e la sensibilizzazione della collettività, rafforzando la consapevolezza degli uomini e dei ragazzi nel processo di eliminazione della violenza contro le donne e nella soluzione dei conflitti nei rapporti interpersonali;\n\nc) promuovere un'adeguata formazione del personale della scuola alla relazione e contro la violenza e la discriminazione di genere e promuovere, nell'ambito delle indicazioni nazionali per il curricolo della scuola dell'infanzia e del primo ciclo di istruzione, delle indicazioni nazionali per i licei e delle linee guida per gli istituti tecnici e professionali, nella programmazione didattica curricolare ed extra-curricolare delle scuole di ogni ordine e grado, la sensibilizzazione, l'informazione e la formazione degli studenti al fine di prevenire la violenza nei confronti delle donne e la discriminazione di genere, anche attraverso un'adeguata valorizzazione della tematica nei libri di testo;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "c) promote adequate training of school personnel in relationships and against violence and gender discrimination and promote, within the framework of the national guidelines for the curriculum of nursery schools and the first cycle of education, the national guidelines for high schools and the guidelines for technical and professional institutes, in the curricular and extra-curricular teaching programme of schools of all levels, the awareness-raising, information and training of students in order to prevent violence against women and gender discrimination, also through adequate emphasis on the subject in textbooks;",
+      "rationale": "The Plan includes school-based awareness-raising, information and training aimed at preventing violence against women and \"gender discrimination,\" which constitutes an educational activity addressing gender equality/non-discrimination and is explicitly linked to preventing violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) promuovere un'adeguata formazione del personale della scuola alla relazione e contro la violenza e la discriminazione di genere e promuovere, nell'ambito delle indicazioni nazionali per il curricolo della scuola dell'infanzia e del primo ciclo di istruzione, delle indicazioni nazionali per i licei e delle linee guida per gli istituti tecnici e professionali, nella programmazione didattica curricolare ed extra-curricolare delle scuole di ogni ordine e grado, la sensibilizzazione, l'informazione e la formazione degli studenti al fine di prevenire la violenza nei confronti delle donne e la discriminazione di genere, anche attraverso un'adeguata valorizzazione della tematica nei libri di testo;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes prevention through information/awareness about violence against women and various procedural/legal amendments, none of the candidate sentences explicitly provide for dissemination or education specifically about VAW laws, legal protections, or policies as a prevention activity. References to informing victims of rights or informing perpetrators about services are not framed as public/legal-awareness about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "c) promote adequate training of school personnel in relationships and against violence and gender discrimination and promote, within the framework of the national guidelines for the curriculum of nursery schools and the first cycle of education, the national guidelines for high schools and the guidelines for technical and professional institutes, in the curricular and extra-curricular teaching programme of schools of all levels, the awareness-raising, information and training of students in order to prevent violence against women and gender discrimination, also through adequate emphasis on the subject in textbooks;",
+      "rationale": "The Plan explicitly links formal education mechanisms (training of school personnel; curricular and extra-curricular programmes; emphasis in textbooks) to preventing violence against women, thereby identifying education and curricula as primary prevention measures for VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) promuovere un'adeguata formazione del personale della scuola alla relazione e contro la violenza e la discriminazione di genere e promuovere, nell'ambito delle indicazioni nazionali per il curricolo della scuola dell'infanzia e del primo ciclo di istruzione, delle indicazioni nazionali per i licei e delle linee guida per gli istituti tecnici e professionali, nella programmazione didattica curricolare ed extra-curricolare delle scuole di ogni ordine e grado, la sensibilizzazione, l'informazione e la formazione degli studenti al fine di prevenire la violenza nei confronti delle donne e la discriminazione di genere, anche attraverso un'adeguata valorizzazione della tematica nei libri di testo;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "Yes",
+      "evidence": "a) prevent the phenomenon of violence against women through information and awareness-raising of the community, strengthening the awareness of men and boys in the process of eliminating violence against women and in resolving conflicts in interpersonal relationships;",
+      "rationale": "The Plan explicitly includes prevention of violence against women through community information/awareness-raising that strengthens the awareness of \"men and boys\" in eliminating violence against women and resolving conflicts, which is a prevention activity directly engaging men and boys.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) prevenire il fenomeno della violenza contro le donne attraverso l'informazione e la sensibilizzazione della collettività, rafforzando la consapevolezza degli uomini e dei ragazzi nel processo di eliminazione della violenza contro le donne e nella soluzione dei conflitti nei rapporti interpersonali;",
+      "evidence_original_aligned": true
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "1. The Minister delegated for equal opportunities, also making use of the Fund for policies relating to rights and equal opportunities, referred to in Article 19, paragraph 3, of Decree-Law No. 223 of 4 July 2006, converted, with amendments, by Law No. 248 of 4 August 2006, prepares, with the contribution of the relevant administrations, women's associations engaged in the fight against violence and anti-violence centres, and adopts, following agreement in the Unified Conference pursuant to Legislative Decree No. 281 of 28 August 1997, an \"Extraordinary action plan against sexual and gender-based violence\", hereinafter referred to as the \"Plan\", which must be prepared in synergy with the new European Union programming for the period 2014-2020.\nb) associations and organizations operating in the field of support and assistance to women victims of violence, which have gained specific experience and expertise in the field of violence against women, which use a reception methodology based on relationships between women, with specifically trained personnel;",
+      "rationale": "The framework provides for preparation of the national action plan \"with the contribution\" of women's associations and anti-violence centres, indicating formal involvement of civil society actors in VAW policy development/implementation. It also explicitly recognises associations/organisations as entities that promote anti-violence centres and shelters, embedding NGO participation in service provision structures.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Il Ministro delegato per le pari opportunità, anche avvalendosi del Fondo per le politiche relative ai diritti e alle pari opportunità, di cui all'articolo 19, comma 3, del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, elabora, con il contributo delle amministrazioni interessate, delle associazioni di donne impegnate nella lotta contro la violenza e dei centri antiviolenza, e adotta, previa intesa in sede di Conferenza unificata ai sensi del decreto legislativo 28 agosto 1997, n. 281, un «Piano d'azione straordinario contro la violenza sessuale e di genere», di seguito denominato «Piano», che deve essere predisposto in sinergia con la nuova programmazione dell'Unione europea per il periodo 2014-2020.\n\nb) associazioni e organizzazioni operanti nel settore del sostegno e dell'aiuto alle donne vittime di violenza, che abbiano maturato esperienze e competenze specifiche in materia di violenza contro le donne, che utilizzino una metodologia di accoglienza basata sulla relazione tra donne, con personale specificamente formato;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor any collaboration mechanism with such actors in relation to VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "c) promote adequate training of school personnel in relationships and against violence and gender discrimination and promote, within the framework of the national guidelines for the curriculum of nursery schools and the first cycle of education, the national guidelines for high schools and the guidelines for technical and professional institutes, in the curricular and extra-curricular teaching programme of schools of all levels, the awareness-raising, information and training of students in order to prevent violence against women and gender discrimination, also through adequate emphasis on the subject in textbooks;",
+      "rationale": "The Plan includes measures focused on schools (training school personnel and integrating awareness-raising/information/training of students into curricular and extra-curricular programmes across school levels), which constitutes engagement with education institutions for VAW prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) promuovere un'adeguata formazione del personale della scuola alla relazione e contro la violenza e la discriminazione di genere e promuovere, nell'ambito delle indicazioni nazionali per il curricolo della scuola dell'infanzia e del primo ciclo di istruzione, delle indicazioni nazionali per i licei e delle linee guida per gli istituti tecnici e professionali, nella programmazione didattica curricolare ed extra-curricolare delle scuole di ogni ordine e grado, la sensibilizzazione, l'informazione e la formazione degli studenti al fine di prevenire la violenza nei confronti delle donne e la discriminazione di genere, anche attraverso un'adeguata valorizzazione della tematica nei libri di testo;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference in the candidate sentences is that the Plan must be prepared \"in synergy\" with EU programming, which does not establish or require cooperation with an international organisation on VAW (it references alignment with programming rather than an operative collaboration mechanism with an international organisation).",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "b) raise awareness among media sector operators for the implementation of communication and information, including commercial, that respects gender representation and, in particular, the female figure, also through the adoption of self-regulatory codes by the operators themselves;",
+      "rationale": "The Plan explicitly includes raising awareness among media sector operators and references adoption of self-regulatory codes by operators, indicating an operative policy measure engaging media actors in VAW-related prevention/attitude change.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) sensibilizzare gli operatori dei settori dei media per la realizzazione di una comunicazione e informazione, anche commerciale, rispettosa della rappresentazione di genere e, in particolare, della figura femminile anche attraverso l'adozione di codici di autoregolamentazione da parte degli operatori medesimi;",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The Plan mentions awareness-raising of the community, but the candidate sentences do not establish a mechanism for community/public participation or collaboration (they describe targeting the community with information rather than engaging community members/organisations as partners).",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with businesses or private-sector actors specifically for VAW prevention or response. References to \"media sector operators\" relate to media engagement (covered under 6.5) and do not constitute a broader private-sector partnership mechanism for VAW.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss local authorities’ budget deadlines and various national funds and allocations, but do not identify local government budgets as a funding source for the measures; references to local authorities relate to administration/promotion or timing of budget approval rather than financing from local budgets.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "1. Limited to public rescue activities carried out by the National Fire Brigade Corps in emergency contexts declared pursuant to Law No. 225 of 24 February 1992, a fund for the advancement of immediate and urgent expenditure needs is established in the budget forecast of the Ministry of the Interior - Mission 'Civil Rescue' - Programme 'Risk Prevention and Public Rescue', endowed with an allocation of 15 million euros for the year 2013.",
+      "rationale": "The text establishes and endows a fund within the Ministry of the Interior’s budget forecast with a specified allocation, which is a national government budgetary funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Limitatamente alle attività di soccorso pubblico rese dal Corpo nazionale dei vigili del fuoco in contesti emergenziali dichiarati ai sensi della legge 24 febbraio 1992, n. 225, è istituito nello stato di previsione del Ministero dell'interno - Missione «Soccorso Civile» - Programma «Prevenzione dal rischio e soccorso pubblico» un fondo per l'anticipazione delle immediate e indifferibili esigenze di spesa, dotato di uno stanziamento di 15 milioni di euro per l'anno 2013.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy references European Union programming and EU resources in relation to a security programme, the cited sentences do not indicate international donor/support specifically for women’s protection/VAW measures, nor do they name international partners as supporters of VAW implementation.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "1. For areas affected by productive settlements or logistical infrastructures or by redevelopment and reconversion projects of disused industrial or commercial sites or by enhancement projects of publicly-owned property or by other territorial development initiatives, the agreements between the Ministry of the Interior and the regions and local authorities, concluded pursuant to Article 1, paragraph 439, of Law No 296 of 27 December 2006, may provide for contributions from other public bodies, including non-economic bodies, and from private entities, aimed at instrumental, financial and logistical support for activities to promote the security of citizens, territorial control and public rescue.",
+      "rationale": "The policy allows territorial agreements to include contributions from other public bodies and private entities for financial/logistical support, which constitutes funding from sources other than standard government budgets (i.e., other legal sources).",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Per le aree interessate da insediamenti produttivi o da infrastrutture logistiche ovvero da progetti di riqualificazione e riconversione di siti industriali o commerciali dismessi o da progetti di valorizzazione dei beni di proprietà pubblica o da altre iniziative di sviluppo territoriale, gli accordi tra il Ministero dell'interno e le regioni e gli enti locali, stipulati ai sensi dell'articolo 1, comma 439, della legge 27 dicembre 2006, n. 296, possono prevedere la contribuzione di altri enti pubblici, anche non economici, e di soggetti privati, finalizzata al sostegno strumentale, finanziario e logistico delle attività di promozione della sicurezza dei cittadini, del controllo del territorio e del soccorso pubblico.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not identify provincial government budgets as a funding source. Mentions of provinces concern commissarial management/administrative measures, and references to local authorities do not specify provincial budget financing.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 25,
+    "resolved": 25,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "policy_file": "130. Panama - DomViol - Spanish (a).txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T12:47:31.618721+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "8. Violencia doméstica.\nadministrative proceeding, the authority, when it becomes aware of the fact, is immediately empowered, according to its competence, to apply, in favor of persons who are surviving victims of domestic violence, the following protection measures:",
+      "rationale": "The text contains an operative definition of “domestic violence” and provides operative protection measures specifically for surviving victims of domestic violence, which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "8. Violencia doméstica.\n\nadministrativo respectivo, la autoridad, cuando tenga conocimiento del hecho, queda inmediatamente facultada, según su competencia, para aplicar, a favor de las personas que sean víctimas sobrevivientes de violencia doméstica, las siguientes medidas de protección:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "11. Violencia sexual.\nA. Whoever for sexual motivations and abusing their position, harasses a person of one or another sex, shall be sanctioned with a prison sentence of 1 to 3 years.",
+      "rationale": "The law includes an operative definition of “sexual violence” and also criminalises sexual harassment, demonstrating substantive legal treatment of sexual violence/harassment within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "11. Violencia sexual.\n\nA. Quien por motivaciones sexuales y abusando de su posición, hostigue a una persona de uno a otro sexo, será sancionado con pena de prisión de 1 a 3 años.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "9. Violencia física.\nA. The person who physically, sexually, patrimonially or psychologically assaults another or harasses him or her, shall be punished with imprisonment of 1 to 3 years or with a curative security measure, consisting of a multidisciplinary therapeutic treatment program with specialized care, approved by the trial court.",
+      "rationale": "The framework defines physical violence and includes criminal penalties for physically assaulting another person, indicating operative and substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "9. Violencia física.\n\nA. La persona que agreda física, sexual, patrimonial o sicológicamente a otra o la hostigue, será sancionada con prisión de 1 a 3 años o con medida de seguridad curativa, consistente en un programa de tratamiento terapéutico multidisciplinario con atención especializada, aprobado por el tribunal de la causa.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "12. Violencia sicológica.\nA. The person who physically, sexually, patrimonially or psychologically assaults another or harasses him or her, shall be punished with imprisonment of 1 to 3 years or with a curative security measure, consisting of a multidisciplinary therapeutic treatment program with specialized care, approved by the trial court.",
+      "rationale": "The text defines psychological violence and includes psychological assault within punishable conduct, meeting the criterion for substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "12. Violencia sicológica.\n\nA. La persona que agreda física, sexual, patrimonial o sicológicamente a otra o la hostigue, será sancionada con prisión de 1 a 3 años o con medida de seguridad curativa, consistente en un programa de tratamiento terapéutico multidisciplinario con atención especializada, aprobado por el tribunal de la causa.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "10. Violencia patrimonial.",
+      "rationale": "The framework defines “patrimonial violence” in operative terms, covering damage/loss/misappropriation of property and economic resources and limitations on access/management of common property, which constitutes substantive economic/financial abuse coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "10. Violencia patrimonial.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention or regulate early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices; the excerpts focus on domestic violence and child/adolescent mistreatment generally.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish a specific offence/aggravating factor or monitoring mechanism for such killings.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention trafficking in persons or human trafficking; references to pornography or other harms in child mistreatment provisions are not framed as trafficking offences or trafficking-related protections.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences include references to pornography in the context of child mistreatment and define sexual violence, but they do not define or criminalise sexual exploitation/sexual slavery or coercive prostitution/sexual exploitation as such.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference dissemination through social media and administrative forms/registries, but do not define, prohibit, or criminalise cyber/online/digital forms of violence or harassment as technology-facilitated violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "A. The person who physically, sexually, patrimonially or psychologically assaults another or harasses him or her, shall be punished with imprisonment of 1 to 3 years or with a curative security measure, consisting of a multidisciplinary therapeutic treatment program with specialized care, approved by the trial court.",
+      "rationale": "The text explicitly defines domestic violence-related assault (including physical, sexual, patrimonial, and psychological assault/harassment) and attaches a criminal sanction (imprisonment of 1 to 3 years or a curative security measure), satisfying the requirement for a criminal offence with an attached penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "A. La persona que agreda física, sexual, patrimonial o sicológicamente a otra o la hostigue, será sancionada con prisión de 1 a 3 años o con medida de seguridad curativa, consistente en un programa de tratamiento terapéutico multidisciplinario con atención especializada, aprobado por el tribunal de la causa.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "The following may apply the protection measures enshrined in Article 4 of this Law: administrative police officials, traditional authorities in indigenous areas, agents of the Public Ministry and authorities of the Judicial Branch, each according to their competence.\nWithout prejudice to the initiation or continuation of the respective civil, criminal, family or administrative proceeding, the authority, upon becoming aware of the act, is immediately empowered, according to its competence, to apply, in favor of persons who are surviving victims of domestic violence, the following protection measures: Order the provisional arrest of the alleged aggressor, for a term not exceeding twenty-four hours.\nThe protection measures may be applied ex officio or at the request of an",
+      "rationale": "The framework provides operative provisions for protection measures: it identifies authorities who may apply them (including administrative police officials, Public Ministry agents, and Judicial Branch authorities), includes at least one measure with a specified duration (provisional arrest up to 24 hours), and indicates that measures may be applied ex officio or at the request of an interested party. However, the candidate sentences do not specify a defined consequence for breach of a protection measure, which is required for 'Substantive' under the coding rules.",
+      "coverage": "Referenced only",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "PotKn aplicar ! LISm editlas de protección consagad;t,s cn el articulo 4 de esta Ley: :os funcionarios dc policin administrativa. las autcridades tradiciona! ec en !\n\nSin perjuicio de que se inicie o continúe el proceso civil, penal, familiar o 35ninistrativo respectivo, la autoridad, cuando tenga conocimiento del hecho, queda inmediatamente facultada, según su competencia, para aplicar, a favor de las personas que sean víctimas sobrevivientes de violencia ooméstica, las siguientes medidas de protección: Ordenar el arresto provisionalrdel’-~~~~~~. ~~~~~de~~~a agresora, por un término que no ,; sob,repase las veinticuatro horas.\n\nLas medidas de protección podrán aplicarse de oficio o a solicitud de parte",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention police involvement (e.g., National Police providing special protection and training programs for police personnel), but they do not designate or mandate a specific specialised unit/desk/division within police services dedicated to handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references various authorities (e.g., trial judge, night judges, corregidores) and procedural elements (e.g., remitting files within 72 hours), it does not establish or mandate a specialised court/chamber or a specialised/expedited judicial procedure specifically for violence against women cases as defined by the coding rules.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define sexual violence and indicate that domestic-violence provisions apply to marriages and other relationships, but they do not expressly criminalise rape/sexual assault within marriage, nor do they explicitly remove any spousal exemption or state that spousal status is not a defence to rape/sexual offences. Under the coding rules, general criminalisation/definitions of sexual violence are insufficient without explicit applicability to spouses for rape/sexual offences or explicit removal of an exemption.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Youth, Women, Children and Family, shall coordinate, promote, develop and supervise dissemination programs, through social communication media, aimed at preventing and eradicating violence; in addition, it shall promote and encourage programs for the dissemination of this Law.",
+      "rationale": "The framework assigns a joint coordination role to two ministries (“together with” and “shall coordinate”) for prevention-oriented dissemination programs, which constitutes an operative cross-agency coordination arrangement rather than isolated agency responsibilities.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Juventud, la Mujer, la Niñez y la Familia, coordinará, promoverá, desarrollará y supervisará programas de divulgación, a través de los medios de comunicación social, destinados a prevenir y erradicar la violencia; además, promoverá a incentivará programas para la divulgación de esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "violencia doméstica y de maltrato al niño, niña y adolescente, en el que se consignarán las generales de los involucrados y la descripción de los hechos ocurridos, que se enviará a la Comisión Nacional de Estadística Criminal (CONADEC) del Ministerio de Gobierno y Justicia, con el objetivo de crear un banco de datos de las personas involucradas en los hechos regulados por esta Ley.",
+      "rationale": "The framework requires authorities to keep a registry of domestic violence facts and send it to a named entity (CONADEC) to create a database, which is an explicit duty to record and transmit case data and establishes responsibility for data management.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "violencia doméstica y de maltrato al niño, niña y adolescente, en el que se consignarán las generales de los involucrados y la descripción de los hechos ocurridos, que se enviará a la Comisión Nacional de Estadística Criminal (CONADEC) del Ministerio de Gobierno y Justicia, con el objetivo de crear un banco de datos de las personas involucradas en los hechos regulados por esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference “equality and gender equity” in education content, but do not explicitly establish or require gender mainstreaming as an institutional implementation mechanism (e.g., mainstreaming requirement, focal points, or mainstreaming in planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "Likewise, it shall formulate and execute training programs for National Police personnel in order to guarantee their effective and timely intervention in cases of violence described in this Law.\ncapacitarán a los jueces nocturnos y a los corregidores en lo concerniente a la correcta aplicación de esta Ley, con el objeto de que cada uno de éstos funcionarios, durante el ejercicio de su cargo, tengan la debida y necesaria sensibilidad, así como el conocimiento preciso para el tratamiento de los temas de violencia doméstica y maltrato al niño, niña y adolescente.",
+      "rationale": "The framework mandates training programs for National Police personnel and requires the Ministry of Government and Justice and municipalities to train night judges and corregidores on correct application of the law, which are explicit capacity-building duties for implementing officials.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, formulará y ejecutará programas de capacitación para el personal de la Policía Nacional a fin de garantizar su efectiva y oportuna intervención en los casos de violencia descritos en la presente Ley.\n\ncapacitarán a los jueces nocturnos y a los corregidores en lo concerniente a la correcta aplicación de esta Ley, con el objeto de que cada uno de éstos funcionarios, durante el ejercicio de su cargo, tengan la debida y necesaria sensibilidad, así como el conocimiento preciso para el tratamiento de los temas de violencia doméstica y maltrato al niño, niña y adolescente.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "responsibility for monitoring, coordination, promotion and evaluation of progress in the application of this Law.\nConsequently, it shall present annual reports to the Executive Branch and to the Commission on Women's Affairs, Children's Rights, Youth and Family of the Legislative Assembly.",
+      "rationale": "The framework designates a responsible ministry for monitoring and evaluation of progress in applying the law and requires annual reporting to specified bodies, establishing a concrete monitoring/evaluation and reporting mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "responsabilidad del seguimiento, coordinación, promoción y evaluación de los avances en la aplicación de esta Ley.\n\nEn consecuencia, presentará informes anuales al órgano Ejecutivo y a la Comisión de Asuntos de la Mujer, Derechos del Niño, la Juventud y la Familia de la Asamblea Legislativa.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "For the execution of dissemination plans and programs, as well as for the promotion of this Law, the corresponding budgetary items shall be allocated in the General Budget of the State for the year 2002.",
+      "rationale": "The framework provides that corresponding budgetary items shall be allocated in the General State Budget (for year 2002) for executing dissemination plans/programs and promoting the law, which is an operative budget allocation requirement tied to implementation activities.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Para la ejecución de los planes y programas de divulgación, así como para la &:r~:zmoción de esta Ley. se asignarán las partidas presupuesttias correspondientes en el Presupuesto General del Estado para el año 2002.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on protection measures (e.g., arrest, removal from home, police protection), health-sector duties to provide care, and administrative record-keeping/training. None of the candidate sentences explicitly establishes, mandates, or recognizes an integrated/one-stop/multidisciplinary service mechanism coordinating multiple victim services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The protection measures may be applied ex officio or at the request of an",
+      "rationale": "The framework provides an operative mechanism for seeking protection: protection measures may be applied “at the request of an interested party, verbally or in writing,” which functions as a formal help-seeking/reporting channel to trigger official action in violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las medidas de protección podrán aplicarse de oficio o a solicitud de parte",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "Authorize the surviving victim, if so requested, to temporarily reside in a different domicile from the common one to protect them from future aggressions, respecting the confidentiality of the domicile.",
+      "rationale": "The law authorizes the surviving victim to temporarily reside in a different domicile to protect them from future aggressions, which constitutes relocation/residential protection (safe accommodation) even if not a dedicated shelter facility.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Autorizar a la víctima sobreviviente, si así lo solicita, a radicarse provisionalmente en un domicilio diferente del común para protegerla de agresiones futuras, respetando la, confidencialidad del domicilio.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences discuss tax deductions for entities providing care to victims who qualify for free legal aid, but do not establish or guarantee legal aid/representation for victims of violence, assign a provider duty, or create an entitlement to legal assistance for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "hospital centers, clinics and offices, public or private, must attend to cases of violence regulated by this Law.\nThose who work in these institutions may not deny medical or hospital care to surviving victims of violence, without prejudice to the fact that they may subsequently be referred to other centers for their continued care, provided that their transfer does not imply risks to their health or integrity.",
+      "rationale": "The framework requires health centers and related facilities to attend to cases of violence regulated by the law and prohibits denial of medical/hospital care to surviving victims of violence, explicitly linking health services to victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "hospitalarios, clínicas y consultorios, públicos o privados, deberán atender los casos de violencia regulados por esta Ley.\n\nQuienes laboren en estas instituciones no podrán negar la atención médica a hospitalaria a las víctimas sobrevivientes de violencia, sin perjuicio de que posteriormente puedan ser remitidos a otros centros para su atención continuada, siempre que su traslado no implique riesgos para su salud a integridad.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "surviving victim of any of the crimes contemplated in this Law, receives the treatment that allows their physical and psychological recovery as well as their social reintegration, which must be paid by the male or female aggressor.",
+      "rationale": "The law requires the trial court to take measures so that the surviving victim receives treatment enabling physical and psychological recovery and social reintegration, indicating provision of psychological/mental-health support as part of victim recovery measures.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "víctima sobreviviente de alguno de los delitos contemplados en esta Ley, reciba el tratamiento que le permita su recuperación física y sicológica así como su reintegración social, el cual debe ser sufragado por el agresor o la agresora.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious, spiritual, pastoral, or faith-based counselling/support for victims/survivors, nor assign any role to religious institutions or leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "surviving victim of any of the crimes contemplated in this Law, receives the treatment that allows their physical and psychological recovery as well as their social reintegration, which must be paid by the male or female aggressor.",
+      "rationale": "The framework provides for longer-term support by requiring measures so that the surviving victim receives treatment allowing physical and psychological recovery and social reintegration, which directly addresses rehabilitation/reintegration support.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "víctima sobreviviente de alguno de los delitos contemplados en esta Ley, reciba el tratamiento que le permita su recuperación física y sicológica así como su reintegración social, el cual debe ser sufragado por el agresor o la agresora.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "C. In cases of primary female or male aggressors, the judge of the case may sanction with a curative security measure, consisting of a multidisciplinary therapeutic treatment program, in accordance with Article 115 of the Penal Code, duly supervised by the Corrections Department of the Ministry of Government and Justice, or with community service supervised by the competent authority within the corregimiento in which they reside.",
+      "rationale": "The law authorizes the judge to impose a curative security measure consisting of a multidisciplinary therapeutic treatment program for (first-time/primary) aggressors, which is a perpetrator-focused intervention/treatment programme aimed at addressing violent behavior.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "C. En los casos de agresora o agresor primarios, el juez de la causa podri sancionar con una medida de seguridad curativa, consistente en un progama de tratamiento terapéutico multidisciplinario, conforme al artículo 115 del Código Penal, debidamente vigilado por el Departamento de Corrección del Ministerio de Gobierno y Justicia. o con servicia comunitario supervisado por la autoridad competente dentro del corregimiento en que reside.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Youth, Women, Children and Family, shall coordinate, promote, develop and supervise dissemination programs, through social communication media, aimed at preventing and eradicating violence; in addition, it shall promote and encourage programs for the dissemination of this Law.",
+      "rationale": "The policy assigns ministries responsibility to coordinate and supervise dissemination programs via social communication media explicitly aimed at preventing and eradicating violence, which constitutes an operative awareness/communication prevention activity about violence covered by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Juventud, la Mujer, la Niñez y la Familia, coordinará, promoverá, desarrollará y supervisará programas de divulgación, a través de los medios de comunicación social, destinados a prevenir y erradicar la violencia; además, promoverá a incentivará programas para la divulgación de esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the education sector is required to incorporate content promoting equality and gender equity in study plans, the candidate sentences do not explicitly link this gender-equality education to preventing violence against women (they link prevention to domestic violence/child abuse rather than VAW specifically). Under the coding rules, that explicit VAW-prevention link is required.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "Youth, Women, Children and Family, shall coordinate, promote, develop and supervise dissemination programs, through social communication media, aimed at preventing and eradicating violence; in addition, it shall promote and encourage programs for the dissemination of this Law.",
+      "rationale": "The framework provides for dissemination programs and specifically includes dissemination of the law itself (“this Law”), which is an operative provision for public information about the legal framework related to violence regulated by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.76,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.76
+      },
+      "evidence_verified": true,
+      "evidence_original": "Juventud, la Mujer, la Niñez y la Familia, coordinará, promoverá, desarrollará y supervisará programas de divulgación, a través de los medios de comunicación social, destinados a prevenir y erradicar la violencia; además, promoverá a incentivará programas para la divulgación de esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences require the Ministry of Education to incorporate values (including gender equality) and to promote peaceful conflict resolution programs to prevent domestic violence and child abuse, but they do not explicitly identify education/curricula as a measure to prevent violence against women specifically. The coding rules prohibit inferring VAW prevention from general/domestic-violence education measures.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish prevention activities that specifically target or engage men or boys (e.g., masculinity or gender-norm change programmes) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "capacitación, coordinación y ejecución de esta Ley, junto con los diversos estamentos del Estado encargados de desarrollar las políticas públicas sobre esta materia.",
+      "rationale": "The cited operative provision states that civil society will actively participate in dissemination, training, coordination, and implementation of the law together with state bodies responsible for public policies on the matter, which constitutes an explicit mechanism for civil society participation in prevention/response implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "capacitación, coordinación y ejecución de esta Ley, junto con los diversos estamentos del Estado encargados de desarrollar las políticas públicas sobre esta materia.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to traditional/indigenous authorities as competent authorities who may apply protection measures, but do not establish engagement or collaboration with religious leaders/organisations or traditional/cultural leaders as partners for prevention or response; they instead assign official authority functions. No operative provision describes collaboration with religious or traditional/cultural organisations/leaders for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions assign duties to the Ministry of Education to incorporate content and promote programs in curricula, but they do not establish engagement or collaboration with education institutions (schools/universities) as partners or actors; the text focuses on ministry-led curriculum/program requirements rather than institutional collaboration mechanisms.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference international treaties and conventions as guiding principles, but do not establish any operative cooperation mechanism or collaboration with international organisations on violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "Youth, Women, Children and Family, shall coordinate, promote, develop and supervise dissemination programs, through social communication media, aimed at preventing and eradicating violence; in addition, it shall promote and encourage programs for the dissemination of this Law.",
+      "rationale": "The provision requires the relevant ministries to coordinate and supervise dissemination programs through social communication media aimed at preventing and eradicating violence, which constitutes an operative use/engagement of media for prevention and dissemination.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "Juventud, la Mujer, la Niñez y la Familia, coordinará, promoverá, desarrollará y supervisará programas de divulgación, a través de los medios de comunicación social, destinados a prevenir y erradicar la violencia; además, promoverá a incentivará programas para la divulgación de esta Ley.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "capacitación, coordinación y ejecución de esta Ley, junto con los diversos estamentos del Estado encargados de desarrollar las políticas públicas sobre esta materia.",
+      "rationale": "The operative provision provides for active participation of civil society in dissemination, training, coordination, and execution of the law alongside state bodies, which amounts to a formal recognition of public/community participation in implementing measures related to violence covered by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "capacitación, coordinación y ejecución de esta Ley, junto con los diversos estamentos del Estado encargados de desarrollar las políticas públicas sobre esta materia.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "organizaciones no gubernamentales que brinden atención a víctimas sobrevivientes de violencia o a niños, niñas y adolescentes maltratados que califiquen como sujetos de patrocinio procesal gratuito, podrán deducir de sus declaraciones de renta el costo de esta atención.",
+      "rationale": "The provision explicitly includes private entities and independent professionals (along with NGOs) providing care to victim-survivors as eligible for tax deductions for the cost of such care, which is an operative mechanism encouraging private-sector participation in victim support/service provision.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "organizaciones no gubernamentales que brinden atención a víctimas sobrevivientes de violencia o a niños, niñas y adolescentes maltratados que califiquen como sujetos de patrocinio procesal gratuito, podrán deducir de sus declaraciones de renta el costo de esta atención.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit budget source mentioned is the General Budget of the State for 2002, which is a national-level budget. References to municipalities concern training responsibilities, not allocation of municipal/local budget funds.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "la promoción de esta Ley, se asignarán las partidas presupuestarias correspondientes en el Presupuesto General del Estado para el año 2002.",
+      "rationale": "The policy explicitly states that corresponding budget items will be allocated in the General Budget of the State for the year 2002 for dissemination plans/programs and promotion of the law, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "la promoción de esta Ley, se asignarán las partidas presupuestarias correspondientes en el Presupuesto General del Estado para el año 2002.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference is to “international treaties and conventions” as guiding principles, which is a legal/standards reference and does not indicate international assistance, donor funding, partnerships, or international organizational involvement in implementation or resourcing.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "Non-governmental organizations that provide care to victim survivors of violence or to abused children and adolescents who qualify as subjects of free legal aid may deduct from their income tax returns the cost of such care.",
+      "rationale": "Beyond direct state budget allocation, the policy provides an additional resourcing mechanism via tax deductibility for NGOs/private entities providing care to qualifying victims, which constitutes an alternative (non-budget) legal funding/support source established in law.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "organizaciones no gubernamentales que brinden atención a victimas sobrevivientes de v olencia o a mfios, niñas y adolescentes maltratados que califiquen como sujetos de pat&nio p ocesal gratuito, podrán deducir de sus declaraciones de renta el costo de, esta atención.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No sentence mentions provincial-level budgets or provincial government funding allocations. The only explicit budget source is the General Budget of the State (national), and other references (e.g., municipalities) do not specify provincial budget funding.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 26,
+    "resolved": 26,
+    "rate": 1.0
+  }
+}

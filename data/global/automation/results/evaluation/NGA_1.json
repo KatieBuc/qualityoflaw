@@ -1,0 +1,953 @@
+{
+  "policy_file": "NGA_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T17:34:07.185966+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "As from the commencement of this Law no person shall commit any act of Prohibition domestic violence against any person.\n(g) \"Domestic violence\" means acts listed below against any person––",
+      "rationale": "The candidate sentences include an operative prohibition on committing domestic violence and an operative definition of “Domestic violence,” indicating substantive legal coverage (including protective remedies and related procedures within the law).",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "THE LAGOS STATE HOUSE OF ASSEMBLY enacts as follows; 1. As from the commencement of this Law no person shall commit any act of Prohibition domestic violence against any person.\n\n(g) “Domestic violence” means acts listed below against any person––",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(ii) sexual abuse exploitation including but not limited to rape, incest and sexual assault;\n(v) \"Sexual abuse\" means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity, or dignity of the victim;",
+      "rationale": "Sexual violence is substantively addressed through inclusion of rape/incest/sexual assault within the operative definition of domestic violence and a specific definition of “Sexual abuse,” which carries legal consequences under the protection-order framework.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(ii) sexual abuse exploitation including but not limited to rape, incest and sexual assault;\n\n(v) “Sexual abuse” means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity, or dignity of the victim;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(p) \"Physical abuse\" means any act or threatened act of physical violence towards the person of the complainant;\n(i) physical abuse;",
+      "rationale": "The text includes “physical abuse” as a covered form of domestic violence and defines it as physical violence/threatened physical violence, which is an operative classification triggering protection-order mechanisms and related legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(p) “Physical abuse” means any act or threatened act of physical violence towards the person of the complainant;\n\n(i) physical abuse;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(j) \"Emotional, verbal and psychological abuse\" means a pattern of degrading or humiliating conduct towards a complainant, including––\n(iv) emotional, verbal and psychological abuse;",
+      "rationale": "The framework explicitly includes “emotional, verbal and psychological abuse” as a covered form of domestic violence and provides an operative definition of that abuse, indicating substantive coverage with legal consequences via the protection regime.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(j) “Emotional, verbal and psychological abuse” means a pattern of degrading or humiliating conduct towards a complainant, including––\n\n(iv) emotional, verbal and psychological abuse;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(h) \"Economic abuse\" includes:\n(v) economic abuse and exploitation;",
+      "rationale": "Economic abuse/exploitation is explicitly included as a form of domestic violence and “Economic abuse” is defined (including deprivation of economic/financial resources), which is operative and linked to remedies under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "(h) “Economic abuse” includes:\n\n(v) economic abuse and exploitation;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/cutting, honour crimes, female infanticide, or similar harmful practices, nor do they provide operative rules addressing such practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they include related aggravating factors, prevention systems, or monitoring mechanisms specific to femicide.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention trafficking in persons/human trafficking or trafficking victims; references to “exploitation” appear in the context of domestic violence definitions (e.g., sexual/economic abuse) without indicating trafficking.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions “sexual abuse exploitation” within domestic violence, the candidate sentences do not clearly establish a sexual-exploitation-for-gain/forced prostitution/sexual slavery nexus as required by the coding rules; the references are framed as sexual abuse (rape/incest/sexual assault) rather than sexual exploitation or slavery.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention cyber/online/digital abuse, cyber harassment, cyberbullying, cyber pornography, or other technology-facilitated violence; references to communications (e.g., publication restrictions) are not framed as technology-facilitated violence offenses.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(a) Any person who contravenes any prohibition, condition, obligation or order imposed in Section 7, shall be guilty of an offence and liable on conviction to a fine N100.000 or imprisonment for a period not exceeding five years or to both such fine and imprisonment;",
+      "rationale": "The candidate sentences include an operative \"Offences\" provision establishing that contravention of a protection-order-related prohibition/obligation is a criminal offence and specifies sanctions (fine and/or imprisonment). This constitutes a criminal penalty attached to conduct within the domestic violence legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "15.–– (a) Any person who contravenes any prohibition, condition, obligation or order imposed in Section 7, shall be guilty of an offence and liable on conviction to a fine N100.000 or imprisonment for a period not exceeding five years or to both such fine and imprisonment;",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "2.–– (1) Any complainant may in the prescribed manner apply to the court for a Application protection order.\n7 Subject to thee provisions of Section 5(1), a protection order issued in terms of this section remains in force until it is set aside, and the execution of such order shall not be automatically suspended upon the notice of appeal.\n(a) Any person who contravenes any prohibition, condition, obligation or order imposed in Section 7, shall be guilty of an offence and liable on conviction to a fine N100.000 or imprisonment for a period not exceeding five years or to both such fine and imprisonment;",
+      "rationale": "The text specifies who may apply (a complainant may apply to the court), identifies the issuing authority (the court), indicates duration (order remains in force until set aside), and provides a defined consequence for breach (breach is an offence with specified penalties). These elements meet the substantive coding requirements for a protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "2.–– (1) Any complainant may in the prescribed manner apply to the court for a Application protection order.\n\n(6) The Registrar of the court shall in the prescribed manner forward certified copies of any protection order and of the warrant of arrest contemplated in Section 8(1)(a) to the police station of the complainant’s choice. 7 Subject to thee provisions of Section 5(1), a protection order issued in terms of this section remains in force until it is set aside, and the execution of such order shall not be automatically suspended upon the notice of appeal.\n\n15.–– (a) Any person who contravenes any prohibition, condition, obligation or order imposed in Section 7, shall be guilty of an offence and liable on conviction to a fine N100.000 or imprisonment for a period not exceeding five years or to both such fine and imprisonment;",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police duties (assistance, arrest powers) and prosecution constraints, but do not designate or mandate any specific specialised unit/desk/division within police services for handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "(4) The chief judge of the State shall create a special court e.g family court which shall have a counseling unit to which Section 7(8) may apply.",
+      "rationale": "An operative provision states that the Chief Judge shall create a special court (e.g., family court) with a counseling unit, which constitutes a designated specialised judicial mechanism for matters under the domestic violence law.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(4) The chief judge of the State shall create a special court e.g family court which shall have a counseling unit to which Section 7(8) may apply.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the definition of domestic violence includes sexual abuse and references rape/incest/sexual assault, none of the candidate sentences expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption from criminal liability for sexual violence, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe roles of the court, registrar, police, health workers, and creation of courts/counseling units, but they do not establish a formal inter-agency coordination mechanism (e.g., committee, task force, referral network) or even a general requirement that agencies coordinate. They mainly assign duties to individual actors (registrar, police, court) and create institutions (special court/counseling unit) without an explicit coordination mandate across agencies/sectors/jurisdictions.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on protection order procedures, service of documents, confidentiality/publication restrictions, and duties to inform complainants. There is no explicit requirement to collect, record, document, monitor, report, manage, or exchange data on domestic violence cases/victims, nor any assignment of responsibility for a data system or case-data management.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming, gender equality, or any gender-mainstreaming mechanism (focal points, working groups, mainstreaming in planning/budgeting) related to violence against women implementation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate training, technical guidance, or capacity building for police, health workers, court staff, counsellors, or other implementing personnel. References are to duties (assist, inform, serve documents) and to establishing counseling centres/units, but not to training requirements for implementers.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of monitoring and evaluation of implementation or service delivery, no reporting requirements for assessing implementation, and no designated body/process for M&E.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(2) The regulations contemplated in Section 17 shall make provisions for financial assistance by the State to a complainant or a respondent who does not have means to pay the fee for any service in compliance with this law.",
+      "rationale": "The text provides that regulations shall make provisions for financial assistance by the State to parties who cannot pay service fees under the law, which constitutes an operative funding/financial assistance provision supporting implementation (at least for service-related costs).",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) The regulations contemplated in Section 17 shall make provisions for financial assistance by the State to a complainant or a respondent who does not have means to pay the fee for any service in compliance with this law.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe individual duties (e.g., police/health workers assisting with shelter/medical treatment) and creation/designation of counselling units/centres, but they do not establish or recognise a designated integrated/one-stop/multidisciplinary service mechanism coordinating multiple services for women victims/survivors of violence as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "2.–– (1) Any complainant may in the prescribed manner apply to the court for a Application protection order.",
+      "rationale": "The framework provides an operative mechanism for victims to seek assistance by applying to the court for a protection order, which functions as a formal reporting/help-seeking channel for domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "2.–– (1) Any complainant may in the prescribed manner apply to the court for a Application protection order.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(i) render shall assistance to the complainant as may be required in the circumstances, including assisting or making arrangement for the complainant to find a suitable shelter and to obtain medical treatment;",
+      "rationale": "An operative duty is placed on responders (including police/health workers) to assist or make arrangements for the complainant to find suitable shelter, which constitutes provision for safe accommodation/shelter as part of victim support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any member of the Nigeria police, health worker, etc, shall, at the scene of Assist and an incident of domestic violence or as soon as is reasonably possible, or when the inform incident of domestic violence is reported––– complainant of right (i) render shall assistance to the complainant as may be required in the circumstances, including assisting or making arrangement for the complainant to find a suitable shelter and to obtain medical treatment;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences mention that the registrar must inform an unrepresented complainant of available relief and the right to lodge a criminal complaint, and that applications may be brought by various third parties, but they do not establish an entitlement to legal aid/assistance/representation or require a legal aid provider to assist victims.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(i) render shall assistance to the complainant as may be required in the circumstances, including assisting or making arrangement for the complainant to find a suitable shelter and to obtain medical treatment;",
+      "rationale": "The framework includes an operative duty for responders to assist or make arrangements for the complainant to obtain medical treatment following an incident of domestic violence, directly linking medical services to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Any member of the Nigeria police, health worker, etc, shall, at the scene of Assist and an incident of domestic violence or as soon as is reasonably possible, or when the inform incident of domestic violence is reported––– complainant of right (i) render shall assistance to the complainant as may be required in the circumstances, including assisting or making arrangement for the complainant to find a suitable shelter and to obtain medical treatment;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Section 5 and 6, order that the respondent or the complainants as\nGovernment of the state which shall consist but not limited to welfare officers, professional counselors, civil servants groups or any other relevant institution.",
+      "rationale": "The framework provides for compulsory counselling in connection with protection-order proceedings and requires designation of counselling centres with relevant personnel, which constitutes provision of counselling/psychosocial support services within the legal response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Section 5 and 6, order that the respondent or the complainants as\n\nGovernment of the state which shall consist but not limited to welfare officers, professional counselors, civil servants groups or any other relevant institution.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although “religious groups” are mentioned within the definition of “Organization,” the cited sentences do not provide for religious/spiritual counselling or assign faith-based actors a counselling/support role for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate protection and emergency-type measures (e.g., protection orders, emergency monetary relief definition, shelter/medical arrangements, counselling linked to proceedings) but do not establish longer-term recovery/rehabilitation/reintegration supports such as livelihood, vocational, reintegration, or other sustained recovery measures for victims/survivors.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Section 5 and 6, order that the respondent or the complainants as",
+      "rationale": "The framework provides for compulsory counselling to be ordered in connection with protection-order issuance, which can function as a perpetrator-focused intervention/behaviour-change measure when imposed on the respondent as part of the legal response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "Section 5 and 6, order that the respondent or the complainants as",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe prohibitions, protection orders, policing duties, confidentiality, and procedural requirements. While they include victim-facing information (e.g., police issuing notices and explaining remedies), they do not establish public information/awareness/education activities aimed at preventing violence against women (or domestic violence) as a primary prevention measure; they are response-oriented instructions tied to incidents and legal process.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences require or provide education/awareness activities about gender equality or women’s rights, nor do they link any such activities to preventing violence against women. The text focuses on domestic violence procedures and victim information about remedies, not gender equality education.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include requirements to inform complainants about available relief and rights to lodge criminal complaints and to issue/ explain notices, but these are incident- and case-specific service duties rather than dissemination/public education about VAW laws and policies as primary prevention. There is no provision for broader public awareness or education concerning VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify education systems, curricula, educational institutions, or improving education quality as measures to prevent violence against women. The only education-related reference is within the definition of domestic violence (denial of basic education), which is not an education-based prevention programme.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no prevention programmes or activities specifically engaging men or boys (e.g., norm change, positive masculinity, targeted campaigns) to prevent violence against women. The provisions focus on protection orders, enforcement, and counseling orders related to cases, without a men/boys engagement prevention component.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "(3) Notwithstanding the provisions of any other law, the application, may be brought on behalf of the complainant by any other person; including a counsellor, health service provider, member of the Nigeria Police Force, social worker, organization or teacher, who has an interest in the well being of the complainant, except in circumstances where the complainant is: (a ) a minor;\n(n) \"Organization\" means civil servant, groups, religious groups, or community organizations;",
+      "rationale": "The text provides an operative provision allowing an application for a protection order to be brought on behalf of a complainant by an “organization,” and defines “Organization” to include community and religious groups. This authorises participation of non-state organisations in the response mechanism (accessing protection orders) for domestic violence cases, which falls within engagement/collaboration with civil society/NGOs in response to VAW/domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Notwithstanding the provisions of any other law, the application, may be brought on behalf of the complainant by any other person; including a counsellor, health service provider, member of the Nigeria Police Force, social worker, organization or teacher, who has an interest in the well being of the complainant, except in circumstances where the complainant is: (a ) a minor;\n\n(n) “Organization” means civil servant, groups, religious groups, or community organizations;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although “Organization” is defined to include “religious groups,” the candidate sentences do not establish or require engagement/collaboration with religious or traditional leaders/organisations for prevention of or response to VAW; they only include religious groups within a definition used for who may apply on behalf of a complainant, without specifying a collaboration/engagement mechanism with religious/traditional actors as such.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with education institutions (schools, universities, etc.) on VAW. While “teacher” is mentioned as a person who may bring an application on behalf of a complainant, this does not identify or engage education institutions as institutions/partners in prevention or response mechanisms.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention in the candidate sentences of international organisations, international cooperation, technical assistance, or any mechanism for collaboration with international bodies regarding VAW/domestic violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address confidentiality/publication restrictions but do not establish or require engagement or collaboration with media organisations or actors for VAW prevention, awareness, or response.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "(n) \"Organization\" means civil servant, groups, religious groups, or community organizations;\n(3) Notwithstanding the provisions of any other law, the application, may be brought on behalf of the complainant by any other person; including a counsellor, health service provider, member of the Nigeria Police Force, social worker, organization or teacher, who has an interest in the well being of the complainant, except in circumstances where the complainant is: (a ) a minor;",
+      "rationale": "The text defines “Organization” to include “community organizations,” and an operative provision authorises an “organization” to bring an application for a protection order on behalf of a complainant. This creates a concrete role for community organisations in the response pathway to domestic violence (seeking protection orders), which constitutes community engagement in response to VAW/domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(n) “Organization” means civil servant, groups, religious groups, or community organizations;\n\n(3) Notwithstanding the provisions of any other law, the application, may be brought on behalf of the complainant by any other person; including a counsellor, health service provider, member of the Nigeria Police Force, social worker, organization or teacher, who has an interest in the well being of the complainant, except in circumstances where the complainant is: (a ) a minor;",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any partnership/engagement mechanism involving the private sector in preventing or responding to VAW/domestic violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss designation of counseling centres in each local government and various court procedures, but they do not mention any funding or budget source coming from local government budgets.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only funding-related reference is to financial assistance by the State; there is no mention of national/federal government budget funding as a source.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, there is no explicit mention of international assistance, donors, UN agencies, foreign governments, development partners, or any other international support related to women’s protection/VAW measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify any non-governmental or alternative funding/budget sources (e.g., private sector, NGOs, earmarked funds, levies, or other legal financing mechanisms) as sources of funding; they only reference possible financial assistance by the State.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "Yes",
+      "evidence": "(2) The regulations contemplated in Section 17 shall make provisions for financial assistance by the State to a complainant or a respondent who does not have means to pay the fee for any service in compliance with this law.",
+      "rationale": "The policy explicitly provides for financial assistance by the State for parties unable to pay service fees, which constitutes a subnational (state/provincial-level) government funding source.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) The regulations contemplated in Section 17 shall make provisions for financial assistance by the State to a complainant or a respondent who does not have means to pay the fee for any service in compliance with this law.",
+      "evidence_original_aligned": true
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 17,
+    "resolved": 17,
+    "rate": 1.0
+  }
+}

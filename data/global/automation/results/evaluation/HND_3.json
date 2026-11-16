@@ -1,0 +1,939 @@
+{
+  "policy_file": "HND_3.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:20:18.033789+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "The State has the obligation to assist, prevent, combat, eradicate domestic and intra-family violence, giving comprehensive attention to the problem, as established in Decree No. 132-97 dated September 11, 1997, which contains the \"Law Against Domestic Violence\" and the Penal Code.",
+      "rationale": "The policy contains an operative provision stating the State’s obligation to assist, prevent, combat, and eradicate “domestic and intra-family violence,” and it references a specific domestic violence law and the Penal Code as the legal basis, indicating substantive legal treatment rather than a mere preambular mention.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "El Estado tiene la obligación de ayudar, prevenir, combatir, erradicar la violencia doméstica e intra-familiar, dando una atención integral al problema, tal y como está establecido en el Decreto No. 132-97 de fecha 11 de septiembre de 1997, que contiene la “Ley Contra la Violencia Doméstica” y el Código Penal.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "private company empowers the female worker or public servant, as the case may be, to terminate the employment relationship without prior notice and without responsibility on her part, retaining the right to legal benefits and compensation as in the case of unjust dismissal.\nWhen the perpetrator of the harassment is a worker, he must be immediately dismissed without responsibility for the employer or state institution.",
+      "rationale": "The policy includes operative provisions on sexual harassment in employment, establishing concrete legal consequences (right to terminate employment with benefits; mandatory dismissal of a harassing worker). Under the coding rules, sexual harassment counts within this indicator, so this is substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "empresa privada, faculta a la trabajadora o servidora pública en su caso, para dar por terminada la relación de trabajo sin preaviso y sin responsabilidad de su parte, conservando el derecho a las prestaciones indemnizaciones legales como en el caso del despido injusto.\n\nCuando el que ejecutare el acoso, fuese un trabajador, deberá procederse a su despido inmediato sin responsabilidad para el patrono o institución estatal.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly define, prohibit, or otherwise address physical violence/assault/bodily harm as such. The text references “domestic and intra-family violence” generally, but does not specify physical violence as a form/category or attach physical-violence-specific legal consequences in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention psychological/emotional/mental violence or equivalent terms, nor do they include an operative definition/classification of violence that explicitly covers psychological violence.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy addresses economic rights, employment equality, social security, housing access, and credit, none of the candidate sentences frame economic deprivation/neglect/financial control as a form of violence or abuse against women, nor do they define or prohibit “economic violence” or equivalent concepts as violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention or regulate any listed harmful practices (e.g., child/early marriage, FGM/C, honour crimes, female infanticide) and do not include operative minimum-age or protective rules tied to such practices.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they provide any operative criminalisation, aggravating factor, or monitoring/prevention mechanism specific to femicide.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention human trafficking/trafficking in persons or trafficking-related exploitation, nor do they identify trafficking victims as a protected group or set out trafficking-specific prevention/protection/response measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference sexual exploitation, sexual slavery, forced prostitution, or any exploitation explicitly linked to sexual purposes. Mentions of sexual harassment and general domestic violence do not establish a sexual-exploitation nexus as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss social media and technology in the context of media regulation, eliminating discriminatory images, and providing accessible technology, but they do not recognize or prohibit cyber violence/online harassment/other technology-facilitated violence as a form of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference domestic and intra-family violence being addressed in another decree and the Penal Code, but they do not define any VAW act as a criminal offence with an attached criminal sanction. The only explicit sanctions shown are employment/administrative consequences for sexual harassment (termination/dismissal) and a fine for violating articles of this equal opportunities law (linked to discrimination), neither of which establishes criminal penalties for acts of violence against women as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not describe any protection/restraining order mechanism (who applies, issuing authority, duration, or consequences for breach), nor even a general statement that victims may seek protection via orders. A general reference to a separate domestic violence law is not enough under the coding rules without operative details in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate a specialised unit within police services (e.g., a women's desk/unit) or state that police shall provide specialised services to women victims. The only institutional reference is to the Women's Prosecutor's Office within the Public Ministry, which is not a police unit.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish a specialised court, chamber, judicial officer, or specialised/expedited judicial procedure for VAW cases. The mention of the Women's Prosecutor's Office concerns prosecution/oversight, not a specialised court or judicial procedure.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not address marital rape, spousal exemptions, or the applicability of rape/sexual-offence provisions within marriage/intimate partnerships. References to spouses/de facto unions relate to equality and family/property rights, and a general reference to domestic violence and the Penal Code does not meet the rule requiring an explicit operative provision removing a spousal exemption or criminalising rape within marriage.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "responsible for the coordination, promotion, development and monitoring of public policy for the promotion of equal opportunities and treatment.",
+      "rationale": "The framework designates a specific state body (INAM) as responsible for the coordination of public policy on equal opportunities and treatment, which constitutes an institutional coordination mechanism across government action areas relevant to women’s rights and related protections.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "encargado de la coordinación, promoción, desarrollo y vigilancia de la política pública de promoción de igualdad de oportunidades y de trato.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions creating or improving statistical records on the condition and situation of men and women, it does not establish or assign responsibility for collecting/recording/monitoring/reporting data specifically on violence against women, victims, or cases, nor does it establish a VAW data system.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "Yes",
+      "evidence": "Article 16.-The gender perspective is incorporated at the state and private level in\nphysical and mental health programs and policies.",
+      "rationale": "The framework explicitly requires incorporation of a gender perspective in state and private health programs and policies, which functions as an institutionalized gender mainstreaming requirement within a sectoral policy area.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 16.-Se incorpora el enfoque de género a nivel estatal y privado en los\n\nprogramas y políticas de salud física y mental.",
+      "evidence_original_aligned": true
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to training and capacity-building aimed at women, women’s organizations, or communities (e.g., training programs to support women’s organizations or community awareness), rather than mandating training/capacity building for government officials, implementing agencies, or service providers responsible for implementing violence against women policy.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although INAM is described as responsible for “monitoring” public policy on equal opportunities and treatment, the retrieved sentences do not establish monitoring and evaluation of violence against women policy implementation or service delivery, nor do they set an M&E mechanism/process for VAW specifically.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not contain an operative provision requiring allocation of budget/funding for violence against women response or prevention. References to providing resources or designing credit mechanisms relate to other objectives (e.g., training resources, credit/assistance) and are not tied to VAW implementation funding.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss broad coordination to eliminate discrimination and general obligations to address domestic/intra-family violence, but they do not establish, mandate, or recognize any integrated/multidisciplinary victim service mechanism (e.g., one-stop center) for women survivors of violence, nor assign an entity to coordinate multiple victim services.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference general state obligations regarding domestic/intra-family violence and institutional oversight (e.g., Women's Prosecutor's Office overseeing compliance), but do not establish a reporting/complaint intake mechanism, hotline, or designated service for receiving reports from victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text addresses general housing rights and social housing programs, but does not provide for shelters, safe houses, emergency accommodation, or residential protection specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish legal aid/assistance for women victims/survivors of violence. References to the Women's Prosecutor's Office overseeing compliance and to employment-related rights/benefits in sexual harassment contexts do not amount to a legal assistance service or entitlement for VAW survivors.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provisions cited concern general women's health policy (including physical and mental health programs) and a general right to health, but they do not link health/medical services to women victims/survivors of violence or establish violence-specific medical response/protocols.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text mentions incorporating a gender perspective into physical and mental health programs, it does not provide psychosocial/psychological counselling or trauma-support services specifically for women victims/survivors of violence, nor establish a referral/support mechanism tied to VAW cases.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only religion-related reference concerns participation in religious organizations, not the provision of religious/spiritual counselling or faith-based victim support services for women survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include general training, social coverage, housing programs, and broad obligations to address domestic/intra-family violence, but they do not establish recovery/rehabilitation/reintegration or longer-term support measures specifically linked to women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish perpetrator intervention/rehabilitation/behaviour-change programmes for violence against women. They include general anti-discrimination training/awareness and sanctions-related employment consequences for sexual harassment, but no perpetrator-focused programme mechanism.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "enhance their participation as spokespersons on public issues, at decision-making levels of the media and, as viewers thereof, shall demand high-level educational programming and the elimination of sexist violence.",
+      "rationale": "The framework includes an operative provision calling for educational programming and explicitly mentions eliminating sexist violence, which constitutes an information/education activity directed at violence against women/sexist violence.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "potenciar su participación como vocera de temas públicos, en los niveles de decisión de los medios de comunicación y, como espectadora de los mismos, exigirá una programación educativa de alto nivel y la eliminación de la violencia sexista.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes multiple education-related and non-discrimination measures (e.g., non-sexist perspective in education; training/awareness to eliminate discrimination), none of the candidate sentences explicitly link these information/education activities to the prevention of violence against women, which is required by the coding rules for this indicator.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference domestic violence laws and mention warning about legal consequences of abuse/sexual harassment, but they do not provide for dissemination/public education specifically about laws/policies/legal protections on violence against women as a prevention activity (i.e., no explicit public/legal-awareness dissemination measure about VAW laws/policies).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text contains education-system measures (non-sexist curricula, eliminating stereotypes, incorporating sexuality/reproduction content) and requires educational establishments to warn personnel about legal consequences of abuse/sexual harassment, but it does not explicitly identify education/educational institutions/curricula improvements as a primary prevention measure for violence against women (the required explicit linkage to preventing VAW is not present).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to equality between men and women and some shared responsibilities (e.g., redistribution of family responsibilities; solidarity by women and men in power), but they do not establish prevention activities that specifically engage men and/or boys to prevent violence against women or to change male gender norms/behaviours linked to VAW.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions repeatedly mention “civil society” and “women’s organizations” in broad equality/non-discrimination and participation contexts, but none of the candidate sentences establish or require government collaboration with civil society/NGOs specifically for the prevention of or response to violence against women. The only explicit VAW-related sentence (domestic/intra-family violence) does not link to civil society/NGO engagement.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention “religious” only as a type of organization in which women’s participation should be promoted, and refer to indigenous communities and cultural heritage, but do not establish engagement/collaboration with religious or traditional leaders/organisations for preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "Article 32.-The authorities of educational establishments are obligated to\nwarn all personnel under their jurisdiction of the legal consequences arising from abuse and sexual harassment and when this occurs, resolve it in accordance with the law.",
+      "rationale": "The policy assigns obligations to educational establishments’ authorities to address abuse and sexual harassment and resolve it according to law, which constitutes an operative role for education institutions in responding to VAW-related conduct (sexual harassment/abuse).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 32.-Las autoridades de los establecimientos educativos, están obligadas a\n\nadvertir a todo el personal que esté bajo su jurisdicción, las consecuencias legales que se derivan de abuso y acoso sexual y cuando esto ocurra, resolverlo de conformidad con la ley.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only mention of international organizations concerns designing credit mechanisms and technical assistance for women’s business development, not violence against women prevention or response. No operative provision establishes cooperation with international organisations on VAW.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "Article 43.-With the support of the State and civil society, women are obligated to\nenhance their participation as spokespersons on public issues, at decision-making levels of the media and, as viewers thereof, shall demand high-level educational programming and the elimination of sexist violence.",
+      "rationale": "The policy explicitly links media to eliminating “sexist violence” and addresses women’s participation and demands regarding media programming, indicating an operative role for media-related actors in addressing violence-related content/norms.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 43.-Con el apoyo del Estado y la sociedad civil, la mujer está obligada a\n\npotenciar su participación como vocera de temas públicos, en los niveles de decisión de los medios de comunicación y, como espectadora de los mismos, exigirá una programación educativa de alto nivel y la eliminación de la violencia sexista.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text frequently references civil society, communal participation, and communities (including indigenous communities) in broad equality and participation terms, none of the candidate sentences establish community/public engagement mechanisms specifically for preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address private sector roles in women’s economic participation and workplace sexual harassment remedies, but they do not establish or require collaboration with businesses/private-sector actors in the prevention of or response to violence against women as such (e.g., partnerships, employer participation mechanisms, or coordinated VAW measures).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "Article 63.-The Central Government as well as the municipal and organized civil\nsociety shall provide the necessary resources so that through the respective agencies, women are trained for the exercise of traditional and non-traditional activities, also in micro, small, medium and large industry, with innovative approaches in terms of training, for which they must develop and disseminate learning material and train female instructors.",
+      "rationale": "The policy explicitly assigns responsibility to municipal actors alongside the central government to \"provide the necessary resources,\" indicating local/municipal government resourcing as a funding source (even if not itemized as a formal budget line).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.63,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.63
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 63.-El Gobierno Central como el municipal y la sociedad civil organizada,\n\ndispondrán de los recursos necesarios para que por medio de las dependencias respectivas, se capacite a las mujeres para el ejercicio de actividades tradicionales y no tradicionales, asimismo en micro, pequeña, mediana y gran industria, con enfoques innovadores en materia de capacitación, para lo cual deberá elaborar y difundir material de aprendizaje y formar instructoras.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Article 63.-The Central Government as well as the municipal and organized civil\nsociety shall provide the necessary resources so that through the respective agencies, women are trained for the exercise of traditional and non-traditional activities, also in micro, small, medium and large industry, with innovative approaches in terms of training, for which they must develop and disseminate learning material and train female instructors.",
+      "rationale": "The policy states that the Central Government shall provide necessary resources for women’s training, which constitutes an explicit national-government resourcing commitment (even without specifying amounts or a dedicated budget line).",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 63.-El Gobierno Central como el municipal y la sociedad civil organizada,\n\ndispondrán de los recursos necesarios para que por medio de las dependencias respectivas, se capacite a las mujeres para el ejercicio de actividades tradicionales y no tradicionales, asimismo en micro, pequeña, mediana y gran industria, con enfoques innovadores en materia de capacitación, para lo cual deberá elaborar y difundir material de aprendizaje y formar instructoras.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "Article 58.-The State through the Secretariat of State in the Office of Finance is\nobligated to design credit mechanisms and technical assistance with local resources and from international organizations, to stimulate self-management and business development of women.",
+      "rationale": "The policy explicitly references support \"from international organizations\" as part of resources/technical assistance mechanisms to stimulate women’s business development, which meets the criterion for international assistance/support being mentioned as a source of support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 58.-El Estado por medio de la Secretaría de Estado en el Despacho de\n\nFinanzas, se obliga a diseñar mecanismos de crédito y de asistencia técnica con recursos locales y de organismos internacionales, para estimular la autogestión y el desarrollo empresarial de las mujeres.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss credits/loans, state/municipal resources, and regulation by law, but they do not identify a distinct funding/budget source categorized as \"other legal sources\" (e.g., earmarked funds established by separate legal instruments) beyond general references to state action and regulation.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention the Central Government and municipal government, but do not reference provincial/departamental government budgets or provincial-level funding sources specifically.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "policy_file": "HRV_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:27:09.129686+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Domestic violence is:\nThe court may impose on the perpetrator of domestic violence, in addition to protective measures prescribed by the Misdemeanor Act, the following protective measures:\n(1) Whoever commits violence under Article 10 of this Act shall be punished for a misdemeanor with a fine of at least 260.00 euros or imprisonment of up to 90 days.",
+      "rationale": "The candidate sentences are from an act that explicitly regulates domestic violence: it defines domestic violence, provides protective measures and sanctions, and establishes rights and obligations for bodies acting on domestic violence, which constitutes operative/substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "Nasilje u obitelji je:\n\nSud može počinitelju nasilja u obitelji, osim zaštitnih mjera propisanih Prekršajnim zakonom, izreći sljedeće zaštitne mjere:\n\n(1) Tko počini nasilje iz članka 10. ovoga Zakona, kaznit će se za prekršaj novčanom kaznom u iznosu od najmanje 260,00 eura ili kaznom zatvora do 90 dana.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "4. sexual harassment",
+      "rationale": "The framework includes sexual harassment as a listed form within the operative definition/classification of domestic violence, which (per the coding note) counts toward sexual violence coverage with legal consequences under the act.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. spolno uznemiravanje",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. application of physical force as a result of which no bodily injury occurred\n2. corporal punishment or other forms of degrading treatment of children",
+      "rationale": "Physical violence is substantively addressed through an operative definition/classification of domestic violence that includes application of physical force and corporal punishment/degrading treatment of children as forms of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. primjena fizičke sile uslijed koje nije nastupila tjelesna ozljeda\n\n2. tjelesno kažnjavanje ili drugi načini ponižavajućeg postupanja prema djeci",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "3. psychological violence that caused injury to dignity or distress to the victim",
+      "rationale": "Psychological violence is explicitly included as a form of domestic violence in the operative definition/classification, indicating substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. psihičko nasilje koje je kod žrtve prouzročilo povredu dostojanstva ili uznemirenost",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "5. economic violence as prohibition or prevention of use of joint or personal property, disposal of personal income or property acquired through personal work or inheritance, prevention of employment, withholding of funds for maintenance of the joint household and for care of children",
+      "rationale": "Economic violence is expressly defined as a form of domestic violence (including prohibiting/preventing use of property/income, preventing employment, withholding funds), which is operative/substantive coverage under the act.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. ekonomsko nasilje kao zabrana ili onemogućavanje korištenja zajedničke ili osobne imovine, raspolaganja osobnim prihodima ili imovine stečene osobnim radom ili nasljeđivanjem, onemogućavanje zapošljavanja, uskraćivanje sredstava za održavanje zajedničkog kućanstva i za skrb o djeci",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice; references to avoiding harmful consequences for a child’s development are not references to harmful practices as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific prevention/monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on domestic violence definitions, protective measures, sanctions, and institutional arrangements; there is no mention of trafficking in persons or trafficking victims.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any sexual-exploitation nexus; the only sexual-related term shown is sexual harassment, which is not sexual exploitation/slavery under these coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences reference cyber/online/digital forms of violence or harassment; they address domestic violence procedures and measures without a technology-facilitated violence component.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(1) Whoever commits violence under Article 10 of this Act shall be punished for a misdemeanor with a fine of at least 260.00 euros or imprisonment of up to 90 days.",
+      "rationale": "The framework attaches a custodial sentence and/or fine to the commission of domestic violence (violence under Article 10), establishing a penal sanction for at least one form of violence against women (domestic violence) within the legal instrument.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Tko počini nasilje iz članka 10. ovoga Zakona, kaznit će se za prekršaj novčanom kaznom u iznosu od najmanje 260,00 eura ili kaznom zatvora do 90 dana.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(3) Protective measures may be imposed ex officio, at the proposal of the authorized prosecutor, the victim or the social welfare center.\n(3) The measure from paragraph 1 of this Article may not be shorter than one month nor longer than two years.\nA perpetrator of domestic violence who does not act in accordance with the imposed protective measure shall be punished for a misdemeanor with a fine of at least 390.00 euros or imprisonment of at least ten days.",
+      "rationale": "The text provides a protective-measure (restraining-type) mechanism: it specifies who may propose it (victim/authorized prosecutor/social welfare center), includes a defined duration for at least one protective measure, and sets a defined sanction for breach of an imposed protective measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Zaštitne mjere mogu se izreći po službenoj dužnosti, na prijedlog ovlaštenog tužitelja, žrtve ili centra za socijalnu skrb.\n\n(3) Mjera iz stavka 1. ovoga članka ne može biti kraća od jednog mjeseca niti dulja od dvije godine.\n\nPočinitelj nasilja u obitelji koji ne postupa u skladu s izrečenom zaštitnom mjerom kaznit će se za prekršaj novčanom kaznom u iznosu od najmanje 390,00 eura ili kaznom zatvora od najmanje deset dana.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe reporting obligations, victim rights, and delivery of court decisions to police stations, but they do not designate or mandate any specialised unit/desk/division within police services for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references courts imposing protective measures and urgent proceedings, it does not establish or mandate a specialised court/chamber/judicial officer or a specialised judicial procedure specifically for violence against women cases beyond general urgency.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern domestic-violence misdemeanors, protective measures, and victim rights, and include a reference to a protocol on sexual violence, but they do not expressly criminalise marital rape, remove a spousal exemption, or state that rape/sexual-offence provisions apply regardless of marital/intimate-partner status.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(1) The Commission for Monitoring and Improving the Work of Bodies in Criminal and Misdemeanor Proceedings and the Execution of Sanctions Related to Protection from Domestic Violence (hereinafter: the Commission) is established at the ministry responsible for justice affairs.\n(2) The Commission has 11 members who are elected from among judges, state attorneys, attorneys, civil servants of the ministry responsible for internal affairs, civil servants of the ministry responsible for justice affairs, civil servants of the ministry responsible for social welfare affairs, civil servants of the ministry responsible for health affairs, civil servants of the ministry responsible for education affairs, and representatives of civil society.",
+      "rationale": "The framework establishes a formal multi-agency Commission housed in the justice ministry, with membership drawn from multiple sectors (judiciary, prosecution, police/internal affairs, justice, social welfare, health, education, and civil society), which constitutes an institutional coordination mechanism across agencies/sectors to support implementation and oversight of domestic violence protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Povjerenstvo za praćenje i unaprjeđenje rada tijela kaznenog i prekršajnog postupka te izvršavanja sankcija vezanih za zaštitu od nasilja u obitelji (u daljnjem tekstu: Povjerenstvo) osniva se pri ministarstvu nadležnom za poslove pravosuđa.\n\n(2) Povjerenstvo ima 11 članova koji se biraju iz redova sudaca, državnih odvjetnika, odvjetnika, državnih službenika ministarstva nadležnog za unutarnje poslove, državnih službenika ministarstva nadležnog za poslove pravosuđa, državnih službenika ministarstva nadležnog za poslove socijalne skrbi, državnih službenika ministarstva nadležnog za poslove zdravstva, državnih službenika ministarstva nadležnog za poslove obrazovanja te predstavnika civilnog društva.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(1) The ministry responsible for judicial affairs, the ministry responsible for social welfare affairs, the ministry responsible for internal affairs, the ministry responsible for health affairs and the ministry responsible for education affairs are obliged to collect data on the application of this Act and the Criminal Code and based on the collected data compile annual reports from their scope of work and submit them to the Commission from Article 21 of this Act by the end of March of the current year for the previous year.\n(2) The minister responsible for judicial affairs shall prescribe by regulation the manner of collection, processing and delivery of statistical data and reports compiled based on the collected data.",
+      "rationale": "The framework assigns explicit responsibilities to multiple ministries to collect data on the application of the Act and the Criminal Code, compile annual reports, and submit them to the Commission, and further mandates a regulation on the manner of collection/processing/delivery of statistical data and reports—meeting the requirement to mandate and assign responsibility for data collection and reporting on domestic violence cases/application.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ministarstvo nadležno za poslove pravosuđa, ministarstvo nadležno za poslove socijalne skrbi, ministarstvo nadležno za unutarnje poslove, ministarstvo nadležno za poslove zdravstva i ministarstvo nadležno za poslove obrazovanja dužna su prikupljati podatke o primjeni ovog Zakona i Kaznenog zakona te temeljem prikupljenih podataka sastaviti godišnja izvješća iz svog djelokruga te ih dostaviti Povjerenstvu iz članka 21. ovoga Zakona do kraja ožujka tekuće godine za prethodnu godinu.\n\n(2) Ministar nadležan za poslove pravosuđa pravilnikom će propisati način prikupljanja, obrade i dostave statističkih podataka i izvješća sastavljenih temeljem prikupljenih podataka.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a gender-neutral drafting clause and general provisions on victim rights and institutional arrangements, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming duties, focal points, or mainstreaming in planning/budgeting) for implementing violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe duties (e.g., reporting, informing victims, implementing protective measures) and establish a Commission and data/reporting obligations, but they do not mandate or provide for training, technical guidance, or capacity building for implementing personnel or service providers.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "(1) The Commission for Monitoring and Improving the Work of Bodies in Criminal and Misdemeanor Proceedings and the Execution of Sanctions Related to Protection from Domestic Violence (hereinafter: the Commission) is established at the ministry responsible for justice affairs.\n(3) The Commission collects reports from competent bodies, in accordance with Article 20 paragraph 1 of this Act, reviews the submitted reports and monitors the situation based on them.\nBased on the collected reports and other necessary data, the Commission prepares an annual report on the application of this Act and provides proposals and opinions regarding the application of this Act and the Criminal Code.",
+      "rationale": "The framework establishes a Commission with functions that include collecting and reviewing reports, monitoring the situation based on those reports, and preparing an annual report on the application of the Act with proposals/opinions—constituting a designated monitoring mechanism and reporting process for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Povjerenstvo za praćenje i unaprjeđenje rada tijela kaznenog i prekršajnog postupka te izvršavanja sankcija vezanih za zaštitu od nasilja u obitelji (u daljnjem tekstu: Povjerenstvo) osniva se pri ministarstvu nadležnom za poslove pravosuđa.\n\n(3) Povjerenstvo prikuplja izvješća nadležnih tijela, sukladno članku 20. stavku 1. ovoga Zakona, razmatra dostavljena izvješća i na temelju njih prati stanja.\n\nTemeljem prikupljenih izvješća i drugih potrebnih podataka Povjerenstvo izrađuje godišnje izvješće o primjeni ovog Zakona te daje prijedloge i mišljenja u vezi s primjenom ovoga Zakona i Kaznenog zakona.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention allocating budget/funding, creating a dedicated fund, or requiring resources to be provided for implementation of domestic violence response or prevention; the excerpts focus on duties, protective measures, reporting, and institutional arrangements without funding provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions enumerate various victim rights (support services, psychological/professional assistance, attorney, temporary accommodation) and some inter-agency notification duties, but they do not establish/mandate/recognise a designated integrated or multidisciplinary service mechanism (e.g., one-stop centre) responsible for coordinating multiple services for women/domestic-violence victims.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages include a victim right to be informed of actions taken upon a report and a duty for certain professionals to report domestic violence to police/state attorney, but they do not establish a victim-facing reporting mechanism/service (hotline/helpline/complaint channel) or designate an authority/service specifically set up to receive victim reports beyond general references to police/state attorney.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "13. the right to temporary accommodation in an appropriate institution in accordance with special law",
+      "rationale": "The framework provides an operative entitlement for victims of domestic violence to receive temporary accommodation in an appropriate institution, which constitutes accommodation-based protection/safe residential support for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "13. pravo na privremeni smještaj u odgovarajuću ustanovu sukladno posebnom zakonu",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "8. the right to an attorney in proceedings",
+      "rationale": "The framework explicitly grants victims of domestic violence the right to an attorney in proceedings, which is an operative provision providing legal assistance/representation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "8. pravo na opunomoćenika u postupku",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although health workers are mentioned as mandatory reporters, and victims have rights to support and to be examined (in police/court contexts), the cited sentences do not establish or require provision of medical/health services (examination/treatment/care) by health facilities or professionals specifically for victims/survivors of domestic violence.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2. the right to effective psychological and other professional assistance and support from a body, organization or institution for assistance to victims of domestic violence",
+      "rationale": "The framework provides an operative right for victims of domestic violence to receive effective psychological and other professional assistance and support from an assistance body/organization/institution, which directly covers psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. pravo na djelotvornu psihološku i drugu stručnu pomoć i potporu tijela, organizacije ili ustanove za pomoć žrtvama nasilja u obitelji",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Religious institutions are only referenced as among the professional settings whose workers must report domestic violence; there is no provision establishing religious/spiritual counselling, pastoral care, or faith-based victim-support services.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate rights and procedural protections (support access, psychological assistance, attorney, temporary accommodation, police protection) but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., economic support, vocational training, reintegration services) for victims/survivors.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(1) The protective measure of mandatory psychosocial treatment may be imposed on the perpetrator of domestic violence to eliminate their violent behavior or if there is a danger that they might repeat domestic violence.",
+      "rationale": "The framework authorises imposition of mandatory psychosocial treatment on perpetrators to eliminate violent behaviour or prevent repetition, which constitutes a perpetrator-focused intervention/behaviour-change programme.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Zaštitna mjera obveznoga psihosocijalnog tretmana može se izreći počinitelju nasilja u obitelji radi otklanjanja njegova nasilničkog ponašanja ili ako postoji opasnost da bi mogao ponoviti nasilje u obitelji.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on reporting obligations, victim rights to be informed of their rights during proceedings, protective measures, and sanctions related to domestic violence. They do not establish public information/awareness/education campaigns or communication activities aimed at preventing violence against women (or domestic violence) as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not require or provide any information, education, awareness-raising, or communication activities about gender equality or women's rights as prevention measures. The only gender-related statement is neutral language usage, which is not an educational/awareness activity.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes obligations to inform victims of their rights during the first action in which they participate, it does not provide for dissemination or public education/awareness about laws and policies concerning violence against women/domestic violence as a primary prevention activity (e.g., public campaigns or community legal-awareness).",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention persons employed in educational institutions only in the context of mandatory reporting, not as implementers of education-based prevention programmes. There are no provisions on curricula, school-based initiatives, or education-quality improvements explicitly linked to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no prevention activities specifically engaging men and boys (or addressing masculinities/gender norms among men/boys) to prevent violence against women. References to psychosocial treatment are framed as measures imposed on perpetrators, not primary prevention engagement of men and boys.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "(2) The Commission has 11 members who are elected from among judges, state attorneys, attorneys, civil servants of the ministry responsible for internal affairs, civil servants of the ministry responsible for justice affairs, civil servants of the ministry responsible for social welfare affairs, civil servants of the ministry responsible for health affairs, civil servants of the ministry responsible for education affairs, and representatives of civil society.",
+      "rationale": "The framework creates a formal government commission related to protection from domestic violence and specifies that its membership includes representatives of civil society, establishing an operative mechanism for civil society participation in monitoring/improving implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Povjerenstvo ima 11 članova koji se biraju iz redova sudaca, državnih odvjetnika, odvjetnika, državnih službenika ministarstva nadležnog za unutarnje poslove, državnih službenika ministarstva nadležnog za poslove pravosuđa, državnih službenika ministarstva nadležnog za poslove socijalne skrbi, državnih službenika ministarstva nadležnog za poslove zdravstva, državnih službenika ministarstva nadležnog za poslove obrazovanja te predstavnika civilnog društva.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant sentence mentions professional workers employed in religious institutions being obliged to report domestic violence, which assigns a reporting duty but does not establish or require engagement/collaboration with religious organisations or leaders as partners in prevention or response mechanisms.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "(1) Health workers, employees in social welfare institutions, persons employed in educational institutions, professional workers employed in religious institutions, humanitarian organizations or civil society organizations and all other professional persons who come into contact with victims of domestic violence in their work are obliged to report to the police or the state attorney's office the commission of domestic violence of which they became aware in the performance of their duties.",
+      "rationale": "The framework assigns a specific operative responsibility to persons employed in educational institutions to report domestic violence they become aware of in their duties, thereby involving education institutions (via their staff) in the response system.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Zdravstveni radnici, djelatnici u ustanovama socijalne skrbi, osobe zaposlene u odgojno-obrazovnim ustanovama, stručni radnici zaposleni u vjerskim ustanovama, humanitarnim organizacijama ili organizacijama civilnog društva te sve druge stručne osobe koje u svom radu dolaze u kontakt sa žrtvama nasilja u obitelji dužni su prijaviti policiji ili državnom odvjetništvu počinjenje nasilja u obitelji za koje su saznali u obavljanju svojih poslova.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any cooperation mechanism with international organisations on domestic violence/VAW; the only international reference is to transposition of an EU directive, which is explicitly insufficient under the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention media organisations, journalists, broadcasters, or any media engagement mechanism for prevention/awareness/response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences focus on duties of professionals and state bodies and do not establish community/public participation mechanisms; the reporting obligation for professionals cannot be inferred as broader community engagement under the coding rules.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention businesses, employers, private companies, or any private-sector participation mechanism related to prevention of or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention funding or budget sources from local government (e.g., municipalities/cities/counties) or any local budget allocation; the text focuses on institutional duties, protective measures, sanctions, and reporting/commission arrangements.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference national-level ministries and a commission housed in a ministry, but they do not state any funding/budget source, allocation, or financing mechanism from the national government budget.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "This Act transposes into the legal order of the Republic of Croatia Directive 2012/29/EU of the European Parliament and of the Council of 25 October 2012 establishing minimum standards on the rights, support and protection of victims of crime, and replacing Council Framework Decision 2001/220/JHA (OJ L 315, 14.11.2012).",
+      "rationale": "The policy explicitly references an EU Directive being transposed into national law, which indicates an international legal/institutional basis (international mechanism) connected to victims’ rights and protection, meeting the coding rule allowing international institutions/mechanisms as part of the legal foundation.",
+      "coverage": "Referenced only",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ovim se Zakonom u pravni poredak Republike Hrvatske prenosi Direktiva 2012/29/EU Europskog parlamenta i Vijeća od 25. listopada 2012. o uspostavi minimalnih standarda za prava, potporu i zaštitu žrtava kaznenih djela te o zamjeni Okvirne odluke Vijeća 2001/220/PUP (SL L 315, 14. 11. 2012.).",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify any non-governmental or alternative funding/budget sources (e.g., private sector, NGOs, earmarked funds, fees, fines as funding, foundations) as financing mechanisms; they mainly describe legal procedures, institutions, and sanctions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions provincial/regional government budgets or financing; the text addresses national ministries, commissions, rights, and protective measures without any budget source language tied to provinces/regions.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 17,
+    "resolved": 17,
+    "rate": 1.0
+  }
+}

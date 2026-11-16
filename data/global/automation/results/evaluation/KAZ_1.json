@@ -1,0 +1,967 @@
+{
+  "policy_file": "KAZ_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T15:46:20.125556+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "3) domestic violence — an intentional unlawful act (action or inaction) of one person in the sphere of family-domestic relations with respect to another (others), causing or containing a threat of causing physical and (or) mental suffering;",
+      "rationale": "The text contains an operative definition of “domestic violence” within the law’s basic concepts, establishing it as a legally relevant category for prevention and related measures.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) бытовое насилие — умышленное противоправное деяние (действие или бездействие) одного лица в сфере семейно-бытовых отношений в отношении другого (других), причиняющее или содержащее угрозу причинения физического и (или) психического страдания;",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "4. Sexual violence — intentional unlawful action encroaching on the sexual integrity or sexual freedom of a person, as well as actions of a sexual nature in relation to minors.",
+      "rationale": "The law’s operative provisions classify “sexual violence” as a type of domestic violence and define it, indicating it is covered within the legal framework’s scope.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Сексуальное насилие — умышленное противоправное действие, посягающее на половую неприкосновенность или половую свободу человека, а также действия сексуального характера по отношению к несовершеннолетним.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "2. Physical violence — intentional harm to health through the use of physical force and infliction of physical pain.",
+      "rationale": "The law defines “physical violence” as a type of domestic violence in an operative provision, indicating substantive coverage of physical violence within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Физическое насилие — умышленное причинение вреда здоровью путем применения физической силы и причинения физической боли.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "3. Psychological violence — intentional impact on the human psyche, humiliation of honor and dignity by means of threats, insults, blackmail or coercion (inducement) to commit offenses or acts that endanger life or health, as well as leading to violations of mental, physical and personal development.",
+      "rationale": "The law defines “psychological violence” as a type of domestic violence in an operative provision, demonstrating substantive legal recognition and coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Психологическое насилие — умышленное воздействие на психику человека, унижение чести и достоинства посредством угроз, оскорблений, шантажа или принуждение (понуждение) к совершению правонарушений или деяний, представляющих опасность для жизни или здоровья, а также ведущих к нарушению психического, физического и личностного развития.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "5. Economic violence — intentional deprivation of a person of housing, food, clothing, property, means to which he or she is entitled by law.",
+      "rationale": "The law explicitly defines “economic violence” as a form of domestic violence, including deprivation of housing/food/clothing/property/means, which constitutes substantive coverage under the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. Экономическое насилие — умышленное лишение человека жилья, пищи, одежды, имущества, средств, на которые он имеет предусмотренное законом право.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any other harmful practice; the excerpts focus on domestic violence types and prevention measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific aggravation, prevention, or monitoring measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence prevention and victim assistance but do not mention trafficking in persons/human trafficking or trafficking victims as a protected group or service target.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While “sexual violence” is defined as a type of domestic violence, none of the provided sentences refer to sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention cyber/online/digital forms of violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) or recognize technology-facilitated violence as a form of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define domestic violence and set out preventive/administrative measures (protective orders, administrative detention, administrative liability for violating a protective order) and reference criminal procedure measures when conduct contains elements of a criminal offense, but they do not define any form of violence against women as a criminal offence with a specified criminal sanction (e.g., imprisonment/fine range) within the provided text. References to the Criminal Procedure Code and to conduct containing elements of a criminal offense do not themselves establish criminal penalties in this framework excerpt.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. In order to ensure the safety of the victim and in the absence of grounds for administrative detention in the manner prescribed by the Code of the Republic of Kazakhstan on Administrative Offenses, or detention in the manner prescribed by Article 128 of the Criminal Procedure Code of the Republic of Kazakhstan, a protective order shall be issued by the heads of the territorial police body, local police service of the internal affairs body, their deputies, precinct police inspectors, inspectors for juvenile affairs and for the protection of women from violence, taking into account the opinion of the victim, which shall be served for execution to the person who committed domestic violence or from whom there is a threat of its commission, upon signature.\n5. The period of validity of a protective order shall be thirty days from the moment of its service to the person against whom it was issued.\n7. Violation of a protective order shall entail liability established by the Code of the Republic of Kazakhstan on Administrative Offenses.",
+      "rationale": "The text provides an operative protective order mechanism, specifying the issuing authorities within police services, the duration (30 days), and a defined consequence for breach (liability under the Administrative Offenses Code), satisfying the substantive coding requirements.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. В целях обеспечения безопасности потерпевшего и при отсутствии оснований для производства административного задержания в порядке, предусмотренном Кодексом Республики Казахстан об административных правонарушениях, либо задержания в порядке, предусмотренном статьей 128 Уголовно-процессуального кодекса Республики Казахстан, начальниками территориального органа полиции, местной полицейской службы органа внутренних дел, их заместителями, участковыми инспекторами полиции, инспекторами по делам несовершеннолетних и по защите женщин от насилия выносится защитное предписание с учетом мнения потерпевшего, которое вручается для исполнения лицу, совершившему бытовое насилие либо от которого исходит угроза его совершения, под расписку.\n\n5. Срок действия защитного предписания составляет тридцать суток с момента его вручения лицу, в отношении которого оно вынесено.\n\n7. Нарушение защитного предписания влечет ответственность, установленную Кодексом Республики Казахстан об административных правонарушениях.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions various police roles, including “inspectors ... for the protection of women from violence,” but does not designate or mandate a specific specialised unit/desk/division within police services with a defined mandate to handle VAW cases. Individual inspector roles referenced in the protective-order issuance list are not clearly established as a dedicated unit.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences reference courts only in general terms (e.g., court may establish special requirements for offender behavior) and do not establish a specialised court, chamber, designated judicial officer, or specialised/expedited judicial procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines “sexual violence” as a type of domestic violence and defines family-domestic relations to include spouses, but it does not expressly criminalise marital rape, state that rape/sexual assault provisions apply regardless of marital status, or remove any spousal exemption from criminal liability for sexual offences, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "3) ensures interaction of subjects of prevention of domestic violence and coordination of their activities;",
+      "rationale": "The framework assigns the Government responsibility to ensure interaction among the subjects of prevention of domestic violence and to coordinate their activities, which constitutes an operative coordination function across relevant actors.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) обеспечивает взаимодействие субъектов профилактики бытового насилия и координацию их деятельности;",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or mandate a data/information system or explicitly require collection, recording, monitoring, reporting, management, or exchange of domestic violence case/victim data. References to maintaining preventive records or identifying/maintaining records of minors are not clearly framed as a violence case data system or duty to collect/report domestic violence data as such.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no explicit requirement for gender mainstreaming, nor do they establish any gender mainstreaming mechanism (e.g., focal points, working groups) or integrate gender mainstreaming into planning/budgeting for domestic violence prevention/response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "17) ensure the organization of special training courses on the prevention of domestic violence for employees of internal affairs bodies;",
+      "rationale": "The framework explicitly provides for training by requiring internal affairs bodies to ensure the organization of special training courses on prevention of domestic violence for their employees.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "17) обеспечивают организацию специальных учебных курсов по вопросам профилактики бытового насилия для сотрудников органов внутренних дел;",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "1. Local representative bodies: 1) Excluded in accordance with the Law of the RK dated 03.07.13 No. 124-V (see old edition) 2) approve and monitor the execution of local budgets with regard to expenditures for the prevention of domestic violence; 3) facilitate the observance by citizens and organizations of the provisions of this Law.\n2) ensures monitoring of the analysis conducted by local executive bodies of the needs of students and pupils who have been subjected to domestic violence in the provision of special social services in accordance with the standards for the provision of special social services;",
+      "rationale": "The framework includes operative monitoring functions related to implementation: local representative bodies approve and monitor execution of local budgets for domestic violence prevention, and the authorized education body ensures monitoring of analysis conducted by local executive bodies regarding needs of students subjected to domestic violence for special social services.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Местные представительные органы: 1) Исключен в соответствии с Законом РК от 03.07.13 г. № 124-V (см. стар. ред.) 2) утверждают и контролируют исполнение местных бюджетов в части расходов на профилактику бытового насилия; 3) содействуют исполнению гражданами и организациями норм настоящего Закона.\n\n2) обеспечивает ведение мониторинга за проведением местными исполнительными органами анализа потребностей обучающихся и воспитанников, подвергшихся бытовому насилию, в предоставлении специальных социальных услуг в соответствии со стандартами оказания специальных социальных услуг;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "3. Financing of the activities of assistance organizations is carried out at the expense of budgetary funds and other sources not prohibited by the legislation of the Republic of Kazakhstan.",
+      "rationale": "The framework provides for financing of assistance organizations (which deliver victim services) through budgetary funds and other lawful sources, indicating a funding provision for implementation of response services.",
+      "coverage": "Referenced only",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.52,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.52
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Финансирование деятельности организации по оказанию помощи осуществляется за счет бюджетных средств и иных источников, не запрещенных законодательством Республики Казахстан.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "2) organize the provision of necessary psychological, pedagogical, medical, legal assistance to victims, and if necessary refer them to healthcare organizations for medical care and further rehabilitation;\n3) provide temporary accommodation to victims in accordance with their capacity; 3-1) provide special social services to victims, and also apply on their behalf to local executive bodies of districts, cities of regional significance with a request for the provision of a guaranteed and (or) additional volume of special social services provided in excess of the guaranteed volume;",
+      "rationale": "The law establishes “assistance organizations” that receive victims and organize/provide multiple forms of assistance (psychological/pedagogical/medical/legal) and temporary accommodation, which constitutes an integrated/multi-service victim-support mechanism in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) организуют предоставление необходимой психологической, педагогической, медицинской, юридической помощи потерпевшим, при необходимости направляют их в организации здравоохранения для оказания медицинской помощи и дальнейшей реабилитации;\n\n3) в соответствии с возможностями предоставляют временное проживание потерпевшим; 3-1) оказывают потерпевшим специальные социальные услуги, а также обращаются в их интересах в местные исполнительные органы районов, городов областного значения с заявлением о предоставлении гарантированного и (или) дополнительного объема специальных социальных услуг, предоставляемых сверх гарантированного объема;",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "6) consider statements and reports on facts of domestic violence or threats of their commission with on-site visits and take measures to suppress them;",
+      "rationale": "The framework assigns internal affairs bodies responsibility to consider statements and reports of domestic violence or threats and take suppression measures, which is an operative reporting/complaint-receiving mechanism (even though no hotline is specified).",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "6) рассматривают заявления и сообщения о фактах бытового насилия или об угрозе их совершения с выездом на место и принимают меры по их пресечению;",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "3) provide temporary accommodation to victims in accordance with their capacity; 3-1) provide special social services to victims, and also apply on their behalf to local executive bodies of districts, cities of regional significance with a request for the provision of a guaranteed and (or) additional volume of special social services provided in excess of the guaranteed volume;",
+      "rationale": "Assistance organizations are mandated to provide temporary accommodation to victims, which is an operative provision for shelter/safe accommodation as part of victim support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) в соответствии с возможностями предоставляют временное проживание потерпевшим; 3-1) оказывают потерпевшим специальные социальные услуги, а также обращаются в их интересах в местные исполнительные органы районов, городов областного значения с заявлением о предоставлении гарантированного и (или) дополнительного объема специальных социальных услуг, предоставляемых сверх гарантированного объема;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "2) organize the provision of necessary psychological, pedagogical, medical, legal assistance to victims, and if necessary refer them to healthcare organizations for medical care and further rehabilitation;",
+      "rationale": "Assistance organizations are tasked to organize provision of necessary legal assistance to victims, which is an operative legal-assistance service for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) организуют предоставление необходимой психологической, педагогической, медицинской, юридической помощи потерпевшим, при необходимости направляют их в организации здравоохранения для оказания медицинской помощи и дальнейшей реабилитации;",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1) provide narcological, psychological, psychiatric, therapeutic and preventive assistance and conduct medical rehabilitation of victims and persons who have committed domestic violence;",
+      "rationale": "Healthcare organizations are assigned responsibility to provide various forms of medical/therapeutic assistance and medical rehabilitation to victims of domestic violence, constituting violence-linked health services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) оказывают наркологическую, психологическую, психиатрическую, лечебно-профилактическую помощь и проводят медицинскую реабилитацию потерпевших и лиц, совершивших бытовое насилие;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2) organize the provision of necessary psychological, pedagogical, medical, legal assistance to victims, and if necessary refer them to healthcare organizations for medical care and further rehabilitation;\n1) provide narcological, psychological, psychiatric, therapeutic and preventive assistance and conduct medical rehabilitation of victims and persons who have committed domestic violence;",
+      "rationale": "The framework provides psychological assistance to victims through assistance organizations and requires healthcare organizations to provide psychological/psychiatric assistance to victims, meeting the criterion for psychosocial/psychological support services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) организуют предоставление необходимой психологической, педагогической, медицинской, юридической помощи потерпевшим, при необходимости направляют их в организации здравоохранения для оказания медицинской помощи и дальнейшей реабилитации;\n\n1) оказывают наркологическую, психологическую, психиатрическую, лечебно-профилактическую помощь и проводят медицинскую реабилитацию потерпевших и лиц, совершивших бытовое насилие;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, or spiritual counselling/support services for victims; only psychological/medical/legal and other secular services are described.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "2) organize the provision of necessary psychological, pedagogical, medical, legal assistance to victims, and if necessary refer them to healthcare organizations for medical care and further rehabilitation;",
+      "rationale": "The assistance-organizations provision includes referral for medical care and further rehabilitation for victims, which constitutes an operative longer-term recovery/rehabilitation support element (though limited in scope to rehabilitation-related support).",
+      "coverage": "Substantive",
+      "confidence": 0.68,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.68
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) организуют предоставление необходимой психологической, педагогической, медицинской, юридической помощи потерпевшим, при необходимости направляют их в организации здравоохранения для оказания медицинской помощи и дальнейшей реабилитации;",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "4) conduct psychocorrectional programs with persons who have committed domestic violence;",
+      "rationale": "Assistance organizations are tasked to conduct psychocorrectional programs with persons who have committed domestic violence, which is an operative perpetrator-focused behaviour-change/intervention programme.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) проводят психокоррекционные программы с лицами, совершившими бытовое насилие;",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "6) carry out legal education work on issues of prevention of domestic violence;",
+      "rationale": "The policy assigns assistance organizations a role to conduct legal education work specifically on issues of prevention of domestic violence, which is an information/education activity explicitly linked to preventing domestic violence (a form of violence that includes violence against women).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "6) осуществляют праворазъяснительную работу по вопросам профилактики бытового насилия;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss prevention of domestic violence and related legal education, but they do not explicitly require or describe information/education/awareness activities about gender equality, equal rights of women and men, or women's rights, nor do they link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions \"legal education work on issues of prevention of domestic violence,\" it does not specify dissemination or education about laws, regulations, policies, or legal protections related to violence against women/domestic violence. Under the coding rules, general legal education without specifying that it concerns relevant laws/policies is insufficient.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The education authority is tasked with developing programs and methods aimed at forming law-abiding behavior of students, but the candidate sentences do not explicitly link educational institutions/curricula/programs to preventing violence against women (or domestic violence). Therefore, education is not explicitly identified as a VAW prevention measure in the provided text.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include prevention measures and offender-focused interventions (e.g., psychocorrectional programs for persons who committed domestic violence), but they do not explicitly describe primary prevention activities that engage men and boys as a target group to prevent violence against women or to change masculinities/gender norms.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "3) jointly with assistance organizations organize and conduct activities for the prevention of domestic violence and rehabilitation of victims.",
+      "rationale": "The law provides for joint prevention and rehabilitation activities carried out together with “assistance organizations,” which are defined as legal entities providing services to victims. This constitutes an operative provision authorising collaboration with non-state service organisations in the response/prevention framework.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "3) совместно с организациями по оказанию помощи организуют и проводят мероприятия по профилактике бытового насилия и реабилитации потерпевших.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural leaders, nor do they establish any mechanism for engaging such actors in prevention of or response to domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "4) develops and introduces into the practice of educational organizations programs and methods aimed at forming law-abiding behavior of students and pupils of educational organizations.",
+      "rationale": "The framework assigns a role connected to educational organisations by providing for the development and introduction into educational organisations of programmes and methods aimed at forming law-abiding behaviour of students/pupils, within the law on prevention of domestic violence. This is an operative provision linking education institutions to prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "4) разрабатывает и внедряет в практику работы организаций образования программы и методики, направленные на формирование законопослушного поведения обучающихся и воспитанников организаций образования.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference in the candidate sentences concerns the application of ratified international treaties’ rules over conflicting domestic provisions. This does not establish cooperation or collaboration with international organisations on VAW/domestic violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations, journalists, broadcasters, or any media-related engagement mechanism for prevention/response to domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the law defines “subjects of prevention” broadly to include organisations and citizens and allows reports from natural/legal persons, the coding rules exclude inferring community engagement merely from reporting/compliance provisions. The candidate sentences do not establish a community participation/mobilisation mechanism or identify communities/public as partners in prevention/response.",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not specifically identify businesses, employers, private-sector actors, or public-private partnerships as participants in domestic violence prevention or response. General references to “legal persons” are not framed as private-sector engagement mechanisms for VAW/domestic violence.",
+      "coverage": null,
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "1. Local representative bodies: 1) Excluded in accordance with the Law of the RK dated 03.07.13 No. 124-V (see old edition) 2) approve and monitor the execution of local budgets with regard to expenditures for the prevention of domestic violence; 3) facilitate the observance by citizens and organizations of the provisions of this Law.",
+      "rationale": "The policy explicitly assigns local representative bodies responsibility to approve and monitor execution of local budgets for expenditures related to domestic violence prevention, which constitutes an explicit local government budget source/role.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Местные представительные органы: 1) Исключен в соответствии с Законом РК от 03.07.13 г. № 124-V (см. стар. ред.) 2) утверждают и контролируют исполнение местных бюджетов в части расходов на профилактику бытового насилия; 3) содействуют исполнению гражданами и организациями норм настоящего Закона.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention \"budgetary funds\" generally and discuss local budgets, but do not explicitly identify national/central government budget funding as a source.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "2. If an international treaty ratified by the Republic of Kazakhstan establishes rules other than those contained in this Law, the rules of the international treaty shall apply.",
+      "rationale": "The policy references international treaties ratified by Kazakhstan as prevailing over the law’s rules, indicating an international legal mechanism as part of the framework (international involvement), which meets the coding rule allowing international institutions/mechanisms as part of the legal foundation.",
+      "coverage": "Referenced only",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Если международным договором, ратифицированным Республикой Казахстан, установлены иные правила, чем те, которые содержатся в настоящем Законе, то применяются правила международного договора.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "3. Financing of the activities of assistance organizations is carried out at the expense of budgetary funds and other sources not prohibited by the legislation of the Republic of Kazakhstan.",
+      "rationale": "The policy states that financing is carried out at the expense of budgetary funds and \"other sources not prohibited\" by law, which explicitly provides for additional (non-specified) legal funding sources beyond budgets.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Финансирование деятельности организации по оказанию помощи осуществляется за счет бюджетных средств и иных источников, не запрещенных законодательством Республики Казахстан.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss local budgets and local executive bodies (districts/cities of regional significance) but do not explicitly mention provincial/regional government budgets as a distinct funding source.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 24,
+    "resolved": 24,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,941 @@
+{
+  "policy_file": "MYS_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T17:02:25.961973+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(a) in the definition of \"domestic violence\", by inserting after paragraph (e) the following paragraphs: \"(ea) dishonestly misappropriating the victim's property which causes the victim to suffer distress due to financial loss;\n(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph",
+      "rationale": "The text is an amendment to the Domestic Violence Act and includes operative provisions that expand the statutory definition of “domestic violence” and create/enforce emergency protection orders in domestic-violence complaints, which are legal remedies and obligations.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) in the definition of “domestic violence”, by inserting after paragraph (e) the following paragraphs: “(ea) dishonestly misappropriating the victim’s property which causes the victim to suffer distress due to financial loss;\n\n(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the framework repeatedly refers to “domestic violence” and related protection-order procedures, but does not mention sexual violence/assault/rape/sexual abuse/sexual harassment or otherwise indicate that sexual violence is covered as a category.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(2) Any person who willfully contravenes an emergency protection order by using violence on a protected person shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding four thousand ringgit or to imprisonment for a term not exceeding one year or to both.",
+      "rationale": "The operative provisions address the use of “violence” against a protected person in the context of contravening an emergency protection order, which constitutes substantive coverage of physical violence within the domestic-violence protection framework.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Any person who willfully contravenes an emergency protection order by using violence on a protected person shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding four thousand ringgit or to imprisonment for a term not exceeding one year or to both.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not use terms such as psychological/emotional/mental violence or coercive control, nor do they otherwise classify psychological violence as a covered form; references to threats/distress appear only within the domestic-violence definition amendment but are not explicitly framed as psychological violence in the provided text.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(a) in the definition of \"domestic violence\", by inserting after paragraph (e) the following paragraphs: \"(ea) dishonestly misappropriating the victim's property which causes the victim to suffer distress due to financial loss;",
+      "rationale": "The operative definition of “domestic violence” is expanded to include dishonest misappropriation of the victim’s property causing distress due to financial loss, which is a form of economic/financial abuse with legal consequences under the domestic-violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) in the definition of “domestic violence”, by inserting after paragraph (e) the following paragraphs: “(ea) dishonestly misappropriating the victim’s property which causes the victim to suffer distress due to financial loss;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention child/early marriage, FGM/cutting, honour crimes, female infanticide, or similar harmful practices, nor any operative measures addressing them.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide, gender-motivated killing of women, or any homicide aggravation/monitoring provisions related to lethal violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on domestic-violence definitions and protection-order procedures and do not mention trafficking in persons/human trafficking or trafficking victims/services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of sexual exploitation, sexual slavery, forced prostitution, or any trafficking/exploitation provisions with a sexual nexus in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "(ec) communicating with the victim, or communicating about the victim to a third person, with intent to insult the modesty of the victim through any means, electronic or otherwise;\";",
+      "rationale": "The operative amendment to the definition of “domestic violence” includes communicating with or about the victim with intent to insult the victim’s modesty “through any means, electronic or otherwise,” which explicitly recognizes an electronic/digital modality of abuse within the legal definition.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "(ec) communicating with the victim, or communicating about the victim to a third person, with intent to insult the modesty of the victim through any means, electronic or otherwise;”;",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(1) Any person who willfully contravenes an emergency protection order or any provision of the order shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding two thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+      "rationale": "The text establishes a criminal offence and specifies criminal sanctions (fine and/or imprisonment) for willfully contravening an emergency protection order, which is a legal consequence tied to domestic-violence-related protective measures.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Any person who willfully contravenes an emergency protection order or any provision of the order shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding two thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph\n(8) An emergency protection order shall be valid for the period of seven days from the date of issuance of the order, and enforceable when a copy of the order is served on the person against whom the order is made in accordance with\n(1) Any person who willfully contravenes an emergency protection order or any provision of the order shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding two thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+      "rationale": "The framework provides an emergency protection order mechanism, specifying an issuing authority (authorized social welfare officer), a defined duration (seven days), and a defined criminal consequence for breach (offence with fine/imprisonment).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph\n\n(8) An emergency protection order shall be valid for the period of seven days from the date of issuance of the order, and enforceable when a copy of the order is served on the person against whom the order is made in accordance with\n\n(1) Any person who willfully contravenes an emergency protection order or any provision of the order shall be guilty of an offence and shall, on conviction, be liable to a fine not exceeding two thousand ringgit or to imprisonment for a term not exceeding six months or to both.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference police roles in serving orders and informing victims, but do not designate or mandate any specialised unit/desk/division within police services for handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention courts in relation to protection orders and rehabilitation referrals, but do not establish a specialised court/chamber, designate specialised judicial officers, or mandate an expedited/specialised procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence definitions and protection-order procedures, but do not expressly criminalise marital rape, remove a spousal exemption for sexual offences, or state that rape/sexual assault provisions apply within marriage/intimate partnerships.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe procedures for issuing, forwarding, serving, and recording emergency protection orders, and define roles (e.g., social welfare officer, Director General, police officer). While they involve interactions between social welfare officers and police for service of orders, they do not establish a formal cross-agency coordination mechanism (e.g., committee, task force, integrated network, designated coordinating body) for implementing prevention/protection/response to violence against women, nor do they generally require agencies to coordinate beyond these case-processing steps.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(1) The authorized social welfare officer shall maintain a record of all applications for emergency protection orders and emergency protection orders issued by the authorized social welfare officer under this Act.\n(2) The record shall contain—\n(a) the names, gender and relationship of the parties;\n(b) the domestic violence alleged, whether it involved any weapon, or resulted in personal injuries and whether the injuries inflicted required medical treatment; and\n(c) the effective date and terms of each order issued.",
+      "rationale": "The framework assigns an explicit duty to an authorized social welfare officer to maintain records of all applications for emergency protection orders and orders issued, and specifies required data elements (including names, gender, relationship, allegations, injuries, and order terms). This constitutes mandated collection/recording of case-related information.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) The authorized social welfare officer shall maintain a record of all applications for emergency protection orders and emergency protection orders issued by the authorized social welfare officer under this Act.\n\n(2) The record shall contain—\n\n(a) the names, gender and relationship of the parties;\n\n(b) the domestic violence alleged, whether it involved any weapon, or resulted in personal injuries and whether the injuries inflicted required medical treatment; and\n\n(c) the effective date and terms of each order issued.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming, gender mainstreaming mechanisms, or integrating gender mainstreaming into planning/budgeting/service delivery. References to recording gender as a data field do not establish gender mainstreaming as an institutional mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no provisions mandating or providing for training, technical guidance, or capacity building for implementing officials or service providers. They describe procedural duties (issuing/serving orders, recordkeeping, informing victims) but not training requirements.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any monitoring and evaluation mechanism, reporting requirement for assessing implementation, or a responsible body for evaluating the law’s implementation or service delivery. Recordkeeping requirements alone are not framed as monitoring/evaluation of implementation.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention funding, budget allocation, dedicated funds, or resource requirements for implementing violence against women response or prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences describe emergency protection orders, service of orders, record-keeping, and referral to a rehabilitation programme, but do not establish/mandate/recognise any integrated or multidisciplinary victim service mechanism (e.g., one-stop centre) coordinating multiple services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph\n(3) An application for an emergency protection order shall be made ex-parte by—",
+      "rationale": "The text provides an operative mechanism for victims to seek assistance via an ex parte application process for an emergency protection order in response to a complaint of domestic violence, including specifying who may make the application (victim, counsel, etc.). This constitutes a designated help-seeking/reporting pathway within the legal framework (even though it is not a hotline).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) A social welfare officer duly authorized in writing by the Director General may, in an application involving a complaint of domestic violence referred to in paragraph\n\n(3) An application for an emergency protection order shall be made ex-parte by—",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(c) prohibiting the person against whom the order is made from entering any protected person's safe place, shelter, place of residence, shared residence or alternative residence, as the case may be.",
+      "rationale": "An operative provision authorises an emergency protection order to prohibit entry into a protected person’s \"safe place\" and explicitly references \"shelter\" among protected locations, indicating recognition of shelter/safe accommodation as part of protection for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.73,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.73
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) prohibiting the person against whom the order is made from entering any protected person’s safe place, shelter, place of residence, shared residence or alternative residence, as the case may be.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text allows applications to be made by the victim’s counsel, it does not establish or guarantee legal aid/assistance for victims, identify victims as eligible for legal aid, or impose any duty on an authority to provide legal assistance.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences mention whether injuries required medical treatment only as information to be recorded, but do not provide or require medical examination, treatment, referral, or any health-sector response for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially related content is referral to a \"rehabilitation programme,\" but the text does not specify psychosocial/psychological counselling, trauma support, or mental-health services for victims/survivors, nor assign such responsibilities to relevant professionals.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious or spiritual counselling, faith-based guidance, or any role for religious institutions/personnel in supporting victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "(b) by substituting for subsection (1) the following subsection: \"(1) The court may, in an application in which a protection order is sought, in addition to issuing a protection order, make an order that one or more of the parties to the dispute be referred to a rehabilitation programme, provided that an order to refer the victim to a rehabilitation programme shall be made only with the consent of the victim.\";\n(f) by substituting for subsection (4) the following subsection: \"(4) In this section, \"rehabilitation programme\" means the programme provided by the Ministry responsible for welfare services for the purposes of family and community development.\".",
+      "rationale": "The framework authorises the court to refer parties (including the victim, with consent) to a \"rehabilitation programme\" and defines that programme as one provided by the Ministry responsible for welfare services, indicating an operative longer-term rehabilitation/support measure connected to domestic-violence proceedings.",
+      "coverage": "Substantive",
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) by substituting for subsection (1) the following subsection: “(1) The court may, in an application in which a protection order is sought, in addition to issuing a protection order, make an order that one or more of the parties to the dispute be referred to a rehabilitation programme, provided that an order to refer the victim to a rehabilitation programme shall be made only with the consent of the victim.”;\n\n(f) by substituting for subsection (4) the following subsection: “(4) In this section, “rehabilitation programme” means the programme provided by the Ministry responsible for welfare services for the purposes of family and community development. ”.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(b) by substituting for subsection (1) the following subsection: \"(1) The court may, in an application in which a protection order is sought, in addition to issuing a protection order, make an order that one or more of the parties to the dispute be referred to a rehabilitation programme, provided that an order to refer the victim to a rehabilitation programme shall be made only with the consent of the victim.\";",
+      "rationale": "The court is authorised, in protection-order proceedings, to refer \"one or more of the parties to the dispute\" to a rehabilitation programme; this can include the respondent/perpetrator, constituting an operative perpetrator-facing rehabilitation/intervention option (even though not explicitly labelled as a perpetrator programme).",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(b) by substituting for subsection (1) the following subsection: “(1) The court may, in an application in which a protection order is sought, in addition to issuing a protection order, make an order that one or more of the parties to the dispute be referred to a rehabilitation programme, provided that an order to refer the victim to a rehabilitation programme shall be made only with the consent of the victim.”;",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe amendments establishing emergency protection orders, procedural requirements, victim notification about case status, and referral to rehabilitation programmes. None of the sentences explicitly require or provide public information, awareness-raising, communication, campaigns, or education activities directed at violence against women (or domestic violence) as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern domestic violence definitions, protection order procedures, victim notifications, and rehabilitation programme referrals. There is no operative provision requiring information/education/awareness activities about gender equality or women's rights, nor any explicit link of such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes provisions about informing the victim on investigation status and protection order application status, it does not provide for dissemination or public education/awareness about laws and policies concerning violence against women. The victim-notification provisions are case-specific service/response measures, not primary prevention dissemination of VAW laws/policies to the public or communities.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention education systems, schools, curricula, educational institutions, or improving education quality as measures to prevent violence against women. References to a 'rehabilitation programme' are not framed as formal education-sector prevention and are tied to court orders in protection-order proceedings rather than education-based primary prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no provisions establishing prevention activities that engage men or boys, address masculinities or harmful gender norms, or otherwise target men/boys as part of preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences describe procedural and substantive amendments related to domestic violence definitions, protection orders, social welfare officers, police service of orders, court powers, and rehabilitation programmes. None of the candidate sentences mention civil society organisations or NGOs, nor establish any mechanism for collaboration with them in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, there is no reference to religious organisations/leaders or traditional/cultural organisations/leaders, and no operative provision establishing engagement with such actors for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of schools, universities, or other education institutions, and do not assign any VAW-related role or collaboration mechanism involving education institutions.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention international organisations, technical assistance, or any cooperation mechanism with international/regional bodies related to violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of media organisations/actors, public awareness campaigns via media, or any operative provision establishing media engagement concerning violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on protection-order procedures and institutional roles (social welfare officers, police, courts) and do not establish community/public participation, mobilisation, or collaboration mechanisms for preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference employers, businesses, private-sector actors, or any public-private partnership mechanism related to violence against women prevention or response.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention any funding or budget source, let alone a local government budget. The excerpts focus on legal amendments regarding protection orders, rehabilitation programmes, and procedural matters.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference any national government budget, appropriations, or funding allocations. Mention of a programme being provided by a Ministry does not specify a budget source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions international assistance, donors, UN agencies, foreign governments, development partners, or any other international support mechanism. The text is purely domestic legal amendments and institutional references.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not identify any funding/budget sources from other legal sources (e.g., earmarked funds, levies, fines as a funding stream, trust funds, or other legally mandated financing). They describe legal procedures and offences/fines as penalties, not as budget sources.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention provincial/state government budgets as a funding source. References to State Directors of Social Welfare are administrative definitions, not budget provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 11,
+    "resolved": 11,
+    "rate": 1.0
+  }
+}

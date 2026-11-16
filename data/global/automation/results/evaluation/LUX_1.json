@@ -1,0 +1,939 @@
+{
+  "policy_file": "LUX_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:17:15.126723+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(1) In the context of its missions of preventing offences and protecting persons, the Police, with the authorisation of the State Prosecutor, expels from their home and its appurtenances persons against whom there are indications that they are preparing to commit against a close person with whom they cohabit an offence against life or physical integrity, or that they are preparing to commit again against that person, already a victim, an offence against life or physical integrity.\nThe expression \"service for assistance to victims of domestic violence\" refers to any private or public law organisation whose purpose is to assist, guide and advise persons who are victims of domestic violence by actively seeking contact with them.",
+      "rationale": "The text is an operative law explicitly on domestic violence, establishing police expulsion powers to protect cohabiting close persons and defining/organizing victim assistance services for victims of domestic violence, which are substantive legal measures and institutional/service provisions addressing domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Ier.\n\nEst visé par l’expression «service d’assistance aux victimes de violence domestique» tout organisme de droit privé ou public dont l’objet consiste à assister, guider et conseiller des personnes victimes de violence domestique en recherchant activement leur contact.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, there is no explicit mention of sexual violence, rape, sexual assault/abuse, or sexual harassment, nor any operative definition/classification indicating sexual violence is covered.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Shall be punished by imprisonment of six months to five years and a fine of 251 euros to 5,000 euros, whoever has willfully inflicted injuries or struck blows",
+      "rationale": "The Penal Code provisions shown criminalize physical assault/bodily harm (willfully inflicted injuries or struck blows), which is a substantive legal prohibition addressing physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Sera puni d’un emprisonnement de six mois à cinq ans et d’une amende de 251 euros à 5.000 euros, quiconque aura volontairement fait des blessures ou porté des coups 1° au conjoint ou conjoint divorcé, à la personne avec laquelle il vit ou a vécu habituellement; 2° à un ascendant légitime ou naturel ou ses père ou mère adoptifs;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "them a behavior that seriously harms their mental health and thus makes any encounter with them intolerable, the president of the district court orders, upon the request of the person concerned, all or part of the injunctions or prohibitions listed below, on condition that they do not go against fundamental and legitimate interests of the defendant party:",
+      "rationale": "The civil procedure provision allows court-ordered injunctions/prohibitions where a person’s behavior seriously harms a close person’s mental health, creating operative protective remedies that substantively address psychological harm/abuse.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "encontre un comportement qui porte gravement atteinte à sa santé psychique et lui rend ainsi intolérable toute rencontre avec elle, le président du tribunal d’arrondissement prononce, sur la demande de la personne concernée, tout ou partie des injonctions ou interdictions énumérées ci-après, à condition qu’elles ne vont pas à l’encontre d’intérêts fondamentaux et légitimes de la partie défenderesse:",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention economic violence/abuse, financial deprivation, economic exploitation, or neglect as a form of violence, nor do they link economic deprivation to violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions child/early marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor any operative prevention/protection measures specific to such practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish femicide-specific aggravation, monitoring, or prevention mechanisms.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of trafficking in persons/human trafficking or trafficking victims, and no trafficking-specific criminalization or protection measures are shown.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any sexual-exploitation nexus in exploitation/violence provisions.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of cyber/online/digital violence, cyber harassment, cyberbullying, online sexual exploitation, or similar technology-facilitated forms of violence in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Shall be punished by imprisonment of six months to five years and a fine of 251 euros to 5,000 euros, whoever has willfully inflicted injuries or struck blows",
+      "rationale": "The candidate sentences amend the Penal Code to provide imprisonment and fines for willfully inflicting injuries/striking blows against a spouse or other close/vulnerable persons, establishing criminal penalties for at least one form of violence relevant to VAW (physical violence) with specified sanctions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Sera puni d’un emprisonnement de six mois à cinq ans et d’une amende de 251 euros à 5.000 euros, quiconque aura volontairement fait des blessures ou porté des coups 1° au conjoint ou conjoint divorcé, à la personne avec laquelle il vit ou a vécu habituellement; 2° à un ascendant légitime ou naturel ou ses père ou mère adoptifs;",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "expulsion measure based on article I of the law of 8 September 2003 on domestic violence, he or she may, by simple application, request the president of the district court to pronounce against the expelled person a prohibition of return to the dwelling for a maximum period of three months following the expiration of the expulsion measure, and this without regard to any real or personal rights of the expelled person in relation to the dwelling.\n(6) The expulsion measure ends automatically at 17.00 hours, on the 10th day following that of its entry into force, subject to the provisions of article 1017-2 of the new Code of Civil Procedure.\nIn addition, the Police has all keys giving access to the home and its appurtenances handed over and notifies the person concerned that if he or she enters or attempts to enter his or her home or its appurtenances notwithstanding the expulsion measure, he or she is liable to the criminal sanctions provided for by article 439 of the Criminal Code.\n\"Shall be punished by imprisonment of six months to five years and a fine of 501 euros to 5,000 euros, whoever has entered or attempted to enter a house, apartment, room or dwelling inhabited by a person with whom he has cohabited, or their outbuildings, either by means of threats or violence against persons, or by means of breaking and entering, climbing or false keys, or even by means of keys if he acts in violation of an eviction measure governed by article I of the law of 8 September 2003 on domestic violence, an interim order provisionally allocating the common dwelling to his spouse, an order prohibiting him from returning to the domicile in accordance with article 1017-1 or 1017-7 of the new Code of Civil Procedure.\"",
+      "rationale": "The framework provides a protection mechanism: an expulsion measure with a defined duration (ends on the 10th day) and a court-issued prohibition of return for up to three months; it also specifies a consequence for breach by linking violation of the expulsion/prohibition to criminal sanctions under Criminal Code article 439, which itself specifies imprisonment and a fine for entering/attempting to enter in violation of such measures.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "mesure d’expulsion fondée sur l’article Ier de la loi du 8 septembre 2003 sur la violence domestique, elle peut, par simple requête, demander au président du tribunal d’arrondissement de prononcer à l’égard de la personne expulsée une interdiction de retour au domicile pour une période maximale de trois mois consécutive à l’expiration de la mesure d’expulsion, et ce sans égard aux éventuels droits réels ou personnels de la personne expulsée par rapport au domicile.\n\nSi cette personne, pour des motifs de fait ou de droit, n’est pas à même de se voir remettre une copie, et s’il n’y a aucune autre personne à même de recevoir la copie en lieu et place de la personne proche à protéger, mention en est faite.\n\nS’il ne peut ou ne veut fournir d’adresse, il est réputé faire une élection de domicile à l’administration communale du lieu du domicile, notamment pour les besoins des convocations et des notifications prévues aux articles 1017-3 et 1017-4 du nouveau Code de procédure civile et pour ceux de la signification d’une éventuelle assignation en vertu de l’article 1017-9 du nouveau Code de procédure civile, et la Police l’en informe.\n\n» 6°. L’article 439 est complété par un nouvel alinéa rédigé comme suit: «Sera puni d’un emprisonnement de six mois à cinq ans et d’une amende de 501 euros à 5.000 euros, celui qui se sera introduit ou aura tenté de s’introduire dans une maison, un appartement, une chambre ou un logement habités par une personne avec laquelle il a cohabité, ou leurs dépendances, soit à l’aide de menaces ou de violences contre les personnes, soit au moyen d’effraction, d’escalade ou de fausses clefs, soit même au moyen des clefs s’il agit en violation d’une mesure d’expulsion régie par l’article Ier de la loi du 8 septembre 2003 sur la violence domestique, d’une ordonnance de référé attribuant provisoirement le logement commun à son époux, d’une ordonnance lui interdisant le retour au domicile conformément à l’article 1017-1 ou 1017-7 du nouveau Code de procédure civile.»",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police powers (including expulsion) and communication with external victim assistance services, but do not designate or mandate any specialised unit/desk/division within the police service itself to handle VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "In the second part, in Book I, following title VII entitled \"Judicial intervention regarding the rights of spouses\", a new title VII bis entitled \"Judicial intervention in cases of domestic violence\" is inserted as follows:\nThe application is ruled upon urgently by order of the president.",
+      "rationale": "The framework creates a specific judicial procedure for domestic violence by inserting a dedicated title on “Judicial intervention in cases of domestic violence” into the Code of Civil Procedure and provides that applications under this procedure are ruled upon urgently by order of the president, indicating an expedited/special procedure for such cases.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Dans la deuxième partie, au livre Ier, à la suite du titre VII intitulé « De l’intervention de justice quant aux droits des époux », est inséré un nouveau titre VII bis intitulé « De l’intervention de justice en cas de violence domestique » libellé comme suit:\n\nIl est statué d’urgence sur la demande par ordonnance du président.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address threats, physical assaults/injuries, expulsion measures, and related procedural provisions, but do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a spousal exemption for sexual violence. References to Penal Code article numbers do not, in the provided sentences, establish applicability of sexual-offence provisions to spouses.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "A cooperation committee between professionals in the field of combating violence is hereby created, composed of representatives of competent state authorities for the implementation of this law as well as representatives of approved domestic violence victim assistance services, responsible for centralizing and studying the statistics referred to in the preceding article, examining the implementation and any problems of practical application of Articles I to II of this law, Articles 1017-1 to 1017-12 of the new Code of Civil Procedure and Article 3-1 of the Code of Criminal Instruction and submitting to the Government the proposals it deems useful.",
+      "rationale": "The text creates a formal multi-stakeholder “cooperation committee” composed of representatives of competent state authorities and approved victim assistance services, with defined responsibilities related to implementation issues and proposals to government, which constitutes an institutional coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Il est créé un comité de coopération entre les professionnels dans le domaine de la lutte contre la violence, composé de représentants d’instances étatiques compétentes pour la mise en oeuvre de la présente loi ainsi que de représentants de services d’assistance aux victimes de violence domestique agréés, chargé de centraliser et d’étudier les statistiques visées à l’article précédent, d’examiner la mise en œuvre et les éventuels problèmes d’application pratique des articles Ier à II de la présente loi, des articles 1017-1 à 1017-12 du nouveau Code de procédure civile et de l’article 3-1 du Code d’instruction criminelle et de soumettre au Gouvernement les propositions qu’il juge utile.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The Minister of Justice, the Police, the Public Prosecutor's Office, the services for assistance to victims of domestic violence establish each year statistics broken down by sex, age and relationship between perpetrator and victim and indicating for each heading the existence or absence of a cohabitation situation between the perpetrator and the victim, each as far as it is concerned, on the number of complaints, denunciations, expulsion measures and other types of police intervention, social interventions, prosecutions and convictions for the offences referred to in the following articles:\nA cooperation committee between professionals in the field of combating violence is hereby created, composed of representatives of competent state authorities for the implementation of this law as well as representatives of approved domestic violence victim assistance services, responsible for centralizing and studying the statistics referred to in the preceding article, examining the implementation and any problems of practical application of Articles I to II of this law, Articles 1017-1 to 1017-12 of the new Code of Civil Procedure and Article 3-1 of the Code of Criminal Instruction and submitting to the Government the proposals it deems useful.",
+      "rationale": "The framework assigns specific entities (Minister of Justice, Police, Public Prosecutor’s Office, victim assistance services) a duty to establish annual statistics on domestic violence-related complaints, interventions, prosecutions and convictions, and creates a committee responsible for centralizing and studying those statistics—meeting the requirement to mandate collection/management of violence-related data.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Le Ministre de la Justice, la Police, le Ministère public, les services d’assistance aux victimes de violence domestique établissent chaque année des statistiques ventilées par sexe, âge et relation entre auteur et victime et indiquant pour chaque rubrique l’existence ou l’absence d’une situation de cohabitation entre l’auteur et la victime, chacun pour ce qui le concerne, sur le nombre de plaintes, dénonciations, mesures d’expulsion et autres types d’intervention policière, interventions sociales, poursuites et condamnations pour les infractions visées aux articles suivants:\n\nIl est créé un comité de coopération entre les professionnels dans le domaine de la lutte contre la violence, composé de représentants d’instances étatiques compétentes pour la mise en oeuvre de la présente loi ainsi que de représentants de services d’assistance aux victimes de violence domestique agréés, chargé de centraliser et d’étudier les statistiques visées à l’article précédent, d’examiner la mise en œuvre et les éventuels problèmes d’application pratique des articles Ier à II de la présente loi, des articles 1017-1 à 1017-12 du nouveau Code de procédure civile et de l’article 3-1 du Code d’instruction criminelle et de soumettre au Gouvernement les propositions qu’il juge utile.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention gender mainstreaming or establish any gender mainstreaming mechanism (e.g., focal points, working groups, mainstreaming requirements in planning/budgeting) for violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address coordination, victim assistance services, statistics, and procedural/legal measures, but do not explicitly mandate or provide for training, technical guidance, or capacity building for implementing personnel or service providers.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "A cooperation committee between professionals in the field of combating violence is hereby created, composed of representatives of competent state authorities for the implementation of this law as well as representatives of approved domestic violence victim assistance services, responsible for centralizing and studying the statistics referred to in the preceding article, examining the implementation and any problems of practical application of Articles I to II of this law, Articles 1017-1 to 1017-12 of the new Code of Civil Procedure and Article 3-1 of the Code of Criminal Instruction and submitting to the Government the proposals it deems useful.",
+      "rationale": "The framework establishes a cooperation committee tasked with examining implementation and practical application problems of the law and related provisions and submitting proposals to the Government, which functions as a formal mechanism for monitoring implementation (even if not labeled as “M&E”).",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "Il est créé un comité de coopération entre les professionnels dans le domaine de la lutte contre la violence, composé de représentants d’instances étatiques compétentes pour la mise en oeuvre de la présente loi ainsi que de représentants de services d’assistance aux victimes de violence domestique agréés, chargé de centraliser et d’étudier les statistiques visées à l’article précédent, d’examiner la mise en œuvre et les éventuels problèmes d’application pratique des articles Ier à II de la présente loi, des articles 1017-1 à 1017-12 du nouveau Code de procédure civile et de l’article 3-1 du Code d’instruction criminelle et de soumettre au Gouvernement les propositions qu’il juge utile.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no operative provision requiring allocation of budget/funding or establishing a funding mechanism for implementation of violence response or prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define a domestic violence victim assistance service and require it to collaborate with police/judicial/other state authorities, and create a cooperation committee to study statistics and implementation. However, none of the candidate sentences explicitly establish, mandate, or recognise an integrated/one-stop/multidisciplinary service mechanism providing or coordinating multiple services for women victims/survivors of violence; they describe collaboration and coordination generally rather than an integrated service mechanism.",
+      "coverage": null,
+      "confidence": 0.63,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.63
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police expulsion measures and police notification to a victim assistance service, plus annual statistics on complaints/denunciations. They do not establish a hotline/helpline or a designated reporting/complaint mechanism through which victims can report violence or seek emergency support; references to complaints are in the context of statistics rather than a victim-facing reporting service.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts address expulsion of the perpetrator from the home and court-ordered prohibitions/eviction from the residence, but do not mention shelters, safe houses, crisis accommodation, or any authority’s duty to provide temporary/emergency accommodation for victims. The only accommodation-related reference concerns the expelled person’s accommodation possibilities, not victim shelter.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions allow parties to be assisted/represented by a lawyer (and others) in proceedings, but do not establish or guarantee legal aid/legal assistance for victims of domestic violence, nor identify victims as eligible for publicly funded legal support. The victim assistance service is described as assisting/guiding/advising, but not specifically as providing legal assistance or legal aid.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention medical examination, treatment, health facilities, forensic services, or any health-sector response linked to victims/survivors of domestic violence. The victim assistance service is described in general terms (assist/guide/advise) without a health/medical component.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts define a domestic violence victim assistance service as assisting/guiding/advising victims and require collaboration with authorities, but do not explicitly provide psychosocial/psychological counselling, therapy, trauma support, or assign mental-health professionals to such roles. References to mental health appear only as a harm threshold for court orders, not as a service provision.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of religious leaders, pastoral care, spiritual counselling, or faith-based support services for victims in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate protection measures (expulsion, prohibitions) and the existence/operation of victim assistance services, but do not establish longer-term recovery/rehabilitation/reintegration supports (e.g., livelihood, training, economic support, long-term housing support) specifically for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts provide criminal penalties, expulsion/prohibition measures, and mention mediation as a prosecutorial option (with exclusions), but do not establish perpetrator intervention/rehabilitation/treatment/behaviour-change programmes or referrals to such programmes.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on police expulsion measures, victim assistance service coordination, judicial procedures, criminal penalties, and collection/centralization of statistics on domestic violence. None of the candidate sentences explicitly require or provide information, awareness-raising, communication, campaigns, or education activities directed at violence against women/domestic violence as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic-violence response mechanisms (police expulsion, victim assistance services, judicial orders, criminal code amendments) and statistics collection. They do not include operative provisions requiring information/education/awareness activities about gender equality or women’s rights, nor do they link any such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts set out and amend legal measures related to domestic violence (e.g., expulsion measures, criminal penalties, court procedures), they do not provide for dissemination, public legal-awareness, education, or communication activities about these VAW/domestic-violence laws or policies. The only “information” mentioned concerns police notifying victim assistance services and procedural notifications, not public education about laws/policies.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions education systems, schools, curricula, teaching materials, or education authorities/institutions as a measure to prevent violence against women. The text is limited to policing, judicial measures, criminal law amendments, victim assistance coordination, and statistics/committee functions.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no programmes, campaigns, training, or other prevention activities specifically engaging men or boys, nor any measures aimed at changing masculinities or harmful gender norms to prevent violence against women. The provisions instead concern enforcement, protection orders, victim services, and criminal penalties/statistics.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "A cooperation committee between professionals in the field of combating violence is hereby created, composed of representatives of competent state authorities for the implementation of this law as well as representatives of approved domestic violence victim assistance services, responsible for centralizing and studying the statistics referred to in the preceding article, examining the implementation and any problems of practical application of Articles I to II of this law, Articles 1017-1 to 1017-12 of the new Code of Civil Procedure and Article 3-1 of the Code of Criminal Instruction and submitting to the Government the proposals it deems useful.",
+      "rationale": "The policy creates a cooperation committee on combating violence that includes representatives of approved domestic violence victim assistance services alongside state authorities, establishing a formal mechanism for collaboration with non-state (potentially NGO/private-law) victim assistance organisations in implementation and monitoring activities (e.g., examining implementation and centralizing statistics).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Il est créé un comité de coopération entre les professionnels dans le domaine de la lutte contre la violence, composé de représentants d’instances étatiques compétentes pour la mise en oeuvre de la présente loi ainsi que de représentants de services d’assistance aux victimes de violence domestique agréés, chargé de centraliser et d’étudier les statistiques visées à l’article précédent, d’examiner la mise en œuvre et les éventuels problèmes d’application pratique des articles Ier à II de la présente loi, des articles 1017-1 à 1017-12 du nouveau Code de procédure civile et de l’article 3-1 du Code d’instruction criminelle et de soumettre au Gouvernement les propositions qu’il juge utile.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any collaboration mechanism with such actors in relation to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference schools, universities, or other education institutions, and do not assign them any role in prevention, awareness, research, referral, or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of international organisations or any operative provision establishing cooperation with international or regional bodies on domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no reference in the candidate sentences to media organisations/actors, media campaigns, or any mechanism for engaging media in prevention or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on police/judicial measures and collaboration with victim assistance services and associations, but do not establish community/public participation or community-based engagement mechanisms for prevention or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention businesses, employers, private-sector actors, or any partnership/obligation involving the private sector in preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention any funding or budget source, let alone a local/municipal government budget. References to municipal administration relate to domicile/notification procedures, not financing.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe institutional roles, procedures, penalties, and fee exemptions, but do not specify any national government budget allocation or funding source for implementation or services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no explicit mention of international assistance, donors, UN agencies, foreign governments, or other international organizations/partnerships supporting domestic violence measures. All referenced actors are domestic (police, ministers, courts, approved services).",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence identifies any funding or budget source from other legal sources (e.g., earmarked funds, levies, fines as funding streams, private sector funding, etc.). The text is about legal procedures and institutional arrangements, not financing.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention any provincial/regional government budget or any funding source attributable to a provincial tier of government.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

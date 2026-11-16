@@ -1,0 +1,967 @@
+{
+  "policy_file": "SVN_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T18:55:23.947305+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(1) This Act defines the concept of domestic violence, determines the role and tasks of state bodies, holders of public authorizations, providers of public services and other providers of services in the field of social welfare, long-term care, health, education and training, bodies of local self-government communities (hereinafter: bodies and organizations) and non-governmental organizations in dealing with domestic violence and determines measures for the protection of victims of domestic violence.\n(1) Domestic violence (hereinafter: violence) is prohibited.",
+      "rationale": "The text is from an act whose purpose includes defining domestic violence and establishing measures to protect victims, and it explicitly prohibits domestic violence in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ta zakon opredeljuje pojem nasilja v družini, določa vlogo in naloge državnih organov, nosilcev javnih pooblastil, izvajalcev javnih služb in drugih izvajalcev storitev na področju socialnega varstva, dolgotrajne oskrbe zdravstva, vzgoje in izobraževanja, organov samoupravnih lokalnih skupnosti (v nadaljnjem besedilu: organi in organizacije) in nevladnih organizacij pri obravnavanju nasilja v družini ter določa ukrepe za varstvo žrtev nasilja v družini.\n\n(1) Nasilje v družini (v nadaljnjem besedilu: nasilje) je prepovedano.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(2) Violence is any use of physical, sexual, psychological or economic violence by one family member (hereinafter: perpetrator of violence) against another family member (hereinafter: victim) or neglect or stalking of the victim regardless of age, gender or any other personal circumstance of the victim or perpetrator of violence, and corporal punishment of children.\n(4) Sexual violence is conduct of a sexual nature to which the victim does not consent, is forced into or does not understand its meaning due to their level of development, threats of using sexual violence, and public disclosure of sexual content about the victim.",
+      "rationale": "Sexual violence is explicitly included as a form of violence within the operative definition of domestic violence, and the act defines sexual violence as conduct of a sexual nature without consent/under coercion or lack of understanding, indicating substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Nasilje je vsaka uporaba fizičnega, spolnega, psihičnega ali ekonomskega nasilja enega družinskega člana (v nadaljnjem besedilu: povzročitelj nasilja) proti drugemu družinskemu članu (v nadaljnjem besedilu: žrtev) oziroma zanemarjanje ali zalezovanje žrtve ne glede na starost, spol ali katerokoli drugo osebno okoliščino žrtve ali povzročitelja nasilja, in telesno kaznovanje otrok.\n\n(4) Spolno nasilje so ravnanja s spolno vsebino, v katera žrtev ne privoli, je vanje prisiljena ali zaradi svoje stopnje razvoja ne razume njihovega pomena, grožnje z uporabo spolnega nasilja, ter javna objava spolnih vsebin o žrtvi.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(2) Violence is any use of physical, sexual, psychological or economic violence by one family member (hereinafter: perpetrator of violence) against another family member (hereinafter: victim) or neglect or stalking of the victim regardless of age, gender or any other personal circumstance of the victim or perpetrator of violence, and corporal punishment of children.\n(3) Physical violence is any use of physical force or threat of using physical force that compels the victim to do or omit something or to endure something or restricts their movement or communication and causes them pain, fear or humiliation, regardless of whether physical injuries have occurred.",
+      "rationale": "Physical violence is explicitly included as a covered form of violence in the operative definition, and it is specifically defined, which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Nasilje je vsaka uporaba fizičnega, spolnega, psihičnega ali ekonomskega nasilja enega družinskega člana (v nadaljnjem besedilu: povzročitelj nasilja) proti drugemu družinskemu članu (v nadaljnjem besedilu: žrtev) oziroma zanemarjanje ali zalezovanje žrtve ne glede na starost, spol ali katerokoli drugo osebno okoliščino žrtve ali povzročitelja nasilja, in telesno kaznovanje otrok.\n\n(3) Fizično nasilje je vsaka uporaba fizične sile ali grožnja z uporabo fizične sile, ki žrtev prisili, da kaj stori ali opusti ali da kaj trpi ali ji omejuje gibanje oziroma komuniciranje in ji povzroči bolečino, strah ali ponižanje, ne glede na to, ali so nastale telesne poškodbe.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(2) Violence is any use of physical, sexual, psychological or economic violence by one family member (hereinafter: perpetrator of violence) against another family member (hereinafter: victim) or neglect or stalking of the victim regardless of age, gender or any other personal circumstance of the victim or perpetrator of violence, and corporal punishment of children.\n(5) Psychological violence is conduct and dissemination of information by which the perpetrator of violence causes the victim fear, humiliation, feelings of inferiority, endangerment and other mental distress, even if committed using information and communication technology.",
+      "rationale": "Psychological violence is explicitly listed as a form of violence in the operative definition and is defined in an operative provision, meeting the substantive threshold.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Nasilje je vsaka uporaba fizičnega, spolnega, psihičnega ali ekonomskega nasilja enega družinskega člana (v nadaljnjem besedilu: povzročitelj nasilja) proti drugemu družinskemu članu (v nadaljnjem besedilu: žrtev) oziroma zanemarjanje ali zalezovanje žrtve ne glede na starost, spol ali katerokoli drugo osebno okoliščino žrtve ali povzročitelja nasilja, in telesno kaznovanje otrok.\n\n(5) Psihično nasilje so ravnanja in razširjanje informacij, s katerimi povzročitelj nasilja pri žrtvi povzroči strah, ponižanje, občutek manjvrednosti, ogroženosti in druge duševne stiske, tudi če so storjena z uporabo informacijsko komunikacijske tehnologije.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(2) Violence is any use of physical, sexual, psychological or economic violence by one family member (hereinafter: perpetrator of violence) against another family member (hereinafter: victim) or neglect or stalking of the victim regardless of age, gender or any other personal circumstance of the victim or perpetrator of violence, and corporal punishment of children.\n(6) Economic violence is unjustified control or restriction of the victim in disposing of income or managing property over which the victim independently disposes or manages, or unjustified restriction of disposal or management of common property of family members, unjustified non-fulfillment of financial or property obligations towards a family member or unjustified transfer of financial or property obligations to a family member.\n(7) Neglect is a form of violence when the perpetrator of violence omits due care for the victim who needs it due to illness, disability, age, developmental or other personal circumstances.",
+      "rationale": "Economic violence is explicitly included as a form of violence and is defined in operative text; neglect is also defined as a form of violence, satisfying the criterion’s requirement to address economic violence/exploitation/neglect as forms of violence with legal relevance.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Nasilje je vsaka uporaba fizičnega, spolnega, psihičnega ali ekonomskega nasilja enega družinskega člana (v nadaljnjem besedilu: povzročitelj nasilja) proti drugemu družinskemu članu (v nadaljnjem besedilu: žrtev) oziroma zanemarjanje ali zalezovanje žrtve ne glede na starost, spol ali katerokoli drugo osebno okoliščino žrtve ali povzročitelja nasilja, in telesno kaznovanje otrok.\n\n(6) Ekonomsko nasilje je neupravičeno nadzorovanje ali omejevanje žrtve pri razpolaganju z dohodki oziroma upravljanju s premoženjem, s katerim žrtev samostojno razpolaga oziroma upravlja ali neupravičeno omejevanje razpolaganja oziroma upravljanja s skupnim premoženjem družinskih članov, neupravičeno neizpolnjevanje finančnih oziroma premoženjskih obveznosti do družinskega člana ali neupravičeno prelaganje finančnih oziroma premoženjskih obveznosti na družinskega člana.\n\n(7) Zanemarjanje je oblika nasilja, kadar povzročitelj nasilja opušča dolžno skrb za žrtev, ki jo potrebuje zaradi bolezni, invalidnosti, starosti, razvojnih ali drugih osebnih okoliščin.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice; the excerpts focus on domestic violence definitions and protective measures without referencing these practices.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish any femicide-specific prevention/monitoring mechanism; they address domestic violence generally.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of human trafficking/trafficking in persons or trafficking victims; they address domestic violence and related procedures only.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While sexual violence and sexual abuse of children are mentioned, there is no reference to sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "(5) Psychological violence is conduct and dissemination of information by which the perpetrator of violence causes the victim fear, humiliation, feelings of inferiority, endangerment and other mental distress, even if committed using information and communication technology.",
+      "rationale": "The operative definition of psychological violence explicitly includes conduct committed using information and communication technology, which recognizes a technology-facilitated modality of violence within the legal definition.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(5) Psihično nasilje so ravnanja in razširjanje informacij, s katerimi povzročitelj nasilja pri žrtvi povzroči strah, ponižanje, občutek manjvrednosti, ogroženosti in druge duševne stiske, tudi če so storjena z uporabo informacijsko komunikacijske tehnologije.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions define domestic violence and set out protective/court measures (e.g., prohibitions, housing measures) and enforcement via fines for non-compliance with court decisions, plus references to prosecution/trial/execution of sanctions in training contexts. However, none of the candidate sentences define any form of violence against women as a criminal offence with an attached criminal sanction (imprisonment/criminal fine), nor do they even generally state that VAW is punishable by law. The only explicit penalty mentioned is a fine for violating a court-imposed measure, framed as enforcement of a court decision rather than criminalisation of the underlying violent act.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(1) The court may, to a perpetrator of violence who has physically injured the victim, or caused damage to their health, or otherwise unlawfully encroached upon their dignity or other personal rights, in particular:\n(3) Unless this law provides otherwise, the court imposes a measure from the first paragraph of this article for a maximum of 12 months.\n(1) Proceedings under this Act shall commence upon the victim's motion.\nIn the decision by which the court imposes a measure under this Act, it shall also impose a fine for the case where the perpetrator of violence does not act in accordance with the court's decision or violates the obligation from the fifth paragraph of Article 21 or the obligation from the fifth paragraph of Article 22 of this Act.",
+      "rationale": "The framework provides court-issued protective measures (e.g., prohibitions on entering/approaching/contacting) and specifies the issuing authority (court), duration (maximum 12 months, extendable), who may apply (proceedings commence upon the victim’s motion), and a defined consequence for breach (a fine imposed in the decision for non-compliance/violation). These elements satisfy the substantive coding requirements for a protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Sodišče lahko povzročitelju nasilja, ki je žrtev telesno poškodoval, ali ji je prizadejal škodo na zdravju, ali je drugače protipravno posegel v njeno dostojanstvo ali druge osebnostne pravice, zlasti:\n\n(3) Če ta zakon ne določa drugače, sodišče izreče ukrep iz prvega odstavka tega člena za največ 12 mesecev.\n\n(1) Postopek po tem zakonu se začne na predlog žrtve.\n\nV sklepu, s katerim sodišče izreče ukrep po tem zakonu, izreče tudi denarno kazen za primer, če povzročitelj nasilja ne bo ravnal v skladu s sklepom sodišča ali bo kršil dolžnost iz petega odstavka 21. člena ali dolžnost iz petega odstavka 22. člena tega zakona.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police duties to protect life and personal safety and broader coordination/training obligations, but they do not designate or mandate any specific specialised unit/desk/division within police services for handling violence against women cases. References to “the police” acting or being trained are not the same as establishing a specialised police unit.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "(2) The district court shall have subject-matter jurisdiction for proceedings under this Act.\n(4) Proceedings under this Act are urgent and priority.\n(5) In proceedings under this Act, when the court decides after a hearing has been held, it shall issue a decision within eight days.",
+      "rationale": "The framework establishes a specific judicial procedure for measures under the Act by assigning subject-matter jurisdiction to the district court and explicitly characterising proceedings as urgent/priority with a short decision deadline (eight days after a hearing). This constitutes a designated expedited/special procedure for these violence-related measures, meeting the substantive criterion even though it is not a separate specialised VAW court/chamber.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Za postopek po tem zakonu je stvarno pristojno okrožno sodišče.\n\n(4) Postopki po tem zakonu so nujni in prednostni.\n\n(5) V postopkih po tem zakonu sodišče, kadar odloči po opravljenem naroku, izda odločbo v osmih dneh.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define “sexual violence” within domestic violence and identify spouses/partners as family members, but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital exemption from criminal liability. Under the coding rules, general definitions of sexual violence or domestic violence are insufficient without an explicit operative provision on marital rape/spousal exemption.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(5) A multidisciplinary team shall be established at the social work center for dealing with domestic violence.\nThe social work center invites other authorities and organizations to participate in the team that are or will be handling the victim or perpetrator of violence within their field of operation, as well as non-governmental organizations.\n(1) At the social work center, a service for coordination and victim assistance is formed for the purpose of providing assistance to victims of violence, implementing the intervention service, connecting the activities of authorities and organizations, and monitoring and analyzing occurrences of domestic violence.",
+      "rationale": "The text establishes formal coordination mechanisms, including a mandatory multidisciplinary team at the social work center and a dedicated coordination/victim assistance service tasked with connecting activities of authorities and organizations; it also requires inviting other authorities/organizations and NGOs to participate, indicating an institutionalized multi-agency coordination structure.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(5) Pri centru za socialno delo se za obravnavanje nasilja v družini ustanovi multidisciplinarni tim.\n\nCenter za socialno delo pozove k sodelovanju v timu tudi druge organe in organizacije, ki so ali bodo v okviru področja svojega delovanja obravnavali žrtev oziroma povzročitelja nasilja ter nevladne organizacije.\n\n(1) Pri centru za socialno delo se z namenom zagotavljanja pomoči žrtvam nasilja, izvajanja interventne službe, povezovanja dejavnosti organov in organizacij ter spremljanja in analiziranja pojavov nasilja v družini oblikuje služba za koordinacijo in pomoč žrtvam.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "For the purposes of assisting the victim, treating the perpetrator of violence, preparing the victim assistance plan, its implementation and monitoring, for scientific research purposes and for statistical purposes, social work centres shall process personal data and maintain data collections of persons they have treated as victims and as perpetrators of violence under this Act.\n(1) Data on the victim and perpetrator of violence and data on the type of treatment of violence shall be entered, for the purposes specified in Article 30 of this Act, in existing data collections specified by the law governing social welfare.\n(2) Social work centres, when performing tasks pursuant to this Act, shall obtain free of charge the data they need for the purposes referred to in Article 30 of this Act and for the purposes of data collection under the law governing social welfare, from the existing data collections of the following controllers:",
+      "rationale": "The framework assigns social work centres responsibility to process personal data and maintain data collections of victims and perpetrators, requires entry of victim/perpetrator and case-treatment data into existing data collections, and specifies that social work centres shall obtain needed data from multiple official controllers—together constituting an explicit, operative data collection/management system for violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "Za potrebe pomoči žrtvi, obravnavanja povzročitelja nasilja, izdelave načrta pomoči žrtvi, njegovega izvajanja in spremljanja, za znanstveno-raziskovalne namene in za statistične namene centri za socialno delo obdelujejo osebne podatke in vodijo zbirke podatkov oseb, ki so jih obravnavali kot žrtve in kot povzročitelje nasilja po tem zakonu.\n\n(1) Podatke o žrtvi in povzročitelju nasilja ter podatke o vrsti obravnave nasilja, se za namene, določene v 30. členu tega zakona, vnese v obstoječe zbirke podatkov, ki jih določa zakon, ki ureja socialno varstvo.\n\n(2) Centri za socialno delo pri izvajanju nalog na podlagi tega zakona brezplačno pridobivajo podatke, ki jih potrebujejo za namene iz 30. člena tega zakona in za namene zbiranja podatkov po zakonu, ki ureja socialno varstvo, iz obstoječih zbirk podatkov naslednjih upravljavcev:",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references education on equality between women and men, it does not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, or mainstreaming in planning/budgeting) for implementing violence against women policies.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "(4) Professional workers in bodies and organizations who perform tasks in the field of violence within the framework of rules and procedures from the previous paragraph shall, within the framework of continuous education, training and professional development, regularly and mandatorily receive education in particular on the prevention and detection of violent acts, prosecution, trial and execution of sanctions for these violent acts, on equality between women and men, on the needs and rights of victims and on the prevention of secondary victimization to the extent determined by the ministers from the previous paragraph.\n(5) Responsible persons in bodies and organizations and non-governmental organizations shall ensure training of all professional workers who encounter victims or perpetrators of violence in the course of their work.\n(6) Judges and state prosecutors who encounter victims or perpetrators of violence in their work shall, within the framework of continuous education, training and professional development, regularly and mandatorily receive education in the fields from the fourth paragraph of this Article.",
+      "rationale": "The framework mandates regular and mandatory education/training for professional workers dealing with violence cases, requires responsible persons to ensure training for workers encountering victims/perpetrators, and mandates training for judges and state prosecutors—clearly establishing capacity-building duties for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "(4) Strokovni delavci v organih in organizacijah, ki v okviru pravil in postopkov iz prejšnjega odstavka opravljajo naloge na področju nasilja, se v okviru stalnega izobraževanja, izpopolnjevanja in usposabljanja obvezno redno izobražujejo zlasti o preprečevanju in odkrivanju nasilnih dejanj, pregonu, sojenju in izvrševanju sankcij za ta nasilna dejanja, o enakosti med ženskami in moškimi, o potrebah in pravicah žrtev ter preprečevanju sekundarne viktimizacije v obsegu, ki ga določijo ministri iz prejšnjega odstavka.\n\n(5) Odgovorne osebe v organih in organizacijah ter nevladne organizacije zagotovijo usposabljanje vseh strokovnih delavcev, ki se v okviru svojega dela srečujejo z žrtvami oziroma povzročitelji nasilja.\n\n(6) Sodniki in državni tožilci, ki se pri svojem delu srečujejo z žrtvami oziroma povzročitelji nasilja, se v okviru stalnega izobraževanja, izpopolnjevanja in usposabljanja obvezno redno izobražujejo s področij iz četrtega odstavka tega člena.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The Government reports every two years to the National Assembly on the implementation of the national program.\n(1) At the social work center, a service for coordination and victim assistance is formed for the purpose of providing assistance to victims of violence, implementing the intervention service, connecting the activities of authorities and organizations, and monitoring and analyzing occurrences of domestic violence.",
+      "rationale": "The framework designates monitoring functions and reporting requirements: the Government must report every two years to the National Assembly on implementation of the national program, and the coordination/victim assistance service is formed to monitor and analyze occurrences of domestic violence, indicating an operative monitoring structure tied to implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Vlada vsaki dve leti poroča državnemu zboru o izvajanju nacionalnega programa.\n\n(1) Pri centru za socialno delo se z namenom zagotavljanja pomoči žrtvam nasilja, izvajanja interventne službe, povezovanja dejavnosti organov in organizacij ter spremljanja in analiziranja pojavov nasilja v družini oblikuje služba za koordinacijo in pomoč žrtvam.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Funds are provided from the budget of the Republic of Slovenia for:",
+      "rationale": "The text contains an operative provision stating that funds are provided from the national budget for specified violence-related purposes (including implementation of the national program, monitoring/studying violence, training, and prevention program coordination/implementation), which constitutes a binding budget-source provision supporting implementation and prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Iz proračuna Republike Slovenije se zagotavljajo sredstva za:",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "(1) At the social work center, a service for coordination and victim assistance is formed for the purpose of providing assistance to victims of violence, implementing the intervention service, connecting the activities of authorities and organizations, and monitoring and analyzing occurrences of domestic violence.\n(2) The service for coordination and victim assistance includes the intervention service and crisis centers.\n(2) The assistance plan is prepared within the framework of the multidisciplinary team from the third paragraph of",
+      "rationale": "The framework establishes an institutional mechanism at social work centres: a \"service for coordination and victim assistance\" tasked with providing assistance to victims and connecting activities of authorities/organizations, and it includes intervention services and crisis centres. It also provides for multidisciplinary team-based preparation of victim assistance plans, indicating an integrated/multisectoral service mechanism (even if not limited to women only).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Pri centru za socialno delo se z namenom zagotavljanja pomoči žrtvam nasilja, izvajanja interventne službe, povezovanja dejavnosti organov in organizacij ter spremljanja in analiziranja pojavov nasilja v družini oblikuje služba za koordinacijo in pomoč žrtvam.\n\n(2) Služba za koordinacijo in pomoč žrtvam vključuje interventno službo in krizne centre.\n\n(2) Načrt pomoči se pripravi v okviru multidisciplinarnega tima iz tretjega odstavka",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) If the perpetrator of violence violates a measure imposed by the court pursuant to the first, second, third, fourth or fifth indent of the first paragraph of Article 19 of this Act, the victim shall notify the police thereof, which shall take action in accordance with the powers it has regarding violations of the measure of prohibition of approach to a certain person, place or area, in accordance with the law governing the tasks and powers of the police.",
+      "rationale": "The framework provides an operative mechanism for victims to report violations of court-imposed measures by notifying the police, triggering police action. While it does not establish a hotline, it does establish a specific reporting pathway for victims to seek immediate enforcement support.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Če povzročitelj nasilja krši ukrep, ki ga je sodišče izreklo na podlagi prve, druge, tretje, četrte ali pete alineje prvega odstavka 19. člena tega zakona, žrtev o tem obvesti policijo, ki ukrepa v skladu s pristojnostmi, ki jih ima glede kršitev ukrepa prepovedi približevanja določeni osebi, kraju ali območju, v skladu z zakonom, ki ureja naloge in pooblastila policije.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(2) The service for coordination and victim assistance includes the intervention service and crisis centers.",
+      "rationale": "The framework recognises accommodation-based protection through the inclusion of \"crisis centers\" within the service for coordination and victim assistance, which constitutes a form of crisis accommodation/safe residential protection for victims of violence (not necessarily women-specific in the cited text).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Služba za koordinacijo in pomoč žrtvam vključuje interventno službo in krizne centre.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "A victim of violence has the right to a legal advocate (hereinafter: advocate) who, in accordance with special regulations, protects the victim's interests in proceedings and activities that concern them.\nUnless otherwise provided in this Act, the law governing free legal aid shall apply to free legal aid for victims of violence.\nFree legal aid under this Act shall be granted for proceedings conducted due to measures under Articles 19, 20, 21 and 22 of this Act and for proceedings under the law governing family relations, if this is deemed absolutely necessary by the social work centre.",
+      "rationale": "The framework provides for legal assistance by granting victims a right to a legal advocate and explicitly applying/free legal aid provisions to victims of violence, including specifying the scope of free legal aid for proceedings under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Žrtev nasilja ima pravico do zagovornice oziroma zagovornika (v nadaljnjem besedilu: zagovornik), ki v skladu s posebnimi predpisi ščiti žrtvine koristi v postopkih in aktivnostih, ki jo zadevajo.\n\nKolikor ni v tem zakonu drugače določeno, se za brezplačno pravno pomoč žrtvi nasilja uporablja zakon, ki ureja brezplačno pravno pomoč.\n\nBrezplačna pravna pomoč se po tem zakonu odobri za postopke, ki tečejo zaradi ukrepov po 19., 20., 21. in 22. členu tega zakona in za postopke po zakonu, ki ureja družinska razmerja, če je to po mnenju centra za socialno delo nujno potrebno.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention health organizations in coordination/training contexts, but do not establish or require medical examination, treatment, forensic services, or other health/medical services specifically for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(1) Non-governmental organizations in the field of handling and protection against violence, within their programs, provide protection and psychosocial assistance to victims, organize programs for teaching perpetrators of violence about non-violent behavior in interpersonal relationships with the aim of preventing further violence and changing violent behavioral patterns, and cooperate with authorities and organizations from various fields such as: police, state prosecutor's office, court, social work center, health organizations, educational institutions.\n(4) The companion helps the victim protect their integrity in proceedings before bodies and organizations, helps in finding solutions and provides the victim with psychological support.",
+      "rationale": "The framework provides psychosocial support through operative recognition that NGOs provide psychosocial assistance to victims, and it also specifies that a victim’s companion provides psychological support, indicating psychosocial/psychological support services for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Nevladne organizacije s področja obravnave in zaščite proti nasilju v okviru svojih programov nudijo zaščito in psihosocialno pomoč žrtvam, organizirajo programe za učenje povzročiteljev nasilja o nenasilnem vedenju v medosebnih odnosih z namenom preprečevanja nadaljnjega nasilja in spreminjanja nasilnih vedenjskih vzorcev ter sodelujejo z organi in organizacijami z različnih področij, kot so: policija, državno tožilstvo, sodišče, center za socialno delo, zdravstvene organizacije, vzgojno-izobraževalni zavodi.\n\n(4) Spremljevalec pomaga žrtvi pri zaščiti njene integritete v postopkih pred organi in organizacijami, pomaga pri iskanju rešitev in nudi žrtvi psihično oporo.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or religious institutions/leaders providing victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "The assistance plan is created if establishing a safe environment for the victim requires long-term action or multiple assistance measures, and in other cases if it assesses that this is necessary.\n(1) The social work center provides services to the victim and perpetrator of violence under the law governing social welfare, whereby the goal of treatment is to eliminate immediate danger and care for the victim's long-term safety, by eliminating the causes or circumstances in which violence occurs, through resolving their social and material living conditions.",
+      "rationale": "The framework provides for longer-term support via a victim assistance plan designed for cases requiring long-term action or multiple assistance measures, and it assigns social work centres a role in addressing victims’ longer-term safety by resolving social and material living conditions—elements consistent with recovery/reintegration support.",
+      "coverage": "Substantive",
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Načrt pomoči oblikuje, če je za vzpostavitev varnega okolja žrtve potrebno dlje časa trajajoče ukrepanje oziroma je potrebnih več ukrepov pomoči in v drugih primerih, če oceni, da je to potrebno.\n\n(1) Center za socialno delo nudi žrtvi in povzročitelju nasilja storitve po zakonu, ki ureja socialno varstvo, pri čemer je cilj obravnavanja odprava neposredne ogroženosti in skrb za žrtvino dolgoročno varnost, z odpravo vzrokov oziroma okoliščin, v katerih prihaja do nasilja, prek reševanja njenih socialnih in materialnih pogojev bivanja.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(1) If the court imposes a measure from the previous article, it may refer the perpetrator of violence to appropriate social welfare, educational, psychosocial and health programs implemented by authorities and organizations and non-governmental organizations.\n(1) Non-governmental organizations in the field of handling and protection against violence, within their programs, provide protection and psychosocial assistance to victims, organize programs for teaching perpetrators of violence about non-violent behavior in interpersonal relationships with the aim of preventing further violence and changing violent behavioral patterns, and cooperate with authorities and organizations from various fields such as: police, state prosecutor's office, court, social work center, health organizations, educational institutions.",
+      "rationale": "The framework authorises referral of perpetrators to educational/psychosocial/health programmes when measures are imposed, and it recognises NGO programmes aimed at teaching perpetrators non-violent behaviour and changing violent behavioural patterns, which are perpetrator intervention/behaviour-change programmes.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Če sodišče izreče ukrep iz prejšnjega člena, lahko povzročitelja nasilja napoti v ustrezne socialnovarstvene, izobraževalne, psihosocialne in zdravstvene programe, ki jih izvajajo organi in organizacije ter nevladne organizacije.\n\n(1) Nevladne organizacije s področja obravnave in zaščite proti nasilju v okviru svojih programov nudijo zaščito in psihosocialno pomoč žrtvam, organizirajo programe za učenje povzročiteljev nasilja o nenasilnem vedenju v medosebnih odnosih z namenom preprečevanja nadaljnjega nasilja in spreminjanja nasilnih vedenjskih vzorcev ter sodelujejo z organi in organizacijami z različnih področij, kot so: policija, državno tožilstvo, sodišče, center za socialno delo, zdravstvene organizacije, vzgojno-izobraževalni zavodi.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on establishing a national programme for prevention and on mandatory training/education of professionals (e.g., education on prevention/detection of violent acts and related topics). They do not explicitly require public information/awareness/communication or education activities directed at violence against women as a primary prevention measure (i.e., aimed at the public/community).",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit reference to gender equality is within mandatory education/training for professional workers (education on “equality between women and men”). The criterion requires prevention activities providing information/education/awareness specifically about gender equality or women’s rights (typically public/community/school-facing) and explicitly linked to preventing violence against women; the cited sentences do not establish such prevention activities.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text requires that victims receive information about available support services and legal remedies, it does not provide for dissemination/awareness-raising or education about laws and policies concerning violence against women as a primary prevention activity (e.g., public legal-awareness campaigns or education about VAW legal protections as prevention).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences mention education/training for professionals and coordination involving educational institutions, but they do not explicitly identify formal education institutions/curricula/educational content improvements as a primary prevention measure for violence against women (e.g., school curricula or educational programmes aimed at preventing VAW).",
+      "coverage": null,
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include work with perpetrators and programmes teaching non-violent behaviour, but they do not establish primary prevention activities that specifically engage men and boys (as a target group) to prevent violence against women through gender-norm change or positive masculinity approaches.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "The social work center invites other authorities and organizations to participate in the team that are or will be handling the victim or perpetrator of violence within their field of operation, as well as non-governmental organizations.\n(1) Non-governmental organizations in the field of handling and protection against violence, within their programs, provide protection and psychosocial assistance to victims, organize programs for teaching perpetrators of violence about non-violent behavior in interpersonal relationships with the aim of preventing further violence and changing violent behavioral patterns, and cooperate with authorities and organizations from various fields such as: police, state prosecutor's office, court, social work center, health organizations, educational institutions.",
+      "rationale": "The cited provisions are operative and explicitly require/establish participation and cooperation of non-governmental organizations in domestic violence/violence against women response mechanisms (e.g., NGOs invited to multidisciplinary teams; NGOs cooperate with authorities and provide victim protection and assistance). This meets the substantive collaboration/engagement requirement.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Center za socialno delo pozove k sodelovanju v timu tudi druge organe in organizacije, ki so ali bodo v okviru področja svojega delovanja obravnavali žrtev oziroma povzročitelja nasilja ter nevladne organizacije.\n\n(1) Nevladne organizacije s področja obravnave in zaščite proti nasilju v okviru svojih programov nudijo zaščito in psihosocialno pomoč žrtvam, organizirajo programe za učenje povzročiteljev nasilja o nenasilnem vedenju v medosebnih odnosih z namenom preprečevanja nadaljnjega nasilja in spreminjanja nasilnih vedenjskih vzorcev ter sodelujejo z organi in organizacijami z različnih področij, kot so: policija, državno tožilstvo, sodišče, center za socialno delo, zdravstvene organizacije, vzgojno-izobraževalni zavodi.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the framework refers to bodies/organizations and NGOs, but does not mention religious organisations/leaders or traditional/cultural organisations/leaders, nor establish any collaboration mechanism with such actors in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "(3) Ministers responsible for the operation of the police, health organizations, social welfare and educational institutions shall determine, in agreement with the minister responsible for the family, rules and procedures that ensure the coordinated operation of bodies and organizations, and which bodies and organizations from the aforementioned fields must observe when dealing with cases of violence.",
+      "rationale": "An operative provision assigns ministers responsible for educational institutions (along with other sectors) to determine rules and procedures ensuring coordinated operation of bodies and organizations when dealing with cases of violence, which constitutes an explicit coordination mechanism involving educational institutions in the response to violence (including violence against women as referenced in the Act’s scope).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Ministri, pristojni za delovanje policije, zdravstvenih organizacij, socialnovarstvenih in vzgojno-izobraževalnih zavodov, določijo v soglasju z ministrom pristojnim za družino, pravila in postopke, ki zagotavljajo usklajeno delovanje organov in organizacij, in ki jih morajo organi in organizacije z navedenih področij upoštevati pri obravnavanju primerov nasilja.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference in the provided sentences is to partial transposition of an EU Directive, which is explicitly excluded from counting as collaboration with an international organisation absent an operative cooperation mechanism. No other sentences establish or require cooperation with international organisations on VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences include confidentiality and victim-information obligations and general prevention/program provisions, but do not identify media organisations/actors as partners or establish any media engagement mechanism for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences do not establish community/public participation mechanisms for VAW prevention/response. While there is a general duty for everyone to report suspected violence in certain cases, the coding rules specify that reporting duties alone should not be inferred as community engagement/collaboration.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only private-sector-related reference is to employers as data controllers for information collection, which does not establish collaboration/engagement with businesses for VAW prevention or response. No operative provisions require or authorise private-sector participation in VAW measures.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss funding from the budget of the Republic of Slovenia (national budget) and roles of local self-government bodies, but do not explicitly identify local government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Funds are provided from the budget of the Republic of Slovenia for:",
+      "rationale": "The policy explicitly states that funds are provided from the budget of the Republic of Slovenia, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Iz proračuna Republike Slovenije se zagotavljajo sredstva za:",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "(3) This Act partially transposes into the legal order of the Republic of Slovenia Directive 2012/29/EU of the European Parliament and of the Council of 25 October 2012 establishing minimum standards on the rights, support and protection of victims of crime, and replacing Council Framework Decision 2001/220/JHA (OJ L No. 315 of 14 November 2012, p. 57), as corrected by Corrigendum (OJ L No. 287 of 31 October 2015, p. 87).",
+      "rationale": "The policy references an EU Directive being partially transposed into national law, indicating an international (supranational) legal foundation and involvement consistent with the coding rules’ allowance for international institutions/mechanisms as part of the support structure.",
+      "coverage": "Referenced only",
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) S tem zakonom se v pravni red Republike Slovenije delno prenaša Direktiva 2012/29/EU Evropskega parlamenta in Sveta z dne 25. 10. 2012 o določitvi minimalnih standardov na področju pravic, podpore in zaščite žrtev kaznivih dejanj in nadomestitvi Okvirnega sklepa Sveta 2001/220/PNZ (UL L št. 315 z dne 14. 11. 2012, str. 57), popravljena s Popravkom (UL L št. 287 z dne 31. 10. 2015, str. 87).",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences identify funding from the national budget and discuss free legal aid and other laws/regulations generally, but do not specify any additional funding/budget sources categorized as “other legal sources” beyond the Republic of Slovenia budget.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences specify funding from the budget of the Republic of Slovenia and do not mention any provincial/regional government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 24,
+    "resolved": 24,
+    "rate": 1.0
+  }
+}

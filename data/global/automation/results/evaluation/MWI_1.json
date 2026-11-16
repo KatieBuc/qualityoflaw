@@ -1,0 +1,953 @@
+{
+  "policy_file": "MWI_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T16:57:56.472444+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person's income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n(i) committing any further acts of domestic violence;",
+      "rationale": "The text is from a dedicated Prevention of Domestic Violence Act and includes an operative definition of “domestic violence” and operative provisions enabling protection orders that prohibit further acts of domestic violence, which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person’s income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n\n(i) committing any further acts of domestic violence;",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person's income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n(h) making unwelcome and repeated or intimidatory contact with a child, dependant or elderly relative of a person; \"enforcement officer\" means any officer designated as such by the Minister under section 31; \"financial abuse\" means a pattern of behaviour of a kind, the purpose of which is to exercise coercive control over, or exploit or limit a person's access to financial resources so as to ensure financial dependence; \"household residence\" means the dwelling-house that is or was last used habitually by persons within a domestic relationship as the only principal family residence, together with any land, buildings or improvements appurtenant thereto, and wholly or mainly used for the purposes of the household; \"interim order\" means an interim occupation order, an interim protection order, or an interim tenancy order; \"occupation order\" means an order made under section 11, and includes an interim occupation order; \"order\" means an occupation order, a protection order, or a tenancy order, but does not include an interim order; \"parent\" means a person who is a parent or grandparent in relation to a child, dependant, spouse or respondent, as the case may be, by blood, marriage or adoption; \"physical abuse\" means any act or omission which causes or is intended to cause physical injury or reasonable apprehension of physical injury; \"prescribed person\", in relation to a respondent, means a husband or wife, parent, child or dependant of the respondent; \"protection order\" means an order made under section 5 and, includes an interim protection order; \"service provider\" means any person or body of persons approved by the Minister by order published in the Gazette to provide assistance to victims of domestic violence, and includes the police, community policing forums, faith-based organizations, Government institutions, non-governmental, voluntary or charitable organizations; \"sexual abuse\" includes sexual contact of any kind that is made by force or threat and the commission of, or an attempt to commit, any of the offences under Chapter XV of the Penal Code;",
+      "rationale": "The Act’s operative definition of domestic violence explicitly includes “sexual” abuse, and it further defines “sexual abuse,” indicating sexual violence is within the covered forms of abuse with legal consequences under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person’s income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n\n(h) making unwelcome and repeated or intimidatory contact with a child, dependant or elderly relative of a person; \"enforcement officer\" means any officer designated as such by the Minister under section 31; \"financial abuse\" means a pattern of behaviour of a kind, the purpose of which is to exercise coercive control over, or exploit or limit a person’s access to financial resources so as to ensure financial dependence; \"household residence\" means the dwelling-house that is or was last used habitually by persons within a domestic relationship as the only principal family residence, together with any land, buildings or improvements appurtenant thereto, and wholly or mainly used for the purposes of the household; \"interim order\" means an interim occupation order, an interim protection order, or an interim tenancy order; \"occupation order\" means an order made under section 11, and includes an interim occupation order; \"order\" means an occupation order, a protection order, or a tenancy order, but does not include an interim order; \"parent\" means a person who is a parent or grandparent in relation to a child, dependant, spouse or respondent, as the case may be, by blood, marriage or adoption; \"physical abuse\" means any act or omission which causes or is intended to cause physical injury or reasonable apprehension of physical injury; \"prescribed person\", in relation to a respondent, means a husband or wife, parent, child or dependant of the respondent; \"protection order\" means an order made under section 5 and, includes an interim protection order; \"service provider\" means any person or body of persons approved by the Minister by order published in the Gazette to provide assistance to victims of domestic violence, and includes the police, community policing forums, faith-based organizations, Government institutions, non-governmental, voluntary or charitable organizations; \"sexual abuse\" includes sexual contact of any kind that is made by force or threat and the commission of, or an attempt to commit, any of the offences under Chapter XV of the Penal Code;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "In this Act, unless the context otherwise requires— \"applicant\" means a person who applies, or on whose behalf an application is made, for an order pursuant to this Act; \"child\" means a person under the age of eighteen years who ordinarily or periodically resides with the applicant, whether or not the child is a child of the applicant and the respondent or either of them, and includes an adopted child, a stepchild, or a child who is treated as a child of the family but does not include a person who is, or has been, married; \"court\" means a court which, in accordance with section 45, has competent jurisdiction; \"dependant\" means a person over the age of eighteen years, living within the household, who by reason of age, physical or mental disability or infirmity is reliant on either the applicant or respondent for his or her welfare; \"domestic relationship\", in relation to domestic violence, means the relationship between persons who are family members and share a household residence or are dependent on each other socially or financially, and includes the relationship where—",
+      "rationale": "The interpretation section includes an operative definition of “physical abuse,” and the domestic violence definition includes “physical” abuse, bringing physical violence within the Act’s covered forms with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "In this Act, unless the context otherwise requires— \"applicant\" means a person who applies, or on whose behalf an application is made, for an order pursuant to this Act; \"child\" means a person under the age of eighteen years who ordinarily or periodically resides with the applicant, whether or not the child is a child of the applicant and the respondent or either of them, and includes an adopted child, a stepchild, or a child who is treated as a child of the family but does not include a person who is, or has been, married; \"court\" means a court which, in accordance with section 45, has competent jurisdiction; \"dependant\" means a person over the age of eighteen years, living within the household, who by reason of age, physical or mental disability or infirmity is reliant on either the applicant or respondent for his or her welfare; \"domestic relationship\", in relation to domestic violence, means the relationship between persons who are family members and share a household residence or are dependent on each other socially or financially, and includes the relationship where—",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person's income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n(a) persistent intimidation by the use of abusive or threatening language;",
+      "rationale": "The operative definition of domestic violence includes “emotional or psychological” abuse, and the Act provides an operative definition of “emotional or psychological abuse,” indicating substantive coverage of psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person’s income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—\n\n(a) persistent intimidation by the use of abusive or threatening language;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person's income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—",
+      "rationale": "The operative definition of domestic violence includes “economic or financial abuse,” and the Act defines “economic abuse” in terms of denying access to economic resources and basic necessities, which is substantive coverage of economic violence/neglect-type conduct.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) the applicant and the respondent are or have been in a visiting relationship for a period exceeding twelve months; \"domestic violence\" means any criminal offence arising out of physical, sexual, emotional or psychological, social, economic or financial abuse committed by a person against another person within a domestic relationship; \"economic abuse\" means the denying of a person the liberty to undertake any lawful income generating activity or access economic resources, and includes refusal to provide basic household necessities, withholding that person’s income or salary and denying that person the opportunity to seek employment; Prevention of Domestic Violence Act Malawi \"emergency monetary relief\", in relation to an interim protection order, means relief provided to the applicant to compensate for loss suffered as a result of the domestic violence, and includes medical and dental expenses, accommodation and transport expenses, household necessities and loss of earnings; \"emotional or psychological abuse\" means a pattern of behaviour of any kind, the purpose of which is to undermine the emotional or mental well being of a person, and includes—",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, there is no mention of harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor any operative provisions addressing such practices.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they establish any femicide-specific aggravation, prevention, monitoring, or classification provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no reference to human trafficking/trafficking in persons or trafficking-related exploitation, and do not identify trafficking victims as a protected group or provide trafficking-specific measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act references “sexual abuse” as part of domestic violence, the candidate sentences do not mention sexual exploitation or sexual slavery (or forced prostitution/sexual services for gain) as such, so the specific sexual exploitation/slavery criterion is not met on the provided text.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention cyber violence, online harassment, digital abuse, or any technology-facilitated form of violence; references are limited to general domestic-violence procedures and definitions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(2) Any person who contravenes or fails to comply with subsection (1) commits an offence and is liable to a fine of K1,000,000.",
+      "rationale": "The text establishes that contravening the publication restriction is an offence with a specified fine, demonstrating the framework contains criminal penalties within the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Any person who contravenes or fails to comply with subsection (1) commits an offence and is liable to a fine of K1,000,000.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(1) An application for a protection order under this Act may be made by—\n(1) On hearing an application under section 5 the Court may make a protection order in accordance with the form prescribed in Form 2 of the Schedule if it is satisfied that—\n(5) An interim protection order remains in force until—\nIf you, the said _______________________________________________________ (Name of Respondent) fail to comply with any of the terms of this Order you shall be liable to imprisonment and/or a fine pursuant to section 30 of the Act.",
+      "rationale": "The provisions specify who may apply for a protection order, that the court issues the order, that an interim protection order remains in force until a specified event, and that breach of the order carries criminal consequences (imprisonment and/or a fine).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) An application for a protection order under this Act may be made by—\n\n(1) On hearing an application under section 5 the Court may make a protection order in accordance with the form prescribed in Form 2 of the Schedule if it is satisfied that—\n\n(5) An interim protection order remains in force until—\n\nIf you, the said _______________________________________________________ (Name of Respondent) fail to comply with any of the terms of this Order you shall be liable to imprisonment and/or a fine pursuant to section 30 of the Act.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences impose duties on police officers and require completion of a domestic violence report/register, but they do not designate or mandate any specialised police unit/desk/division for VAW/domestic violence cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references courts generally (jurisdiction, hearings, warrants, bail considerations) but does not establish a specialised court/chamber, designate specialised judicial officers, or mandate an expedited/specialised procedure specifically for VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act defines domestic relationships to include spouses and defines sexual abuse by reference to Penal Code offences, it does not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption for sexual offences.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(4) An enforcement officer may solicit the services of any service provider to assist with any action to be taken under this Act.",
+      "rationale": "The framework provides for an enforcement officer to solicit the services of any service provider to assist with actions under the Act, which constitutes an operative provision enabling multi-actor cooperation in implementation (a form of cross-sectoral coordination mechanism, albeit limited and case-by-case).",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(4) An enforcement officer may solicit the services of any service provider to assist with any action to be taken under this Act.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(2) It shall be the duty of every police officer responding to a domestic violence complaint to complete a domestic violence report which shall form part of a national domestic violence register, and shall be maintained by the Commissioner of Police of each region.",
+      "rationale": "The framework requires police responding to domestic violence complaints to complete a domestic violence report that forms part of a national domestic violence register, and assigns maintenance responsibility to the Commissioner of Police of each region—an explicit data recording system and responsible entity.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) It shall be the duty of every police officer responding to a domestic violence complaint to complete a domestic violence report which shall form part of a national domestic violence register, and shall be maintained by the Commissioner of Police of each region.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference eliminating gender-based violence and various operational duties, but do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, or mainstreaming structures).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address regulation-making powers (including prescribing qualifications/experience) and service/program approvals, but do not mandate or provide for training, technical guidance, or capacity building for implementing officials or service providers.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While some provisions mention reports (e.g., police reporting after entry without warrant; counsellor reports to court) and data collection, the candidate sentences do not establish a monitoring and evaluation mechanism for overall implementation/service delivery of the violence/domestic-violence framework.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any operative requirement to allocate budget or funding for implementation of domestic violence/VAW response or prevention, nor any general funding commitment language.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions require enforcement officers and service providers to arrange or provide multiple forms of assistance (e.g., medical assistance, shelter, information, counselling/ADR information) and allow solicitation of service providers, but they do not establish, mandate, or recognise a designated integrated service unit/one-stop centre/multidisciplinary mechanism or an institutional coordination mechanism for integrated services specifically for women victims/survivors of violence. The text reflects provision of individual services and general assistance duties rather than an integrated service mechanism as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) Every police officer shall respond to every complaint or report alleging domestic violence whether or not the complainant is the victim.\nAny person who—",
+      "rationale": "The framework provides an operative mechanism for reporting domestic violence: police must respond to every complaint or report, and any person may report to police or give information to an enforcement officer who then reports to police. This constitutes a designated authority/mechanism for receiving reports and seeking assistance, even though it is not a hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Every police officer shall respond to every complaint or report alleging domestic violence whether or not the complainant is the victim.\n\nAny person who—",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(d) arrange for alternative residence or a temporary safe place of shelter for the victim of domestic violence; and\n(i) making arrangements for the victim of domestic violence to find suitable temporary shelter and to obtain medical treatment, if so required;",
+      "rationale": "Operative provisions require arranging alternative residence or a temporary safe place of shelter, and service providers may make arrangements for suitable temporary shelter. This meets the criterion for providing/arranging safe accommodation for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) arrange for alternative residence or a temporary safe place of shelter for the victim of domestic violence; and\n\n(i) making arrangements for the victim of domestic violence to find suitable temporary shelter and to obtain medical treatment, if so required;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences refer to informing victims about available legal remedies and the right to apply for an order, and to assistance in filing a complaint, but they do not establish or guarantee legal aid/legal representation/legal counselling services for victims. Information about remedies is not the same as provision of legal assistance under the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(c) arrange for the provision of medical assistance to the victim of domestic violence at the nearest hospital or health facility;\n(i) making arrangements for the victim of domestic violence to find suitable temporary shelter and to obtain medical treatment, if so required;",
+      "rationale": "The framework requires enforcement officers to arrange medical assistance at the nearest hospital/health facility and allows service providers to arrange medical treatment for victims. These are operative provisions linking health/medical services to victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) arrange for the provision of medical assistance to the victim of domestic violence at the nearest hospital or health facility;\n\n(i) making arrangements for the victim of domestic violence to find suitable temporary shelter and to obtain medical treatment, if so required;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(x) the applicant or both, receive professional counselling or therapy from any person or agency or from a programme approved by the Minister in writing;",
+      "rationale": "The protection-order provisions expressly include professional counselling or therapy from a person/agency/programme approved by the Minister as a condition that may be sought/ordered, which constitutes provision for counselling/therapy services connected to domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(x) the applicant or both, receive professional counselling or therapy from any person or agency or from a programme approved by the Minister in writing;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "Yes",
+      "evidence": "The court may, on making an order under this Act, recommend either or both parties to participate in counselling of such nature as the court may specify, including counselling by marriage advocate relations, religious leaders and chiefs.",
+      "rationale": "The Act allows the court, when making an order, to recommend counselling including counselling by religious leaders, which is an operative provision recognising faith-based counselling support in the context of domestic violence orders.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "The court may, on making an order under this Act, recommend either or both parties to participate in counselling of such nature as the court may specify, including counselling by marriage advocate relations, religious leaders and chiefs.",
+      "evidence_original_aligned": true
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate assistance (temporary shelter, medical treatment, information about service providers, legal remedies) and procedural/court measures. They do not establish longer-term recovery/rehabilitation/reintegration supports such as livelihood assistance, vocational training, long-term housing support, or similar measures for victims.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(a) that the parties receive professional counselling, including family counselling;",
+      "rationale": "In the bond of good behaviour context, the court may prescribe conditions including that the parties receive professional counselling (including family counselling). This is an operative, perpetrator-applicable intervention measure (even if not exclusively for perpetrators) that functions as a behaviour-change/rehabilitative programme element within the legal response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) that the parties receive professional counselling, including family counselling;",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe the Act’s purpose to eliminate gender-based/domestic violence and various response/protection mechanisms (e.g., protection orders, policing powers, counselling, service-provider assistance). While there are provisions requiring officials/service providers to explain rights to victims and ensure victims have access to information about service providers and legal remedies, these are victim-assistance/response measures rather than primary-prevention information/awareness/education activities directed at preventing violence against women. No operative provision in the provided text establishes public awareness campaigns, community education, or communication activities specifically as primary prevention of VAW.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences require or provide education/awareness activities about gender equality, women’s rights, non-discrimination, or gender-norm change, nor do they link such activities to preventing violence against women. The text focuses on domestic violence remedies, enforcement, and victim assistance.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions about explaining victims’ rights to protection against domestic violence and informing victims of available legal remedies, but they do not establish dissemination/public education/awareness activities about VAW laws or policies as a primary prevention strategy aimed at the public or communities. The information elements shown are framed as case-level victim assistance after (or in response to) suspected incidents, not primary prevention activities about laws/policies.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence explicitly identifies education systems, educational institutions, curricula, or improvements in education quality as measures to prevent violence against women. The only mention of “education” appears in the context of places a respondent may be prohibited from entering (place of work, business or education), not as an education-based prevention strategy.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not provide prevention activities that specifically engage men or boys (e.g., programmes, campaigns, norm-change initiatives, positive masculinity). References to counselling or bonds of good behaviour are not framed as primary prevention targeting men/boys, and there is no explicit men/boys engagement component for preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "(4) An enforcement officer may solicit the services of any service provider to assist with any action to be taken under this Act.\n(h) making unwelcome and repeated or intimidatory contact with a child, dependant or elderly relative of a person; \"enforcement officer\" means any officer designated as such by the Minister under section 31; \"financial abuse\" means a pattern of behaviour of a kind, the purpose of which is to exercise coercive control over, or exploit or limit a person's access to financial resources so as to ensure financial dependence; \"household residence\" means the dwelling-house that is or was last used habitually by persons within a domestic relationship as the only principal family residence, together with any land, buildings or improvements appurtenant thereto, and wholly or mainly used for the purposes of the household; \"interim order\" means an interim occupation order, an interim protection order, or an interim tenancy order; \"occupation order\" means an order made under section 11, and includes an interim occupation order; \"order\" means an occupation order, a protection order, or a tenancy order, but does not include an interim order; \"parent\" means a person who is a parent or grandparent in relation to a child, dependant, spouse or respondent, as the case may be, by blood, marriage or adoption; \"physical abuse\" means any act or omission which causes or is intended to cause physical injury or reasonable apprehension of physical injury; \"prescribed person\", in relation to a respondent, means a husband or wife, parent, child or dependant of the respondent; \"protection order\" means an order made under section 5 and, includes an interim protection order; \"service provider\" means any person or body of persons approved by the Minister by order published in the Gazette to provide assistance to victims of domestic violence, and includes the police, community policing forums, faith-based organizations, Government institutions, non-governmental, voluntary or charitable organizations; \"sexual abuse\" includes sexual contact of any kind that is made by force or threat and the commission of, or an attempt to commit, any of the offences under Chapter XV of the Penal Code;",
+      "rationale": "The Act defines “service provider” to include non-governmental, voluntary or charitable organizations, and empowers enforcement officers to solicit the services of any service provider to assist with actions under the Act, establishing an operative mechanism for NGO involvement in response to domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(4) An enforcement officer may solicit the services of any service provider to assist with any action to be taken under this Act.\n\n(h) making unwelcome and repeated or intimidatory contact with a child, dependant or elderly relative of a person; \"enforcement officer\" means any officer designated as such by the Minister under section 31; \"financial abuse\" means a pattern of behaviour of a kind, the purpose of which is to exercise coercive control over, or exploit or limit a person’s access to financial resources so as to ensure financial dependence; \"household residence\" means the dwelling-house that is or was last used habitually by persons within a domestic relationship as the only principal family residence, together with any land, buildings or improvements appurtenant thereto, and wholly or mainly used for the purposes of the household; \"interim order\" means an interim occupation order, an interim protection order, or an interim tenancy order; \"occupation order\" means an order made under section 11, and includes an interim occupation order; \"order\" means an occupation order, a protection order, or a tenancy order, but does not include an interim order; \"parent\" means a person who is a parent or grandparent in relation to a child, dependant, spouse or respondent, as the case may be, by blood, marriage or adoption; \"physical abuse\" means any act or omission which causes or is intended to cause physical injury or reasonable apprehension of physical injury; \"prescribed person\", in relation to a respondent, means a husband or wife, parent, child or dependant of the respondent; \"protection order\" means an order made under section 5 and, includes an interim protection order; \"service provider\" means any person or body of persons approved by the Minister by order published in the Gazette to provide assistance to victims of domestic violence, and includes the police, community policing forums, faith-based organizations, Government institutions, non-governmental, voluntary or charitable organizations; \"sexual abuse\" includes sexual contact of any kind that is made by force or threat and the commission of, or an attempt to commit, any of the offences under Chapter XV of the Penal Code;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "Yes",
+      "evidence": "The court may, on making an order under this Act, recommend either or both parties to participate in counselling of such nature as the court may specify, including counselling by marriage advocate relations, religious leaders and chiefs.",
+      "rationale": "An operative provision authorizes the court to recommend counselling by religious leaders and chiefs, explicitly involving religious and traditional leaders in the response to domestic violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "The court may, on making an order under this Act, recommend either or both parties to participate in counselling of such nature as the court may specify, including counselling by marriage advocate relations, religious leaders and chiefs.",
+      "evidence_original_aligned": true
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with schools, universities, or other education institutions for prevention of or response to domestic violence/VAW; the only education-related reference concerns a protected person’s place of education, not institutional engagement.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international organisations or establish any cooperation mechanism with them regarding prevention of or response to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require engagement with media actors for VAW prevention or response; the only media-adjacent provision concerns substituted service by newspaper advertisement, which is procedural service of process rather than collaboration on VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act allows any person to report domestic violence and references community policing forums within the definition of service provider, the candidate sentences do not establish community participation/mobilisation mechanisms; reporting alone is explicitly insufficient under the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with businesses or private-sector actors in preventing or responding to domestic violence/VAW; references to “carries on business” relate to court jurisdiction, not private-sector engagement.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention funding or budget sources, let alone a local government budget. The excerpts focus on police powers, court orders, fines, and procedural provisions.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference any national government budget or funding allocation/source. They describe the Act’s purpose, procedures, and roles of police/service providers without budget language.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no explicit mention of international assistance, donors, UN agencies, foreign governments, development partners, or any international funding/support arrangements related to domestic violence measures.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include compensation items, fines, and procedural costs borne by an applicant, but do not identify any funding/budget source categorized as an 'other legal source' (e.g., earmarked funds, levies, dedicated financing mechanisms).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No sentence mentions provincial government budgets or provincial funding sources. The text concerns duties of officials, court procedures, and enforcement mechanisms without budget provisions.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 17,
+    "resolved": 17,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "policy_file": "NPL_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T17:48:59.301479+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(1) Anyone willing to lodge a complaint relating to domestic violence may lodge such complaint before the Complain Hearing Body in a format as referred to in Schedule-1.\n(1) Each Women Development Office shall have one Women Protection Officer to coordinate in relation to the domestic violence.",
+      "rationale": "The rules explicitly regulate complaints relating to domestic violence and establish a Women Protection Officer role to coordinate in relation to domestic violence, indicating operative procedures and institutional responsibilities addressing domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Anyone willing to lodge a complaint relating to domestic violence may lodge such complaint before the Complain Hearing Body in a format as referred to in Schedule-1.\n\n(1) Each Women Development Office shall have one Women Protection Officer to coordinate in relation to the domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the framework focuses on domestic violence procedures and services and does not mention sexual violence, rape, sexual assault, sexual abuse, or sexual harassment, nor does it classify sexual violence as a covered form with legal/service consequences.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(1) In case, there is a possibility of physical wound or mental torture of the victim or his/her dependent by the perpetrator while lodging the complaint or during the procedure of taking an action, the petitioner may request to the Complaint Hearing Body, for his/her security upon showing the reasonable grounds thereof.",
+      "rationale": "The rules include operative provisions addressing risk of physical harm (physical wound) to victims and allow requesting security during complaint/action procedures, which constitutes protection/response measures linked to physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) In case, there is a possibility of physical wound or mental torture of the victim or his/her dependent by the perpetrator while lodging the complaint or during the procedure of taking an action, the petitioner may request to the Complaint Hearing Body, for his/her security upon showing the reasonable grounds thereof.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(1) In case, there is a possibility of physical wound or mental torture of the victim or his/her dependent by the perpetrator while lodging the complaint or during the procedure of taking an action, the petitioner may request to the Complaint Hearing Body, for his/her security upon showing the reasonable grounds thereof.",
+      "rationale": "The rules refer to risk of \"mental torture\" of the victim and provide a mechanism to request security/protection during proceedings, reflecting operative protection measures addressing psychological harm/abuse.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.76,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.76
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) In case, there is a possibility of physical wound or mental torture of the victim or his/her dependent by the perpetrator while lodging the complaint or during the procedure of taking an action, the petitioner may request to the Complaint Hearing Body, for his/her security upon showing the reasonable grounds thereof.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention economic violence/abuse, financial deprivation, exploitation, or neglect as a form of violence, nor do they link economic control or deprivation to violence against women; references to financial support/service funds are administrative and not framed as economic abuse.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentences mention child/early marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor any operative prevention/protection measures specific to such practices.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no mention of femicide/feminicide, gender-motivated killing of women, or any related classification, aggravating factor, registry, or monitoring mechanism specific to lethal violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention trafficking in persons/human trafficking or trafficking victims, and the provisions shown relate to domestic violence complaint handling and victim security/services without a trafficking nexus.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of sexual exploitation, sexual slavery, forced prostitution, or any sexual-exploitation nexus in the provided sentences; they address domestic violence procedures and general victim support only.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference cyber/online/digital violence, harassment, pornography, or online sexual exploitation; they concern domestic violence complaint procedures, security, and service-centre administration.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are from procedural/implementation rules (complaints, security arrangements, service fund, monitoring) and do not define any act of violence as a criminal offence nor specify any criminal sanction (imprisonment, fine range, etc.). The title references an “Offence and Punishment” Act, but no operative penalty provision is included in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences describe requesting “security” from a Complaint Hearing Body and the issuance of a written letter to police for security arrangements, including temporary safe place/service centre. However, they do not establish a protection/restraining order mechanism with the required elements (issuing authority for an order, duration, and defined consequence for breach).",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines “Complaint Hearing Body” to include a Police Office and mentions police providing security arrangements upon receiving a letter, but it does not designate or mandate any specialised police unit/desk/division for VAW victims, nor does it contain a general statement that police must provide specialised services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences mention that complaints may be lodged in court and that certain complaints are forwarded to court, but there is no designation of a specialised court/chamber, specialised judicial officer, or expedited/special procedure for VAW cases.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences address rape/sexual assault, consent, marital rape, or removal of a spousal exemption. The text concerns domestic violence complaint procedures and victim services/security, which is insufficient under the coding rules to infer criminalisation of marital rape.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(1) There shall be a Service Fund Management and Operation Committee to manage and operate the\n(2) The committee shall have following members:\n(a) Secretary, Ministry of Women, Children and Social Welfare – Chairperson\n(b) Joint Secretary, Ministry of Finance – Member\n(c) Joint Secretary, Ministry of Home Affairs – Member\n(d) Joint Secretary, Office of Prime Minister and Council of Minister – Member\n(e) Joint Secretary, Ministry of Local Development – Member\n(h) Representative, National Women Commission – Member\n(i) Deputy Inspector General of Police, Women, children Service Directorate, Police Head Quarter – Member",
+      "rationale": "The rules establish a formal multi-agency coordination mechanism through a Service Fund Management and Operation Committee with designated members from multiple ministries and agencies, which constitutes an institutional coordination body supporting implementation. The Protection Officer also has an explicit coordination duty between bodies, reinforcing cross-institutional coordination.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) There shall be a Service Fund Management and Operation Committee to manage and operate the\n\n(2) The committee shall have following members:\n\n(a) Secretary, Ministry of Women, Children and Social Welfare – Chairperson\n\n(b) Joint Secretary, Ministry of Finance – Member\n\n(c) Joint Secretary, Ministry of Home Affairs – Member\n\n(d) Joint Secretary, Office of Prime Minister and Council of Minister – Member\n\n(e) Joint Secretary, Ministry of Local Development – Member\n\n(h) Representative, National Women Commission – Member\n\n(i) Deputy Inspector General of Police, Women, children Service Directorate, Police Head Quarter – Member",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(1) Out of the Complaint Hearing Body, the Local Body and Police Office shall send the complaint and the details of the action taken as per the complaint lodged in the office, on the monthly basis to the Women Development Office of the District, every year.\n(2) The Service Centre shall send the details of the service provided to the victim every year to the Women Development Office of the District.\n(3) Women Development Office shall send the report to the Ministry received from Complaint Hearing Body and Service Centre pursuant to Sub-rule (1), and (2).\n(4) The Ministry shall update the report received from Women Development Office pursuant to Sub-rule (3).",
+      "rationale": "The framework assigns responsibilities for sending complaints and action details (and service details) through a reporting chain from local bodies/police/service centres to the district Women Development Office and onward to the Ministry, with the Ministry required to update the reports. This is an explicit duty to collect/report/manage information on domestic violence complaints and services.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Out of the Complaint Hearing Body, the Local Body and Police Office shall send the complaint and the details of the action taken as per the complaint lodged in the office, on the monthly basis to the Women Development Office of the District, every year.\n\n(2) The Service Centre shall send the details of the service provided to the victim every year to the Women Development Office of the District.\n\n(3) Women Development Office shall send the report to the Ministry received from Complaint Hearing Body and Service Centre pursuant to Sub-rule (1), and (2).\n\n(4) The Ministry shall update the report received from Women Development Office pursuant to Sub-rule (3).",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish roles (e.g., Women Protection Officer), committees, reporting, and service standards, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (nor a gender mainstreaming focal point/working group or mainstreaming in planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe institutional roles, coordination, supervision/monitoring, and service standards, but do not mandate or provide for training, technical guidance, or capacity building for implementing officials or service providers.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "(1) The supervision and monitoring of Service Centre may be pursued by the Ministry itself or the Ministry may assign any of its subordinate body or staff to carry out such action.\n(2) In case the Ministry assigns any of the subordinate body or staff for the Supervision and Monitoring of Service Centre pursuant to Sub-rule (1), such a body or staff shall submit the report to the Ministry.\n(3) While conducting Supervision or monitoring pursuant to Sub- rule (1), if any service Centre is found not following the standards as per Rule-10 or not complying with the conditions as prescribed by the\n(5) In case, any Service Centre is found not complying with the instruction pursuant to Sub-rule (3), Ministry may cancel the permission of such Service Centre.",
+      "rationale": "The framework establishes a supervision and monitoring mechanism for Service Centres, assigning the Ministry responsibility to conduct monitoring directly or via subordinate bodies/staff, requiring reporting back to the Ministry, and providing enforcement consequences (including cancellation of permission) for non-compliance. This constitutes a specific monitoring mechanism for service delivery implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) The supervision and monitoring of Service Centre may be pursued by the Ministry itself or the Ministry may assign any of its subordinate body or staff to carry out such action.\n\n(2) In case the Ministry assigns any of the subordinate body or staff for the Supervision and Monitoring of Service Centre pursuant to Sub-rule (1), such a body or staff shall submit the report to the Ministry.\n\n(3) While conducting Supervision or monitoring pursuant to Sub- rule (1), if any service Centre is found not following the standards as per Rule-10 or not complying with the conditions as prescribed by the\n\n(5) In case, any Service Centre is found not complying with the instruction pursuant to Sub-rule (3), Ministry may cancel the permission of such Service Centre.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Collected sum of Service Fund shall be spent for the following works:\n(a) To operate or manage the Service Centre,\n(b) To provide security or medical treatment for the victim,\n(c) To provide Legal Aid for the Victim,\n(e) To conduct awareness programme against domestic violence,",
+      "rationale": "The rules provide that the collected Service Fund shall be spent on operating/managing service centres and on victim security/medical treatment, legal aid, and awareness programmes against domestic violence, creating a binding funding mechanism for response and prevention activities (even if not explicitly framed as a national budget line).",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Collected sum of Service Fund shall be spent for the following works:\n\n(a) To operate or manage the Service Centre,\n\n(b) To provide security or medical treatment for the victim,\n\n(c) To provide Legal Aid for the Victim,\n\n(e) To conduct awareness programme against domestic violence,",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "(h) \"Service Centre\" means the Service Centre established pursuant to Section 11.\n(1) Following standards prescribed by the Ministry shall be met to open up or operate a Service Centre.\n(b) To maintain coordination between the Complaint Hearing Body and Service Centre,",
+      "rationale": "The rules define and regulate a \"Service Centre\" established under the domestic violence framework, set standards for opening/operating it, and assign a Women Protection Officer duties to coordinate between the complaint-hearing bodies and the Service Centre—indicating an institutional mechanism intended to coordinate multiple victim services (e.g., legal aid, psychosocial services, security/safe place).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(h) “Service Centre” means the Service Centre established pursuant to Section 11.\n\n(1) Following standards prescribed by the Ministry shall be met to open up or operate a Service Centre.\n\n(b) To maintain coordination between the Complaint Hearing Body and Service Centre,",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) Anyone willing to lodge a complaint relating to domestic violence may lodge such complaint before the Complain Hearing Body in a format as referred to in Schedule-1.\n(c) \"Complaint Hearing Body\" means Police Office, National Women Commission, local body or the Court.",
+      "rationale": "The framework provides an operative complaint mechanism for domestic violence by allowing complaints to be lodged before designated \"Complaint Hearing Body\" institutions (including police, National Women Commission, local body, or court), which constitutes a formal reporting/help-seeking channel for victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Anyone willing to lodge a complaint relating to domestic violence may lodge such complaint before the Complain Hearing Body in a format as referred to in Schedule-1.\n\n(c) “Complaint Hearing Body” means Police Office, National Women Commission, local body or the Court.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(a) To make temporary arrangements of a safe place or Service Centre to the victim or his/her dependent,",
+      "rationale": "The framework requires police to make temporary arrangements of a safe place or Service Centre for the victim or dependents when protection is needed, which is an operative provision for emergency/temporary safe accommodation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) To make temporary arrangements of a safe place or Service Centre to the victim or his/her dependent,",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "(c) To provide legal aid to the victim,",
+      "rationale": "An operative provision assigns the Women Protection Officer the duty to provide legal aid to the victim, which directly establishes legal assistance for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) To provide legal aid to the victim,",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(1) In case, a complaint is lodged stating that the victim has been physically wounded or mentally tortured by the perpetrator, the Complaint Hearing Body, shall request the hospital or health Centre which is nearby or convenient for the health examination of health of such victim.\n(2) In case, a hospital or health centre is requested for the health examination pursuant to Sub-rule (1) it shall immediately provide treatment and shall submit the medical examination report to the Complaint Hearing Body.",
+      "rationale": "The framework requires the complaint-hearing body to request a nearby/convenient hospital or health centre to conduct health examination of the victim and requires the health facility to immediately provide treatment and submit a medical examination report, establishing a violence-linked medical response.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) In case, a complaint is lodged stating that the victim has been physically wounded or mentally tortured by the perpetrator, the Complaint Hearing Body, shall request the hospital or health Centre which is nearby or convenient for the health examination of health of such victim.\n\n(2) In case, a hospital or health centre is requested for the health examination pursuant to Sub-rule (1) it shall immediately provide treatment and shall submit the medical examination report to the Complaint Hearing Body.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(d) To provide psycho-consultation or psychological service to the victim and perpetrator as required,",
+      "rationale": "An operative provision assigns the Women Protection Officer responsibility to provide psycho-consultation or psychological service to the victim (and perpetrator as required), which constitutes psychosocial/psychological support services for victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) To provide psycho-consultation or psychological service to the victim and perpetrator as required,",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, spiritual guidance, or any religious/spiritual counselling or support service for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate services (security/safe place, medical examination/treatment, legal aid, psycho-consultation) and operating a service centre, but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., livelihood support, vocational training, reintegration programming) specifically for victims/survivors.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(d) To provide psycho-consultation or psychological service to the victim and perpetrator as required,",
+      "rationale": "The framework provides for psycho-consultation or psychological services to be provided to the perpetrator (as required), which constitutes a perpetrator-focused counselling/intervention service within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) To provide psycho-consultation or psychological service to the victim and perpetrator as required,",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "(e) To conduct awareness programme against domestic violence,\nThe Ministry, any other Governmental body or Non-governmental organization may conduct or cause to conduct awareness programme against domestic violence.",
+      "rationale": "The rules explicitly provide for conducting an “awareness programme against domestic violence,” including authorizing the Ministry/other bodies/NGOs to conduct such programmes and allowing Service Fund spending for them. This is an operative awareness-raising measure directly linked to domestic violence (a form of violence against women in this framework).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(e) To conduct awareness programme against domestic violence,\n\nThe Ministry, any other Governmental body or Non-governmental organization may conduct or cause to conduct awareness programme against domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address awareness programmes against domestic violence, but do not mention education/awareness about gender equality, women’s rights, non-discrimination, or related norms, nor do they link such gender-equality education to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the rules allow awareness programmes against domestic violence, the candidate sentences do not specify that the awareness/information concerns laws, regulations, policies, or legal protections related to violence against women/domestic violence. References to legal aid are service provisions, not public legal-awareness or dissemination of VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention awareness programmes against domestic violence but do not identify formal education systems (schools, curricula, educational institutions, teaching materials, or education authorities) or improvements in education quality as a violence-prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions authorize general awareness programmes against domestic violence but do not explicitly target or engage men and/or boys, nor do they include measures aimed at changing masculinities or harmful gender norms among men/boys as a prevention strategy.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "The Ministry, any other Governmental body or Non-governmental organization may conduct or cause to conduct awareness programme against domestic violence.",
+      "rationale": "The rules explicitly authorise non-governmental organizations, alongside the Ministry and other governmental bodies, to conduct awareness programmes against domestic violence, establishing NGO participation in a VAW-related prevention activity in an operative provision.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "The Ministry, any other Governmental body or Non-governmental organization may conduct or cause to conduct awareness programme against domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention religious organisations/leaders or traditional/cultural organisations/leaders, nor do they establish any mechanism for engaging such actors in domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention schools, universities, or other education institutions, and do not establish any collaboration with education-sector actors for domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences contain no reference to international organisations or any operative cooperation mechanism with them concerning domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the rules mention conducting awareness programmes, they do not identify media organisations/actors or establish any media-specific engagement or collaboration related to domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences allow anyone to lodge a complaint and provide for awareness programmes by government bodies/NGOs, but they do not establish community/public participation mechanisms or identify communities/community organisations as partners in domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions businesses, employers, private companies, or other private-sector actors, nor does any provision establish their participation in domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe the creation and governance of a Service Fund, its permitted uses, and auditing/administration. While local bodies are mentioned as complaint hearing bodies and in reporting/forwarding procedures, none of the sentences explicitly identify a local government budget as a funding/budget source for VAW measures or the Service Fund.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages reference ministries and national-level institutions (e.g., Ministry of Finance) and describe spending from a “Service Fund,” but they do not explicitly state that the national government budget is a funding source. References to government formats for accounting and Auditor General auditing do not constitute an explicit national budget source.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions international assistance, donors, UN agencies, foreign governments, development partners, or any other explicit international support. The only non-state actor referenced is a generic “Non-governmental organization,” which is not explicitly international.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences discuss the Service Fund’s management and uses but do not specify any funding/budget sources categorized as “other legal sources” (e.g., fines, fees, earmarked levies, confiscations, court-ordered payments, etc.). No explicit alternative legal revenue stream is identified in the provided text.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not mention provinces or a provincial government budget as a funding source. They focus on the Service Fund’s governance, uses, and auditing, without identifying provincial budget allocations.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 16,
+    "resolved": 16,
+    "rate": 1.0
+  }
+}

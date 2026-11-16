@@ -1,0 +1,966 @@
+{
+  "policy_file": "ECU_3.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:56:02.608184+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Art. 155.- Violence against women or members of the family unit.\naction consisting of physical, psychological or sexual abuse perpetrated by a family member against a woman or other members of the family unit.\nContraventions of Violence against women or members of the family unit.",
+      "rationale": "The cited provisions define violence within the family unit (including abuse by family members) and criminalize/penalize contraventions of violence against women or members of the family unit, which constitutes substantive legal coverage of domestic/family violence in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 155.- Violencia contra la mujer o miembros del núcleo familiar.\n\nacción que consista en maltrato, físico, psicológico o sexual ejecutado por un miembro de la familia en contra de la mujer o demás integrantes del núcleo familiar.\n\nContravenciones de Violencia contra la mujer o miembros del núcleo familiar.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Art. 158.- Sexual violence against women or members of the family unit.\nRape.\nArt. 166.- Sexual harassment.",
+      "rationale": "The framework includes operative criminal provisions addressing sexual violence against women/family members, rape, and sexual harassment, each with penalties, satisfying substantive coverage of sexual violence.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 158.- Violencia sexual contra la mujer o miembros del núcleo familiar.\n\nViolación.\n\nArt. 166.- Acoso sexual.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Art. 156.- Physical violence against women or members of the family unit.\n- The person who injures another shall be punished according to the following",
+      "rationale": "The policy contains operative provisions criminalizing physical violence (physical violence against women/family members causing injuries) and a general injuries offense with penalties, meeting the criterion for substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 156.- Violencia física contra la mujer o miembros del núcleo familiar.\n\n- La persona que lesione a otra será sancionada de acuerdo con las siguientes",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Art. 157.- Psychological violence against women or members of the family unit: A person commits the crime of\npsychological violence who perpetrates against a woman or members of the family unit threats, manipulation, blackmail, humiliation, isolation, harassment, persecution, control of beliefs, decisions or actions, insults or any other conduct that causes psychological harm and shall be punished with a custodial sentence of six months to one year.",
+      "rationale": "The framework explicitly defines and criminalizes psychological violence against women or members of the family unit and sets custodial penalties, which is substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 157.- Violencia psicológica contra la mujer o miembros del núcleo familiar: Comete delito de\n\nviolencia psicológica la persona que realice contra la mujer o miembros del núcleo familiar amenazas, manipulación, chantaje, humillación, aislamiento, hostigamiento, persecución, control de las creencias, decisiones o acciones, insultos o cualquier otra conducta que cause afectación psicológica y será sancionada con pena privativa de libertad de seis meses a un año.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences define violence against women/family members as physical, psychological, or sexual abuse, and while there are references to property-related acts and economic need in other contexts (e.g., trafficking exploitation, aggravating circumstances), none of the candidate sentences explicitly define or identify economic violence/financial abuse/domestic neglect as a form of violence against women with attached legal consequences.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "4. Promise of marriage or servile common-law union, including early, arranged common-law union, as compensation or transaction, temporary or for purposes of procreation.",
+      "rationale": "The trafficking-in-persons exploitation definition explicitly includes “promise of marriage or servile common-law union, including early, arranged common-law union,” which is a harmful practice affecting women/girls and is included in an operative criminal provision, meeting substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Promesa de matrimonio o unión de hecho servil, incluida la unión de hecho precoz, arreglada, como indemnización o transacción, temporal o para fines de procreación.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "Art. 141.- Femicide.\nany type of violence, causes the death of a woman because she is a woman or because of her gender condition, shall be punished with a custodial sentence of twenty-two to twenty-six years.",
+      "rationale": "The framework contains an operative offense titled “Femicide” defining gender-motivated killing of a woman and prescribing a custodial sentence, which is substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 141.- Femicidio.\n\ncualquier tipo de violencia, dé muerte a una mujer por el hecho de serlo o por su condición de género, será sancionada con pena privativa de libertad de veintidós a veintiséis años.",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "Trafficking in persons.\n- The recruitment, transportation, transfer, delivery, harboring or receipt for oneself or for a third party, of one or more persons, whether within the country or from or to other countries for purposes of exploitation, constitutes the crime of trafficking in persons.",
+      "rationale": "The policy defines and criminalizes trafficking in persons in operative provisions, including core acts (recruitment, transportation, transfer, harboring/receipt) for exploitation purposes, satisfying substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Trata de personas.\n\n- La captación, transportación, traslado, entrega, acogida o recepción para sí o para un tercero, de una o más personas, ya sea dentro del país o desde o hacia otros países con fines de explotación, constituye delito de trata de personas.",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "2. The sexual exploitation of persons including forced prostitution, sex tourism and child pornography.\nSexual exploitation of persons.",
+      "rationale": "The trafficking exploitation definition explicitly includes sexual exploitation (including forced prostitution), and there is a specific offense criminalizing sexual exploitation of persons for acts of a sexual nature, providing substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. La explotación sexual de personas incluida la prostitución forzada, el turismo sexual y la pornografía infantil.\n\nExplotación sexual de personas.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "Art. 173.- Contact with sexual purpose with persons under eighteen years of age by electronic means.\nArt. 174.- Offering sexual services with persons under eighteen years of age by electronic means.",
+      "rationale": "The framework criminalizes sexual contact/meeting proposals with minors via electronic/telematic means and offering sexual services with minors via electronic means, which are technology-facilitated sexual exploitation/abuse offenses in operative provisions, meeting substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 173.- Contacto con finalidad sexual con menores de dieciocho años por medios electrónicos.\n\nArt. 174.- Oferta de servicios sexuales con menores de dieciocho años por medios electrónicos.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "psychological violence who perpetrates against a woman or members of the family unit threats, manipulation, blackmail, humiliation, isolation, harassment, persecution, control of beliefs, decisions or actions, insults or any other conduct that causes psychological harm and shall be punished with a custodial sentence of six months to one year.\nany type of violence, causes the death of a woman because she is a woman or because of her gender condition, shall be punished with a custodial sentence of twenty-two to twenty-six years.",
+      "rationale": "The cited provisions explicitly define forms of violence against women (e.g., psychological violence; femicide) and attach custodial sentences, establishing criminal penalties with specified sanctions.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "violencia psicológica la persona que realice contra la mujer o miembros del núcleo familiar amenazas, manipulación, chantaje, humillación, aislamiento, hostigamiento, persecución, control de las creencias, decisiones o acciones, insultos o cualquier otra conducta que cause afectación psicológica y será sancionada con pena privativa de libertad de seis meses a un año.\n\ncualquier tipo de violencia, dé muerte a una mujer por el hecho de serlo o por su condición de género, será sancionada con pena privativa de libertad de veintidós a veintiséis años.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "4. Issuance of a protection order in favor of the victim or members of the family nucleus in the case of violence against women or members of the family nucleus.\nProtection measures shall remain in effect until the competent judge hearing the case expressly modifies or revokes them at a hearing.\nIn case of non-compliance with protection measures and the determination of alimony payment ordered by the competent judge, the person shall be subject to criminal liability for non-compliance with legitimate decisions of authority and shall be required to refer the background to the prosecutor's office for investigation.",
+      "rationale": "The text provides for issuance of a protection order, specifies that protection measures remain in effect until modified or revoked, and establishes a consequence for non-compliance (criminal liability). However, the candidate sentences do not clearly specify who may apply for the order, so the full set of required procedural elements is not all present.",
+      "coverage": "Referenced only",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Extensión de una boleta de auxilio a favor de la víctima o de miembros del núcleo familiar en el caso de violencia contra la mujer o miembros del núcleo familiar.\n\nLas medidas de protección subsistirán hasta que la o el juzgador competente que conozca el proceso, de manera expresa, las modifique o revoque en audiencia.\n\nEn caso de incumplimiento de las medidas de protección y de la determinación de pago de alimentos dictadas por la o el juzgador competente, se sujetará a la responsabilidad penal por incumplimiento de decisiones legítimas de autoridad y obligará a remitir los antecedentes a la fiscalía para su investigación.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references National Police obligations (e.g., executing protection measures) and specialized judicial/prosecutorial actors, it does not designate a specific specialised unit/desk/division within police services for handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "1. Judges specialized in violence against women or members of the family unit are competent and in the case of territorial sections that do not have specialized units, jurisdiction corresponds to criminal guarantee judges;\n1. The judge of violence against women or family members of the canton where the misdemeanor was committed or of the victim's domicile, shall be competent to hear and resolve the misdemeanors provided for in this paragraph, without prejudice to the general rules on this matter.",
+      "rationale": "The framework designates specialized judges for violence against women/family unit cases and assigns competence to a specific judge type for adjudicating misdemeanors of violence against women/family members, indicating a specialised judicial mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Son competentes las y los jueces especializados en violencia contra la mujer o miembros del núcleo familiar y en el caso de las secciones territoriales que no cuenten con unidades especializadas, la competencia corresponde a los jueces y juezas de garantías penales;\n\n1. La o el juzgador de violencia contra la mujer o miembros del núcleo familiar del cantón donde se cometió la contravención o del domicilio de la víctima, serán los competentes para conocer y resolver las contravenciones previstas en este parágrafo, sin perjuicio de las normas generales sobre esta materia.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences criminalize rape and sexual violence generally and reference spouses in other contexts (e.g., precautionary measures), but they do not expressly state that rape/sexual assault applies within marriage/intimate partnerships or explicitly remove any spousal exemption from criminal liability, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "- To comply with the principles of accessibility, responsibility, complementarity, timeliness, efficacy and efficiency, all public and private entities related to the interests and objectives of the National system for the protection and assistance of victims, witnesses and other participants in the process, are obliged to coordinate in their respective areas of competence.",
+      "rationale": "The framework contains an operative provision requiring all relevant public and private entities connected to the National system for protection and assistance of victims/witnesses to coordinate within their competencies, which constitutes an explicit cross-entity coordination requirement (even if not detailing a specific committee/body).",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "- Para cumplir los principios de accesibilidad, responsabilidad, complementariedad, oportunidad, eficacia y eficiencia, todas las entidades públicas y privadas afines a los intereses y objetivos del Sistema nacional de protección y asistencia de víctimas, testigos y otros participantes en el proceso, están obligadas a coordinar en sus respectivos ámbitos de competencia.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions refer to reporting/case records in individual proceedings (e.g., police reports, care records, complaint content) but do not establish or mandate a system/entity responsible for collecting, managing, monitoring, exchanging, or reporting violence-against-women data as a data/information system function.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, mainstreaming in planning/budgeting, or a mainstreaming coordination structure). References to violence against women and related procedures do not amount to gender mainstreaming requirements.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only training-related language in the retrieved sentences concerns training civilian traffic agents, which is not tied to implementing violence against women policy. Other references (e.g., accompaniment by trained personnel) describe personnel characteristics rather than mandating training/capacity building for VAW implementers.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While one provision mentions that a judge shall monitor compliance with protection measures, the retrieved text does not establish monitoring and evaluation of violence-against-women policy implementation or service delivery as an M&E mechanism/process for the framework itself.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "This System shall have the necessary resources from the General State Budget for its efficient management.",
+      "rationale": "An operative provision states that the victim/witness protection system shall have the necessary resources from the General State Budget for its efficient management, which constitutes a budget/funding allocation requirement for implementing protection/assistance services relevant to violence against women cases.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "Este Sistema contará con los recursos necesarios provenientes del Presupuesto General del Estado, para su eficiente gestión.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": null,
+      "rationale": "The text establishes a National system for the protection and assistance of victims, witnesses and other participants in the process, directed by the Prosecutor's Office, and obliges relevant public and private entities to coordinate for implementation of the System. This constitutes an operative, designated mechanism coordinating multiple victim-support actors/services (including health centers and shelters) and is applicable to victims including women experiencing violence (as referenced elsewhere in the provided excerpts). [unresolved evidence citation removed]",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": false,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "1. To receive written or verbal complaints in crimes where public prosecution is applicable.",
+      "rationale": "The framework assigns the prosecutor the power to receive written or verbal complaints, which is an operative, designated institutional mechanism for receiving reports of crimes (including violence against women offenses covered by the Code). This satisfies the criterion even without a dedicated hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Recibir denuncias escritas o verbales en los delitos en los que procede el ejercicio público de la acción.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention shelters only incidentally (e.g., as locations whose addresses are restricted or as entities that may intervene in the victim-protection system), but they do not establish, mandate, or recognize provision of safe accommodation/shelter for women victims/survivors of violence, nor require an authority to provide such accommodation.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "6. To be assisted by a public or private defender before and during the investigation, at the different stages of the proceeding and in matters related to comprehensive reparation.",
+      "rationale": "The framework provides an operative victim right to be assisted by a public or private defender before and during the investigation and at different stages of proceedings, which constitutes legal assistance for victims (including victims of violence against women cases).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "6. A ser asistida por un defensor público o privado antes y durante la investigación, en las diferentes etapas del proceso y en lo relacionado con la reparación integral.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1. In cases of crimes against sexual and reproductive integrity, human trafficking and offenses of violence against women or members of the family nucleus, when a person reports that they have been a victim of one of such criminal offenses and there is danger of destruction of traces or evidence of any nature on their person, the accredited public or private health centers to which they go must perform, with prior written consent of the victim or their representative, examinations, medical tests and biological tests",
+      "rationale": "The framework requires accredited public or private health centers to perform examinations, medical tests, and biological tests when a person reports being a victim of offenses including violence against women or members of the family nucleus, establishing a specific health/medical response linked to VAW-related offenses.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. En los casos de delitos contra la integridad sexual y reproductiva, trata de personas e infracciones de violencia contra la mujer o miembros del núcleo familiar, cuando una persona ponga en conocimiento que ha sido víctima de una de tales infracciones penales y exista peligro de destrucción de huellas o rastros de cualquier naturaleza en su persona, los centros de salud públicos o privados acreditados a los que se acuda, deberán practicar, previo consentimiento escrito de la víctima o de su representante, los reconocimientos, exámenes médicos y pruebas biológicas",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2. Rehabilitation: is oriented to the recovery of persons through medical and psychological care as well as to guarantee the provision of legal and social services necessary for those purposes.\n5. Whenever the victim requests it or when the judge deems it convenient and the victim accepts it, the testimony shall be received with the accompaniment of personnel trained in attending victims in crisis, such as psychologists, social workers, psychiatrists or therapists, among others.",
+      "rationale": "The framework includes psychological care as part of rehabilitation within comprehensive reparation mechanisms, and it also provides for accompaniment by trained crisis-attendance personnel (including psychologists, social workers, psychiatrists, or therapists) when receiving victim testimony—both of which constitute operative provisions for psychosocial/psychological support services for victims/survivors of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. La rehabilitación: se orienta a la recuperación de las personas mediante la atención médica y psicológica así como a garantizar la prestación de servicios jurídicos y sociales necesarios para esos fines.\n\n5. Siempre que la víctima lo solicite o cuando la o el juzgador lo estime conveniente y la víctima lo acepte, el testimonio será receptado con el acompañamiento de personal capacitado en atención a víctimas en crisis, tales como psicólogos, trabajadores sociales, psiquiatras o terapeutas, entre otros.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention religion only in contexts unrelated to victim support (e.g., freedom of conscience and religion for persons deprived of liberty; religious authority as an aggravating/abuse-of-authority context). None of the provided operative provisions establish religious/spiritual counselling or faith-based support services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "1. Physical, psychological, occupational or educational rehabilitation of the direct victim and indirect victims; and,\n2. Rehabilitation: is oriented to the recovery of persons through medical and psychological care as well as to guarantee the provision of legal and social services necessary for those purposes.",
+      "rationale": "The framework provides longer-term recovery support through comprehensive reparation measures, explicitly including physical/psychological/occupational/educational rehabilitation for victims in cases of gender-based violence, and defining rehabilitation as recovery through medical and psychological care plus provision of necessary legal and social services.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Rehabilitación física, psicológica, ocupacional o educativa de la víctima directa y de las víctimas indirectas; y,\n\n2. La rehabilitación: se orienta a la recuperación de las personas mediante la atención médica y psicológica así como a garantizar la prestación de servicios jurídicos y sociales necesarios para esos fines.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only perpetrator-adjacent provision in the candidate sentences is an order of psychological treatment for the aggressor (alongside victims) as part of a contravention sanction, but it does not establish a perpetrator-focused intervention/rehabilitation/behaviour-change programme (i.e., a structured perpetrator programme) as required by the coding rules. Other cited provisions concern victim rehabilitation or general system/jurisdiction matters rather than perpetrator programmes.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on criminal definitions, protection measures, procedural rules, victims’ rights, and reparations (including symbolic measures like commemorations and “teaching and dissemination of historical truth”), but they do not explicitly require or provide public information/awareness/education activities specifically about violence against women as a primary prevention measure. References to “prevention of criminal offenses” and “guarantees of non-repetition” are general and not framed as VAW-focused awareness/education campaigns or dissemination activities.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences include equality/non-discrimination concepts (e.g., discrimination offense; victims treated under conditions of equality) but do not establish any information, education, awareness-raising, or communication activities specifically about gender equality or women’s rights, nor do they link such educational activities to preventing violence against women. The only education-related items are rehabilitation/education programs in detention contexts or sexual education programs for adolescent offenders, which are not framed as gender-equality awareness for VAW prevention.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe legal provisions on VAW (definitions, protection measures, procedures, victims’ rights) but do not provide for dissemination, public education, awareness-raising, or communication specifically about VAW laws/policies/legal protections as a prevention strategy. Cross-references to other laws are not dissemination requirements.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the excerpts mention education in other contexts (e.g., “educational rehabilitation,” education programs in centers, and sexual education programs for adolescent offenders), none of the candidate sentences explicitly identify education systems, curricula, educational institutions, or education-quality improvements as a primary prevention measure for violence against women. Mentions of “teaching” appear in the context of symbolic reparations/historical truth rather than education-based VAW prevention.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any prevention activities that specifically engage men or boys (e.g., programmes to change masculinities or gender norms) to prevent violence against women. References to aggressors, accused persons, or perpetrators relate to protection measures and criminal procedure rather than primary prevention engagement of men/boys.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the framework discusses judicial/prosecutorial powers, protection measures, victim assistance systems, and coordination among public and private entities, but it does not explicitly establish, require, or authorize collaboration with civil society organisations or NGOs specifically in relation to preventing or responding to violence against women. References to \"public or private entities\" and shelters/centers do not specifically identify NGOs/civil society as partners or create a formal mechanism for their participation in VAW measures.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant mentions of religion are in the context of abuse of \"religious authority\" or \"minister of worship\" as an element of sexual harassment/rape aggravation, not as partners for prevention or response. No operative provision establishes or requires engagement with religious or traditional/cultural leaders or organisations for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts mention \"teaching\" authority in sexual harassment and \"educational center\" as protected information, and refer to education establishments as contexts for aggravating circumstances, but they do not establish collaboration with schools/universities or assign them roles in VAW prevention/response. No coordination mechanism with education institutions is specified.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references international human rights law and international treaties/conventions in general procedural contexts (e.g., judicial assistance, indigenous community offenses, repatriation), but does not establish cooperation with international organisations specifically for preventing or responding to violence against women, nor identify such organisations as partners in VAW programming or implementation.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only media-related provision concerns requiring a media director/editor/owner to disclose an author before criminal action (a procedural rule), not collaboration with media for VAW prevention, awareness, or response. No operative provision establishes media engagement as a partner mechanism for VAW-related prevention or response.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework includes obligations to report and mentions that any natural or legal person may be aware of facts, the coding rules specify not to infer community engagement merely from reporting duties. The excerpts do not establish community participation, mobilisation, or community-based mechanisms for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes general coordination obligations for \"public and private entities\" within the victim protection system, but it does not specifically establish or require engagement with businesses/employers/private-sector actors for VAW prevention or response, nor identify them as partners in VAW measures. General references to private entities are insufficient under the coding rules without a VAW-specific private-sector engagement mechanism.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit budget source mentioned is the General State Budget, which is a national-level source, not a local government budget. Other references to decentralized autonomous governments concern competencies/administration (e.g., traffic retention yards), not funding sources.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "This System shall have the necessary resources from the General State Budget for its efficient management.",
+      "rationale": "The policy explicitly states that the National system for protection and assistance shall have necessary resources from the General State Budget, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Este Sistema contará con los recursos necesarios provenientes del Presupuesto General del Estado, para su eficiente gestión.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference international human rights law/instruments and the UN Security Council in the context of terrorism listings/notifications, but they do not indicate any international funding, donor support, or international assistance for women’s protection/VAW measures. No international organizations or donors are described as providing resources or support for VAW services.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages discuss fines, forfeiture, bonds, procedural costs, and seizure/administration of assets, but they do not identify these as funding or budget sources for implementing women’s protection/VAW measures or the policy. The only explicit implementation funding source mentioned is the General State Budget (not an 'other legal source').",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No sentence identifies provincial government budgets as a funding source. References to provincial courts relate to jurisdiction and procedure, not budget allocations or funding sources.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "04_Specialised_Support_Services.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [
+    "4.1"
+  ],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 20,
+    "resolved": 20,
+    "rate": 1.0
+  }
+}

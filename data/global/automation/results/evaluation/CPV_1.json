@@ -1,0 +1,971 @@
+{
+  "policy_file": "CPV_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-13T14:15:34.543883+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "3. This law is also especially applicable when there exists, at the time of the aggression or in a previous moment, a relationship of intimacy, affection, marriage or situation analogous to marriage, including namely:\na) The scope of the domestic unit, understood as the space of permanent coexistence of persons, with or without family ties, including those occasionally aggregated;",
+      "rationale": "The law’s scope explicitly covers violence occurring within intimate relationships and within the domestic unit/family context, indicating operative coverage of domestic/intimate-partner violence situations rather than only a preambular mention.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. A presente lei é ainda especialmente aplicável quando exista, no momento da agressão ou em momento pretérito, uma relação de intimidade, afectividade, casamento ou situação análoga ao casamento, abrangendo nomeadamente:\n\na) O âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas;",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "iii) Sexual violence: any conduct practiced for the release or satisfaction of sexual instinct, involving threat, intimidation, coercion, fraud, deliberate placement of the victim in a situation of unconsciousness or impossibility to resist, physical aggression, blackmail, comprising not only the sexual act of penetration, but also any other forms of sexual contact, limiting or annulling the exercise of their sexual and reproductive rights;",
+      "rationale": "The definitions section expressly defines “Sexual violence” as a manifestation of gender-based violence, making it an operative covered form of violence under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "iii) Violência sexual: qualquer conduta praticada para a libertação ou satisfação do instinto sexual, envolvendo ameaça, intimidação, coacção, fraude, colocação deliberada da vítima em situação de inconsciência ou impossibilidade de resistir, agressão física, chantagem, compreendendo não só o acto sexual de penetração, mas também quaisquer outras formas de contacto sexual, limitando ou anulando o exercício de seus direitos sexuais e reprodutivos;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "i) Physical violence: any conduct that offends the body or health of the victim;",
+      "rationale": "The definitions section includes and defines “Physical violence” as conduct that offends the body or health of the victim, making physical violence an operative covered category.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "i) Violência física: qualquer conduta que ofenda o corpo ou a saúde da vítima;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "ii) Psychological violence: any conduct that causes emotional damage, diminution of self-esteem, that harms and disturbs the full development of the victim, that aims to degrade or control their actions, beliefs and decisions, through threat, constraint, humiliation, manipulation, isolation, constant surveillance, persecution, insult, blackmail, ridicule, exploitation, dishonor, discredit, contempt for personal value and dignity as well as the limitation of the right to come and go;",
+      "rationale": "The definitions section includes and defines “Psychological violence,” describing a range of emotional/controlling behaviors, making it an operative covered category.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "ii) Violência psicológica: qualquer conduta que cause dano emocional, diminuição da auto-estima, que prejudique e perturbe o pleno desenvolvimento da vítima, que vise degradar ou controlar as suas acções, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição, insulto, chantagem, ridicularização, exploração, desonra, descrédito, menosprezo ao valor pessoal e dignidade bem como a limitação do direito de ir e vir;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "iv) Patrimonial violence: any conduct that configures retention, subtraction, partial or total destruction of objects, work instruments, personal documents, goods, values and rights or economic resources of the victim, including those intended to satisfy their needs;",
+      "rationale": "The definitions section includes “Patrimonial violence,” explicitly covering retention/subtraction/destruction of goods and economic resources of the victim, which constitutes economic/financial abuse as an operative form of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "iv) Violência patrimonial: qualquer conduta que configure retenção, subtracção, destruição parcial ou total dos objectos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos económicos da vítima, incluindo os destinados a satisfazer as suas necessidades;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided candidate sentences mention or regulate harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor do they include specific prevention/protection measures tied to such practices.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they show homicide aggravation or monitoring mechanisms specific to femicide.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address gender-based violence and sexual harassment but do not mention trafficking in persons/human trafficking or trafficking victims as a protected group or service target.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines sexual violence and sexual harassment, none of the candidate sentences refer to sexual exploitation, sexual slavery, coerced prostitution, or exploitation for sexual purposes as such.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no references to cyber/online/digital forms of violence (e.g., cyber harassment, online sexual exploitation) or technology-facilitated abuse as a defined/prohibited category.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1. Quem, em razão do género, nas circunstâncias e condições referidas nos números 2, 3 e 4 do artigo 2º, praticar, contra outrem, actos de violência a que se refere a alínea c) do artigo 3º, sob qualquer das formas aí definidas, é punido com a pena de prisão de 1 a 5 anos.",
+      "rationale": "The policy explicitly establishes a criminal offence of gender-based violence and attaches a specific prison sentence (1 to 5 years), which meets the requirement of a defined criminal sanction for a form of violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Quem, em razão do género, nas circunstâncias e condições referidas nos números 2, 3 e 4 do artigo 2º, praticar, contra outrem, actos de violência a que se refere a alínea c) do artigo 3º, sob qualquer das formas aí definidas, é punido com a pena de prisão de 1 a 5 anos.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention police protection and other victim assistance measures, and refer to judicial decisions/coercive measures, but none of the candidate sentences specify a protection/restraining order mechanism with the required elements (who applies, issuing authority, duration, and consequence for breach).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences impose duties on police authorities and describe coordination mechanisms and victim support centres, but they do not designate or mandate a specific specialised unit/desk/division within police services for handling VAW/GBV cases.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "1. The criminal proceedings instituted under the terms of this law are, for all purposes, of an urgent nature.\n1. Civil proceedings that are directly or indirectly related to cases of violence provided for in this law are urgent in nature and must be concluded within a maximum period of 180 days, depending on their complexity.",
+      "rationale": "The policy establishes an expedited/urgent judicial procedure for GBV-related proceedings by declaring criminal proceedings under the law urgent and also making related civil proceedings urgent with a defined maximum completion period, which constitutes a special/expedited judicial procedure for VAW/GBV cases.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. O procedimento criminal instaurado nos termos da presente lei é, para todos os efeitos, de natureza urgente.\n\n1. Os processos cíveis que estejam directa ou indirectamente relacionados com os casos de violência previstos na presente lei têm a natureza urgente e deverão ser concluídos no prazo máximo de 180 dias, dependendo de sua complexidade.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy defines sexual violence and applies GBV provisions in contexts including marriage/intimate relationships, the candidate sentences do not expressly criminalise rape/sexual assault within marriage, nor do they explicitly remove any spousal exemption or state that spousal status is not a defence for sexual offences; the references to spouses relate to GBV generally and other measures, not marital rape specifically.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Public entities, namely health, police, as well as civil society and mass media LEI VBG Final.indd 14 12-12-2011 15:15:17 must establish mechanisms of coordination and action that guarantee uniformity and adequacy in actions and procedures of prevention and assistance, namely allowing the standardisation of records, reports or other documents provided for in this law, within the scope of competences of each entity.",
+      "rationale": "The framework explicitly requires multiple public entities (health, police, civil society, mass media) to establish “mechanisms of coordination and action” to ensure uniformity and adequacy in prevention and assistance procedures, which constitutes a formal coordination mechanism across sectors/agencies.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "As entidades públicas, designadamente, de saúde, polícia, bem como a sociedade civil e a comunicação LEI VBG Final.indd 14 12-12-2011 15:15:17 social devem estabelecer mecanismos de articulação e actuação que garantam a uniformidade e adequação nas actuações e procedimentos de prevenção e assistência, designadamente permitindo a uniformização dos autos, relatórios ou outros documentos previstos na presente lei, no âmbito das competências de cada entidade.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. Health and police services that have attended to any victim of GBV are obliged to proceed ex officio with the proceedings intended to obtain the initial report, which must contain:\n2. It is the responsibility of the police authorities to send to the Public Prosecutor's Office the report referred to in the previous number, within the time limit established in number 2 of",
+      "rationale": "The framework obliges health and police services to produce an initial report with specified case information and assigns police responsibility to send that report to the Public Prosecutor’s Office, which is an explicit duty to document and transmit GBV case information (data) within the system.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Os serviços de saúde e policiais que tenham atendido qualquer vítima de VBG são obrigados a proceder oficiosamente às diligências destinadas a obter o relatório inicial, do qual deve constar:\n\n2. Cabe às autoridades policiais o envio ao Ministério Público do relatório a que se refere o número anterior, no prazo estabelecido no número 2 do",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference gender equality objectives and institutions responsible for gender equality policies, but they do not explicitly establish or require “gender mainstreaming” as an institutional mechanism (e.g., mainstreaming requirement, focal points/working group for mainstreaming, or mainstreaming in planning/budgeting). Under the coding rules, gender equality references alone are insufficient.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "5. The State shall develop training and capacity-building programmes for health personnel on gender equality and GBV.",
+      "rationale": "The framework explicitly mandates that the State develop training and capacity-building programmes for health personnel on gender equality and GBV, which is a direct training/capacity-building provision for implementing service providers.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. O Estado desenvolverá programas de formação e capacitação do pessoal sanitário em matéria de igualdade de género e em VBG.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text assigns “implementation and supervision” responsibilities for certain structures and mentions studies/statistical research and evaluation in the educational scope, it does not establish a monitoring and evaluation mechanism/process for overall VAW/GBV policy implementation or service delivery, nor a general M&E requirement for the law’s implementation.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "O Fundo é ainda financiado mediante a inclusão anual de verbas próprias no Orçamento do Estado.",
+      "rationale": "The framework provides that the Victim Support Fund is financed through the annual inclusion of its own allocations in the State Budget, which is an operative provision establishing a budgetary funding source/mechanism to support GBV victim assistance and related measures.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "O Fundo é ainda financiado mediante a inclusão anual de verbas próprias no Orçamento do Estado.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "1. Devem ser criados pelo Governo, em articulação com as Câmaras Municipais e outras entidades vocacionadas para o efeito, Centros de Apoio à Vítima, enquanto estruturas de atendimento multidisciplinar, designadamente nos domínios de prestação de informação, aten- LEI VBG Final.indd 21 12-12-2011 15:15:17 dimento psicológico e jurídico, apoio social, apoio educativo à unidade familiar, orientação e inserção laboral.\n4. Os Centros de apoio à vítima actuam em articulação com os serviços sanitários, organismos responsáveis pela prestação de apoio jurídico, polícia, entidades judiciárias, Casas de Abrigo, organismo público responsável pela implementação de políticas públicas relativas à criança e ao adolescente e, ainda, organizações não governamentais vocacionadas para a promoção da igualdade de género e família.",
+      "rationale": "The law mandates creation of Victim Support Centres as multidisciplinary service structures and specifies their articulation with multiple relevant services (health, legal support, police, judiciary, shelters, etc.), which constitutes an integrated/multisectoral victim-support mechanism in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Devem ser criados pelo Governo, em articulação com as Câmaras Municipais e outras entidades vocacionadas para o efeito, Centros de Apoio à Vítima, enquanto estruturas de atendimento multidisciplinar, designadamente nos domínios de prestação de informação, aten- LEI VBG Final.indd 21 12-12-2011 15:15:17 dimento psicológico e jurídico, apoio social, apoio educativo à unidade familiar, orientação e inserção laboral.\n\n4. Os Centros de apoio à vítima actuam em articulação com os serviços sanitários, organismos responsáveis pela prestação de apoio jurídico, polícia, entidades judiciárias, Casas de Abrigo, organismo público responsável pela implementação de políticas públicas relativas à criança e ao adolescente e, ainda, organizações não governamentais vocacionadas para a promoção da igualdade de género e família.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions establish support centres, shelters, and duties of authorities (e.g., police referral; public nature of proceedings; duties to report by officials), but they do not establish a victim-facing reporting mechanism/service (e.g., hotline/helpline/complaint intake service) through which victims can report or seek emergency assistance as a defined mechanism. References to complaints being possible by any person and ex officio procedures are not framed as a dedicated reporting service for victims.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. Devem ser criadas pelo Governo, em articulação, com as Câmaras Municipais e entidades não-governamen- LEI VBG Final.indd 22 12-12-2011 15:15:17 tais vocacionadas, Casas de Abrigo para as vítimas e os menores a seu cargo, visando o seu acolhimento temporário e sigiloso, nos casos em que a permanência na sua residência implique ameaça iminente contra a sua integridade física ou vida.",
+      "rationale": "The law mandates the creation of shelters (“Casas de Abrigo”) for victims (and minors in their care) for temporary and confidential accommodation when remaining at home poses imminent threat, which is an operative shelter provision.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Devem ser criadas pelo Governo, em articulação, com as Câmaras Municipais e entidades não-governamen- LEI VBG Final.indd 22 12-12-2011 15:15:17 tais vocacionadas, Casas de Abrigo para as vítimas e os menores a seu cargo, visando o seu acolhimento temporário e sigiloso, nos casos em que a permanência na sua residência implique ameaça iminente contra a sua integridade física ou vida.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "a) Legal assistance, when they demonstrate that they do not have sufficient economic means to cover, totally or partially, the normal costs of proceedings or the fees due to the lawyer;\n2. Victims who demonstrate that they do not have economic means must be ensured the right to patronage, representation or assistance by a lawyer, on a priority and urgent basis.",
+      "rationale": "The law guarantees victims of GBV legal assistance/legal aid, including ensuring lawyer representation/assistance for victims lacking economic means, in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Assistência judiciária, quando demonstrem não dispor de meios económicos bastante para custear, total ou parcialmente os encargos normais dos processos ou os honorários devidos ao advogado;\n\n2. Deve ser assegurado às vítimas que demonstrem não dispor de meios económicos o direito ao patrocínio, representação ou assistência por advogado, de forma prioritária e urgente.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1. Public health services must ensure adequate, urgent and tax-exempt care to victims of GBV.\n3. When a medical report is requested by judicial authorities, it must be prepared by a professional trained in GBV and must be sent urgently.",
+      "rationale": "The law requires public health services to provide adequate, urgent care to GBV victims and sets related medical/reporting procedures (e.g., medical reports prepared by trained professionals and sent urgently), constituting violence-linked health/medical services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Os serviços públicos de saúde devem assegurar às vítimas de VGB um atendimento adequado, urgente e isento do pagamento de taxas.\n\n3. Quando seja solicitado relatório médico pelas autoridades judiciárias, o mesmo deve ser elaborado por profissional capacitado em VBG e deve ser remetido com carácter de urgência.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "1. Devem ser criados pelo Governo, em articulação com as Câmaras Municipais e outras entidades vocacionadas para o efeito, Centros de Apoio à Vítima, enquanto estruturas de atendimento multidisciplinar, designadamente nos domínios de prestação de informação, aten- LEI VBG Final.indd 21 12-12-2011 15:15:17 dimento psicológico e jurídico, apoio social, apoio educativo à unidade familiar, orientação e inserção laboral.\nd) Acompanhamento e tratamento psicológico.",
+      "rationale": "The law provides psychological assistance through multidisciplinary Victim Support Centres and explicitly ensures psychological accompaniment and treatment for victims, which meets psychosocial/psychological support service requirements in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Devem ser criados pelo Governo, em articulação com as Câmaras Municipais e outras entidades vocacionadas para o efeito, Centros de Apoio à Vítima, enquanto estruturas de atendimento multidisciplinar, designadamente nos domínios de prestação de informação, aten- LEI VBG Final.indd 21 12-12-2011 15:15:17 dimento psicológico e jurídico, apoio social, apoio educativo à unidade familiar, orientação e inserção laboral.\n\nd) Acompanhamento e tratamento psicológico.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or roles for religious institutions/leaders in victim support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "2. Support is ensured to the victim of GBV with regard to guidance and professional insertion, directly through Victim Support Centres and Shelters or through other existing programmes that should also be promoted by the State.\n5. Workers who, by virtue of GBV, are unable to work are guaranteed a subsidy of no less than 80% of their salary or remuneration, by the social security service, and the processing of the case must be carried out within a maximum period of 30 days.",
+      "rationale": "The law provides longer-term support measures linked to victims’ reintegration/recovery, including guidance and professional insertion via support centres/shelters and income-replacement subsidy through social security for victims unable to work due to GBV, which are operative recovery/support provisions beyond immediate emergency response.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. É assegurado o apoio à vítima de VBG no que se refere à orientação e inserção profissional, directamente através dos Centros de Apoio à Vítima e das Casas de Abrigo ou através de outros programas existentes que deverão ser também fomentados pelo Estado.\n\n5. Aos trabalhadores que, em virtude de VBG, estejam impossibilitados de trabalhar é garantido um subsídio não inferior a 80% do seu salário ou vencimento, pelo serviço de segurança social, devendo a tramitação do processo ser realizada no prazo máximo de 30 dias.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "1. The penitentiary administration, in coordination with the public body responsible for the promotion of public policies relating to gender equality, must LEI VBG Final.indd 37 12-12-2011 15:15:19 carry out specific programs for inmates convicted of VGB crimes, through qualified and specialized personnel.\nThe State shall create the necessary conditions for promoting the rehabilitation of the aggressor, including the implementation of psychological or psychiatric support programmes, education and prevention of GBV.",
+      "rationale": "The law requires the penitentiary administration to carry out specific programs for inmates convicted of GBV crimes and also provides for rehabilitation of the aggressor including psychological/psychiatric support and education/prevention programs, establishing perpetrator-focused programmes in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. A administração penitenciária, em articulação com o organismo público responsável pela promoção de políticas públicas relativas à igualdade de género, deve LEI VBG Final.indd 37 12-12-2011 15:15:19 realizar programas específicos para reclusos condenados por crimes de VGB, através de pessoal qualificado e especializado.\n\nO Estado criará condições necessárias para a promoção da recuperação do agressor, incluindo a implementação de programas de apoio psicológico ou psiquiátrico, educação e prevenção da VBG.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "The Government is responsible for the preparation of the National Plan for awareness-raising and prevention of GBV, with the purpose of:\nc) Establishing the bases of articulation with other public entities and non-governmental organizations, as well as private entities for the consolidation of interventions in the prevention and awareness-raising against GBV;",
+      "rationale": "The policy includes operative provisions requiring a government National Plan for awareness-raising and prevention of GBV, including interventions in prevention and awareness-raising against GBV. This constitutes explicit awareness-raising/communication activity directed at GBV as a prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Governo é responsável pela elaboração do Plano nacional de sensibilização e prevenção da V BG, com a finalidade de:\n\nc) Estabelecer as bases de articulação com as demais entidades públicas e organizações não governamentais, bem como entidades privadas para a consolidação das intervenções na prevenção e sensibilização contra a VBG;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "The Government is responsible for the preparation of the National Plan for awareness-raising and prevention of GBV, with the purpose of:\nd) Designing community and public training programs for the promotion of gender equality;",
+      "rationale": "The policy requires a National Plan for awareness-raising and prevention of GBV that includes designing community and public training programs for the promotion of gender equality, which is an educational/awareness activity about gender equality situated within a GBV prevention plan.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Governo é responsável pela elaboração do Plano nacional de sensibilização e prevenção da V BG, com a finalidade de:\n\nd) Conceber programas de formação comunitária e pública para a promoção da igualdade de género;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss awareness-raising against GBV generally and various victim services, but none explicitly provide for dissemination/education/awareness specifically about laws, regulations, policies, or legal protections related to violence against women/GBV. References to providing victims information about their rights are not framed as public legal-awareness or dissemination of VAW laws/policies as a primary prevention strategy.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the policy includes an 'Educational scope' provision requiring educational measures to promote gender equality and eliminate stereotypes, the candidate sentences do not explicitly identify education/educational institutions/curricula as a measure to prevent violence against women/GBV. The education-related provisions are not expressly linked to preventing GBV/VAW (as required by the coding rules).",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not specify any prevention activities that target or engage men or boys (e.g., programmes aimed at changing masculinities or harmful gender norms among men/boys) to prevent violence against women. References to education/prevention for aggressors are perpetrator-focused responses and do not clearly establish primary prevention engagement of men and boys as a group.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "c) Establishing the bases of articulation with other public entities and non-governmental organizations, as well as private entities for the consolidation of interventions in the prevention and awareness-raising against GBV;",
+      "rationale": "The policy includes an operative provision under the national awareness-raising and prevention plan that explicitly establishes “articulation” with non-governmental organizations for prevention and awareness-raising against GBV, which constitutes required/authorised collaboration with NGOs on GBV/VAW-related prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Estabelecer as bases de articulação com as demais entidades públicas e organizações não governamentais, bem como entidades privadas para a consolidação das intervenções na prevenção e sensibilização contra a VBG;",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural leaders, nor do they establish any collaboration mechanism with such actors in relation to GBV/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address education-related measures (e.g., educational measures, studies, training of professionals in the area of education, and student status), but they do not establish or require engagement/collaboration with education institutions (schools/universities) as partners or actors in GBV/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference in the candidate sentences is printing sponsorship (UNFPA/UN), which is not an operative provision establishing cooperation with international organisations on GBV/VAW prevention or response. No operative mechanism for international collaboration is provided in the excerpts.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "Public entities, namely health, police, as well as civil society and mass media LEI VBG Final.indd 14 12-12-2011 15:15:17 must establish mechanisms of coordination and action that guarantee uniformity and adequacy in actions and procedures of prevention and assistance, namely allowing the standardisation of records, reports or other documents provided for in this law, within the scope of competences of each entity.",
+      "rationale": "An operative provision requires that public entities, including mass media, establish mechanisms of coordination and action to ensure uniformity and adequacy in prevention and assistance actions/procedures, which constitutes formal inclusion of media actors in coordination mechanisms related to GBV prevention/assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "As entidades públicas, designadamente, de saúde, polícia, bem como a sociedade civil e a comunicação LEI VBG Final.indd 14 12-12-2011 15:15:17 social devem estabelecer mecanismos de articulação e actuação que garantam a uniformidade e adequação nas actuações e procedimentos de prevenção e assistência, designadamente permitindo a uniformização dos autos, relatórios ou outros documentos previstos na presente lei, no âmbito das competências de cada entidade.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention “community and public training programs” and partnerships between public and private entities, but they do not explicitly establish community/public participation or collaboration mechanisms (e.g., community organisations/members of the public as partners) in GBV/VAW prevention or response as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "c) Establishing the bases of articulation with other public entities and non-governmental organizations, as well as private entities for the consolidation of interventions in the prevention and awareness-raising against GBV;",
+      "rationale": "The operative provision on the national awareness-raising and prevention plan explicitly provides for articulation with “private entities” for consolidating interventions in prevention and awareness-raising against GBV, which is sufficient to count as authorised collaboration with private-sector actors for GBV/VAW prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Estabelecer as bases de articulação com as demais entidades públicas e organizações não governamentais, bem como entidades privadas para a consolidação das intervenções na prevenção e sensibilização contra a VBG;",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe creation and financing of a victim support fund, including revenue from court costs and annual allocations in the State Budget, and mention coordination with municipal councils for creating support centers/shelters. However, none of the sentences explicitly identify local/municipal government budgets as a funding source (coordination with municipalities is not the same as municipal budget financing).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "O Fundo é ainda financiado mediante a inclusão anual de verbas próprias no Orçamento do Estado.",
+      "rationale": "The policy explicitly states that the Support Fund is financed through annual inclusion of its own funds in the State Budget, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "O Fundo é ainda financiado mediante a inclusão anual de verbas próprias no Orçamento do Estado.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "Printing Sponsorship: UNFPA/UN",
+      "rationale": "The policy’s technical details explicitly mention printing sponsorship by UNFPA/UN, which is an international organization providing support related to the law document.",
+      "coverage": "Referenced only",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Patrocínio da Impressão: UNFPA/UN",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "2. Reverte para o Fundo de Apoio 50% do montante das custas judiciais aplicáveis, nos processos tramitados nos termos da presente lei.",
+      "rationale": "The policy specifies that 50% of applicable judicial costs in proceedings under the law revert to the Support Fund, which constitutes a non-budgetary legal revenue source established by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Reverte para o Fundo de Apoio 50% do montante das custas judiciais aplicáveis, nos processos tramitados nos termos da presente lei.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference State Budget financing and other sources (e.g., court costs) but do not mention any provincial-level government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 26,
+    "resolved": 26,
+    "rate": 1.0
+  }
+}
