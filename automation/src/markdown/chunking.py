@@ -251,7 +251,26 @@ def _format_clause(clause: tuple[int, str]) -> str:
     return f"{names.get(level, f'level {level}')} {token}"
 
 
-def parse_sections(md_text: str) -> list[MarkdownSection]:
+def headings_after_body(md_text: str) -> set[int]:
+    """Ordinals (0-based) of the headings that have body text between them and
+    the previous heading (or the start of the document)."""
+    result: set[int] = set()
+    ordinal = 0
+    has_body = False
+    for line in md_text.splitlines():
+        if MD_HEADING_RE.match(line):
+            if has_body:
+                result.add(ordinal)
+            ordinal += 1
+            has_body = False
+        elif line.strip():
+            has_body = True
+    return result
+
+
+def parse_sections(
+    md_text: str, split_before: set[int] | None = None
+) -> list[MarkdownSection]:
     """Split Markdown into heading sections, ancestry attached.
 
     A heading only starts a new section once the current one has body
@@ -262,7 +281,11 @@ def parse_sections(md_text: str) -> list[MarkdownSection]:
     count here (15,291) in line with the raw-text path's chunk count (15,313).
 
     Text before the first heading becomes a level-0, heading-less section.
+
+    `split_before` overrides the rule with an explicit set of heading ordinals
+    to split at, so two documents with matching headings can share boundaries.
     """
+    ordinal = -1
     sections: list[MarkdownSection] = []
     ancestors: dict[int, str] = {}
 
@@ -296,11 +319,15 @@ def parse_sections(md_text: str) -> list[MarkdownSection]:
         level, heading = len(match.group(1)), match.group(2).strip()
         path = [ancestors[lvl] for lvl in sorted(ancestors) if lvl < level]
 
-        if current and has_body:
+        ordinal += 1
+        split = has_body if split_before is None else ordinal in split_before
+        if current and split:
             flush()
             current_level, current_heading, current_path = level, heading, path
             has_body = False
-        elif not current:
+        elif not current or (split_before is not None and current_heading is None):
+            # The second case: a preamble only one document has, merged into
+            # the first heading's section.
             current_level, current_heading, current_path = level, heading, path
 
         current.append(line)

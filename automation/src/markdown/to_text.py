@@ -63,6 +63,8 @@ from automation.src.markdown.chunking import (
     MD_HEADING_RE,
     align_sections,
     check_structure,
+    heading_signature,
+    headings_after_body,
     parse_sections,
 )
 from automation.src.markdown.validate import HeaderCheck, validate_headers
@@ -161,7 +163,8 @@ def build_retrieval_chunks(
 ) -> tuple[list[dict], SourceAlignment]:
     """Build per-heading retrieval records from a translated document.
 
-    Returns `(records, alignment)`. Each translated section is paired to its
+    Returns `(records, alignment)`. With matching headings both documents are
+    split at the same headings, so they pair by position. Otherwise each translated section is paired to its
     source counterpart individually (`chunking.align_sections`: by position
     when both documents have the same section count, otherwise anchored on
     numbered-clause headings), so a structural difference costs at most the original
@@ -175,8 +178,22 @@ def build_retrieval_chunks(
     one empty `translated_text` would make storage discard the whole file and
     fall back to regex-chunking the merged English text.
     """
-    source_sections = parse_sections(source_md)
-    translated_sections = parse_sections(translated_md)
+    split_before = None
+    if heading_signature(source_md) == heading_signature(translated_md):
+        # Headings correspond one to one, so split only where both documents
+        # have body text: a truncated heading's stray tail ("ubusambanyi") must
+        # not give one side an extra section.
+        source_splits = headings_after_body(source_md)
+        translated_splits = headings_after_body(translated_md)
+        split_before = source_splits & translated_splits
+        if one_sided := len(source_splits ^ translated_splits):
+            logger.warning(
+                "merged %d section boundary(ies) where only one of source/translation "
+                "has body text (broken heading line or missing content)",
+                one_sided,
+            )
+    source_sections = parse_sections(source_md, split_before)
+    translated_sections = parse_sections(translated_md, split_before)
     pairing = (
         align_sections(source_sections, translated_sections)
         if source_sections

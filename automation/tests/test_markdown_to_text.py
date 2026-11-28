@@ -99,6 +99,21 @@ def test_build_retrieval_chunks_pairs_source_to_translation_when_aligned():
     assert "Pasal 2" in records[1]["text"]
 
 
+def test_build_retrieval_chunks_ignores_a_one_sided_boundary_from_a_broken_heading():
+    # The PDF cut the heading line, leaving a stray "body" only the source has.
+    source = SOURCE_MD.replace("#### Pasal 1", "#### Pasal 0 Igihano cy'\n\nubusambanyi\n\n#### Pasal 1")
+    translated = TRANSLATED_MD.replace("#### Article 1", "#### Article 0: Penalty\n\n#### Article 1")
+    # Same in the preamble: only the translation has text before the first heading.
+    records, alignment = build_retrieval_chunks(source, "Preamble.\n\n" + translated)
+
+    assert alignment.fully_aligned is True
+    assert len(records) == 2
+    assert "ubusambanyi" in records[0]["text"]
+    assert "Isi pasal satu." in records[0]["text"]
+    assert records[0]["heading"] == "CHAPTER I"
+    assert "Pasal 2" in records[1]["text"]
+
+
 def test_build_retrieval_chunks_keeps_one_record_per_heading_section():
     # Retrieval granularity must stay per-Pasal, not per packed translation
     # unit -- rag.retriever cites sentences within a single chunk.
