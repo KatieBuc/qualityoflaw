@@ -1,0 +1,939 @@
+{
+  "policy_file": "PLW_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T14:35:43.045862+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided excerpts, the framework addresses child abuse/sexual abuse/neglect and related procedures and penalties, and mentions “spouse abuse programs” only as a funding-use purpose. It does not explicitly define, prohibit, criminalise, or otherwise operatively regulate domestic/household/family/intimate-partner violence (or an equivalent term) in the shown text, nor does it mention domestic violence in a preamble/recital context.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(e) \"Sexual Abuse\" means willfully or knowingly involving a child in sexual activity, including but not limited to the inducement or coercion of a child to engage in any unlawful sexual activity, the exploitative use of a child in prostitution or other unlawful sexual practices, or the exploitative use of children in pornographic performances and materials.\n(b) Any person who is found guilty of sexual abuse shall be fined not less than five thousand dollars (\\$5,000) and not more than fifty thousand dollars (\\$50,000), fifty percent (50%) of which shall be awarded to the victim or guardian or next-of-kin, and/ or imprisoned for six (6) months to twenty-five (25) years, or both, with the sentence and fine to be determined by the court based on the totality of circumstances.",
+      "rationale": "The text includes an operative definition of “Sexual Abuse” and provides criminal penalties for being found guilty of sexual abuse, which constitutes substantive legal coverage of sexual violence (at least in the child-protection context).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(e) \"Sexual Abuse\" means willfully or knowingly involving a child in sexual activity, including but not limited to the inducement or coercion of a child to engage in any unlawful sexual activity, the exploitative use of a child in prostitution or other unlawful sexual practices, or the exploitative use of children in pornographic performances and materials.\n\n(b) Any person who is found guilty of sexual abuse shall be fined not less than five thousand dollars (\\$5,000) and not more than fifty thousand dollars (\\$50,000), fifty percent (50%) of which shall be awarded to the victim or guardian or next-of-kin, and/ or imprisoned for six (6) months to twenty-five (25) years, or both, with the sentence and fine to be determined by the court based on the totality of circumstances.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(f) An out-of-court statement made by a child under the age of twelve (12) years describing any act of sexual abuse or physical abuse performed with, on, or to the child by another is admissible in evidence at trial through the testimony of the person or persons to whom made if:\n(a) Every person who shall abuse or neglect a child shall be guilty of a felony and upon conviction shall be fined not less than one thousand dollars (\\$1,000), or imprisoned for not more than five (5) years in prison, or both.",
+      "rationale": "The framework references “physical abuse” in operative procedural provisions and establishes felony penalties for anyone who abuses a child, which substantively addresses physical violence/abuse (in the child-protection context).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(f) An out-of-court statement made by a child under the age of twelve (12) years describing any act of sexual abuse or physical abuse performed with, on, or to the child by another is admissible in evidence at trial through the testimony of the person or persons to whom made if:\n\n(a) Every person who shall abuse or neglect a child shall be guilty of a felony and upon conviction shall be fined not less than one thousand dollars (\\$1,000), or imprisoned for not more than five (5) years in prison, or both.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts mention “mental health” and “severe psychological or emotional trauma” as possible consequences within a general definition of child “abuse,” but do not define or prohibit psychological/emotional abuse as a distinct form of violence, nor list psychological violence as a covered category with legal consequences. The references are to impacts rather than an operative recognition of psychological violence as a form of violence.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the divorce grounds include “wilful neglect by the husband to provide suitable support for his wife” and the child-abuse chapter defines “Neglect” (for children), the provided text does not identify economic violence/economic abuse/economic exploitation as a form of violence against women, nor does it frame deprivation of resources as violence/abuse against women with attached violence-related legal consequences. The support/neglect provisions appear in family law/child protection contexts rather than as economic violence against women.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general marriage provisions and an age-of-majority rule, and specify marriage requisites for certain marriages (including minimum ages), but they do not explicitly address harmful practices such as child/early marriage as a harmful practice (or prohibit/penalize it as such), nor mention FGM, honour crimes, or female infanticide in the provided text.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No provided sentence mentions femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor any femicide-specific aggravating factor, registry, or monitoring mechanism.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided excerpts do not mention human trafficking/trafficking in persons or trafficking victims, and do not define or criminalize trafficking-related exploitation in the shown text.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "(e) \"Sexual Abuse\" means willfully or knowingly involving a child in sexual activity, including but not limited to the inducement or coercion of a child to engage in any unlawful sexual activity, the exploitative use of a child in prostitution or other unlawful sexual practices, or the exploitative use of children in pornographic performances and materials.",
+      "rationale": "The operative definition of “Sexual Abuse” explicitly includes “the exploitative use of a child in prostitution or other unlawful sexual practices” and “the exploitative use of children in pornographic performances and materials,” which substantively addresses sexual exploitation (at least regarding children).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(e) \"Sexual Abuse\" means willfully or knowingly involving a child in sexual activity, including but not limited to the inducement or coercion of a child to engage in any unlawful sexual activity, the exploitative use of a child in prostitution or other unlawful sexual practices, or the exploitative use of children in pornographic performances and materials.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references pornographic performances/materials in the context of sexual abuse definitions, it does not address cyber/online/digital conduct, cyber harassment/bullying, online sexual exploitation, or other technology-facilitated violence as such in the provided excerpts.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(a) Every person who shall abuse or neglect a child shall be guilty of a felony and upon conviction shall be fined not less than one thousand dollars (\\$1,000), or imprisoned for not more than five (5) years in prison, or both.\n(b) Any person who is found guilty of sexual abuse shall be fined not less than five thousand dollars (\\$5,000) and not more than fifty thousand dollars (\\$50,000), fifty percent (50%) of which shall be awarded to the victim or guardian or next-of-kin, and/ or imprisoned for six (6) months to twenty-five (25) years, or both, with the sentence and fine to be determined by the court based on the totality of circumstances.",
+      "rationale": "The cited provisions explicitly establish criminal liability and specify penalties (fine and/or imprisonment) for abuse/neglect and for sexual abuse, which are forms of violence covered by the framework and include attached criminal sanctions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) Every person who shall abuse or neglect a child shall be guilty of a felony and upon conviction shall be fined not less than one thousand dollars (\\$1,000), or imprisoned for not more than five (5) years in prison, or both.\n\n(b) Any person who is found guilty of sexual abuse shall be fined not less than five thousand dollars (\\$5,000) and not more than fifty thousand dollars (\\$50,000), fifty percent (50%) of which shall be awarded to the victim or guardian or next-of-kin, and/ or imprisoned for six (6) months to twenty-five (25) years, or both, with the sentence and fine to be determined by the court based on the totality of circumstances.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss reporting procedures, protective custody for children, and criminal penalties, but do not set out a protection/restraining order mechanism with applicant, issuing authority, duration, and breach consequences.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific specialised unit/desk/division within police services to handle violence against women cases, nor do they contain even a general statement requiring police to provide specialised services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts include certain special testimony procedures in child abuse criminal proceedings, they do not establish a specialised court/chamber or a specialised judicial procedure for violence against women cases specifically, nor do they reference expedited VAW adjudication mechanisms.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address child sexual abuse penalties and evidentiary/privilege rules (including that husband-wife privilege does not exclude certain evidence), but they do not expressly criminalise rape within marriage, state that spousal status is not a defence to sexual violence, or otherwise remove a marital/spousal exemption for sexual offences.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(a) There is hereby established an entity called the Palau National Framework on Early Childhood Council, hereinafter referred to as the \"Council.\"\n(b) Members of the Council shall include the following:\n(c) Each member of the Council shall execute and adhere to a collaborative agreement that defines the role and organization of the collaborative groups in the council.",
+      "rationale": "The text establishes a formal multi-agency body (the Palau National Framework on Early Childhood Council) with specified membership drawn from multiple government entities and other organizations, and requires members to adhere to a collaborative agreement defining roles/organization—constituting an institutional coordination mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) There is hereby established an entity called the Palau National Framework on Early Childhood Council, hereinafter referred to as the \"Council.\"\n\n(b) Members of the Council shall include the following:\n\n(c) Each member of the Council shall execute and adhere to a collaborative agreement that defines the role and organization of the collaborative groups in the council.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "Notwithstanding the above, the Attorney General shall keep a case file of all filed and non-filed cases and shall submit a yearly report to the Minister of Justice on child abuse cases filed or not filed.",
+      "rationale": "The framework assigns the Attorney General’s Office responsibility to keep case files of child abuse cases (filed and non-filed) and to submit a yearly report to the Minister of Justice, which is an explicit duty to record and report case information.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Notwithstanding the above, the Attorney General shall keep a case file of all filed and non-filed cases and shall submit a yearly report to the Minister of Justice on child abuse cases filed or not filed.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention gender mainstreaming or establish/require any gender mainstreaming mechanism (e.g., focal points, working groups, or mainstreaming in planning/budgeting) for women’s protection or violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mandate or provide for training/capacity building for implementing officials or service providers. They address reporting procedures, confidentiality, and other substantive rules, but contain no training requirement.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "(a) The Ministry of Health shall designate an existing entity to serve as the monitoring agency of the Palau National Framework on Early Childhood Council.\n(b) The Ministry of Health shall design an internal monitoring and reporting system that allows continuous feedback and focus on quality improvement of the various components within the\n(d) The Ministry of Health may contract an external evaluator to assess the progress of the programs within the Palau National Framework on Early Childhood.",
+      "rationale": "The framework designates the Ministry of Health to designate a monitoring agency and to design an internal monitoring and reporting system, and allows contracting an external evaluator—together establishing a monitoring and evaluation mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) The Ministry of Health shall designate an existing entity to serve as the monitoring agency of the Palau National Framework on Early Childhood Council.\n\n(b) The Ministry of Health shall design an internal monitoring and reporting system that allows continuous feedback and focus on quality improvement of the various components within the\n\n(d) The Ministry of Health may contract an external evaluator to assess the progress of the programs within the Palau National Framework on Early Childhood.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "From the amounts collected for each case, an amount equal to the costs of pursuing the action shall be deposited in the ROP National Treasury, and the remainder shall be deposited in the Victims of Crime Assistance Fund, which is hereby created in the National Treasury.\nAmounts deposited in the Victims of Crime Assistance Fund may be used only for the purpose of child advocacy programs, prevention of child abuse and spouse abuse programs upon appropriation by the Olbill Era Kelulau.",
+      "rationale": "The framework creates a Victims of Crime Assistance Fund in the National Treasury and specifies that amounts deposited may be used (upon appropriation) for child advocacy programs and prevention of child abuse and spouse abuse programs, establishing a dedicated funding mechanism tied to prevention programming.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "From the amounts collected for each case, an amount equal to the costs of pursuing the action shall be deposited in the ROP National Treasury, and the remainder shall be deposited in the Victims of Crime Assistance Fund, which is hereby created in the National Treasury.\n\nAmounts deposited in the Victims of Crime Assistance Fund may be used only for the purpose of child advocacy programs, prevention of child abuse and spouse abuse programs upon appropriation by the Olbill Era Kelulau.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern child abuse reporting, investigation, protective custody, confidentiality, and early childhood system goals. None of the candidate sentences establish, mandate, or recognize an integrated/multidisciplinary service mechanism (one-stop centre, integrated service unit, etc.) specifically for women victims/survivors of violence, nor do they assign an institution to coordinate multiple VAW victim services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish mandatory reporting procedures for child abuse by designated 'responsible officials' to the Attorney General’s Office and related internal notification steps. This is administrative/mandatory reporting for child abuse, not a mechanism through which women victims/survivors of violence can report violence or seek emergency assistance, and it is not framed as a victim-accessible reporting/help-seeking service for VAW.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts address child abuse reporting and allow the Attorney General’s Office to place a child in protective custody, but they do not establish shelters, safe houses, refuge accommodation, or other residential protection for women victims/survivors of violence (nor for victims of violence generally).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not provide legal aid/assistance to women victims/survivors of violence. References to the Attorney General prosecuting cases or representing an obligee in support proceedings relate to state prosecution/support enforcement, not victim legal aid or legal counselling for VAW survivors.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although health professionals and hospitals appear in the child-abuse mandatory reporting chain, the cited text does not require or provide medical examination/treatment services for women victims/survivors of violence, nor does it establish health-response protocols for VAW. The health references are limited to reporting obligations in child abuse contexts.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts mention minimizing emotional trauma in the context of child testimony procedures and define emotional trauma, but they do not establish or require psychosocial/psychological counselling or trauma-support services for women victims/survivors of violence (or victims generally).",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in supporting women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on reporting/investigation/prosecution of child abuse and creation/use of a Victims of Crime Assistance Fund for child advocacy and prevention programs. They do not establish rehabilitation, reintegration, or longer-term recovery support services specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide criminal penalties and procedural rules related to child abuse/sexual abuse, but do not establish perpetrator intervention, rehabilitation, treatment, counselling, or behaviour-change programmes for perpetrators of violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on child abuse reporting/investigation procedures and related penalties, plus general early childhood framework purposes. While there is a reference to funding for “prevention of child abuse and spouse abuse programs,” there is no explicit operative provision requiring information, awareness, communication, or education activities specifically about violence against women (or preventing VAW).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences require or provide education/awareness activities about gender equality or women’s rights, nor do they link any such activities to preventing violence against women. The excerpts address child abuse procedures/penalties and early childhood system purposes, without gender equality educational measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not provide for dissemination, public education, or awareness-raising about laws/policies/legal protections related to violence against women. They describe child abuse reporting, prosecution, penalties, and early childhood framework provisions, but not legal-awareness activities about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the excerpts mention teachers as mandatory reporters and include general aims to improve children’s health and education, they do not explicitly identify education institutions/curricula/quality improvements as a measure to prevent violence against women. The education references are not linked to VAW prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There are no candidate sentences describing prevention activities that specifically engage men and boys (e.g., programmes/campaigns targeting men/boys, masculinity or gender-norm change) to prevent violence against women. The text focuses on child abuse legal procedures and early childhood system governance.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences focus on child abuse reporting, prosecution, and an early childhood council. While there is mention of “community-based organizations” and specific non-government entities as council members, none of the candidate sentences explicitly establish or require government engagement/collaboration with civil society/NGOs specifically for prevention of or response to violence against women (VAW). The references are also not clearly tied to VAW (they relate to early childhood/child protection generally).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious organisations/leaders or traditional/cultural organisations/leaders being engaged or collaborated with for preventing or responding to violence against women. References to “local custom recognized” appear only as headings and do not establish any engagement mechanism, nor are they linked to VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes school teachers/school officials as mandatory reporters of child abuse and includes the Ministry of Education and Palau Community College as members of an early childhood council. However, these provisions are not framed as engagement/collaboration with education institutions for prevention of or response to violence against women; they relate to child abuse reporting and early childhood systems rather than VAW-specific collaboration.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant mention is that early childhood programs may meet standards established by the U.S. Government and “international organizations,” but this does not establish or require cooperation with international organisations on violence against women, nor does it create any operative collaboration mechanism related to VAW.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentences establish or require engagement with media organisations or actors for preventing or responding to violence against women. A provision about publishing names/addresses of convicted sexual abuse offenders is not framed as collaboration with media, and it concerns child sexual abuse rather than VAW-focused media engagement mechanisms.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the early childhood chapter references a “collaborative agreement between community-based organizations, government agencies and interagency support groups,” the candidate sentences do not establish community/public engagement mechanisms specifically for violence against women. The reporting duties imposed on officials are not sufficient under the coding rules, and there is no explicit community mobilisation/participation provision tied to VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention businesses, employers, private companies, or other private-sector actors being engaged or collaborated with for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "A responding court shall not require payment of a filing fee or other costs from the obligee, but it may direct that all fees and costs requested by the initiating court and incurred in the Republic when acting as a responding state, including fees for filing of pleadings, service of process, seizure of property, stenographic or duplication service, or other service supplied to the obligor, be paid in whole or in part by the obligor or by the state or political subdivision thereof.",
+      "rationale": "The text explicitly allows fees and costs incurred in the Republic to be paid “by the obligor or by the state or political subdivision thereof,” which indicates potential use of subnational/local government funds (political subdivision).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "A responding court shall not require payment of a filing fee or other costs from the obligee, but it may direct that all fees and costs requested by the initiating court and incurred in the Republic when acting as a responding state, including fees for filing of pleadings, service of process, seizure of property, stenographic or duplication service, or other service supplied to the obligor, be paid in whole or in part by the obligor or by the state or political subdivision thereof.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "In either case, expenses of appeal may be paid on his order from funds appropriated for his office.",
+      "rationale": "The policy states that appeal expenses may be paid from “funds appropriated for [the Attorney General’s] office,” which is a national government appropriation/budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "In either case, expenses of appeal may be paid on his order from funds appropriated for his office.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references “international organizations” in relation to standards, it does not mention any international assistance, donor funding, partnerships, or external support for protection/VAW-related measures; it is only a standards reference, which is excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention appropriated funds, national treasury deposits, and payments by obligor/state/political subdivision, but do not identify any distinct “other legal sources” of funding (e.g., private sector, NGOs, earmarked fees as a funding source for implementation beyond treasury/appropriation mechanisms) as a budget source category separate from government budgets.",
+      "coverage": null,
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text refers generally to “state or political subdivision” and to appropriated funds for the Attorney General, but does not explicitly identify a provincial government budget as a funding source; the subnational reference is not clearly tied to a provincial level specifically.",
+      "coverage": null,
+      "confidence": 0.58,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.58
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

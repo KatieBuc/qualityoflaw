@@ -1,0 +1,949 @@
+{
+  "policy_file": "LBN_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T14:33:45.360684+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Domestic Violence: any act or omission or threat thereof, committed by one of its members against one or more members of the family, according to the concept set forth in the definition of family, occurring during marital life or as a result thereof, resulting in murder or physical, psychological, sexual or economic harm.\nCrimes of domestic violence shall be punished as\nThe protection order includes obligating the complainee to one or more of the following measures:",
+      "rationale": "The text contains an operative definition of “Domestic Violence” and establishes operative legal consequences, including punishment provisions for domestic-violence crimes and protective measures through protection orders, indicating substantive coverage rather than a mere reference.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الأسري: أي فعل أو امتناع عن فعل أو التهديد بهما، يرتكب من قبل أحد أفرادها ضد فرد من الأسرة أو أكثر، وفق المفهوم المبين في تعريف الأسرة، يقع اثناء الحياة الزوجية أو بسببها، ويترتب عنه قتل أو إذاء جسدي أو نفسي أو جنسي أو اقتصادي.\n\nيعاقب على جرائم العنف الأسري على الشكل\n\nيتضمن أمر الحماية إلزام المشكو منه بواحد أو أكثر من التدابير الآتية:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Domestic Violence: any act or omission or threat thereof, committed by one of its members against one or more members of the family, according to the concept set forth in the definition of family, occurring during marital life or as a result thereof, resulting in murder or physical, psychological, sexual or economic harm.",
+      "rationale": "The operative definition of “Domestic Violence” explicitly includes “sexual” harm as a result of acts/omissions/threats within the family, which brings sexual violence within the law’s scope with legal consequences under the domestic-violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الأسري: أي فعل أو امتناع عن فعل أو التهديد بهما، يرتكب من قبل أحد أفرادها ضد فرد من الأسرة أو أكثر، وفق المفهوم المبين في تعريف الأسرة، يقع اثناء الحياة الزوجية أو بسببها، ويترتب عنه قتل أو إذاء جسدي أو نفسي أو جنسي أو اقتصادي.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Whoever, with the intent of claiming his marital rights to intercourse or causing it, beats or harms his wife shall be punished by one of the penalties stipulated in Articles 555 to 559 of the Penal Code.\nDomestic Violence: any act or omission or threat thereof, committed by one of its members against one or more members of the family, according to the concept set forth in the definition of family, occurring during marital life or as a result thereof, resulting in murder or physical, psychological, sexual or economic harm.",
+      "rationale": "The text includes operative provisions addressing physical violence, including explicit punishment for beating/harming a wife and an operative domestic-violence definition that includes physical harm, satisfying substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "من أقدم بقصد استيفائه للحقوق الزوجية في الجماع أو يسببه على ضرب زوجه أو إيذائه عوقب بإحدى العقوبات المنصوص عنها في المواد ٥٥٥ الى ٥٥٩ من قانون العقوبات.\n\nالعنف الأسري: أي فعل أو امتناع عن فعل أو التهديد بهما، يرتكب من قبل أحد أفرادها ضد فرد من الأسرة أو أكثر، وفق المفهوم المبين في تعريف الأسرة، يقع اثناء الحياة الزوجية أو بسببها، ويترتب عنه قتل أو إذاء جسدي أو نفسي أو جنسي أو اقتصادي.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Domestic Violence: any act or omission or threat thereof, committed by one of its members against one or more members of the family, according to the concept set forth in the definition of family, occurring during marital life or as a result thereof, resulting in murder or physical, psychological, sexual or economic harm.\nWhoever exercises violence within the family causing moral or economic harm to a family member, or leads to depriving any of them of basic needs, shall be punished by imprisonment from three months to three years and by a fine ranging between the minimum wage and three times thereof, or by one of these two penalties.",
+      "rationale": "The operative definition of domestic violence includes psychological harm, and an operative criminal provision addresses family violence causing moral harm, indicating psychological/moral harm is covered with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الأسري: أي فعل أو امتناع عن فعل أو التهديد بهما، يرتكب من قبل أحد أفرادها ضد فرد من الأسرة أو أكثر، وفق المفهوم المبين في تعريف الأسرة، يقع اثناء الحياة الزوجية أو بسببها، ويترتب عنه قتل أو إذاء جسدي أو نفسي أو جنسي أو اقتصادي.\n\nيعاقب بالحبس من ثلاثة أشهر الى ثلاث سنوات وبغرامة تتراوح بين الحد الأدنى للأجور وثلاثة أضعافه أو بإحدى هاتين العقوبتين، من مارس عنفاً داخل الاسرة الحق ضرراً معنوياً أو اقتصادياً بأحد أفراد الأسرة، أو أدى الى حرمان أحدهم من الاحتياجات الأساسية.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Domestic Violence: any act or omission or threat thereof, committed by one of its members against one or more members of the family, according to the concept set forth in the definition of family, occurring during marital life or as a result thereof, resulting in murder or physical, psychological, sexual or economic harm.\nWhoever exercises violence within the family causing moral or economic harm to a family member, or leads to depriving any of them of basic needs, shall be punished by imprisonment from three months to three years and by a fine ranging between the minimum wage and three times thereof, or by one of these two penalties.",
+      "rationale": "The operative definition of domestic violence includes economic harm, and an operative provision criminalizes family violence causing economic harm or deprivation of basic needs, meeting the criterion for substantive economic-violence/neglect coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الأسري: أي فعل أو امتناع عن فعل أو التهديد بهما، يرتكب من قبل أحد أفرادها ضد فرد من الأسرة أو أكثر، وفق المفهوم المبين في تعريف الأسرة، يقع اثناء الحياة الزوجية أو بسببها، ويترتب عنه قتل أو إذاء جسدي أو نفسي أو جنسي أو اقتصادي.\n\nيعاقب بالحبس من ثلاثة أشهر الى ثلاث سنوات وبغرامة تتراوح بين الحد الأدنى للأجور وثلاثة أضعافه أو بإحدى هاتين العقوبتين، من مارس عنفاً داخل الاسرة الحق ضرراً معنوياً أو اقتصادياً بأحد أفراد الأسرة، أو أدى الى حرمان أحدهم من الاحتياجات الأساسية.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention early/child marriage, FGM/C, honour crimes/violence, female infanticide, or similar harmful practices, nor do they set minimum-age or protective rules targeting such practices.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences include homicide provisions (including spousal murder) and domestic-violence definitions referencing murder, but they do not mention femicide/feminicide, gender-motivated killing of women, or an equivalent term, nor do they establish femicide-specific mechanisms or classifications as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address prostitution-related offenses and domestic violence, but do not mention human trafficking/trafficking in persons or trafficking victims, nor do they define or criminalize trafficking as such.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While prostitution-related conduct is mentioned, none of the provided sentences specifically address sexual exploitation or sexual slavery (e.g., coercion/force for sexual purposes, sexual exploitation nexus, or trafficking-to-sexual-exploitation linkage) as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention cyber/online/digital forms of violence (cyber harassment, cyberbullying, online sexual exploitation, etc.) or recognize technology-facilitated violence as a form of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Whoever exercises violence within the family causing moral or economic harm to a family member, or leads to depriving any of them of basic needs, shall be punished by imprisonment from three months to three years and by a fine ranging between the minimum wage and three times thereof, or by one of these two penalties.",
+      "rationale": "The candidate sentences include an operative provision that defines family violence causing moral or economic harm (a form of violence against women within the domestic sphere) and attaches explicit criminal sanctions (imprisonment and a fine). This satisfies the requirement that at least one form of VAW is criminalised with a specified penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "يعاقب بالحبس من ثلاثة أشهر الى ثلاث سنوات وبغرامة تتراوح بين الحد الأدنى للأجور وثلاثة أضعافه أو بإحدى هاتين العقوبتين، من مارس عنفاً داخل الاسرة الحق ضرراً معنوياً أو اقتصادياً بأحد أفراد الأسرة، أو أدى الى حرمان أحدهم من الاحتياجات الأساسية.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "The protection request is submitted before the investigating judge handling the case or the criminal court examining it, and it shall be considered in chambers.\nIn all cases, the request may be submitted before the judge of urgent matters in the form of a petition.\nWhoever violates the protection order shall be punished by imprisonment for up to one year and a fine with a maximum of twice the minimum wage, or by one of these two penalties.",
+      "rationale": "The text provides a protection order mechanism, specifying where/how a protection request is submitted (investigating judge/criminal court or urgent matters judge) and establishes a defined consequence for breach via criminal punishment. These are operative provisions describing the process and enforcement of protection orders.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "يقدم طلب الحماية أمام قاضي التحقيق الواضع يده على الدعوى أو المحكمة الجزائية الناظرة فيها، ويجري النظر فيه في غرفة المذاكرة.\n\nيصح، في كل الأحوال، تقديم الطلب أمام قاضي الأمور المستعجلة بالصورة الرجائية.\n\nكل من خلاف أمر الحماية عوقب بالحبس حتى سنة وبغرامة حدها الأقصى ضعفي الحد الأدنى للأجور أو بإحدى هاتين العقوبتين.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "A unit specialized in domestic violence crimes shall be established at the General Directorate of Internal Security Forces to undertake judicial police duties in complaints submitted and referred to it in accordance with the provisions of this Law.",
+      "rationale": "An operative provision mandates establishment of a specialized unit within the Internal Security Forces (police services) with a defined mandate to handle domestic violence crimes, which includes violence against women within the family context.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "ينشأ لدى المديرية العامة لقوى الأمن الداخلي، قطعة متخصصة بجرائم العنف الأسري تتولى مهام الضابطة العدلية في الشكاوى المقدمة والمحالة إليها وفق أحكام هذا القانون.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "The First President of the Courts of Appeal shall assign one or more criminal single judges, a court of appeal and a court of assizes to consider cases relating to domestic violence, when there are multiple departments or chambers, by virtue of a decision on the distribution of work.",
+      "rationale": "The framework designates specific judicial assignments (criminal single judges, a court of appeal, and a court of assizes) to consider domestic violence cases, which constitutes a specialised judicial mechanism/procedure for such cases.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "ويكلف الرئيس الأول لمحاكم الاستئناف قاضي منفرداً جزائياً أو أكثر ومحكمة استئناف ومحكمة جنايات للنظر في الدعاوى المتعلقة بالعنف الأسري، عند تعدد الاقسام أو الغرف، وذلك بموجب قرار توزيع الأعمال.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences expressly criminalise rape/sexual assault within marriage, state that marriage is not a defence, or otherwise remove a spousal exemption for sexual violence. References to domestic violence generally and to harm/threats by a husband do not establish that rape/sexual offences apply within marriage under the coding rules.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions assign roles to specific judicial and security actors (e.g., prosecutors, judges, a specialized police unit) and mention the presence of social assistants, but they do not establish a formal inter-agency coordination mechanism, committee, network, or structured coordination process across agencies/sectors/jurisdictions for VAW implementation.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on criminalization, assignment of prosecutors/judges, establishment of a specialized police unit, and procedural measures (complaints handling, investigations, protection orders). None explicitly mandate collecting/recording/reporting/exchanging data on domestic violence cases or assign an entity responsibility for a VAW data system.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not mention gender mainstreaming or establish any gender mainstreaming mechanism (e.g., focal points, working groups, mainstreaming in planning/budgeting) for implementing VAW policies/programs.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text notes that, in forming the specialized unit, consideration shall be given to having elements “adequately trained,” but it does not mandate or provide for training/capacity building (i.e., no duty to train, training program, or responsible authority for training). Under the coding rules, describing staff as trained/adequately trained without mandating training is insufficient.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence establishes monitoring and evaluation of implementation or service delivery, nor any reporting/assessment mechanism or responsible body for M&E.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "A special account is established in the Ministry of Social Affairs to assist victims of domestic violence and provide care for them, and to provide procedural means to reduce domestic violence crimes and prevent them and rehabilitate their perpetrators.\nState contributions, for this purpose a nominal appropriation is allocated in the annual budget of the Ministry of Social Affairs.",
+      "rationale": "The framework establishes a special account within the Ministry of Social Affairs to assist victims and support prevention/rehabilitation, and specifies that it is financed by state contributions with an appropriation allocated in the Ministry’s annual budget—constituting a dedicated funding mechanism tied to the national budget.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "ينشأ في وزارة الشؤون الاجتماعية حساب خاص، يتولى مساعدة ضحايا العنف الأسري وتأمين الرعاية لهم، وتوفير السبل الآلية الى الحد من جرائم العنف الأسري والوقاية منها وتأهيل مرتكبيها.\n\nمساهمات الدولة، يرصد لهذه الغاية اعتماد إسمي في الموازنة السنوية لوزارة الشؤون الاجتماعية.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions establish specialised prosecutors/judges for domestic-violence cases and a specialised police unit, and mention the presence of social assistants during investigations and some victim transfers/expenses. However, none of the candidate sentences explicitly establishes or recognises an integrated/one-stop/multidisciplinary victim service mechanism that coordinates multiple support services for women victims/survivors of violence; the text focuses on criminal justice handling and individual measures rather than an integrated service unit.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "The Appellate Public Prosecutor shall assign one or more public prosecutors in the governorate to receive complaints relating to domestic violence crimes and follow them up.",
+      "rationale": "The framework designates public prosecutors to receive complaints relating to domestic violence crimes, which constitutes an operative reporting/complaint-receiving mechanism for victims/survivors to report violence and seek official assistance.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "يكلف النائب العام الاستئنافي محامياً عاماً أو أكثر في المحافظة لتلقي الشكاوى المتعلقة بجرائم العنف الأسري ومتابعتها.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "٤. Evict the victim and those residing with them covered by the protection upon sensing any actual danger to them that may result from their continued occupation of the family home, to a temporary safe and suitable residence.",
+      "rationale": "The protection-order measures include relocating the victim (and covered residents) to a temporary safe and suitable residence, which is an operative form of safe accommodation/residential protection for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "٤. إخراج الضحية والمقيمين معها المشمولين بالحماية لدى استشعار أي خطر فعلي عليهم قد ينتج عن استمرارهم في إشغال منزل الأسرة، إلى سكن مؤقت أمن وملائم.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address prosecution, investigation, protection orders, and police procedures, but do not establish any legal aid/assistance/advice/representation entitlement or service for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "ج - If the violence results in something requiring medical treatment or hospitalization, victims of violence shall be transferred to the hospital provided that the accused advances the treatment expenses.",
+      "rationale": "The text provides that victims of violence shall be transferred to hospital when violence requires medical treatment or hospitalization, which is an operative provision linking victims of violence to medical care access.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "ج - إذا نتج عن العنف ما يستوجب علاجاً طبياً أو استشفائياً، تُنقل ضحايا العنف إلى المستشفى على أن يسلَّف المشكو منه نفقات العلاج.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although social assistants/social workers are mentioned as present during investigations, the cited sentences do not establish psychosocial/psychological counselling, therapy, trauma support, or a service mechanism providing such support to victims; the references are procedural (presence during questioning) rather than provision of counselling/support services.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious leaders, spiritual counselling, pastoral care, or faith-based support for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on protection orders and immediate protective measures, plus creation of a special account to assist victims and provide care, but do not specify rehabilitation/reintegration/long-term recovery supports (e.g., vocational training, reintegration services) for victims. The mention of “provide care” is too general and not clearly a longer-term recovery/rehabilitation mechanism as defined by the coding rules.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions rehabilitating perpetrators as an aim associated with a special account, but it does not establish or provide any perpetrator intervention/rehabilitation/treatment/behaviour-change programme, nor any referral/participation mechanism. The provisions otherwise focus on penalties and procedures.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on criminalization of various acts (including domestic violence), procedural measures (complaints, prosecutors, protection orders), specialized police units and training for investigators, and victim assistance funding. None of the sentences explicitly require or provide public information, awareness-raising, communication, or education activities directed at violence against women/domestic violence as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not mention gender equality, women’s rights, non-discrimination, or any education/awareness activities about these topics, nor do they link such activities to preventing violence against women. They instead address criminal provisions and procedural/response mechanisms for domestic violence cases.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text sets out and amends legal provisions related to domestic violence and establishes institutional mechanisms, none of the candidate sentences provide for dissemination, public legal-awareness, or education/communication activities about VAW/domestic violence laws or policies as prevention. The content is substantive law and procedures, not outreach or education about the law.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only mention of “education” is in the context of financial advances for dependents’ needs under a protection order, not as an education-sector prevention measure. There are no provisions identifying schools, curricula, educational institutions, or education quality improvements as strategies to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any programmes, campaigns, education, or norm-change measures specifically engaging men or boys to prevent violence against women. References to perpetrators (e.g., spouse) and enforcement/protection mechanisms are not framed as preventive engagement of men and boys.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences focus on criminal provisions and procedural/judicial measures for domestic violence (e.g., prosecutors, specialized police unit, protection orders, social assistants/social workers). None of the candidate sentences explicitly establish, require, or authorize cooperation/partnership with civil society organisations or NGOs in VAW prevention or response, nor do they create a formal mechanism for NGO participation.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious organisations/leaders or traditional/cultural organisations/leaders, nor any collaboration mechanism involving them in preventing or responding to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no references to schools, universities, or other education institutions, and do not establish any collaboration with education institutions for VAW prevention, awareness, research, or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention international organisations or any operative cooperation/technical assistance mechanism with them related to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations/actors, public awareness campaigns via media, or any formal media engagement mechanism related to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references witnesses and persons who provide assistance to the victim, it does not establish or require community/public engagement mechanisms (e.g., community mobilisation, community organisations as partners) for VAW prevention or response; it is framed as protection-order coverage and procedural investigation context rather than community collaboration.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention employers, businesses, private-sector actors, or any partnership/obligation involving the private sector in preventing or responding to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences describe financing through state contributions via the Ministry of Social Affairs annual budget, plus donations and fines, but do not mention any local/municipal government budget source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "State contributions, for this purpose a nominal appropriation is allocated in the annual budget of the Ministry of Social Affairs.",
+      "rationale": "The policy explicitly states that the special account is financed by state contributions through an appropriation in the annual budget of the Ministry of Social Affairs, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "مساهمات الدولة، يرصد لهذه الغاية اعتماد إسمي في الموازنة السنوية لوزارة الشؤون الاجتماعية.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only funding sources mentioned are state contributions, donations (unspecified), and funds from fines; there is no explicit reference to international assistance, donors, UN agencies, foreign governments, or other international support.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "Funds resulting from fines imposed under this law.",
+      "rationale": "The policy identifies a non-budgetary legal funding source: funds resulting from fines imposed under the law, which constitutes an 'other legal source' of financing.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "الأموال الناتجة عن الغرامات المحكوم بها بموجب هذا القانون.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences refer to state contributions via the Ministry of Social Affairs annual budget and other sources (donations, fines) but do not mention any provincial/governorate-level budget allocation as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 15,
+    "resolved": 15,
+    "rate": 1.0
+  }
+}

@@ -16,17 +16,17 @@ Pages
 
 # CHAPTER III - Penalties and other sentences that may be
 
-- imposed for crimes or offenses — 9
-    - CHAPTER IV - Penalties for recidivism for crimes and offenses — 9
-- BOOK TWO - PERSONS PUNISHABLE, EXCUSABLE OR
-- LIABLE FOR CRIMES OR OFFENSES — 10
-- BOOK THREE - Crimes, offenses and their punishment — 12
-  - TITLE I - Crimes and offenses against the public interest — 12
-    - CHAPTER I - Crimes and offenses against the security of the State — 12
+- pronounced for crimes or offences — 9
+    - CHAPTER IV - Penalties for recidivism for crimes and offences — 9
+- BOOK TWO - PUNISHABLE, EXCUSABLE OR
+- RESPONSIBLE PERSONS FOR CRIMES OR OFFENCES — 10
+- BOOK THREE - Crimes, offences and their punishment — 12
+  - TITLE ONE - Crimes and offences against the public interest — 12
+    - CHAPTER I - Crimes and offences against the security of the State — 12
       - SECTION I - Crimes of treason and espionage — 12
       - SECTION II - Other attacks on national defense — 12
 
-## SECTION III - Attacks, conspiracies and other offenses
+## SECTION III - Attacks, conspiracies and other offences
 
 against the authority of the State and the integrity of the national
 
@@ -42,10 +42,10 @@ against the authority of the State and the integrity of the national
 
 - damage to persons and property — 19
   - SECTION IV - Miscellaneous provisions — 20
-- CHAPTER III - Crimes and offenses against the Constitution — 20
-  - SECTION I - Offenses relating to the exercise of
+- CHAPTER III - Crimes and offences against the Constitution — 20
+  - SECTION I - Offences relating to the exercise of
   - civic rights — 20
-  - SECTION II - Attacks on freedom — 21
+  - SECTION II - Attacks on liberty — 21
   - SECTION III - Coalition of public officials — 22
 
 ## SECTION IV - Obstruction of administrative and judicial
@@ -58,11 +58,11 @@ Senegal
 
 Pages
 
-- CHAPTER IV - Crimes and offenses against public peace — 22
+- CHAPTER IV - Crimes and offences against public peace — 22
   - SECTION I - Forgery — 22
     - Paragraph I - Counterfeiting of currency — 22
     - Paragraph II - Counterfeiting of State seals,
-    - public instruments and stamps, dies and marks — 24
+    - public instruments and punches, stamps and marks — 24
 
 ##### Paragraph III - Forgery in authentic public
 
@@ -74,11 +74,11 @@ or banking documents..........................................................26
 
 ##### Paragraph V - Forgery committed in certain administrative
 
-documents, in travel permits and certificates .............26 Common provisions...........................................................28
+documents, in route sheets and certificates .............26 Common provisions...........................................................28
 
-## SECTION II - Malfeasance and crimes and offenses of public
+## SECTION II - Malfeasance and crimes and offences of public
 
-officials in the exercise of their duties...............................28
+officials in the exercise of their functions...............................28
 
 ##### Paragraph I - Embezzlement, misappropriation and
 
@@ -98,9 +98,9 @@ bis - Illicit enrichment ..................................................31
 
 ##### Paragraph IV - Abuse of authority...................................................................32
 
-Abuse of authority against private individuals................................32 Abuse of authority against the public interest...........................32
+Abuse of authority against individuals................................32 Abuse of authority against the public interest...........................32
 
-##### Paragraph V - Certain offenses relating to the keeping of civil
+##### Paragraph V - Certain offences relating to the keeping of civil
 
 status records..............................................................................33
 
@@ -108,37 +108,37 @@ status records..................................................................
 
 or prolonged...............................................................................33
 
-Specific provisions....................................................................................33
+Special provisions....................................................................................33
 
-## SECTION III - Disturbances to public order by ministers
+## SECTION III - Disturbances of public order by ministers
 
 of religion and religious authorities in the exercise of their ministry............................................................................33
 
 ## SECTION IV - Resistance, disobedience and other failures
 
-- toward public authority — 34
+- towards public understanding — 34
 - Paragraph I - Rebellion — 34
-- Paragraph II - Insults and violence against holders
-- of authority and public force — 35
-- Paragraph III - Refusal of a service legally due — 36
+- Paragraph II - Insults and violence towards holders
+- of authority and of the public force — 35
+- Paragraph III - Refusal of a legally due service — 36
 - Paragraph IV - Escape of detainees — 36
 
-##### Paragraph V - Breaking of seals and removal of documents in
+##### Paragraph V - Breaking of seals and removal of documents from
 
 - public depositories — 38
-  - Paragraph VI - Damage to public property — 38
+  - Paragraph VI - Damage to property belonging to the public — 38
   - Paragraph VII - Usurpation of titles or functions — 39
-  - Paragraph VIII - Obstruction of the free exercise of religions — 39
+  - Paragraph VIII - Obstruction of the free exercise of religion — 39
   - Paragraph IX - Irregular use of titles — 109
-- SECTION V - Association of criminals, vagrancy and begging — 40
-  - Paragraph I - Association of criminals — 41
+- SECTION V - Criminal association, vagrancy and begging — 40
+  - Paragraph I - Criminal association — 41
   - Paragraph II - Vagrancy — 41
   - Paragraph III - Begging — 41
   - Common provisions for vagrants and beggars — 41
-- SECTION VI - Offenses committed by any means of
+- SECTION VI - Offences committed by any means of
 - public dissemination — 42
-  - Paragraph I - Incitement to crimes and offenses — 42
-  - Paragraph II - Offenses against the public interest — 42
+  - Paragraph I - Incitement to crimes and offences — 42
+  - Paragraph II - Offences against the public interest — 42
 
 PENAL CODE
 
@@ -146,43 +146,43 @@ Senegal
 
 Pages
 
-      - Paragraph III - Offenses against persons — 43
-      - Paragraph IV - Offenses against foreign Heads of State and
+      - Paragraph III - Offences against persons — 43
+      - Paragraph IV - Offences against foreign Heads of State and
       - Diplomatic agents — 44
       - Paragraph V - Prohibited publications, immunities of the defense — 45
-      - Paragraph VI - Persons liable — 45
+      - Paragraph VI - Responsible persons — 45
       - Paragraph VII - Complementary penalties — 45
-- TITLE II - Crimes and offenses against private individuals — 47
-  - CHAPTER I - Crimes and offenses against persons — 47
+- TITLE II - Crimes and offences against individuals — 47
+  - CHAPTER I - Crimes and offences against persons — 47
     - SECTION I - Attacks and threats of attack against persons — 47
 
 ##### Paragraph I - Murder, assassination, parricide, infanticide,
 
 - Poisoning — 47
   - Paragraph II - Threats — 47
-- SECTION II - Voluntary wounding and battery not classified as murder
-- and other voluntary offenses — 48
-- SECTION III - Involuntary manslaughter, wounding and battery — 51
+- SECTION II - Intentional wounding and assault not classified as murder
+- and other intentional offences — 48
+- SECTION III - Involuntary homicide, wounding and assault — 51
 
-## SECTION IV - Excusable offenses and cases where they
+## SECTION IV - Excusable offences and cases where they
 
 - cannot be excused — 51
 - SECTION V - Attacks on morals — 52
 - SECTION VI - Unlawful arrests and sequestrations — 55
 
-## SECTION VII - Offenses relating to the civil status of a child, abduction
+## SECTION VII - Offences relating to the civil status of a child, abduction
 
-of minors, abandonment of family, offenses against laws
+of minors, abandonment of family, offences against the laws
 
 - on burials — 56
-    - Paragraph I - Crimes and offenses against children — 56
+    - Paragraph I - Crimes and offences against children — 56
     - Paragraph II - Abduction of minors — 56
     - Paragraph III - Abandonment of family — 58
-    - Paragraph IV - Offenses against laws on burials — 58
+    - Paragraph IV - Offences against the laws on burials — 58
   - SECTION VIII - False testimony, insults, disclosure of secrets — 59
     - Paragraph I - False testimony — 59
     - Paragraph II - Slander, insults, disclosure of secrets — 60
-- CHAPTER II - Crimes and offenses against property — 60
+- CHAPTER II - Crimes and offences against property — 60
   - SECTION I - Theft — 60
   - SECTION II - Bankruptcy, fraud and other types
   - of fraud — 62
@@ -190,19 +190,19 @@ of minors, abandonment of family, offenses against laws
     - Paragraph II - Breach of trust — 63
     - Paragraph III - Misappropriation of loans granted or guaranteed by the State — 64
 
-##### Paragraphe IV - Violation of regulations on gaming houses,
+##### Paragraph IV - Violations of regulations on gaming houses,
 
 - lotteries and pawnshops — 64
-    - Paragraphe V - Obstruction to freedom of auctions, — 65
-    - Paragraphe VI - Violation of regulations relating to manufactures,
-    - trade and arts — 65
-    - Paragraphe VII - Offenses of suppliers — 67
-  - SECTION III - Destruction, damage, harm — 68
+    - Paragraph V - Obstruction to freedom of auctions, — 65
+    - Paragraph VI - Violation of regulations relating to manufactures,
+    - to commerce and arts — 65
+    - Paragraph VII - Offenses by suppliers — 67
+  - SECTION III - Destruction, degradation, damage — 68
   - SECTION IV - Receiving stolen goods — 71
   - General provisions — 71
   - ANNEX I - New legislation and offenses relating to checks — 72
 - PRELIMINARY TITLE - Scope of application — 72
-- TITLE I - On checks — 73
+- TITLE I - Checks — 73
 
 PENAL CODE
 
@@ -213,11 +213,11 @@ Pages
   - CHAPTER I - Opening and operation of accounts — 73
   - CHAPTER II - Creation and form of checks — 73
   - CHAPTER III - Transfer — 75
-  - CHAPTER IV - Guarantees of checks — 76
+  - CHAPTER IV - Guarantees for checks — 76
     - SECTION I - Endorsement — 76
     - SECTION II - Visa — 76
     - SECTION III - Certification — 76
-  - CHAPTER V - Presentation and payment — 77
+  - CHAPTER V - Presentment and payment — 77
   - CHAPTER VI - Crossed checks — 78
   - CHAPTER VII - Recourse for non-payment — 79
   - CHAPTER VIII - Protests — 80
@@ -226,21 +226,21 @@ Pages
     - SECTION I - Alterations — 81
     - SECTION II - Limitation — 81
   - CHAPTER XI - General and penal provisions — 81
-    - SECTION I - Calculation of time periods — 81
+    - SECTION I - Computation of time limits — 81
     - SECTION II - Warning, banking prohibition
     - and regularization — 81
     - SECTION III - Certificate of non-payment — 83
     - SECTION IV - Criminal and civil sanctions — 83
-    - ANNEX II - CODE OF VIOLATIONS — 85
+    - ANNEX II - CODE OF CONTRAVENTIONS — 85
     - Preliminary provisions — 85
-- TITLE I - Violations against public property — 86
+- TITLE I - Contraventions against public property — 86
   - CHAPTER I - Public safety and tranquility — 86
   - CHAPTER II - Public hygiene and health — 87
-  - CHAPTER III - Public roads and traffic — 87
-- TITLE II - Violations against individuals — 88
-  - CHAPTER I - Harm to persons — 88
-  - CHAPTER II - Harm to animals — 88
-  - CHAPTER III - Harm to private property — 88
+  - CHAPTER III - Public highways and traffic — 87
+- TITLE II - Contraventions against private individuals — 88
+  - CHAPTER I - Injury to persons — 88
+  - CHAPTER II - Injury to animals — 88
+  - CHAPTER III - Injury to private property — 88
 - TITLE III - Supplementary provisions — 89
 - TITLE IV - General provisions — 89
 
@@ -248,121 +248,50 @@ PENAL CODE
 
 Senegal
 
-BASIC LAW NO. 65-60 OF the strongest penalty alone Article 10 JULY 21, 1965 ON is pronounced.
+BASIC LAW NO. 65-60 OF the strongest penalty alone Article 10 JULY 21, 1965 ENACTING is imposed.
+THE PENAL CODE Conviction to penalties
 
-PENAL CODE Conviction to
+When a principal penalty established by law is PRELIMINARY is the subject of executive always imposed without PROVISIONS clemency, account must be prejudice to restitutions and taken, for purposes of compensatory damages that
 
-When a principal penalties established by law is
+#### Article 1 merger of penalties, of the may be owed to the parties.
 
-PROVISIONS penalty is subject to a always pronounced without
+penalty resulting from
+The offense that the laws commutation and not from Article 11 punish with police penalties the penalty initially is a contravention. imposed. Prohibition of residence, fines and special confiscation,
 
-PRELIMINARY pardon, there is reason prejudice to restitutions and
+The offense that the laws BOOK ONE either of the corpus delicti punish with correctional when ownership thereof penalties is a misdemeanor. OF PENALTIES IN belongs to the convicted CRIMINAL person, or of those which
 
-to take into account, for damages that
+The offense that the laws AND CORRECTIONAL served or were intended to punish with an afflictive or MATTERS AND THEIR commit it, are penalties infamous penalty is a crime. EFFECTS common to criminal and
 
-#### Article 1 the application of merger may be owed to the parties.
+#### Article 6 correctional matters.
 
-of penalties, the penalty
+#### Article 2 Penalties in criminal CHAPTER ONE
 
-The offense that laws resulting from commutation Article 11
-punish with police penalties and not the penalty initially
+matters are either afflictive OF PENALTIES IN
 
-is a violation. pronounced.
+Every attempted crime and infamous or only CRIMINAL MATTERS that has been manifested by infamous. a commencement of execution, if it was not Article 7 Article 12 suspended or if it failed in its effect only due to Afflictive and infamous Every person condemned to circumstances independent penalties are: death shall be shot. of its author's will, is considered as the crime itself. 1) Death; Article 13
 
-The offense that laws BOOK ONE special, either of the body of the
+#### Article 3 2) Penal servitude for life; The bodies of those
 
-punish with correctional DES PENALTIES IN CRIMINAL offense, when ownership of it
+3) Penal servitude for a executed shall be delivered Attempts at misdemeanors term; to their families if they are considered as 4) Criminal detention. claim them, subject to their misdemeanors only in cases undertaking to have them determined by a specific Article 8 buried without any provision of the law. ceremony.
 
-penalties is an offense. CRIMINAL belongs to the convicted person, or
+#### Article 4 The penalty that is only Article 14 infamous is civic degradation.
 
-CRIMINAL those that have served or that
+(Law No. 99-05 of The record of execution Article 9 January 29, 1999) shall, on pain of a civil fine
 
-The offense that laws AND CORRECTIONAL AND have been intended to
+of 2,000 to 10,000 francs, be No crime, no misdemeanor, Penalties in correctional drawn up immediately by the no contravention can be matters are: clerk. It shall be signed by the punished with penalties that president of the assize court were not provided for by law 1° Imprisonment for a or his substitute, the or regulation before they were term in a correctional representative of the public committed. facility; prosecutor and the clerk.
 
-punish with an afflictive or AND THEIR EFFECTS commit it, are penalties
+#### Article 5 2° Temporary deprivation Immediately after the of certain civic, civil or execution, a copy of this
 
-infamous penalty is a common to criminal
-
-crime.
-
-#### Article 6 and correctional matters.
-
-Penalties in criminal
-
-#### Article 2 matters are either CHAPTER ONE
-
-afflictive and infamous or PENALTIES IN CRIMINAL
-
-Any attempt at a crime only infamous. MATTERS
-
-that has been manifested by Article 7 Article 12
-
-a beginning of execution, if it has not been Afflictive and infamous Any person sentenced to death
-
-suspended or if it has not penalties are: shall be shot.
-
-failed in its effect except by 1) Death; Article 13
-
-circumstances independent 2) Hard labor for life; The bodies of those executed
-
-of the will of its author, 3) Hard labor for shall be delivered to their families if
-
-is considered as the a term; they claim them, on condition
-
-crime itself. 4) Criminal detention. that they have them buried
-
-#### Article 3 Article 8 without any ceremony.
-
-Article 14
-
-Attempted offenses are The only infamous penalty is
-
-considered as civic degradation. The execution report
-
-offenses only in cases shall, under penalty
-
-determined by a Article 9 of a civil fine of 2,000
-
-special provision of law.
-
-#### Article 4 Penalties in correctional to 10,000 francs, be drawn up on
-
-matters are: the spot by the clerk. It
-
-(Law No. 99-05 of shall be signed by the presiding
-
-29.1.1999) 1° Imprisonment for judge of the assizes or his
-
-a term in a place of substitute, the representative
-
-No crime, no offense, no correction; of the public prosecutor and the
-
-violation can be clerk.
-
-punished with penalties that were 2° Temporary prohibition Immediately after
-
-not provided by law or from certain civic, the execution, a copy of this
-
-regulation before they were civil or family rights; report shall, under the
-
-committed. same penalty, be posted at the
-
-3° Fine. door of the
-
-#### Article 5 penitentiary establishment
-
-In case of commission of Article 10 where the execution took place
-
-several crimes or offenses, the and shall remain there
+In case of commission of family rights; record shall, on the same several crimes or penalty, be posted at the misdemeanors, only the 3° Fine. door of the penitentiary strongest penalty is establishment where the imposed. execution took place and
 
 PENAL CODE
 
-Senegal posted for twenty-four by order of the keeper of the Article 17 hours. In case the execution seals, Minister of Justice. had been carried out outside The duration of the penalty the confines of a Only the persons indicated of hard labor for a term shall penitentiary establishment, below shall be admitted to be, according to the cases the report shall be posted at attend the execution: specified by law, either ten to the door of the town hall of twenty years, or five to ten the place of execution. 1) The presiding judge of the years.
+Senegal shall remain posted there for by order of the keeper of the Article 17 twenty-four hours. If the seals, minister of justice. execution took place outside The duration of the penalty the enclosure of a penitentiary Only the following of penal servitude for a term establishment, the record persons shall be admitted to shall be, depending on the shall be posted at the door of witness the execution: cases specified by law, either the town hall of the place of ten to twenty years or five to execution. 1) The president of the ten years.
 
-No indication, no court of assizes or, failing Article 18 document relating to that, a magistrate designated the execution other than the by the first president of the The duration of the penalty report may be published Court of appeal; of criminal detention shall be, through the press, under according to the cases specified penalty of a fine of 40,000 to 2) A representative of the by law, either ten to twenty 50,000 francs. It is forbidden, public prosecutor's office years, or five to ten years. under the same penalty, so designated by the Attorney long as the execution report General; Article 19 has not been posted, or the pardon decree notified to 3) A judge of the tribunal of Men sentenced to hard labor the convicted person or the place of execution; shall be employed in the most mentioned in the minutes of arduous works of public the judgment, to publish 4) The clerk of the court of interest. through the press, posters, assizes or, failing that, a clerk leaflets, or by any of the tribunal of the place of Women sentenced to hard other means of publicity, execution; labor shall be employed in such any information relating work only within the penal to the opinions expressed by 5) The defenders of the camp. the Higher Council of the convicted person; Magistracy or to the decision taken by the President of the 6) A minister of religion; Republic.
+No indication, no assize court or, in his Article 18 document relating to the absence, a magistrate execution other than the designated by the first The duration of the penalty record may be published in president of the Court of of criminal detention shall be, the press, on pain of a fine of Appeal; depending on the cases 40,000 to 50,000 francs. It is specified by law, either ten to prohibited, under the same 2) A representative of the twenty years or five to ten penalty, as long as the record public prosecutor designated years. of execution has not been by the Attorney General; posted, or the decree of Article 19 clemency notified to the 3) A judge of the tribunal of convicted person or the place of execution; Persons condemned to mentioned on the minute of penal servitude shall be the judgment, to publish 4) The clerk of the assize employed in the most through the press, by poster, court or, in his absence, a arduous public works. by leaflet, or by any other clerk of the tribunal of the means of publicity, any place of execution; Women condemned to information relating to the penal servitude shall be opinions issued by the 5) The defenders of the employed therein only within Superior Council of the condemned person; the penal camp. Judiciary or to the decision taken by the President of the 6) A minister of religion; Republic.
 
 
-This excerpt sits under: CHAPITRE III - Des peines et des autres condamnations qui peuvent être > SECTION VII- Infractions relatives à l'état civil d'un enfant, enlèvement
+This excerpt sits under: CHAPTER III - Penalties and other sentences that may be imposed > SECTION VII - Offenses relating to the civil status of a child, abduction
 
 #### Article 20
 
@@ -370,464 +299,474 @@ This excerpt sits under: CHAPITRE III - Des peines et des autres condamnations q
 
 Criminal detention
 
-The report shall be, the penitentiary establishment; shall be executed in a under the penalty provided for quarter special of the penal
-
-The first paragraph, transcribed by the 8) The police commissioner camp. The sentenced person clerk within twenty-four and, if applicable, the shall communicate with hours at the foot of the agents of the public force persons placed inside the minute of the judgment. The required by the Prosecutor place of detention or with transcription shall be signed General or by the Prosecutor those outside, in accordance by him and he shall make of the Republic; with the regulations of the mention of everything under penitentiary administration. the same penalty, in the 9) The prison doctor or, margin of the report. This in his absence, a doctor mention shall also be signed designated by the and the transcription shall
+The minutes shall be, the penitentiary establishment; shall be executed in a under the penalty provided in special quarter of the penal paragraph one, transcribed by 8) The police camp. The convicted person the clerk within twenty-four commissioner and, where shall communicate with hours at the foot of the original applicable, the agents of the persons placed inside the of the judgment. The public force required by the place of detention or with transcription shall be signed Prosecutor General or by the those outside, in accordance by him and he shall make Prosecutor of the Republic; with the regulations of the mention of the whole under penitentiary administration. the same penalty, in the 9) The physician of the margin of the minutes. This prison or, in his absence, a mention shall also be signed physician designated by the and the transcription shall be
 
 #### Article 21
 
-serve as evidence like the Prosecutor General or by the report itself. Prosecutor of the Republic.
+evidence like the minutes Prosecutor General or by the themselves. Prosecutor of the Republic.
 
-The duration of any custodial sentence shall count
+The duration of any custodial sentence shall be counted
 
-If the conviction emanates No conviction may be from a jurisdiction other than executed on national or from the day the sentenced the Court of Assizes, its religious holidays, nor on person is detained pursuant president shall exercise the Sundays. to the conviction, which has powers belonging to the become irrevocable, that president of the assizes for pronounces the sentence. the application of Article 16 of this article.
+If the conviction emanates No conviction may be from the day the convicted from a jurisdiction other than executed on national or person is detained by virtue of the Court of Assizes, its religious holidays, or on the conviction, which has president shall exercise the Sundays. become final, imposing the powers belonging to the penalty. president of the assizes for the application of the present Article 16 article.
 
 #### Article 22
 
-If a woman sentenced
+If a woman sentenced to
 
-#### Article 15 to death declares and if it is
+#### Article 15 death declares and it is
 
 When there has been verified that she is pregnant,
 
-The execution shall take preventive detention, this she shall undergo the penalty
+Execution shall take place in pre-trial detention, such she shall undergo the penalty
 
-place in one of the pregnant detention shall be fully only after her delivery. penitentiary establishments deducted from the duration of appearing on a list drawn up the sentence pronounced by
+pregnant in one of the detention shall be fully only after her delivery. penitentiary establishments deducted from the duration of listed on a list drawn up the sentence imposed by the
 
-CODE PENAL
+PENAL CODE
 
-Sénégal the judgment or the Legal incapacity shall not whatsoever, to keep school or conviction judgment, unless produce effect during the to teach and to be employed the judge has ordered, by period of conditional release. in any educational special and reasoned establishment as a teacher, provision, that this Article 25 instructor or supervisor. imputation shall not take place or shall take place only The property of the sentenced Article 28 partially. person shall be returned to
+Senegal judgment or the judgment of Legal interdiction shall not whatsoever, to hold school or conviction, unless the judge produce effect during the teach and to be employed in has ordered, by special and period of conditional release. any educational establishment reasoned provision, that this in the capacity of teacher, imputation shall not take Article 25 master or supervisor. place or shall take place only in part. The goods of the convicted Article 28 person shall be returned to
 
-him after he has served his Whenever civic degradation As regards preventive sentence and the guardian shall be pronounced as a detention between the date shall account to him for his principal penalty, it may be of the judgment or the administration. accompanied by an judgment and the moment imprisonment the duration of when the conviction becomes Article 26 which, fixed by the judgment irrevocable, it shall always of conviction, shall not be imputed in the following During the duration of the exceed five years. two cases: sentence, no sum, no
+With regard to pre-trial him after he has served his Whenever civil degradation detention included between sentence and the guardian shall be pronounced as a the date of the judgment or shall render account to him of principal penalty, it may be the judgment and the moment his administration. accompanied by when the conviction becomes imprisonment of which the final, it shall always be Article 26 duration, fixed by the imputed in the following two judgment of conviction, shall cases: During the duration of the not exceed five years. penalty, no sum, no provision,
 
-allowance, no portion of his If the guilty party is a 1) If the sentenced person income may be remitted to foreigner or a Senegalese has not exercised any remedy him. person having lost the quality against the judgment; of citizen, the penalty of
+1) If the convicted person no portion of his income may If the guilty party is a has not exercised any remedy be given to him. foreigner or a Senegalese against the judgment or the having lost the quality of judgment; Article 27 citizen, the penalty of imprisonment shall always be
 
-Article 27 imprisonment must always be 2) If, having exercised a pronounced. remedy, his sentence was (Law No. 77-33 of reduced on his appeal or February 22, 1977) Article 29 following his petition.
+2) If, having exercised a (Law No. 77-33 of pronounced. remedy, his penalty was February 22, 1977) reduced on his appeal or
 
-Civic degradation
+#### Article 23 following his appeal. Civil degradation Article 29
 
-#### Article 23 consists of: The person sentenced to hard
+consists:
 
-labor for life may not dispose Conviction to a criminal 1) The removal and of his property, in whole or penalty shall entail civic exclusion of sentenced in part, either by inter vivos degradation. persons from all functions, gift or by will, nor receive by employment or public offices; this title, except for support.
+The conviction to a The person sentenced to criminal penalty shall entail 1) In the dismissal and hard labor for life cannot civil degradation. exclusion of convicted persons dispose of his property, in from all functions, all or in part, either by gift employments or public offices; inter vivos or by will, nor
 
-Civic degradation shall be Any will made by him prior incurred from the day the 2) The deprivation of the to his final contradictory conviction becomes right to vote, of eligibility conviction is null. irrevocable and, in case of and in general of all civic and The above provisions are conviction in absentia, from political rights, and of the applicable to the person the day of the performance right to wear any decoration; convicted in absentia only of the publicity measures five years after the provided for in Article 360 of 3) The incapacity to be a performance of the publicity the Code of Criminal juror or expert, to be a measures provided for in Procedure. witness except to give simple Article 360 of the Code of information in court; criminal procedure.
+Civil degradation shall be receive in this capacity, incurred from the day the 2) In the deprivation of the except for maintenance. Any conviction becomes final and, right to vote, of eligibility will made by him prior to his in case of conviction in and in general of all civic and conviction rendered in absentia, by default, from the political rights, and of the contradictory proceedings, day of the completion of the right to wear any decoration; which has become final, is publicity measures provided null. The above provisions are for in Article 360 of the Code 3) In the incapacity to be a applicable to the person of Criminal Procedure. juror or expert, to be a convicted in absentia only witness except to give in five years after the
 
-#### Article 24 The chamber of indictment,
+#### Article 24 court simple information; completion of the publicity measures provided for in
 
-4) The incapacity to be ruling on petition, may Anyone who has been part of a family council and relieve the sentenced person convicted of an afflictive and to be a guardian, deputy of all or part of the infamous penalty shall, guardian or curator; incapacities pronounced by moreover, during the duration the preceding paragraph. It of his sentence, be in a state 5) The deprivation of the may grant him the exercise, of legal incapacity; a right to carry and possess in the place of execution of guardian and a deputy weapons, to serve in the the sentence, of civil rights or guardian shall be appointed National Gendarmerie, in the some of these rights, of to manage and administer his Police, in Customs, in the which he has been deprived property, in the forms Fire Brigade and in the by his state of legal prescribed for the Armed Forces and in general incapacity. The acts done by appointments of guardians to participate in a public the sentenced person and deputy guardians of service public or to hold any
+Whoever has been 4) In the incapacity to be Article 360 of the Code of sentenced to an afflictive and part of a family council and to Criminal Procedure. The infamous penalty shall, be guardian, deputy guardian chamber of indictment, ruling moreover, during the duration or curator; on application, may relieve of his penalty, be in a state of the convicted person of all or legal interdiction; a guardian 5) In the deprivation of the part of the incapacities and deputy guardian shall be right to carry and possess pronounced by the preceding appointed for him to manage weapons, to serve in the paragraph. It may grant him and administer his property, National Gendarmerie, in the the exercise, in the place of in the forms prescribed for Police, in Customs, in the execution of the penalty, of the appointments of guardians Fire Brigade and in the civil rights or some of these and deputy guardians to Armed Forces and in general rights, from which he has interdicted persons. Acts to participate in any public been deprived by his state of done by the convicted person service, and also to hold legal interdiction. Acts done
 
-CODE PENAL
+PENAL CODE
 
-Sénégal in the place of execution of position whatsoever, to keep Article 34 the sentence cannot bind the school or teach and be property he possessed on the employed in any educational (Law No. 77-33 of day of his conviction, or establishment as teacher, February 22, 1977) which has fallen to him by instructor or supervisor. gratuitous title since that time. or testamentary acts, for
+Senegal in the place of execution of or testamentary, for Article 34 the penalty cannot bind the consideration or gratuitous, property he possessed on the accomplished by the guilty (Law No. 77-33 of day of his conviction, or party within less than three February 22, 1977) which devolved to him years at the time of gratuitously since that time. prosecution, either directly or Courts sitting in through an intermediary or by correctional matters may, in
 
-valuable consideration or The courts judging in
+#### Article 30 any other indirect means, if certain cases, prohibit, in they were done with the whole or in part, the exercise
 
-#### Article 30 gratuitously, accomplished by correctional matters may, in
+In all cases where a intention of concealing, of the following civic, civil conviction is pronounced for diverting all or part of his and family rights: an offense provided for in fortune. Articles 56, 57, 58, 59, 79, 1) to vote
 
-the guilty party less than certain cases, prohibit, in In all cases where a three years before the whole or in part, the exercise conviction is pronounced for prosecution, either directly of the following civic, civil an offense provided for in or through an interposed and family rights: Articles 56, 57, 58, 59, 79, person or by any other
+80, 152, 153, 158, 160, 161 Except for contrary proof and 163 bis, the competent which may be made by all 2) of eligibility; courts may pronounce the means, any act of disposition confiscation for the benefit of or administration is presumed 3) to be called or appointed the Nation of all present to have been accomplished to the functions of juror or property of the convicted with this intention if it is not other public functions, or to person of whatever nature it established that it is prior to employments in the may be, movable, immovable, the period provided for in the administration or to exercise divided or undivided, preceding paragraph. such functions or according to the following employments; procedures. Shall be punished with
 
-80, 152, 153, 158, 160, 161 indirect means, if they were 1) to vote and 163 bis, the competent made with the intention of courts may pronounce the concealing or diverting all or 2) of eligibility; confiscation for the benefit part of his fortune. of the Nation of all the
-
-present property of the Except contrary proof 3) to be called or sentenced person of whatever which may be made by all appointed to the functions of nature, movable, immovable, means, any act of disposition juror or other public divided or undivided, or administration is presumed functions, or to employment according to the following to have been accomplished in the administration or to terms. with this intention if it is not exercise these functions or established that it is prior to employment; They shall be punished by the period provided for in imprisonment from one to the preceding paragraph. 4) to carry and possess five years
+imprisonment from one to 4) to carry and possess five
 
 #### Article 31 years and a fine of of weapons;
 
 100,000 francs, those who
 
-If the convicted person is married, will have knowingly aided, either 5) of voting and suffrage the confiscation shall only directly or indirectly in the deliberations of on half of his property. or through interposition of family; persons, in the concealment
+If the convicted person is married, have knowingly assisted, either 5) of vote and suffrage confiscation shall extend only directly or indirectly in the deliberations of to half of his property. or through the interposition of family; persons, in the concealment
 
-If he has descendants or of property or valuables 6) to be guardian, surrogate of ascendants, the belonging to the convicted person. guardian or curator; confiscation shall only be on the fifth of his property. It CHAPTER Il 7) to be expert or witness shall, if applicable, proceed to OF PENALTIES IN MATTERS except to give in court partition or licitation CORRECTIONAL simple information. following the applicable rules in matters of succession.
+If he has descendants or of property or assets 6) of being tutor, deputy to the ascendants, the belonging to the convicted tutors or curator; confiscation shall extend only person. to one-fifth of his property. It CHAPTER II 7) of being expert or witness shall, if necessary, proceed to DES PEINES EN MATIERE except to give in court partition or licitation CORRECTIONNELLE simple information. according to the rules applicable in matters of succession.
 
 #### Article 33 When the penalty
 
 of imprisonment incurred
 
-#### Article 32 The duration of the Penalty will be greater than five years,
+#### Article 32 The duration of the Penalty shall exceed five years,
 
-of imprisonment will be the courts may
+of imprisonment shall the courts may
 
-The alienation of property greater than one month without pronounce for a duration of confiscated shall be pursued exceed ten years, except the ten years more, the prohibition by the administration of cases of recidivism or those for total or partial of the rights domains in the forms for which the law will have determined enumerated above. prescribed for the sale of other limits. property of the State. When the penalty
+The alienation of confiscated exceed one month without pronounce for a period of property shall be pursued by exceeding ten years, except in ten years or more, total or the domains administration cases of recidivism or those for partial interdiction of the in the forms prescribed for which the law has determined rights enumerated above. the sale of property of the other limits. State. When the penalty
 
 The penalty of one day of imprisonment pronounced
 
-The property devolving to the State of imprisonment is will be greater than five years, by effect of the confiscation twenty-four hours. the definitive prohibition of all shall remain encumbered, up to the rights must mandatorily the extent of their value, be pronounced. of legitimate debts That of one month is antecedent to the condem- The prohibition shall take effect nation. The fine is greater than from the day on which the
-thirty days.
+Property devolved to the of imprisonment is twenty- shall exceed five years, State by effect of confiscation four hours. the definitive interdiction of shall remain charged, up to all rights must mandatorily the extent of their value, That of one month is thirty be pronounced. with legitimate debts days. anterior to the condemnation. The fine exceeds The interdiction shall take effect 20,000 francs. from the day on which the
 
-20,000 francs. conviction will have become
+Shall be declared null at the conviction has become request of the domains definitive. administration or the public prosecutor, all acts inter vivos
 
-Shall be declared null at the definitive.
-
-request of the administration of domains or the public ministry, all acts inter vivos
-
-PENAL CODE
+CODE PENAL
 
 Senegal
 
-#### Article 35 following the deprivation penalty of Article 41
+#### Article 35 following the custodial Article 41
 
-liberty.
+sentence.
 
-The courts shall not Subject to the pronounce the prohibition provisions of articles 340, mentioned in the article prohibition shall be punished by a paragraph 6, and 463 of the Code of preceding only when it penalty of imprisonment which Criminal Procedure, all will have been authorized or cannot be less than individuals convicted for ordered by a particular two years. the same offense or for provision of the law. related offenses,
+The courts shall not Under the reserve of the pronounce the interdiction provisions of Articles 340, mentioned in the preceding Breach of this paragraph 6, and 463 of the article except when it has interdiction shall be Code of Criminal Procedure, been authorized or ordered punished by a term of all individuals convicted for by a particular provision of imprisonment which may the same offence or for the law. not be less than two years. connected offences,
 
-#### Article 37 shall be held jointly
+#### Article 37 shall be held jointly liable
 
-# CHAPTER III of fines, of
+# CHAPTER III for fines,
 
-OF PENALTIES AND OTHER The prohibition of residence restitutions, damages OTHER CONVICTIONS may be remitted or reduced interests and costs. WHICH MAY BE by way of pardon.
+OF PENALTIES AND OTHER The interdiction of stay restitutions, damages CONDEMNATIONS WHICH may be remitted or reduced and interest and costs. MAY BE PRONOUNCED FOR by way of pardon.
 
-PRONOUNCED FOR CHAPTER IV
+CRIMES OR OFFENCES CHAPTER IV
 
-CRIMES OR OFFENSES The prescription of the penalty OF PENALTIES OF does not relieve the convicted person RECIDIVISM
+The prescription of the OF PENALTIES OF
 
-#### Article 36 from the prohibition of residence to
+#### Article 36 penalty does not relieve the RECIDIVISM convicted person of the
 
-which he is subject. FOR CRIMES AND OFFENSES
+interdiction of stay to FOR CRIMES AND OFFENCES which he is subject.
 
 (Law No. 67-52 of
 
-November 29, 1967)
+29 November 1967)
 
 #### Article 38 Article 42
 
-When the law so provides, When restitution is required, Anyone who has already been the courts may prohibit the the guilty party may be convicted of a corporal and convicted person from sentenced, in addition, infamous sentence, or residing for a period of two towards the injured party, if merely infamous, who to ten years in the localities the latter so requests, to commits a new crime, shall be they designate. compensation the liable to double the penalty determination of which is incurred.
+When the law so provides, When there shall be grounds for Anyone who has already been the courts may prohibit restitution, the guilty party may sentenced to an afflictive and the convicted person for a be sentenced, in addition, infamous penalty, or period of two to ten years to the injured party, if the latter only infamous, from residing in the localities so requires, to compensation commits a new crime, they designate. the determination of which is shall be liable to double the left to the justice of the Court penalty incurred.
 
-The prohibition from left to the discretion of the residing in the Cap-Vert Court or Tribunal, when the However, the individual Region and in the chief law has not regulated it, convicted by a military towns of other regions is without the Court or Tribunal tribunal shall, in the event of mandatorily pronounced for a being able, even with the a subsequent crime or offence, period of ten years against consent of said party, to be liable to the penalties for any person convicted of a order the allocation to any recidivism only insofar as custodial sentence without work whatsoever. the first conviction was suspension pursuant to pronounced for crimes or articles 241 to 247 inclusive Article 39 offences punishable under and articles 364 to 373 ordinary criminal laws. inclusive. However, the The execution of courts may, by reasoned sentences to fines, decision, reduce the duration restitutions, damages and Article 43 and territorial scope of this costs may be pursued by penalty or even grant total means of imprisonment for exemption. debt. Anyone who, having been
+The prohibition from residing or Tribunal, when the law However, the individual in the Cape Verde Region has not regulated them, without convicted by a Tribunal and in the chief towns of other the Court or Tribunal being able of the armed forces shall, regions is mandatorily with the consent of said party in the event of a subsequent pronounced for a period of to order the assignment to a crime or offense, be liable ten years against any person work by anyone. to the penalties for repeat convicted to a custodial offending only insofar as sentence without suspension Article 39 the first conviction was pursuant to articles 241 to pronounced for crimes
 
-In case of omission and convicted of a crime to a before the exercise, or in the Article 40 sentence exceeding one year absence thereof, of a useful of imprisonment, shall, within appeal, they may rule of In the event of concurrence a period of five years after their own motion or at the of fines with restitutions and the expiration of this sentence request of the Public damages on insufficient or its limitation, have Prosecutor, at any time until assets of the convicted committed an offence or a the request for expiration of person, the latter crime which must be the principal sentence. convictions shall obtain punished by imprisonment, preference. shall be sentenced to the
+247 inclusive and articles 364 The execution of or offenses punishable under to 373 inclusive. However, the sentences to fines, ordinary criminal laws. courts may, by reasoned to restitutions, to decision, reduce the duration damages and to Article 43 and territorial scope of this costs, may be pursued penalty or even grant total by way of constraint Anyone who, having been exemption. by body. convicted of a crime to a sentence exceeding one year
 
-The prohibition from maximum penalty prescribed residing takes effect from the by law, and this penalty may date on which the decision be raised up to double. that ordered it became final. It is executed at
+In case of omission and before Article 40 of imprisonment, shall, within the exercise, or in default, of a a period of five years useful appeal, they may In case of concurrence of after the expiration of that rule of their own motion or at fine with restitutions sentence or its limitation, the request of the Public and damages on the have committed an offense or Prosecutor, at any time until insufficient assets of the crime that must be punished the request for expiration of convicted person, the latter by imprisonment, shall be the principal penalty. convictions shall obtain sentenced to the maximum of preference. the penalty provided by law,
 
-CODE PENAL
-
-Senegal
-
-In addition, a prohibition BOOK TWO brigandage or violence may be imposed on the OF PUNISHABLE, against the security of the convicted person from EXCUSABLE OR State, public peace, persons appearing, for ten years at RESPONSIBLE PERSONS or property, habitually most, in the places FOR CRIMES OR FOR provide lodging, place of designated by the court that OFFENCES retreat or assembly, shall be pronounced the conviction. punished as their accomplices.
-
-It shall be the same for Article 45 Those who, outside the persons convicted of cases provided for above, imprisonment of more than The accomplices of a crime shall have knowingly one year for an offence who, or an offence shall be concealed a person whom within the same period of five punished with the same they knew to have committed years, are found guilty of the penalty as the perpetrators a crime or whom they knew to same offence or of a crime to themselves of that crime or be sought for that reason by be punished by that offence, except in cases the authorities or who shall imprisonment. where the law has provided have removed or attempted to otherwise. remove the criminal from
-
-Those who, having arrest or investigations, or previously been convicted of Article 46 shall have helped him to hide a sentence of imprisonment or take flight, shall be of shorter duration, commit Shall be punished as punished by imprisonment the same offence under the accomplices of an act of two months to three years same conditions of time, shall qualified as a crime or and a fine of 25,000 francs to be sentenced to a sentence offence those who, by gifts, 1 million francs or only one of imprisonment which may promises, threats, abuse of of these two penalties, all not be less than double that authority or power, without prejudice to heavier previously pronounced, machinations or guilty penalties if applicable. without however it being able artifices, shall have provoked to exceed double the that action or given Relatives or in-laws of maximum penalty incurred. instructions to commit it. the criminal up to the fourth degree inclusive are excepted
-
-The offences of theft, Those who shall have from the provisions of the fraud, breach of trust, passive procured arms, instruments, preceding paragraph. corruption and all acts of or any other means which embezzlement of credit or shall have served the action Article 48 public funds shall be knowing that they were to considered as being, from the serve for it. Without prejudice to the point of view of recidivism, a application of articles 88 and single offence. Those who shall have, with 89 of this Code, shall be knowledge, aided or assisted punished by imprisonment of
-
-It shall be the same for the perpetrator or two months to three years and the offences of vagrancy and perpetrators of the action, in a fine of 25,000 francs to 1 begging. the acts which shall have million francs or only one of prepared or facilitated it, or these two penalties, anyone
-
-Receiving shall be in those which shall have who, having knowledge of a considered, from the point of consummated it, without crime already attempted or view of recidivism, as the prejudice to the penalties consummated, shall not have, offence which procured the which shall be specifically when it was still possible to received items. prescribed by this Code prevent or limit the effects against the perpetrators of thereof or when one could conspiracies or provocations think that the guilty parties or aimed at the security of the one of them would commit
-
-#### Article 47 State, even in the case where new crimes which a the crime which was the denunciation could prevent,
-
-Those who, knowing the object of the conspirators or immediately notified the criminal conduct of the provocateurs would not administrative or judicial wrongdoers engaging in have been committed. authorities.
-
-CODE PENAL
-
-Senegal
-
-Relatives or in-laws, up to the preceding paragraph the Article 53 the fourth degree inclusive, guilty party of the act which of the perpetrators or motivated the prosecution, If the offence committed by accomplices of the crime or his co-perpetrators, his a minor over thirteen years attempt are excepted from accomplices and the relatives of age is an offence or a the provisions of this article or in-laws of these persons up misdemeanour, the penalty except with regard to crimes to the fourth degree which may be pronounced committed against minors inclusive. against him under the under fifteen years of age. conditions of article 52 may
-
-Article 50 not, subject to the same reservation, exceed half of
-
-There is neither crime nor that to offence when the accused was in
-
-#### Article 49 state of insanity at the time at which he would have been
-
-the action, or when he was condemned if he had been eighteen
-
-Without prejudice to constrained by a force to years. the application, where applicable, which he could not resist. of the stronger penalties Article 54 provided by this Code Article 51 and special laws, shall be punished Innkeepers and with imprisonment from three No crime or offense may be hoteliers, convicted of having months to five years and a excused, nor the penalty lodged, for more than twenty- fine from 25,000 francs to 1 mitigated, except in the cases four hours, someone who, million francs, or one of and in the circumstances during their stay, would have these two penalties only, where the law declares the act committed a crime or an anyone who, excusable, or permits the offense, shall be civilly Being able to prevent by his application of a less rigorous responsible for restitutions, immediate action, without risk penalty. compensations and costs to himself or to third parties, awarded to those to whom this either an act qualified as a Article 52 crime or this offense would crime, or an offense against have caused any damage, the physical integrity of the If, in view of the through their failure to have person, voluntarily refrains circumstances and the registered in their register from doing so. personality of the offender, it the name, profession and is decided that a minor over domicile of the guilty party thirteen years of age must be without prejudice to their
-
-Shall be punished with the the subject of a criminal civil liability. same penalties anyone who conviction, the penalties voluntarily refrains from shall be pronounced as Article 55 giving assistance to a person follows: in danger which, without risk In other cases of civil to himself or to third parties, If he has incurred the penalty liability which may arise in he could provide, either by his of death, hard labor for life, criminal, correctional, or personal action, or by he shall be sentenced to a police matters, the Courts and summoning help. penalty of ten to twenty years Tribunals before which these imprisonment. matters are brought shall conform to the provisions of
-
-Shall be punished with the If he has incurred the penalty the Code of Civil and same penalties anyone who, of hard labor for a term of Commercial Obligations. knowing the proof of the ten to twenty years or five to innocence of a person ten years, criminal detention imprisoned provisionally or of ten to twenty years or five tried for a crime or offense, to ten years, he shall be voluntarily refrains from sentenced to imprisonment for immediately bringing the a period equal to half at most testimony to the judicial or of that for which he could police authorities. However, have been sentenced to one of no penalty shall be imposed these penalties. against anyone who brings their testimony late but If he has incurred the penalty spontaneously. of civic degradation he shall be sentenced to
-
-Are exempted from the imprisonment for up to two provision of the paragraph years.
+The prohibition from residing and this penalty may be takes effect from the increased up to double. date on which the decision that ordered it became final. It is executed at the
 
 CODE PENAL
 
 Sénégal
 
-LIVRE TROISIEME aerial, material, Article 58
+In addition, prohibition may LIVRE DEUXIEME brigandage or be imposed on the convicted DES PERSONNES violence against the safety of person from appearing, for PUNISSABLES, the State, public peace, ten years at most, in the EXCUSABLES OU persons or property, places designated by the RESPONSABLES POUR habitually provide jurisdiction that pronounced CRIMES OU POUR DELITS lodging, place of retreat or the sentence. of assembly, shall be punished
 
-DES CRIMES, DES DELITS supply, construction
+as their accomplices. Article 45
 
-ET DE LEUR PUNITION or installation Shall be guilty of treason of any kind, or who, for the and punished by death any
+The same shall apply for Accomplices to a crime Those who, outside the those convicted to or an offense shall be punished cases provided above, shall imprisonment of more with the same penalty as the have knowingly concealed a than one year for an offense actual perpetrators of that person whom they knew to who, within the same period crime or that offense, except have committed a crime or of five years, would be found in cases where the law has whom they knew to be sought guilty of the same offense or provided otherwise. for that reason by justice or of a crime to be punished who shall have removed or by imprisonment. Article 46 attempted to remove the
 
-# TITRE PREMIER same purpose, shall introduce, Senegalese who:
+criminal from arrest or Those who, having been Shall be punished as searches, or shall have previously convicted to a accomplices to an act helped him to hide or take sentence of imprisonment of qualified as a crime or offense flight, shall be punished by lesser duration, those who, by gifts, promises, imprisonment of two months would commit the same threats, abuse of authority or to three years and a fine of offense under the same time power, culpable machinations 25,000 francs to 1 million conditions, shall be sentenced or artifices, shall have francs or one of these to a sentence of imprison- provoked that act or two penalties only, all ment which may not be given instructions to without prejudice to heavier less than double that commit it. penalties if applicable. previously pronounced,
+
+without however it being able Those who shall have Are excepted from the to exceed double the maximum procured arms, instruments, provisions of the preceding of the penalty incurred. or any other means that paragraph the relatives or
+
+shall have served the act allies of the criminal up to Offenses of theft, knowing that they were to the fourth degree embezzlement, breach of serve for it. inclusively. trust, passive corruption
+
+and all acts of Those who shall have, Article 48 misappropriation of credit or knowingly, aided or assisted public funds shall be the author or authors of Without prejudice to considered as being, from the the act, in the facts that the application of articles 88 standpoint of recidivism, the shall have prepared or and 89 of this Code, shall be same offense. facilitated it, or in those that punished by imprisonment of
+
+shall have consummated it, two months to three years It shall be the same for without prejudice to the and a fine of 25,000 francs offenses of vagrancy and penalties that shall be to 1 million francs or one of begging. specially provided by this these two penalties only,
+
+Code against the authors of anyone who, having knowledge Receiving shall be conspiracies or provocations of a crime already attempted considered, from the standpoint attacking the safety of the or consummated shall not, of recidivism, as the offense State, even in the case where when it was still possible to that procured the received the crime that was the prevent or limit its effects things. object of the conspirators or or when one could think that
+
+of the provocateurs would not the guilty parties or one of have been committed. them
+
+#### Article 47 would commit new
+
+crimes that a denunciation
+
+Those who, knowing the could prevent, have promptly criminal conduct of notified the administrative or wrongdoers engaged in judicial authorities.
+
+CODE PENAL
+
+Sénégal
+
+Are excepted from the preceding paragraph the guilty provisions of this article party of the act that the relatives or allies, up to motivated the prosecution, his the fourth degree co-authors, his accomplices inclusively, of the authors or and the relatives or allies accomplices of the crime or of of these persons up to the the attempt except with fourth degree inclusively. respect to crimes committed
+
+on minors under fifteen Article 50 years.
+
+There is neither crime nor offense, when the accused was in Article 53
+
+If the offense committed by a minor aged over thirteen years is an offense or a contravention, the penalty that may be pronounced against him under the conditions of article 52 may not, under the same reservation, rise above half of that to
+
+
+This excerpt sits under: CHAPITRE III des amendes, des
+
+#### Article 49 state of insanity at the time at which he would have been
+
+the act, or when he was convicted had he been eighteen
+
+Without prejudice to constrained by a force to years. the application, where applicable, which he could not resist. of the stronger penalties Article 54 provided by this Code Article 51 and special laws, shall be punished Innkeepers and by imprisonment from three No crime or offense may hotel keepers, convicted of months to five years and a be excused, nor the penalty having lodged, for more than fine from 25,000 francs to 1 mitigated, except in the cases twenty-four hours, someone million francs, or one of and in the circumstances where who, during his stay, would these two penalties only, the law declares the act have committed a crime or an anyone who, excusable, or allows the offense, shall be civilly Being able to prevent by his application of a less severe liable for restitutions, immediate action, without risk penalty. indemnities and costs to himself or to third parties, adjudged to those to whom either an act qualified as a Article 52 this crime or this offense crime, or an offense against would have caused any the bodily integrity of the If, by reason of the damage, for failure by them person, voluntarily refrains circumstances and the to have entered in their from doing so. personality of the offender, it register the name, occupation is decided that a minor over and domicile of the guilty thirteen years of age must be party without prejudice to their
+
+Shall be punished with the the subject of a criminal civil liability. same penalties anyone who conviction, the penalties voluntarily refrains from shall be imposed as follows: Article 55 providing assistance to a person in danger that, If he has incurred the In other cases of civil without risk to himself or to penalty of death, hard labor liability which may arise in third parties, he could have for life, he shall be sentenced criminal, correctional, or provided, either by his to a penalty of ten to twenty police matters, the Courts and personal action, or by years' imprisonment. Tribunals before which these seeking help. matters are brought shall conform to the provisions of
+
+Shall be punished with the If he has incurred the the Code of Civil and same penalties anyone who, penalty of hard labor for a Commercial Obligations. knowing the proof of the term of ten to twenty years or innocence of a person five to ten years, criminal incarcerated preventively or detention of ten to twenty tried for a crime or offense, years or five to ten years, he voluntarily refrains from shall be sentenced to immediately bringing testimony imprisonment for a term equal thereof to the authorities of to half at most of that for justice or police. However, no which he could have been penalty shall be imposed sentenced to one of these against one who brings his penalties. testimony late, but spontaneously. If he has incurred the penalty of civic degradation
+
+Are exempted from the he shall be sentenced to provision of the paragraph imprisonment for two years at most.
+
+CODE PENAL
+
+Sénégal
+
+LIVRE TROISIEME aerial, equipment, an Article 58
+
+DES CRIMES, DES DELITS supply, a construction
+
+ET DE LEUR PUNITION or an installation Shall be guilty of treason whatsoever, or who, for the and punished by death any
+
+# TITRE PREMIER same purpose, shall make, Senegalese who:
 
 DES CRIMES ET DELITS either before or after their
 
 CONTRE completion, defects 1) Shall deliver to a
 
-LA CHOSE PUBLIQUE likely to damage them foreign power or to its or to cause an accident. agents, in whatever form and by whatever means,
+LA CHOSE PUBLIQUE of a nature to damage them foreign power or to its or to cause an accident. agents, in whatever form and by whatever means,
 
-# CHAPITRE PREMIER Article 57 information, object, document
+# CHAPITRE PREMIER Article 57 information, object,
 
-CRIMES ET DELITS or process which must be
+CRIMES ET DELITS document or process which
 
-CONTRE LA SURETE DE Shall be guilty of treason kept secret in the interest of
+CONTRE LA SURETE DE Shall be guilty of treason must be kept secret in the
 
-L'ETAT and punished by death any national defense;
+L'ETAT and punished by death any interest of national defense;
 
 Senegalese, any military or
 
-## SECTION PREMIERE naval person in the service of
+## SECTION PREMIERE naval personnel in the service of Senegal
 
-DES CRIMES DE TRAHISON Senegal who, in time of war: 2) Shall secure, by
+DES CRIMES DE TRAHISON who, in time of war: 2) Shall obtain, by
 
-ET D'ESPIONNAGE any means whatsoever, the
+ET D'ESPIONNAGE whatever means, possession
 
-1) Shall incite military possession of such
+1) Shall incite military of such information, object,
 
-#### Article 56 or naval personnel to enter information, object, document
+#### Article 56 or naval personnel to enter document or process with a
 
-the service of a foreign or process with a view to
+the service of a foreign view to delivering it to a
 
-Shall be guilty of treason power, shall facilitate the delivering it to a foreign and punished by death any means for them or shall power or to its agents;
-
-Senegalese, any military or recruit for a power at war naval person in the service of with Senegal; 3) Shall destroy or allow Senegal who: to be destroyed such
+Shall be guilty of treason power, shall facilitate the foreign power or to its and punished by death any means thereof or shall make agents; Senegalese, any military or recruitments for a power at naval personnel in the service war with Senegal; 3) Shall destroy or allow of Senegal who: to be destroyed such
 
 1) Shall bear arms 2) Shall maintain information, object, document against Senegal; intelligence with a foreign or process with a view to power or with its agents with favoring a foreign power.
 
-2) Shall maintain a view to favoring the intelligence with a foreign enterprises of that power Article 59 power, with a view to against Senegal; inducing it to undertake Shall be guilty of espionage hostilities against Senegal, 3) Shall have obstructed and punished by death, any or shall provide it with the the circulation of military foreigner who commits one of means, either by facilitating equipment; the acts referred to in Article the penetration of foreign 56-20, 56-3' 56-4'; in Article forces on Senegalese (Loi n° 77-84 du 57 and in Article 58. territory, or by undermining 10 août 1977) The incitement to the loyalty of the armies of commit or the offer to land, sea or air, or in any 4) Shall have commit one of the crimes other manner; participated knowingly, by referred to in Articles 56, 57 any means whatsoever, in an and 58 and in this article
+2) Shall maintain a view to favoring the intelligence with a foreign enterprises of this power Article 59 power, with a view to against Senegal; inducing it to undertake Shall be guilty of espionage hostilities against Senegal, 3) Shall have obstructed and punished by death, any or shall provide it with the the circulation of military foreigner who commits one of means thereof, either by equipment; the acts referred to in Article facilitating the penetration 56-20, 56-3' 56-4'; in Article of foreign forces into (Loi n° 77-84 du 57 and in Article 58. Senegalese territory, or by 10 août 1977) The provocation to shaking the loyalty of the commit or the offer to armies of land, sea or air, or 4) Shall have participated commit one of the crimes in any other manner; knowingly, by whatever referred to in Articles 56, 57 means, in an enterprise of and 58 and in this article
 
-3) Shall deliver to a enterprise to demoralize the shall be punished as the foreign power or to its Army or the Nation for the crime itself. agents, either Senegalese purpose of: troops, or territories, towns, SECTION Il fortresses, works, posts, - either harming DES AUTRES ATTEINTES A magazines, arsenals, national defense or State LA DEFENSE NATIONALE materials, munitions, vessels, security; ships or aircraft belonging Article 60 to Senegal or assigned to its - or diverting it from defense; respect for the Constitution, Shall be punished with the and in particular from the maximum hard labor for a
+3) Shall deliver to a demoralization of the Army shall be punished as the foreign power or to its or the Nation having as its crime itself. agents, either Senegalese purpose: troops, or territories, towns, SECTION Il fortresses, works, posts, - either to harm national DES AUTRES ATTEINTES A magazines, arsenals, defense or State security; LA DEFENSE NATIONALE equipment, munitions, vessels, buildings or Article 60 aircraft belonging to Senegal - either to divert it or assigned to its defense; from respect for the Shall be punished with the Constitution, and in maximum hard labor for a
 
-4) With a view to harming obedience it owes to the term, any Senegalese or any national defense, shall President of the Republic, foreigner who, with the destroy or damage a ship, an Commander-in-Chief of the intention of delivering them aircraft, or shall gather Armed Forces. to a foreign power, shall information, objects, gather information, objects, documents or processes the documents or processes collection and exploitation of whose collection and which are likely to harm exploitation are likely to harm subtract, shall reproduce or national defense. or his nationality, in a national defense. allow to be reproduced such fortress, or work, post or information, object, document arsenal, in works, camps, or process; bivouacs or
+4) With a view to harming particular the obedience it term, any Senegalese or any national defense, shall owes to the President of the foreigner who, with the assemble information, Republic, Head of the intention of delivering them objects, documents or Armies. to a foreign power, shall processes the gathering and collect, remove, reproduce or exploitation of which are of a allow to be reproduced such nature to harm national information, object, or his nationality, in a defense. document or process; fortress, or work, post or arsenal, in works, camps, bivouacs or
 
-#### Article 61 army cantonments,
+#### Article 61 cantonment of an army,
 
-3) Shall carry or allow in a warship
+3) Will carry or leave in a warship
 
-Shall be punished by criminal bring to the knowledge or a merchant vessel detention of ten to twenty of an unqualified person employed for national years, any guardian, any or the public such defense, in an aircraft or in depositary or by function or information, object, an armed military vehicle, by capacity of information, document or process, or shall in a military or maritime object, document or process have extended the disclosure. establishment of any nature which must be kept secret in Article 63 or in an establishment or the interest of national yard concerned with defense or the knowledge of Shall be punished by criminal national defense; which could lead to the detention of ten to twenty discovery of a national years, any Senegalese or defense secret, who without 2) Even without foreigner who, without prior intention of treason or disguising oneself, or without authorization from the espionage, shall have: concealing one's name, competent authority, shall capacity or nationality, shall deliver or communicate to a 1) Destroyed, removed, have organized in a covert person acting on behalf of a allowed to be destroyed or manner any means of foreign power or enterprise removed, reproduced or correspondence or remote either an invention allowed to be reproduced; transmission of a nature to concerning national defense, harm national defense; or information, studies or 2) Brought or allowed to be manufacturing processes brought to the knowledge of 3) Shall fly over Senegalese relating to such an invention an unqualified person or the territory by means of a or to an industrial application public. foreign aircraft without being concerning national defense. authorized by a diplomatic The penalty shall be criminal convention or permission detention of five to ten years Article 64 from the Senegalese if the guardian or depositary authority; acted through clumsiness, Shall be punished by imprudence, inattention, imprisonment of one to five 4) In a prohibited zone negligence or non-observance years any Senegalese or established by military or of regulations. foreigner who, without maritime authority, shall intention of treason or execute, without authorization #### Article 62 espionage, shall have brought from the latter, drawings, to the knowledge of an photographs, surveys or Shall be punished by criminal unqualified person or the other photographic operations detention of five to ten years, public military information inside or around military any Senegalese or foreigner not made public by the and maritime places, works, other than those referred to in competent authority and the posts or establishments or Article 61 who, without disclosure of which is concerning national defense; intention of treason or manifestly likely to harm espionage: national defense. 5) Shall stay, in defiance of a prohibition enacted by 1) Shall secure, being Article 65 decree, within a determined without capacity, possession radius around fortified of information, object, Shall be punished by criminal works or military or maritime document or process which detention of ten to twenty establishments; must be kept secret in the years, any Senegalese or interest of national defense or foreigner who: 6) Shall communicate to an the knowledge of which could unqualified person or shall lead to the discovery of a 1) Shall enter under a make public information national defense secret; disguise or false name, or by relating either to measures concealing one's capacity or taken to discover and arrest 2) Shall destroy, remove, nationality; the authors and accomplices allow to be destroyed or of crimes or offenses defined removed, reproduce or allow in sections 1 and II of this to be reproduced; chapter, or to the progress of proceedings and investigation, or to debates before the courts of judgment.
+Shall be punished by porter à la connaissance or a merchant vessel criminal detention of ten to d'une personne non qualifiée employed for national twenty years, any guardian, ou du public un tel defense, in an aircraft or in any custodian who by renseignement, objet, an armed military vehicle, function or by capacity of a document ou procédé, ou en in a military or maritime renseignement, objet, aura étendu la divulgation. establishment of any kind or document ou procédé qui doit in an establishment or yard Article 63 être tenu secret dans l'intérêt relating to national defense, de la défense nationale ou who without intention of Sera puni de la détention dont la connaissance pourrait treason or espionage, will criminelle de dix à vingt ans, conduire à la découverte d'un have: tout Sénégalais ou étranger secret de la défense qui, sans autorisation nationale; 1) Destroyed, removed, préalable de l'autorité allowed to be destroyed or compétente, livrera ou 2) Même sans se removed, reproduced or communiquera à une déguiser, ou sans dissimuler allowed to be reproduced; personne agissant pour le son nom, sa qualité ou sa compte d'une puissance ou nationalité, aura organisé 2) Carried or allowed to be d'une entreprise étrangère 1) Détruit, soustrait, laissé d'une manière occulte un carried to the knowledge of soit une invention intéressant détruire ou soustraire, moyen quelconque de an unqualified person or of la défense nationale, soit des reproduit ou laissé reproduire; correspondance ou de the public. renseignements, études ou transmission à distance de procédés de fabrication se 2) Porté ou laissé porter à la nature à nuire à la défense The penalty shall be that of rapportant à une invention de la connaissance d'une nationale; criminal detention of five to ce genre ou à une application personne non qualifiée ou du ten years if the guardian or industrielle intéressant la public. 3) Survolera le territoire custodian acted through défense nationale. sénégalais au moyen d'un clumsiness, imprudence, La peine sera celle de la aéronef étranger sans y être inattention, negligence or Article 64 détention criminelle de cinq à autorisé par une convention non-observance of dix ans si le gardien ou le diplomatique ou une regulations. Sera puni d'un emprisonnement dépositaire a agi par permission de l'autorité d'un à cinq maladresse, imprudence, sénégalaise; #### Article 62 ans tout Sénégalais ou inattention, négligence ou étranger qui, sans intention inobservation des règlements. 4) Dans une zone Sera puni de la détention de trahison ou d'espionnage, d'interdiction fixée par criminelle de cinq à dix ans, aura porté à la connaissance l'autorité militaire ou maritime, #### Article 62 tout Sénégalais ou étranger d'une personne non qualifiée exécutera, sans l'autorisation autre que ceux visés à l'article ou du public une information de celle-ci, des dessins, Sera puni de la détention 61 qui, sans intention de militaire non rendue publique photographies, levés ou autre criminelle de cinq à dix ans, trahison ou d'espionnage: par l'autorité compétente et opérations photographiques à tout Sénégalais ou étranger dont la divulgation est l'intérieur ou autour des autre que ceux visés à l'article 1) S'assurera, étant sans manifestement de nature à places, ouvrages, postes ou 61 qui, sans intention de qualité, la possession d'un nuire à la défense nationale. établissements militaires et trahison ou d'espionnage: renseignement, objet, maritimes ou intéressant la document ou procédé qui doit Article 65 défense nationale; 1) S'assurera, étant sans être tenu secret dans l'intérêt qualité, la possession d'un de la défense nationale ou Sera puni de la détention 5) Séjournera, au mépris renseignement, objet, dont la connaissance pourrait criminelle de dix à vingt ans, d'une interdiction édictée par document ou procédé qui doit conduire à la découverte d'un tout Sénégalais ou étranger décret, dans un rayon être tenu secret dans l'intérêt secret de la défense qui: déterminé autour des de la défense nationale ou nationale; ouvrages fortifiés ou des dont la connaissance pourrait 1) S'introduira sous un établissements militaires ou conduire à la découverte d'un 2) Détruira, soustraira, déguisement ou un faux nom, maritimes; secret de la défense laissera détruire ou ou en dissimulant sa qualité nationale; 6) Communiquera à une personne non qualifiée ou
 
 CODE PENAL
 
-Senegal shall make public 2) Shall, directly or Article 71 information relating either to through an intermediary, the measures taken to engage in acts of commerce Shall be punished by discover and arrest the with the subjects or agents of imprisonment of one to five authors and accomplices of an enemy power, in defiance years and a fine of 100,000 to crimes or offenses defined in of enacted prohibitions. 1,000,000 francs anyone sections 1 and II of this who, in peacetime, shall chapter, or to the progress of Article 68 recruit soldiers on behalf of proceedings and investigation, a foreign power, in or to debates before the Shall be punished by Senegalese territory. courts of judgment. imprisonment of one to five years and a fine of 100,000 to SECTION III However, in peacetime, the 1,000,000 francs anyone OF ATTACKS, PLOTS AND authors of offenses provided who, in wartime, shall OTHER OFFENSES AGAINST for in paragraphs 30, 40, 50 knowingly accomplish an act THE AUTHORITY OF THE and 60 above shall be likely to harm national STATE AND THE punished by imprisonment of defense not provided for and INTEGRITY OF NATIONAL one to five years and a fine of punished by another text. TERRITORY, AND CRIMES 100,000 to 2,000,000 francs. TENDING TO DISTURB THE STATE
+Sénégal rendra publics des 2) Fera, directement ou Article 71 renseignements relatifs soit par intermédiaire, des actes aux mesures prises pour de commerce avec les sujets Sera puni d'un emprisondécouvrir et arrêter les ou les agents d'une nement d'un à cinq ans et auteurs et les complices des puissance ennemie, au d'une amende de 100.000 à crimes ou délits définis aux mépris des prohibitions 1.000.000 de francs sections 1 et Il du présent édictées. quiconque, en temps de paix, chapitre, soit à la marche des enrôlera les soldats pour le poursuites et de l'instruction, Article 68 compte d'une puissance soit aux débats devant les étrangère, en territoire juridictions de jugement. Sera puni d'un sénégalais. emprisonnement d'un à cinq
+
+Toutefois en temps de ans et d'une amende de 1 SECTION III paix, les auteurs des 00.000 à 1.000.000 de francs DES ATTENTATS, infractions prévues aux quiconque, en temps de COMPLOTS ET AUTRES alinéas 30, 40, 50 et 60 ci- guerre, accomplira INFRACTIONS CONTRE dessus seront punis d'un sciemment un acte de nature L'AUTORITE DE L'ETAT ET emprisonnement d'un à cinq à nuire à la défense nationale L'INTEGRITE DU ans et d'une amende de 1 non prévu et réprimé par un TERRITOIRE NATIONAL, ET 00.000 à 2.000.000 de francs. autre texte. DES CRIMES TENDANT A
+
+TROUBLER L'ETAT
 
 #### Article 66 Article 69
 
 #### Article 72
 
-Shall be punished by criminal Shall be punished by criminal detention of ten to twenty detention of five to ten years The attack the purpose of years anyone who: anyone who, in peacetime, which shall have been either with a view to harming to destroy or change the 1) Shall have, by hostile national defense, shall have constitutional regime, or to acts not approved by the obstructed the movement of disturb by illegal means the Government, exposed military equipment or shall regular functioning of Senegal to a declaration of have, by whatever means, authorities established by the war; provoked, facilitated or Constitution, or to obtain by organized a violent or illegal means the 2) Shall have, by acts not concerted action having these replacement of said approved by the Government, obstructions as its purpose or authorities, or to incite exposed Senegalese persons result. citizens or inhabitants to arm to reprisals; themselves against the Article 70 authority of the State, or to 3) Shall maintain with (Law No. 77-84 of undermine the integrity of agents of a foreign power August 10, 1977) national territory, shall be intelligence likely to harm the punished by hard labor for military or diplomatic Shall be punished by criminal life (see Article 91). situation of Senegal or its detention of five to ten years essential economic interests. anyone who, in peacetime, Article 73 shall have participated knowingly, by whatever The conspiracy having as its means, in purpose the crimes mentioned in
+Sera puni de la détention Sera puni de la détention criminelle de dix à vingt ans criminelle de cinq à dix ans L'attentat dont le but aura quiconque: quiconque, en temps de paix, été soit de détruire ou en vue de nuire à la défense changer le régime
 
-#### Article 67 an enterprise of Article 72, if it was followed by a
+1) Aura, par des actes nationale, aura entravé la constitutionnel, soit de hostiles non approuvés par le circulation de matériel troubler par des moyens Gouvernement, exposé le militaire ou aura, par quelque illégaux le fonctionnement Sénégal à une déclaration de moyen que ce soit, provoqué, régulier des autorités établies guerre; facilité ou organisé une action par la Constitution, soit violente ou concertée ayant d'obtenir par des moyens
 
-demoralization of the Army act committed or begun
+2) Aura, par des actes ces entraves pour but ou pour illégaux le remplacement non approuvés par le résultat. desdites autorités, soit Gouvernement, exposé des d'exciter les citoyens ou
 
-Shall be punished with having for purpose: for the purpose of preparing criminal detention of ten to its execution, shall be twenty years shall be whoever in wartime: punished with criminal - either to harm the detention of ten to twenty national defense or the years. 1) Shall maintain, safety of the State; If the conspiracy was not without authorization from - either to divert it from followed by an act committed the Government, respect for the Constitution, or begun for the purpose of correspondence or and in particular from the preparing its execution, the relations with the subjects obedience which it owes to penalty shall be that of or agents of an enemy the President of the criminal detention for a power; Republic, Head of the term of five to ten years.
+Sénégalais à subir des Article 70 habitants à s'armer contre représailles; l'autorité de l'Etat, soit à
 
-CODE PENAL
+(Loi n° 77-84 du porter atteinte à l'intégrité du
 
-Senegal
+3) Entretiendra avec les 10 août 1977) territoire national, sera puni agents d'une puissance des travaux forcés à étrangère des intelligences de Sera puni de la détention perpétuité (voir article 91). nature à nuire à la situation criminelle de cinq à dix ans militaire ou diplomatique du quiconque, en temps de paix, Article 73
 
-Army. There is conspiracy as soon as the resolution to act is concerted separation thereof shall have and agreed upon between two been ordered, or more persons. at least and of five years at most and a fine of 100,000 Shall be punished with to 1,500,000 francs. The perpetual forced labor. guilty parties may in addition be subject to prohibition of If there has been a residence. proposal made and not accepted to form a Article 77 conspiracy to achieve the crimes mentioned in Article Any individual who has 72, the one who has made received, accepted, solicited such a proposal shall be or accepted gifts, presents, punished with imprisonment subsidies, offers, promises, from one year to ten years or any other means, with a and a fine of 100,000 to view to engaging in 2,000,000 francs. propaganda of a nature to compromise public safety or
+Sénégal ou à ses intérêts aura participé en économiques essentiels. connaissance de cause, par Le complot ayant pour but quelque moyen que ce soit, à les crimes mentionnés à
 
-#### Article 74 Article 78 to cause serious political
+#### Article 67 an undertaking of Article 72, if it has been followed by an
 
-disturbances, to discredit
+démoralisation de l'Armée acte commis ou commencé
 
-Whoever, except in the Any person who, being the political institutions or cases provided for in Articles able to dispose of the public their functioning, or to 72 and 73, shall have force, shall have requisitioned incite citizens to violate undertaken, by any means or ordered, caused to the laws of the country, whatsoever, to attack the requisition or to order the shall be punished with integrity of the national action or use thereof to imprisonment of one year at territory or to remove from prevent the execution of the least and five years at most, the authority of Senegal a laws on military recruitment and a fine double the value part of the territories over or on mobilization, shall be of the promises accepted or which this authority is punished with temporary the things received or exercised shall be punished forced labor of ten to twenty requested without the said with imprisonment from one years. fine being less than 100,000 to ten years and a fine of francs. The guilty parties 100,000 to 2,000,000 francs. If this requisition or this may in addition be subject to order has been followed by prohibition of residence.
+Sera puni de la détention ayant pour but: pour en préparer l'exécution, criminelle de dix à vingt ans sera puni de la détention quiconque en temps de - soit de nuire à la criminelle de dix à vingt ans. guerre: défense nationale ou à la sûreté de l'Etat; Si le complot n'a pas été
 
-#### Article 75 its effect, the guilty party
-
-shall be punished with
-
-Those who shall have perpetual forced labor. Article 79 There shall never be raised or caused to be raised restitution of the things armed troops, enlisted or received, nor of their value; enrolled, caused to be The attack the purpose of they shall be confiscated to enlisted or enrolled soldiers which shall have been either the benefit of the Treasury. or shall have furnished them to incite civil war by with arms or ammunition, arming or inciting citizens or Article 81 without order or inhabitants to arm themselves authorization from the against each other, or to legitimate authority, shall be bring devastation, massacre The conspiracy having for punished with perpetual or pillage on the territory, purpose the crime provided forced labor. shall be punished with death. for in Article 79, if it was
-
-#### Article 76 followed by an act committed
-
-Article 80 or begun for the purpose of
-
-Those who, without right preparing its execution, or legitimate reason, shall shall be punished with the have taken any military (Law No. 99-05 of maximum of criminal command whatsoever; January 29, 1999) detention.
-
-Those who, against the The other maneuvers and If the conspiracy was not order of the Government, acts of a nature to followed by an act committed shall have retained such compromise public safety or or begun for the purpose of command; to cause serious political preparing its execution, the disturbances, to violate the penalty shall be that of The commanders who shall laws of the country, shall be criminal detention for a have kept their army or punished with imprisonment term of ten years to twenty troop assembled, after the of three years at least and years. discharge or of five years at most and a
+1) Entretiendra, sans suivi d'un acte commis ou autorisation du Gouver- - soit de la détourner du commencé pour en préparer nement, une correspondance respect de la Constitution, et l'exécution, la peine sera celle ou des relations avec les notamment de l'obéissance de la détention criminelle à sujets ou les agents d'une qu'elle doit au Président de la temps de cinq à dix ans. puissance ennemie; République, Chef de l'Armée.
 
 CODE PENAL
 
-Senegal and agreed upon between two the explosion of a mine, Article 86 or more persons. buildings, storehouses, arsenals, vessels, works, Shall be punished with
+Sénégal
 
-If there has been a aircraft or other property criminal detention of ten to proposal made and not belonging to the State or to twenty years, individuals accepted to form a other public authorities, who, in an insurrectional conspiracy to achieve the shall be punished with death. movement: crimes mentioned in Article 79, the one who has made SECTION IV 1) Shall have seized such a proposal shall be OF CRIMES COMMITTED BY arms, ammunition or punished with criminal PARTICIPATION IN AN materials of all kinds, detention of five to ten INSURRECTIONAL either by means of violence years. MOVEMENT or threats, or by the
+Il y a complot dès que la séparation en auront été au moins et de cinq ans au résolution d'agir est concertée ordonnés, plus et d'une amende de 1 et arrêtée entre deux ou 00.000 à 1.500.000 francs. plusieurs personnes. Seront punis des travaux Les coupables pourront en forcés à perpétuité. outre être frappés d'inter- S'il y a eu proposition faite diction de séjour. et non agréée de former un Article 77 complot pour arriver aux Tout individu qui aura crimes mentionnés à l'article Lorsque l'une des reçu, accepté, sollicité ou
 
-#### Article 82 pillaging of shops or posts,
+72, celui qui aura fait une telle infractions prévues aux agréé des dons, présents, proposition sera puni d'un articles 72, 74, 75 et 76 aura subsides, offres, promesses, emprisonnement d'un an à été exécutée ou simplement ou tous autres moyens, en dix ans et d'une amende de 1 tentée avec usage d'armes, la vue de se livrer à une 00.000 à 2.000.000 de francs. peine sera la mort. propagande de nature à compromettre la sécurité
 
-Article 85 storehouses, arsenals or
+#### Article 74 Article 78 publique ou à occasionner
 
-Shall be punished with other public establishments, death whoever, with a view to Shall be punished with or by the disarming of disturbing the State by one criminal detention for a agents of the public force; of the crimes provided for in term of ten to twenty years, Articles 72 and 79 or by the individuals who, in an 2) Shall have carried invasion, pillage or insurrectional movement: either visible or concealed partition of public or arms, or ammunition, or a private properties or by 1) Shall have made or uniform or costume or other making attack or resistance helped to make barricades, civil or military insignia. against the public force entrenchments, or any other acting against the authors of works having for purpose to If the individuals carrying these crimes, shall have hinder or stop the exercise visible or concealed arms, or placed himself at the head of of the public force; ammunition, were wearing a armed bands, or shall have uniform, a costume or other exercised therein a function 2) Shall have prevented, civil or military insignia, or any command whatsoever. by means of violence or they shall be punished with threats, the convocation or the maximum of criminal The same penalty shall be the meeting of the public detention. applied to those who shall force, or who shall have have directed the provoked or facilitated the The individuals who shall association, raised or gathering of the insurgents, have made use of their arms caused to be raised, either by the distribution shall be punished with organized or caused to be of orders or proclamations, perpetual forced labor. organized bands or shall have, or by the carrying of flags knowingly and voluntarily, or other signs of rallying, Article 87 furnished or procured for or by any other means of them subsidies, arms, appeal; Shall be punished with ammunition and instruments death those who shall have of crime or sent 3) Shall have, in order to directed or organized an subsistence or who shall have make attack or resistance insurrectional movement or in any other manner against the public force, who practiced intelligence with invaded or occupied the directors or commanders buildings, posts of the bands.
+des troubles politiques
 
-#### Article 83 and other establishments shall knowingly and
+Quiconque, hors les cas Toute personne qui, graves, à jeter le discrédit sur prévus aux articles 72 et 73, pouvant disposer de la force les institutions politiques ou aura entrepris, par quelque publique, en aura requis ou leur fonctionnement, ou à moyen que ce soit, de porter ordonné, fait requérir ou inciter les citoyens à atteinte à l'intégrité du ordonner l'action ou l'emploi enfreindre les lois du pays, territoire national ou de pour empêcher l'exécution sera puni d'un soustraire à l'autorité du des lois sur le recrutement emprisonnement d'un an au Sénégal une partie des militaire ou sur la moins et de cinq ans au plus, territoires sur lesquels cette mobilisation, sera punie des et d'une amende double de la autorité s'exerce sera puni d' travaux forcés à temps de dix valeur des promesses un emprisonnement d'un à à vingt ans. agréées ou des choses dix ans et d'une amende de reçues ou demandées sans
 
-public, inhabited houses voluntarily supplied or
+100.000 à 2.000.000 de Si cette réquisition ou cet que ladite amende puisse francs. ordre ont été suivis de leur être inférieure à 100.000 effet, le coupable sera puni francs. Les coupables
 
-Individuals forming part of or uninhabited. The penalty supplied arms, ammunition the bands, without exercising shall be the same with or instruments of crime, or any command or respect to the owner or sent supplies or employment, shall be punished tenant who, knowing the who have, in any manner, by criminal detention from ten purpose of the insurgents, practiced intelligence to twenty years. shall have provided them with the directors or without constraint entry to commanders of said houses.
+#### Article 75 des travaux forcés à pourront en outre être frappés
+
+perpétuité. d'interdiction de séjour.
+
+Ceux qui auront levé ou fait lever des troupes armées, Article 79 Il ne sera jamais fait engagé ou enrôlé fait engager restitution des choses reçues, ou enrôler des soldats ou leur L'attentat dont le but aura ni de leur valeur; elles seront auront fourni des armes ou été, soit d'exciter à la guerre confisquées au profit du munitions, sans ordre ou civile en armant ou en portant Trésor. autorisation du pouvoir les citoyens ou habitants à légitime, seront punis des s'armer les uns contre les Article 81 travaux forcés à perpétuité. autres, soit de porter la dévastation, le massacre ou Le complot ayant pour but
+
+#### Article 76 le pillage sur le territoire, sera le crime prévu à l'article 79,
+
+puni de mort. s'il été suivi d'un acte commis
+
+Ceux qui, sans droit ou ou commencé pour en motif légitime, auront pris un Article 80 préparer l'exécution, sera commandement militaire puni du maximum de la quelconque; (Loi n° 99-05 du détention criminelle.
+
+29 Janvier 1999)
+
+Ceux qui, contre l'ordre du Si le complot n'a pas été
+
+Gouvernement, auront retenu Les autres manœuvres et suivi d'un acte commis ou un tel commandement; actes de nature à commencé pour en préparer compromettre la sécurité l'exécution, la peine sera celle
+
+Les commandants qui publique ou à occasionner de la détention criminelle à auront tenu leur armée ou des troubles politiques temps de dix ans à vingt ans. troupe rassemblée, après que graves, à enfreindre les lois le licenciement ou la du pays, seront punis d'un Il y a complot dès que la emprisonnement de trois ans résolution d'agir est concertée
+
+CODE PENAL
+
+Sénégal et arrêtée rentre deux ou l'explosion d'une mine, des Article 86 plusieurs personnes. édifices, magasins, arsenaux, vaisseaux, ouvrages, Seront punis de la
+
+S'il y a eu proposition faite aéronefs ou autres propriétés détention criminelle de dix à et non agréée de former un appartenant à l'Etat ou aux vingt ans, les individus qui, complot pour arriver aux autres collectivités publiques, dans un mouvement crimes mentionnés à l'article sera puni de mort. insurrectionnel:
+
+79, celui qui aura fait une telle proposition sera puni de la SECTION IV 1) Se seront emparé détention criminelle de cinq à DES CRIMES COMMIS PAR d'armes, munitions ou dix ans. PARTICIPATION A UN matériels de toutes espèces, MOUVEMENT soit à l'aide de violences ou
+
+#### Article 82 INSURRECTIONNEL de menaces, soit par le
+
+pillage de boutiques ou de
+
+Sera puni de mort Article 85 postes, magasins, arsenaux quiconque, en vue de troubler ou autres établissements l'Etat par l'un des crimes Seront punis de la publics, soit par le prévus aux articles 72 et 79 détention criminelle à temps désarmement des agents de ou par l'envahissement, le de dix à vingt ans, les la force publique; pillage ou le partage des individus qui, dans un propriétés publiques ou mouvement insurrectionnel: 2) Auront porté soit des privées ou encore en faisant armes apparentes ou attaque ou résistance envers 1) Auront fait ou aidé à cachées, ou des munitions, la force publique agissant faire des barricades, des soit un uniforme ou costume contre les auteurs de ces retranchements, ou tous ou autres insignes civils ou crimes, se sera mis à la tête autres travaux ayant pour militaires. de bandes armées, ou y aura objet d'entraver ou d'arrêter exercé une fonction ou un l'exercice de la force Si les individus porteurs commandement quelconque. publique; d'armes apparentes ou cachées, ou de munitions, La même peine sera 2) Auront empêché, à étaient revêtus d'un uniforme, appliquée à ceux qui auront l'aide de violences ou de d'un costume ou d'autres dirigé l'association, levé ou menaces, la convocation ou insignes civils ou militaires, ils fait lever, organisé ou fait là réunion de la force seront punis du maximum de organiser des bandes ou leur publique, ou qui auront la détention criminelle. auront, sciemment et provoqué ou facilité le volontairement, fourni ou rassemblement des insurgés, Les individus qui auront procuré des subsides, des soit par la distribution d'ordres fait usage de leurs armes armes, munitions et ou de proclamations, soit par seront punis des travaux instruments de crime ou le port de drapeaux ou autres forcés à perpétuité. envoyé des subsistances ou signes de ralliement, soit par qui auront de toute autre tout autre moyen d'appel; Article 87 manière pratiquée des intelligences avec les 3) Auront, pour faire Seront punis de mort ceux directeurs ou commandants attaque ou résistance envers qui auront dirigé ou organisé des bandes. la force publique, envahi ou un mouvement occupé des édifices, postes insurrectionnel ou qui lui
+
+#### Article 83 and other establishments will knowingly and
+
+public, inhabited houses voluntarily provided or
+
+Individuals forming part or not inhabited. The penalty procured arms, ammunition of the gangs, without exercising will be the same with regard to or instruments of crime, or any command or the owner or tenant sent supplies or employment, shall be punished by who, knowing the purpose of who have, in any manner, criminal detention from ten to the insurgents, will have practiced intelligence twenty years. procured without constraint the with the directors or entry of said houses. commanders of
 
 #### Article 84 movement.
 
-Any individual who shall have set fire to or destroyed by
+Any individual who will have set fire to or destroyed by
 
-CODE PENAL
-
-Senegal
-
-## SECTION V 2) Shall destroy, remove, Article 90
-
-MISCELLANEOUS PROVISIONS conceal, hide or knowingly
-
-#### Article 88 alter a The remuneration received by the
-
-public or private document guilty party, or the amount of
-
-Subject to the obligations of a nature to facilitate the its value when the resulting from professional search for the crime or remuneration could not be secrecy, shall be punished by offense, the discovery of seized, shall be declared imprisonment from five to ten evidence or the punishment forfeited to the Treasury by years and a fine from 100,000 of its perpetrators. the judgment. to 2 million francs, any person who, having knowledge Article 89 The confiscation of the of acts constituting offenses object of the crime or offense against the security of the State Shall be exempt from the and of objects and referred to in this chapter, shall penalty incurred any person instruments having served to not report them to the who, before any execution or commit it shall be ordered. administrative, judicial or attempt of a crime or offense military authorities from the against the security of the Included in the word arms moment he becomes aware of State, informs the are all machines, all them. administrative or judicial instruments or utensils authorities thereof. sharp, piercing or blunt.
-
-The penalty shall only be
-
-In addition to the persons reduced by one degree if the Knives and pocket designated in Article 46, shall denunciation occurs after the scissors, plain canes and all be punished as an accomplice, consummation or the attempt other objects whatsoever shall anyone, other than the author of the crime or offense, but be deemed arms only insofar or accomplice: before the institution of as they have been used to proceedings. kill, wound or strike.
-
-1) Shall provide without constraint and with The penalty shall also be Article 91 knowledge of their intentions, reduced by one degree with subsidies, means of existence, respect to the guilty party The Head of State may, by lodging, place of retreat or who, after the institution of decree after opinion of the meeting to the authors of proceedings, procures the Supreme Court, extend either crimes and offenses against arrest of the authors or for time of war or for time of the security of the State; accomplices of the same peace, all or part of the offense or of other offenses provisions relating to crimes of the same nature or equal or offenses against the
-
-2) Shall knowingly carry gravity. security of the State to acts the correspondence of the concerning it that would be authors of such crimes or Except for crimes they committed against States or such offenses, or shall have personally committed, powers, allies or friends of knowingly facilitate, in any no penalty shall be imposed Senegal. manner whatsoever, the against those who, having search, concealment, formed part of an armed band In the cases provided for in transport, or transmission of without exercising any the present article, the Court the object of the crime or command and without holding may exempt from the penalty offense. any employment or function, incurred the relatives or shall have withdrawn at the allies of the criminal up to
-
-In addition to the persons first warning of the civil or the fourth degree inclusive. designated in Article 430, military authorities or shall shall be punished as a have surrendered to these receiver anyone, other than authorities. Those who shall be exempt the author or accomplice: from penalty by application of the present article may
-
-1) Shall knowingly conceal Ceux qui seront exempts nevertheless be prohibited the objects or instruments de peine par application du from residence as in having served or to serve to présent article pourront correctional matters and commit the crime or offense néanmoins être interdits de deprived of the rights or the material objects or séjour comme en matière enumerated in Article 34. documents obtained by the correctionnelle et privés des crime or offense; droits énumérés à l'article 34.
-
-CODE PENAL
+PENAL CODE
 
 Senegal
 
-# CHAPITRE Il judicial police bearing the Article 94
+## SECTION V 2) Will destroy, subtract, Article 90
 
-ATTROUPEMENTS, insignia of his function:
+MISCELLANEOUS PROVISIONS will conceal, hide or knowingly alter a The remuneration received by the
 
-REUNIONS ET (Law No. 74-13 of
+#### Article 88 public or private document of guilty party, or the amount of
 
-RASSEMBLEMENTS 1) shall have announced his June 24, 1974) presence by a sound or light
+nature to facilitate the search its value when the remuneration
 
-## SECTION PREMIERE signal of a nature to Without prejudice, where
+Subject to the of the crime or offense, the could not be seized, will be obligations resulting from professional secrecy, shall be punished by discovery of evidence or the declared acquired by the Treasury imprisonment from five to ten punishment of its perpetrators. by the judgment. years and a fine of Article 89 The confiscation of the object
 
-DES ATTROUPEMENTS effectively warn the applicable, to more severe individuals constituting the penalties, shall be punished
+100,000 to 2 million of the crime or offense and the francs, any person who, Shall be exempt from the objects and instruments having having knowledge of acts incurred penalty the one who, before served to commit it will be constituting offenses the full execution or attempt pronounced. against the security of the State referred to of a crime or offense against in the present chapter, will not the security of the State, will give Included in the word make a declaration to the the first knowledge to the arms all machines, all administrative, judicial or authorities administrative or judicial instruments or utensils military authorities as soon as authorities. cutting, piercing or he will have known them. blunt.
 
-#### Article 92 attroupement; by imprisonment from six months to three years, anyone
+The penalty will only be
 
-(Law No. 74-13 of 2) shall have ordered the who, in an attroupement, in
+In addition to the persons reduced by one degree if the Pocket knives and scissors designated in Article 46, will be denunciation occurs after de poche, simple canes punished as accomplice, the consummation or the and all other objects anyone, other than the perpetrator attempt of the crime or offense, any will not be or the accomplice: but before the opening of deemed arms except to the extent that proceedings. they have been used to
 
-June 24, 1974) persons participating in the the course of a demonstration attroupement to disperse, or on the occasion of a
+1) Will provide without kill, wound or strike. constraint and with knowledge The penalty will also be of their intentions, subsidies, reduced by one degree with regard to Article 91 means of existence, the guilty party who, after lodging, place of retreat or the opening of proceedings, The Head of State may, meeting to the perpetrators of will procure the arrest of by decree after opinion of the crimes and offenses against the perpetrators or accomplices of the Supreme Court, extend either security of the State; same offense or other for time of war, or offenses of the same nature for time of peace, any or
 
-Is prohibited on the public using a loudspeaker or by demonstration, in the course way or in a public place: using a sound or light signal of a meeting or on the of a nature also to occasion of a meeting, shall
+2) Will knowingly carry the or of equal gravity. part of the provisions correspondence of the perpetrators relating to crimes or offenses of such crimes or such Except for crimes against the security of the State to offenses, or will facilitate for them individuals they would have acts concerning the latter which privately committed, no would be committed against the they knowingly, in any personally committed, it States or powers, allies or manner whatsoever, the will be pronounced no friends of Senegal. search, concealment, penalty against those who, having transport, or transmission formed part of an armed gang of the object of the crime or offense. without exercising any In the cases provided for in command and without the present article, the Court
 
-1) any armed effectively warn the have been found carrying an attroupement; individuals constituting the apparent or concealed attroupement; weapon or any objects
+In addition to the persons performing any employment or may exempt from the penalty designated in Article 430, shall be function, will have withdrawn at incurred the relatives or allies punished as receiver the first warning of the of the criminal up to the anyone, other than the perpetrator authorities civil or military fourth degree or the accomplice: or will have surrendered to these inclusively. authorities.
 
-2) any unarmed whatsoever apparent or attroupement which could 3) shall have proceeded in concealed having served as disturb the public tranquility. the same manner to a second weapons or brought for the order if the first has purpose of serving as
+1) Will knowingly conceal the objects or instruments Those who will be exempt having served or to serve to from penalty by application of commit the crime or offense the present article may or the material objects or nevertheless be prohibited from documents obtained by the residence as in correctional crime or offense; matters and deprived of the rights enumerated in Article 34.
 
-The attroupement is armed if remained without result. weapons. one of the individuals composing it is carrying an The nature of the signals Imprisonment shall be from apparent weapon, or if which must be used is one to five years in the case several of them are carrying determined by decree. of an attroupement dispersed concealed weapons, or any by force. objects whatsoever apparent Article 93 or concealed, having served as The persons convicted weapons or brought for the (Law No. 74-13 of under the present article may purpose of serving as June 24, 1974) be prohibited from residence weapons. and deprived for five years at
+PENAL CODE
 
-The representatives of the Shall be punished by least and ten years at most public force called to imprisonment from two of the rights mentioned in disperse an attroupement or months to one year any Article 34. to ensure the execution of unarmed person who, forming the law, a judgment or part of an armed or unarmed The prohibition from warrant of justice, may use attroupement, shall not have national territory may be force if violence or acts of abandoned it after the first pronounced against any violence are exercised order. foreigner having committed against them by individuals the offenses provided for in constituting the the present article. attroupement, if a representative of the public force or of the
+Senegal
+
+# CHAPTER II judicial police bearing the Article 94
+
+UNLAWFUL ASSEMBLIES, insignia of his function:
+
+MEETINGS AND (Law No. 74-13 of
+
+GATHERINGS 1) will have announced his June 24, 1974) presence by an audible
+
+## SECTION ONE or light signal of a nature Without prejudice, as the
+
+OF UNLAWFUL ASSEMBLIES to effectively warn the case may be, to stronger individuals constituting penalties, shall be punished by
+
+#### Article 92 the unlawful assembly; imprisonment from six months
+
+to three years, anyone who, in
+
+(Law No. 74-13 of 2) will have summoned the an unlawful assembly, during
+
+June 24, 1974) persons participating in a demonstration or on the unlawful assembly to the occasion of a demons- Is prohibited on the public disperse, using a loud- tration, during a meeting highway or in a public place: speaker or by using an or on the occasion of a meeting, audible or light signal of a will have been found carrying
+
+1) any armed unlawful nature equally to effectively an apparent or concealed assembly; warn the individuals weapon or constituting the unlawful assembly; any objects whatsoever appa-
+
+2) any unarmed unlawful 3) will have proceeded in rent or concealed having served assembly which could disturb the the same manner to a as weapons or brought with a public tranquillity. second summons if the view to serving as weapons. first remained without
+
+The unlawful assembly is armed if result. The imprisonment shall be from one of the individuals who one to five years in the case compose it is carrying an The nature of the signals of unlawful assembly dispersed by apparent weapon, or if which must be used force. several of them are is determined by decree. carrying concealed weapons, or Persons convicted any objects whatsoever apparent Article 93 under the present article may be or concealed, having served prohibited from residence and as weapons or brought with a view (Law No. 74-13 of deprived for five years at least and to serve as weapons. June 24, 1974) ten years at most of the rights mentioned in Article 34.
+
+The representatives of the Shall be punished by public force called upon to imprisonment from two The prohibition from the disperse an unlawful assembly or months to one year any person national territory may be to ensure the execution of the not armed who, forming part pronounced against any law, a judgment or warrant of an armed or foreigner having rendered of justice, may make unarmed unlawful assembly, himself guilty of the offenses use of force, if acts of will not have abandoned it provided for in the present article. violence or assault are after the first summons.
 
 #### Article 95
 
-exercised against them or against any person or if Imprisonment shall be from (Law No. 74-13 of destructions or six months to three years if June 24, 1974) degradations are caused to the unarmed person has property or if they cannot continued to be part of an Any direct provocation to an otherwise defend the land armed gathering that has unarmed gathering, whether they occupy or the posts dispersed only through the use by publicly uttered speeches, with which they are of force. or by writings or printed entrusted with guarding. materials, posters or
+exercised against them or against any person or if Imprisonment shall be (Law No. 74-13 of destructions or six months to three years if the June 24, 1974) degradations are caused unarmed person has to property or if they cannot continued to be part of an Any direct provocation otherwise defend the land armed unlawful assembly that to an unarmed unlawful assembly they occupy or the posts dispersed only before the use of whether by speeches publicly whose custody is entrusted to force. delivered, or by writings or them. printed matter, posters or
 
-In other cases, the Persons distributed, shall be punished gathering is dispersed by convicted under this article by imprisonment from one force after the governor, the may be deprived for at least month to one year, if it has prefect, the subprefect, the one year and at most five been followed by effect and, mayor or one of his deputies, a years of all or part of the in the contrary case, by police commissioner or any rights mentioned in Article 34. imprisonment from two other police officer has
-
-PENAL CODE
-
-Senegal months to six months and a given 100,000 to 500,000 francs, instigators, organizers and fine of 25,000 to 100,000 or one of these two penalties participants shall be punished francs, or one of these two only. made an incomplete or in the following conditions: penalties only. inaccurate declaration likely
-
-Any direct provocation by to mislead about the 1) in case of action led the same means to an armed conditions of the planned following a verbal or written gathering is punished by demonstration or who, either slogan, the instigators and imprisonment from one year before the filing of the organizers and persons who to five years, if it has been declaration prescribed in have voluntarily participated followed by effect and in the Article 96 or after the in this action, whatever form contrary case, by prohibition, have sent by their participation may have imprisonment from three any means whatsoever a taken, shall be punished by months to one year and a fine summons to take part in it. imprisonment from one to of 25,000 to 100,000 francs five years; or one of these two penalties Shall be punished by only. imprisonment from one to 2) in case of unlawful three years and a fine of assembly, the instigators and
-
-## SECTION II 100,000 to 500,000 francs organizers who have not
-
-MEETINGS ON PUBLIC those who have participated given the formal order to ROADS in an undeclared or disperse and the persons prohibited demonstration. who have continued to
-
-#### Article 96 participate in this assembly
-
-Shall be punished by after the commencement of
-
-(Law No. 74-13 of imprisonment from at least violence, assault or June 24, 1974) two years to at most five destructions or degradations, years and a fine of 10,000 to shall be punished by
-
-Meetings on public roads 1,500,000 francs those who imprisonment from one to are prohibited. have participated in the five years; organization of an undeclared 3) in case of unlawful
-
-Are subject to the obligation or prohibited demonstration. assembly, persons who have of prior declaration all entered it with a view to processions, parades and In the cases provided for in committing or having the gatherings of persons and, in the two preceding other participants commit general, any demonstration paragraphs, the guilty parties violence, assault, on public roads. However, may be sentenced to destructions or degradations, exits on public roads prohibition from residing in shall, whether their purpose conforming to local customs the conditions provided for in has been achieved or not, be are exempted from this Article 36. punished by imprisonment declaration. from one to five years;
-
-## SECTION III 4) the organizers of an
-
-VARIOUS ACTIONS AND unlawful assembly, present on
-
-The declaration shall be GATHERINGS CAUSING the premises, who do not give made to the administrative DAMAGE TO PERSONS AND the order to disperse from authority responsible for PROPERTY the commencement of maintaining public order in violence, assault, destructions the territory where the or degradations, after having demonstration is to take place, Article 98 been invited to do so by the three days at least and fifteen representatives of the days at most before the date (Law No. 74-13 of administrative authority, shall of the demonstration. June 24, 1974) be punished by imprisonment
-
-from one month to one year,
-
-#### Article 97 When during various if the damage continues after actions and unlawful or this formal notice.
-
-(Law No. 74-13 of lawful assemblies, violence or June 24, 1974) assault is committed against
-
-persons or destructions or
-
-Shall be punished by degradations are caused to imprisonment from six property, the instigators, months to one year and a fine organizers and participants of 100,000 to 500,000 francs shall be punished in the those who have participated following conditions: in an undeclared or prohibited demonstration. 1) in case of action led
-
-following a verbal or written
-
-Shall be punished by slogan, the instigators and imprisonment from at least organizers and persons who two years to at most five have voluntarily participated years and a fine of 10,000 to in this action, whatever form 1,500,000 francs those who their participation may have have participated in the taken, shall be punished by organization of an undeclared imprisonment from one to or prohibited demonstration. five years;
-
-In the cases provided for in 2) in case of unlawful the two preceding assembly, the instigators and paragraphs, the guilty parties organizers who have not may be sentenced to given the formal order to prohibition from residing in disperse and the persons the conditions provided for in who have continued to Article 36. participate in this assembly
-
-after the commencement of
-
-## SECTION III violence, assault,
-
-VARIOUS ACTIONS AND destructions or degradations, GATHERINGS CAUSING shall be punished by DAMAGE TO PERSONS AND imprisonment from one to PROPERTY five years;
-
-3) in case of unlawful
-
-Article 98 assembly, persons who have
-
-entered it with a view to
-
-(Law No. 74-13 of committing or having the June 24, 1974) other participants commit
-
-violence, assault,
-
-When during various destructions or degradations, actions and unlawful or shall, whether their purpose lawful assemblies, violence or has been achieved or not, be assault is committed against punished by imprisonment persons or destructions or from one to five years; degradations are caused to property, the instigators, 4) the organizers of an organizers and participants unlawful assembly, present on shall be punished in the the premises, who do not give following conditions: the order to disperse from
-
-the commencement of
-
-1) in case of action led violence, assault, destructions following a verbal or written or degradations, after having slogan, the instigators and been invited to do so by the organizers and persons who representatives of the have voluntarily participated administrative authority, shall in this action, whatever form be punished by imprisonment their participation may have from one month to one year, taken, shall be punished by if the damage continues after imprisonment from one to this formal notice. five years;
+In other cases, Persons distributed, shall be punished the unlawful assembly is convicted by application by imprisonment of one month dispersed by force after the of this article may to one year, if it has been governor, the prefect, the sub- be deprived for one year at followed by effect and, in the prefect, the mayor or one of his least and five years at most of contrary case, by deputies, a police all or part of the rights imprisonment of two commissioner or any other mentioned in Article 34. months to six months and a
 
 PENAL CODE
 
-2) in case of unlawful Senegal assembly, the instigators and
+Senegal fine of 25,000 to 100,000 100,000 to 500,000 francs, instigators, organizers and francs or one of these those who have made an participants shall be punished two penalties only. incomplete or in the following conditions: inaccurate declaration of a nature to mislead
 
-organizers who have not
+Any direct provocation by as to the conditions of the 1) in case of action the same means to an planned demonstration or who, following a verbal or written armed unlawful assembly is either before the filing of the instruction, the punished by imprisonment of declaration prescribed in Article instigators and organizers one year to five years, if it 96, or after the prohibition, and the persons who have has been followed by effect and have addressed, by any voluntarily participated in in the contrary case, by means whatsoever, a this action, whatever form imprisonment of three summons to participate their participation may have months to one year and a therein. taken, shall be punished by fine of 25,000 to 100,000 imprisonment of one to five francs or one of these Shall be punished by years; two penalties only. imprisonment of one to three years and a fine of
 
-## SECTION IV CHAPTER III Article 104
+100,000 to 500,000 francs 2) in case of
 
-VARIOUS PROVISIONS CRIMES AND OFFENSES
+## SECTION Il those who have participated in unlawful assembly, the
 
-AGAINST THE All other persons guilty of
+DES REUNIONS SUR LA an undeclared demonstration instigators and organizers VOIE PUBLIQUE or one that has been who have not given the prohibited. formal order to disperse and the
 
-#### Article 99 CONSTITUTION the facts set out in the
+#### Article 96 persons who have
 
-preceding article shall be
+Shall be punished by continued to participate in this
 
-(Law No. 74-13 of SECTION ONE punished by imprisonment June 24, 1974) OFFENSES RELATING TO from at least two months to
+(Loi n° 74-13 du imprisonment of two years unlawful assembly after the
 
-THE EXERCISE OF CIVIC at most six months, and by
+24 juin 1974) at least and five years at commencement of most and a fine of 1 violence, assaults or
 
-The exercise of prosecutions RIGHTS prohibition from the right to for the offenses specified vote and to be eligible for at above does not preclude least two years and at most prosecution for particular Article 101 five years. crimes or offenses that may have been committed at the Article 105 place of these offenses. When by riotous assembly,
+Les réunions sur la voie 0,000 to 1,500,000francs those destructions or degradations, publique sont interdites. who have participated in shall be punished by the organization of an imprisonment of one to five
 
-assault or threats, one or
+Sont soumis à l'obligation undeclared demonstration years; d'une déclaration préalable or one that has been tous cortèges, défilés et prohibited. 3) in case of rassemblements de unlawful assembly, the personnes et, d'une façon In the cases provided for in persons who have entered générale, toute manifestation the two preceding paragraphs, the therein with a view to sur la voie publique. Toutefois guilty parties may be committing or causing sont dispensées de cette sentenced to prohibition from to be committed by the other déclaration les sorties sur la residence under the conditions participants violence, voie publique conformes aux provided for in Article 36. assaults, destructions or usages locaux.
 
-The provisions of Articles more citizens have been Those who, in any manner 381 and following of the prevented from exercising whatsoever, have infringed or Code of Criminal Procedure their civic rights, each of the attempted to infringe upon are applicable to the offenses guilty parties shall be the integrity of a ballot, provided for and punished by punished by imprisonment violated or attempted to this chapter. from six months to at most violate the secrecy of the two years, and by prohibition vote, prevented or attempted from the right to vote and to to prevent ballot operations, be eligible for at least five or who years and at most ten years.
+## SECTION III degradations, shall whether their
+
+DES ACTIONS DIVERSES purpose be achieved or not, be punished
+
+La déclaration sera faite à ET RASSEMBLEMENTS by imprisonment of one to l'autorité administrative CAUSANT DES DOMMAGES five years; chargée du maintien de AUX PERSONNES ET AUX l'ordre public sur le territoire BIENS 4) the organizers of an de laquelle la manifestation unlawful assembly, doit avoir lieu, trois jours Article 98 present on the premises, who do francs au moins et quinze not give the order to jours francs au plus avant la (Loi n° 74-13 du disperse from the commence- date de la manifestation. 24 juin 1974) ment of violence, assaults, destructions, or
+
+#### Article 97 Lorsqu'au cours d'actions degradations, after having been
+
+diverses et de rassem- invited to do so by the
+
+(Loi n° 74-13 du blements illicites ou licites, representatives of the 24 juin 1974) des violences ou voies de fait administrative authority, sont commises contre les shall be punished by
+
+Seront punis d'un personnes ou que des imprisonment of one emprisonnement de six mois destructions ou dégradations month to one year, if the à un an et d'une amende de sont causées aux biens, les damage continues after
+
+CODE PENAL
+
+Senegal
+
+## SECTION IV CHAPITRE III Article 104
+
+DISPOSITIONS DIVERSES CRIMES ET DELITS
+
+CONTRE LA Toutes autres personnes
+
+#### Article 99 CONSTITUTION coupables des faits énoncés
+
+dans l'article précédent seront
+
+(Loi n° 74-13 du SECTION PREMIERE punies d'un emprisonnement
+
+24 juin 1974) DES INFRACTIONS de deux mois au moins et de
+
+RELATIVES A L'EXERCICE six mois au plus, et de
+
+L'exercice des poursuites DES DROITS CIVIQUES l'interdiction du droit de voter pour les délits ci-dessus et d'être éligible pendant deux spécifiés ne fait pas obstacles Article 101 ans au moins et cinq ans au la poursuite pour crimes ou plus. délits particuliers qui auraient Lorsque par attroupement, été commis au lieu de ces voies de fait ou menaces, on Article 105 infractions. aura empêché un ou plusieurs citoyens d'exercer Ceux qui, d'une manière
+
+Les dispositions des leurs droits civiques, chacun quelconque, auront porté articles 381 et suivants du des coupables sera puni d'un atteinte ou tenté de porter Code de Procédure pénale emprisonnement de six mois atteinte à la sincérité d'un sont applicables aux délits et de deux ans au plus, et de scrutin violé ou tenté de violer prévus et punis par le présent l'interdiction du droit de voter le secret du vote, empêché chapitre. et être éligible pendant cinq ou tenté d'empêcher les ans au moins et dix ans au opérations du scrutin, ou qui
 
 #### Article 100
 
-more. will have changed or attempted to change the results, shall be
+or will have changed or attempted to change the results, shall be
 
-(Law No. 74-13 of Article 102 punished by imprisonment
+(Loi n° 74-13 du Article 102 punished by imprisonment
 
-June 24, 1974) of one month to one year and a
+24 juin 1974) of one month to one year and a
 
-If this offense was fine of 20,000 to 100,000
+If this offence was fine of 20,000 to 100,000
 
-Persons found guilty of the committed as a result of a francs or only one of these offenses defined in this concerted plan to be two penalties. chapter shall be pecuniarily executed either throughout liable for bodily or material the territory of the Republic, The offender may, damage caused by the riot, or in one or more in addition, be deprived meeting or gathering administrative districts, the of his civic rights for two referred to in connection with penalty shall be two to five years at least and five years these offenses. years of imprisonment. at most. If the offender is an official
+Persons found guilty of the committed as a result of a francs or only one of these offences defined in this concerted plan to be executed penalties. chapter shall be pecuniarily either over the entire extent of responsible for bodily or the territory of the Republic, The offender may, in material damage caused by or in one or more addition, be deprived of his the riot, meeting or administrative civic rights for two years at gathering referred to in constituencies, the penalty least and five years at most. connection with these shall be two to five years' offences. imprisonment. If the offender is an official of the administrative or judicial
 
-The judge may, however, Article 103 of the administrative or limit the reparation to only judicial order, an agent or part of this damage and Any citizen who, being representative of the determine the share charged, in a ballot, with Government or of a public attributable to each counting the ballots administration, or charged convicted person whom he containing the votes of the with a ministry of public may exempt from the citizens, is caught falsifying service, the penalty shall be solidarity provided for in these ballots, or removing doubled. Article 41. This limitation them from the mass, or of liability has no effect on adding to them, or writing No prosecution relating to any other reparatory action on the ballots of illiterate acts punished by this section, open to the victim. voters names other than against a candidate, may be those which would have brought before the been declared to him, shall proclamation of the ballot. be punished by a penalty of six months to two years of imprisonment and disqualification from the right to vote and to be eligible for five years at least and ten years at most.
+The judge may however Article 103 order, an agent or employee limit the reparation to only a of the Government or of a part of this damage and fix Any citizen who, being public administration, or the share attributable to each charged, in a ballot, with charged with a ministerial convicted person whom he counting the ballots public service, the penalty may exempt from the containing the votes of the shall be doubled. solidarity provided for in citizens, is caught falsifying Article 41. This limitation of these ballots, or subtracting No prosecution relating to liability has no effect on any from the pile, or adding to it, facts punished by this other action for reparation or recording on the ballots of section, against a candidate, available to the victim. illiterate voters names other may be brought before the than those declared to him, proclamation of the ballot. shall be punished by imprisonment of six months to two years and disqualification from the right to vote and to be eligible for five years at least and ten years at most.
 
 CODE PENAL
 
@@ -835,472 +774,387 @@ Sénégal
 
 ## SECTION Il for each day of illegal and registers to the police officer,
 
-ATTENTATS A LA LIBERTE arbitrary detention and for shall, as guilty of arbitrary illégale et arbitraire et pour seront, comme coupables de each individual, detention, be punished by
+ATTACKS ON LIBERTY arbitrary detention and for shall, as guilty of arbitrary each individual, detention, be punished by
 
 #### Article 106 six months to two years
 
-#### Article 109 of imprisonment and a
+#### Article 109 imprisonment and a fine of
 
-When a public official, an fine of 20,000 to 100,000 agent, a representative or a If the act contrary to the francs. member of the Government, constitution was done shall have ordered or done pursuant to a false signature Article 112 any arbitrary act, or in the name of a minister or a constituting an attack either public official, the authors Shall be guilty of forfeiture on individual liberty, or on of the forgery and those who and punished by civic the civic rights of one or knowingly made use of it degradation, all judicial more citizens, or on the shall be punished by the police officers, all Prosecutors Constitution, he shall be penalty of hard labor for a General or Prosecutors of the sentenced to the penalty of term of ten to twenty years, Republic, all deputies, all civic degradation. the maximum of which shall judges, who have provoked, always be applied in this given or signed a judgment,
+When a public official, an 20,000 to 100,000 francs. agent, an employee or a If the act contrary to the member of the Government, constitution was done under a Article 112 shall have ordered or done false signature in the name of some arbitrary act, or an act a minister or of a public Shall be guilty of forfeiture against either individual official, the authors of the and punished by civic liberty, or the civic rights of forgery and those who degradation, all judicial one or more citizens, or the knowingly made use of it, police officers, all Prosecutors Constitution, he shall be shall be punished by the General or Prosecutors of the sentenced to the penalty of penalty of hard labour for a Republic, all deputies, all civic degradation. term of ten to twenty years, judges, who have instigated, the maximum of which shall given or signed a judgment, an If however he proves that he always be applied in this case. order or a warrant tending to acted by order of his the personal prosecution or superiors for matters within Article 110 accusation, of either a their competence, in respect minister, or a member of the of which he owed them Public officials charged with National Assembly without hierarchical obedience, he administrative or judicial the authorizations prescribed shall be exempt from the police, who have refused or by the laws of the State, or penalty, which shall, in this neglected to act upon a legal who, except in cases of case, be applied only to the claim tending to establish flagrant offence, shall have, superiors who gave the order. illegal and arbitrary without the same detentions, either in houses authorizations, given or signed intended for the custody of the order or warrant to seize
 
-If, however, he proves that case. an order or a warrant he acted by order of his tending to the personal superiors for matters within Article 110 prosecution or accusation, of their jurisdiction, for which either a minister or a he owed them hierarchical Public officials charged with member of the National obedience, he shall be administrative or judicial Assembly without the exempt from the penalty, police, who have refused or authorizations prescribed by which shall, in that case, be neglected to respond to a the laws of the State, or who, applied only to the superiors lawful complaint tending to except in cases of flagrant who gave the order. establish illegal and arbitrary offense, have, without the detentions, either in the same authorizations, given or
+#### Article 107 detainees, or anywhere else, or arrest one or more and who do not prove that ministers or members of the
 
-#### Article 107 houses intended for the signed the order or warrant custody of detainees, or to seize or arrest one or more
+If the persons accused of they reported them to the National Assembly. having ordered or authorized superior authority, shall be the act contrary to the punished by imprisonment of Constitution claim that the five to ten years, and held Article 113 signature attributed to them liable for damages, which was obtained by surprise, they shall be determined as stated Shall also be punished by shall be required, by ceasing in Article 108. civic degradation all the act, to denounce the Prosecutors General or person they declare to be the Article 111 Prosecutors of the Republic, author of the surprise; all deputies, all judges or all otherwise they shall be The keepers and concierges public officers who have prosecuted personally. of houses of detention, arrest, detained or caused to be justice or punishment, who detained an individual outside
 
-If the persons accused of elsewhere, and who do not ministers or members of the having ordered or authorized prove that they reported National Assembly. the act contrary to the them to the higher authority, Constitution claim that the shall be punished by Article 113 signature attributed to them imprisonment of five to ten was obtained by surprise, years, and held liable for Shall also be punished by they shall be required, while damages and interest, which civic degradation all ceasing the act, to denounce shall be determined as Prosecutors General or the person they declare to be provided in Article 108. Prosecutors of the Republic, the author of the surprise; all deputies, all judges or all otherwise they shall be Article 111 public officials who have personally prosecuted. detained or caused to be
+#### Article 108 shall have received a prisoner the places determined by the without a warrant or Government or by the Public
 
-#### Article 108 The keepers and detained an individual outside custodians of houses of the places determined by the
-
-The damages and interest detention, arrest, justice or Government or by the public that could be pronounced by punishment, who have Administration, or who have reason of the attacks received a prisoner without brought a citizen before a expressed in Article 106 shall a warrant, or judgment, or Court of Assizes, without his be claimed, either in the when it concerns an having been previously criminal prosecution, or by expulsion or an extradition, placed under accusation. civil proceedings, and shall be without a provisional order determined, having regard to from the Head of State, the persons, the those who have detained him, circumstances and the or have refused to present prejudice suffered, without, him to the magistrate, the in any case, and whatever police officer or the bearer of the injured individual, the said his orders, without justifying damages and interest being the defense of the Prosecutor less than 10,000 francs of the Republic or the judge, those who have refused to show their
+The damages that could be judgment, or when it is a Administration, or who have awarded on account of the matter of expulsion or brought a citizen before a attacks expressed in Article extradition, without a Court of Assizes, without his 106 shall be claimed, either provisional order from the having been previously put on through criminal Head of State, those who have under accusation. prosecution, or through civil detained him, or who have proceedings, and shall be refused to present him to the determined, having regard to magistrate, the police officer the persons, the or the bearer of his orders, circumstances and the without justifying the defense prejudice suffered, without in of the Prosecutor of the any case, and whatever the Republic or the judge, those injured individual, the said who have refused to show damages being less than their registers to the police 10,000 francs officer,
 
 CODE PENAL
 
 Sénégal
 
-## SECTION III civic degradation public after the complaint of the
+## SECTION III civic degradation the public only after the claim of the
 
-COALITION DES officials who have, by parties or one of them they FONCTIONNAIRES deliberation, resolved to have nevertheless decided give orders the purpose or the case before the judicial
+COALITION OF officials who have, by parties or one of them, they OFFICIALS deliberation, resolved to give have nevertheless decided the orders the object or effect of matter before the judicial
 
-#### Article 114 effect of which would be to authority has definitively prevent or suspend either the ruled, they shall be punished
+#### Article 114 which would be to prevent or authority has definitively suspend either the ruled, they shall be punished
 
-Any concerted measures administration of justice, or by a fine of at least 500,000 contrary to the laws, the performance of any francs and at most 1,000,000 practiced either by the service whatsoever. francs. meeting of individuals or bodies possessing any part SECTION IV CHAPITRE IV of public authority, or by EMPECHEMENT DES CRIMES ET DELITS deputation or correspondence AUTORITES CONTRE LA PAIX among themselves, shall be ADMINISTRATIVES PUBLIQUE punished by imprisonment of ET JUDICIAIRES at least six months and at
+Any concert of measures administration of justice, or by a fine of 500,000 francs at contrary to the laws, the performance of any least and 1,000,000 francs at practiced either by the service whatsoever. most. meeting of individuals or bodies holding any part of SECTION IV CHAPTER IV public authority, or by OBSTRUCTION OF CRIMES AND OFFENCES deputation or correspondence ADMINISTRATIVE AGAINST PUBLIC PEACE between them, shall be AND JUDICIAL punished by imprisonment of AUTHORITIES six months at least and two
 
 ## SECTION PREMIERE
 
-most two years against each guilty party, who may Article 118 DU FAUX furthermore be sentenced to disqualification from civic Shall be guilty of forfeiture Paragraphe Premier rights and from any public and punished by civic Fausse monnaie office for up to ten years. degradation:
+years at most against each Article 118 FORGERY offender, who may in addition be sentenced to Shall be guilty of forfeiture Paragraphe Premier disqualification from civic and punished by civic Counterfeiting rights and from any public degradation: employment for ten years at most.
 
 
 This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION IV CHAPITRE III Article 104
 
 #### Article 115 (Law n° 84-11 of
 
-1) The judges, the January 4, 1984)
+1) Judges, January 4, 1984)
 
-If by one of the means Public Prosecutors or expressed above, measures Deputy Public Prosecutors Article 119 have been concerted against or their substitutes, the the execution of the laws or police officers, who shall Whoever shall have against the orders of the have interfered in counterfeited, falsified or Government, the penalty the exercise of legislative altered monetary signs having shall be imprisonment of power, either by regulations legal tender on the national two to five years. containing legislative territory or abroad shall be provisions, or by halting punished by hard labor for
+If by one of the means Prosecutors General or expressed above, measures Prosecutors of the Republic Article 119 have been concerted against or their deputies, police the execution of laws or officers, who interfere in Anyone who counterfeits, against the orders of the the exercise of legislative falsifies or alters monetary Government, the penalty power, either through signs having legal tender on shall be imprisonment of regulations containing the national territory or two to five years. legislative provisions, or by abroad shall be punished by stopping or suspending the hard labor for life and
 
-If this concerted action or suspending the execution life and a fine of ten times took place between the of one or more promulgated the value of said signs and civil authorities and the laws; at least equal to 20,000,000 military corps or their francs. chiefs, those who are the 2) The Ministers, Govauthors or instigators ernors, Prefects, Mayors, all If the offender benefits from thereof shall be punished by heads of administrative mitigating circumstances, the imprisonment of five to districts and other penalty may not be less ten years; the other administrators who shall have than five years of hard labor offenders shall be sentenced interfered in the exercise of and 1,000,000 francs fine. to imprisonment of at least legislative power, as stated two years to a maximum of in paragraph 1, or who shall Article 119 bis five years. have made orders or decisions tending to issue
+If this concert took place execution of one or more a fine ten times the value between civil authorities and promulgated laws; of said signs and at least military corps or their equal to 20,000,000 francs. chiefs, those who are the 2) Ministers, Governors, authors or instigators Prefects, Mayors, all heads If the guilty party benefits thereof shall be punished by of administrative districts from mitigating circumstances, imprisonment of five to and other administrators the penalty may not be less ten years; other guilty who interfere in the exercise than five years of hard labor parties shall be sentenced to of legislative power, as and 1,000,000 francs fine. a term of imprisonment of stated in paragraph 1, or who at least two years to at have issued orders or Article 119 bis most five years.
 
-#### Article 116 orders or prohibitions Whoever shall have:
+#### Article 116 decisions tending to issue
 
-whatsoever to Courts or
+orders or prohibitions Anyone who:
 
-In the case where this Tribunals. - either counterfeited or concerted action would have altered gold or silver coins had as its object or result a When the authorities having had legal tender on plot against the security of referred to in paragraph 20 the national territory or the State, the offenders above, outside the cases abroad; shall be punished by hard provided for by law, shall labor for life. encroach upon judicial - either colored coins
+In the case where this whatsoever to Courts or concert would have had as Tribunals. - either counterfeited or its object or result a plot altered gold or silver coins against the security of When the authorities having had legal tender on the State, the guilty parties referred to in paragraph 2 the national territory or shall be punished by hard above, outside the cases abroad; labor for life. provided by law, undertake
 
-#### Article 117 functions by interfering in of currencies having or having
+#### Article 117 judicial functions by - or colored coin pieces
 
-the cognizance of private had legal tender on the
+interfering in the cognizance having or having had legal
 
-Shall be guilty of rights and interests within national territory or abroad, malfeasance and punished the jurisdiction of the with the intent to deceive as by the penalty of Tribunals, and to the nature of the metal,
+Shall be guilty of of private rights and interests tender on the national malfeasance and punished within the jurisdiction of territory or abroad, with the by the penalty Tribunals, and intent to deceive as to the
 
-PENAL CODE
+CODE PENAL
 
-Senegal shall be punished by one of these two penalties imprisonment of five to ten only. years and a fine of 4,000,000 to 10,000,000 francs or one If he has knowingly kept importation or exportation of of these two penalties only. them or has refused to such reproductions, deliver them to the including by way of
+Senegal nature of the metal, shall be one of these two penalties importation or exportation of punished by imprisonment only. such reproductions, of five to ten years and a including through fine of 4,000,000 to If he knowingly kept newspapers, books or 10,000,000 francs or one of them or refused to hand prospectuses. these two penalties only. them over to the authorities, he shall be punished by a fine Any violation of the The attempt shall be at least double and at most provisions of this article punished as the completed quadruple the value of said shall be punished by offense. signs, which may not be less imprisonment of one to six than 100,000 francs. months and a fine of 50,000
 
-The attempt shall be authorities, he shall be newspapers, books or punished as the completed punished by a fine of at least prospectuses. offense. double and at most quadruple the value of said signs, which Any violation of the
+#### Article 119 to 200,000 francs or one of
 
-#### Article 119 tertio may not be less than provisions of this article
+tertio Article 122 these two penalties only.
 
-100,000 francs. shall be punished by
+Anyone who counterfeits, Anyone who manufactured, Article 122 tertio falsifies or alters banknotes subscribed, issued, used, or coins other than gold or exposed, distributed, Anyone who manufactured, silver having had legal imported or exported: offered, received, imported, tender on the national exported or possessed, territory or abroad shall be - either means of without being authorized, punished by imprisonment payment intended to marks, materials, apparatus of one to five years and a supplement or replace or other objects intended by fine of 2,000,000 to monetary signs having legal their nature for the 10,000,000 francs or one of tender on the national manufacture, counterfeiting, these two penalties only. territory or abroad; falsification, alteration or coloring of monetary signs,
 
-Whoever shall have imprisonment of one to six counterfeited, falsified or Article 122 months and a fine of 50,000 altered banknotes or coins to 200,000 francs or one of other than gold or silver Whoever shall have these two penalties only. having had legal tender on manufactured, subscribed, the national territory or issued, used, exposed, Article 122 tertio abroad shall be punished by distributed, imported or imprisonment of one to five exported: Whoever shall have years and a fine of manufactured, offered, 2,000,000 to 10,000,000 - either means of received, imported, exported francs or one of these two payment intended to or possessed, without having penalties only. supplement or replace been authorized thereto, monetary signs having legal marks, materials, apparatus
+The attempt shall be - or printed matter, tokens shall be punished by punished as the completed or other objects which imprisonment of two to five offense. present with said monetary years and a fine of 4,000,000 signs a resemblance of a to 10,000,000 francs or one
 
-The attempt shall be tender on the national or other objects intended by punished as the completed territory or abroad; their nature for the offense. manufacture, counterfeiting,
+#### Article 120 nature to facilitate their of these two penalties only.
 
-- either printed matter, falsification, alteration or
+acceptance or use in lieu of
 
-#### Article 120 tokens or other objects that coloring of monetary signs,
+Anyone who participated said signs, shall be punished The attempt shall be in the issuance, use, by imprisonment of one to punished as the completed exposure, distribution, five years and a fine of offense. importation or exportation 2,000,000 to 10,000,000 of counterfeited, falsified, francs or one of these two Article 123 altered or colored monetary penalties only. signs shall be punished by The penalties provided for the penalties provided for in The attempt shall be in the preceding articles the articles above, punished as the completed apply: according to the distinctions offense. - to offenses therein set forth.
 
-would present with said shall be punished by
+Article 122 bis committed on the national
 
-Whoever shall have monetary signs a resemblance imprisonment of two to five participated in the emission, of a nature to facilitate their years and a fine of 4,000,000 use, exposure, distribution, acceptance or using them in to 10,000,000 francs or one importation or exportation lieu and place of said signs, of these two penalties only. of counterfeited, falsified, shall be punished by altered or colored monetary imprisonment of one to five The attempt shall be signs shall be punished by years and a fine of 2,000,000 punished as the completed the penalties provided for in to 10,000,000 francs or one offense. the above articles, according of these two penalties only. to the distinctions set forth Article 123 therein. The attempt shall be punished as the completed The penalties provided for
+The attempt shall be territory; punished as the completed Any total or partial offense. reproduction by any process - to offenses
 
-The attempt shall be offense. in the preceding articles punished as the completed apply: offense. Article 122 bis - to offenses committed
+#### Article 121 whatsoever of monetary committed abroad, signs having legal tender on according to the distinctions
 
-#### Article 121 Any reproduction, total or on the national territory;
+Anyone who, having the national territory or and under the conditions received as genuine abroad is prohibited, unless provided in articles 664 and counterfeited, falsified, with prior authorization from following of the Code of altered or colored monetary the Central Bank or, in the Criminal Procedure. signs, made or attempted to case of foreign monetary make use of them after signs, from the authority that Article 124 discovering the defects, issued them. shall be punished by Shall be confiscated, imprisonment of six months Also prohibited, subject whatever the classification to one year and a fine at to the same reservations, is of the offense, the objects least quadruple and at most any exposure, distribution, referred to in articles 119 to ten times the value of said 122 tertio and the metals, signs, without said fine being papers and other materials less than 200,000 francs or found in possession of the
 
-partial by any process - to offenses committed
+CODE PENAL
 
-He who, having received whatsoever, of monetary abroad, according to the as genuine counterfeited, signs having legal tender on distinctions and under the falsified, altered or colored the national territory or conditions provided for in monetary signs, shall have abroad is prohibited, except articles 664 et seq. of the used or attempted to use with the prior authorization Code of Criminal Procedure. them after having known of the Central Bank or, in the defects, shall be the case of foreign monetary Article 124 punished by imprisonment signs, of the authority that of six months to one year issued them. Shall be confiscated, and a fine of at least whatever the qualification of quadruple and at most ten Is also prohibited, under the offense, the objects times the value of said signs, the same reservations, any referred to in articles 119 to without such fine being less exposure, distribution, 122 tertio as well as the than 200,000 francs or one metals, papers and other
+Senegal and intended for the guilty parties made use of these commission of similar counterfeited or falsified or who made use of these offenses. Said objects, effects or who introduced false marks; metals, papers and other them onto Senegalese confiscated materials shall territory, shall be punished 2) Those who counterfeited be handed over to the by the maximum the seal, stamp or mark of Central Bank upon its imprisonment. any authority whatsoever, or request, subject to the who made use of necessities of the The counterfeited seals counterfeited seal, stamp or Administration of Justice. and counterfeited or mark; falsified effects shall be confiscated and destroyed. 3) Those who
 
-PENAL CODE
+Also confiscated are the counterfeited official instruments that served to The provisions of the letterheads or printed matter commit the offense, except preceding article are in use in assemblies when they were used applicable to the facts established by the without the knowledge of mentioned above. Constitution, public their owner. administrations or the various courts,
 
-Senegal and intended for the materials found in the shall have used such commission of similar possession of the offenders counterfeited or falsified offenses. and intended for the instruments or who shall commission of similar have introduced them into Said objects, metals, offenses. Senegalese territory, shall papers and other materials be punished by the maximum confiscated shall be Said confiscated objects, imprisonment. delivered to the Central Bank metals, papers and other upon its request, subject to materials shall be delivered The counterfeited seals the needs of the to the Central Bank upon its and the counterfeited or Administration of Justice. request, subject to the falsified instruments shall be needs of the Administration confiscated and destroyed. of Justice. Also confiscated are the instruments having served The provisions of the Article 124 bis to commit the offense, except preceding article are when they were used without applicable to the facts Also confiscated are the the knowledge of their mentioned above. instruments having served owner. to commit the offense,
 
-CHAPTER II judicial police bearer of except when they were used Article 94 > FIRST SECTION without the knowledge of
+This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION PREMIERE
 
-their owner.
+#### Article 124 bis Article 126 who will have sold them,
 
-Reproduce the Markdown structure exactly: every heading keeps its own level (the same number of leading # characters), and every list marker, number and clause marker is preserved. Do not add, remove, merge or reorder any heading, list item or paragraph. Do not wrap the output in a code fence.
+peddled or distributed, or who
 
-Wait, I need to continue with the rest of the text. Let me continue:
+Shall be exempt from penalty Those who will have counterfeited shall have made use of papers the one who, guilty of one of the or falsified, either one or or printed matter thus counterfeited; offenses provided for in several national stamps, Articles 119, 119 bis, 119 either the State hammers 4) Those who will have tertio, 120 and 122 tertio in serving for forestry marks counterfeited or falsified the shall have given knowledge and forestry, either the punch or postage stamps impressions revealed the authors to the or the punches serving to and affranchisement or authorities before all mark gold materials and response coupons issued by proceedings. He may of silver, or who will have made the Senegalese postal nevertheless be prohibited from use of papers, effects, administration and mobile residence. stamps, hammers or stamps who will have sold, punches falsified or peddled, distributed or used
 
-Article 124 bis
+May be exempted from counterfeited, shall be punished by knowingly said stamps penalty, totally or imprisonment from three years impressions or response partially the one who, to seven years. coupons or falsified. They guilty of one of the same may be prohibited from offenses, shall have, after the Shall be punished by the same residence. proceedings commenced, penalty, whoever having procured the arrest of unduly procured the true In all cases, the other culprits. He may stamps, hammers or corpus delicti shall be confiscated nevertheless be prohibited from punches having one of the and destroyed. residence. destinations expressed in the preceding paragraph, shall have The provisions of made an application or use Articles 125, 126 and of the
 
-Seront punis d'un emprisonnement de six mois à trois ans et d'une amende de 300.000 à 3.000.000 de francs ou de l'une de ces deux peines seulement :
+##### Paragraphe Il thereof prejudicial to the rights or present article shall be
 
-1) Ceux qui auront contrefait ou falsifié soit les sceaux, timbres ou marques de l'Etat ou d'une administration publique, soit les papiers et imprimés dont l'usage est réservé à l'Etat ou à l'Administration publique, ou qui auront fait usage de ces fausses marques;
+interests of the State. applicable to attempts of Counterfeiting of State seals, these same offenses. public securities, and Article 127 punches, stamps and Article 128 marks Shall be punished by imprisonment from two to Whoever having
 
-2) Ceux qui auront contrefait le sceau, timbre ou marque d'une autorité quelconque, ou qui auront fait usage de sceau, timbre ou marque contrefaits;
-
-3) Ceux qui auront contrefait les papiers à entête ou imprimés officiels en usage dans les assemblées instituées par la Constitution, les administrations publiques ou les différentes juridictions,
-
-Let me translate this continuing section:
-
-#### Article 124 bis
-
-Shall be punished by imprisonment of six months to three years and a fine of 300,000 to 3,000,000 francs or one of these two penalties only:
-
-1) Those who shall have counterfeited or falsified either the seals, stamps or marks of the State or of a public administration, or the papers and printed matter the use of which is reserved to the State or to the Public Administration, or who shall have used such false marks;
-
-2) Those who shall have counterfeited the seal, stamp or mark of any authority whatsoever, or who shall have used counterfeited seal, stamp or mark;
-
-3) Those who shall have counterfeited official letterheads or printed matter in use in the assemblies established by the Constitution, the public administrations or the various courts,
-
-#### Article 124 bis Article 126 who have sold them,
-
-peddled or distributed them, or who
-
-Shall be exempt from penalty Those who have counterfeited have made use of the papers he who, guilty of one of the or falsified, either one or or printed materials thus offenses provided for in several national stamps, counterfeited; Articles 119, 119 bis, 119 either the State hammers 4) Those who have tertio, 120 and 122 tertio serving for marks counterfeited or falsified the has disclosed and and forestry marks, either the postage stamps revealed the perpetrators to the punch or punches used for franking or the authorities before any for marking gold and reply coupons issued by proceedings. He may silver materials, or who have the Senegalese postal nevertheless be prohibited made use of the papers, administration and the from residing. effects, stamps, hammers or mobile stamps who have sold, punches falsified or peddled, distributed or used
-
-May be exempted from counterfeited, shall be punished knowingly said stamps penalty, totally or by imprisonment from three impressions or reply couponspartially he who, guilty of years to seven years. response falsified or counterfeited. They one of the same offenses, may be prohibited from has, after the Shall be punished with the residing. proceedings commenced, same penalty, anyone who procured the arrest of the having induly procured the In all cases, the other guilty parties. He may true stamps, hammers or corpus delicti shall be nevertheless be prohibited punches having one of the confiscated and destroyed. from residing. destinations expressed in the preceding paragraph, has The provisions of Articles made use thereof 125, 126 and of the
-
-##### Paragraphe Il prejudicial to the rights or present article shall be
-
-interests of the State. applicable to attempts of Counterfeiting of State seals, these same offenses. public documents, and Article 127 punches, stamps and Article 128 marks Shall be punished by imprisonment from two to Whoever having
-
-#### Article 125 five years and a fine from induly procured true
+#### Article 125 five years and a fine of unduly procured true
 
 25,000 to 2,500,000 francs: seals, marks, stamps or
 
-Those who have counterfeited printed materials provided for the seal of the State or made 1) Those who have in the preceding article, use of the counterfeited seal: counterfeited marks has made or attempted to intended to be affixed in make a fraudulent
+Those who will have counterfeited printed matter provided for in Article the seal of the State or made 1) Those who will have preceding, shall have made or use of the counterfeited seal: counterfeited marks attempted to make a intended to be affixed in application or use
 
-Those who have counterfeited the name of the Government application or use thereof or falsified documents on the various kinds of shall be punished by issued by the public treasury foodstuffs or goods imprisonment from six months with its stamp or mark or who to three years and a fine
+Those who will have counterfeited the name of the Government on fraudulent thereof shall be punished by or falsified securities issued by the various kinds of imprisonment from six months the public treasury with its commodities or merchandise to three years and a fine stamp or mark or who
 
 CODE PENAL
 
-Senegal from 25,000 to 1,000,000 would present, with In all cases provided for francs. letterhead papers or official in the present article, the printed materials in use in corpus delicti shall be
+Senegal of 25,000 to 1,000,000 would present, with the In all cases provided for francs. headed papers or official in this article, the printed matter in use in corpus delicti shall be confiscated and destroyed.
 
-The guilty parties may the assemblies instituted by confiscated and destroyed. further be deprived of the the Constitution, the rights mentioned in Article public administrations and 34 of the present code for the various jurisdictions, Paragraphe III five years at least and ten a resemblance of a nature years at most, from the day to cause confusion in the Forgery in authentic when they have served their mind of the public; public writing sentence.
+The culprits may in assemblies instituted by the addition be deprived of the rights Constitution, the mentioned in Article 34 of the public administrations and present code for five the various jurisdictions, years at least and ten years at Paragraph III a resemblance of such nature most, counting from the day when as to cause confusion in they will have served their sentence. Of forgery in authentic the mind of the public; public writing
 
 #### Article 130
 
-They may also be 3) Those who have prohibited from residing. knowingly made use of Any official or postage stamps or stamps public officer who, in
+They may also be 3) Those who will have prohibited from residence. knowingly made use of postage stamps or stamps Any civil servant or public officer who, in
 
 #### Article 129 movable property having already been the exercise of his functions,
 
-used, as well as those who will have committed or attempted to
+used, as well as those who shall have committed or attempted to
 
-Will be punished by will have by all means commit a forgery, imprisonment of six months altered stamps with the aim to three years and a fine of removing them from Either by false of 20,000 to 50,000 francs. cancellation and to allow signatures; thus their subsequent reuse
+Shall be punished with have by all means commit a forgery, imprisonment from six months altered stamps with the aim to three years and a fine of to remove them from Soit by false from 20,000 to 50,000 francs. obliteration and to allow signatures; as well their subsequent reuse
 
-1) Those who will have manufactured, sold, peddled or - Either by alteration of distributed all objects, 4) Those who will have acts, writings or signatures; printed matter or forms, overprinted by printing, - Either by substitution of obtained by any process perforation or any other persons; whatsoever which, by their means postage stamps or external form, other postal trust values - Either by writings would present with coins or expired or not, with the made or inserted in banknotes having legal tender exception of operations registers or other acts in Senegal or abroad, prescribed by the ministry of public, since their with annuity bonds, posts, telegraphs and preparation or closure, will labels and stamps of the telephones, as well as those be punished by the maximum postal service and who will have sold, peddled, imprisonment. telecommunications or offered, distributed, exported state monopolies, shares, postage stamps thus Article 131 bonds, interests, overprinted; dividend coupons or Will be punished by the same interests related thereto and 5) Those who will have penalty, any civil servant or generally with trust values counterfeited, imitated or altered public officer who, in issued by the State or any labels, stamps, franking drafting acts of his other public or semi-public impressions or ministry, will have communities, as well as of international reply coupons issued by fraudulently distorted the companies, companies or the postal service of a foreign substance or private enterprises, a country, who will have sold, circumstances, either by resemblance likely to peddled or distributed said writing conventions other facilitate the acceptance of labels, stamps, franking than those which would have said objects, printed matter or impressions or been drawn up or dictated by forms, in place of the international reply coupons or the parties, or by certifying imitated values; who will have used them- as true false facts, or as acknowledged facts
+1) Those who shall have ulterior; - Soit by alteration of manufactured, sold, peddled or acts, writings or signatures; distributed all objects, 4) Those who shall have printed matter or forms, overloaded by printing, - Soit by impersonation of obtained by any process perforation or any other persons; whatsoever which, by their means postage stamps or external form, other postal fiduciary values - Soit by writings would present with the expired or not, with the made or inserted in coins or banknotes exception of operations registers or other acts of legal tender prescribed by the ministry of public, since their in Senegal or abroad, posts, telegraphs and completion or closing, shall with annuity securities, telephones, as well as those be punished with the vignettes and stamps of the who shall have sold, peddled, maximum of postal service and offered, distributed, exported imprisonment. telecommunications or the postage stamps thus state monopolies, shares, overloaded; Article 131 bonds, interest shares, dividend coupons or 5) Those who shall have Shall be punished with the interest thereon and counterfeited, imitated or altered same penalty, any civil servant generally with the fiduciary vignettes, stamps, franking or public officer who, in values issued by the State or impressions or drafting acts of his ministry, all other public or semi- reply coupons issued by the shall have fraudulently public entities, as well as postal service of a foreign misrepresented the substance those of companies or country, who shall have sold, or circumstances, soit by private undertakings, a peddled or distributed said writing conventions other resemblance of a nature to vignettes, stamps, franking than those which would have facilitate the acceptance of impressions or reply coupons been drawn up or dictated by said objects, printed matter or or who shall have made use the parties, soit by certifying forms, in lieu and place of thereof- as true false facts, the values imitated; or as acknowledged facts
 
-2) Those who will have 6) Those who will have which were not. manufactured, sold, peddled, counterfeited, imitated or altered distributed or used Senegalese or foreign postal Article 132 printed matter which, by their identity cards, will be punished by the format, their color, their text, post office box subscription penalty of imprisonment of five their typographical layout or cards, who will have to ten years all other any other characteristic, sold, peddled or distributed persons who will have committed
+2) Those who shall have 6) Those who shall have which were not so. manufactured, sold, peddled, counterfeited, imitated or altered distributed or used printed Senegalese or foreign postal matter which, by their format, identity cards, Article 132 their color, their text, their poste restante subscription
 
-CODE PENAL
-
-Senegal or attempted to commit a Paragraph IV The attempt will be punished forgery in authentic and The attempt will be punished public writing: as the completed offense.
-
-The same penalties will be
-
-- Either by counterfeiting or Article 135 applied: alteration of writings or signatures; Any individual who will have, 1) To whoever will have in one of the manners expressed made use of one of the
-
-- Either by fabrication of in Article 132, committed or counterfeited, falsified or conventions, provisions, attempted to commit a altered documents; obligations or discharges by forgery in private writing, their insertion after the fact commercial or banking into these acts; writing, will be punished by 2) To whoever will have imprisonment of three to made use of one of the
-
-- Either by addition or seven years and a fine of documents referred to in the alteration of clauses, 50,000 to 2,000,000 francs. first paragraph, when the declarations or facts that mentions invoked by the these acts were intended to The guilty party may in interested party have become receive and record. addition be sentenced to incomplete or inaccurate. banishment for up to ten years. Article 138
-
-Will be punished by the same penalty all administrators or Whoever will have had Article 136 military accountants who delivered to himself unduly or knowingly record on the will have attempted to have Will be punished by the same rolls, situation reports or delivered to himself unduly penalties whoever will have reviews, a number of men, one of the documents made use or attempted to make materials, horses or days of provided for in the preceding use of the false document. presence beyond the actual article, either by making false strength, who exaggerate the declarations, or by taking a amount of consumption or Paragraph V false name or false quality, or commit any other forgeries Forgeries committed in by providing false in their accounts. certain administrative information, certificates or documents, in travel attestations will be punished warrants and by imprisonment of three
-
-#### Article 133 certificates months to two years and a fine of 20,000 to 50,000
-
-francs.
-
-In all cases Article 137 The same penalties will be expressed in Articles 130 to applied to whoever will have
-
-132, whoever will have made Whoever will have made use of such a document, use or attempted to make use counterfeited, falsified or either obtained under the of the false acts will be altered permits, certificates, aforementioned conditions, or punished by imprisonment of booklets, cards, bulletins, drawn up under a name other two years at least to ten years receipts, passports, passes or than his own. at most. other documents issued by public administrations in
-
-#### Article 134 order to establish a right, an The civil servant who identity or a quality, or to will deliver or have delivered Are excepted from the grant an authorization, will be one of the documents above provisions, the punished by imprisonment of provided for in the preceding forgeries provided for in six months to three years and article to a person whom he Articles 137 to 145 inclusive a fine of 20,000 to 500,000 knows has no right thereto, on which particular provision francs. will be punished by is made hereafter. imprisonment of one to four The guilty party may, in years and a fine of 20,000 to addition, be deprived of the 500,000 francs, without rights mentioned in Article 34 prejudice to the more severe of this Code for five years at penalties he could incur by least and ten at most from the application of Articles 159 day he will have served his and following. The guilty sentence. party may, in addition, be deprived of the rights
+Shall be punished with the typographic layout or any cards, who shall have sold, penalty of imprisonment from other characteristic, peddled or distributed said five to ten years all other
 
 CODE PENAL
 
-Senegal mentioned in Article 34 of in addition, be deprived of person exercising a medical this Code for five years at the rights mentioned in or paramedical profession, a least and ten years at most Article 34 of this Code for certificate of illness or from the day he will have five years at least and ten infirmity, will be punished by served his sentence. years at most, from the day imprisonment of one year at they will have served their least and sentence.
+Senegal or attempted to commit a Paragraph IV cards or shall have made use persons who shall have forgery in authentic and The attempt shall be punished thereof. committed or attempted to public writing: as the consummated offense. commit a forgery in authentic and public writing: Of forgeries in private The same penalties shall be writing, commercial or
+
+- Soit by counterfeiting or applied: banking writing - Soit by alteration of writings or counterfeiting or signatures; Article 135 1) To the person who shall falsified or altered; have made use of one of the
+
+- Soit by fabrication of Any individual who shall documents counterfeited, conventions, dispositions, have, in one of the manners falsified or altered; 2) To the person who shall obligations or discharges or expressed in Article 132, by their insertion after the committed or attempted to 2) To the person who shall have made use of one of the fact in such acts; commit a forgery in private, have made use of one of the documents referred to in the commercial or banking documents referred to in the first paragraph, when the
+
+- Soit by addition or writing, shall be punished first paragraph, when the mentions invoked by the alteration of clauses, with imprisonment from three mentions invoked by the interested party have become declarations or facts which to seven years and a fine of interested party have become incomplete or inaccurate. such acts were intended to 50,000 to 2,000,000 francs. incomplete or inaccurate. receive and certify. Article 138
+
+The guilty party may in Article 138 Shall be punished with the addition be sentenced to Shall be punished with the same penalty all administrators banishment for up to ten same penalty all administrators or military accountants who years. or military accountants who knowingly enter on the rolls,
+
+Article 136 knowingly enter on the rolls, statements of situation or Anyone who shall have had statements of situation or review, a number of men, unduly delivered to himself or Shall be punished with the review, a number of men, materiel, horses or days of shall have attempted to have same penalties the person materiel, horses or days of presence beyond the actual unduly delivered to himself who shall have made use or presence beyond the actual strength, who exaggerate the one of the documents attempted to make use of the strength, who exaggerate the amount of consumptions or provided for in the preceding false document. amount of consumptions or commit any other forgeries in article, soit by making false commit any other forgeries in their accounts. declarations, soit by assuming Paragraph V their accounts. a false name or a false Of forgeries committed in capacity, soit by providing certain administrative false information, certificates documents, in travel or attestations shall be warrants and certificates punished with imprisonment from three months to two
+
+#### Article 133 years and a fine of 20,000 to certificates 50,000 francs.
+
+In all cases expressed in Article 137 The same penalties shall be Articles 130 to 132, the applied to the person who person who shall have made Anyone who shall have shall have made use of such a use or attempted to make use counterfeited, falsified or document, soit obtained of the false acts shall be altered permits, certificates, under the aforementioned punished with imprisonment booklets, cards, bulletins, conditions, soit prepared from two years at least to ten receipts, passports, passes or under a name other than his years at most. other documents issued by own. public administrations with a
+
+#### Article 134 view to certifying a right, an The civil servant who shall identity or a quality, or to deliver or cause to be delivered
+
+Are excepted from the granting authorization, shall one of the documents above provisions, the be punished with provided for in the preceding forgeries provided for in imprisonment from six months article to a person whom he Articles 137 to 145 inclusive to three years and a fine of knows not to have the right upon which particular 20,000 to 500,000 francs. thereto, shall be punished provisions are made with imprisonment from one hereafter. The guilty party may, in to four years and a fine of addition, be deprived of the 20,000 to 500,000 francs, rights mentioned in Article 34 without prejudice to more of this Code for five years at serious penalties which he least and ten at most from the might incur by application of day on which he shall have Articles 159 et seq. The served his sentence. guilty party may, in addition, be deprived of the rights
+
+CODE PENAL
+
+Senegal mentioned in Article 34 of in addition, be deprived of the person exercising a medical this Code for five years at rights mentioned in Article 34 or paramedical profession, a least and ten years at most of this Code for five years at certificate of illness or from the day on which he least and ten years at most, infirmity, shall be punished shall have served his from the day on which they with imprisonment of one sentence. shall have served their year at least and sentence.
 
 #### Article 139 up to three years.
 
 #### Article 141
 
-Innkeepers and hotelkeepers Article 144 who knowingly register on The penalties provided in their registers, under false the preceding article shall be Outside the case of corruption or assumed names, the applied, according to the provided for in Article 159 persons lodged with them, distinctions established hereinafter, any physician, or who, in connivance with therein, to any person who surgeon, dentist or midwife them, will have omitted to shall have obtained from a who, in the exercise of his register them, shall be public officer a travel pass or her functions and to favor punished by imprisonment of under an assumed name or someone, falsely certifies or one to three months and a who has made use of a travel conceals the existence of fine of 20,000 to 50,000 pass issued under a name diseases or infirmities or a francs. other than his own. state of pregnancy, or
+Lodging-house keepers and Article 144 innkeepers who knowingly register in their registers, The penalties provided for in under false or assumed the preceding article shall be Outside the case of names, persons lodging with applied, according to the corruption provided for in them, or who, in connivance distinctions established article 159 below, any with them, omit to register therein, to any person who doctor, surgeon, dentist or them, shall be punished by has obtained from a public midwife who, in the exercise imprisonment of one to three officer a travel document of their functions and to months and a fine of 20,000 under an assumed name or favor someone, falsely to 50,000 francs. who has used a travel certifies or conceals the document issued under a existence of diseases or name other than their own. infirmities or a state of
 
-#### Article 140 provides false information on
+#### Article 140 pregnancy, or provides false
 
-#### Article 142 the origin of a disease or
+#### Article 142 information about the origin
 
-Whoever manufactures a infirmity or the cause of false travel pass, or falsifies If the public officer was death, shall be punished by a travel pass originally aware of the substitution of imprisonment of one to three genuine, or makes use of a name when he issued the years. travel pass manufactured or travel pass, he shall be falsified, shall be punished, punished, namely: The offender may, in namely: addition, be deprived of the
+Whoever fabricates a false of a disease or infirmity or travel document, or falsifies If the public officer was the cause of death, shall be an originally genuine travel aware of the false name punished by imprisonment of document, or uses a when issuing the travel one to three years. fabricated or falsified travel document, they shall be document, shall be punished, punished, namely: The offender may, in namely: addition, be deprived of the
 
-- In the first case rights mentioned in Article 34
+- In the first case posed rights mentioned in article 34
 
-- By imprisonment of at provided by Article 140, by of this Code for five years least six months and three imprisonment of at least one at least and ten years at years at most, if the false year and four years at most; most from the day he will travel pass had only the have served his sentence. object of deceiving the - In the second case of surveillance of the public the same article, by Article 145 authority; imprisonment of at least two years and five years at
+- By imprisonment of at by article 140, by of this Code for five years least six months and at most imprisonment of at least one at least and ten years at most three years, if the false year and at most four years; from the day they have travel document was only served their sentence. intended to deceive the - In the second case of surveillance of the public the same article, by Article 145 authority; imprisonment of at least two years and at most five years;
 
-- By imprisonment of most; Whoever manufactures, at least one year and four under the name of a years at most, if the public - In the third case, by functionary or public Treasury paid to the bearer of imprisonment of five to ten officer, a certificate of good the false travel pass travel years; conduct, indigence or other expenses which were not - In the first two cases, he - suitable to due to him or which shall, in addition, be appeal for the benevolence of exceeded those to which he deprived of the rights the Government or of private could have been entitled, all mentioned in Article 34 of individuals towards the nevertheless above 5,000 this Code for five years at person designated, and to francs; least and ten years at most procure for him positions, from the day he will have credit or assistance, shall be
+- By imprisonment of at Whoever fabricates, least one year and at most - In the third case, by under the name of a public four years, if the Public imprisonment of five to ten official or officer, a Treasury paid to the bearer of years; certificate of good conduct, the false document travel indigence or other expenses that were not due - In the first two cases, certificate suitable to to them or that exceeded they must, in addition, be attract the benevolence of those to which they could be deprived of the rights the Government or of private entitled, all nevertheless mentioned in article 34 of individuals toward the person above 5,000 francs; this Code for five years at designated therein, and to least and ten years at most obtain for them positions,
 
-- And by imprison- served his sentence. punished by imprisonment of ment of at least two years six months to two years. and five years at most, if the Article 143 sums unduly received by the The same penalty shall be bearer of the pass amount to Whoever, to redeem applied: 5,000 francs or more. himself or exempt another from any public service, In these last two cases, manufactures under the name 1) To whoever falsifies a the offenders may, in of a physician, surgeon or certificate of this kind, any other originally genuine, to
-
-CODE PENAL
-
-Sénégal appropriate it to a person knowingly used the false served his sentence. other than the one to whom it thing. was originally issued; Article 148 Paragraph first
-
-3) To any individual who There shall be imposed on Of embezzlements, will have made use of the the offenders a fine of misappropriations and certificate thus manufactured 25,000 to 500,000 francs; frauds relating to public or falsified. the fine may however be funds raised to one quarter of the
-
-If this certificate is illegal benefit that the false Article 152 manufactured under the name document procured or was of a simple private intended to procure to the Whoever counterfeits or individual, the manufacturing perpetrators of the offense, falsifies stamps, papers and and use shall be punished by their accomplices or to those effects standing in lieu one month to one year of who made use of the false thereof, documents, titles of imprisonment. document. payment, negotiable instruments, deeds
-
-Whoever shall be punished SECTION II containing or effecting by imprisonment of six OF MALFEASANCE, obligation or discharge, months to two years and a OFFENSES AGAINST movable property, fine of 20,000 to 200,000 PUBLIC FUNDS AND commodities, works of art or francs, or one of these two CRIMES AND OFFENSES objects of any kind penalties only, without OF PUBLIC OFFICIALS IN whatsoever to the prejudice prejudice of the application, THE EXERCISE OF THEIR of the State, a public where applicable, of the FUNCTIONS collectivity, a public heavier penalties provided institution, a national by this Code and special company, a mixed economy laws, whoever: Article 149 company subject by operation of law to State
-
-1) Shall have knowingly Any crime committed by a control, a private legal drawn up an attestation or public official in the person benefiting from the certificate stating materially exercise of his functions is financial assistance of the inaccurate facts; malfeasance. public authority, a professional order, a private
-
-2) Shall have falsified or Article 150 organization responsible for modified in any manner an the execution of a public attestation or certificate Any malfeasance for service, an association or originally sincere; which the law does not foundation recognized as of pronounce more serious public utility, shall be
-
-3) Shall have knowingly penalties is punished by punished: made use of an inaccurate or civic degradation. falsified attestation or - if it concerns a simple certificate. private individual, by
-
-#### Article 151 imprisonment of one to five
-
-#### Article 146 years;
-
-Simple offenses do not
-
-The falsifications punished constitute public officials in - if it concerns a civil or in this paragraph from which malfeasance. military agent of the State or there could result either a public collectivity, injury to third parties or whether or not a public prejudice to the public Paragraph first accountant, a person vested Treasury, shall be punished Of embezzlements, with a public mandate, a by a penalty of misappropriations and public depositary or a public imprisonment of at least two frauds relating to public or ministerial officer, a years and ten years at most. funds director or agent of any nature of public institutions, national companies, mixed
-
-COMMON PROVISIONS Article 152 economy companies subject by operation of law to State
-
-Whoever counterfeits or control, private legal persons falsifies stamps, papers and benefiting from the financial
-
-#### Article 147 Any person who has ans.
-
-embezzled or misappropriated or attempted
-
-The use of forgery is to embezzle or Will also be punished punishable only when its misappropriate, monies or by five to ten years'
+- And by imprisonment from the day they have credit or assistance, shall be of at least two years and at served their sentence. punished by imprisonment of most five years, if the sums six months to two years. unduly received by the Article 143 bearer of the document The same penalty shall be amount to 5,000 francs or Whoever, to redeem applied: more. themselves or free another from any public service, In these last two cases, fabricates under the name of 1) To whoever falsifies a the offenders may, in a doctor, surgeon or any certificate of this kind, addition, be deprived of the other originally genuine, to rights mentioned in article 34 appropriate it to a person of this Code for five years at
 
 CODE PENAL
 
-Sénégal imprisonment any civil or In the cases stated in the knowledge of the agent or military agent of the article to the knowledge of accused or the defendant. State or of a public the accused or the defendant. collectivity, whether or not The administrative act he is a public accountant, It shall always be ordered establishing the amount of any person vested with a against the convicted person the sum owed to the State by public mandate, any fine of 20,000 to the defendant is not public depositary and any 5,000,000 francs. prejudicial to the public officer or ministerial judgment of the offenses officer who has embezzled or The confiscation of all the punished by Articles 152 misappropriated or attempted property of the convicted to 154. to embezzle or person shall be misappropriate monies or compulsorily ordered Paragraph Il documents to the prejudice of under the conditions Of extortions private persons, on the provided for in Articles 30 committed by public occasion of the exercise of to 32 where the sums or functionaries and of his functions. objects embezzled or their interference in misappropriated shall not businesses or trades
+Sénégal other than the one to whom knowingly used the false the rights mentioned in it was originally issued; thing. article 34 of this Code for five years at least and ten
 
-#### Article 153 have been reimbursed incompatible with their or returned in full at the
+3) To any individual who Article 148 years at most from the day uses the certificate thus they have served their fabricated or falsified. A fine of 25,000 to 500,000 sentence. francs shall be imposed on
+
+If this certificate is the offenders; however, the Article 145 fabricated under the name of fine may be increased up to a simple private individual, one quarter of the illegitimate Whoever fabricates, the fabrication and use shall benefit that the forgery has under the name of a public be punished by one month to procured or was intended to official or officer, a one year of imprisonment. procure for the perpetrators certificate of good conduct, of the offense, their indigence or other
+
+Shall be punished by accomplices or those who certificate suitable to imprisonment of six months have used the false attract the benevolence of to two years and a fine of document. the Government or of private 20,000 to 200,000 francs, or individuals toward the person one of these two penalties SECTION II designated therein, and to only, without prejudice to OF MALFEASANCE, obtain for them positions, the application, where OFFENSES AGAINST credit or assistance, shall be applicable, of more severe PUBLIC FUNDS AND punished by imprisonment of penalties provided for by CRIMES AND OFFENSES six months to two years. this Code and special laws, OF PUBLIC OFFICIALS IN whoever: THE EXERCISE OF THEIR The same penalty shall be FUNCTIONS applied:
+
+1) Has knowingly drawn
+
+1) To whoever falsifies a up an attestation or Article 149 certificate of this kind, certificate stating materially originally genuine, to inaccurate facts: Any crime committed by a appropriate it to a person public official in the
+
+2) Has falsified or exercise of their functions is other than the one to whom modified in any way an malfeasance. it was originally issued; attestation or certificate originally sincere;
+
+- if it concerns a simple Article 150 private individual, by
+
+3) Has knowingly used an imprisonment of one to five attestation or certificate that Any malfeasance for which years; is inaccurate or falsified. the law does not prescribe more severe penalties is
+
+#### Article 146 punished by civic - if it concerns a civil or degradation. military agent of the State or
+
+Forgeries punished under of a public authority, this paragraph from which whether or not a public #### Article 151 there could result either accountant, a person holding injury to third parties or a public mandate, a public Simple offenses do not prejudice to the Public depositary or a public or constitute public officials in Treasury, shall be punished ministerial officer, a director malfeasance. by a term of imprisonment of or agent of any kind of at least two years and at public establishments, most ten years. national companies, mixed Subsection one economy companies subject Of embezzlement, by operation of law to State misappropriation and fraud COMMON PROVISIONS control, legal persons under involving public funds private law benefiting from financial assistance from the
+
+Article 152 public authority, professional orders, private organizations least five years and at most charged with the execution ten years, if it concerns of a public service, manufactured products, associations or foundations securities, bills of exchange recognized as being of public or instruments in lieu thereof, utility, by imprisonment of documents, payment five to ten years; instruments, transferable securities, instruments
+
+In both cases, they must, in containing or effecting addition, be deprived of obligation or discharge, movable property, commodities, works of art or any objects whatsoever to the prejudice of the State, a public authority, a public establishment, a national company, a mixed economy company subject by operation of law to State control, a legal person under private law benefiting from financial assistance from the public authority, a professional order, a private organization charged with the execution of a public service, an association or foundation recognized as being of public utility, shall be punished:
+
+- if it concerns a simple private individual, by imprisonment of one to five years;
+
+- if it concerns a civil or military agent of the State or of a public authority, whether or not a public accountant, a person holding a public mandate, a public depositary or a public or ministerial officer, a director or agent of any kind of public establishments, national companies, mixed economy companies subject by operation of law to State control, legal persons under private law benefiting from financial assistance from the public authority, professional orders, private organizations charged with the execution of a public service, associations or foundations recognized as being of public utility, by imprisonment of five to ten
+
+#### Article 147 Any person who will have years.
+
+misappropriated or Any person who will have The use of forgery is only embezzled or attempted misappropriated or Will also be punished by punishable when it comes to to misappropriate or embezzled or attempted five to ten years'
+
+PENAL CODE
+
+Senegal imprisonment any civil or In the cases set out in the knowledge of the accused agent or military agent of the two preceding articles, or the defendant. State or of a public a fine of 20,000 to collectivity, whether or not The administrative act 5,000,000 francs shall he is a public accountant, stating the amount of the always be imposed against any person vested with a sum owed to the State by the the convicted person. public mandate, any defendant is not prejudicial public depositary and any to the judgment of the Confiscation of all the public official or ministerial offenses punished by convicted person's property officer who will have articles 152 to 154. shall be compulsorily misappropriated or ordered under the embezzled or attempted to Paragraph II conditions provided for in misappropriate or embezzle Extortion committed by articles 30 to 32 when the monies or documents to the public officials and sums or objects detriment of private persons, their interference in misappropriated or in the course of exercising businesses or trades embezzled have not been his functions. incompatible with their reimbursed or returned in quality full at the time of
+
+#### Article 153 judgment. Article 155
 
 #### Article 156
 
-Any person designated in moment of judgment. quality the first paragraph of the preceding article who has Article 155 obtained or attempted to obtain All functionaries or fraudulently from the State, With respect to defendants public officers, all from a public collectivity, found guilty of the acts collectors of duties, from a national company or punished by Articles 152 to contributions or public from a mixed economy 154, the application of monies, their clerks or company subject by operation extenuating circumstances agents, who have received, of law to State control, by shall be subject to the demanded or ordered to be means of false documents or restitution or reimbursement, collected for duties, taxes, schemes of any kind, sums of before judgment, of at least contributions or monies, or money or undue material one-third of the embezzled for salaries or emoluments, advantages, shall be punished or misappropriated value. what they knew was not by the same penalties owed or exceeded what was following the same The benefit of suspension owed, shall be punished, distinctions as in the of sentence may be granted namely: the functionaries, preceding article. only in case of restitution or public officers or collectors, reimbursement before by imprisonment of two to
+Any person designated in Article 155 the first paragraph of the As regards defendants All public officials or preceding article who will convicted of the acts public officers, all have obtained or attempted punished by articles 152 to collectors of duties, to obtain fraudulently from 154, the application of contributions or public the State, a public mitigating circumstances monies, their clerks or collectivity, a national shall be subject to the agents, who will have company or a mixed restitution or reimbursement, received, demanded or economy company subject as before judgment, of at least ordered to collect as duties, of right to State control, by one-third of the taxes, contributions or means of false documents or misappropriated or monies, or as salaries or any maneuvers, sums of embezzled value. remuneration, what they money or undue material knew was not due or advantages, shall be The benefit of suspended exceeded what was due, shall punished with the same sentence may only be granted be punished, namely: penalties following the same in case of restitution or officials, public officers or distinctions as in the reimbursement before collectors, with preceding article. judgment of at least imprisonment of two to
 
-Shall also be punished judgment of at least three- ten years and their clerks or by five to ten years' fourths of said value. agents by imprisonment imprisonment, any civil or of one to five years; a fine military agent of the State or The application for or of 250,000 to 500,000 francs of a public collectivity, any proposal of conditional shall always be ordered. person vested with a public release shall be admissible mandate, any public only after restitution or The convicted persons, depositary or public officer reimbursement of the whole clerks or agents may be or ministerial officer who has of said value. prohibited for ten years at obtained or attempted to most, from the expiration of obtain fraudulently from a The last, effects and the sentence, from the rights private person by means of objects of any kind which enumerated in Article 34 of false documents or schemes are not returned the present Code. In of any kind, sums of money or spontaneously by the addition, they may be undue material advantages perpetrator of the offense or declared incapable of on the occasion of the upon his precise indications, exercising any public exercise of his functions. do not enter into the employment for twenty calculation of the fractions of years at most.
+three-quarters of said value. ten years and their clerks or Will also be punished by agents with imprisonment of five to ten years' The application for or one to five years; a fine of imprisonment, any civil or proposal of conditional 250,000 to 500,000 francs military agent of the State or release shall only be shall always be imposed. of a public collectivity, any admissible after restitution person vested with a public or reimbursement of the The convicted persons, mandate, any public entirety of said value. clerks or agents may be depositary or public or prohibited for ten years at ministerial officer who will The effects and objects of most, from the expiry of the have obtained or attempted any kind which are not sentence, from the rights to obtain fraudulently from spontaneously returned by enumerated in article 34 of a private person by means of the perpetrator of the the present Code. In false documents or any offense or upon his precise addition, they may be maneuvers, sums of money or indications, do not enter declared incapable of undue material advantages in into the calculation of the exercising any public the course of exercising his fractions of reimbursement employment for twenty years functions. allowing the application of at most.
 
-#### Article 154 reimbursement allowing the application of The provisions which
+mitigating circumstances or
 
-(Law No. 69-47 of The investigating judge and extenuating circumstances or precede are applicable
+#### Article 154 suspended sentence. The provisions which
 
-July 16, 1969) the president of the court suspension of sentence. to clerks and ministerial
+(Law No. 69-47 of The investigating judge and precede are applicable to
 
-CODE PENAL
+16 July 1969) the president of the court clerks and ministerial
 
-Sénégal shall bring the provisions of officers when the act has He shall moreover be the present been committed on the declared forever incapable occasion of the receipts with The provisions which of exercising any public which they are charged by precede are applicable to function. law. clerks and ministerial of a public administration, officers when the act has a citizen charged with a
+PENAL CODE
 
-Shall be punished by the Article 158 ministerial public service, same penalties all holders of manager or agent of any public authority who order Any functionary, any nature of a public direct or indirect agent of the administrative establishment, of a contributions other than or judicial order, any professional order, of a those authorized by law, all career officer or military cooperative benefiting from functionaries, agents or person, who, openly or by the support of the State or of employees who establish the simulated acts or through a public collectivity, of a rolls or collect them. interposition of persons, private body charged with a shall have carried on a public service mission, of an
+Senegal been committed in connection He shall moreover be of a public administration, with the receipts for which declared forever incapable citizen charged with a they are responsible by law. of exercising any public ministry of public service, function. director or agent of any
 
-The same penalties shall commercial activity, shall be association or foundation be applicable to holders of punished by a fine of 100,000 recognized as being of public authority, who, in francs to 2,500,000 francs public utility or of a any form whatsoever and for and by the confiscation of company of which a public any reason whatsoever, shall all property forming the collectivity holds at least have, without authorization subject of this activity or half of the capital, to do or of law, granted exemptions permitting its exercise. refrain from doing an act of or franchises from duties, his functions or of his taxes or public levies, or The spouse shall not be employment, just or not, but shall have effected deemed to be an interposed not subject to salary; gratuitously the delivery of person when the functionary, products of State the agent of the 2) Being an arbitrator, or establishments. administrative or judicial expert appointed either by order, the officer or the the Tribunal or by the
+nature of a public Will be punished with the Article 158 establishment, a professional same penalties all holders of order, a cooperative public authority who shall Any official, any agent of benefiting from the support order direct or indirect the administrative or of the State or of a public contributions other than judicial order, any career collectivity, a private those authorized by law, all officer or military, who, organization charged with a officials, agents or openly or by simulated acts mission of public service, an employees who shall draw up or through the interposition association or foundation the rolls or make the of persons, shall have recognized as being of collection. exercised a commercial public utility or a company activity, shall be punished of which a public The same penalties shall be with a fine of 100,000 francs collectivity holds at least applicable to holders of to 2,500,000 francs and half the capital, to do or public authority who, in confiscation of all property abstain from doing an act of whatever form and for being the object of this his functions or his whatever reason, shall have, activity or allowing its employment, right or not, without authorization of law, exercise. but not subject to salary; granted exemptions or exemptions from duties, taxes The spouse shall not be 2) Being an arbitrator or or public charges, or shall deemed to be an interposed expert appointed either by have effected free of charge person when the official, the Court or by the parties, the delivery of products of the agent of the render a decision or give an State establishments. administrative or judicial opinion favorable or order, the officer or the unfavorable to a party; The beneficiaries shall be career military, shall have punished as accomplices. accomplished the formality 3) Being a physician, provided for in article 11 of surgeon, dentist, midwife, In all cases provided for law no. 61-33 of 15 June falsely certify or conceal in the present article, the 1961 relating to the general the existence of diseases or attempt of the offense shall status of civil servants. infirmities, a state of be punished as the offense pregnancy or provide itself. Paragraph III misleading information on Corruption of public the origin of a disease or
 
-The beneficiaries shall be career military person, shall parties, to render a decision punished as accomplices. have accomplished the or give a favorable or formality provided for in unfavorable opinion to a
+officials and
 
-In all cases provided for Article 11 of Law No. 61-33 party; in the present article, the of June 15, 1961 relating to attempt of the offense shall the general status of civil 3) Being a doctor, surgeon, be punished as the offense servants. dentist, midwife, to certify itself. falsely or conceal the
 
-Paragraph III existence of diseases or Of the corruption of infirmities, a state of public functionaries and pregnancy or furnish false indications on the origin of a disease or
+This excerpt sits under: CHAPITRE II police judiciaire porteur des Article 94 > SECTION PREMIERE
 
 #### Article 157 of employees of infirmity or the cause of a
 
 private enterprises death.
 
-Every official, every officer, every member or agent Article 159 Shall be punished by of the Government, who, imprisonment of one to three either openly, or by Shall be punished by years and a fine of 25,000 to simulated acts, or by imprisonment of two to ten 100,000 francs or one of interposition of persons, years and a fine of double these two penalties only any shall have taken or received the value of the promises clerk, employee or agent, any interest whatsoever in accepted or things received salaried or remunerated in acts, tenders, enterprises or or demanded, without said any form whatsoever, who, régies of which he has or fine being less than 150,000 either directly or through had, at the time of the act, francs, whoever shall have an interposed person, shall in whole or in part, the solicited or accepted offers have, without the knowledge administration or or promises, solicited or and without the consent of supervision, shall be received gifts or presents his employer, either solicited punished by imprisonment to: or accepted offers or of one year at least to five promises, or solicited or years at most, and shall be 1) Being invested with an received gifts, presents, sentenced to a fine which elective mandate, public commissions, discounts or shall not exceed one official of the administrative rebates for doing or quarter of the restitutions or judicial order, military or refraining from doing an act and indemnities, nor be less equivalent, agent or of his employment. than one twelfth. employee
+Any official, any officer, any member or agent Article 159 Shall be punished with a of the Government, who, either imprisonment of one to three openly, or by simulated acts, Shall be punished with years and a fine of 25,000 to or by interposition of imprisonment of two to 100,000 francs or one of persons, shall have taken or ten years and a fine of these two penalties only any received any interest whatsoever double the value of the clerk, employee or agent, in acts, promises accepted or salaried or remunerated in any adjudications, enterprises or things received or requested, form whatsoever, who, either régies of which he has or had, without said fine being able directly, or through an at the time of the act, in whole to be less than 150,000 francs, interposed person, shall have, or in part, the administration whosoever shall have solicited without the knowledge and or supervision thereof, shall be or accepted offers or consent of his employer, punished with imprisonment promises, solicited or received either solicited or accepted of one year at least to five gifts or presents for: offers or promises, or years at most, and shall be solicited or received gifts, sentenced to a fine which 1) Being invested with an presents, commissions, may not exceed one quarter elective mandate, public discounts or rebates to do or of the restitutions and official of the administrative refrain from doing an act of indemnities, nor be less than or judicial, military or his employment. one twelfth thereof. equivalent order, agent or representative
 
 CODE PENAL
 
-Sénégal
+Senegal
 
-If the offers, promises, mandate or position, the the guilty parties may, in gifts or solicitations tended penalty of imprisonment addition, be prohibited from to the accomplishment of or shall be two years at least the rights mentioned in abstention from an act and ten years at most. Article 34 for five years at which, although outside the least and ten years at most, personal attributions of the However, persons who, from the day they shall have corrupted person, was or before any judicial served their sentence. would have been facilitated prosecution under Articles by his function or by the 159 and 160, have revealed The tribunal may order the service he provided, the to the competent authorities restitution to the person penalty shall be, in the case the acts committed by the exempted from prosecution, of paragraph 1 of the first corrupted person, shall not of the things delivered by subparagraph, imprisonment be prosecuted. her or their value. of one to three years and a fine of 50,000 to 500,000 Article 161 In the contrary case, they francs and, in the case of the shall be confiscated to the second subparagraph, Whoever, to obtain either benefit of the Treasury. imprisonment of six months the accomplishment or to two years and a fine of abstention of an act, or Article 163 25,000 to 75,000 francs or favors or advantages one of these two penalties provided for in Articles 159 If it is a judge ruling in only. and 160, shall have used criminal matters, or a juror ways of fact or threats, who has allowed himself to
+If the offers, promises, mandate or his capacity, the the guilty parties may, in gifts or solicitations tended penalty of imprisonment addition, be prohibited from towards the accomplishment shall be two years at least the rights mentioned in or the abstention of an act and ten years at most. Article 34 for five years at which, although outside the least and ten years at most, personal attributions of the However, persons who shall from the day they shall have corrupted person, was or have, before any judicial served their sentence. would have been facilitated prosecution under Articles by his function or by the 159 and 160, revealed to the The tribunal may order the service he provided, the competent authorities the restitution to the person penalty shall be, in the case facts committed by the exempted from prosecution, of paragraph 1 of the first corrupted person, shall not of the things delivered by her subparagraph, imprisonment be prosecuted. or their value. of one to three years and a fine of 50,000 to 500,000 Article 161 In the contrary case, they francs and, in the case of the shall be confiscated for the second subparagraph, Whosoever, to obtain either benefit of the Treasury. imprisonment of six months the accomplishment or to two years and a fine of abstention of an act, or one Article 163 25,000 to 75,000 francs or of the favors or advantages one of these two penalties provided for in Articles 159 If it is a judge ruling in only. and 160, shall have used criminal matters, or a juror acts of fact or threats, who has been corrupted,
 
-#### Article 160 promises, offers, gifts or be corrupted, either in favor presents, or yielded to of or to the prejudice of the Shall be punished by solicitations tending to accused, he shall be imprisonment of one year at corruption, even if he did punished by imprisonment least and five years at most not take the initiative, shall of five years to ten years and the fine provided for be, whether the constraint or plus the fine ordered by by the first subparagraph of the corruption has or has Article 159. Article 159, any person who not produced its effect, shall have solicited or punished by the same Paragraph III bis accepted offers or promises, penalties as those provided De l'enrichissement illicite solicited or received gifts or for in said articles against presents to obtain or the corrupted person. (Loi n° 81-53 du attempt to obtain 10 juillet 1981) decorations, medals, Article 162 Article 163 bis distinctions or rewards, positions, functions or In the case where The illicit enrichment of employment or any favors corruption or trafficking in any holder of an elective whatsoever granted by the influence would have as its public mandate or public authority, contracts, object an act involving a governmental function, of enterprises or other benefits more severe penalty, this any magistrate, civil or resulting from treaties more severe penalty shall military agent of the State, concluded with the public be applied to the guilty or of a public authority or with an parties. administration placed under collectivity, of a person the control of the public In the cases provided for in holding a public mandate, authority, or, in general, a subparagraphs 1 and 3 of of a public depositary or favorable decision of such Article 159 and subparagraph public or ministerial officer, an authority or 2 of Article 160, the guilty of a director or agent of administration and shall party, if he is an officer, any kind of public thus have abused a real or shall, in addition, be establishments, national supposed influence. punished by dismissal. If companies, mixed economy the guilty party is a military companies subject by full However, when the guilty person or equivalent, the right to the control of the party is one of the persons provisions of the Code of State, of referred to in the
+#### Article 160 promises, offers, gifts or either in favor of or to the presents, or yielded to prejudice of the accused, he Shall be punished with solicitations tending to shall be punished with imprisonment of one year at corruption, even if he did not imprisonment of five years least and five years at most take the initiative thereof, to ten years in addition to and the fine provided for in shall, whether the constraint the fine ordered by Article the first subparagraph of or corruption has or has not 159. Article 159, any person who produced its effect, be shall have solicited or punished with the same Paragraph III bis accepted offers or promises, penalties as those provided Of illicit enrichment solicited or received gifts or for in said articles against presents to obtain or attempt the corrupted person. (Law No. 81-53 of to obtain decorations, July 10, 1981) medals, distinctions or Article 162 rewards, positions, functions Article 163 bis or employments or any favors In the case where the whatsoever granted by public corruption or traffic of The illicit enrichment of authority, contracts, influence shall have as its any holder of an elective enterprises or other benefits object an act involving a public mandate or a resulting from treaties more severe penalty, such governmental function, of concluded with public more severe penalty shall be any magistrate, civil or authority or with an applied to the guilty parties. military agent of the State, administration placed under or of a public collectivity, the control of the public In the cases provided for in of a person vested with a authority, or, generally paragraphs 1 and 3 of Article public mandate, of a public speaking, a favorable 159 and in paragraph 2 of depositary or of a public or decision of such authority or Article 160, the guilty party, ministerial officer, of a administration and shall thus if he is an officer, shall, in manager or agent of any have abused a real or addition, be punished with nature of public supposed influence. dismissal. If the guilty establishments, national party is a military person or companies, mixed economy equivalent, application shall However, when the guilty companies subject by right be made, with respect to the party is one of the persons to State control, of penalty of fine, of the referred to in provisions of the Code of judicial police bearer of Article 94 > SECTION FIRST
 
-##### paragraph 1st
+##### paragraph 1
 
-of the first military justice. legal entities governed by law subparagraph of article 159 and that he deprived benefiting from the assistance abused the real or In the cases provided for in financial influence of the supposed power that his three preceding articles, public, orders
+of the first military justice. legal persons under law paragraph of article 159 and that he deprived benefiting from the assistance abused the real or In the cases provided for in financial assistance of the assumed influence that his three preceding articles, public power, professional orders
 
-PENAL CODE
+CODE PENAL
 
-Senegal professional, organis- citizen against the will of the penalty following the rule set mes private organizations responsible for latter, except in cases provided by article 178 below. the execution of a public service by law, and without the formalities public, associations or which it has prescribed, shall be Article 167 foundations recognized as of punished with imprisonment public utility, is punished with of six months to two years, Any suppression, any imprisonment of five to ten and a fine of 25,000 to opening of letters entrusted years and a fine at least 150,000 francs, without to the post office, committed equal to the amount of prejudice to the application or facilitated by an official enrichment and which may be of the second paragraph of or an agent of the doubled. article 106. Government or the postal administration, Any individual who has shall be punished with a fine entered by means of threats of
+Senegal professional bodies, private citizen against the will of the penalty following the rule set organizations responsible for latter, except in cases provided out by article 178 below. the execution of a public for by law, and without the service, associations or formalities it has prescribed, foundations recognized as shall be punished by Article 167 being of public utility, is imprisonment of six months to punished by imprisonment of two years, and a fine of 25,000 Any suppression, any opening five to ten years and a fine at to 150,000 francs, without of letters entrusted to the least equal to the amount of prejudice to the application of post, committed or facilitated the enrichment and which may the second paragraph of article by a civil servant or agent of be increased to double that 106. the Government or the postal amount. administration, shall be Any individual who has punished by a fine of 25,000 to
 
-The offense of illicit of violence into the 25,000 to 150,000 francs and enrichment is constituted dwelling of a citizen shall be imprisonment of three when, upon simple notice, punished with imprisonment months to five years. The one of the persons designated of two months to one year offender shall furthermore be above, is unable to justify and a fine of 25,000 to barred from any public the lawful origin of the 100,000 francs. function or employment for resources which enable him five years at least and ten at to be in possession of assets Article 165 most. or to lead a lifestyle disproportionate to his lawful Apart from the cases provided In addition to the cases income. for in the preceding provided in the preceding paragraph, any suppression, paragraph, any opening of The lawful origin of the or from the silence or the any opening of correspondence addressed assets may be proven by any obscurity of the law, shall to third parties, done in means. have refused to render the bad faith, shall be punished justice owed to the parties, with imprisonment of six However, the sole proof after having been requested days to one year and a fine of a gift is not sufficient to to do so, and who shall have of 20,000 to 100,000 francs prove such lawful origin. persisted in his refusal after or one of these two penalties warning or injunction from only. In the case where his superiors, may be illicit enrichment is prosecuted, and shall be achieved through an punished with a fine of Second class intermediary or a natural 25,000 to 150,000 francs and Of abuses of authority person managing the legal disqualification from the against the public entity, they shall be exercise of public functions interest prosecuted as accomplices from five years to twenty of the principal offender. years. Article 168
+The offense of illicit entered by means of threats 150,000 francs and enrichment is constituted or violence into the dwelling of imprisonment of three months when, upon simple formal a citizen shall be punished by to five years. The guilty party notice, one of the persons imprisonment of two months to shall furthermore be barred designated above is unable to one year and a fine of 25,000 to from any public function or justify the lawful origin of the 100,000 francs. employment for at least five resources enabling him to be in and at most ten years. possession of assets or to lead Article 165 a lifestyle inconsistent with Outside the cases provided his lawful income. Any judge or court, any for in the preceding paragraph, administrator or administrative any suppression, any opening
 
-#### Article 166 of the Government, of
+The lawful origin of the authority who, under any of correspondence addressed to elements of the assets may be pretext whatsoever, by virtue third parties, committed in proved by any means. even of the silence or bad faith, shall be punished by obscurity of the law, shall have imprisonment of six days to
 
-##### Paragraph IV whatever rank and grade he
+However, proof of a gift denied rendering the justice one year and a fine of 20,000 to alone is not sufficient to owed to the parties, after 100,000 francs or one of these justify this lawful origin. having been requested to do so, two penalties only. and who shall have persisted in
 
-Of abuses of authority When an official or a may be, who shall have public officer, an requisitioned or ordered, had First class administrator, an agent or a requisitioned or ordered the Of abuses of authority servant of the Government action or use of public force against individuals or the police, an executor against the execution of a of judgments, a commander law or against the execution in chief or in subordinate of a of mandates of justice or the
+Where illicit enrichment is his denial after warning or achieved through an order from his superiors, may Second class intermediary or a natural be prosecuted and shall be Abuses of authority against person managing the legal punished by a fine of 25,000 to public property person, they shall be 150,000 francs and disqualification from the exercise Article 168 prosecuted as accomplices of of public functions from five the principal offender. to twenty years. Any public official, member,
 
-#### Article 164 the public force, shall, collection of a lawful tax,
+#### Article 166 agent or officer of the
 
-without legitimate reason, or against the execution Any official of the have used or caused to be either of a warrant or administrative or judicial used violence against persons mandate of justice, or of order, any judicial or police in the exercise of or on the any other order emanating officer, any commander or occasion of the exercise of from the lawful authority, agent of public force who, his functions, he shall be shall be punished with acting in such capacity, shall punished according to the imprisonment of five to ten have entered the dwelling of nature and severity of such years. a citizen against the will of violence, and by increasing the latter, except in cases provided by law, and without the formalities which it has prescribed, shall be punished with imprisonment of six months to two years, and a fine of 25,000 to 150,000 francs, without prejudice to the application of the second paragraph of article 106.
+##### Paragraph IV Government, of whatever
 
-Any individual who has entered by means of threats or violence into the dwelling of a citizen shall be punished with imprisonment of two months to one year and a fine of 25,000 to 100,000 francs.
+Abuses of authority When a civil servant or status and rank, who shall public officer, an have requested or ordered, or
 
-Article 165
+First class administrator, an agent or caused to be requested or Abuses of authority against officer of the Government or ordered the action or use of private individuals police, an executor of public force against the judgments, a commander-in- execution of a law or against chief or subordinate the execution of warrants of
 
-Any judge or court, any administrator or administrative authority, who, under any pretext whatsoever, even from the silence or the obscurity of the law, shall have refused to render the justice owed to the parties, after having been requested to do so, and who shall have persisted in his refusal after warning or injunction from his superiors, may be prosecuted, and shall be punished with a fine of 25,000 to 150,000 francs and disqualification from the exercise of public functions from five years to twenty years.
+#### Article 164 commander of the public justice or the collection of a force, shall have, without lawful tax, or against the
 
-PENAL CODE
+Any official of the legitimate reason, used or execution either of an order administrative or judicial caused to be used violence or warrant of justice, or of any order, any justice or police against persons in the other order emanating from officer, any commander or exercise or on the occasion of lawful authority, shall be agent of the public force who, the exercise of his functions, punished by imprisonment of acting in his said capacity, he shall be punished according five to ten years. shall have entered the to the nature and gravity of dwelling of a citizen against such violence, and by increasing the latter's will, except in the penalty according to the cases provided for by law, and rule set out by article 178 without the formalities it has below. prescribed, shall be punished by imprisonment of six months to two years, and a fine of 25,000 to 150,000 francs, without prejudice to the application of the second paragraph of article 106.
+
+Any individual who has entered by means of threats or violence into the dwelling of a citizen shall be punished by imprisonment of two months to one year and a fine of 25,000 to 100,000 francs.
+
+CODE PENAL
 
 Senegal
 
-#### Article 169 or other persons, and that functions, or which being elective
+#### Article 169 or other persons, and that functions, or who being elective
 
 the civil status officer has or temporary, shall have
 
-If such requisition or not ensured the existence of exercised them after having order has been followed by such consent, he shall be been replaced, shall be their effect, the maximum punished with a fine of punished with imprisonment penalty must be pronounced. 25,000 to 60,000 francs and of six months at least and imprisonment of six months two years at most and a fine
+If this requisition or this not satisfied himself of the exercised them after having order has been followed by its existence of such consent, been replaced, shall be effect, the maximum penalty he shall be punished by a fine punished by imprisonment of shall be imposed. of 25,000 to 60,000 francs and at least six months and at most
 
-#### Article 170 at least and one year at of 25,000 to 100,000 francs.
+#### Article 170
 
-most. He shall be barred from the
+imprisonment of at least six two years and a fine of 25,000 months and at most one year. to 100,000 francs. He shall be
 
-The penalties pronounced exercise of any public in articles 168 and 169 shall Article 174 function for five years at not cease to be applicable to least and ten years at most, officials or servants who The civil status officer shall from the day he shall have have acted by order of their also be punished with a fine served his sentence: all superiors, except insofar as of 25,000 to 75,000 francs, without prejudice to the such order was given by them when he shall have received heavier penalties against for matters within their before the time prescribed officers or military jurisdiction and on which by the provisions of the commanders by article 76 of they owed hierarchical Civil Code, the act of this Code. obedience; in this case, the marriage of a woman who has penalties prescribed above already been married. SPECIAL PROVISIONS shall be applied only to the superiors who first gave such Article 175 Article 178 order.
+The penalties imposed by disqualified from the exercise articles 168 and 169 shall Article 174 of any public function for at cease to be applicable to least five years and at most ten civil servants or officers who The civil status officer years, from the day on which have acted on the order of shall also be punished by a he has served his sentence: all their superiors, only to the fine of 25,000 to 75,000 francs without prejudice to the more extent that this order shall when he has received, before severe penalties against have been given by them for the time prescribed by the officers or military matters within their competence provisions of the Civil Code, commanders under article 76 and on which hierarchical the marriage certificate of a of this Code. obedience was owed to them; woman who has already been in this case, the penalties married. SPECIAL PROVISIONS imposed above shall be applied only to the superiors Article 175 Article 178 who first gave this order. The penalties imposed by the
 
-The penalties prescribed in Except in cases where the If, as a result of such orders the preceding articles against law specifically regulates the or requisitions, other civil status officers shall penalties incurred for crimes offenses punishable by be applied to them, even if or offenses committed by heavier penalties than those the nullity of their acts had officials or public officers, expressed in articles 168 and not been requested or had those among them who shall 169 occur, such heavier been waived: all without have participated in other penalties shall be applied to prejudice to the heavier crimes or offenses which they officials, agents or servants penalties pronounced in case were responsible for guilty of having given such of collusion, and without supervising or suppressing, orders or made such prejudice also to the other shall be punished as follows: requisitions. penal provisions of the Code of Civil and Commercial
+preceding articles against When, following said orders civil status officers shall be Outside cases where the law or requisitions, there occur applied to them even if the specifically regulates the other punishable offenses nullity of their acts has not penalties incurred for crimes carrying heavier penalties been requested or has been or offenses committed by civil than those set out in articles cured: all without prejudice to servants or public officers, 168 and 169, these heavier the heavier penalties imposed those among them who have penalties shall be applied to in case of collusion, and also participated in other crimes the civil servants, agents or without prejudice to the other or offenses which they were officers guilty of having penal provisions of the Code charged with supervising or given said orders or made of Civil and Commercial suppressing, shall be punished said requisitions. Obligations. as follows:
 
-Obligations. - If it concerns an offense of
+##### Paragraph VI - If it is a correctional police
 
-##### Paragraph VI correctional police, the
+Of the exercise of public offense, the penalty shall be
 
-Of the exercise of public penalty shall be double that
+##### Paragraph V authority illegally double that attached to the Of certain offenses relating anticipated or prolonged type of offense; to the keeping of civil status records
 
-##### Paragraph V authority illegally attached to the type of
+#### Article 176 - And if it is a crime, they
 
-Of certain offenses relating anticipated or prolonged offense;
+shall be sentenced to the
 
-to the keeping of civil status records - And if it concerns a crime,
+#### Article 172 Any public official who maximum penalty provided
 
-#### Article 176 they shall be sentenced to
+shall have entered upon the against any other guilty party.
 
-#### Article 172 the maximum penalty
+Civil status officers who exercise of his functions shall have recorded their without having taken the oath, SECTION III acts on simple loose sheets may be prosecuted and shall be DISTURBANCES CAUSED shall be punished by punished by a fine of 25,000 to TO PUBLIC ORDER BY imprisonment of at least one 50,000 francs. MINISTERS OF RELIGION month and at most three AND RELIGIOUS months and a fine of 25,000 to Article 177 AUTHORITIES IN THE 50,000 francs. EXERCISE OF THEIR
 
-Any public official who shall provided against any other
+Any public official who MINISTRY
 
-Civil status officers who have entered upon the offender,
 
-shall have recorded their exercise of his functions acts on simple loose sheets without having taken the SECTION III shall be punished with oath, may be prosecuted and OF DISTURBANCES imprisonment of one month shall be punished with a fine CAUSED TO PUBLIC at least and three months at of 25,000 to 50,000 francs. ORDER BY MINISTERS most and a fine of 25,000 to OF WORSHIP AND 50,000 francs. Article 177 RELIGIOUS AUTHORITIES IN THE EXERCISE OF
+This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION PREMIERE > Article 160 fait ou menaces, des criminelle, ou un juré qui s'est
 
-Any public official THEIR MINISTRY
-
-Article 94 > SECTION FIRST > Article 160 act or threats, of criminal, or a juror who has
-
-#### Article 173 revoked, dismissed, suspended
+#### Article 173 revoked, removed, suspended
 
 or legally prohibited who, Article 179
 
-When, for the validity after having had of a marriage, the law prescribes official knowledge, will have Ministers of religion consent of father, mother continued the exercise of his or religious authorities
+When, for the validity after having had of a marriage, the law prescribes the official knowledge, shall have The ministers of religions consent of the father, mother continued the exercise of his or the religious authorities
 
 PENAL CODE
 
-Senegal who will pronounce within five years against the minister of judicial, acting for the exercise of their ministry and religion or religious authority the execution of laws, in public assembly a who will have published it. orders or ordinances of speech containing the public authority, malicious criticisms of Article 183 warrants of justice or the Government, judgments, is qualified offense of a law, a decree or of If the writing mentioned in of rebellion. any other act of the public the preceding article contains authority, will be punished by a direct provocation to Article 186 imprisonment of three disobedience to laws or months to two years. other acts of the public If the rebellion was authority, or if it tends to committed by more than three
+Senegal who shall pronounce within five years against the minister of judicial, acting for the exercise of their ministry and religion or the religious authority the execution of the laws, of in public assembly a who shall have published it. orders or ordinances of a speech containing the public authority, of malicious criticisms towards Article 183 warrants of justice or the Government, judgments, is qualified offense of a law, of a decree or of If the writing mentioned in of rebellion. any other act of the authority the preceding article contains public, shall be punished by an a direct provocation to the Article 186 imprisonment of three disobedience to the laws or months to two years. other acts of the authority If the rebellion has been public, or if it tends to committed by more than three
 
-#### Article 180 raise or arm a part persons, the guilty parties
+#### Article 180 arouse or arm a part persons, the guilty parties
 
-of citizens against the will be punished by
+of the citizens against the shall be punished by an
 
-If the speech contains a others, the minister of religion, or imprisonment of two to direct provocation to the religious authority who will five years. disobedience to laws or have published it, will be other acts of the public punished by imprisonment of The guilty parties may in authority, or if it tends to five to ten years. addition be deprived of the raise or arm a part of rights mentioned in article 34 citizens against the Article 184 for at least five years and others, the minister of religion or at most ten years. the religious authority who will When the provocation have pronounced it will be contained in the writing will Article 187 punished by imprisonment of have been followed by a two to five years, if the sedition or revolt the nature If the rebellion was provocation was not followed of which will give rise committed by less than three by any effect, and by against one or more of the persons, the guilty parties imprisonment of five to ten guilty parties to a more are punished by years if it gave rise to severe penalty than that of imprisonment of six months disobedience, other however imprisonment of five to to two years and a fine of than that which would have ten years, this penalty, 20,000 to 50,000 francs, or degenerated into sedition or whatever it may be, will be one of these penalties only. revolt. applied to the minister of religion or to the religious
+If the speech contains a others, the minister of religion, or imprisonment of two to direct provocation to the the religious authority who shall five years. disobedience to the laws or have published it, shall be other acts of the authority punished by an The guilty parties may in public, or if it tends to imprisonment of five to ten addition be deprived of the arouse or arm a part of the years. rights mentioned in article 34 citizens against the others, for five years at least and the minister of religion or Article 184 ten years at most. the religious authority who shall have pronounced it shall be When the provocation Article 187 punished by an contained in the writing shall imprisonment of two to have been followed by a If the rebellion has been five years, if the provocation sedition or revolt the nature committed by fewer than three has not been followed by any of which shall give rise persons, the guilty parties effect, and by an against one or more of the are punished by an imprisonment of five to ten guilty parties to a penalty imprisonment of six months years if it has given rise to stronger than that of to two years and a fine of disobedience, other imprisonment of five to ten 20,000 to 50,000 francs, or than that which would have years, this penalty, whatever one of these penalties only. degenerated into sedition or it may be, shall be applied to revolt. the minister of religion or to the religious authority guilty
 
-#### Article 181 authority guilty of provocation.
+#### Article 181 of the provocation.
 
 #### Article 188
 
-When the provocation SECTION IV will have been followed by a RESISTANCE, Those who are found sedition or revolt the nature DISOBEDIENCE AND carrying weapons will be of which will give rise OTHER FAILURES liable to double the against one or more of the TOWARDS PUBLIC penalties provided in articles guilty parties to a more AUTHORITY 186 and 187. severe penalty than that of imprisonment of five to ten First paragraph Article 189 years, this penalty, whatever Rebellion it may be, will be applied to In case of rebellion with the minister or authority guilty of provocation.
+When the provocation SECTION IV shall have been followed by a RESISTANCE, sedition or revolt the nature DISOBEDIENCE AND Those who shall be found of which shall give rise OTHER FAILURES carrying weapons shall be against one or more of the TOWARDS PUBLIC liable to double the guilty parties to a penalty AUTHORITY penalties provided for in stronger than that of an articles 186 and 187. imprisonment of five to ten Subsection one years, this penalty, whatever Rebellion Article 189 it may be, shall be applied to the minister or to the authority In case of rebellion with guilty of the provocation.
 
 #### Article 185 band or gathering,
 
-article 89 of this Code
+article 89 of the present Code
 
-#### Article 182 Any attack, any will be applicable to rebels
+#### Article 182 Any attack, any shall apply to the rebels
 
 resistance with violence and without functions or
 
-Any writing, in whatever acts of violence towards employment in the band, who form it may be, in which ministerial officers, forest will have withdrawn at the a minister of religion or a guards, public force, first warning of the public religious authority will have officials responsible for the authority, or even since, if interfered to criticize or collection of taxes and they were seized only censure, either the contributions, bearers of outside the place of rebellion Government, or any act of writs, customs officials, and without new resistance the public authority, sequestrators, officers or and without weapons. will carry a penalty of agents of the administrative imprisonment of two to police or
+Any writing, in whatever ways of fact towards employment form it may be, in which a ministerial officers, forest in the band, who shall have minister of religion or a guards, the public force, withdrawn at the first religious authority, shall have those responsible for the warning from the public interfered to criticize or collection of taxes and authority, or even since, censure, either the contributions, bearers of if they have been seized only Government or any act of the writs, customs officers, outside the place of the public authority, shall carry a receivers, officers or agents rebellion and without penalty of imprisonment of of the administrative police or further resistance and two to five years against the without weapons. minister of religion or the religious authority who shall have published it. Article 183
 
-PENAL CODE
+If the writing mentioned in the preceding article contains a direct provocation to disobedience to the laws or other acts of the public authority, or if it tends to
+
+CODE PENAL
 
 Senegal
 
 #### Article 190 Article 193 Article 196
 
-The perpetrators of crimes The leaders of a rebellion Outrage committed by and offenses committed and those who will have words, gestures, threats, during the course and on the provoked it may, in addition, writings or drawings not occasion of a rebellion, will be condemned to banishment made public or also by be punished by the penalties for a period of two to ten sending any objects pronounced against each of years and to the deprivation whatsoever with the same these crimes, if they are of the rights mentioned in intention, and aimed at any more severe than those of article 34. ministerial officer or agent rebellion. holding public force or any citizen
+The authors of crimes and The leaders of a rebellion An outrage committed by offenses committed during and those who shall have words, gestures, threats, the course and on the provoked it may, in addition, writings or drawings not occasion of a rebellion, shall be sentenced to prohibition made public or even by be punished by the penalties of residence for a period of sending any objects pronounced against each of two to ten years and to whatsoever with the same these crimes, if they are deprivation of the rights intention, and directed at any stronger than those of the mentioned in article 34. ministerial officer or agent rebellion. entrusted with the public force or any citizen
 
 #### Article 191 charged with a ministry of
 
-##### Paragraph II public service, in the exercise
+##### Subsection Il public service, in the exercise
 
-Will be punished as Outrages and violence or on the occasion of the gatherings of rebels, those towards holders of exercise of his functions, will which will have been formed authority and public force be punished by with or without weapons, and imprisonment of one month accompanied by violence or to three months and a fine of threats against the Article 194 20,000 to 50,000 francs or administrative authority, one of these two penalties officers and agents of police, When one or more only. or against the public force: magistrates of the administrative or judicial Article 197 order, when one or more The outrage mentioned in
+Shall be punished as Outrages and violence or on the occasion of the gatherings of rebels, those towards holders of exercise of his functions, shall which shall have been formed authority and the public be punished by an with or without arms, and force imprisonment of one month accompanied by violence or to three months and a fine of threats against the Article 194 20,000 to 50,000 francs or administrative authority, the one of these two penalties officers and agents of police, When one or more only. or against the public force: magistrates of the administrative or judicial Article 197 order, when one or more
 
-1) By workers or day jurors will have received in the preceding article, when it laborers in public workshops the exercise of their will have been directed or factories; functions or on the occasion against a commander of the of this exercise any outrage public force, will be
+1) By workers or day jurors shall have received in The outrage mentioned in laborers in public workshops the exercise of their the preceding article, when it or factories; functions or on the occasion shall have been directed of this exercise any outrage against a commander of the
 
-2) By individuals admitted by words, by writing or punished by imprisonment to hospices; drawing not made public, of one to six months and tending, in these various may also be so by a fine of cases, to impugn their honor 20,000 to 50,000 francs.
+2) By individuals admitted by words, writing or public force, shall be to hospices; drawing not made public, punished by an tending, in these various imprisonment of one to six
 
-3) By prisoners accused, or their delicacy, the one indicted or convicted. who will have addressed this outrage to them will be punished by imprisonment of one month to two years.
-
-#### Article 192 Article 198
-
-Si l'outrage par paroles a
-
-La peine appliquée pour eu lieu à l'audience d'une Quiconque aura publirébellion à des prisonniers Cour ou d'un Tribunal, quement par actes, paroles prévenus, accusés ou l'emprisonnement sera de ou écrits, cherché à jeter le condamnés relativement à deux à cinq ans. discrédit sur un acte ou une d'autres crimes ou délits, sera décision juridictionnelle, dans par eux subie, savoir: Article 195 des conditions de nature à porter atteinte à l'autorité de
-
-Par ceux qui, à raison des L'outrage fait par gestes la justice ou à son crimes ou délits qui ont causé ou par menaces ou par envoi indépendance, sera puni d'un leur détention, sont ou d'objets quelconques dans la à six mois d'emprisonnement seraient condamnés à une même intention, et visant un et de 20.000à 100.000francs peine ni capitale ni magistrat ou un juré, dans d'amende ou de l'une de ces perpétuelle, immédiatement l'exercice ou à l'occasion de deux peines seulement. après l'expiration de cette l'exercice de ses fonctions, peine; sera puni d'un mois à six Le Tribunal pourra, en mois d'emprisonnement; et si outre, ordonner que sa
-
-Et par les autres, l'outrage a eu lieu à décision sera affichée et immédiatement après l'arrêt l'audience d'une Cour ou d'un publiée dans les conditions ou jugement en dernier Tribunal, il sera puni d'un qu'il déterminera aux frais du ressort qui les aura acquittés emprisonnement d'un mois à condamné sans que ces frais ou renvoyés absous du fait deux ans. puissent dépasser le pour lequel ils étaient maximum de l'amende détenus. prévue ci-dessus.
-
-CODE PENAL
-
-Sénégal
-
-Les dispositions qui Article 201 Paragraphe III précèdent ne peuvent, en Refus d'un service dû aucun cas, être appliquées Les violences ou voies de légalement aux commentaires purement fait de l'espèce exprimée en techniques, ni aux actes, l'article 200, dirigées contre Article 205 paroles ou écrits tendant à la un officier ministériel, un révision d'une condamnation. agent de la force publique ou Tout commandant, tout un citoyen chargé d'un officier ou sous-officier de la
-
-Lorsque l'infraction aura ministère de service public, si force publique qui, après en été commise par tous moyens elles ont eu lieu pendant qu'ils avoir légalement requis par de diffusion publique, les exerçaient leur ministère ou à l'autorité administrative ou dispositions de l'article 270 du cette occasion, seront punies judiciaire, aura refusé ou se présent Code seront d'un emprisonnement d'un sera abstenu de faire agir la applicables. mois au moins et de trois ans force sous ses ordres, sera au plus et d'une amende de puni de la destitution et d'un
-
-#### Article 199
-
-20.000 à 50.000 francs. emprisonnement d'un an à deux ans, ou de l'une de ces
-
-Sera puni des peines Article 202 peines seulement. prévues à l'article 198 quiconque aura publié, avant Si les violences exercées Article 206 l'intervention de la décision contre les fonctionnaires et juridictionnelle définitive, des agents désignés aux articles Les lois pénales et commentaires tendant à 200 et 201 ont été la cause règlements relatifs à la exercer des pressions sur les d'effusion de sang, blessures conscription militaire contidéclarations des témoins ou ou maladie, la peine sera nueront de recevoir leur sur la décision des juridictions l'emprisonnement de trois à exécution. d'instruction ou de jugement. dix ans; si la mort s'en est suivie, le coupable sera puni Article 207
-
-Les dispositions des trois des travaux forces à derniers alinéas de l'article perpétuité. Les témoins et jurés qui
-
-198 sont en outre applicables. auront allégué une excuse
-
-#### Article 203 reconnue fausse, seront
-
-Tout individu qui, même condamnés, outre les sans armes et sans qu'il en Dans le cas où ces amendes prononcées pour la soit résulté de blessures, aura violences n'auraient pas non-comparution, à un frappé un magistrat dans causé d'effusion de sang, emprisonnement d'un mois à l'exercice de ses fonctions ou blessures ou maladie, les trois mois. à l'occasion de cet exercice, coups seront punis d'un ou commis toute autre emprisonnement de cinq à dix Paragraphe IV violence ou voie de fait ans, s'ils ont été portés avec Evasion de détenus envers lui dans les mêmes préméditation ou guet-apens, circonstances, sera puni d'un Article 208 emprisonnement de deux à Article 204
-
-Toutes les fois qu'une cinq ans, Si les coups ont été portés évasion de détenus aura lieu, Le maximum de cette ou les blessures faites à un les huissiers, les peine sera toujours prononcé des fonctionnaires ou agents commandants en chef ou en si la voie de fait a eu lieu à désignés aux articles 200 et sous ordre, soit de la l'audience d'une Cour ou d'un 201 dans l'exercice ou à gendarmerie, soit de la force Tribunal, l'occasion de l'exercice de armée servant d'escorte ou leurs fonctions avec intention garnissant les postes, les
-
-Le coupable pourra, en de donner la mort, le concierges, gardiens, outre, dans les deux cas, être coupable sera puni de mort. geôliers, et tous autres préposés à la conduite, au privé des droits mentionnés transport ou à la garde des en l'article 34 du présent détenus, seront punis ainsi
-
-Code pendant cinq ans au qu'il est prévu aux articles moins et dix ans au plus à suivants. compter du jour où il aura subi sa peine et interdit de séjour.
-
-CODE PENAL
-
-Sénégal
-
-#### Article 209 l'évasion y seront parvenus Ils subiront cette peine
-
-en corrompant les gardiens immédiatement après
-
-Si l'évasion est due à la ou geôliers, ou de connivence l'expiration de celle qu'ils négligence des préposés à la avec eux, ils seront punis des auront encourue pour le crime garde ou à la conduite du mêmes peines que lesdits ou délit à raison duquel ils détenu, la peine encourue par gardiens et geôliers. étaient détenus ou ceux-ci sera de deux mois à immédiatement après l'arrêt six mois d'emprisonnement.
-
-#### Article 213 ou le jugement qui les aura
-
-acquittés ou renvoyés absous
-
-En cas de connivence, la Si l'évasion avec bris ou dudit crime ou délit. peine encourue sera d'un an violence a été favorisée par à cinq ans d'emprisonnement transmission d'armes, les Sera puni de la même et d'une amende de 100.000 gardiens et conducteurs qui y peine, qui sera subie dans les francs à 1 million de francs; auront participé seront punis mêmes conditions, tout en outre le coupable pourra d'un emprisonnement de cinq détenu transféré dans un être privé des droits à dix ans; les autres établissement sanitaire ou mentionnés en l'article 34 personnes, d'un hospitalier et qui, par un pendant cinq ans au moins et emprisonnement de deux à moyen quelconque, s'en sera dix ans au plus. cinq ans et, obligatoirement, évadé ou aura tenté de s'en de la privation définitive de évader.
-
-Ceux qui, même n'étant tous les droits mentionnés à pas chargés de la garde ou l'article 34. Sera puni de la même de la conduite du détenu peine, qui sera subie dans les auront procuré, facilité ou Article 214 mêmes conditions, tout tenté de procurer ou faciliter condamné qui se sera évadé son évasion ou sa fuite, une Tous ceux qui auront ou aura tenté de s'évader fois l'évasion réalisée, seront convié à l'évasion d'un détenu alors qu'îl était à l'extérieur punis d'un emprisonnement seront solidairement condam- d'un établissement d'un mois à deux ans et d'une nés, à titre de dommages pénitentiaire, ou qu'il était amende de 50.000 à 200.000 intérêts, à tout ce que la soumis au régime de la semifrancs. partie civile du détenu aurait liberté, ou qu'il bénéficiait eu droit d'obtenir contre lui. d'une permission de sortir
+3) By prisoners awaiting cases, to impugn their honor months and may also be trial, accused or convicted. or their delicacy, the one punished by a fine of 20,000 who shall have addressed this to 50,000 francs. outrage to them shall be punished by an imprisonment of one month to two years.
 
 
 This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION PREMIERE
@@ -1309,88 +1163,77 @@ This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > 
 
 If the insult by words has
 
-The penalty applied for taken place at a hearing of a Whoever shall publicly by rebellion by prisoners Court or Tribunal, acts, words or writings, sought accused, defendants or imprisonment shall be from to bring discredit upon an act convicted in relation to two to five years. or judicial decision, under other crimes or offenses, shall conditions such as to be served by them, namely: Article 195 undermine the authority of
+The penalty applied for occurred at the hearing of a Whoever shall publiclyrebellion against prisoners Court or Tribunal, by acts, words or writings, defendants, accused or imprisonment shall be from have sought to bring convicted in relation to two to five years. discredit upon an act or a other crimes or offenses, shall judicial decision, under be served by them, namely: Article 195 conditions likely to undermine the authority of
 
-By those who, on account of The insult committed by justice or its the crimes or offenses which gestures or by threats or by independence, shall be caused their detention, are or sending of any objects with punished by one to six months would be sentenced to a the same intention, and imprisonment and a fine of penalty neither capital nor targeting a magistrate or 20,000 to 100,000 francs or life imprisonment, immediately juror, in the exercise or on by one of these two penalties after the expiration of that the occasion of the exercise of only. penalty; his functions, shall be punished by one month to six The Tribunal may, in
+By those who, by reason of The insult committed by justice or its the crimes or offenses which gestures or by threats or by independence, shall be punished caused their detention, are or sending of any objects with one to six months' would be sentenced to a the same intent, and directed imprisonment and a fine of penalty neither capital nor at a magistrate or juror, in 20,000 to 100,000 francs or perpetual, immediately the exercise of or in with one of these two penalties after the expiration of that connection with the exercise only. penalty; of his duties, shall be punished with one month to six The Court may, in
 
-And by the others, months' imprisonment; and if addition, order that its immediately after the final the insult took place at the decision be posted and judgment or decision which hearing of a Court or published under the conditions acquitted or dismissed them Tribunal, it shall be punished it shall determine at the of the offense for which they by imprisonment of one month expense of the convicted were detained. to two years. person, provided that such expenses shall not exceed the maximum fine provided above.
+And by the others, months' imprisonment; and if addition, order that its immediately after the the insult occurred at the decision be posted and judgment or ruling in final hearing of a Court or published under the conditions appeal which acquitted them Tribunal, it shall be punished it shall determine at the or dismissed them without with imprisonment from one expense of the convicted charge for the matter for month to two years. person without such costs which they were detained. exceeding the maximum fine provided above.
 
-PENAL CODE
+CODE PENAL
 
-Senegal
+Sénégal
 
-The foregoing provisions Article 201 Paragraph III cannot, in any case, be Refusal of a service due Violence or acts of force of legally applied to purely the kind expressed in technical commentaries, nor to Article 200, directed against Article 205 acts, words or writings a ministerial officer, an agent tending towards the review of of the public force or a Any commander, any a conviction. citizen charged with a ministry officer or non-commissioned of public service, if they took officer of the public force who,
+The foregoing provisions Article 201 Paragraph III cannot, in any case, be Refusal of a due service legally applied to purely The violence or acts of technical commentaries, nor to force of the type described in acts, words or writings Article 200, directed against Article 205 tending towards the revision a ministerial officer, an of a conviction. agent of the public force or a citizen charged with a
 
-When the offense has been place while they were after having been legally committed by any means of exercising their ministry or on requisitioned by the public dissemination, the that occasion, shall be administrative or judicial provisions of article 270 of punished by imprisonment of authority, shall have refused or the present Code shall be one month at least and three abstained from deploying the applicable. years at most and a fine of force under his orders, shall
+When the offense has been public service function, if Any commander, any committed by any means of they occurred while they officer or non-commissioned public dissemination, the were exercising their officer of the public force who, provisions of Article 270 of functions or on that occasion, after having been legally this Code shall be applicable. shall be punished with requisitioned by the imprisonment of at least one administrative or judicial month and at most three authority, shall have refused years and a fine of 20,000 to or abstained from deploying
 
 #### Article 199
 
-20,000 to 50,000 francs. be punished by dismissal and imprisonment of one to two
+50,000 francs. the force under his command, shall be punished with Whoever shall have Article 202 dismissal and imprisonment published, before the from one year to two years, intervention of the final or one of these penalties only. judicial decision, If the violence inflicted commentaries tending to upon the officials and agents Article 206 exert pressure on the designated in Articles 200 statements of witnesses or and 201 caused bloodshed, The penal laws and upon the decision of wounds or illness, the penalty regulations relating to investigating or trial courts shall be imprisonment from military conscription shall shall be punished with the three to ten years; if death continue to be enforced. penalties provided for in resulted therefrom, the Article 198. offender shall be punished with hard labor for life. Article 207
 
-Shall be punished by the Article 202 years, or by one of these penalties provided in article penalties only. 198 anyone who shall have If the violence exercised published, before the against the officials and Article 206 intervention of the final agents designated in articles judicial decision, commentaries 200 and 201 has been the The penal laws and tending to exert pressure on cause of bloodshed, injuries regulations relating to the witnesses' statements or or illness, the penalty shall be military conscription shall on the decision of the imprisonment from three to continue to be enforced. investigative or trial courts. ten years; if death has ensued, the offender shall be Article 207
+The provisions of the last three paragraphs of Article
 
-The provisions of the last punished by hard labor for three paragraphs of article life. Witnesses and jurors who
+#### Article 203 Witnesses and jurors who
 
-198 are furthermore applicable. shall have alleged a false
+198 are additionally applicable. shall have alleged an excuse found to be false, shall be
 
-#### Article 203 excuse, shall be
+Any individual who, even In the case where such sentenced, in addition to the without weapons and without violence did not cause fines imposed for non-any resulting injuries, shall bloodshed, wounds or illness, appearance, to imprisonment have struck a magistrate in the blows shall be punished from one month to three the exercise of his duties or with imprisonment from five months. in connection with that to ten years, if they were exercise, or committed any inflicted with premeditation Paragraph IV other violence or assault or ambush. Escape of detainees against him in the same circumstances, shall be Article 204 Article 208 punished with imprisonment from two to five years. If the blows were inflicted Whenever an escape of The maximum of this or the wounds inflicted upon detainees occurs, the bailiffs, penalty shall always be one of the officials or agents the commanders-in-chief or imposed if the assault designated in Articles 200 subordinate commanders, occurred at the hearing of a and 201 in the exercise of or either of the gendarmerie or Court or Tribunal. in connection with the of the armed force serving as exercise of their duties with escort or garrisoning the
 
-Any individual who, even sentenced, in addition to the without weapons and without In the event that such fines imposed for noninjuries having resulted violence did not cause appearance, to therefrom, shall have struck bloodshed, injuries or illness, imprisonment of one month to a magistrate in the exercise the blows shall be punished three months. of his functions or on the by imprisonment of five to occasion of that exercise, or ten years, if they were Paragraph IV committed any other violence inflicted with premeditation Escape of detainees or act of force against him or ambush, under the same circumstances, Article 208 shall be punished by Article 204
+The offender may, in intent to kill, the offender posts, the concierges, addition, in both cases, be shall be punished with death. custodians, jailers, and all deprived of the rights other persons assigned to the mentioned in Article 34 of conduct, transport or custody this Code for at least five of detainees, shall be years and at most ten years punished as provided in the from the day he has served following articles. his sentence and prohibited from residing in certain areas.
 
-Whenever an escape of imprisonment of two to five detainees shall take place, years, If the blows were inflicted the bailiffs, commanders in The maximum of this or injuries caused to one of chief or subordinate penalty shall always be the officials or agents commanders, whether of the imposed if the act of force designated in articles 200 and gendarmerie or of the armed took place at a hearing of a 201 in the exercise or on the force serving as escort or Court or Tribunal, occasion of the exercise of manning the posts, the their functions with intent to caretakers, guards, jailers,
+CODE PENAL
 
-The offender may, in give death, the offender shall and all other persons addition, in both cases, be be punished by death. assigned to the custody, deprived of the rights transport or guarding of mentioned in article 34 of the detainees, shall be punished as
+Sénégal
 
-present Code for five years at provided in the following least and ten years at most articles. from the day on which he shall have served his sentence and prohibited from residence.
+#### Article 209 the escape succeeded by They shall serve this penalty
 
-PENAL CODE
+corrupting the guards or immediately after If the escape is due to the jailers, or in collusion with the expiration of that which negligence of those assigned them, they shall be punished they incurred for the crime to custody or to the conduct with the same penalties as or offense by reason of which of the detainee, the penalty said guards and jailers. they were detained or incurred by them shall be from two months to six months' imprisonment.
 
-Senegal
+#### Article 213 immediately after the judgment or ruling which
 
-#### Article 209 the escape shall have They shall serve this penalty
+acquitted them or dismissed
 
-succeeded by corrupting the immediately after the
+In case of collusion, the If the escape with them without charge for the penalty incurred shall be breaking or violence was said crime or offense. from one year to five years' facilitated by transmission of imprisonment and a fine of weapons, the guards and Shall be punished with the 100,000 francs to 1 million conductors who participated same penalty, which shall be francs; in addition the therein shall be punished served under the same offender may be deprived of with imprisonment from five conditions, any detainee the rights mentioned in to ten years; other persons, transferred to a medical or Article 34 for at least five with imprisonment from two hospital facility and who, by years and at most ten years. to five years and, any means, escaped or mandatorily, with definitive attempted to escape therefrom.
 
-If the escape is due to the guards or jailers, or in expiration of the penalty they negligence of those assigned connivance with them, they shall have incurred for the to the custody or to the shall be punished by the same crime or offense on account conduct of the detainee, the penalties as said guards and of which they were detained penalty incurred by the latter jailers. or immediately after the shall be two months to six judgment or decision which months' imprisonment.
-
-#### Article 213 shall have acquitted or
-
-dismissed them of the said
-
-In the event of connivance, If escape with breaking or crime or offense. the penalty incurred shall be violence has been facilitated one to five years' by transmission of weapons, Shall be punished by the imprisonment and a fine of the guards and conductors who same penalty, which shall be 100,000 francs to 1 million shall have participated served under the same francs; in addition the therein shall be punished by conditions, any detainee offender may be deprived of imprisonment of five to ten transferred to a health or the rights mentioned in years; other persons, by hospital establishment and article 34 for five years at imprisonment of two to five who, by any means, shall have least and ten years at most. years and, mandatorily, by escaped or attempted to permanent deprivation of all escape therefrom.
-
-Those who, even though not the rights mentioned in charged with the custody or article 34. Shall be punished by the conduct of the detainee, same penalty, which shall be shall have provided, Article 214 served under the same facilitated or attempted to conditions, any convicted provide or facilitate his All those who shall have person who shall have escape or flight, once the incited the escape of a escaped or attempted to escape has been carried out, detainee shall be jointly and escape while he was outside a shall be punished by severally sentenced, by way penal establishment, or while imprisonment of one month to of damages and interest, to he was subject to the two years and a fine of 50,000 all that the civil party of the semi-liberty regime, or while to 200,000 francs. detainee would have been he was benefiting from entitled to obtain against him. permission to leave
-
-
-This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION PREMIERE
+Those who, even not deprivation of all the rights being charged with the mentioned in Article 34. Shall be punished with the custody or conduct of the same penalty, which shall be detainee, shall have procured, Article 214 served under the same facilitated or attempted to conditions, any convicted procure or facilitate his All those who shall have person who escaped or escape or flight, once the incited the escape of a attempted to escape while he escape is completed, shall be detainee shall be jointly was outside a penitentiary punished with imprisonment sentenced, as damages, to all facility, or who was subject to from one month to two years that the civil party of the the semi-liberty regime, or and a fine of 50,000 to detainee would have been who benefited from leave 200,000 francs. entitled to obtain against him. permission
 
 #### Article 211 of an establishment
 
 #### Article 215 penitentiary.
 
-If the escape took place or was attempted with violence or Detainees who have broken out of prison, those who have escaped or who have attempted to Article 216 favored it by providing escape, by breaking instruments to carry it out prison or by violence, shall, for The above penalties shall be this act alone, be punished by established against the punished by imprisonment of imprisonment of six months conductors or guards six months to three years and at least, which may be in case of negligence only, a fine of 50,000 to extended up to a penalty equal shall cease when the 200,000 francs, all without to that for which they escaped persons are recaptured prejudice to the heavier were detained, or, if they or surrender, provided that penalties provided in the were held in preventive this occurs within four months preceding articles. detention, to that of the escape and that they are attached by law to not arrested for other
+If the escape took place or was attempted with violence or Detainees who have broken prison, those who have escaped or who have attempted to Article 216 have facilitated it by breaking from prison by providing instruments or by violence, shall, for The aforementioned penalties suitable for carrying it out shall be for this act alone, punished by established against the punished by imprisonment imprisonment of six months drivers or guards of six months to three years and at least, which may be in case of negligence a fine of 50,000 to increased up to a penalty equal only, shall cease when 200,000 francs, all without to that for which they the escapees are recaptured or prejudice to the more severe were detained, or, if they surrendered, provided that this penalties provided in the were detained be within four months of preceding articles. preventively, to that the escape and that they are attached by law to not arrested for other
 
-The guilty parties may, the charge which motivated crimes or offenses committed in addition, be deprived of the detention, without it being subsequently. rights mentioned in Article able, in either case, to 34 for at least five years exceed ten years No proceedings shall be and at most ten years from imprisonment; all without brought against those who the day they have served their prejudice to heavier have attempted to procure or sentence. penalties they could have facilitate an escape if, before
+The guilty parties may, the charge that motivated the crimes or offenses committed in addition, be deprived of the detention, without it being subsequently. rights mentioned in Article able, in either case, 34 for a minimum of five years to exceed ten years No proceedings shall take and a maximum of ten years of imprisonment; all without place against those who have from the day they have served prejudice to the more severe attempted to procure or facilitate their sentence. penalties they could have an escape if, before it
 
-#### Article 212 incurred for other crimes it was carried out, they
+#### Article 212 or offenses they might have was carried out, they gave
 
-or offenses they would have disclosed the plan to the When third parties who committed in their acts of administrative or judicial have procured or facilitated violence. authorities and revealed the
+committed in their violence. notice of the plan
+
+When third parties who to the administrative have procured or facilitated authorities revealed its authors. or judicial authorities and
 
 CODE PENAL
 
 Senegal
 
-#### Article 217 six months to two years a fine of 20,000 to 150,000
+#### Article 217 six months to two years fine of 20,000 to 150,000
 
 imprisonment. francs.
 
-Without prejudice to the application, where appropriate, Article 219 Article 223 of the heavier penalties set forth in the preceding articles, Any person who has Anyone who has been guilty shall be punished by deliberately broken or of the removals, imprisonment from one month attempted to break seals withdrawals or destructions to six months anyone who affixed or mentioned in the preceding has participated in the in irregular conditions, article shall be punished by breaking of seals or delivered or caused to reach imprisonment of two to in the attempted breaking of or attempted to deliver or five years. seals shall be punished by cause to reach a detainee, in imprisonment of one to three If the offense is that of any place whatsoever, sums years. the depositary himself, he of money, shall be punished by correspondences, or any If it is the guardian imprisonment of five to ten objects whatsoever. himself who has broken the years. seals or participated in the
+Without prejudice to the application, as the case may be, Article 219 Article 223 of the more severe penalties set forth in the preceding articles, Whoever has, with Whoever has been guilty shall be punished by intent, broken or attempted to of the removals, imprisonment from one month to break seals affixed or withdrawals or destructions six months whoever has participated in the breaking of seals or mentioned in the preceding article, shall be punished by under irregular conditions, in the attempt to break imprisonment of two years delivered or caused to be seals shall be punished by to five years. delivered or attempted to imprisonment from one to deliver or cause to be three years. If the offense is committed delivered to a detainee, in by the depositary himself, he whatever place it may be, If it is the guardian shall be punished by sums of money, himself who broke the seals imprisonment of five to ten correspondences, or any or participated in the breaking years. objects whatsoever. of seals, he shall be punished by imprisonment of two to The attempt of the offense The exit or attempted five years. shall be punished as the irregular exit of sums of offense itself. money, correspondences or He may, in addition, be any objects whatsoever, shall deprived of the rights Article 224 be punished by the same mentioned in Article 34 for penalties. five years at least and ten If the breaking of seals,
 
-The exit or attempted breaking of seals, he shall be The attempt of the offense irregular exit of sums of punished by imprisonment of shall be punished as the money, correspondences or two to five years. offense itself. any objects whatsoever, shall be punished by the same He may, in addition, be penalties. deprived of the rights Article 224 mentioned in Article 34 for
+The acts referred to in the years at most from the day he removals, withdrawals preceding paragraphs shall be has served his sentence. or destructions of documents considered as accomplished have been committed with under irregular conditions if Article 220 violence against persons, the they were committed in penalty shall be, against any violation of a regulation In the cases provided for person, that of emanating from the in the preceding article, the imprisonment of five to ten management of the guilty party shall be years, without prejudice to penitentiary administration or sentenced to a fine of 20,000 more severe penalties, if approved by it. to 250,000 francs. applicable, according to the nature of other
 
-The acts referred to in the five years at least and ten If the breaking of seals, preceding paragraphs shall be years at most from the day he the removals, withdrawals considered as having been has served his sentence. or destructions of documents committed in irregular have been committed with conditions if they were Article 220 violence against persons, the committed in violation of a penalty shall, against any regulation emanating from the In the cases provided for person, be that of direction of the penitentiary in the preceding article, the imprisonment of five to ten administration or approved by guilty party shall be years, without prejudice to it. sentenced to a fine of 20,000 heavier penalties, if to 250,000 francs. applicable, according to the
-
-If the guilty party is one nature of the other Article 221 of the persons designated in crimes that may be joined to Article 208 or a person Paragraph VI it. authorized by his functions to Any theft committed by approach detainees in any Degradation of property means of breaking seals shall capacity whatsoever, the belonging to the State or be punished as theft penalty with regard to him affecting public committed by means of shall be imprisonment of six property breaking and entering. months to two years.
+If the guilty party is one Article 221 crimes that may be joined of the persons designated in thereto. Article 208 or a person Paragraph VI authorized by their functions Any theft committed by Degradation of property to approach the detainees in means of breaking seals shall belonging to the State or any capacity whatsoever, the be punished as theft affecting public penalty with regard to them committed by means of property shall be imprisonment of breaking and entering. six months to two years.
 
 #### Article 222 (Law No. 74-54 of
 
@@ -1402,109 +1245,111 @@ As for removals,
 
 destructions and withdrawals
 
-Breaking of seals and Article 225 of documents or criminal removal of documents proceedings, or other Without prejudice to the papers, registers, acts and heavier penalties provided by
+Breaking of seals and Article 225 of documents or criminal removal of documents in proceedings, or other Without prejudice to the public depositories papers, registers, acts and more severe penalties
 
-#### Article 218 effects, contained in the the present code or by
+#### Article 218 effects, contained in the provided by this code or by
 
-archives, clerk's offices or special laws, shall be When seals affixed, either public depositories or punished by imprisonment of by order of the Government entrusted to a public two to five years and a fine or pursuant to a court order depositary in that which may not exceed one rendered in any matter capacity, the penalties quarter of the damages and whatsoever, have been broken, shall be against court clerks, compensation, nor in any case the guardians shall be archivists, notaries or other be less than 100,000 francs, punished, for simple negligent depositaries, of anyone who has voluntarily negligence, by three months to one year destroyed or damaged
+archives, registry offices or special laws, shall be When seals affixed, public depositories or punished by imprisonment either by order of the delivered to a public from two to five years and a Government, or following a depositary in that capacity, fine which may not exceed court order issued in any the penalties shall be one quarter of the matter whatsoever, have been against clerks, archivists, restrictions and indemnities, broken, the guardians shall notaries or other negligent nor in any case be less than be punished, for simple depositaries, from three 100,000 francs, whoever has negligence, of months to one year intentionally destroyed or imprisonment and a fine of degraded
 
 CODE PENAL
 
-Senegal immovable property made use of or claimed 50,000 francs any person belonging to the State or to a legally regulated who, in a public or any other public community. profession, either an authentic act or in an official diploma, or in an Shall be punished by the administrative document same penalties, anyone who Quality of which the intended for the public has voluntarily destroyed or conditions of attribution authority, and outside cases damaged pipes or have been fixed by the where the regulations in installations of any nature authority, or a quality force authorize him to sign serving for water supply, whose attribution has been these acts or documents under electrical or telephone established by an act of a borrowed civil status, has installations, monuments and public authority. not taken the patronymic statues or other objects of name which is legally his. any nature intended for Shall be punished by a fine public utility or of 20,000 to 100,000 francs, The Court may order that decoration when they have anyone who, without right and its decision be published in been erected by the public in order to attribute an full or by extracts in the authority or with its honorary distinction to newspapers it designates, and authorization. himself, has publicly taken a posted in the places it title, changed, altered or indicates, all at the expense
+Senegal immovable property made use or claimed 50,000 francs any person belonging to the State or to any to a legally regulated who, in a public or other public authority. profession, either of an authentic act or in an official diploma, or of a administrative document
 
-The penalties provided in modified the name assigned of the convicted person, the preceding paragraphs are to him by civil status doubled when the damages records. The Court shall order the resulting from the damage mention of the judgment in committed exceed 500,000 The Court shall order the the margin of authentic acts francs. mention of the judgment in or civil status records in the margin of authentic acts which the title has been
+Shall be punished by the quality whose conditions intended for the public same penalties, whoever has of attribution have been authority, and except in intentionally destroyed or fixed by the authority, or of cases where the regulations degraded pipelines or a quality whose attribution in force authorize them to installations of any nature has been recorded by an act sign such acts or documents serving for water supply, of the public authority. under a borrowed civil electrical or telephone status, has not taken the installations, monuments and Shall be punished by a fine surname that is legally statues or other objects of of 20,000 to 100,000 francs, theirs. any nature intended for whoever, without right and public utility or with a view to attributing The Court may order that decoration when they have to himself an honorary its decision be published in been erected by public distinction, has publicly whole or in extracts in the authority or with its taken a title, changed, newspapers it designates, and authorization. altered or modified the posted in the places it name assigned to him by the indicates, all at the expense
+
+The penalties provided in civil status records. of the convicted person, the preceding paragraphs are doubled when the damages The Court shall order the resulting from the damage mention of the judgment in committed exceed 500,000 the margin of authentic acts Paragraph VIII francs. or civil status records in Obstruction of the free which the title was exercise of worship
 
 ##### Paragraph VII
 
-or civil status records in improperly taken and the which the title has been name altered.
-
-Usurpation of titles or improperly taken and the functions name altered. In all cases provided for
+improperly taken and the name altered.
 
 #### Article 230
 
-by the present article, the In all cases provided for Any private person who, by by the present article, the acts of violence or
+Usurpation of titles or functions In all cases provided for Any private individual who,
 
-##### Paragraph VIII
+by this article, the by acts of violence or
 
-Obstruction of the free exercise of worship
+#### Article 226 Court may order threats, forced or
 
-#### Article 226 The Court may order threats, shall have compelled or
+the full or partial prevented one or more
 
-the full insertion or by prevented one or more
-
-Whoever, without title, shall excerpt of the judgment in the persons from exercising one of have interfered in newspapers it shall designate. the authorized religions, public, civil or attending the exercise of that military functions, or shall have All at the expense of the religion, celebrating certain performed an act of one of condemned party. festivals, observing certain these functions, shall be days of rest, and, punished by imprisonment of consequently, two to five years, without Article 228 opening or closing prejudice to the penalty for workshops, shops or forgery if the act bears the Will be punished by a fine stores, and doing or character of that offense. of 25,000 to 150,000 francs and leaving certain work, shall may be punished by be punished, for this fact alone, imprisonment of one month to by a one year
+Whoever, without title, extract of the judgment in persons from exercising one of has interfered in the newspapers it designates. the authorized forms of public functions, civil or worship, from attending the military, or has performed exercise of such worship, from an act of The whole at the expense of celebrating certain feasts, one of these functions, shall the convicted. from observing certain days of be punished by imprisonment rest, and, consequently, of two to five years, without Article 228 from opening or closing prejudice to the penalty for workshops, shops or forgery if the act bears the Shall be punished by a fine stores, and from performing character of of 25,000 to 150,000 francs or quitting certain work, shall this offense. and may be by imprisonment be punished, for this fact of one month to one year alone, by a
 
 #### Article 227 fine of 20,000 to 50,000
 
-Whoever shall have publicly francs and
+whoever has publicly francs and
 
-Any person who shall have worn a costume presenting publicly worn a a resemblance of such nature imprisonment of one month to costume, a uniform or a as to cause confusion in the three months. decoration which did not public mind with the uniform belong to him or her, shall be of a State body as defined by a punished by imprisonment of regulatory text. Article 231 six months to two years and a fine of 20,000 to 100,000 Those who shall have francs (Law No. 77-33 of 22 Article 229 prevented, delayed or February 1977). interrupted the exercises of a
+Any person who has worn a costume bearing imprisonment of one month to publicly worn a a resemblance of such nature three months. costume, uniform or as to cause confusion in the decoration which did not public mind with Article 231 belong to them, shall be the uniform of a State body punished by imprisonment as defined by regulatory of six Those who have prevented, months to two years and a text. delayed or interrupted the fine of 20,000 to 100,000 exercises of a form of worship francs (Law No. 77-33 of 22 Article 229 by disturbances or disorders February 1977). caused in the temple or other
 
-Without prejudice to the religion by disturbances or Will be punished by the same application of more serious disorders caused in the temple penalties whoever, without penalties if applicable, shall be or other place intended for or fulfilling the required punished by a fine of 20,000 to currently serving for these conditions, shall have 75,000 francs, and exercises, shall be punished
+Without prejudice to place
+
+Shall be punished by the the application of more intended for or currently same severe penalties if used for these exercises, penalties whoever, without applicable, shall be punished shall be punished by a fine fulfilling the required by a fine of 20,000 to of 20,000 to 75,000 francs, conditions, has and
 
 CODE PENAL
 
-Sénégal by imprisonment of having as object the purchase member of the National Order, two to six months. or sale of human bones with mention of his or her or shall have engaged in capacity, in any publicity
+Sénégal by imprisonment of purchased or sold member of the National two to six months. human remains Order, with mention of their or engaged in capacity, in
 
-#### Article 232 practices of witchcraft, magic made in the interest of the or charlatanism likely to enterprise which they direct or
+#### Article 232 practices of sorcery, any publicity made in
 
-Any person who shall have, disturb public order and to which they propose to found. in any manner, profaned: harm persons or property.
+magic or charlatanism the interest of the enterprise
 
-The same penalties shall be 1) Places intended for or applicable to all bankers or currently serving for the solicitors who shall have exercise of a religion; Paragraph IX made use of the publicity Irregular use of titles provided for above.
+Any person who has, in likely to disturb they manage or propose any manner, profaned: public order and to harm to establish. persons or property.
 
-2) Objects of a religion, in the places indicated above, Article 235 Article 237 shall be punished by a fine of 20,000 to 100,000 francs and Will be punished by Will be punished by a fine imprisonment of three months imprisonment of one to six of 50,000 to 500,000 francs, to one year. months and a fine of 200,000 persons exercising the to 1,000,000 francs or by only profession of business agent or
+1) Places intended for or The same penalties shall currently used for be applicable to all the exercise of worship; Paragraph IX bankers or canvassers Irregular use of titles who have made use of the
 
-#### Article 233 one of these two penalties, the legal advisor who shall have
+2) Objects of worship, in publicity provided for above. the places indicated above, Article 235 shall be punished by a Article 237 fine of 20,000 to 100,000 Shall be punished by francs and Shall be punished by a imprisonment of one to six fine of 50,000 to 500,000 imprisonment of three months and a fine of francs, persons months to one year. 200,000 to 1,000,000 practicing the profession of
 
-founders, directors or caused or allowed to appear Whoever shall have managers of companies or their capacity as honorary outraged a minister of a establishments with a magistrate, former magistrate, religion, in the exercise of his commercial, industrial or honorary lawyer, former or her functions, shall be financial object, who shall lawyer, honorary public or punished by a fine of 20,000 have caused or allowed to ministerial officer, former to 50,000 francs and appear the name of a member honorary public or ministerial imprisonment of six months to of the Government or of a officer, former public or two years. parliamentarian or of a ministerial officer, former member of the Economic and authorized representative, on
+#### Article 233 francs or by one of these business agent or legal
 
-Whoever shall have struck a Social Council, with mention all prospectuses, minister of a religion, in the of his or her capacity, in any announcements, tracts, exercise of his or her publicity made in the interest advertisements, plaques, functions, shall be punished of the enterprise which they letterheads, mandates and in by imprisonment of two to direct or which they propose general on all documents or five years. to found. writings whatsoever used in the context of their activity.
+two penalties only, the counsel who have caused or
 
-#### Article 233 bis
+Whoever has outraged a founders, directors or allowed to appear their minister of worship, in managers of companies or capacity as honorary the exercise of their establishments with a magistrate, former functions, shall be punished commercial, industrial or magistrate, honorary lawyer, by a fine of 20,000 to 50,000 financial purpose, who have former lawyer, honorary francs and imprisonment of caused or allowed to appear public or ministerial six months to two years. the name of a officer, former honorary member of the Government public or ministerial
 
-In case of recidivism, the It is prohibited under the
+Whoever has struck a or of a parliamentarian or a officer, former public or minister of worship, in member of the Economic and ministerial officer, former the exercise of their Social Council, with approved agent, on all functions, shall be punished mention of their capacity, in prospectuses, by imprisonment of two any publicity made in advertisements, tracts, years to five years. the interest of the enterprise advertisements, plaques, they manage or propose letterheads,
 
-Whoever shall have, by one penalties provided for above same conditions and under the of the means provided for in may be increased to one year same penalties to claim Article 248, provoked or of imprisonment and 2,000,000 professional diplomas attempted to provoke acts of francs fine. allowing access to the intolerance between persons functions of lawyer, public or of different religions or ministerial officer. religious sects, shall be Article 236 punished by a fine of 50,000 In case of recidivism, the to 500,000 francs and Will be punished by the penalty provided for above imprisonment of six months to penalties provided for in the may be doubled. two years. preceding article the founders, directors or managers of
+#### Article 233 bis to establish. orders and in general on
 
-#### Article 234 companies or establishments
+all documents or writings
 
-with a commercial, industrial
+Whoever has, by one In case of recidivism, the of any kind used in the of the means provided for in penalties provided for above context of their activity. Article 248, provoked or may be increased to one year attempted to provoke acts of imprisonment and to It is prohibited under the of intolerance between 2,000,000 francs same conditions and under persons of different fine. the same penalties to claim religions or religious sects, professional diplomas shall be punished by a fine Article 236 permitting access to the of 50,000 to 500,000 francs functions of lawyer, public and imprisonment of six Shall be punished by the or ministerial officer. months to two years. penalties provided for in the preceding article In case of recidivism, the
 
-Will be punished by or financial object who shall imprisonment of one to five have caused or allowed to years and a fine of 20,000 to appear the name of a former 100,000 francs or by only one member of the Government, of of these two penalties, a public official or former whoever shall have public official, of a participated in a commercial magistrate or former transaction magistrate, or of a
+#### Article 234 the founders, directors or penalty provided for above
+
+managers of companies or may be doubled.
+
+Shall be punished by establishments with a imprisonment of one to five commercial, industrial or years and a fine of 20,000 to financial purpose who have 100,000 francs or by one of caused or allowed to appear these two penalties only, the name of a former whoever has participated in member of the a commercial transaction Government, of a civil servant or former
 
 CODE PENAL
 
 Sénégal
 
-## SECTION V for a period of five to ten religious purposes does not
+## SECTION V for a period of five to religious activities does not
 
-CRIMINAL ASSOCIATION, years. constitute an act of
+ASSOCIATION OF ten years. constitute an act of
 
-VAGRANCY AND begging.
+CRIMINALS, begging.
 
-BEGGING However, the provisions contained in paragraph 2 of (Law No. 75-77 of
+VAGRANCY AND However, applicable BEGGING (Law No. 75-77 of to the person guilty of the 9 July 1975) acts provided for by this
 
-##### Paragraph premier Article 239 shall be applicable July 9, 1975)
+##### Paragraph I article, the provisions Any act of begging is
 
-Criminal association to the perpetrator of the acts provided for by this article. Any act of begging is
+Association of criminals contained in paragraph 2 of punishable by imprisonment Article 239. of three months to six
 
-#### Article 238 punishable by imprisonment
+#### Article 238 months.
 
-Paragraph II of three months to six
+Paragraph II
 
-Any association formed, Vagrancy months.
+Any association formed, Vagrancy Shall be punished by the whatever its duration or the same penalty those who number of its members, Article 241 allow minors under twenty-any agreement established one years subject to their for the purpose of preparing Vagrancy is an authority to beg. or committing one or more offense. crimes against persons Article 242 or property, constitutes All beggars who have a crime against the public Article 242 used threats or entered, peace. without permission of
 
-whatever its duration or the number of its members, any Article 241 Will be punished by the same agreement established for the penalty those who shall allow purpose of preparing or Vagrancy is an offense. minors of twenty-one years committing one or more subject to their authority to crimes against persons or beg. property, shall constitute a Article 242 crime against the public peace. All beggars who shall have
+Vagrants or persons the occupant or persons of
 
-Vagrants or persons of no used threats or shall have
+#### Article 239 without means are those who his household, either into a
 
-#### Article 239 fixed abode are those who entered, without permission
+have neither fixed domicile, dwelling, or into an
 
-have neither fixed domicile of the occupant or persons of Will be punished by hard nor means of subsistence, and his or her household, either labor for a term of ten to who do not habitually into a dwelling or into an twenty years whoever shall exercise any trade or enclosure or dependency; have joined an association profession. formed or shall have Or who shall feign sores or participated in an agreement Article 243 infirmities; established for the purpose specified in the preceding Vagrants or persons of no Or who shall beg in a article. fixed abode who shall have group, unless they are been legally declared as such husband and wife, father or
+Shall be punished by nor means of subsistence, enclosure or outbuilding; hard labor for a term of ten and who do not habitually to twenty years whoever has exercise either trade or Or who feign sores or joined an association profession. infirmities; formed or participated in an agreement established for Article 243 Or who beg in groups, the purpose specified in the unless it be husband and preceding article. Vagrants or persons wife, father or mother and without means who have their young children, the
 
-Persons who shall have shall be punished, for this mother and their young made themselves guilty of the fact alone, by one to three children, a blind person and crime mentioned in this months' imprisonment. his or her guide, shall be article shall be exempt from punished by imprisonment of penalty if, before any Article 244 six months to two years. prosecution, they have revealed to the constituted Persons declared vagrants Common provisions authorities the agreement by judgment may, if they are regarding vagrants and established or made known foreigners, be conducted, by beggars the existence of the orders of the Government, out
-
-This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION PREMIERE
+Persons who have been legally declared as such blind person and their rendered guilty of the shall be punished, for this guide, shall be punished by crime mentioned in this fact alone, by one month to imprisonment of six article shall be exempt from three months imprisonment. months to two years. penalty if, before any prosecution, they have Article 244 Common provisions revealed to the constituted applicable to vagrants and authorities the agreement Individuals declared beggars established or made known vagrants by judgment the existence may, if they are foreigners, be conducted, by orders of the Government, outside the
 
 #### Article 246
 
@@ -1512,85 +1357,89 @@ of the association. territory of the Republic.
 
 Any beggar or
 
-#### Article 240 If they are claimed by vagabond who has been seized
+#### Article 240 If they are claimed by vagrant who has been seized
 
 their Government, this disguised in any
 
-Shall be punished by hard measure may be taken manner whatsoever, labor for a term of ten to even before the expiration twenty years whoever has of their sentence.
+Shall be punished with measure may intervene manner whatsoever, hard labor for a term of ten to twenty even before the expiration of years anyone who has their sentence.
 
-Or carrying arms, although knowingly and voluntarily he has not used or threatened, aided the perpetrators of
+Or carrying weapons, although knowingly and voluntarily he has neither used nor threatened, favored the perpetrators of the
 
-##### Paragraphe III
+##### Paragraph III
 
-the crimes provided for in Article 238
+crimes provided for in article 238
 
-Begging Or equipped with files, by providing them with picklocks or other instruments of crime, means Article 245 instruments suitable either for correspondence, lodging committing thefts or or meeting place. Begging is prohibited. other offenses, or to The act of soliciting alms provide him with the means to
+Begging Or equipped with files, by providing them with hooks or other instruments of crime, means Article 245 instruments proper either to of correspondence, lodging commit thefts or or place of meeting. Begging is prohibited. other offenses, or to him The act of soliciting alms provide the means to
 
-The guilty party may in on the days, in the places and enter houses, addition be subject to under the conditions shall be punished by two to five years banishment from residence consecrated by traditions of imprisonment.
+The guilty party may in on the days, in the places and enter houses, addition be subjected to under the conditions shall be punished with two to five years prohibition from residence established by traditions of imprisonment.
 
 PENAL CODE
 
 Senegal
 
-#### Article 247 distribution of writings or punishable by imprisonment
+#### Article 247 distribution of writings or punished with imprisonment
 
 of images of all kinds, of one to five years and a
 
-Any beggar or speeches, songs, cries or fine of 20,000 to 300,000 vagabond who has exercised threats uttered in places or francs. or attempted to exercise any public meetings, and act of violence whatsoever generally any technical Article 252 against persons shall be process intended to reach punished by imprisonment of the public. Shall be punished by two to five years, without imprisonment of one to three prejudice to stronger years and a fine of penalties, if appropriate, by Paragraphe premier 20,000 to 200,000 francs, reason of the nature and Provocation to crimes and those who, by one of the means circumstances of the offenses set forth in Article 248, violence. shall have made the apology of a
+Any beggar or the speeches, songs, cries or fine of 20,000 to 300,000 vagrant who has committed or threats uttered in francs. attempted to commit any act places or public meetings, and of violence whatsoever generally any process Article 252 against persons shall be technical intended to reach punished with imprisonment of the public. Shall be punished with two to five years, without imprisonment of one to three prejudice to heavier penalties years and a fine of if warranted, by reason of the Paragraph one 20,000 to 200,000 francs, nature and circumstances of Provocation to crimes and those who, by one of the means the violence. offenses stated in article 248, have committed the apology of a
 
-If the beggar or Article 249 crime or an offense. vagabond who has exercised or attempted to exercise Shall be punished as Article 253 violence was found, in accomplices of an action addition, in one of the characterized as a crime or All religious cries and songs circumstances expressed by offense those who, by one of uttered in places or public Article 246, he shall be the means referred to in meetings shall be punished punished by imprisonment of Article 248, shall have by imprisonment of two five to ten years. directly provoked the
+If the beggar or the Article 249 crime or an offense. vagrant who has committed or attempted to commit violence Shall be punished as Article 253 was found, moreover, in accomplices to an action one of the circumstances classified as a crime or offense those All cries and songs expressed by article 246, he who, by one of the means referred religious uttered in shall be punished with imprison- to in article 248, have places or public meetings ment of five to ten years. directly provoked the perpetrator shall be punished with or perpetrators to commit imprisonment of two
 
 #### Article 247 bis said action, if the provocation months to six months and a
 
-has been followed by effect. fine of 20,000 to 60,000
+a été suivie d'effet. fine of 20,000 to 60,000
 
-(Loi n° 67-12 du francs, or one of these
+(Law No. 67-12 of francs, or one of these
 
-29 novembre 1967) This provision shall also two penalties only. apply when
+29 November 1967) This provision shall be two penalties only.
 
-Any beggar or the provocation has been Paragraphe Il vagabond is obligatorily followed only by an attempt Offenses against the public sentenced to banishment from at a punishable offense. thing residence under the conditions and reservations Article 250 Article 254 established by Article 36.
+Any beggar or également applicable lorsque
 
-Those who, by one of (Loi n° 77-87 du
+vagrant is mandatorily la provocation n'aura été Paragraph Il condemned to prohibition from suivie que d'une tentative Offenses against the public residence under the conditions and d'infraction punissable. thing subject to the reservations fixed by Article 250 Article 254 article 36.
 
-In case of recidivism, the means set forth in Article 10 août 1977) the application of the 248 shall have directly provisions of Article 433 of provoked either a crime or The offense to the President the Penal Code may not result an offense, shall be punished, of the Republic by one of the in the substitution of a fine if this provocation has not means set forth in Article for imprisonment nor the been followed by effect, by 248 is punished by reduction of the one year to five years imprisonment of six months imprisonment below the imprisonment and a fine of to two years and a fine of minimum of the penalty 25,000 to 500,000 francs. 1 00,000 to 1,500,000 incurred under Articles francs or one of these 243, 245, 246 and 247. two penalties only.
+Ceux qui, par l'un des (Law No. 77-87 of
+
+In case of recidivism, moyens énoncés en l'article 10 August 1977) the application of the provisions 248 auront directement of article 433 of the Penal Code provoqué soit à un crime, soit L'offense au Président de may not entail either the à un délit, seront punis, dans la République par l'un des substitution of the fine for le cas où cette provocation moyens énoncés dans l'article imprisonment nor the n'aura pas été suivie d'effet, 248 est punie d'un reduction of imprisonment d'un an à cinq ans emprisonnement de six mois below the d'emprisonnement et de à deux ans et d'une amende minimum of the penalty 25.000 à 500.000 francs de 1 00.000 à 1.500.000 incurred under d'amende. francs ou de l'une de ces articles 243, 245, 246 and 247. deux peines seulement.
 
 #### Article 251
 
-## SECTION VI The penalties provided for in
+## SECTION VI Les peines prévues à
 
-OFFENSES COMMITTED Any provocation by one of the preceding paragraph are BY ALL MEANS OF the means set forth in Article applicable to the offense PUBLIC DIFFUSION 248 addressed to military against the person who personnel, gendarmes or exercises all or part of the
+OFFENSES Toute provocation par l'un l'alinéa précédent sont COMMITTED BY ANY des moyens énoncés en applicables à l'offense à la MEANS OF PUBLIC l'article 248 adressée à des personne qui exerce tout ou DISSEMINATION militaires, gendarmes ou partie des prérogatives du gardes républicains, dans le Président de la République.
 
-#### Article 248 republican guards, for the prerogatives of the President
+#### Article 248 but de les détourner de leurs
 
-purpose of diverting them of the Republic.
+devoirs militaires et de Article 255
 
-Shall be considered as from their military duties means of public diffusion: and from the obedience they Article 255 publication, broadcasting, owe to their superiors in disclosure or radio broadcasting, television, everything they command reproduction, by any cinema, the press, them for the execution of means whatsoever, of posting, exhibition, the laws and military
+Are considered as means of l'obéissance qu'ils doivent à public dissemination: leurs chefs dans tout ce qu'ils La publication, la diffusion, la radiodiffusion, la télévision, leur commandent pour la divulgation ou la le cinéma, la presse, l'exécution des lois et reproduction, par quelque l'affichage, l'exposition, la règlements militaires, sera moyen que ce soit, de
 
 PENAL CODE
 
-Senegal false news, fabricated, knowingly transport for the an occasion of debauchery or falsified or falsely attributed same purposes; has published an to third parties, shall be announcement or punished by imprisonment - Posted, exposed or correspondence of this of one to three years and a projected to public view; nature, whatever its terms. fine of 100,000 to 1,500,000 francs - Sold, rented, offered Paragraphe III when the publication, for sale or rental, even Offenses against persons broadcasting, disclosure, not publicly; reproduction, made in good Article 258 or bad faith, has resulted in - Offered, even free of disobedience to the laws of charge, even not publicly Any allegation or the country or harmed the in any form whatsoever, imputation of a fact that morals of the population, or directly or by indirect harms the honor or cast discredit on public means; consideration of the person institutions or their or body to which the fact is functioning. - Distributed or handed imputed is defamation. over for distribution by any When it has been made by one
+Senegal nouvelles fausses, de pièces transporter sciemment aux une occasion de débauche ou fabriquées, falsifiées ou mêmes fins; aurapublié une annonce ou mensongèrement attribuées à une correspondance de ce des tiers, sera punie d'un - Affiché, exposé ou genre, quels qu'en soient les emprisonnement d'un à trois projeté aux regards du public; termes. ans et d'une amende de
 
-The same penalties shall means whatsoever. of the means referred to in also be incurred when this Article 248, it is punishable publication, broadcasting, All printed matter, all even if it is expressed in a disclosure or reproduction writings, drawings, posters, dubitative form or if it shall have been likely to engravings, paintings, targets a person or body not cause the same photographs, films or plates, expressly named, but whose consequences. matrices or photographic identification is made reproductions, emblems, possible by the terms of the
+100.000 à 1.500.000 francs - Vendu, loué, mis en Paragraph III lorsque la publication, la vente ou en location, même Offenses against persons diffusion, la divulgation, la non publiquement; reproduction, faite ou non de Article 258 mauvaise foi, aura entraîné la - Offert, même à titre désobéissance aux lois du gratuit, même non publi- Any allegation or pays ou porté atteinte au quement sous quelque forme imputation of a fact that affects moral de la population, ou jeté que ce soit, directement ou the honor or le discrédit sur les institutions par moyen détourné; consideration of the person publiques ou leur or body to which the fact is fonctionnement. - Distribué ou remis en imputed is a defamation. vue de leur distribution par un When it has been committed by one
 
-In all cases, the any objects or images speeches, cries, threats, perpetrators may be subject contrary to good morals. writings or printed matter, to banishment from placard or posters residence for up to five incriminated. years.
+Les mêmes peines seront moyen quelconque. of the means referred to in article également encourues lorsque 248, it is punishable cette publication, diffusion, Tous imprimés, tous even if it is expressed in divulgation ou reproduction écrits, dessins, affiches, a dubitative form or if it auront été susceptibles gravures, peintures, photo- refers to a person or d'entraîner les mêmes graphies, films ou clichés, body not expressly conséquences. matrices ou reproductions named, but whose photographiques, emblèmes, identification is made
 
-The convicted person may
+Dans tous les cas, les tous objets ou images possible by the terms of the auteurs pourront être frappés contraires aux bonnes speeches, cries, threats, d'interdiction de séjour mœurs. writings or printed matter, placard or pendant cinq ans au plus. affiches incriminés.
 
-The attempt at the offense in addition be subject, for a Any insulting expression, shall be punished as the period not exceeding six any term of contempt consummated offense; it is months, to a prohibition on whether or not related to constituted in particular by exercising, directly or the origin of a person, any the legal deposit at the through an intermediary, in invective that does not office of the public law or in fact, the functions contain the imputation of any prosecutor of copies of the of managing any enterprise fact is an insult. newspaper or periodical engaged in printing, writing containing the false publishing or grouping and Article 259 news, the fabricated, distribution of newspapers falsified or falsely attributed and periodicals. Anyone (Loi n° 77-87 du pieces to third parties. who contravenes the 10 août 1977) prohibition referred to above shall be punished by
+Le condamné pourra en
 
-#### Article 256 penalties provided for in this The defamation committed
+La tentative du délit sera outre faire l'objet, pour une Any expression punie comme le délit durée ne dépassant pas six insulting, any term of consommé; elle est consti- mois, d'une interdiction contempt relating or not to tuée notamment par le dépôt d'exercer, directement ou par the origin of a person, any légal au parquet du procureur personne interposée, en droit invective that does not contain de la république des ou en fait, des fonctions de the imputation of any fact is exemplaires du journal ou de direction de toute entreprise an insult. l'écrit périodique contenant d'impression, d'édition ou de les nouvelles fausses, les groupage et de distribution de Article 259 pièces fabriquées, falsifiées journaux et de publications ou mensongèrement attri- périodiques. Anyone (Law No. 77-87 of buées à des tiers. contreviendra à l'interdiction 10 August 1977) visée ci-dessus sera puni des
+
+#### Article 256 penalties provided for in this Defamation committed
 
 article. by one of the means stated
 
-Shall be punished by in Article 248 towards the imprisonment of one month to Article 257 Courts and Tribunals, the Army two years and a fine of and public administrations
+Shall be punished with in article 248 towards the imprisonment from one month to Article 257 Courts and Tribunals, the Army two years and a fine of and public administrations
 
-25,000 to 300,000 francs Shall be punished by the same shall be punished by whoever shall have: penalties: imprisonment of four months to two years and a
+25,000 to 300,000 francs Shall be punished with the same public shall be punished with whoever shall have: penalties: imprisonment from four months to two years and a
 
-- Manufactured or held for Whoever shall have fine of 200,000 to the purpose of trading, publicly caused to be heard 1,500,000 francs or one of distributing, renting, songs, cries or speeches these two penalties only. displaying or exhibiting; contrary to good morals;
+- Manufactured or held with Whoever shall have made fine of 200,000 to a view to commerce, publicly heard 1,500,000 francs or one of distribution, rental, songs, cries or speeches these two penalties display or exhibition; contrary to good only. morals;
 
-- Imported or caused to be imported, exported or caused Whoever shall have publicly to be exported, transported or caused to drawn attention to
+- Imported or caused to be imported, exported or caused to be Whoever shall have publicly exported, transported or caused to be drawn attention to
 
-PENAL CODE
+CODE PENAL
 
 Senegal
 
@@ -1598,84 +1447,81 @@ Senegal
 
 cases, the right of reply.
 
-Shall be punished by the The insult committed by the same penalty the defamation same means towards the Article 264 committed by the same means, bodies or persons designated by reason of their functions or by Articles 259 and 260 shall Any reproduction of an their capacity towards one or be punished by imprisonment imputation which has been more members of the of one to three months and a judged defamatory shall be Government, one or more fine of 20,000 to 100,000 deemed to be made in bad members of the National francs, or one of these two faith, unless proof to the Assembly, one or more public penalties only. contrary by its author. officials, one depositary or agent of public authority, one Paragraph IV The insult, committed in the citizen charged with a service Offences against foreign same manner towards or public mandate, temporary Heads of State and private individuals, when it or permanent, one juror or diplomatic agents shall not have been preceded one witness, by reason of his by provocation, shall be testimony. Article 265 punished by imprisonment of two months maximum and a (Act No. 77-87 of
+Shall be punished with the Insult committed by the same penalty defamation same means towards the Article 264 committed by the same means, bodies or persons by reason of their functions or designated by articles 259 Any reproduction of an their quality towards one or and 260 shall be punished with imputation which has been several members of the imprisonment from one to three judged defamatory shall be Government, one or several months and a fine of deemed made in bad faith, members of the National 20,000 to 100,000 francs, or unless proven otherwise by its Assembly, a public official, a one of these two penalties author. depositary or agent of public only. authority, a citizen charged Paragraph IV with a public service or Insult, committed in the Offenses against foreign mandate, temporary or same manner towards Heads of State and permanent, a juror or a individuals, when it shall not diplomatic agents witness, by reason of his have been preceded by testimony. provocation, shall be punished Article 265 with imprisonment of two
 
-The defamation against the fine of 20,000 to 100,000 10 August 1977) same persons concerning francs, or one of these two private life falls under the penalties only. The maximum The offence committed following article. penalty of imprisonment shall publicly towards foreign be six months and that of the Heads of State, foreign
+Defamation against the months maximum and a (Law No. 77-87 of same persons concerning fine of 20,000 to 100,000 10 August 1977) private life falls under the francs, or one of these two following article. penalties only. The maximum Offense committed of the imprisonment penalty publicly towards foreign shall be six Heads of State, foreign
 
-#### Article 261 fine 500,000 francs if the Heads of Government and
+#### Article 261 months and that of the fine Heads of government
 
-insult was committed towards ministers of a foreign
+500,000 francs if the insult and ministers of a
 
-(Act No. 77-87 of a group of persons who government shall be 10 August 1977) belong, by their origin, to a punished by imprisonment of particular race or religion, six months to two years and a
+(Law No. 77-87 of has been committed towards a foreign government shall be 10 August 1977) group of persons who punished with imprisonment belong, by their origin, to a from six months to two years
 
-The defamation committed with the aim of inciting hatred fine of 100,000 to 1,500,000 towards private individuals by among citizens or francs or one of these two one of the means stated in inhabitants. penalties only. Article 248 shall be punished by imprisonment of three Article 263 Article 266 months to two years and a fine of 100,000 to 1,000,000 Articles 260, 261 and 262 (Act No. 77-87 of francs or one of these two shall only be applicable to 10 August 1977) penalties only. defamation or insults directed against the memory of the The outrage committed
+Defamation committed particular race or religion, and a fine of 100,000 to towards individuals by one of with the aim of inciting hatred 1,500,000 francs or one of the means stated in article among citizens or these two penalties only. 248 shall be punished with inhabitants. imprisonment from three Article 266 months to two years and a Article 263 fine of 100,000 to (Law No. 77-87 of 1,000,000 francs or one of Articles 260, 261 and 10 August 1977) these two penalties only. 262 shall only be applicable to defamations or insults Outrage committed
 
-The defamation committed dead only in cases where the publicly in the course of their by the same means towards a authors of such defamation or functions towards group of persons not insults intended to harm the ambassadors and ministers designated by the preceding honour or consideration of the plenipotentiary, envoys, article, but who belong, by heirs, spouses or universal chargés d'affaires or other their origin, to a particular legatees still living. diplomatic agents accredited race or religion, shall be to the government of the punished by imprisonment of Whether the authors of the Republic, shall be punished two months to two years and defamation or insults intended by imprisonment of three a fine of 50,000 to 500,000 or not to harm the honour or months to two years and a francs, when it shall have had consideration of the heirs, fine of 100,000 to 1,000,000 as its aim to incite hatred spouses or universal legatees francs or one of these two among citizens or inhabitants. still living, the latter penalties only.
+Defamation committed directed against the memory publicly in the course of their by the same means towards a of the dead in cases where functions towards group of persons not the authors of such ambassadors and ministers designated by the preceding defamations or insults plenipotentiary, envoys, article, but who belong, by intended to damage the chargés d'affaires or other their origin, to a particular honour or consideration of diplomatic agents accredited race or religion, shall be living heirs, spouses or to the government of the punished with imprisonment universal legatees. Republic, shall be punished from two months to two with imprisonment from three years and a fine of 50,000 to Whether the authors of months to two years and a 500,000 francs, when it shall defamations or insults fine of 100,000 to have had the purpose of intended or not to damage the 1,000,000 francs or one of inciting hatred among citizens honour or consideration of these two penalties only. or inhabitants. living heirs, spouses or universal legatees, the latter
 
-PENAL CODE
+CODE PENAL
 
 Senegal
 
 ##### Paragraphe V the Assembly referred to in the ment, reproduction, or
 
-Publications interdites, paragraph above is made in diffusion, of any nature immunités de la défense good faith in the newspapers. whatsoever;
+Publications interdites, above paragraph is made in diffusion, of whatever nature immunités de la défense good faith in newspapers. they may be;
 
-#### Article 267 Shall not give rise to any 4) In the absence of the
+#### Article 267 Shall give rise to no 4) In the absence of these,
 
-action for defamation, insult above, the sellers, bill-
+action for defamation, insult sellers, bill-posters and
 
-It is prohibited to publish or outrage, nor the faithful posters and distributors, any acts of criminal or account given in good faith of whatever their designation. correctional procedure before judicial proceedings, nor the they have been read in public speeches made or writings The importers, exporters hearing, under penalty of a produced before the Tribunals. or forwarders who shall have fine of 20,000 to 50,000 knowingly participated in francs. May nevertheless the said offences may be
+It is prohibited to publish or outrage, neither the faithful distributors, whatever their any criminal or correctional account given in good faith of designation. proceedings before they have judicial proceedings, nor been read in public hearing, speeches delivered or Importers, exporters or under penalty of a fine of writings produced before the freight forwarders who shall 20,000 to 50,000 francs. Courts. have knowingly participated in the said offenses may be
 
-#### Article 268 judges, seised of the case and prosecuted directly as
+#### Article 268 May nevertheless the prosecuted directly as
 
-ruling on the merits, principal authors. It is prohibited to give an pronounce the suppression of account of the proceedings of insulting, outrageous or Article 271 trials for defamation or insults defamatory speeches, and when they concern the private condemn whoever it may When the directors of life of persons, or facts going concern to damages. publications, co-directors, back more than ten years or The judges may also, in the producers, editors, or amnestied, as well as trials for same case, issue managers are involved, the declaration of paternity, for instructions to lawyers and authors shall be prosecuted divorce, for separation from ministerial officers. as accomplices. bed and board, for adultery and for abortion. May nevertheless Article 46 shall not apply to defamatory facts unrelated to directors of enterprises
+judges, seized of the case principal authors. It is prohibited to report and ruling on the merits, on the proceedings of trials for order the suppression of Article 271 defamation or insults when injurious, outrageous or they concern the private life defamatory speeches, and When directors of of persons, or facts going condemn whomsoever it may publications, co-directors, back more than ten years or concern to damages. producers, editors, or amnestied, as well as trials The judges may also, in managers are involved, for declaration of paternity, the same case, give authors shall be prosecuted divorce, separation from bed injunctions to lawyers and as accomplices. and board, adultery and officers of the courts. abortion. Article 46 may not be
 
-This prohibition does not the case give rise, either to prosecuted for acts of printing, apply to judgments or the public action, or to the reproduction or diffusion in decisions, which may be civil action of the parties, the cases and conditions published. when these actions shall have provided by Article 95 or in been reserved to them by the the absence of a co-director
+May nevertheless applied to directors of This prohibition does not defamatory facts unrelated to enterprises prosecuted for apply to judgments or the case give rise, either to acts of printing, decisions, which may be public prosecution or to civil reproduction or diffusion published. action of the parties, when in cases, and such actions have been conditions provided by article In all civil and commercial reserved to them by the 95 or in the absence of co-cases, the Courts and Courts, and, in all cases, to director of the publication Tribunals may prohibit civil action by third parties. when the appointment of reporting on the trial. such is mandatory. However
 
-In all civil and commercial Tribunals, and, in all cases, to of the publication when the matters, the Courts and the civil action of third parties. appointment of the latter is Tribunals may prohibit the mandatory. However they account of the trial. Paragraph VI may be prosecuted as Persons responsible accomplices if the criminal
+Paragraph VI they may be prosecuted as Any violation of these Persons responsible accomplices if the criminal provisions shall be punished irresponsibility of the director with a fine of 20,000 to 50,000 Article 270 or co-director of the francs. publication was pronounced
 
-Any infringement of these irresponsibility of the director provisions shall be punished Article 270 or co-director of the by a fine of 20,000 to 50,000 publication was pronounced francs. Shall be liable, as by the Tribunals. principal authors, to the penalties which constitute the Article 272
-
-
-This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION VI Les peines prévues à
+Shall be liable, as by the Courts. This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION VI Les peines prévues à principal authors, of the Article 272 penalties which constitute the
 
 #### Article 269 prosecution of offenses The owners of
 
 provided for in this section: newspapers, periodicals
 
-Shall not give rise to any and all dissemination action, speeches 1) Directors of enterprises whatever their delivered within the publications, co-directors, designation, are responNational Assembly and the producers, publishers or sible for pecuniary Economic and Social managers whatever their penalties pronounced for Council as well as reports or designation; the benefit of third parties any other document printed against the authors, by order of one of these 2) In their absence, the co-authors and assemblies. authors; accomplices of offenses provided for by this section.
+Will not give rise to and all broadcasting 1) The directors of whatever their any action, the speeches enterprises of publications, co-directors, denomination, are respon- held in the bosom of whatever denomination; producers, editors or sible for monetary the National Assembly and the managers whatever their penalties pronounced for Economic and Social Council denomination; the benefit of third parties as well as reports or any against the authors, co- other document printed by 2) In their absence, the authors and accomplices of order of one of these authors; offenses provided for in this assemblies. section.
 
-Shall not give rise to any 3) In the absence of action the report of public authors, the directors of In all cases, recovery of sessions of printing, recording fines
+Will not give rise to any 3) In the absence of action the report of authors, In all cases, the public sessions of the directors of printing, collection of fines
 
 CODE PENAL
 
-Senegal and damages and interests Paragraph VII 256 bis, 257 bis, 259 to 261, may be pursued against On supplementary 265 and 266, the court the assets of the enterprise. penalties orders as a supplementary penalty the publication
+Senegal and damages and interests Paragraph VII 256 bis, 257 bis, 259 to 261, may be pursued on the Of complementary 265 and 266, the jurisdiction assets of the enterprise. penalties orders as a complementary penalty the publication
 
-#### Article 273 Article 277 at the expense of the convicted person, by
+#### Article 273 Article 277 at the expense of the convicted
 
-extract, of its decision in
+person, by extract, of its
 
-The civil action arising from (Law No. 77-87 of one or more newspapers offenses of defamation August 10, 1977) which it designates. provided for and punished by Articles 259 and
+The civil action resulting from (Law No. 77-87 of decision in one or more the offenses of defamation August 10, 1977) newspapers that it designates. provided for and punished by articles 259 and
 
-260 may not, except in the If there is a conviction, the When the offense was case of death of the author of decision may, in the cases committed by means of a the incriminated act or provided for in Articles 250, 251, press organ, the court amnesty, be pursued 252, 254, 255, 259, 260, 261 further orders the separately from the public paragraph 2, 265 and 266, publication director, action. pronounce in addition, the responsible for that press
+260 may not, except in the If there is a conviction, the When the offense was case of death of the author of decision may, in the cases committed by means of a the incriminated act or of provided for in articles 250, 251, press organ, the jurisdiction amnesty, 252, 254, 255, 259, 260, 261 further orders the director of be pursued separately paragraph 2, 265 and 266, publication, responsible for from the public prosecution. pronounce in addition, the that press organ, to insert
 
-#### Article 274 confiscation of all seized organ, to insert therein in the
+#### Article 274 confiscation of all supports therein in the same
 
-publication media and, in all same place and in the same
+of publication seized and, in place and in the same
 
-The penalties enacted above cases, order the seizure and characters, an extract may be pronounced even removal or destruction of containing the grounds and though the various acts all published copies. the operative part of the which constitute the judicial decision rendered. elements of the offenses were committed in However, the removal or different countries. destruction may apply only The publication provided
+The penalties enacted all cases, order the seizure characters, an extract above may be and suppression or the containing the grounds and pronounced even though the destruction of all the the operative part of the various acts which constitute copies edited. judicial decision rendered. the elements of the offenses were carried out in However, the suppression The publication provided for different countries. or the destruction may apply in the preceding paragraphs
 
-#### Article 275 to certain parts of the seized for in the preceding
+#### Article 275 only to certain parts of the must be executed within one
 
-copies. paragraphs must be executed within one month
+seized copies. month following the day on
 
-The convicted person may, following the day when the in addition, be subject to a Article 278 conviction became final. prohibition from exercising, directly or through an (Law No. 77-87 of interposed person, in law or August 10, 1977) The convicted person who in fact, management functions does not publish or who does in any printing, recording, In case of conviction not publish the extract reproduction, publishing, pronounced pursuant to provided for in the first two grouping, distribution, Articles 250, 251, 252, 254, paragraphs of this article publication or dissemination 255, 256, 259, 260, 261 shall be punished by a fine enterprise, of whatever paragraph 2, 265 and 266, the of 20,000 to 500,000 francs. nature they may be; however suspension of the newspaper If within one month after the the Court may reduce this or periodical may be conviction to the fine prohibition to a duration pronounced by the same became final, the convicted which shall not be less than judicial decision for a period person has not published or six months. Anyone who which shall not exceed three has not published this violates the prohibition months. This suspension extract, he shall, in addition, referred to above shall be shall have no effect on be punished by a fine punished by the penalties doubled and imprisonment provided for in Article 256. employment contracts which of two to six months.
+The convicted person may, which the conviction became in addition, be subject to a Article 278 final. prohibition from exercising, directly or through an The convicted person who Article 278 interposed person, in law or in does not publish or who does fact, functions of direction of (Law No. 77-87 of not publish the extract any printing, recording, August 10, 1977) provided for in the first two reproduction, editing, paragraphs of this article grouping, distribution, In case of conviction shall be punished by a fine of publication or broadcasting pronounced in application of 20,000 to 500,000 francs. If enterprise, of whatever nature articles 250, 251, 252, 254, within one month after the they may be; however the 255, 256, 259, 260, 261 conviction to the fine has Court may reduce this paragraph 2, 265 and 266, the become final, the convicted prohibition to a duration which suspension of the newspaper person has not published or shall not be less than six or periodical may be has not published this extract, months. Whoever contravenes pronounced by the same he shall, in addition, be the prohibition referred to judicial decision for a punished by a fine doubled above shall be punished by the duration which shall not and by imprisonment of two penalties provided for in exceed three months. This to six months. article 256. suspension shall be without
 
-#### Article 276 bind the operator, who
+#### Article 276 effect on Article 279
 
-remains bound by all Article 279 When the person contractual or legal responsible for the offense is obligations arising The aggravation of a legal entity, prosecutions therefrom. penalties resulting from shall be instituted against the recidivism shall not be chairman and chief executive Article 278 bis applicable to offenses officer or the director, or the provided for by this section. delegated administrator, or (Law No. 80-48 of the manager. December 24, 1980)
+the employment contracts
 
-In case of conviction pronounced pursuant to Articles 250, 251, 254, 255,
+When the person responsible which bind the operator, who The aggravation of penalties for the offense is a legal remains liable for all resulting from recidivism shall person, the prosecutions contractual or legal not be applicable to the shall be exercised against the obligations resulting offenses provided for in this president director general or therefrom. section. the director, or the delegated administrator, or Article 278 bis the manager. (Law No. 80-48 of December 24, 1980) In case of conviction pronounced in application of articles 250, 251, 254, 255,
 
 CODE PENAL
 
@@ -1683,528 +1529,692 @@ Senegal
 
 TITLE TWO Article 285 Murder shall also carry
 
-CRIMES AND the death penalty when it MISDEMEANORS Infanticide is the murder or has had as its object either AGAINST INDIVIDUALS assassination of a newborn to prepare, facilitate or child. execute an offense, or to
+CRIMES AND OFFENSES the death penalty when it AGAINST Infanticide is the murder shall have had as its object INDIVIDUALS or assassination of a newborn either to prepare, facilitate or child. execute an offense, or to
 
 # CHAPTER ONE favor the flight or ensure
 
-CRIMES AND Article 286 the impunity of the authors MISDEMEANORS or accomplices of that AGAINST PERSONS Is qualified as poisoning offense.
+CRIMES AND OFFENSES Article 286 the impunity of the authors or
 
-## SECTION ONE any attempt on the life of a
+AGAINST PERSONS accomplices of this offense.
 
-ATTACKS AND THREATS person by the effect of In any other case, the OF ATTACK AGAINST substances which can cause person guilty of murder PERSONS death more or less quickly, shall be punished by in whatever manner these hard labor for life.
+Is qualified as
 
-##### Paragraph one substances have been used
+## SECTION ONE poisoning any attempt on the In any other case, the
 
-Murder, assassination, or administered and In all cases provided for parricide, infanticide, whatever the consequences. in this paragraph, the poisoning confiscation of weapons,
+ATTEMPTS AND THREATS life of a person by the effect person guilty of murder shall OF ATTEMPT AGAINST of substances which can be punished by hard labor PERSONS cause death more or less for life. quickly, in whatever manner
 
-#### Article 280 Article 287 objects and instruments
+##### Paragraph one these substances were used In all cases provided for
 
-having served to commit
+Murder, assassination, or administered and whatever in this paragraph, the parricide, infanticide, their consequences. confiscation of weapons, poisoning objects and instruments
 
-Homicide committed Any person guilty of the crime shall be voluntarily is qualified as assassination, parricide or pronounced. murder. poisoning shall be punished
+#### Article 280 Article 287 having served to commit the
 
-#### Article 281 by death. Paragraph Il
+crime shall be pronounced.
 
-Threats Any murder committed with Article 288 premeditation or lying in
+Homicide committed Any person guilty of Paragraph II voluntarily is qualified as assassination, parricide or Threats murder. poisoning shall be punished
 
-#### Article 290 wait is qualified as (Law No. 76-02 of assassination. March 25, 1976) Whoever has threatened,
+#### Article 281 by death.
 
-#### Article 282 by anonymous or signed
+Article 288
 
-The benefits of writing, image, symbol or Premeditation consists in mitigating circumstances may emblem, with assassination, the design formed, before not be granted to accused poisoning or any other the action, to attack the persons found guilty when attack against persons, person of a determined torture or acts of barbarism which would be punishable individual, or even of one have caused the death of the by a criminal penalty, shall who will be found or victim. in the case where the threat encountered, even though was made with an order to this design were dependent When torture or acts of deposit a sum of money in on some circumstance or barbarism have not caused an indicated place or to some condition. the death of the victim and fulfill any other condition,
+#### Article 290
 
-#### Article 283 the benefit of mitigating be punished by
+Any murder committed with (Law No. 76-02 of Whoever shall have premeditation or lying in wait March 25, 1976) threatened, by anonymous or is qualified as assassination. signed writing, image, symbol
 
-circumstances has been imprisonment of two years Lying in wait consists in granted to the accused to five years and a fine of waiting more or less time in persons found guilty, the 25,000 to 200,000 francs. one or various places for an penalty of hard labor for life individual, either to cause his shall be obligatorily The guilty party may, in death or to exercise acts of pronounced, notwithstanding addition, be deprived of the violence upon him. the provisions of Article 432, rights mentioned in paragraph 2. Article 34 of this Penal Code for five years at least and ten years at most from the day he has served his sentence.
+#### Article 282 The benefits of or emblem, with assassination,
+
+mitigating circumstances poisoning or any other
+
+Premeditation consists in may not be granted to attempt against persons the design formed, before the accused persons found guilty which would be punishable by action, to make an attempt when torture or acts of a criminal penalty, shall in the on the life of a determined barbarity resulted in the case where the threat was individual, or even of one death of the victim. made with an order to deposit who will be found or a sum of money in an encountered, even though this When torture or acts of indicated place or to fulfill design were dependent on barbarity did not result in the any other condition, be some circumstance or some death of the victim and the punished by imprisonment of condition. benefit of mitigating two years to five years and a
+
+#### Article 283 circumstances was granted to fine of 25,000 to 200,000
+
+the accused persons found francs.
+
+Lying in wait consists in guilty, the penalty of hard The guilty party may, in waiting more or less time in labor for life shall be addition, be deprived of the one or various places for an mandatorily pronounced, rights mentioned in article 34 individual, either to put him notwithstanding the of this Penal Code for five to death, or to exercise acts provisions of article 432, years at least and ten years of violence on him. paragraph 2. at most from the day he shall
+
+have served his sentence.
+
+
+This excerpt sits under: CHAPITRE Il police judiciaire porteur des Article 94 > SECTION VI Les peines prévues à
 
 #### Article 289 Article 291
 
 #### Article 284
 
-Murder shall carry the If this threat was not
-
-Parricide is defined as the death penalty, when it has accompanied by any order murder of legitimate, natural preceded, accompanied or or condition, the penalty or adoptive fathers or mothers, followed another crime. shall be imprisonment of at or any other ascendant. least one year and no more
-
-CODE PENAL than three years and a fine
-
-Sénégal of 20,000 to 100,000 francs. When the above-specified The attempt is punished as acts of violence have been the completed offense.
-
-#### Article 292 committed on a female
-
-person or a particularly The persons referred to in
-
-If the threat made with vulnerable person by reason the first paragraph guilty of order or under condition was of her state of pregnancy, torture or attempt shall be verbal, the offender shall be her advanced age or her punished by imprisonment punished by imprisonment state of health having of five to ten years and a from six months to two years resulted in a physical fine of 100,000 to 500,000 F and a fine of 20,000 to 75,000 disability, the offender shall francs. be punished by
-
-In this case, as in the case imprisonment of one year No exceptional circumstance of the preceding articles, the and a fine of 30,000 to whatsoever, whether it be a penalty of residence 150,000 francs. Suspended state of war or threat of war, prohibition may be sentence may be granted internal political instability pronounced against the (Law No. 99-05 of January or any state of emergency, offender. 29, 1999). may be invoked to justify
-
-#### Article 295 torture.
-
-#### Article 293 When there has been
-
-Any person who, by one premeditation or ambush, of the means provided for in the penalty shall be, if death The order of a superior or the preceding articles, has has ensued or if the violence of a public authority may threatened assault or has resulted in mutilation, not be invoked to justify violence not provided for in amputation, or deprivation torture. Article 290, shall be of the use of a limb, punished by imprisonment blindness, loss of an eye or Article 296 from six days to three other permanent months and a fine of 20,000 infirmities, hard labor for a When the wounds or to 50,000 francs or one of term of ten to twenty years; blows or other acts of these two penalties only. in the case provided for in violence or assault have not
-
-the first paragraph of Article caused an illness or
-
-## SECTION Il 294, the penalty of incapacity for personal work
-
-VOLUNTARY WOUNDING imprisonment shall be five to mentioned in Article 294,
-
-AND BATTERY NOT ten years. the offender shall be
-
-QUALIFIED AS MURDER, punished by imprisonment
-
-AND OTHER VOLUNTARY Article 295-1 from one month to two years
-
-CRIMES AND OFFENSES. and a fine of 20,000 to
-
-(Law No. 96-15 of 100,000 francs or one of
-
-#### Article 294 August 28, 1996) these two penalties only.
-
-Any person who Torture consists of If there has been voluntarily inflicts wounds or wounds, blows, physical or premeditation or ambush, strikes blows or commits any mental violence or other imprisonment shall be two other act of violence or acts of assault voluntarily to five years and the fine assault, if such acts of exercised by a public 50,000 to 200,000 francs. violence result in an illness official or any other person or total incapacity for acting in an official capacity Article 297 personal work for more than or at his instigation or with twenty days, shall be his express or tacit consent, Any person who punished by imprisonment either for the purpose of voluntarily inflicts wounds from one to five years and a obtaining information or or strikes blows upon his fine of 20,000 to 250,000 confessions, inflicting legitimate, natural or francs; the offender may reprisals, or carrying out adoptive father or mother or further be deprived of the acts of intimidation, or for other ascendants shall be rights mentioned in Article any discriminatory purpose punished by the maximum 34 for at least five years and whatsoever. penalty provided for in the at most ten years. preceding articles.
-
-CODE PENAL
-
-Sénégal
-
-#### Article 297 bis Article 298 the penalty shall be hard
-
-labor for a term of ten to
-
-(Law No. 99-05 of Anyone who has willfully twenty years.
-
-29 January 1999) inflicted injuries or struck a child under the age of If the guilty parties are the
-
-Anyone who has willfully fifteen years, or who has father and mother or other inflicted injuries or struck willfully deprived them of ascendants, or any other or committed any other food or care to the extent of persons having authority over violence or assault on their endangering their health or the child or having custody of spouse shall be punished by who has committed against them, the penalty shall be imprisonment of one year to them any other violence or hard labor for life. five years and a fine of assault, excluding minor 50,000 to 500,000 francs if violence, shall be punished If the violence or these acts of violence have by imprisonment of one to deprivation has been resulted in illness or five years and a fine of practiced with the intention incapacity for work of more 25,000 to 200,000 francs. of causing death, the than twenty days. perpetrators shall be
-
-punished as guilty of
-
-When the injuries or If the various kinds of assassination or attempted blows or other violence or violence or deprivation assassination. assaults have not caused described above have illness or total incapacity resulted in illness or total If the violence or for work of a duration equal incapacity for work of more deprivation habitually to that mentioned in the than twenty days or if there practiced has resulted in preceding paragraph, the has been premeditation or death even without intention offender shall be liable to lying in wait, the penalty to cause it, the penalty of the penalties provided for shall be three to seven years hard labor for life shall in paragraph 2 of Article of imprisonment and a fine always be pronounced. 294. of 50,000 to 250,000 francs.
-
-Article 299 bis
-
-In the cases referred to in If the guilty parties are the (Law No. 99-05 of the first two paragraphs of father and mother or other 29 January 1999) this article, suspension of ascendants, or any other the execution of penalties persons having authority over Shall be punished by shall not be pronounced. the child or having custody of imprisonment of six months them, the penalty of to five years anyone who has
-
-If the various kinds of imprisonment shall be five to inflicted or attempted to violence have resulted in ten years. inflict harm to the genital mutilation, amputation or organ of a person of female deprivation of the use of a In the cases provided for sex by total or partial limb, blindness or loss of by this article, the offender ablation of one or more of an eye or other permanent may, in addition, be its elements, by infibulation, disabilities, the penalty deprived of the rights by desensitization or by shall be hard labor for a mentioned in Article 34 for another means. term of ten to twenty years. five years at least and ten years at most from the day The maximum penalty shall
-
-If the blows or violence he has served his sentence. be applied when these sexual habitually practiced have mutilations have been carried resulted in death without Article 299 out or facilitated by a person intention to cause it, the from the medical or penalty of hard labor for life If the violence or paramedical profession. shall always be pronounced. deprivation provided for in the preceding article has been When they have resulted
-
-If the blows or violence followed by mutilation, in death, the penalty of hard habitually practiced have amputation or deprivation of labor for life shall always be resulted in death, the the use of a limb, blindness, pronounced. perpetrators shall be loss of an eye or other punished as guilty of permanent disabilities, or if Shall be punished by the assassination. they have caused death same penalties any person
-
-without intention to cause it, who has, through gifts,
-
-CODE PENAL
-
-Sénégal promises, influence, Article 302 Imprisonment shall be five threats, intimidation, abuse to ten years and a fine of of authority or power, Any individual who has 50,000 to 500,000 francs if it provoked these sexual manufactured or sold any is established that the mutilations or given weapons, of whatever kind, offender has habitually instructions to commit them. prohibited by laws and engaged in the acts referred regulations, shall be to in the preceding
-
-Shall be punished by punished by imprisonment of paragraph.
-
-#### Article 300 imprisonment of six months three months to one year and to two years and a fine of a fine of 120,000 to 20,000 to 100,000 francs, the
-
-Anyone who, in the case of 240,000 francs. woman who has procured an consummation of a marriage abortion for herself or has celebrated according to Anyone found carrying said attempted to procure it for custom, has accomplished or weapons shall be punished herself, or who has consented attempted to accomplish the by imprisonment of one to to use the means indicated sexual act on the person of a six months and a fine of or administered to her for child under the age of 13, 20,000 to 50,000 francs. this purpose. shall be punished by two years to five years The medical doctors, imprisonment. In both cases, the weapons pharmacists and any person shall be confiscated. practicing a medical,
-
-If it has resulted in serious paramedical profession as injuries to the child, Without prejudice to more well as medical students, disability, even temporary, severe penalties, where students or employees in or if the intercourse has applicable, in case of pharmacy, herbalists, caused the death of the complicity in a crime or bandage makers, merchants child or if it has been offense. of surgical instruments, who accompanied by violence, have indicated, facilitated or the offender shall be Article 303 practiced the means of punished by imprisonment of procuring abortion, shall be five to ten years. In addition to the convicted of the penalties correctional penalties provided for in the first and
-
-In the case provided for in mentioned in the preceding second paragraphs of this the 1st paragraph of this articles, the Courts may article. article, the offender may, in pronounce a prohibition on addition, be deprived of the residence. Suspension for five rights mentioned in Article years at least or absolute 34 for five years at least Article 304 incapacity to exercise their and ten years at most from profession shall, in addition, the day he has served his Any person guilty of the be pronounced sentence. crime of castration shall suffer the penalty of hard labor for a term of ten to twenty years.
-
-
-This excerpt sits under: DELI
-
-#### Article 301 If death has resulted, against the guilty parties.
-
-the guilty party shall be punished by
-
-The crimes and offenses provided death. Whosoever violates in this section and in the prohibition to exercise his the preceding section, Article 305 profession pronounced if they are committed in a pursuant to the preceding seditious assembly, with rebellion paragraph, shall be punished by Whosoever, by food, or pillage, are imputable to the imprisonment of six months beverages, medicines, leaders, authors, instigators and at least and two years at maneuvers, violence, or provocateurs of such most and a fine of by any other means, shall have assemblies, rebellions or 100,000 to 500,000 francs or procured or attempted to pillages who shall be punished one of these two penalties procure the abortion of a as guilty of such only. pregnant woman, whether she crimes or such offenses and consented or not, shall be sentenced to the same It may not be pronounced punished by imprisonment of penalties as those who the suspension of execution of one year to five years and a shall have personally the penalty when the guilty fine of 20,000 to 100,000 committed them. party francs.
+Murder shall carry the If this threat has not been
+Parricide is defined as the death penalty when it has accompanied by any order murder of legitimate, natural preceded, accompanied or or condition, the penalty or adoptive fathers or followed another crime. shall be imprisonment of at mothers, or any other least one year and not more ascendant. than three
 
 PENAL CODE
 
-Senegal shall be one of the persons effective abortion would be provided for homicide or enumerated in paragraph 4. in reality unfit to achieve it. injuries by imprudence.
+Senegal years and a fine of 20,000 to When the violence The attempt is punished 100,000 francs. specified above has been as the completed committed against a female offense.
+
+#### Article 292 person or a
+
+The persons referred to in
+
+If the threat made with particularly vulnerable the first paragraph guilty of order or under condition was person by reason of her torture or attempted torture verbal, the offender shall be state of pregnancy, her shall be punished by punished by imprisonment advanced age or her state of imprisonment of five to ten of six months to two years health resulting in physical years and a fine of 100,000 and a fine of 20,000 to 75,000 disability, the offender shall to 500,000 F francs. be punished by imprisonment of one year and a fine of 30,000 No exceptional
+
+In this case, as in the case to 150,000 francs. Suspension circumstances whatsoever, of the preceding articles, the of execution of the sentence whether it be a state of war penalty of prohibition of may be pronounced (Law No. or threat of war, internal residence may be pronounced 99-05 of 29 January 1999). political instability or any against the offender. exceptional act, may be
+
+#### Article 295 invoked to justify torture.
+
+#### Article 293 When there has been
+
+Whoever has, by one of premeditation or ambush, the means provided for in the the penalty shall be, if death The order of a superior or preceding articles, threatened has ensued or if the violence a public authority may not assault or violence not has resulted in mutilation, be invoked to justify torture. provided for in Article 290, amputation, or deprivation shall be punished by of the use of a limb, Article 296 imprisonment of six days to blindness, loss of an eye or three months and a fine of other permanent infirmities, 20,000 to 50,000 francs or hard labor for a period of When the wounds or by one of these two penalties ten to twenty years; in the blows or other violence or only. case provided for in the first assault have not caused an paragraph of Article 294, illness or incapacity for
+
+## SECTION Il the penalty of imprisonment personal work mentioned in
+
+INTENTIONAL WOUNDING shall be five to ten years. Article 294, the offender
+
+AND ASSAULT NOT shall be punished by
+
+QUALIFIED AS MURDER, Article 295-1 imprisonment of one month
+
+AND OTHER INTENTIONAL to two years and a fine of
+
+CRIMES AND (Law No. 96-15 of 20,000 to 100,000 francs or
+
+# DELI
+
+TS. 28 August 1996) by one of these two penalties
+
+only.
+
+#### Article 294 Torture is constituted by wounds, blows, physical or If there has been Any individual who mental violence or other premeditation or ambush, voluntarily inflicts wounds assault voluntarily exercised imprisonment shall be two or strikes blows or commits by an agent of the public to five years and the fine any other violence or assault, service or by any other 50,000 to 200,000 francs. if such violence has resulted person acting in an official in an illness or total capacity or at his instigation Article 297 incapacity for personal work or with his express or tacit for more than twenty days, consent, either for the Whoever voluntarily shall be punished by purpose of obtaining inflicts wounds or strikes imprisonment of one year to information or confessions, blows on his legitimate, five years and a fine of inflicting reprisals, or natural or adoptive father or 20,000 to 250,000 francs; the carrying out acts of mother or other ascendants offender may in addition be intimidation, or for any shall be punished by the deprived of the rights purpose of discrimination maximum penalty provided mentioned in Article 34 for whatsoever. for in the preceding articles. a period of at least five years and not more than ten years.
+
+PENAL CODE
+
+Senegal
+
+
+This excerpt sits under: CHAPITRE PREMIER favoriser la fuite ou d'assurer > SECTION PREMIERE nement tout attentat à la vie En tout autre cas, le
+
+#### Article 297 bis Article 298 the penalty shall be that of hard
+
+labor for a fixed term of ten to
+
+(Law n° 99-05 of Whoever shall voluntarily twenty years.
+
+29 January 1999) have inflicted injuries or struck a child If the guilty parties are the
+
+Whoever shall voluntarily under the age of father and mother or other
+
+have inflicted injuries or fifteen years, or who ascendants, or any other
+
+struck or committed any shall have voluntarily persons having authority over
+
+other violence or assault deprived him or her of food the child or having custody of
+
+upon his or her spouse or care to the extent of him or her, the penalty shall
+
+shall be punished by a endangering his or her be that of hard labor for life.
+
+sentence of imprisonment of health or who shall have
+
+one to five years and a fine committed against him or If the violence or
+
+of 50,000 to 500,000 francs her any other violence or deprivations were committed
+
+if these acts of violence assault, excluding minor with intent to cause death,
+
+have resulted in an illness violence, shall be punished the perpetrators shall be
+
+or incapacity for work of by imprisonment of one to punished as guilty of murder
+
+more than twenty days. five years and a fine of or attempted murder.
+
+25,000 to 200,000 francs.
+
+When the injuries or If the violence or
+
+blows or other acts of If the various types of deprivations habitually
+
+violence or assaults have violence or deprivations committed have caused
+
+not caused an illness or a referred to above have death even without intent to
+
+total incapacity for work of resulted in an illness or a cause it, the penalty of hard
+
+a duration equal to that total incapacity for work of labor for life shall always be
+
+mentioned in the preceding more than twenty days or if imposed.
+
+paragraph, the guilty party there has been premeditation
+
+shall be liable to the or lying in wait, the penalty Article 299 bis
+
+penalties provided for in shall be three to seven years (Law n° 99 - 05 of
+
+paragraph 2 of article 294. of imprisonment and a fine 29 January 1999)
+
+of 50,000 to 250,000 francs.
+
+In the cases referred to in Shall be punished by
+
+the first two paragraphs of If the guilty parties are the imprisonment of six months
+
+this article, suspended father and mother or other to five years whoever shall
+
+sentences shall not be ascendants, or any other have inflicted or attempted
+
+imposed. persons having authority over to inflict harm to the
+
+the child or having custody of integrity of the genital organ
+
+If the various types of him or her, the penalty of of a person of female sex by
+
+violence have resulted in imprisonment shall be five to total or partial removal of
+
+mutilation, amputation or ten years. one or more of its elements,
+
+deprivation of the use of a by infibulation, by
+
+limb, blindness or the loss In the cases provided for desensitization or by any
+
+of an eye or other by this article, the guilty other means.
+
+permanent infirmities, the party may, in addition, be
+
+penalty shall be that of hard deprived of the rights The maximum penalty shall
+
+labor for a fixed term of ten mentioned in article 34 for be applied when these
+
+to twenty years. five years at least and ten sexual mutilations have been
+
+years at most from the day performed or facilitated by a
+
+If the blows or violence when he or she shall have person belonging to the
+
+habitually committed have served his or her sentence. medical or paramedical
+
+caused death without intent profession.
+
+to cause it, the penalty of Article 299
+
+hard labor for life shall When they have caused
+
+always be imposed. If the violence or death, the penalty of hard
+
+deprivations provided for in labor for life shall always be
+
+If the blows or violence the preceding article have imposed.
+
+habitually committed have been followed by mutilation,
+
+caused death, the amputation or deprivation of Shall be punished by the
+
+perpetrators shall be the use of a limb, blindness, same penalties any person
+
+punished as guilty of murder. loss of an eye or other who shall have, by gifts,
+
+CODE PENAL
+
+Senegal promises, influence, Article 302 Imprisonment shall be five
+
+threats, intimidation, abuse to ten years and the fine
+
+of authority or power, Anyone who shall have 50,000 to 500,000 francs if
+
+provoked these sexual manufactured or sold any it is established that the
+
+mutilations or given weapons, of whatever kind, guilty party has habitually
+
+instructions for committing prohibited by laws and engaged in the acts referred
+
+them. regulations, shall be to in the preceding
+
+punished by imprisonment of paragraph.
+
+Shall be punished by three months to one year
+
+imprisonment of six months and a fine of 120,000 to
+
+#### Article 300 to two years and a fine of 240,000 francs.
+
+20,000 to 100,000 francs,
+
+Whoever, when it concerns the woman who shall have Anyone found carrying
+
+the consummation of a procured an abortion for said weapons shall be
+
+marriage celebrated herself or shall have punished by imprisonment
+
+according to custom, shall attempted to procure it for of one to six months and a
+
+have accomplished or herself, or who shall have fine of 20,000 to 50,000
+
+attempted to accomplish the consented to the use of the francs.
+
+sexual act upon the person means indicated or
+
+of a child under the age of administered to her for that In both cases, the
+
+13 years, shall be punished purpose. weapons shall be
+
+by two to five years of confiscated.
+
+imprisonment. Physicians,
+
+pharmacists and any person Without prejudice to more
+
+If serious injuries, an exercising a medical, severe penalties, if
+
+infirmity, even temporary, paramedical profession as applicable, in case of
+
+have resulted for the child, well as medical students, complicity in a crime or
+
+or if the sexual relations pharmacy students or offence.
+
+have caused the death of employees, herbalists,
+
+the child or if they have assistants, dealers in Article 303
+
+been accompanied by surgical instruments, who
+
+violence, the guilty party shall have indicated, In addition to the
+
+shall be punished by facilitated or performed the correctional penalties
+
+imprisonment of five to ten means of procuring an mentioned in the preceding
+
+years. abortion, shall be sentenced articles, the Courts may
+
+to the penalties provided for order a prohibition from
+
+In the case provided for in in the first and second residence.
+
+the 1st paragraph of this paragraphs of this article.
+
+article, the guilty party Article 304
+
+may, in addition, be Suspension for five years
+
+deprived of the rights at least or absolute Any person guilty of the
+
+mentioned in article 34 for incapacity to exercise their crime of castration shall
+
+five years at least and ten profession shall, in addition, undergo the penalty of hard
+
+years at most from the day be imposed. labor for a fixed term of ten
+
+when he or she shall have to twenty years.
+
+served his or her sentence.
+
+#### Article 301 If death has resulted, against the guilty parties.
+
+the guilty party shall be punished with
+
+The crimes and offences provided for death. Anyone who violates in this section and the prohibition to practice his in the preceding section, Article 305 profession pronounced pursuant if they are committed in a to the preceding paragraph seditious gathering, with Anyone who, by food, shall be punished with rebellion or plundering, are beverages, medicines, imprisonment of six months imputable to the leaders, maneuvers, violence, or at least and two years at authors, instigators and any other means, shall have most and a fine of provocateurs of such procured or attempted to 100,000 to 500,000 francs or gatherings, rebellions or procure an abortion for a one of these two penalties plunderings who shall be pregnant woman, whether only. punished as guilty of such she consented or not, crimes or such offences and shall be punished with condemned to the same imprisonment of one year to It may not be pronounced penalties as those who five years and a fine of suspended execution of the personally committed them. 20,000 to 100,000 francs. penalty when the guilty party
+
+CODE PENAL
+
+Senegal shall be one of the persons effective abortion in reality unfit to achieve it. provided for homicide or stated in paragraph 4. or injuries through negligence.
 
 #### Article 305 bis Article 306
 
 ## SECTION IV
 
-(Law No. 80-49 of Whosoever shall have caused OF EXCUSABLE OFFENSES
+(Loi n° 80-49 du Anyone who shall have caused DES INFRACTIONS
 
-December 24, 1980) to another person an illness or AND CASES WHERE THEY incapacity for personal work, CANNOT BE EXCUSED Shall be punished by by administering to him imprisonment of six months to voluntarily, in whatever Article 309 three years and a fine of manner it may be, substances 50,000 francs to 1,000,000 which without being of a Murder as well as injuries francs, or one of these nature to cause death, are and blows are excusable, if two penalties only, harmful to health, shall be they have been provoked by whosoever: punished by imprisonment of blows or serious violence one month to five years, and a against persons.
+24 décembre 1980) to another a disease or EXCUSABLES ET DES CAS incapacity for personal work OU ELLES NE PEUVENT
 
-- either by speeches fine of 20,000 to 100,000 uttered in public places or francs; he may moreover be meetings; banished.
+Shall be punished with by voluntarily administering ETRE EXCUSEES imprisonment of six months to to him, in whatever manner, three years and a fine of substances, which without Article 309
+
+50,000 francs to 1,000,000 being of a nature to cause francs, or one of these two death, are harmful to health, The murder as well as the penalties only, anyone who: shall be punished with injuries and blows are imprisonment of one month excusable, if they were to five years, and a fine of provoked by blows or
+
+- either by speeches 20,000 to 100,000 francs; he serious violence against uttered in public places or may in addition be banned persons. gatherings; from residency.
 
 #### Article 310
 
-- either by the sale, If the illness or incapacity offering for sale or offer, for personal work has lasted The crimes and offenses even non-public, or by more than twenty days, the mentioned in the preceding exhibition, posting or penalty shall be five to ten article are equally distribution on the public years of imprisonment. excusable, if they have been highway or in public committed in repelling places, or by distribution escalade or breaking of at home, delivery under SECTION III enclosures, walls or entry band or under envelope HOMICIDE AND INVOLUNTARY into a house or inhabited closed or not closed, at the INJURIES apartment or their post office or to any agent of dependencies. distribution or transfer, of ARTICLE 307 books, writings, printed matter, advertisements, posters, Whosoever, by If the act occurred during drawings, images and clumsiness, imprudence, the night, this case is governed emblems; inattention, negligence or by article 317. non-observance of regulations,
+- either by the sale, offer If the disease or incapacity for sale or offer, even non- for personal work has lasted The crimes and offences public, or by the display, more than twenty days, the mentioned in the preceding posting or distribution on penalty shall be five to ten article are equally the public highway or in years of imprisonment. excusable, if they were public places, or by the committed in repelling distribution at homes, the during the scaling or delivery in a sealed or SECTION III breaking of enclosures, walls unsealed envelope, to the HOMICIDE ET BLESSURES or entry into a house or post office or to any INVOLONTAIRES inhabited apartment or distribution or transfer agent, their dependencies. of books, writings, printed ARTICLE 307 matter, announcements, If the act occurred during posters, drawings, images Anyone who, by the night, this case is governed and emblems; clumsiness, imprudence, by article 317. inattention, negligence or non-observance of regulations, Article 311
 
-- either by the publicity of shall have involuntarily Article 311 medical offices or alleged committed a homicide or such, shall have provoked injuries, or shall have been Parricide is never the offense of abortion, even involuntarily the cause thereof, excusable. though this provocation shall be punished by shall not have been followed imprisonment of six months to Article 312 by effect. five years and a fine of 20,000 to 300,000 francs. Murder committed by
+- either by the advertising shall have involuntarily of medical or supposedly committed a homicide or medical offices, shall have injuries, or shall have been Parricide is never provoked the offence of involuntarily the cause excusable. abortion, even if such thereof, shall be punished provocation did not result in with imprisonment of six Article 312 effect. months to five years and a fine of 20,000 to 300,000 The murder committed by
 
-Shall be punished by the When there has been an the husband against the wife, same penalties whosoever offense of flight, the penalties or by the latter against her shall have sold, offered for provided in this article shall husband, is not excusable, sale or caused to be sold, be doubled and may not be unless the life of the husband distributed or caused to be accompanied by the benefit of or of the wife who committed distributed, in whatever suspension. the murder was in danger at manner it may be, remedies, the very moment when the substances, instruments or Article 308 murder took place. objects of any kind, knowing that they were intended to If a fire Nevertheless in the case commit the offense of involuntarily provoked of adultery, provided for by abortion, even though that results in death or causes article 330, the murder abortion would have been injuries to one or several committed by one of the neither consummated nor persons, the penalties spouses against the other, as attempted, and even though provided for homicide or well as against the accomplice, such remedies, substances, injuries by imprudence shall be at the instant when he catches instruments or objects of any applied. them in flagrante delicto, is kind proposed as means of excusable.
+Shall be punished with the francs. When there shall have the husband on the wife, or same penalties anyone who been a hit-and-run offence, by the latter on her husband, shall have sold, offered for the penalties provided for in is not excusable, if the life sale or caused to be sold, this article shall be doubled of the husband or wife who distributed or caused to be and may not be accompanied committed the murder was distributed, in whatever by the benefit of suspended not endangered at the very manner, remedies, sentence. moment when the murder substances, instruments or took place. any objects whatsoever, Article 308 knowing that they were Nevertheless in the case intended to commit the If a fire involuntarily of adultery, provided for by offence of abortion, even if caused results in death or article 330, the murder such abortion would have causes injuries to one or committed by one of the been neither consummated several persons, the penalties spouses on the other, as nor attempted, and even if well as on the accomplice, at such remedies, substances, the instant when he catches instruments or any objects them in flagrante delicto, is whatsoever proposed as means excusable.
 
-PENAL CODE
+CODE PENAL
 
 Senegal
 
-#### Article 313 Article 317 articles 320 and 321 of this
+#### Article 313 Article 317 articles 320 and 321 of the
 
-Code, shall be punished by
+present Code, shall be
 
-The crime of castration, if it Are included in the cases imprisonment of one to five has been immediately of actual necessity of years and a fine of 100,000 to provoked by a violent outrage defense, the two following 1,500,000 francs, whosoever to decency, shall be cases: shall have committed an considered as excusable indecent or unnatural act murder or injuries. 1° If the homicide was with an individual of his sex. committed, if the injuries were If the act was committed with
+The crime of castration, if Are included in the cases of punished with imprisonment it was immediately provoked actual necessity of defense, of one to five years and a by a violent outrage to the following two cases: fine of 100,000 to 1,500,000 decency, shall be considered francs, anyone who shall as excusable murder or have committed an indecent injuries. 1° If the homicide was or unnatural act with an committed, if the injuries individual of his sex. If the
 
-#### Article 314 inflicted, or if the blows were a minor of 21 years, the struck in repelling, during the maximum penalty shall
+#### Article 314 were inflicted, or if the blows act was committed with a were struck in repelling, minor under 21 years, the
 
-When the fact of excuse night, the escalade or always be pronounced. shall be proved: breaking of enclosures, walls or entry into a house or Article 319 bis
+When the fact of excuse during the night, the scaling maximum penalty shall shall be proved: or breaking of enclosures, always be pronounced. walls or entry into a house If it concerns a crime or inhabited apartment or Article 319 bis carrying the death penalty or their dependencies; that of hard labor for life, (loi n° 99-05 du the penalty shall be reduced 2° If the act occurred while 29 janvier 1999) to imprisonment of two years defending oneself against to ten years; the perpetrators of thefts or The act of harassing plunderings executed with another by using orders, If it concerns any other violence. gestures, threats, words, crime, it shall be reduced to writings or constraints with imprisonment of two to five SECTION V the aim of obtaining favors years. ATTENTATS AUX MOEURS of a sexual nature, by a person abusing the authority
 
-If it concerns a crime inhabited apartment or their carrying the death penalty or dependencies; (law no. 99-05 of that of penal servitude for January 29, 1999) life, the penalty shall be 2° If the act took place in reduced to imprisonment of defending oneself against the The act of harassing two years to ten years; authors of thefts or pillages another person by using executed with violence. orders, gestures, threats, If it concerns any other words, writings or constraints crime, it shall be reduced to SECTION V in order to obtain favors of a imprisonment of two to OFFENSES AGAINST sexual nature, by a person five years. MORALS abusing the authority conferred by his functions
+In these first two cases, Article 318 conferred by his functions the guilty parties may in shall be punished with addition be banned from Any person who shall have imprisonment of six months residency by the judgment or committed a public outrage to three years and a fine of ruling for a duration of five to decency shall be punished 50,000 to 500,000 francs. ten years. with imprisonment of three months to two years and a When the victim of the
 
-In these first two cases, Article 318 shall be punished by the guilty parties may imprisonment of six months to moreover be banished by Any person who shall have three years and a fine of the judgment or sentence for committed a public outrage to 50,000 to 500,000 francs. a duration of five to ten decency shall be punished by years. imprisonment of three months When the victim of the to two years and a fine of offense is under 16 years of
-
-If it concerns an offense, 20,000 to 200,000 francs. age, the maximum the penalty shall be reduced imprisonment penalty shall be to imprisonment of one month pronounced. to one year.
+If it concerns an offence, fine of 20,000 to 200,000 offence is under 16 years the penalty shall be reduced francs. old, the maximum to imprisonment of one imprisonment penalty shall month to one year. be pronounced.
 
 #### Article 319
 
 #### Article 320
 
-#### Article 315 Any indecent assault
+#### Article 315 Any assault on decency
 
-consummated or attempted (law no. 99-05 of January 29,
+consummated or attempted (loi n° 99-05 du 29 janvier
 
-There is neither crime nor without violence on the person 1999) offense, when the homicide, of a child of either sex aged the injuries and blows were under thirteen years, shall be Any act of sexual ordered by law and punished by imprisonment of penetration, of whatever commanded by lawful two to five years. nature, committed on the authority. person of another by violence, constraint, threat
+There is neither crime nor without violence on the 1999) offence, when the homicide, person of a child of either injuries and blows were sex under thirteen years of Any act of sexual ordered by law and age, shall be punished with penetration, of whatever commanded by lawful imprisonment of two to five nature, committed on the authority. years. person of another by violence, constraint, threat
 
-#### Article 316 Will be punished with the maximum of or surprise is a rape.
 
-the penalty, the indecent assault
+This excerpt sits under: DELI
 
-There is neither crime nor offense, committed everywhere ascendant or Rape will be punished by when homicide, any person having authority imprisonment of five to ten injuries and blows were on the minor victim, even years. ordered by the necessity aged over thirteen years. current of the legitimate If it has resulted in defense of oneself or (Law No. 66-16 of mutilation, permanent disability others. February 1, 1966) or if the offense was committed by
+#### Article 316 Shall be punished with the maximum of or surprise is a rape.
 
-Without prejudice to the more confinement or by severe penalties provided by several persons, the penalty the preceding paragraphs or by above will be doubled.
+the sentence, the indecent assault
 
-CODE PENAL
+There is no crime nor offense, committed everywhere ascendant or Rape shall be punished with when the homicide, the any person having authority imprisonment of five to ten injuries and blows were on the minor victim, even years. ordered by the necessity aged over thirteen years. current of the legitimate If it resulted in a defense of oneself or (Law No. 66-16 of mutilation, a permanent d'autrui. February 1, 1966) infirmity or if the offense was committed by
 
-Senegal
-
-If it has resulted in death, the person having authority over the In the cases provided for in the perpetrators will be punished as minor, the maximum penalty articles 319, 320, 310-1, 320- guilty of murder. will always be pronounced. 2 and 321, suspension of the
-
-If the offense was committed Attempt is punished as a sentence may not be on a child under 13 years completed offense. pronounced. of age or a particularly Article 323 vulnerable person due to Article 320 ter their state of pregnancy, their advanced age or their (Law No. 99-05 of Will be considered as a health condition having January 29, 1999) pimp and punished by resulted in a physical or imprisonment of one to psychological deficiency, the The act of favoring the three years and a fine of offender will undergo the corruption of a minor is 250,000 to 2,500,000 francs, maximum penalty. punished by imprisonment without prejudice to heavier of one to five years and a penalties if applicable, the
-
-Whoever has committed or fine of 100,000 to one who: attempted to commit an 1,500,000 francs. The indecent assault, penalties incurred are three 1) Who, in any manner consummated or attempted to seven years of whatsoever, knowingly aids, with violence, against imprisonment and 200,000 to assists or protects the individuals of either sex 3,000,000 francs fine when prostitution of another or will be punished by a the minor is under thirteen soliciting for the purpose of penalty of imprisonment of years of age. prostitution; five to ten years.
-
-If the offense was committed The same penalties are 2) Who, in any form, against the person of a child particularly applicable to shares the proceeds of the under the age of 13 years the act, committed by an prostitution of another or or a particularly vulnerable adult, of organizing meetings receives subsidies from a person due to their state of involving exhibitions or person habitually engaged pregnancy, their advanced sexual relations in which a in prostitution; age or their health condition minor attends or having resulted in a physical participates. 3) Who knowingly lives or psychological deficiency, with a person habitually the offender will undergo Article 321 engaged in prostitution; the maximum penalty.
-
-If the offenders are the 4) Who, being in regular
-
-#### Article 320 bis ascendants of the person relations with one or more upon whom the assault was persons engaged in (Law No. 99-05 of committed, if they are those prostitution, cannot justify January 29, 1999) who have authority over resources corresponding to them, if they are those who their lifestyle; Any gesture, touching, are responsible for their caress, pornographic education or their servants 5) Who recruits, entices or manipulation, use of images for wages, or servants for maintains, even with their or sounds by any technical wages of the persons consent, a person even of means whatsoever, for sexual mentioned above, if they are age for the purpose of purposes on a child under officials or ministers of a prostitution or delivers them sixteen years of either sex worship, or if the offender, to prostitution or debauchery; constitutes the pedophile whoever they may be, was act punished by aided in their offense by one 6) Who acts as an imprisonment of five to ten or more persons, the penalty intermediary, in any capacity years. will be imprisonment of ten whatsoever, between persons years. engaged in prostitution or
-
-If the offense was committed Article 322 debauchery and individuals by an ascendant or a who exploit or remunerate
-
-(Law No. 99-05 of the prostitution or January 29, 1999) debauchery of others;
+Without prejudice to the more sequestration or by severe penalties provided for by several persons, the penalty the preceding paragraphs or by above shall be doubled.
 
 CODE PENAL
 
-Senegal or remunerate the prostitution 8) The victims of the offense attached premises or seek or debauchery; were delivered or incited to clients there for the purpose engage in prostitution upon of prostitution;
+Sénégal
 
-7) Who, by threat, their arrival or within a pressure, maneuver or by short period of their arrival 3) Who assists the any other means, obstructs on national territory; individuals referred to in 1 0 the action of prevention, and 20; control, assistance or 9) The offense was rehabilitation undertaken committed by several In the event of a new by qualified organizations in authors, co-authors or offense within ten years, the favor of persons engaged accomplices; penalties incurred will be in prostitution or in danger doubled. of prostitution.
+If it resulted in death, the person having authority over the In the cases provided for in the perpetrators shall be minor, the maximum penalty articles 319, 320, 310-1, 320- punished as guilty of shall always be pronounced. 2 and 321, suspension of the assassination. execution of the sentence may
 
-Anyone who has committed Will be punished by the an offense against Article 326 penalties provided for in this article,
+If the offense was The attempt is punished as not be granted. committed on a child under a consummated offense. 13 years of age or a Article 323 particularly vulnerable person Article 320 ter by reason of her state of Shall be considered a pregnancy, her advanced age (Law No. 99-05 of procurer and punished with or her state of health having January 29, 1999) imprisonment of one year to resulted in a physical or three years and a fine of psychological deficiency, the The act of favoring the 250,000 to 2,500,000 francs, offender shall undergo the corruption of a minor is without prejudice to heavier maximum penalty. punished with imprisonment penalties if applicable, he or of one to five years and a she:
 
-#### Article 324 morals by inciting, favoring In all cases where the
+Whoever commits or fine of 100,000 to attempts to commit an 1,500,000 francs. The 1) Who, in any manner indecent assault, consummated penalties incurred are three whatsoever, aids, assists or or attempted with violence, to seven years knowingly protects the against individuals of either imprisonment and 200,000 to prostitution of another or sex shall be punished with a 3,000,000 francs fine when soliciting for the purpose of sentence of imprisonment of the minor is under thirteen prostitution; five to ten years. years of age.
+
+If the offense was The same penalties are 2) Who, in any form committed on the person of a particularly applicable to the whatsoever, shares in the child under the age of 13 act, committed by an adult, proceeds of the prostitution years or a particularly of organizing meetings of another or receives vulnerable person by reason of involving exhibitions or subsidies from a person her state of pregnancy, her sexual relations in which a habitually engaged in advanced age or her state of minor is present or prostitution; health having resulted in a participates. physical or psychological 3) Who knowingly lives deficiency, the offender shall Article 321 with a person habitually undergo the maximum engaged in prostitution; penalty. If the offenders are the
+
+#### Article 320 bis ascendants of the person 4) Who, being in regular upon whom the assault was relations with one or more (Law No. 99-05 of committed, if they are persons engaged in
+
+January 29, 1999) among those who have prostitution, cannot justify authority over her, if they resources corresponding to
+
+Any gesture, touching, are among those who are his standard of living; caress, pornographic charged with her education manipulation, use of images or her servants for hire, or 5) Who recruits, entices or or sounds by any technical servants for hire of the maintains, even with his or process whatsoever, for persons above designated, if her consent, a person even sexual purposes on a child they are public officials or of age for the purpose of under sixteen years of either ministers of a religion, or if prostitution or delivers her to sex constitutes the pedophile the offender, whoever he prostitution or debauchery; act punished with may be, was aided in his imprisonment of five to ten offense by one or more 6) Who acts as an years. persons, the penalty shall be intermediary, in any capacity imprisonment of ten years whatsoever, between persons
+
+If the offense was engaged in prostitution or committed by an ascendant Article 322 debauchery and individuals or a who exploit or remunerate
+
+CODE PENAL
+
+Sénégal (Law No. 99-05 of the prostitution or debauchery of another;
+
+January 29, 1999) 8) The victims of the offense or seeks clients therein for have been delivered or incited prostitution; to engage in prostitution upon
+
+7) Who, by threat, their arrival or within a short 3) Who assists the pressure, maneuver or by any time of their arrival on the individuals referred to in 1 0 other means, hinders the national territory; and 20; preventive, supervisory, assistance or rehabilitation 9) The offense was In the event of a new action undertaken by committed by several offense within a period of ten qualified organizations for the perpetrators, co-perpetrators years, the penalties incurred benefit of persons engaged in or accomplices; shall be doubled. prostitution or in danger of prostitution. Shall be punished with the
+
+penalties provided for in this Article 326 article, whoever attempts
+
+#### Article 324 morals by exciting, favoring In all cases where the
 
 or habitually facilitating the incriminated acts have been
 
-The penalty shall be an debauchery or the corruption of produced in an imprisonment from two to the youth of either establishment referred to in 1 0 and five years and a fine of sex below the age of in 20 of article 325 and whose 300,000 to 4,000,000 twenty-one years, or, even holder, manager or francs in the case where: occasionally, prepaid is convicted by minors of sixteen years. application of articles 324
+The penalty shall be debauchery or corruption of committed in an imprisonment of two to five youth of either sex under establishment referred to in 1° years and a fine of 300,000 to the age of twenty-one and in 2° of Article 325 and 4,000,000 francs in the case years, or, even occasionally, whose holder, manager or where: minors under sixteen years. employee is convicted by
 
-1) The offense was committed or 325, the judgment shall order regarding a minor; The penalties provided for withdrawal of the license of which article 323 and this the convicted person would be
+application of Articles 324
 
-2) The offense was article shall be pronounced, beneficiary and shall in addition order the accompanied by threat, and even if the various closure of the establishment constraint, violence, acts which are the elements or parts of assault, abuse of authority constituting the offenses the establishment used for or fraud; have been committed in prostitution for a period which different countries. may not be less than
+1) The offense was The penalties provided for or 325, the judgment shall committed in Article 323 and in this order the withdrawal of the against a minor; article shall be pronounced, license of which the
 
-3) The perpetrator of the offense was three months nor carrying a visible or concealed Article 325 more than five years. weapon;
+even if the various acts convicted person is the
 
-Shall be punished by the In all cases, the judgment
+2) The offense was which are the constituent beneficiary and shall accompanied by threat, elements of the offenses moreover order the closure of constraint, violence, assault, have been committed in the establishment or parts of abuse of authority or fraud; different countries. the establishment used for
 
-4) The perpetrator of the offense is penalties provided for in the or the decision may in the spouse, father, mother or guardian preceding article any addition place the guilty of the victim individual: parties under banishment or belongs to one of the order and order the withdrawal categories enumerated in 1) Who holds, directly of the passport as well as, for article 321; or through intermediaries, who a period of three years or manages, directs, operates, more, the suspension of the
+prostitution for a period
 
-5) The perpetrator of the offense is finances or contributes to driving license. This period called to participate, by virtue of financing an establishment of may be doubled in case of his or her functions, in the fight prostitution; recidivism. The furniture against prostitution, the protection having served directly or of health or the maintenance of 2) Who, holding, managing, indirectly to commit the public order; operating, financing, offense shall be seized and contributing to financing a confiscated, to whomever
+3) The perpetrator of the which may not be less than offense was carrying a Article 325 three months nor more than visible or concealed weapon; five years.
 
-6) The offense was committed hotel, furnished house, they belong. against several boarding house, beverage persons; outlet, restaurant, club, circle, The perpetrators of offenses dance hall, place of provided for in articles 323, 324
+Any individual shall be In all cases, the order
 
-7) The victims of the offense entertainment or its annexes or 325 may be were delivered or incited to or any place open to the condemned to reimburse the engage in public or used by the public, possible costs of prostitution outside the has accepted or tolerated repatriation of those whose national territory; habitually that one or prostitution they have several persons engage in exploited or attempted to prostitution inside the exploit or contributed to establishment or on its exploiting.
+4) The perpetrator of the punished by the penalties or judgment may in addition offense is the spouse, father, provided for in the place the guilty parties under mother or guardian of the preceding article: an order banning them from victim residence and order the or belongs to one of the 1) Who holds, directly withdrawal of the passport categories listed in or through intermediaries, and, for a period of three Article 321; who manages, directs, years or more, the operates, finances or suspension of the driving
 
-CODE PENAL
+5) The perpetrator of the contributes to financing an license. This period may be offense is called upon to establishment of doubled in case of recidivism. participate, by virtue of his prostitution; The furniture having served or her functions, in the fight directly or indirectly to against prostitution, the 2) Who, holding, commit the offense shall be protection of health or the managing, operating, seized and confiscated, to maintenance of public order; financing, contributing to whomsoever they may belong. financing a hotel, furnished
 
-Senegal
+6) The offense was house, boarding house, The perpetrators of committed beverage outlet, restaurant, offenses provided for in against several persons; club, circle, dance hall, place Articles 323, 324 or 325 may of entertainment or its be convicted to reimburse the
 
-When these costs have been These penalties shall be Shall be punished by advanced by the administration, doubled when the guilty imprisonment from six months they shall be recovered as parties have provided its use to one year and a fine of court costs. for consideration or free of 20,000 to 300,000 francs any charge to a minor. They person who has contracted
-
-#### Article 327 may in addition be placed a new union, when he or she
-
-under banishment for a was prevented from doing so by
-
-The attempt of the offenses period of five to ten years the effect of a previous undisreferred to in the present and deprived of the rights solved marriage, even if this section shall be punished by the mentioned in article 34 previous marriage was neither penalties provided for these during the same period. celebrated, nor recorded, nor offenses. declared belatedly.
-
-In all cases, the guilty Article 329 parties may in addition be SECTION VI placed, by the judgment ILLEGAL ARRESTS decision, under banishment Adultery may only be AND SEQUESTRATIONS for two years at least and ten denounced by the other years at most, from the day spouse. when they have served their sentence, deprived of the However, for polygamous Article 334 rights enumerated in article husbands, the practices 34 and prohibited from any tolerated by custom could Shall be punished by the guardianship or curatorship. not in themselves constitute penalty of hard labor for a adultery. term of ten to twenty years
-
-#### Article 327 bis those who, without order from Article 330 the constituted authorities and
-
-except in cases where the law
-
-(Law No. 69 - 27 of August 23, The spouse convicted of orders the seizure of 1969) adultery shall be punished by suspects, have arrested, a fine of 20,000 to 100,000 detained or sequestered any Any minor of 21 years who francs. persons whatsoever. engages, even occasionally, in prostitution is, at the request The other spouse shall remain Whoever has provided a of his or her parents or the master of stopping the effect place to carry out the detention Public Prosecutor, summoned of this conviction. or sequestration shall suffer to appear before the the same penalty. juvenile court which applies Article 331 to him or her one of the protection measures provided Shall also be punished by the for by articles 593 and The accomplice of adultery same penalty those who have following of the Code of shall be liable to the same concluded an agreement Criminal Procedure. penalty as the guilty party. having as its object the alienation either free of
-
-#### Article 328 The only evidence that may charge or for consideration, be admitted against the of the liberty of a third Notwithstanding the accused of complicity shall person. The confiscation of particular provisions be, in addition to being the money, objects or values governing the regulation of caught in the act, that received in execution of the trade, the possession and resulting from confession or said agreement shall always the use of poisonous letters or other documents be pronounced. The maximum substances, shall be punished written by the accused. penalty shall always be by imprisonment from three pronounced if the person who months to five years and a Article 332 is the subject of the fine of 180,000 to agreement is under fifteen 1,800,000 francs, those who, Repealed by Law No. 77-33 of years of age. without authorization, have February 22, 1977 cultivated, possessed, Whoever has placed or transported, distributed, Article 333 received a person as a offered for sale all products pledge, whatever the reason, qualified as narcotics and (Law No. 77-33 of shall be punished by particularly the Indian hemp February 22, 1977) imprisonment from one month called "yamba". to two years and a fine of 2,000 to 150,000 francs or by
+7) The victims of the annexes or any place open to possible costs of the offense were delivered or the public or used by the repatriation of those whose incited to engage in public, has accepted or prostitution they have prostitution outside the habitually tolerated that one exploited or attempted to national territory; or more persons engage in exploit or contributed to prostitution inside the exploiting the prostitution.
 
 CODE PENAL
 
-Senegal one of these penalties only. sequestered have been subjected to the accused found guilty The penalty of imprisonment to corporal torture. of the crime specified in may be increased to five years paragraph 1, the penalty of if the person placed or Article 337 bis hard labor for life shall be received as a pledge is under obligatorily pronounced, fifteen years of age. (Law No. 76-02 of notwithstanding the provisions March 25, 1976) of article 432, paragraph 2.
+Sénégal
 
-The guilty parties may in In the case where the addition in all cases be person, whatever his or her SECTION VII deprived of the rights age, has been arrested, OFFENSES RELATING TO THE mentioned in article 34 for detained or sequestered as a CIVIL STATUS OF A CHILD, five years at least and ten hostage, either to prepare or ABDUCTION OF years at most. facilitate
+When these costs have These penalties shall be Any person who has been advanced by the doubled when the guilty contracted a new union when administration, they shall be parties have procured their prevented from doing so by recovered as costs of justice. use for consideration or free the effect of a previous of charge to a minor. They undissolved marriage, even if
+
+#### Article 327 may in addition be banned this previous marriage was from residence for a period of not celebrated, contracted or
+
+The attempt of the five to ten years and deprived declared belatedly, shall be offenses referred to in this of the rights mentioned in punished by imprisonment of section shall be punished by Article 34 for the same six months to one year and a the penalties provided for period. fine of 20,000 to 300,000 these offenses. francs.
+
+In all cases, the guilty Article 329 parties may in addition be SECTION VI placed, by the judgment ILLEGAL ARRESTS AND decision, under an order Adultery may be reported DETENTIONS banning them from residence only by the other spouse. for not less than two years and not more than ten years, However, for polygamous Article 334 from the day they have husbands, the customs served their sentence, tolerated by customary law Those who, without an deprived of the rights could not in themselves order from the constituted enumerated in Article 34 and constitute adultery. authorities and outside the prohibited from any cases where the law orders guardianship or curatorship. Article 330 the seizure of accused
+
+persons, have arrested,
+
+#### Article 327 bis The spouse convicted of detained or sequestered any adultery shall be punished by persons whatsoever, shall be
+
+(Law No. 69 - 27 of a fine of 20,000 to 100,000 punished by hard labor for a August 23, 1969) francs. term of ten to twenty years.
+
+Any minor under 21 years The other spouse shall Whoever has provided a of age who engages, even remain free to stop the effect place to carry out the occasionally, in prostitution of this conviction. detention or sequestration is, at the request of his or her shall incur the same penalty. parents or the Public Article 331 Prosecutor, summoned to appear before the juvenile The accomplice in adultery Those who have concluded court which shall apply to shall be liable to the same an agreement for the purpose him or her one of the penalty as the guilty party. of alienating, either free of protective measures provided charge or for consideration, for by Articles 593 and The only evidence that the freedom of a third person following of the Code of may be admitted against the shall also be punished by the Criminal Procedure. accused of complicity shall same penalty. The be, in addition to being confiscation of the money,
+
+#### Article 328 caught in the act, that objects or valuables received resulting from confession or in execution of said
+
+Notwithstanding the letters or other documents agreement shall always be special provisions regulating written by the accused. ordered. The maximum the trade, possession and use penalty shall always be of poisonous substances, Article 332 imposed if the person who is those who, without the subject of the agreement is authorization, have cultivated, Repealed by Law No. 77-33 of under fifteen years of age. held, transported, distributed, February 22, 1977 offered for sale all products Whoever has put or qualified as narcotics and Article 333 received a person in pledge, notably Indian hemp known whatever the reason, shall be as "yamba" shall be punished (Law No. 77-33 of punished by imprisonment of by imprisonment of three February 22, 1977) one month to two years and a months to five years and a fine of 2,000 to 150,000 fine of 180,000 to 1,800,000 francs or by one of these francs. penalties only. The penalty
+
+CODE PENAL
+
+Sénégal of imprisonment may be sequestered have been accused persons found guilty increased to five years if the subjected to bodily torture. of the crime specified in person put or received in paragraph 1, the penalty of pledge is under fifteen years Article 337 bis hard labor for life shall be of age. mandatorily imposed,
+
+(Law No. 76-02 of notwithstanding the
+
+The guilty parties may in March 25, 1976) provisions of Article 432, addition in all cases be paragraph 2. deprived of the rights In the case where the mentioned in Article 34 for person, whatever his or her SECTION VII not less than five years and age, has been arrested, OFFENSES RELATING TO not more than ten years. detained or sequestered as a THE CIVIL STATUS OF A hostage, either to prepare or CHILD, ABDUCTION OF facilitate
 
 #### Article 335 the commission of a crime or MINORS, ABANDONMENT OF
 
-an offense, either to facilitate FAMILY, OFFENSES
+of an offense, either to facilitate FAMILY, OFFENSES
 
-If the detention or the flight or ensure the impunity AGAINST LAWS ON sequestration has lasted more of the perpetrators or accomplices BURIALS than one month, the penalty of a crime or an offense, or shall be that of forced labor for to respond to the payment Paragraph one life. of a ransom, the execution Crimes and offenses against
+If the detention or the flight or ensure the impunity AGAINST LAWS ON sequestration lasted more than of the perpetrators or accomplices BURIALS one month, the penalty shall be of a crime or an offense, or that of hard labor for life. to respond to the payment Paragraph one of a ransom, the execution Crimes and offenses against
 
-#### Article 336 of an order or a condition, children
+#### Article 336 of an order or a condition, the child
 
 the guilty party shall be punished
 
-The penalty shall be reduced with the death penalty.
+The penalty shall be reduced to with the death penalty.
 
 #### Article 338
 
-to imprisonment of one to five years, if the guilty party of the However, the penalty shall The guilty parties of offenses mentioned in Article be that of forced labor for abduction, concealment, or 334, not yet prosecuted in a period of ten to twenty suppression of a child, fact, have returned freedom to years, if the person arrested, substitution of one child for the arrested, sequestered detained or sequestered as another, or supposition of a or detained person, before the hostage is released child to a woman who will not tenth day completed since that voluntarily, without there have given birth, shall be of the arrest, detention or having been execution of any punished with imprisonment sequestration. order or realization of any of five to ten years. condition, before the fifth
+imprisonment of one to five years, if the guilty party of the However, the penalty shall be Those guilty of abdoffenses mentioned in Article that of hard labor for a term uction, concealment, or 334, not yet prosecuted in of ten to twenty years, if the suppression of a child, fact, have restored the liberty to person arrested, detained or substitution of one child for the person arrested, held as sequestered as a hostage is another, or attribution of a a hostage or detained, before the tenth released voluntarily, without child to a woman who has not day completed from that of there having been execution given birth, shall be punished the arrest, detention or of any order or realization with imprisonment of five to sequestration. of any condition, before the ten years. fifth day completed
 
-The guilty parties may day completed since that of Shall be punished with the nevertheless be banned from the arrest, detention or same penalty those who, being residence for five to ten sequestration. charged with a child, will not years. present them to the
+The guilty parties may from that of the arrest, Shall be punished with the nevertheless be banned from detention or same penalty those who, being residence for five to ten years. sequestration. in charge of a child, shall not produce the child to the
 
-#### Article 337 The benefit of mitigating persons who have the right
+#### Article 337 The benefit of persons who shall have the right
 
-circumstances cannot be to claim them.
+mitigating circumstances may to claim it.
 
-In each of the following granted to the accused found two cases: guilty of the crime specified Article 339 in the first paragraph when
+In each of the following not be granted to the two cases: accused found guilty Article 339 of the crime specified in the
 
-1) If the arrest was there has resulted from the Any person who, having executed with a false hostage-taking the death of assisted at a childbirth, costume, under a false name, any person whatsoever or that will not have made the or upon a false order of the of the person taken declaration prescribed by the public authority; hostage, whether the death regulation of civil status, occurred while that person shall be punished with
+1) If the arrest was first paragraph when death of Any person who, having executed with a false any person or that of the assisted at a childbirth, costume, under a false name, person taken as a hostage has shall not have made the or on a false order of resulted from the taking of declaration prescribed by the public authority; hostage, whether the death regulation of civil status, occurred while that person shall be punished with
 
-2) If the individual was between the hands of their imprisonment of one month to arrested, detained or captors or as a result of the six months and a fine of sequestered, was threatened injuries or violence suffered 20,000 to 75,000 francs. with death. during their abduction.
+2) If the individual arrested, was in the hands of his imprisonment of one month to detained or sequestered, was captors or as a result of six months and a fine of threatened with death. injuries or violence suffered 20,000 to 75,000 francs. during his abduction.
 
-The guilty parties shall
+The guilty parties shall be
 
 #### Article 340
 
-be punished with forced labor When the hostage-taking for life. will not have resulted in the Any person who, having death of any person and the found a newborn child, will But the penalty shall be benefit of mitigating not have delivered them to the that of death, if the persons circumstances has been officer of civil status, shall arrested, detained or granted be punished with the
-
-CODE PENAL
-
-Sénégal penalties specified in the When the exposure or Article 346 preceding article. abandonment in a solitary place has occasioned death, Whoever shall have, by The present provision is the action shall be considered fraud or violence, abducted or not applicable to one who as murder. had abducted minors, or will would have consented to take have enticed, diverted, or charge of the child and who Article 344 displaced them or will have would have made their had them enticed, diverted or declaration in this regard Those who shall have displaced, from the places before the administrative exposed or had exposed, where they were placed by authority of the place where abandoned or had abandoned, those to whose authority or the child was found. in a non-solitary place, a direction they were submitted child or an incapable person or entrusted, shall undergo
-
-#### Article 341 unable to protect themselves the penalty of forced labor by reason of their physical or for a period of five to ten Those who shall have mental state, shall, for this years. exposed or had exposed, sole fact, be sentenced to abandoned or had abandoned, imprisonment of three Article 347 in a solitary place, a child months to one year and to a or an incapable person, fine of 20,000 to 200,000 (Law No. 76-02 of unable to protect themselves francs. March 25, 1976) by reason of their physical or mental state, shall, for this If the guilty parties are the If the minor thus abducted sole fact, be sentenced to persons mentioned in or diverted is under fifteen imprisonment of one year to Article 342, the penalties shall years of age, the penalty shall three years and to a fine of be doubled. be that of forced labor for 20,000 to 200,000 francs. life.
-
-#### Article 342 Article 345 However, the penalty shall
-
-be that of forced labor of
-
-The penalty specified in If there has resulted from five to ten the preceding article shall be the exposure or two to five years and the fine abandonment an illness or years if the minor is of 20,000 to 400,000 francs, total incapacity of more than found alive before the against the ascendants or all twenty days, or one of the judgment of other persons having infirmities provided by condemnation has been authority over the child or Article 294 paragraph 2, the rendered. the incapable person, or guilty parties shall undergo having custody of them. imprisonment of one to five The abduction shall carry years and a fine of 20,000 to the death penalty if it has
-
-#### Article 343 200,000 francs. been followed by the death of the minor.
-
-If there has resulted from If death has been the exposure or occasioned without intention #### Article 348 abandonment an illness or to cause it, the penalty shall total incapacity of more than be that of criminal detention twenty days, the maximum of of five to ten years. He who, without fraud or the penalty shall be applied. violence, shall have abducted
-
-If the guilty parties are the or diverted, or attempted to If the child or incapable persons mentioned in abduct or divert a minor of person has remained mutilated Article 342, the penalty shall eighteen years, shall be or crippled or if they have be, in the first case, that of punished with imprisonment remained afflicted with a imprisonment of five to ten of two to five years and a permanent infirmity, the years, and in the second, fine of 20,000 to 200,000 guilty parties shall undergo that of forced labor for a francs. the penalty of imprisonment period of ten to twenty of five to ten years. years. When a female minor thus
-
-If the guilty parties are the Paragraph II abducted or diverted shall persons mentioned in Abduction of minors have married her abductor, Article 342, the penalty shall the latter may only be be ten years imprisonment. prosecuted upon the complaint of the persons
-
-CODE PENAL
-
-Sénégal who are qualified to request 2) the husband who, without spouse, to their ascendants, the annulment of the marriage serious motive, abandons for to their descendants, shall and may only be condemned more than two months his wife have voluntarily remained after that annulment has been pronounced.
-
-#### Article 349 knowing her to be pregnant; more than two months without
-
-providing all of the subsidies
-
-When a decision has been 3) the father or mother, whether or not the deprivation made regarding the custody of a whose deprivation of paternal of paternal authority has been minor by a court decision, authority has or has not been pronounced against him or her provisional or final, the pronounced against him or her who seriously endangers, father, mother or any person who does not present this through ill-treatment, through who will not present this minor to those who have the pernicious examples of minor to those who have the right to claim him or her or habitual drunkenness or right to claim him or her or who, even without fraud or notorious misconduct, through who, even without fraud or violence, will abduct or divert lack of care, or through violence will abduct or him or her or have him or her material abandonment, either divert or will have him or abducted or diverted from the the health, the safety, or the her abducted or diverted from hands of those to whom his or morality of one or more of the hands of those to whom her custody will have been their children. his or her custody will have entrusted, or from the places been entrusted, or from the where the latter will have With regard to the offences places where the latter will placed him or her, will be provided for in 1st and 2nd of have placed him or her, will punished by imprisonment of the present article, the be punished by imprisonment two months to two years and a prosecution shall include of two months to two years fine of 20,000 to 200,000 initially a summons, and a fine of 20,000 to francs. established by official report, 200,000 francs.
-
-If the offender has been of the person prosecuted, by a Any person convicted declared deprived of paternal judicial police officer or a for one of the offences authority, the imprisonment bailiff. A period of fifteen provided for in the present may be increased up to three days shall be granted to him article and in the preceding years. or her to fulfil his or her article may be subject, for The Tribunal with obligations. If the person at least five years and at most
-
-##### Paragraph IlI
-
-jurisdiction to hear the prosecuted is in flight or if ten years, to the prohibition
-
-Family abandonment offences referred to in the he or she has no known of the rights mentioned in present article shall be that residence, the summons is Article 34 of the Penal Code.
-
-#### Article 350 of the domicile or residence replaced by sending a
-
-of the person who is to registered letter to the last (Law No. 77-33 of receive the pension or known domicile, or by notice February 22, 1977) benefit from the subsidies. given to the village chief or to the neighbourhood delegate Paragraph IV of that last domicile. Offences against the laws on Shall be punished by burials imprisonment of three months In the same cases, to one year and a fine of during the marriage, the
-
-#### Article 352
-
-20,000 to 250,000 francs: prosecution shall be brought only upon complaint of the Those who, without 1) the spouse who spouse who remained in the prior authorization of the abandons without serious home, who has the power to civil status officer, where it cause, for more than two stop the procedure or the is required, will have had an months, the family residence effect of the conviction. individual who has died and frees himself or herself buried, shall be punished by from all or part of the moral two to six months or material obligations Article 351 imprisonment and a fine of resulting from the marriage as 50,000 to 100,000 francs well as from paternal Shall be punished by the without prejudice to the authority; the period of two same penalties any person who, prosecution for crimes of months may only be in defiance of an enforceable which the perpetrators of interrupted by a return to the act or a court decision having this offence might be home implying the will to condemned him or her to pay a suspected in this permanently resume family maintenance allowance to his circumstance. life; or her spouse, or to his or her
-
-The same penalty shall be ascendants or descendants,
-
-CODE PENAL
-
-Senegal pronounced against those who shall not have paid, for more will have contravened in any any money, any reward or than two months, the full manner whatsoever, the laws promises, shall be punished amount of the pension. and regulations relating to by hard labour for a term of burials. ten to twenty years. Wilful failure to pay
-
-#### Article 356 shall be presumed, subject to
-
-#### Article 353 proof to the contrary.
-
-Whoever shall be guilty Insolvency resulting from Whoever will have of false testimony in habitual misconduct, from concealed or hidden the correctional matters, whether idleness or from drunkenness, corpse of a person who has against the accused or in his shall in no case be a valid been murdered or who has died or her favour, shall be ground of excuse for the from the effects of blows or punished by imprisonment of debtor. wounds, shall be punished by two years at least and five imprisonment of six months years at most, and a fine of The false witness, in any to two years, and a fine of 20,000 to 300,000 francs. other matter, who will have 50,000 to 150,000 francs, received any money, any without prejudice to more If nevertheless the accused reward or any promises, shall serious penalties, if he or she has been sentenced to more be punished by imprisonment participated in the crime or than five years of one to three years and a the offence. imprisonment, the false fine of 20,000 to 200,000 witness who testified against francs.
-
-#### Article 354 him or her shall undergo the
-
-same penalty. He or she may also be Shall be punished by subject to the accessory imprisonment of three months Whoever shall be guilty penalties mentioned in to one year, and a fine of of false testimony in matters Article 356. 50,000 to 180,000 francs, of police, whether against whoever shall have been the accused or in his or her In all cases, what the guilty of violation of a tomb favour, shall be punished by false witness will have or sepulture, without imprisonment of one year at received shall be confiscated. prejudice to the penalties least and three years at most, for the crimes or offences and a fine of 20,000 to Article 359 that might be joined to this 100,000 francs. one.
-
-Whoever, either during a The same penalties shall In these two cases, the procedure and in any event, or be applicable to whoever will guilty parties may, moreover, in any matter with a view to a have desecrated or mutilated be deprived of the rights claim or a defence in court, a corpse, even if not buried. mentioned in Article 34 of will have used promises, the Penal Code for at least offers or gifts, pressure,
-
-## SECTION VIII five years and at most ten threats, violence, FALSE TESTIMONY, years, from the day they will manoeuvres or artifices to DEFAMATION, INSULTS, have served their sentence, induce another to make or DISCLOSURE OF SECRETS and be prohibited from deliver false testimony, a residing in certain areas false statement or a false
-
-##### Paragraph first
-
-during the same period. attestation, shall, whether
-
-False testimony this subornation has or has
-
-#### Article 357 not produced its effect, be
-
-#### Article 355 punished by imprisonment of
-
-In any other matter, the one to three years and a fine Whoever shall be guilty person guilty of false of 50,000 to 500,000 francs of false testimony in testimony shall be punished or by one of these two criminal matters either by imprisonment of one year penalties only, without against the accused or in his to three years and a fine of prejudice to the heavier or her favour, shall be 50,000 to 500,000 francs. He penalties provided for in the punished by hard labour for a or she may also be subject to preceding articles, if he or term of five to ten years. the accessory penalties she is an accomplice to a mentioned in the preceding false testimony constituting a If nevertheless the accused article. crime or offence. has been sentenced to a more severe penalty, the false Article 360 witness who testified against him or her shall undergo the He or she to whom the same penalty. oath will have been tendered or referred in
-
-If the false witness, in any matter whatsoever or who will have received
-
-#### Article 358 matière civile, et qui aura fait
-
-forte peine que celle des un faux serment, sera puni travaux forcés à temps de Le faux témoin en matière d'un emprisonnement d'une cinq à dix ans, le faux témoin criminelle, qui aura reçu de année au moins et de cinq l'argent, une récompense
+punished with hard labor for life. When the taking of hostage Any person who, having shall not have caused the death found a newborn child, But the penalty shall be that of of any person and the shall not have delivered it to death, if the persons benefit of mitigating the civil status officer, shall arrested, detained or circumstances has been granted be punished with the
 
 PENAL CODE
 
-Senegal ans au plus et d'une amende jugement, intégralement ou d'un à six mois et d'une de 20.000 à 500.000 francs. par extrait, dans un ou amende de 50.000 à 300.000 plusieurs journaux, et aux francs.
+Senegal penalties set forth in the preceding When the exposure or Article 346 article. abandonment in a solitary place has caused death, Whoever shall have, by
 
-Il pourra en outre être frais du condamné. privé des droits mentionnés Le secret professionnel en l'article 34 du présent Si le fait dénoncé est n'est jamais opposable au Code pendant cinq ans au susceptible de sanction juge qui, pour les nécessités moins et dix ans au plus et pénale ou disciplinaire, les des investigations qu'il être interdit de séjour pendant poursuites pourront être accomplit ou ordonne, peut le même nombre d'années à engagées en vertu du présent en délier ceux qui y sont compter du jour où il aura article soit après jugement ou astreints. subi sa peine. arrêt d'acquittement ou de relaxe, soit après ordonnance Il est également
+The present provision the action shall be considered fraud or violence, abducted or is not applicable to one as murder. caused the abduction of minors, who would have consented to or shall have enticed, diverted, take charge of the child and Article 344 or removed them or shall have who would have made his caused them to be enticed, declaration in this regard Those who shall have exposed diverted or removed, from the before the administrative or caused to be exposed, places where they were placed authority of the place where abandoned or caused to be by those under whose the child was found. abandoned, in a place not authority or direction they solitary, a child or an were submitted or
 
-#### Article 361 ou arrêt de non-lieu, soit inopposable aux officiers de
+#### Article 341 incapable person unable to entrusted, shall suffer the
 
-après classement de la police judiciaire et aux agents
+protect themselves by reason penalty of hard labor for a
 
-L'interprète qui, après dénonciation par le magistrat, de la Direction générale des avoir prêté serment, aura de fonctionnaires autorité Impôts et des Domaines mauvaise foi dénaturé la, supérieure ou employeur agissant dans le cadre des substance de paroles ou de compétent pour lui donner la enquêtes préliminaires documents oralement suite qu'elle était susceptible diligentes sur instructions traduits, sera puni des peines de comporter. écrites du Procureur spécial de faux témoignage selon les près la Cour de Répression dispositions contenues dans La juridiction saisie en de l'Enrichissement illicite, les articles 355, 356, 357 et vertu du présent article sera pour la recherche et la
+Those who shall have exposed of their physical or mental term of five to ten years. or caused to be exposed, state, shall, for this sole abandoned or caused to be fact, be sentenced to Article 347 abandoned, in a solitary place, imprisonment of three a child or an incapable person, months to one year and a fine (Law No. 76-02 of unable to protect themselves of 20,000 to 200,000 francs. March 25, 1976) by reason of their physical or mental state, shall, for this sole If the guilty parties are the If the minor thus abducted fact, be sentenced to persons mentioned in or diverted is under the age imprisonment of one year to Article 342, the penalties shall of fifteen years, the penalty three years and a fine of be doubled. shall be that of hard labor for 20,000 to 200,000 francs. life.
 
-358. tenue de surseoir à statuer si constatation des infractions des poursuites concernant le prévues par l'article 163 bis
+#### Article 342 Article 345 However, the penalty shall
 
-La subornation d'interprète fait dénonce sont pendantes. sera punie comme Les alinéas 2 et 3 cisubornation de témoin selon La loi ne distingue pas dessus ont été institués par la les dispositions de l'article entre le cas ou la relaxe est loi n' 81 53 du 1 0 juillet 1981
+be that of hard labor of
 
-359. motivée par l'inexistence du relative à l'enrichissement fait dénoncé et celui ou elle illicite. est prononcée au bénéfice du
+The penalty set forth in the If there has resulted from five to ten preceding article shall be two the exposure or abandonment years if the minor is to five years and the fine a disease or total incapacity found alive before the of 20,000 to 400,000 francs, of more than twenty days, or judgment of conviction has against the ascendants or one of the infirmities provided been rendered. all other persons having for in Article 294 paragraph 2, authority over the child or the guilty parties shall suffer The abduction shall carry incapable person, or having imprisonment of one to five the death penalty if it was custody thereof. years and a fine of 20,000 to followed by the death of the 200,000 francs. minor.
+
+#### Article 343 
+
+#### Article 348
+
+If there has resulted from If death was caused the exposure or abandonment without intent to give it, the He who, without fraud or a disease or total incapacity penalty shall be that of violence, shall have abducted or of more than twenty days, the criminal detention of five to diverted, or attempted to maximum penalty shall be ten years. abduct or divert a minor of applied. eighteen years, shall be punished with imprisonment
+
+If the guilty parties are the of two to five years and a
+
+If the child or incapable persons mentioned in fine of 20,000 to 200,000 person has remained mutilated Article 342, the penalty shall francs. or crippled or if he has be, in the first case, that remained afflicted with a of imprisonment of five to When a female minor thus permanent infirmity, the ten years, and in the second, abducted or diverted shall guilty parties shall suffer that of hard labor for a have married her abductor, the the penalty of impris- term of ten to twenty years. latter may be prosecuted onment of five to ten years. only upon the complaint of the persons who have standing
+
+If the guilty parties are the Paragraph II to request the annulment of persons mentioned in Abduction of minors the marriage and may be Article 342, the penalty shall sentenced only after that be ten years' imprisonment, annulment has been
+
+PENAL CODE
+
+Senegal after that annulment has 2) the husband who, without spouse, his ascendants, his been pronounced. serious reason, abandons for descendants, shall more than two months his wife voluntarily remained
+
+#### Article 349 knowing her to be pregnant; more than two months without
+
+providing all of the support
+
+When a decision has been 3) the father or mother, determined by the judgment or made regarding the custody of whether the deprivation of to pay the full amount of the a minor by a court decision, paternal authority has or has pension. provisional or final, the not been pronounced against father, mother or any person him or her who seriously Failure to pay shall be who fails to present this minor endangers, through ill- presumed voluntary, unless to those who have the right to treatment, through pernicious proven otherwise. claim him or her or who, even examples of habitual Insolvency resulting from without fraud or violence, drunkenness or notorious habitual misconduct, laziness abducts him or her or causes misconduct, through lack of or drunkenness shall in no him or her to be abducted or care, or through material case be a valid excuse for the diverted from the hands of abandonment, either the debtor. those to whom custody has health, safety or morality of been entrusted, or from the one or more of their children. Any person convicted of places where the latter have one of the offenses provided placed him or her, shall be With regard to the for in this article and in the punished by imprisonment offenses provided for in 1st preceding article may in from two months to two years and 2nd of this article, the addition be deprived, for at and a fine of 20,000 to prosecution shall initially least five years and at most 200,000 francs. involve a formal demand, ten years, of the rights recorded in a report, of the mentioned in Article 34 of the
+
+If the offender has been person prosecuted, by a Penal Code. declared deprived of paternal judicial police officer or a authority, the imprisonment process server. A period of may be increased to three fifteen days shall be granted years. to fulfill his or her The competent Court to obligations. If the person
+
+##### Paragraph IlI
+
+hear offenses referred to in prosecuted is in flight or if
+
+Family abandonment this article shall be that of he or she has no known the domicile or residence of residence, the formal demand
+
+#### Article 350 the person who is to receive is replaced by sending a the pension or benefit from registered letter to the last
+
+(Law No. 77-33 of the support. known domicile, or by notice February 22, 1977) given to the village chief or
+
+Paragraph IV the district delegate of that Shall be punished by Violations of burial laws last domicile. imprisonment from three months to one year and a fine
+
+#### Article 352
+
+of 20,000 to 250,000 francs: In the same cases, Those who, without the
+
+1) the spouse who, during the marriage, the prior authorization of the without serious cause, prosecution shall only be civil registrar, in cases where abandons the family residence exercised upon complaint of it is required, have buried a for more than two months and the spouse who remained in deceased person, shall be evades all or part of the the home, who may stop the punished by two to six months moral or material obligations procedure or the effect of the of imprisonment and a fine of arising from marriage as well conviction. 50,000 to 100,000 francs as from parental authority; without prejudice to the period of two months may prosecution for crimes of only be interrupted by a Article 351 which the perpetrators of return to the home implying this offense might be the intention to resume Shall be punished by the suspected in that family life definitively; same penalties any person circumstance. who, in contempt of an enforceable act or a court The same penalty shall be decision having condemned him pronounced against those who or her to pay alimony to his have contravened in any
+
+CODE PENAL
+
+Senegal or her spouse, ex-spouse, manner whatsoever the laws ascendant or descendant, and who has testified against and regulations relating to deliberately refrains, for him or her shall suffer the burials. more than two months, from same penalty.
+
+#### Article 356
+
+providing all of the support #### Article 353 determined by the judgment or Whoever is guilty of false to pay the full amount of the Whoever has concealed or testimony in criminal matters pension. hidden the corpse of a person either against the accused or who was murdered or who died in his or her favor, having Failure to pay shall be as a result of blows or received money, any reward presumed voluntary, unless wounds, shall be punished by whatsoever or promises, shall proven otherwise. imprisonment from six months be punished by hard labor for Insolvency resulting from to two years, and a fine of a fixed term from ten to habitual misconduct, laziness 50,000 to 150,000 francs, twenty years. or drunkenness shall in no without prejudice to more case be a valid excuse for the severe penalties if he or she The false witness in debtor. participated in the crime or criminal matters who has the offense. testified against him or her Any person convicted of shall suffer the same penalty. one of the offenses provided
+
+#### Article 354
+
+for in this article and in the #### Article 356 preceding article may in Shall be punished by addition be deprived, for at imprisonment from three Whoever is guilty of false least five years and at most months to one year, and a testimony in correctional ten years, of the rights fine of 50,000 to 180,000 matters, either against the mentioned in Article 34 of the francs, whoever has been accused or in his or her Penal Code, from the day they guilty of violation of a tomb favor, shall be punished by have served their sentence, or sepulture, without imprisonment of at least two and be prohibited from prejudice to penalties for years and at most five years, residence for the same crimes or offenses that may be and a fine of 20,000 to duration. joined thereto. 300,000 francs.
+
+#### Article 357 The same penalties shall If nevertheless the accused be applicable to whoever has has been sentenced to more In any other matter, the desecrated or mutilated a than five years' person guilty of false corpse, even if not buried. imprisonment, the false testimony shall be punished by witness who has testified imprisonment from one to
+
+## SECTION VIII against him or her shall three years and a fine of FALSE TESTIMONY, suffer the same penalty. 50,000 to 500,000 francs. He CALOMNY, INSULTS, or she may also be subjected REVELATION OF SECRETS Whoever is guilty of false to the accessory penalties testimony in police matters, mentioned in the preceding
+
+##### Paragraph premier
+
+either against the accused or article. False testimony in his or her favor, shall be punished by imprisonment of
+
+#### Article 355 at least one year and at most #### Article 359 three years, and a fine of Whoever is guilty of false 20,000 to 100,000 francs. Whoever, either during a testimony in criminal matters proceeding and in any event, either against the accused or In both these cases, the or in any matter with a view in his or her favor, shall be convicted persons may in to a claim or defense in punished by hard labor for a addition be deprived of the court, has used promises, fixed term from five to ten rights mentioned in Article 34 offers or gifts, pressure, years. of the Penal Code for at threats, violence, least five years and at most maneuvers or artifices to If nevertheless the accused ten years, from the day they induce another to make or has been sentenced to a more have served their sentence, deliver a false testimony, severe penalty, the false and be prohibited from statement or attestation, witness who has testified residence for the same shall, whether or not such against him or her shall duration. subornation has had effect, be suffer the same penalty. punished by imprisonment from one to three years and a fine
+
+Whoever is guilty of false of 50,000 to 500,000 francs testimony in correctional or by only one of these two matters, either against the penalties, without prejudice accused or in his or her to the more severe penalties favor, having received money, provided in the preceding any reward whatsoever or articles, if he or she is an promises, shall be punished accomplice to false testimony by hard labor for a fixed term qualified as a crime or from ten to twenty years. offense.
+
+#### Article 360
+
+The person to whom the oath has been administered or referred in
+
+#### Article 358 civil matter, and who shall have made
+
+stronger penalty than that of a false oath, shall be punished hard labor for a term of The false witness in a with imprisonment of one criminal matter, who shall five to ten years, the false year at minimum and five have received witness years at maximum and a fine money, a reward
+
+PENAL CODE
+
+Senegal of 20,000 to 500,000 francs. judgment, in full or in extract, in one or several He may in addition be newspapers, and at the deprived of the rights expense of the convicted mentioned in Article 34 of person. this Code for five years at Professional secrecy is least and ten years at most never opposable to the judge and be prohibited from who, for the necessities of residence for the same the investigations which he number of years from the day carries out or orders, may he shall have served his release those who are penalty. bound by it.
+
+#### Article 361 If the reported act is It is equally
+
+The interpreter who, after susceptible of criminal or inapposable to officers of having taken oath, shall have disciplinary sanction, the judicial police and to agents in bad faith distorted the prosecutions may be of the Directorate General of substance of words or of instituted pursuant to this Taxes and State Property documents orally translated, article either after judgment acting within the framework shall be punished with the or order of acquittal or of preliminary investigations penalties for false testimony dismissal, or after order or diligently conducted on according to the provisions decision of no case to written instructions from the contained in Articles 355, answer, or after dismissal Special Prosecutor at the 356, 357 and 358. of the denunciation by the Court for Repression of magistrate, by functionaries Illicit Enrichment, for the Subornation of interpreter of superior authority or search and finding of shall be punished as competent employer to give offenses provided by Article subornation of witness it the follow-up it was 163 bis according to the provisions susceptible of entailing. of Article 359.
+
+The jurisdiction seized The court seized pursuant pursuant to this article to this article shall be shall be required to stay required to suspend Paragraphs 2 and 3 above proceedings if prosecutions ruling if prosecutions were established by Law concerning the reported act concerning the reported act n° 81 53 of July 10, 1981 are pending. are pending. relating to illicit enrichment.
 
 ##### Paragraphe Il
 
-doute. Il n'en résulte pas
+The law does not Slanders, insults, distinguish between the case CHAPTER Il revelation of secrets where the dismissal is CRIMES AND OFFENSES motivated by the nonexistence of the AGAINST PROPERTIES reported act and that where
 
-Calomnies, injures, moins dans le dernier cas que CHAPITRE Il révélation de secrets les faits dénoncés ne sont CRIMES ET DELITS pas établis et que le CONTRE LES PROPRIETES
+#### Article 362 it is pronounced for the
 
-#### Article 362 dénonciateur n'a pas fait la
+benefit of doubt. It does not FIRST SECTION nevertheless result in the THEFTS Whoever shall have, by latter case that the reported any means whatsoever, made acts are not established and Article 364 a slanderous denunciation that the denouncer has not against one or several made the proof of which he Whoever has fraudulently individuals, to officers of assumed the burden by his subtracted a thing which does justice or of administrative denunciation. The not belong to him is guilty or judicial police or to any appreciation of the elements of theft. other authority having the of proof on this point power to give follow-up or escapes the control of the Article 365 to seize the competent Supreme Court. authority, or else to the Shall give rise only to hierarchical superiors or to Article 363 civil reparations the the employers of the subtractions committed by denounced person, shall be Physicians, surgeons, as husbands to the prejudice of punished with imprisonment well as pharmacists, their wives, by wives to the of six months to five years midwives and all other prejudice of their husbands, and a fine of 50,000 to persons depositaries, by by a widower or widow as to 500,000 francs.1. status or by profession or by things which had belonged to functions temporary or the deceased spouse.
 
-preuve dont il a assumé la SECTION PREMIERE
-
-Quiconque aura, par charge par sa dénonciation. VOLS quelque moyen que ce soit, L'appréciation des éléments fait une dénonciation de preuve sur ce point Article 364 calomnieuse contre un ou échappe au contrôle de la plusieurs individus, aux Cour Suprême. Quiconque a soustrait officiers de justice ou de frauduleusement une chose police administrative ou Article 363 qui ne lui appartient pas est judiciaire ou à toute autre coupable de vol. autorité ayant le pouvoir d'y Les médecins, chirurgiens, donner suite ou de saisir ainsi que les pharmaciens, Article 365 l'autorité compétente, ou les sages-femmes et toutes encore aux supérieurs autres personnes Ne pourront donner lieu hiérarchiques ou aux dépositaires, par état ou par qu'à des réparations civiles employeurs du dénoncé, sera profession ou par fonctions les soustractions commises, puni d'un emprisonnement de temporaires ou permanentes, par des maris au préjudice de six mois à cinq ans et d'une des secrets qu'on leur confie, leurs femmes, par des amende de 50.000 à 500.000 qui, hors le cas où la loi les femmes au préjudice de leurs francs.1. oblige ou les autorise à se maris, par un veuf ou une porter dénonciateurs, auront veuve quant aux choses qui
-
-Le Tribunal pourra en révélé ces secrets, seront avaient appartenu à l'époux outre ordonner l'insertion du punis d'un emprisonnement décédé.
+The Court may in addition permanent, of secrets order the insertion of the entrusted to them, who,
 
 PENAL CODE
 
 Senegal
 
-3) Si le vol a été commis
+outside the case where the 3) If the theft was law obliges or authorizes committed in a place The subtractions them to come forward as intended for or serving for committed: Article 367 denouncers, shall have the exercise of worship; revealed these secrets, shall
 
-Les soustractions Article 367 dans un lieu destiné ou commises: servant à l'exercice d'un culte;
+(Law n° 76-02 of be punished with 1) by children or other March 25, 1976) imprisonment of six months 4) If the theft was descendants to the prejudice to five years and a fine of committed by a domestic of their fathers or mothers Even if only violence was 50,000 to 300,000 francs. servant or an employee in or other ascendants, by used and if such violence the course of his service; fathers or mothers or other caused an incapacity of more ascendants to the prejudice than fifteen days or a 5) If the theft was of their children or other permanent infirmity the committed by an innkeeper, ascendants; guilty shall be liable to hard hotelier, carrier, boatman labor for life. or one of their agents, when
 
-(Loi n° 76-02 du
+2) by in-laws at the same they shall have stolen all or degrees provided that the If the violence caused part of the things which subtractions are committed death, the death penalty were entrusted to them in during the marriage and shall be pronounced. that capacity; outside a period during which the spouses are If a weapon was used, even 6) If the theft was authorized to live separately, if it caused neither committed at night; shall be prosecuted only incapacity nor infirmity, the upon complaint by the guilty shall be liable to 7) If the theft was victim. hard labor for life. committed by assuming the title of a public official or
 
-1) par des enfants ou 25 mars 1976) 4) Si le vol a été commis autres descendants au par un domestique ou un préjudice de leurs pères ou Même s'il n'a été fait salarié à l'occasion de son mères ou autres ascendants, usage que de violences et si service; par des père ou mère ou ces violences ont entraîné autres ascendants au une incapacité de plus de 5) Si le vol a été commis préjudice de leurs enfants ou quinze jours ou une infirmité par un aubergiste, hôtelier, autres ascendants; permanente les coupables voiturier, batelier ou un de seront passibles des travaux leurs Préposés, lorsqu'ils
+The withdrawal of complaint In the cases provided in the of a civil or military extinguishes the public three preceding paragraphs, officer, or after donning the action. the benefit of mitigating uniform or costume of the circumstances may not be official or officer, or by
 
-2) par alliés aux mêmes forcés à perpétuité. auront dérobé tout ou partie degrés à condition que les des choses qui leur étaient soustractions soient Si les violences ont confiées à ce titre commises pendant la durée entraîné la mort, la peine de du mariage et en dehors mort sera prononcée. 6) Si le vol a été commis d'une période pendant la nuit; laquelle les époux sont S'il a été fait usage autorisés à vivre séparément, d'arme, même s'il n'a été 7) Si le vol a été commis ne pourront être poursuivies causé ni incapacité, ni en prenant le titre d'un que sur plainte de la victime. infirmité, les coupables seront fonctionnaire
+As to all other individuals granted to accused persons alleging a false order of who shall have concealed or found guilty. civil or military authority. applied to their own profit all or part of the stolen (Law n° 76-02 of objects, they shall be March 25, 1976) punished as guilty of concealment in accordance
 
-Le retrait de plainte éteint passibles des travaux forcés public ou d'un officier civil l'action publique. à perpétuité. ou militaire, ou après s'être revêtu de l'uniforme ou du
+#### Article 368 with Articles 430 and 431.
 
-A l'égard de tous autres Dans les cas prévus aux costume du fonctionnaire ou individus qui auraient recelé trois aliénas précédents, le de l'officier, ou en alléguant ou appliqué à leur profit tout bénéfice des circonstances un faux ordre de l'autorité ou partie des objets volés, ils atténuantes ne pourra pas civile ou militaire. seront punis comme être accordé aux accusés coupables de recel reconnus coupables. (Loi n° 76-02 du conformément aux articles 25 mars 1976)
+In the cases provided in
 
-430 et 431.
+#### Article 366 (Law No. 76-02 of the first paragraph, and in 1 and 2-
 
-#### Article 368
+25 March 1976) , suspension of execution of
 
-Dans les cas prévus à
+Shall be punished by hard the sentence shall not be labour for a term of ten to pronounced. twenty years, individuals Shall be punished by guilty of theft committed imprisonment of five to ten with two of the following years and a fine of Article 369 circumstances: 50,000 to 500,000 francs, any individual guilty of theft or (Law No. 76-02 of 25 March
 
-#### Article 366 (Loi n° 76-02 du l'alinéa premier, et aux 1 et 2-
+1) If the theft was committed attempted theft committed 1976) by two or more persons; with one of the circumstances Any individual who shall provided for in Article 366 or have removed a boundary
 
-25 mars 1976) , il ne pourra être prononcé
+2) If the offender or with one of those set out marker used to delimit a offenders were carrying real below: registered property, or who or fake weapons; shall have opposed by
 
-Seront punis des travaux les sursis à l'exécution de la forcés à temps de dix à vingt Sera puni d'un empri- peine. ans, les individus coupables sonnement de cinq ans à dix de vol commis avec deux des ans et d'une amende de Article 369 circonstances suivantes: 50.000 à 500.000 francs, tout individu coupable de vol ou (Loi n° 76-02 du 25 mars
+3) If threats, violence or 1) If breaking and entering, violence or threats the assault were used; climbing, undermining or false installation of such a keys were used; boundary marker, shall be
 
-1) Si le vol a été commis de tentative de vol commis 1976) par deux ou plusieurs avec l'une des circonstances personnes; prévues à l'article 366 ou Tout individu qui aura avec l'une de celles énoncées enlevé une borne servant à la
+4) If the offender or punished by imprisonment of offenders secured possession 2) If the theft was one to five years and a fine of of a vehicle in order to committed on public roads or 20,000 to 200,000 francs. facilitate their enterprise or in a means of public to favour their escape. transportation or within the
 
-2) Si le ou les coupables ci-après: délimitation d'une propriété étaient porteurs d'armes immatriculée, ou qui se sera véritables ou factices; 1) S'il a été fait usage opposé par violences ou d'effraction, d'escalade, de menaces à la pose d'une telle
+PENAL CODE premises of a railway station, Anyone who shall have a port or an airport; moved or removed or
 
-3) S'il a été fait usage de sape ou de fausses clés; borne, sera puni d'un menaces, violences ou voies emprisonnement d'un à cinq de fait; 2) Si le vol a été commis ans et d'une amende de sur les chemins publics ou 20.000 à 200.000 francs.
+Senegal attempted to move or remove or attempted to move Article 373 fences, of whatever nature or to remove fences, of they may be, shall be whatever nature they may be, Shall be punished by a term punished by imprisonment of However, in the cases of one to five years' of two months to two years provided for in the preceding imprisonment the person and a fine of 20,000 to and a fine of 20,000 to paragraph, occupation of the subject to seizure who shall 100,000 francs. 100,000 francs. lodging must not have have destroyed, converted or exceeded a period of five attempted to destroy or days. convert objects seized from
 
-4) Si le ou les coupables dans un moyen de transport se sont assurés la disposition en commun ou dans Celui qui aura déplacé ou d'un véhicule en vue de l'enceinte d'une gare, d'un enlevé ou tenté de déplacer faciliter leur entreprise ou de port ou d'un aéroport; favoriser leur fuite.
+#### Article 370 him and entrusted to his Article 375
 
-CODE PENAL
+custody or to that of a third
 
-Shall be punished with Sénégal ou d'enlever des clôtures, de Article 373 hard labor for a term of ten suspension of the execution of quelque nature quelles soient, to twenty years, individuals the sentence may be ordered. sera puni d'un empri- Toutefois dans les cas guilty of theft committed with sonnement de deux mois à prévus par l'alinéa précédent, two of the following Shall be punished with deux ans et d'une amende de l'occupation du logement ne circumstances: imprisonment of five to ten 20.000 à 1 00.000 francs. devra pas avoir excédé une years and a fine of 50,000 to durée de cinq jours.
+The other thefts or party. (Law No. 67-52 of attempted thefts not 29 November 1967) specified in this section shall The same penalty shall be be punished by applicable to any debtor, In case of infringement of imprisonment of at least one borrower or third-party one of Articles 368, 370 and year and at most five years pledgor who shall have 372, if the accused is in a and a fine of 20,000 to destroyed, converted or state of recidivism, the 200,000 francs. attempted to destroy or application of the provisions convert the objects given by of Article 433 may not have
 
-1) If the theft was committed 500,000 francs, any individual Article 375 by two or more persons; guilty of theft or attempted #### Article 370 theft committed with one of
+#### Article 371 him as pledges. the effect of reducing the mandatory imprisonment
 
-2) If the perpetrator or the circumstances provided for Les autres vols ou (Loi n° 67-52 du perpetrators carried genuine in Article 366 or with one of tentatives de vols non 29 novembre 1967) or fake weapons; those set out below: spécifiés dans la présente section seront punis d'un En cas d'infraction à l'un
+Anyone who shall have Anyone who shall have below the minimum of the knowingly concealed the penalty incurred in the simple counterfeited or altered keys converted objects, the state. shall be sentenced to spouse, ascendants and imprisonment of three descendants of the person In all cases provided for in months to two years and to a subject to seizure, of the this section, except those fine of 50,000 to 150,000 debtor, the borrower or provided for in Article 374, francs. third-party pledgor who shall the offender is mandatorily have assisted him in the sentenced to prohibition of If the offender is a destruction, the conversion, residence under the locksmith by profession, he or in the attempted conditions and subject to the shall be punished by destruction or conversion of reservations set by Article imprisonment of two to five these objects, shall be 36. He may furthermore be years and a fine of 50,000 to punished by a penalty equal deprived of all or part of the 300,000 francs. to that which he shall have rights mentioned in Article 34 incurred. for at least five years and at
 
-3) If threats, violence or 1) If breaking and entering, emprisonnement d'un an au des articles 368, 370 et 372, assault were used; climbing, undermining or moins et de cinq ans au plus si le prévenu est en état de false keys were used; et d'une amende de 20.000 à récidive, l'application des
+#### Article 374 most ten years.
 
-4) If the perpetrator or 200.000 francs. dispositions de l'article 433 ne perpetrators secured the use 2) If the theft was committed peut avoir pour effet de réduire of a vehicle to facilitate their on public roads or in a l'emprisonnement undertaking or to aid their means of public transport or #### Article 371 devenant obligatoire au-flight. in the premises of a station, dessous du minimum de la port or airport; Quiconque aura contrefait peine encourue à l'état
+All the above without SECTION II prejudice to greater penalties, Anyone who, knowing that BANKRUPTCY, if applicable, in case of he is in absolute inability to FRAUD AND OTHER complicity in a crime. pay, shall have rented a seat TYPES OF FRAUD in a vehicle or shall have had
 
-PENAL CODE ou altéré des clés sera simple. condamné à un emprisonnement de trois Dans tous les cas prévus
+#### Article 372 drinks or food served which Paragraph one he shall have consumed, in Bankruptcy and fraud whole or in part, in Anyone who shall have establishments intended for Article 376 extorted or attempted to this purpose, even if he is extort by force, violence, lodged in said Those who shall be declared constraint, written or verbal establishments, shall be guilty of bankruptcy shall be threat of revelations or punished by imprisonment of punished; defamatory imputations, at least two months and at either the handing over of most two years and a fine of Simple bankrupts by funds or securities, or the 50,000 to 150,000 francs. imprisonment of one month to signing or handing over of a two years. writing, an act, a title, a The same penalty shall be document of any kind applicable to anyone who, Fraudulent bankrupts by containing or effecting knowing that he is in absolute imprisonment of five to ten obligation, disposition or inability to pay, shall have years. discharge, shall be punished had one or more rooms by five to ten years' allocated to him in a hotel or imprisonment and a fine of inn and shall have actually 50,000 to 500,000 francs. occupied them.
 
-Senegal or removed fences, of any Article 373 mois à deux ans et à une à la présente section, hors nature whatsoever, shall be amende de 50.000 à 150.000 ceux qui sont prévus par punished with imprisonment Shall be punished with a francs. l'article 374, le coupable est of two months to two years penalty of one to five years' obligatoirement condamné à and a fine of 20,000 to imprisonment the person Si le coupable est serrurier l'interdiction de séjour dans 100,000 francs. under seizure who has de profession, il sera puni les conditions et sous les destroyed, misappropriated or d'un emprisonnement de réserves fixées par l'article
+PENAL CODE
 
-#### Article 370 attempted to destroy or deux à cinq ans et d'une 36. Il peut en outre être privé misappropriate objects seized amende de 50.000 à 300.000 de tout ou partie des droits from him and entrusted to his francs. mentionnés à l'article 34 Other thefts or attempted custody or to that of a third pendant cinq ans au moins et thefts not specified in this party. Le tout, sans préjudice de dix ans au plus. section shall be punished with plus fortes peines, s'il y échet, imprisonment of not less than The same penalty shall apply en cas de complicité de SECTION Il one year and not more than to any debtor, borrower or crime. BANQUEROUTE, five years and a fine of third party pledgor who has ESCROQUERIE ET AUTRES 20,000 to 200,000 francs. destroyed, misappropriated or #### Article 372 ESPECES DE FRAUDES attempted to destroy or
+Senegal
 
-#### Article 371 misappropriate the objects Quiconque aura extorqué Paragraphe premier given by him as pledges. ou tenté d'extorquer par force, Banqueroute et escroquerie violence, contrainte, menace Anyone who has counterfeited Anyone who has knowingly écrite ou verbale de Article 376 or altered keys shall be concealed the misappropriated révélations ou d'imputations sentenced to imprisonment of objects, the spouse, diffamatoires, soit la remise Ceux qui seront déclarés three months to two years and ascendants and descendants de fonds ou valeurs, soit la coupables de banqueroute a fine of 50,000 to 150,000 of the person under seizure, of signature ou la remise d'un seront punis; francs. the debtor, of the borrower or écrit, d'un acte, d'un titre, third party pledgor who have d'une pièce quelconque Les banqueroutiers If the perpetrator is a assisted him in the destruction, contenant ou opérant simples d'un emprisonnement locksmith by profession, he misappropriation, or in the obligation, disposition ou d'un mois à deux ans. shall be punished with attempted destruction or décharge, sera puni de cinq imprisonment of two to five misappropriation of these ans à dix ans Les banqueroutiers years and a fine of 50,000 to objects, shall be punished d'emprisonnement et d'une frauduleux d'un 300,000 francs. with a penalty equal to that amende de 50.000 à 500.000 emprisonnement de cinq à dix which he has incurred. francs. ans.
+#### Article 377 in addition prohibition of the disguised, shall be punished rights mentioned in Article 34 by imprisonment of at least
 
-All this without prejudice to #### Article 374 PENAL CODE heavier penalties, if applicable, in case of complicity in a Senegal crime. Anyone who, knowing that
+Accomplices to bankruptcy, of this code; they may also two months and at most two simple or fraudulent, incur be subject to prohibition of years and a fine of 20,000 to the penalties provided for in residence for the same 500,000 francs. the preceding article, even if number of years. they do not have the status of The fine may, however, be merchant. The penalties provided for in raised to one quarter of the the 1st and 3rd paragraphs of restitutions and damages,
 
-#### Article 372 he is in absolute impossibility #### Article 377 However in the cases of paying, has rented a seat in provided for in the preceding a vehicle or has been served Les complices de mentioned in Article 34 of the paragraph, the occupation of drinks or food which he has banqueroute, simple ou present code; they may also the accommodation must not consumed, in whole or in frauduleuse, encourent les be subject to a prohibition of have exceeded a period of part, in establishments peines prévues à l'article residence for the same five days. intended for that purpose, précédent, même s'ils n'ont number of years. even if he is lodged in such pas la qualité de commerçant. establishments, shall be Article 375 The penalties provided for in punished with imprisonment of
+#### Article 378 this article shall also be where it is higher than the applicable to anyone who maximum provided for in the shall have, in the case of a preceding paragraph. Those who engage in marriage to be celebrated exchange operations, according to custom, given or The offender may brokerage in marketable promised in marriage a girl furthermore be subject to securities, or banking whose hand, according to prohibition of the rights operations, when they are that custom, he could not or mentioned in Article 34 for ten found guilty of bankruptcy, could no longer dispose of years; he may also be subject simple or fraudulent, shall be and received or attempted to to prohibition of residence for punished in all cases by the receive all or part of the the same number of years. penalties for fraudulent dowry and gifts fixed by bankruptcy. custom, shall be punished by
 
-Les peines prévues aux the 1st and 3rd paragraphs of not less than two months and (Law No. 67-52 of 1er et 3e alinéas du présent this article shall also apply to not more than two years and a November 29, 1967) article seront également anyone who, in the case of fine of 50,000 to 150,000 applicables à quiconque aura, marriage to be celebrated francs. In case of infringement of dans le cas de mariage according to custom, has one of Articles 368, 370 and devant être célébré selon la given or promised in marriage The same penalty shall apply 372, if the accused is in a coutume, donné ou promis en a girl over whom, according to to anyone who, knowing that state of recidivism, the mariage une fille dont, selon this custom, he could not or he is in absolute impossibility application of the provisions cette coutume, il ne pouvait no longer dispose and has of paying, has been allocated of Article 433 cannot have the pas ou plus disposer et perçu received or attempted to one or more rooms in a hotel effect of reducing the ou tenté de percevoir tout ou receive all or part of the dowry or inn and has actually mandatory imprisonment partie de la dot et des and gifts fixed by custom. occupied them. below the minimum of the cadeaux fixés par l'usage. penalty incurred in the simple state.
 
-PENAL CODE In all cases provided for in this section, except those provided for in Article 374, the
+This excerpt sits under: DELI > SECTION VIII Code pénal ' pendant cinq déclaration ou une attestation imprisonment of at least two months and at most two years and a fine of 20,000 to 500,000 francs.
 
-Senegal perpetrator is compulsorily sentenced to prohibition of residence under the conditions and subject to the reservations fixed by Article 36. He may also be deprived of all or part of the rights mentioned in Article 34 for not less than five years and not more than ten years.
-
-SECTION II BANKRUPTCY, FRAUD AND OTHER TYPES OF FRAUD
-
-First paragraph Bankruptcy and fraud
-
-Article 376
-
-Those who are declared guilty of bankruptcy shall be punished;
-
-Simple bankrupts with imprisonment of one month to two years.
-
-Fraudulent bankrupts with imprisonment of five to ten years.
-
-#### Article 377
-
-Accomplices in bankruptcy, simple or fraudulent, incur the penalties provided for in the preceding article, even if they do not have the status of merchant.
-
-The penalties provided for in the 1st and 3rd paragraphs of this article shall also apply to anyone who, in the case of marriage to be celebrated according to custom, has given or promised in marriage a girl over whom, according to this custom, he could not or no longer dispose and has received or attempted to receive all or part of the dowry and gifts fixed by custom.
-
-#### Article 378
-
-Those who engage in currency exchange operations, brokerage in securities, or banking operations, when they are found guilty of bankruptcy, simple or fraudulent, shall be punished in all cases with the penalties for fraudulent bankruptcy.
-
-plus de l'interdiction des droits déguisée sera puni d'un
-
-in addition to the prohibition disguised sale shall be of the rights mentioned in punished with imprisonment Article 34 of the present code; of not less than two months they may also be subject to a and not more than two years prohibition of residence for and a fine of 20,000 to the same number of years. 500,000 francs.
-
-L'amende pourra, toutefois, être portée au quart
-
-The fine may, however, be des restitutions et des increased to one quarter of dommages intérêts, s'il est the restitutions and damages, supérieur au maximum prévu if it is greater than the à l'alinéa précédent. maximum provided for in the preceding paragraph.
-
-Le coupable pourra en outre être frappé de
-
-The perpetrator may also be l'interdiction des droits subject to prohibition of the mentionnés à l'article 34 rights mentioned in Article 34 pendant dix ans; il pourra for ten years; he may also be aussi être frappé d'interdiction subject to prohibition of de séjour pendant le même residence for the same nombre d'années. number of years.
+The offender may furthermore be subject to prohibition of the rights mentioned in Article 34 for ten years; he may also be subject to prohibition of residence for the same number of years.
 
 #### Article 379 bis Article 382
 
@@ -2212,936 +2222,1208 @@ The perpetrator may also be l'interdiction des droits subject to prohibition of 
 
 (Law No. 99-05 of Whoever, abusing a
 
-Whoever, either by using 29-1-1991) blank signature entrusted false names or false to him, shall have fraudulently qualities, or by Whoever shall have received written above an obligation employing any fraudulent advantages or material or discharge, or any other maneuvers whatsoever, shall conveniences, benefits or act that may compromise the have caused to be remitted or shall have been provided person or fortune of the delivered to himself, or shall services by employing either signatory, shall be punished have attempted to have fraudulent maneuvers of any by imprisonment of one to remitted or delivered to kind, or by using a false five years and a fine of himself funds, movable name or false qualities, shall 20,000 to 500,000 francs. property or obligations, be punished by the penalties instruments, notes, promises, provided in the first In the case where the blank receipts or discharges, and paragraph of the preceding signature was not entrusted shall, by one of these means, article. to him, he shall be have defrauded or attempted prosecuted as a forger and to defraud all or part of the Checks without provision punished as such. fortune of another, shall be and related offenses punished by imprisonment of Article 383 one year at least and five Paragraph II years at most, and a fine of Breach of trust Whoever having received 100,000 to 1,000,000 francs. from owners, possessors, If the offense was Article 381 or holders, effects, monies, committed by a person having goods, notes, receipts or made a public appeal with a Whoever shall have abused writings containing or view to issuing shares, bonds, the needs, weaknesses or creating an obligation or notes, parts or any securities passions of a minor to cause discharge by way of lease, whatsoever, either of a him to subscribe, to his deposit, mandate, pledge, company or of a commercial prejudice, obligations, loan for use or for paid or or industrial enterprise, the receipts or discharges for unpaid work, shall not, after above penalties may be loan of money or movable simple notice, have fulfilled doubled. things or commercial his obligation to return or instruments or any other represent them or to make a obligatory effects, in whatever use or employment of them In all cases, the guilty form the transaction was parties may, in addition, be made or struck for ten years at most
+Whoever, either by making 29-1-1991) signed blank which shall have use of false names or false been entrusted to him, shall qualities, or by employing Whoever shall have received have fraudulently written any fraudulent schemes advantages or material above it an obligation or whatsoever, shall have caused commodities, services or shall discharge, or any other act to be delivered or handed have been furnished services that may compromise the over to him, or shall have by employing either person or fortune of the attempted to have delivered fraudulent schemes signatory, shall be punished or handed over to him, funds, whatsoever, or by making with imprisonment of one to movables or obligations, use of a false name or false five years and a fine of dispositions, bills, promises, qualities, shall be punished 20,000 to 500,000 francs. receipts or discharges, and with the penalties provided shall have, by one of these for in the first paragraph of In the case where the signed means, obtained by fraud or the preceding article. blank shall not have been attempted to obtain by fraud entrusted to him, he shall be the whole or part of the Checks without provision prosecuted as a forger and fortune of another, shall be and related offenses punished as such. punished with imprisonment Paragraph II of at least one year and at Article 383 most five years, and a fine Breach of trust of 100,000 to 1,000,000 Whoever having received from francs. Article 381 owners, possessors, or holders, effects, monies, If the offense was committed Whoever shall have abused goods, bills, receipts or by a person having made an the needs, weaknesses or writings containing or appeal to the public with a passions of a minor to make effecting obligation or view to the issuance of him subscribe, to his discharge by way of lease, shares, bonds, debentures, prejudice, obligations, deposit, mandate, pledge, parts or any securities receipts, or discharges, for loan for use or for paid or whatsoever, either of a loan of money or movable unpaid work, shall not, after company or of a commercial things or commercial simple demand, have or industrial enterprise, the instruments or any other performed his obligation to above penalties may be binding instruments, in return or produce them or to doubled. whatever form such a make a specific use or transaction may have been employment thereof, shall be In all cases, the guilty made or under whatever form punished with imprisonment parties may, in addition, be that such a negotiation may of at least six months and at deprived for ten years at have been made, most four years and a fine
 
 CODE PENAL
 
-Senegal determined, shall be Paragraph III Article 386 punished by imprisonment Misappropriation of loans of six months at least and granted or guaranteed by Whoever shall have obtained four years at most and a fine the State or attempted to obtain a loan, of 20,000 francs at least and an advance, an endorsement 3,000,000 francs at most. or a guarantee from the State
+Senegal of at least 20,000 francs and Paragraph III Article 386 at most 3,000,000 francs. Misappropriation of loans
 
-#### Article 385 or from one of the
+granted or guaranteed by Whoever shall have obtained
 
-organizations referred to in
+#### Article 385 the State or attempted to obtain a loan,
 
-There is no offense when the the preceding article, either Whoever having benefited non-performance of the by making a false declaration, from an advance, a loan, an obligation is due to force or by assuming a false endorsement or a guarantee in majeure, the act of the identity or false quality, or any form whatsoever, either remitter or a third party or by providing false from the State or from a the unintentional fault of the information, a false credit organization, a author. The latter may certificate or a false marketing organization, or a establish the justifying fact attestation, shall be punished fund in the form of a public by any means. by the penalties provided in establishment or operating Article 385 paragraphs 1 and under State supervision, If the breach of trust was 2. shall have used all or part of committed by a person the sums of money lent or making a public appeal in When the beneficiary of advanced to him for purposes order to obtain, either for his the loan, advance, guarantee or under conditions other own account or as director, or endorsement is a legal than those provided in the administrator or agent of a person, its directors, loan or advance contract, company or a commercial or managers, administrators or shall be punished by industrial enterprise, the agents are criminally remittance of funds or securities responsible for the offenses by way of deposit, mandate or referred to in this paragraph. pledge, the term of imprisonment of one year at imprisonment may be least and five years at most, In case of pecuniary increased to ten years and the and a fine of 100,000 to conviction, the legal person fine to 12,000,000 francs. 1,000,000 francs. shall be jointly liable with them for payment of the In all cases, the guilty The guilty party may, in conviction. parties may, in addition, be addition, be struck for ten struck for ten years at most years at most with the Article 387 with the prohibition of the prohibition of the rights The provisions of articles rights mentioned in Article mentioned in Article 34 of 385 and 386 are applicable to 34 of this Code; they may the present Code as well as advances, credits, loans, also be struck with the with the prohibition of endorsements or guarantees prohibition of residence for residence for the same granted by the same number of years. number of years.
+an advance, an endorsement
 
-Shall be punished by the This excerpt sits under: DELI > SECTION VIII Penal Code ' for five declaration or attestation same penalties the beneficiary of one of the operations provided above who shall give to all or
+There is no offense when Whoever having benefited or a guarantee from the State the non-performance of the from an advance, a loan, an or from one of the entities obligation results from force endorsement or a guarantee in referred to in the preceding majeure, the act of the any form whatsoever, either article, either by making a depositor or of a third party from the State, or from a false declaration, or by or the involuntary fault of lending institution, a assuming a false identity or the perpetrator. The latter marketing organization, or a false quality, or by may establish the justifying fund having the form of a furnishing false information, fact by any means. public establishment or a false certificate or a false operating under the tutelage attestation, shall be punished If the breach of trust was of the State, shall have with the penalties provided committed by a person employed all or part of the for in Article 385 paragraphs making an appeal to the sums of money which were 1 and 2. public, in order to obtain, loaned or advanced to him either for his own account, for purposes or under When the beneficiary of the or as director, administrator conditions other than those loan, advance, guarantee or or agent of a company or of a provided for in the loan or endorsement is a legal commercial or industrial advance contract, shall be person, its directors, enterprise, the delivery of punished with imprisonment managers, administrators or funds or securities by way of of at least one year and at agents are criminally deposit, mandate or pledge, most five years, and a fine responsible for the offenses the duration of of 100,000 to 1,000,000 referred to in this paragraph. imprisonment may be francs. increased to ten years and In case of pecuniary the fine to 12,000,000 francs. The guilty party may, in conviction, the legal person addition, be deprived for up shall be jointly and severally In all cases, the guilty to ten years of the rights liable with them for payment parties may in addition be mentioned in Article 34 of of the conviction. deprived for up to ten years this Code as well as of the of the rights mentioned in prohibition of residence for Article 387 Article 34 of this Code; they the same number of years. may also be deprived of The provisions of Articles residence for the same number Shall be punished with the 385 and 386 are applicable to of years. same penalties the beneficiary advances, credits, loans, of one of the operations endorsements or guarantees
+
+This excerpt sits under: DELI > SECTION VIII Code pénal ' for five a declaration or attestation
+
+provided for above who shall granted by the give to all or
 
 #### Article 384 part of the goods companies, consortia or
 
-purchased a destination private bodies of
+Whoever, having purchased a destination approved by produced, in a legal dispute, any title, document or memorandum, shall have removed it in any manner whatsoever, shall be punished by a fine of 20,000 to 100,000 francs. This penalty shall be pronounced by the Court hearing the dispute.
 
-Whoever, after having other than that provided for in approved marketing bodies by product, in a judicial dispute the contract. the State under the conditions any title, document fixed by decree. or brief, shall have removed It shall at any time, at from it in any manner Paragraph IV the request of the creditor whatsoever, shall be punished Contravention of body, justify the use of the by a fine of 20,000 to 100,000 regulations on gaming sums received or represent francs. This penalty shall be houses, lotteries and them. Failure by him to be pronounced by the Court pawnshops able to do so, he shall be seized of the dispute. punished by the penalties provided in paragraph 1 of Article 388 this article.
+other than that provided for in the contract.
+
+He must at all times, at the request of the creditor organization, justify the use of the sums received or represent them. Failure by him to be able to do so, he shall be punished by the penalties provided for in paragraph 1 of this article.
+
+marketing organizations authorized by the State under the conditions established by decree.
+
+Paragraph IV
+Violation of regulations on gaming houses, lotteries and pawnshops
+
+Article 388
 
 Those who, without authorization given by
 
 PENAL CODE
 
-Senegal decree, shall have kept a Paragraph V dimensions and nature of the gaming house, shall have Obstacles to freedom manufacture, shall be been the bankers thereof, and of bidding punished by a fine of 20,000 shall have admitted the to 500,000 francs, and by public thereto, either freely, confiscation of the goods. or upon presentation of Article 390 These two penalties may be interested parties or pronounced cumulatively or affiliates, all those who shall Those who, in sales by separately according to the have established or kept auction of ownership, circumstances. lotteries not authorized by usufruct or lease of movable law, all administrators, or immovable things, of an Article 392 clerks or agents of these enterprise, a supply, an establishments, shall be operation or any service, (Law No. 69-72 of punished by imprisonment of shall have obstructed or 23 December 1969) at least two months and at disturbed, attempted to most six months, and by a fine obstruct or disturb the Shall be punished by of 20,000 to 500,000 francs. freedom of bidding or imprisonment of 3 months to tendering, by means of acts, 3 years and by a fine of
+Senegal decree, shall have kept a Paragraph V dimensions and nature of the gaming house of chance, shall Obstacles to free fabrication, shall be punished by a have been the bankers, and bidding fine of 20,000 to 500,000 shall have admitted the public francs, and confiscation of thereto, either freely or upon Article 390 the goods. These two presentation of interested penalties may be imposed parties or affiliates, all those Those who, in the cumulatively or separately who shall have established or adjudications of property, depending on the kept lotteries not authorized by usufruct or lease of movable circumstances. law, all administrators, or immovable things, of an officers or agents of these enterprise, a supply, an Article 392 establishments, shall be exploitation or any service punished by imprisonment of whatsoever, shall have (Law No. 69-72 of at least two months and not obstructed or disturbed, 23 December 1969) more than six months, and by a attempted to obstruct or fine of 20,000 to 500,000 disturb the freedom of Shall be punished by francs. bidding or tender, by means imprisonment of 3 months to of acts, violence, or threats, 3 years and a fine of
 
-The guilty parties may violence, or threats, either 50,000 to 500,000 francs or further, from the day on before or during the bidding by only one of these two which they shall have served or tendering, shall be penalties, whoever, by means their sentence, be prohibited, punished by imprisonment of of violence against persons or for at least five years and at one month to six months and against things, assault, most ten years from the rights by a fine of 100,000 to threats, fraudulent mentioned in article 34 of 1,000,000 francs. maneuvers or spreading of this Code. false news, shall have
+The guilty parties may be, either before or during the 50,000 to 500,000 francs or moreover, from the day they bidding or tender, shall be one of these two penalties shall have served their punished by imprisonment of only, whoever, by means of sentence, prohibited for at one month to six months and violence against persons or least five years and not more a fine of 100,000 to 1,000,000 against things, assault, than ten years from the rights francs. threats, fraudulent mentioned in Article 34 of maneuvers or spreading of this Code. The same penalty shall apply false news, shall have
 
-In all cases, there shall be The same penalty shall apply harmed or attempted to harm confiscated all funds or to those who, by gifts, the free exercise of industry effects which shall be found promises, or fraudulent or labor. exposed to gaming or put up agreements, shall have for lottery, the furniture, excluded or attempted to Shall be punished by instruments, utensils, or exclude bidders, limited or imprisonment of one month to devices used or intended for attempted to limit bidding or two years and by a fine of the service of games or tendering, as well as against 20,000 to 1 00,000francs or lotteries, the furniture and those who shall have by only one of these two movable effects with which received these gifts or penalties, whoever, by one the places shall be furnished accepted these promises. of the means referred to in or decorated.
+In all cases, there shall be to those who, by gifts, impaired or attempted to confiscated all funds or promises, or fraudulent impair the free exercise of securities that shall be found collusions, shall have industry or labor. exposed for gaming or put in excluded or attempted to the lottery, the furniture, exclude bidders, limited or Shall be punished by instruments, utensils, or attempted to limit bids or imprisonment of one month to apparatus used or intended tenders, as well as against two years and a fine of for the service of games or those who shall have received 20,000 to 100,000 francs or lotteries, the furniture and such gifts or accepted such one of these two penalties movable effects with which promises. only, whoever, by one of the the premises shall be furnished means referred to in the or decorated. Shall be punished by the preceding paragraph, shall
 
-Shall be punished by the the preceding paragraph,
+#### Article 389 same penalty all those who, dissuade or attempt to after a public adjudication, dissuade any person from
 
-#### Article 389 same penalty all those who, shall dissuade or attempt to
-
-after a public auction, shall dissuade any person from
-
-Those who shall have proceed with or participate exercising his rights and established or kept in a renewed auction liberties in matters of pawnshops or pledges without without the assistance of a education or culture. legal authorization, or who, competent ministerial officer. having an authorization, shall not have kept a register in Under reserve of the normal Paragraph VI exercise of the right to strike conformity with the Violation of laws and or mere abstention, regulations, containing regulations relating to concerted or not, from consecutively, without any manufactures, commerce following a course of blank or space, the sums or and arts instruction, shall be objects loaned, the names, punished by the penalties domicile and profession of Article 391 provided in the preceding the borrowers, the nature, paragraph whoever shall quality, value of the objects Any violation of the laws have participated in any placed as pledge, shall be and regulations relating to form of collective action punished by imprisonment of Senegalese products which having the effect or purpose one month to six months and shall be exported abroad, of disrupting the operation by a fine of 20,000 to 250,000 and which have as their of an educational francs. object to guarantee the good establishment, public or quality, the private, of a research
+Those who shall have shall proceed with or exercising his rights and established or kept participate in a re-auction freedoms in matters of pawnshops or pledges without without the participation of a education or culture. legal authorization, or who, competent ministerial officer. having an authorization, shall Without prejudice to the not have kept a register Paragraph VI normal exercise of the right to conforming to the regulations, Violation of laws and strike or the simple containing consecutively, regulations relating to abstention, concerted or not, without any blank or space, the manufactures, commerce from following a course of sums or objects loaned, the and the arts instruction, shall be punished names, domicile and by the penalties provided for profession of borrowers, the Article 391 in the preceding paragraph nature, quality, value of whoever shall have objects pledged, shall be Any violation of laws and participated in any form of punished by imprisonment of regulations relating to collective action having the one month to six months and a Senegalese products that effect or purpose of disrupting fine of 20,000 to 250,000 shall be exported abroad, and the operation of a public or francs. which are intended to private educational
 
 PENAL CODE
 
-Senegal institution or of a cultural Article 395 habitual exercise of the body, in particular by the profession of the offender. irregular occupation of the premises of these All those: establishments, institutions In the cases provided for in or bodies. this article, the prohibition 1) who, by false or of residence, which may be
+Senegal guarantee good quality, the establishment, a research cultural, particularly by habitual exercise of the institution or a cultural the irregular occupation of offender's profession. organization, particularly by premises of these the irregular occupation of establishments, institutions In the cases provided for in premises of these or organizations. the present article, the establishments, institutions prohibition of residence, or organizations. Article 395 which may be pronounced,
 
-#### Article 393 slanderous facts knowingly pronounced, shall be for at
+#### Article 393 shall be for at least five All those: years and not more than ten years.
 
-sown among the public, by least five years and at most
-
-When the acts punished by offers thrown on the market ten years. the preceding article shall with intent to disturb the have been committed prices, by over-offers made Article 397 pursuant to a concerted plan, at the prices which the the guilty parties may be sellers themselves were Any edition of writings, of prohibited from residence, by asking, by fraudulent ways musical composition, of film, the order or judgment, for at or means whatsoever; of drawing, of painting or of least two years and at most any other production printed, five years. recorded or
-
-
-This excerpt sits under: DELI > SECTION VIII Code pénal ' pendant cinq déclaration ou une attestation
+When the acts punished by 1) who, by false or the preceding article shall slanderous facts knowingly Article 397 have been committed pursuant sown among the public, by to a concerted plan, the offers thrown on the market Any edition of writings, guilty parties may be with the intention of musical composition, film, prohibited from residence, by disturbing prices, by bids drawing, painting or any the judgment or order, for at made at the prices that the other production printed, least two years and not more sellers themselves were recorded or than five years. asking, by fraudulent means or methods whatsoever;
 
 #### Article 394 2) or who, by exercising or engraved in whole or in part,
 
-Any director, clerk, individually, or by attempting to exercise, either in regulations relating to the factory worker, who shall have defiance of the laws and ownership of authors, is a communicated or attempted to counterfeiting; and any market action with the view to counterfeiting is an offense. communicate to foreigners procuring a gain which or to Senegalese residing in would not be the result of the The counterfeiting, on foreign countries the secrets natural play of supply and Senegalese territory, of the factory where he is demand; shall have directly, of works published in employed, shall be punished or through an interposed Senegal or abroad, is by imprisonment from two person, operated or punished by a fine of years to five years and a fine attempted to operate the 50,000 to 300,000 francs. from 100,000 to 1,000,000 artificial rise or fall of the francs. price of foodstuffs or Shall be punished by the
+en tentant d'exercer, soit au mépris des lois et
 
-He may, furthermore, be goods or of public or private same penalties the offense, deprived of the rights securities, shall be punished exportation and importation mentioned in Article 34 of by imprisonment from two of counterfeit works. this Code, for at least five months to two years and a and at most ten years from fine of 50,000 francs. Article 398 the day he shall have served his sentence, and The Court may, moreover, sentenced to banishment for pronounce against the Is also an offense of the same number of years. guilty parties, the penalty of counterfeiting any banishment for at least two reproduction representation If these secrets have been and at most five years. or distribution, by any communicated to means whatsoever, of a
+Any director, clerk, individually, or by regulations relating to the factory worker, who has meeting or coalition, a property of authors, is a communicated or attempted to action on the market in the counterfeiting; and any communicate to foreigners purpose of obtaining a gain that counterfeiting is an offense. or to Senegalese residing not being the result of the in a foreign country the secrets natural play of supply and Counterfeiting, on the of the factory where he is demand; shall have directly, Senegalese territory, employed, shall be punished or through an intermediary, of works published in by imprisonment of two years operated or attempted to operate Senegal or abroad, is to five years and a fine the artificial rise or fall punished by a fine of of 100,000 to 1,000,000 of the price of foodstuffs or 50,000 to 300,000 francs. francs. goods or public or private securities, shall be Shall be punished by the same
 
-Senegalese residing in Article 396 work of the mind in violation Senegal, the penalty shall be of the author's rights, as imprisonment from three they are defined and months to two years and a The penalty may be regulated by law. fine from 20,000 to 500,000 increased to three years if francs. the rise or fall have been Article 399 operated or attempted on
+He may, in addition, be punished by imprisonment penalties the offense, exportation and deprived of the rights mentioned of two months to two years and importation of counterfeit in Article 34 of this and a fine of 50,000 works.
 
-The maximum penalty of grains, flour, farinaceous imprisonment pronounced by substances, foodstuffs, The penalty shall be from paragraphs 1 and 3 of the beverages, fuel or three months to two years present article shall commercial fertilizers. imprisonment and from necessarily be applied if it 50,000 to 500,000 francs concerns secrets of Imprisonment may be fine, if it is established that the manufacturing arms and increased to five years if it guilty party has habitually munitions of war belonging concerns foodstuffs or goods engaged in the acts to the State. which do not fall within
+Code, for five years at francs. least and ten years at most Article 398 from the day he has The Court may, in served his sentence, and subject addition, pronounce against Is also an offense of to a residency ban for the offenders, the penalty of counterfeiting any the same number of years. residency ban for reproduction representation two years at least and five at or dissemination, by any most. means whatsoever, of a
 
-PENAL CODE
+If these secrets have been work of the mind in violation communicated to of the rights of the author, as
 
-Senegal
+Senegalese residing in Article 396 they are defined and
 
-In case of recidivism, after shall designate and the to compensate them for the conviction pronounced posting of said judgments in prejudice they shall have pursuant to the preceding the places it shall indicate, suffered; the surplus of their paragraph, the temporary or notably at the doors of the compensation or the entire permanent closure of domicile, of all compensation if there has establishments operated by establishments, performance been no confiscation of the habitual counterfeiter halls, of the convicted material, counterfeit objects and his accomplices may be persons, all at their or receipts, shall be settled pronounced. expense, without however by ordinary means. the costs of this publication
-
-When this closure measure being able to exceed the Paragraph VII shall have been pronounced, maximum of the fine Offenses by suppliers the personnel must receive incurred. compensation equal to their Article 402 salary, increased by all When posting is ordered, benefits in kind, during the the Court shall fix the All individuals charged, closure period and for at dimensions of the poster and as members of a company or least six months more. the typographical characters individually, with that must be used for its supplies, enterprises or If collective or individual printing. administrations on behalf of agreements provide, after the armed forces, who dismissal, for a higher The Court must fix the without having been compensation, that is the time during which this constrained by force majeure, one which shall be due. posting must be maintained, shall have failed in the without the duration being service with which they are
-
-Any violation of the able to exceed fifteen days. charged, shall be punished provisions of the two by imprisonment from two preceding paragraphs shall The removal, concealment years to five years and a fine be punished by or total or partial tearing of which may not exceed one imprisonment from one to six posters shall be punished by quarter of the damages; nor months and a fine from a fine which may not exceed be below 100,000 francs; all 25,000 to 100,000 francs. 50,000 francs. In case of without prejudice to heavier recidivism, imprisonment of penalties in case of
-
-In case of recidivism, the at most three months may be intelligence with the enemy. penalties shall be doubled. pronounced.
-
-#### Article 400 Article 403
-
-When the removal,
-
-In all cases provided for by concealment or total or Articles 397, 398 and 399, partial tearing of posters When the cessation of the guilty parties shall, shall have been voluntarily service results from the act of furthermore, be sentenced to operated by the convicted agents of the suppliers, the confiscation of sums equal person, at his instigation or agents shall be sentenced to to the amount of the shares on his orders, the entire the penalties provided by the of receipts produced by the provisions of the judgment preceding article. reproduction, representation relating to posting shall be or unlawful distribution as carried out again, at the The suppliers and their well as to the confiscation of expense of the convicted agents shall also be all equipment specially person. sentenced, when both shall installed for the purpose of have participated in the unlawful reproduction and of Article 401 offense. all counterfeit copies and objects. Article 404
-
-The Court may order, at the In cases provided for by request of the civil party, Articles 397 to 400, the If public officials or agents, the publication of equipment or counterfeit agents appointed or salaried convictions, in full or by copies, as well as the by the Government, have extract, in the newspapers it receipts or shares of receipts helped the guilty parties to shall designate, and the having given rise to fail in the service, they shall posting of said judgments in confiscation, shall be be punished by the places it shall indicate, delivered to the author or to imprisonment from five to ten notably at the doors of the his successors in title to
-
-PENAL CODE
-
-Senegal years, without prejudice to Whoever shall have attempted to set fire on heavier penalties in case of voluntarily set fire to the order of the owner. intelligence with the enemy. buildings, ships, aircraft, boats, warehouses, Whoever shall have
-
-
-This excerpt sits under: DELI > SECTION VIII Penal Code ' for five declaration or a certificate
-
-#### Article 405 construction sites, when they are neither communicated the fire to a
-
-habited, nor used for purposes listed in the
-
-Although the service has not dwelling, or to forests, preceding paragraphs, by failed, if, through woods, coppices, or standing willfully setting fire to any negligence, deliveries and crops, when these objects do objects whatsoever belonging work have been delayed, not belong to him, shall be either to himself or to or if there has been fraud as punished with hard labour for others, and placed so as to to the nature, quality or life. communicate said fire shall quantity of work or labour or be punished with the same things Whoever, by setting or penalty as if he had directly set He who supplied, the guilty shall be causing to be set fire to one of fire to one of said objects. punished with imprisonment the objects listed in the of at least six months and at preceding paragraph and most five years and with a belonging to himself has In all cases, if the fire fine which may not exceed willfully caused damage to has caused the death or one quarter of the damages, another, shall be punished permanent disability of one nor be less than 50,000 francs. with hard labour for a term or more persons on the of five to ten years. premises that were burned, the penalty shall be that
-
-In the various cases provided Shall be punished with the of death. for by the articles composing same penalty whoever has set the present paragraph, the fire on the order of the owner.
-
-#### Article 407
-
-prosecution may only be brought upon denunciation by Whoever has The penalty shall be the same, the Government. willfully set or attempted to according to the distinctions set fire, either to shacks or made in the preceding article, huts when they are neither against those who have
-
-## SECTION III inhabited nor used for willfully destroyed in whole
-
-DESTRUCTIONS, dwelling, or to straw or or in part or attempted to DEGRADATIONS, crops in stacks or in ricks, destroy by means of a mine DAMAGES or to wood arranged in or any explosive substance piles or in steres, either to the buildings, dwellings, dikes,
-
-#### Article 406 vehicles or wagons loaded or embankments, ships, aircraft,
-
-unloaded with goods, or other boats, vehicles of all kinds,
-
-Whoever has willfully movable objects not forming warehouses or construction set fire to buildings, ships, part of a convoy containing sites, or their dependencies, aircraft, boats, warehouses, persons, if these objects do bridges, public or private construction sites, when they not belong to him, shall be roads and generally all are inhabited or used for punished with imprisonment movable or immovable objects dwelling, and generally to from five to ten years. of whatever nature. inhabited places or places used for dwelling, whether Whoever, by setting or The deposit, with criminal they belong or do not belong causing to be set fire to one of intent, on a public or private to the perpetrator of the the objects listed in the road, of an explosive device, crime, shall be punished by preceding paragraph, and shall be treated as attempted death. belonging to himself has premeditated murder.
-
-Shall be punished with the willfully caused any damage same penalty whoever has to another, shall be punished Persons guilty of the willfully set fire, either to with the same penalty. offenses mentioned in this vehicles or wagons containing article shall be exempt from persons, or to vehicles or Shall be punished with the penalty, if, before the wagons not containing persons, same penalty whoever has set commission of these offenses but forming part of a convoy or and before any proceedings, containing them. they have given knowledge
+Senegal, the penalty shall be regulated by law. imprisonment of three The penalty may be months to two years and a fine increased to three years if the Article 399 of 20,000 to 500,000 francs. rise or fall has been operated or attempted on grains, flours, farinaceous substances The penalty shall be three The maximum penalty of foodstuffs, beverages, months to two years imprisonment pronounced by fuels or commercial imprisonment and paragraphs 1 and 3 of the fertilizers. 50,000 to 500,000 francs present article shall be fine, if it is established that the necessarily applied if Imprisonment may offender has engaged, dealing with factory secrets be increased to five years if habitually, in the acts of arms and munitions of dealing with foodstuffs or goods referred to in the two war belonging to the State. that do not fall within preceding articles.
 
 CODE PENAL
 
-Senegal thereof and disclosed the three months to two years, and condemned to a fine of authors to the constituted a fine which may not exceed 25,000 to 500,000 francs. authorities, or if, even after one quarter of the damages, proceedings have nor be below 50,000 francs. Article 413 commenced, they have procured the arrest of the Nevertheless, those who other guilty parties. The promoters shall undergo prove to have been drawn by the maximum penalty. provocations or
+Sénégal
 
-#### Article 408 solicitations to take part in
+In case of recidivism, after shall designate and the posting to compensate them for the conviction pronounced under of said judgments in the harm they have the preceding paragraph, the places it shall indicate, suffered; the remainder of their temporary or permanent notably at the doors of compensation or the entire closure of establishments residences, all compensation if there has been no operated by the habitual establishments, theaters confiscation of equipment, counterfeiter and his of the convicted persons, counterfeit objects or accomplices may be all at their expense, revenues, shall be determined by pronounced. without however the costs of ordinary means.
 
-#### Article 411 these acts of violence, may
+When this closure measure this publication being able to has been pronounced, the exceed the maximum fine Paragraphe VII personnel must receive incurred. Offenses of suppliers compensation equal to their salary, increased by all When posting is Article 402 benefits in kind, during the ordered, the Court shall fix closure period and for an the dimensions of the poster and All individuals charged, additional six months. the typographical characters as members of a that must be used company or individually, with If collective or individual for its printing. supplies, enterprises or agreements provide, after agencies for the account of dismissal, compensation The Court must fix the armed forces, who without higher than this, it is the time during which this having been compelled by latter that shall be due. posting must be force majeure, have caused maintained, without the duration the service with which they being able to exceed fifteen are charged to fail, shall be Any violation of the days. punished by imprisonment of provisions of the two two years to five years and a preceding paragraphs shall be The suppression, fine that may not exceed punished by imprisonment of concealment or total or one-quarter of the damages; one to six months and a fine partial tearing of posters nor be below 100,000 of 25,000 to 100,000 francs. shall be punished by a fine that francs; all without prejudice may not exceed 50,000 to heavier penalties in case
 
-The threat of arson or of only be punished with the destroying, by means of a Whoever has willfully penalty of criminal detention mine or any explosive burned or destroyed, in any from five to ten years. substance, the objects manner whatsoever, registers, included in the enumeration of minutes or original acts of Article 414 the preceding article, shall be public authority, deeds, bills, punished with the penalty bills of exchange, commercial If the pillaged or destroyed provided against the threat of or banking instruments, foodstuffs are grains, cereals assassination, and according containing or creating or flour, farinaceous to the distinctions obligation, disposition or substances, bread, milk, wine established by articles 290, discharge; or other beverage, the penalty 291 and 292. that the leaders, instigators
+In case of recidivism, the francs. In case of recidivism, of collusion with the enemy. penalties shall be doubled. imprisonment of three months at most may be pronounced.
 
-#### Article 409 or provocateurs alone shall
+#### Article 400 Article 403
 
-Whoever has knowingly undergo, shall be the maximum
+When the suppression,
 
-Whoever, willfully, has destroyed, removed, concealed, of hard labour for a term and destroyed or overthrown, by hidden or altered a public or that of the fine provided for any means whatsoever, in private document of a nature by article 412. whole or in part, buildings, to facilitate the search for bridges, dikes or embankments crimes and offenses, the Article 415 or other constructions that he discovery of evidence or the knew to belong to another, or punishment of their perpetrator Whoever, by means of a caused the explosion of any shall, without prejudice to corrosive liquid or by any energy installation, shall be more severe penalties other means, has willfully punished with imprisonment provided by law, be punished deteriorated any goods, from five to ten years and as follows: materials or instruments with a fine which may not whatsoever used in exceed one quarter of the If the destroyed documents manufacturing, shall be restitution and indemnities, are acts of public authority or punished with imprisonment nor be below 100,000 francs. commercial or banking from one month to two years, instruments, the penalty shall and with a fine which may not
+In all cases provided for concealment or total or by Articles 397, 398 and partial tearing of posters When the cessation of 399, the offenders shall, in has been operated service results from the act of addition, be sentenced to the intentionally by the agents of suppliers, the confiscation of sums equal convicted person, at his agents shall be sentenced to to the amount of shares of instigation or on his orders, the penalties provided by the receipts produced by the it shall be proceeded anew to preceding article. reproduction, the the full execution of the representation or unlawful provisions of the judgment The suppliers and their dissemination as well as to the relating to posting, at agents shall also be confiscation of all equipment the expense of the convicted sentenced, when both have specially installed for person. participated in the offense. unlawful reproduction and all counterfeit copies and objects. Article 401 Article 404
 
-If there has been homicide be imprisonment from five exceed one quarter of the or injuries, the guilty party years to ten years; damages, nor be less than shall, in the first case, be 50,000 francs. punished by death, and, in the If it concerns any other second, punished with hard document, the guilty party If the offense has been labour for life. shall be punished with committed by a worker of the imprisonment of two years and factory or by a clerk of the a fine of 50,000 to 100,000 commercial establishment, the francs. imprisonment shall be
+The Court may order, at In cases provided for by If public officials or agents, the request of the civil party, Articles 397 to 400, the employees or salaried the publication of conviction equipment or counterfeit employees of the judgments, in whole or in copies, as well as the Government, have helped the part, in the newspapers it receipts or shares of receipts offenders to cause the shall designate and the posting having given rise to service to fail, they shall be of said judgments in the confiscation, shall be handed punished by imprisonment of places it shall indicate, over to the author or his five to ten notably at the doors of the successors in title
+
+CODE PENAL
+
+Sénégal years, without prejudice to Whoever has attempted to set fire on heavier penalties in case voluntarily set fire to the order of the owner. of collusion with the enemy. buildings, ships, aircraft, boats, warehouses, Whoever has
 
 
 This excerpt sits under: DELI > SECTION VIII Code pénal ' pendant cinq déclaration ou une attestation
 
+#### Article 405 construction sites, when they are neither communicated the fire to a
+
+inhabited, nor used for the objects listed in the
+
+Although the service has not habitation, or to forests, preceding paragraphs, by failed, if, through woods, groves, or crops on negligently setting fire to any negligence, the deliveries and foot, when these objects do not objects whatsoever the work has been delayed, belong to him, shall be punished belonging either to him or to or if there has been fraud as to with hard labour for life. another, and placed in such a the nature, quality or quantity manner as to communicate of the work or labour or Whoever, by setting or said fire shall be punished things supplied, the guilty causing to be set fire to one of with the same penalty as if he persons shall be punished with the objects listed in the had directly set fire to one of imprisonment of at least six preceding paragraph and said objects. months and at most five years belonging to himself shall have and a fine which shall not intentionally caused damage In all cases, if the fire has exceed one quarter of the to another, shall be punished caused the death or permanent damages, nor be less than with hard labour for a term of disability of one or more 50,000 francs. five to ten years. persons present at the scene
+
+of the fire, the penalty shall In the various cases provided Shall be punished with the be death. for by the articles composing same penalty whoever shall have the present paragraph, set the fire on the order of the
+
+#### Article 407
+
+prosecution may only be owner. brought upon denunciation by Whoever shall have the Government. intentionally set or attempted The penalty shall be the
+
+to set fire either to huts or same, according to the
+
+## SECTION III straw huts when they are distinctions made in the
+
+DESTRUCTIONS, neither inhabited nor used for preceding article, against
+
+DEGRADATIONS, habitation, or to straw or those who shall have
+
+DAMAGES harvests in stacks or destroyed intentionally in whole
+
+haystacks, or to wood or in part or attempted to
+
+#### Article 406 arranged in stacks or steres, destroy by means of a mine
+
+or to carriages or wagons or any explosive substance
+
+Whoever shall have loaded or not loaded with buildings, dwellings, dikes,
+
+intentionally set fire to merchandise, or other movable embankments, ships, aircraft,
+
+buildings, ships, aircraft, objects not forming part of a boats, vehicles of all kinds,
+
+boats, warehouses, convoy containing persons, if warehouses or construction
+
+construction sites, when they these objects do not belong to sites, or their dependencies,
+
+are inhabited or used for him, shall be punished with bridges, public or private
+
+habitation, and generally in imprisonment of five to ten roads and generally all
+
+inhabited places or places years. movable or immovable objects
+
+used for habitation, whether of whatever nature they may
+
+they belong or do not belong Whoever, by setting or be.
+
+to the perpetrator of the causing to be set fire to one of
+
+crime, shall be punished with the objects listed in the The deposit, with criminal
+
+death. preceding paragraph, and intent, on a public or private
+
+belonging to himself shall road, of an explosive device,
+
+Shall be punished with the have intentionally caused any shall be treated as attempted
+
+same penalty whoever shall damage whatsoever to premeditated murder.
+
+have intentionally set fire another, shall be punished with
+
+either to carriages or wagons the same penalty. The persons guilty of the
+
+not containing persons, or to offences mentioned in this
+
+carriages or wagons not Shall be punished with the article shall be exempt from
+
+containing persons, but same penalty whoever shall penalty, if, before the
+
+forming part of a convoy have set or consummation of these
+
+which does contain them. offences and before all
+
+CODE PENAL
+
+Senegal given knowledge of them and three months to two years, sentenced to a fine of 25,000
+
+revealed the perpetrators to and a fine which shall not to 500,000 francs.
+
+the constituted authorities, or exceed one quarter of the
+
+if, even after prosecution has damages, nor be less than Article 413
+
+commenced, they have 50,000 francs.
+
+procured the arrest of the Nevertheless, those who
+
+other guilty persons. The ringleaders shall prove to have been induced
+
+undergo the maximum by provocations or
+
+#### Article 408 penalty. solicitations to take part in
+
+these acts of violence, may
+
+The threat of arson or of #### Article 411 only be punished with the
+
+destroying, by means of a penalty of criminal detention
+
+mine or any explosive Whoever shall have of five to ten years.
+
+substance, the objects intentionally burned or
+
+included in the enumeration destroyed, in any manner Article 414
+
+of the preceding article, shall whatsoever, registers, minutes
+
+be punished with the penalty or original acts of public If the pillaged or
+
+imposed for the threat of authority, titles, bills, bills of destroyed foodstuffs are
+
+assassination, and according exchange, commercial or grains, kernels or flour,
+
+to the distinctions established banking instruments, farinaceous substances, bread,
+
+by articles 290, 291 and 292. containing or effecting milk, wine or other beverage,
+
+obligation, disposition or the penalty to be undergone
+
+#### Article 409 discharge; by the leaders, instigators or
+
+inciters only, shall be the
+
+Whoever shall have maximum hard labour for a
+
+Whoever shall knowingly destroyed, term and that of the fine
+
+intentionally have destroyed removed, concealed, hidden pronounced by article 412.
+
+or overthrown, by any means or altered a public or private
+
+whatsoever, in whole or in document of a nature to Article 415
+
+part, buildings, bridges, dikes facilitate the detection of
+
+or embankments or other crimes and offences, the Whoever, by means of a
+
+constructions which he knew discovery of the evidence or corrosive liquid or by any
+
+to belong to another, or the punishment of their other means, shall have
+
+caused the explosion of any perpetrator shall, without intentionally deteriorated
+
+energy installation, shall be prejudice to the more severe merchandise, materials or
+
+punished with imprisonment penalties provided by law, be instruments of any kind used
+
+of five to ten years and a fine punished as follows: in manufacture, shall be
+
+which shall not exceed one punished with imprisonment
+
+quarter of the restitutions and If the destroyed documents of one month to two years,
+
+indemnities, nor be less than are acts of public authority or and a fine which shall not
+
+100,000 francs. commercial or banking exceed one quarter of the
+
+instruments, the penalty shall damages, nor be less than
+
+If there has been homicide be imprisonment of five years 50,000 francs.
+
+or injury, the guilty person to ten years;
+
+shall, in the first case, be If the offence has been
+
+punished with death, and, in If it concerns any other committed by a worker of the
+
+the second, punished with document, the guilty person factory or by a clerk of the
+
+hard labour for life. shall be punished with commercial establishment,
+
+imprisonment of two years the imprisonment shall be of
+
+and a fine of 50,000 to
+
+This excerpt sits under: DELI > SECTION VIII Code pénal ' pendant cinq déclaration ou une attestation 100,000 francs.
+
 #### Article 410 two to five years, without
 
-#### Article 412 prejudice to the fine, thus
+#### Article 412 prejudice to the fine, as well
 
-Whoever, by means that it has just been said. in fact, shall have opposed the All pillage, all damage to foodstuffs or goods, Article 416 authorized by the effects, movable properties, Government or to committed in meeting or gang Whoever shall have devastated the execution of a decision of and by open force, shall be punished standing crops or justice rendered in matters of hard labor for a term plants grown naturally or land or real property, shall be from ten to twenty years; each made by human hand, shall be punished by imprisonment of of the guilty parties shall be punished by imprisonment of
+Whoever, by means which has just been said. of fact, shall have opposed to the Any pillaging, any damage to making of works foodstuffs or merchandise, Article 416 authorized by the effects, movable properties, Government or to committed in assembly or gang Whoever shall have devastated the execution of a decision of and by open force, shall be punished standing crops or justice rendered in matters of with hard labor for a term plants naturally grown or real estate or immovable property, shall of ten to twenty years; each made by human hand, shall be punished with imprisonment for of the guilty parties shall moreover be punished with imprisonment for
 
 PENAL CODE
 
-Senegal two years at least and five by the article to which the case five years, and a fine of years at most. shall refer. 20,000 to 100,000 francs.
+Senegal two years at least and five by the article to which the case shall five years, and a fine of years at most. refer. 20,000 to 100,000 francs.
 
-The guilty parties may in It shall be the same, It may, in addition, be addition be subject to whoever this circumstance prohibited from residence for a prohibition from residence for does not exist, if the act was duration of two years at least a duration of five to ten years. committed during the night. and five years at most.
+The guilty parties may also It shall be the same, He may, in addition, be be struck with prohibition whoever this circumstance prohibited from residing for a of residence for a period does not exist, if the act was period of two years at least of five to ten years. committed during the night. and five years at most.
 
 #### Article 417 Article 422 Article 425
 
-Whoever shall have felled one Any breaking, any Those who, without necessity, or more trees which he knew destruction of agricultural shall have killed or mutilated to belong to another, shall be instruments, of cattle pens, of one of the animals mentioned punished by imprisonment guardians' huts, shall be in the preceding article, shall which shall not be less than punished by imprisonment of be punished as follows: one month nor more than six two months to two years. months, for each tree, If the offense was committed without the total being able to Article 423 in buildings, enclosures and exceed five years. dependencies or on the lands
+Whoever shall have felled one Any breaking, any Those who, without necessity, or more trees which he destruction of instruments shall have killed or mutilated one of knew belonged to another, of agriculture, of cattle pens, of the animals mentioned in the shall be punished with huts of guardians, shall be preceding article, shall be imprisonment which shall not punished with imprisonment punished as follows: be below one month nor of two months to two years. above six months, for each tree, without If the offense was committed the total being able to exceed Article 423 in the buildings, enclosures and five years. dependencies or on the
 
-Whoever shall have cultivated of which the master of the
+Whoever shall have cultivated or lands of which the master of
 
-#### Article 418 or occupied in any manner animal killed or mutilated was
+#### Article 418 occupied in any manner the animal killed or mutilated was
 
-whatsoever land which owner, lessee, settler or
+whatsoever land which owner, lessee, settler
 
-The penalties shall be the another could dispose of, tenant, the penalty shall be same for each tree mutilated, either by virtue of a land imprisonment of one month to cut or barked so as to cause it title, or by virtue of an one year; to perish. administrative or judicial decision, shall be punished by If it was committed in any
+The penalties shall be the another person could dispose or tenant, the penalty shall be same for each tree mutilated, of, either by virtue of a land imprisonment of one month to cut or barked so as to cause title, or by virtue of an one year; it to perish. administrative or judicial decision, shall be punished with If it was committed in
 
-#### Article 419 imprisonment of six months to other place, the imprisonment
+#### Article 419 imprisonment of six months any other place, the imprisonment
 
-three years and a fine which shall be one to six months.
+to three years and a fine shall be one to six months.
 
-If there has been destruction may not be less than 50,000 of one or more grafts, the francs. The maximum penalty shall imprisonment shall be one to always be pronounced in case three months for each graft, (Law No. 66-16 of of violation of enclosure. without the total being able to February 1, 1966)
+If there has been destruction which cannot be less than of one or more grafts, 50,000 francs. The maximum penalty the imprisonment shall be one to shall always be pronounced in three months for each graft, (Loi n° 66-16 du case of violation of enclosure. without the total being able to 1er février 1966)
 
 #### Article 426
 
 exceed two years.
 
-Shall be punished by the Whoever shall have, without
+Shall be punished with the same Whoever shall have, without
 
-#### Article 420 same penalties whoever shall necessity, killed or mutilated a
+#### Article 420 penalties whoever shall have necessity, killed or mutilated a
 
-have unlawfully occupied land domestic animal in a place of
+occupied without right land domestic animal in a
 
-Whoever shall have cut forming part of the national which the person to whom this grain or fodder which he knew domain or registered in the animal belongs is owner, to belong to another, shall be name of the State or a public lessee, settler or tenant, shall punished by imprisonment of authority or shall have be punished by imprisonment one to three months. concluded or attempted to of one month to six months.
+Whoever shall have cut forming part of the national place of which the person to whom this animal grain or fodder which he domain or registered in the belongs is owner, lessee, knew belonged to another, name of the State or of a settler or tenant, shall be punished with public body or shall have shall be punished with imprisonment of one to three concluded or attempted to conclude imprisonment of one month to months. a contract having as its six months. object such land.
 
-conclude an agreement having
-
-#### Article 421 as its object such land. If there has been violation of
+#### Article 421 If there has been violation of
 
 enclosure, the maximum
 
-The imprisonment shall be Article 424 penalty shall be pronounced. two to six months, if grain was cut while green. Whoever shall have poisoned Article 427
+The imprisonment shall be Article 424 penalty shall be pronounced. two to six months, if green grain was cut. Whoever shall have poisoned horses or Article 427
 
-horses or In the cases provided by the other draught, saddle or present article and the five burden animals, horned In the cases provided by preceding ones, if the act was cattle, sheep, goats or pigs, articles 416 et seq. up to committed in hatred of a or fish in ponds, fishponds or article 426 inclusive, a fine public official by reason of reservoirs, shall be punished shall be pronounced which his functions, the guilty party by imprisonment of one year may not exceed one quarter shall be punished by the to of the restitutions and maximum penalty established damages
+In the cases provided by the other carriage, riding or draft present article and the five animals, horned cattle, In the cases provided by preceding ones, if the act was sheep, goats or pigs, articles 416 and following committed in hatred of a or fish in ponds, until article 426 public official by reason fish ponds or reservoirs, inclusively, there shall be of his functions, the shall be punished with pronounced a fine which guilty party shall be punished with imprisonment of one year to cannot exceed one quarter of the the maximum penalty established restitutions and damages
 
 PENAL CODE
 
-Senegal interests, nor be below All without prejudice to In the case where the law 20,000 francs. heavier penalties, if applicable specifies that the penalty of in case of complicity. hard labor for life shall be
+Senegal interests, nor be below The whole without prejudice to In the case where the law 20,000 francs. heavier penalties, if applicable specifies that the penalty of in case of complicity. hard labor for life
 
-#### Article 428 obligatorily pronounced, the
+#### Article 428 shall be obligatorily
 
-#### Article 431 Court shall apply the penalty
+#### Article 431 pronounced, the Court
 
-Whoever shall have, in whole of twenty years of hard labor. or in part, filled in ditches, In the case where an destroyed enclosures, of afflictive and infamous In the case where the law whatever materials they are penalty is applicable to the pronounces the maximum of made, cut or torn up live or act which procured the an afflictive or infamous dry hedges; whoever shall concealed things, the penalty, if there are have removed boundary concealer shall be punished mitigating circumstances, the markers or corner posts, or by the penalty attached by Court shall apply the maximum other trees planted or law to the crime and the of that penalty or even the recognized to establish the circumstances of the crime of immediately lower penalty. limits between different which he had knowledge at properties, shall be punished the time of concealment. Article 433 by imprisonment which may Nevertheless, the death not be less than one month penalty shall be replaced with Except for contrary and nor exceed one year, and by a respect to concealers by that express provisions of law, the fine equal to one quarter of of the penalty of hard labor penalties pronounced against the restitutions and damages for life. the person or persons of the interests which, in no case, accused recognized as guilty, may be below 50,000 francs. GENERAL in whose favor it shall have
+Whoever shall have, in whole shall apply the penalty of twenty or in part, filled in ditches, In the case where an afflictive years of hard labor. destroyed enclosures, of and infamous penalty is whatever materials they may applicable to the act which In the case where the law be made, cut or uprooted procured the concealed things, pronounces the maximum of an live or dead hedges; whoever shall have the receiver shall be punished with the afflictive or infamous penalty, removed boundary markers or penalty attached by law to if there are mitigating corner posts, or other the crime and to the circumstances circumstances, the Court trees planted or recognized to of the crime of which he shall shall apply the maximum of establish the boundaries between have had knowledge at the time of this penalty or even the different inheritances, shall be punished the concealment. Nevertheless, the immediately lower penalty. with imprisonment which death penalty shall be replaced cannot be below one month nor as regards receivers by that Article 433 exceed one year, and of the penalty of hard labor with a fine equal to one for life. Except contrary and express quarter of the restitutions and provisions of the law, the damages interests which, in GENERAL penalties pronounced no case, shall be below PROVISIONS against the person or persons of 50,000 francs. the accused found
 
-PROVISIONS been declared that mitigating
+#### Article 432 guilty, in favor of whom it
 
-#### Article 429 circumstances exist, shall be
+shall have been declared that there exist
 
-#### Article 432 modified as follows:
+#### Article 429 Except contrary and express mitigating circumstances,
 
-If the offenses of correctional police referred to Except for contrary and (Law No. 77-33 of in this chapter were express provisions of law, the February 22, 1977) committed by forest guards, or penalties pronounced against police officers in any the person or persons of the If the penalty provided is capacity whatsoever, the accused recognized as guilty greater than five years of penalty of imprisonment in whose favor the Court of imprisonment, the court shall shall be one month at least, Assizes shall have declared apply imprisonment of two and one third at most in mitigating circumstances years at least, except when addition to the heaviest exist shall be modified as the minimum provided is less penalty which would be follows: than two years, in the latter applied to another person case the penalty reduction guilty of the same offense. If the penalty provided is provided below shall be
+provisions of the law, the shall be modified as follows:
 
-## SECTION IV
+If the offenses of penalties pronounced correctional police of which against the person or persons of mention is made in the present chapter were the accused found guilty (Loi n° 77-33 du committed by forest guards, or by in favor of whom the Court 22 février 1977) police officers in whatever capacity, of Assizes shall have declared the penalty of mitigating circumstances If the penalty provided is imprisonment shall be one shall be modified as follows: greater than five years month at least, and one third of imprisonment, the court at most in addition to the If the penalty provided is shall apply imprisonment strongest penalty which would be death, the Court shall apply the of two years at least, except applied to another guilty party of penalty of hard labor for when the minimum provided is the same offense. life or that of hard labor for less than two years, in this a term of ten to twenty years. last case the reduction of
 
-death, the Court shall apply applied.
+## SECTION IV penalty provided below shall
 
-the penalty of hard labor for
+CONCERNING RECEIVING If the penalty provided is that be applied.
 
-ON CONCEALMENT
 
-life or that of hard labor for If the penalty provided is a term of ten to twenty that years.
+This excerpt sits under: DELI > SECTION III voluntarily in whole or
 
-This excerpt sits under: OFFENSES > SECTION III voluntarily in whole or
+#### Article 430 des travaux forcés à Si la peine prévue est un
 
-#### Article 430 forced labor for life If the penalty provided is
+perpétuité, la Cour appliquera emprisonnement égal ou
 
-perpetuity, the Court shall imprisonment equal to or
+Ceux qui, sciemment, la peine des travaux forcés à inférieur à cinq ans, les auront recelé, en tout en temps de dix à vingt ans ou juridictions correctionnelles partie, des choses enlevées, celle des travaux forcés à sont autorisées, même en détournées ou obtenues à temps de cinq à dix ans. cas de récidive, à réduire l'aide d'un crime ou d'un délit, J'emprisonnement même auseront punis des peines Si la peine est celle de la dessous d'un mois et prévues par l'article 370. détention criminelle ou de la l'amende même à 20.000 dégradation civique, la Cour francs ou une somme
 
-Those who, knowingly, apply the penalty of forced less than five years, the shall have received, in whole labor for a term of ten to correctional courts are or in part, things removed, twenty years or that of authorized, even in case of misappropriated or obtained forced labor for a term of recidivism, to reduce the through a crime or an five to ten years. imprisonment even below offense, shall be punished by one month and the fine even the penalties provided by If the penalty is that of to 20,000 francs or a lesser article 370. criminal detention or civic amount. They may also degradation, the Court shall pronounce separately one or
+L'amende pourra même appliquera la peine de moindre. Elle pourront aussi être élevée au-delà de l'emprisonnement de cinq à prononcer séparément l'une 200.000 francs jusqu'à la dix ans ou celle de ou l'autre de ces peines et moitié de la valeur des objets l'emprisonnement de deux à même substituer l'amende à recelés. cinq ans. l'emprisonnement.
 
-The fine may even be apply the penalty of the other of these penalties raised beyond 200,000 francs imprisonment of five to ten and even substitute the fine up to half the value of the years or that of for imprisonment. received objects. imprisonment of two to five years.
+Those who, knowingly, life imprisonment, the Court shall apply imprisonment equal to or
 
-CODE PENAL
+have received, in whole or in the penalty of hard labour for less than five years, the part, things removed, ten to twenty years or that of correctional courts are embezzled or obtained by hard labour for five to ten authorized, even in case of means of a crime or an years. recidivism, to reduce the offence, shall be punished imprisonment even below by the penalties provided for If the penalty is that of one month and the fine even by Article 370. criminal detention or civic to 20,000 francs or a lesser degradation, the Court shall amount. They may also
+
+The fine may even be apply the penalty of pronounce separately one or increased beyond 200,000 imprisonment of five to ten the other of these penalties francs up to half the value of years or that of and even substitute the fine the objects received. imprisonment of two to five for imprisonment. years.
+
+PENAL CODE
 
 Senegal
 
-#### Article 434 - Decree of February 2, 1852 Article 435
+#### Article 434 - Décret du 2 février 1852 Article 435
+
+sur l'élection des députés du
+
+Sont abrogés les articles corps législatif. (articles 35, Les dispositions législa- 1er à 463 du Code pénal 41, 44, 49). tives ou réglementaires visant précédemment en vigueur. - Loi du 31 mars 1914 les articles dudit Code pénal réprimant les actes de visent désormais les articles
+
+Sont abrogées toutes les corruption dans les correspondants du présent dispositions contraires au opérations électorales (article Code conformément au présent Code, et notamment: 10). tableau y annexé.
 
 on the election of deputies of
 
-Are repealed articles 1 to the legislative body. (articles The legislative or 463 of the Penal Code 35, 41, 44, 49). regulatory provisions previously in force. - Law of March 31, 1914 referring to articles of said
+Articles 1 to 463 of the the legislative body. (articles Legislative or regulatory Penal Code previously in 35, 41, 44, 49). provisions referring to force are repealed. - Law of 31 March 1914 articles of said Penal Code punishing acts of corruption shall henceforth refer to the
 
-Are repealed all repealing acts of corruption Penal Code henceforth refer provisions contrary to this in electoral operations to the corresponding articles Code, and in particular: (article 10). of this Code in accordance with the annexed table.
+All provisions contrary to in electoral operations corresponding articles of this the present Code are (article 10). Code in accordance with the repealed, and in particular: table annexed thereto.
 
-A - Prohibition of residence: K - Assemblies: Shall continue to be applied by the Courts and
+A - Interdiction de séjour: K –Attroupements : Continueront d'être appliquées par les Cours et
 
-- Law of May 27, 1985, - Law of June 7, 1848. Tribunals the particular penal article 19; provisions not incorporated
+- Loi du 27 mai 1985, article - Loi du 7 juin 1848. Tribunaux les dispositions 19; pénales particulières non
 
-- Decree-law of October 30, L - Public order: in this Code. 1935 and order of January 1,
+- Décret-loi du 30 octobre L - Ordre public : incorporées dans ce Code. 1935 et arrêté du 1er janvier
 
-1942. - Decree of October 23, Article 436 1935 on the strengthening of
+1942. - Décret du 23 octobre 1935 Article 436 sur le renforcement du
 
-B - Criminal minority: the maintenance of public This Code shall enter into order (articles 1, 2, 3, 4 and force as of February 1,
+B - Minorité pénale : maintien de l'ordre public Le présent Code entrera (articles 1er, 2, 3, 4 et 5). en vigueur à compter du 1er
 
-- Decree of November 30, 5). 1966.
+- Décret du 30 novembre - Décret du 14 novembre février 1966.
 
-1928. - Decree of November 14,
+1928. 1960 (article 4).
 
-1960 (article 4). This law shall be executed
+La présente loi sera
 
-C - Fines: as law of the State.
+C - Aniendes : M - Presse : exécutée comme loi de l'Etat.
 
-M - Press:
+- Loi du 29 juillet 1881
 
-- Law of March 17, 1954.
+- Loi du 17 mars 1954. (
 
-- Law of July 29, 1881
+# chapitre IV: des crimes et
+
+délits commis par tout moyen Fait à Dakar, le 21 juillet
+
+D - Contrainte par corps : de publication) (articles 23 à 1965
+
+26, 29 à 46).
+
+- Loi du 22 juillet 1867.
+
+- Loi du 27 mai 1885. N - Outrage aux bonnes ANNEXE I
+
+- Loi du 7 février 1924. mœurs : Nouvelle législation et
+
+- Loi du 2 juillet 1850. infractions relatives au
+
+- Décret du 3 août 1942, chèque
+
+F - Abandon de famille : articles 1er et 12 relatif aux Loi n° 96-13 du 28 Août publications obscènes. 1996
+
+G – Animaux : JOS n° 5708 du 28 Août
+
+0 - Abus de prêts- 1996
+
+H – Chèque :
+
+- Loi du 22 janvier 1962,
+- Décret-loi du 30 octobre articles 1er, 2, 6 et 8 ajoutés TITRE PRELIMINAIRE 1935, article 66 (
+
+A - Prohibition of residence: K - Unlawful assemblies: The special penal provisions not incorporated
+
+- Law of 27 May 1985, article - Law of 7 June 1848. in this Code shall continue 19; to be applied by the Courts
+
+- Decree-law of 30 October L - Public order: and Tribunals. 1935 and order of 1 January
+
+1942. - Decree of 23 October 1935 Article 436 on the strengthening of the
+
+B - Penal minority: maintenance of public order This Code shall enter into (articles 1, 2, 3, 4 and 5). force from 1 February 1966.
+
+- Decree of 30 November - Decree of 14 November 1928. 1960 (article 4).
+
+This law shall be executed
+
+C - Fines: M - Press: as law of the State.
+
+- Law of 29 July 1881
+
+- Law of 17 March 1954. (
 
 # chapter IV: crimes and
 
-D - Constraint by body: (chapter IV: crimes and offenses committed by any offenses committed by any means of publication
+offences committed by any Done in Dakar, 21 July
 
-- Law of July 22, 1867. means of publication) Done in Dakar, July 21,
+D - Imprisonment for debt: means of publication) 1965
 
-- Law of May 27, 1885. (articles 23 to 26, 29 to 46). 1965
+(articles 23 to 26, 29 to 46).
 
-- Law of February 7, 1924.
+- Law of 22 July 1867.
 
-N - Outrage to good ANNEX I
+- Law of 27 May 1885. N - Outrage against public ANNEX I
 
-- Law of July 2, 1850. morals: New legislation and
+- Law of 7 February 1924. morals: New legislation and
 
-- Decree of August 3, 1942, offenses relating to the
+- Law of 2 July 1850. offences relating to cheques
 
-F - Abandonment of family: articles 1 and 12 relating to check obscene publications. Law No. 96-13 of August
+- Decree of 3 August 1942, Law No. 96-13 of 28 August
 
-G - Animals: 28, 1996
+F - Abandonment of family: articles 1 and 12 relating to 1996
 
-O - Abuse of loans- JOS No. 5708 of August
+obscene publications.
 
-H - Check: 28, 1996
+G - Animals: OJ No. 5708 of 28 August
 
-- Law of January 22, 1962,
+0 - Abuse of loans- 1996
 
-- Decree-law of October 30, articles 1, 2, 6 and 8 added 1935, article 66 ( by law of April 7, 1964. PRELIMINARY TITLE
+H - Cheque:
 
-#### art. 67 not
+- Law of 22 January 1962,
+- Decree-law of 30 October articles 1, 2, 6 and 8 added PRELIMINARY TITLE 1935, article 66 (
 
-incorporated). P - Subtractions FIELD OF APPLICATION committed by public
+#### art. 67 non par loi du 7 avril 1964.
 
-I - Public credit: depositaries: Article one
+incorporel). CHAMP D'APPLICATION
 
-- Law of July 11, 1885 - Law of April 7, 1964, The provisions of this law prohibiting all printed matter articles 1 (169 to 172 of the apply to the following simulating bank notes. Penal Code), 2 and 4. organizations:
+P - Soustractions
 
-J - Elections: Are also repealed as of - Banks within the the date of entry into force meaning of article 3 of the
+I - Crédit public : commises par les Article premier dépositaires publics :
 
-- Decree of January 3, 1914 of the decree enacting the law on Banking Regulation' having the purpose of Code of Contraventions, ensuring the secrecy and articles 464 to 486 of the - Postal Check Services freedom of voting as well as Penal Code previously in subject to the specificities the sincerity of electoral force. related to their status; operations (article 12).
+Les dispositions de la
+
+- Loi du 11 juillet 1885 présente loi s'appliquent aux portant interdiction de tous - Loi du 7 avril 1964, articles organismes suivants: imprimés simulant les billets 1er (1 69 à 172 du Code de banque. pénal), 2 et 4.
+
+- les Banques au sens de l'article 3 de la loi portant
+
+J- Elections : Sont également abrogés à
+
+Réglementation Bancaire' compter de la date d'entrée
+
+- Décret du 3 janvier 1914 en vigueur du décret portant
+
+- les Services des ayant pour but d'assurer le Code des Contraventions, les
+
+Chèques Postaux sous secret et la liberté du vote articles 464 à 486 du Code réserve des spécificités liées ainsi que la sincérité des pénal précédemment en à leur statut; opérations électorales (article vigueur.
+
+12).
+
+#### art. 67 non by law of 7 April 1964.
+
+incorporated). SCOPE OF APPLICATION
+
+P - Misappropriations
+
+I - Public credit: committed by public Article one depositaries:
+
+The provisions of this law
+
+- Law of 11 July 1885 - Law of 7 April 1964, articles apply to the following prohibiting all printed matter 1 (169 to 172 of the Penal organizations: simulating banknotes. Code), 2 and 4.
+
+- Banks within the meaning of Article 3 of the law on
+
+J - Elections: Also repealed from the date
+
+Banking Regulation' of entry into force of the
+
+- Decree of 3 January 1914 decree on the Code of
+
+- Postal Cheque Services intended to ensure the Contraventions, articles 464 subject to the specificities secrecy and freedom of the to 486 of the Penal Code related to their status; vote as well as the sincerity previously in force. of electoral operations (article
+
+12).
+
+PENAL CODE
+
+Senegal
+
+- le Trésor Public et tout Les formules de chèques CHAPITRE Il autre organisme dûment mentionnent l'adresse et le DE LA CREATION ET DE LA habilité par la loi. numéro de téléphone de FORME DU CHEQUE l'agence bancaire auprès de
+
+Au sens de la présente loi, laquelle le chèque est Article 7 le terme banquier désigne les payable. organismes visés à l'alinéa Le chèque contient: précédent sans préjudice des Elles mentionnent dispositions particulières qui également le nom et l'adresse 1°-la dénomination de leur sont applicables. du titulaire du compte. chèque, insérée dans le texte même du titre et exprimée
+
+#### Article 4 dans la langue employée pour
+
+# TITRE PREMIER la rédaction de ce titre;
+
+DU CHEQUE Avant toute délivrance de formules de chèques, le
+
+# CHAPITRE PREMIER banquier doit s'informer de la 2°-Le mandat pur et
+
+DE L'OUVERTURE ET DU situation du demandeur en simple de payer une somme
+
+FONCTIONNEMENT DES consultant le fichier des déterminée;
+
+COMPTES incidents de paiement prévu par l'article 93 de la présente 3°-Le nom de celui qui
+
+#### Article 2
+
+loi. doit payer (tiré);
+
+Préalablement à Il peut être délivré des 4°-L'indication du lieu où l'ouverture d'un compte de formules de chèques pré- le paiement doit s'effectuer; chèques, le banquier doit barrés non endossables sauf s'assurer de l'identité et de au profit d'un banquier. 5°-L'indication de la date l'adresse du demandeur sur et du lieu où le chèque est présentation d'un document Les autres formules de créé; officiel en cours de validité chèques sont soumises à un portant sa photographie. droit de timbre dont le 6°-La signature montant sera fixé par arrêté manuscrite de celui qui émet
+
+Il est tenu des mêmes ministériel. Ce droit est le chèque (tireur). diligences à l'égard du co- supporté par la personne qui titulaire de compte collectif. demande la délivrance de Article 8
+
+Le banquier doit informer les telles formules. clients auxquels un chéquier Le titre dans lequel une est délivré des sanctions Article 5 des énonciations indiquées à encourues en cas de défense l'article 7 de la présente loi de payer faite en violation de Lorsqu'il en est délivré, les fait défaut ne vaut pas l'article 43 alinéa 3 de la formules de chèques sont comme chèque, sauf dans les présente loi. gratuites. cas déterminés par les alinéas suivants.
+
+Il est également tenu Article 6 d'adresser à son client un A défaut d'indication relevé de compte au moins Le banquier peut, par spéciale, le lieu désigné à une fois par trimestre. décision dûment motivée, côté du nom du tiré est réputé refuser de délivrer au titulaire être le lieu de paiement. Si
+
+#### Article 3 d'un compte les formules de plusieurs lieux sont indiqués à
+
+chèques autres que celles qui côté du nom du tiré, le
+
+Les formules de chèques sont remises pour un retrait chèque est payable au sont soumises à une de fonds par le tireur auprès premier lieu indiqué. normalisation définie par du tiré ou pour une
+
+Instructions de la Banque certification. Il peut, à tout A défaut de ces indications Centrale des Etats de moment, demander la ou de toute autre indication, le l'Afrique de l'Ouest ci-après restitution des formules chèque est payable au lieu où dénommée Banque Centrale, antérieurement délivrées. le tiré a son établissement ou, le cas échéant, par arrêté principal. ministériel. La restitution doit être demandée lors de la clôture Le chèque sans indication du compte. du lieu de sa création est
+
+- the Public Treasury and all Cheque forms mention the CHAPTER Il other organizations duly address and telephone DE LA CREATION ET DE LA authorized by law. number of the bank branch FORME DU CHEQUE at which the cheque is
+
+For the purposes of this law, payable. Article 7 the term banker designates the The cheque contains: organizations referred to in They also mention the the preceding paragraph name and address of the 1°-the denomination of without prejudice to the account holder. cheque, inserted in the text particular provisions applicable itself of the instrument and to them. expressed in the language used for the drafting of this
+
+#### Article 4 instrument;
+
+# TITLE ONE
+
+ON THE CHEQUE Before any delivery of cheque forms, the banker
+
+# CHAPTER ONE must inform himself of the 2°-The pure and simple
+
+ON THE OPENING AND situation of the applicant by mandate to pay a
+
+OPERATION OF ACCOUNTS consulting the file of determined sum; payment incidents provided
+
+for by Article 93 of this law. 3°-The name of the person
+
+#### Article 2
+
+who is to pay (drawee);
+
+Prior to opening a Non-endorsable pre-crossed 4°-The indication of the cheque account, the banker cheque forms may be place where payment is to be must verify the identity and delivered except for the made; address of the applicant benefit of a banker. upon presentation of an 5°-The indication of the official document in force Other cheque forms are date and place where the bearing his photograph. subject to a stamp duty the cheque is drawn; amount of which shall be
+
+He is held to the same fixed by ministerial order. 6°-The handwritten diligence with regard to the This duty is borne by the signature of the person who joint holder of a joint person requesting the delivery issues the cheque (drawer). account. of such forms.
+
+Article 8 The banker must inform Article 5 clients to whom a chequebook The instrument in which is delivered of the penalties one of the particulars incurred in case of When they are delivered, indicated in Article 7 of this prohibition to pay made in cheque forms are free of law is missing shall not be violation of Article 43 charge. valid as a cheque, except in paragraph 3 of this law. the cases determined by the
+
+He is also required to send Article 6 following paragraphs. to his client a statement of account at least once per The banker may, by duly In the absence of special quarter. reasoned decision, refuse to indication, the place deliver to the account holder designated beside the name
+
+#### Article 3 cheque forms other than of the drawee is deemed to
+
+those which are handed over be the place of payment. If
+
+Cheque forms are subject for a withdrawal of funds by several places are indicated to standardization defined by the drawer from the drawee beside the name of the Instructions of the Central or for certification. He may, drawee, the cheque is Bank of West African States at any time, request the payable at the first place hereinafter referred to as the return of previously indicated. Central Bank, or, where delivered forms. appropriate, by ministerial In the absence of these order. The return must be indications or of any other requested when the account indication, the cheque is is closed. payable at the place where the drawee has his principal
+
+The cheque without establishment. indication of the place of its creation is
+
+PENAL CODE
+
+Senegal considéré comme souscrit - à une personne Article 15 dans le lieu désigné à côté du dénommée, avec ou sans nom du tireur. clause expresse «à ordre,>; Le chèque dont le montant est écrit à la fois en toutes
+
+considered as drawn in the - to a named person, with or Article 15 place designated beside the without the express clause name of the drawer. "to order"; The cheque whose amount is written both in full
+
+#### Article 9 - to a named person letters and in figures is worth, in
+
+named, with the clause case of difference, for the
+
+The cheque can only be drawn clause written amount in full on a banker having at the equivalent; to bearer. letters. time of the creation of the instrument, sufficient funds A cheque to the benefit of a The cheque whose amount at the disposal of the drawer named person, with the is written several times, and in accordance with an mention "to bearer", or an either in full letters or in agreement, express or tacit, equivalent term is valid as a figures, is valid, in case of whereby the drawer has the cheque to bearer. difference, only for the right to dispose of these funds lesser amount. by cheque. A cheque without indication of the beneficiary is valid as
+
+Instruments drawn and a cheque to bearer. If the cheque bears payable in Senegal in the form signatures of persons of cheques on any other incapable of binding person than those referred to Article 12 themselves by cheques, in the first paragraph of this forged signatures or article are not valid as The cheque may be to the signatures of imaginary cheques. order of the drawer himself. persons, or signatures The cheque may be drawn for which, for any other reason, The provision must be made the account of a third party. could not bind the persons by the drawer or by the who have signed the cheque, person for whose account the The cheque may not be or in the name of whom it cheque will be drawn, without drawn on the drawer himself, has been signed, the the drawer for the account of except in cases where it obligations of the other another ceasing to be involves a cheque drawn signataries are nonetheless personally liable to the between different valid. endorsers and the bearer establishments of the same only. drawer and provided that this Article 17 cheque is not to bearer.
+
+The drawer alone is bound to Anyone who affixes his prove in case of denial that Article 13 signature on a cheque as the drawee had provision at representative of a person for the time of the creation of Any stipulation of interest whom he had no power to the instrument; otherwise he inserted in the cheque is act, is himself bound by is bound to guarantee it even deemed unwritten. virtue of the cheque and, if if the protest is made after he has paid, has the same the time limits fixed.
+
+#### Article 10 Article 14 rights as the purported represented person would
+
+have had. The same applies
+
+The cheque may not be The cheque may be to the representative who has accepted. A mention of payable at the domicile of a exceeded his powers. acceptance appearing on the third party, either in the cheque is deemed locality where the drawee has Article 18 unwritten. his domicile, or in another locality, provided however The drawer guarantees However, the drawee has the that the third party is a payment. Any clause by power to visa the cheque in banker within the meaning of which the drawer exempts accordance with the article first paragraph 2 of the himself from this guarantee is provisions of Article 36 of present law. deemed unwritten. the present law.
+
+This domiciliation may not The delivery of a cheque in
+
+#### Article 11
+
+be made against the will of payment accepted by a the bearer. creditor does not entail
+
+novation. Consequently, the
+
+The cheque may be original debt subsists stipulated payable:
+
+CODE PENAL
+
+Senegal with all the guarantees Article 23 1°-Fill in the blank, either attached thereto until the with his name, or with the said cheque is paid. The endorsement must be name of another person; pure and simple. Any
+
+#### Article 19 condition to which it is 2°-Endorse the cheque subordinated is deemed again in blank, or to another unwritten. person;
+
+Any cheque for which the corresponding provision The partial endorsement is 3°-Deliver the cheque to exists at the disposal of the void. a third party, without filling drawer must be certified by in the blank or endorsing it. the drawee if the drawer or Also void is the the bearer upon agreement endorsement to the drawee. Article 26 of the drawer requests it, subject to the power of the The endorsement to bearer The endorser is, except drawee to replace this is valid as an endorsement in contrary clause, guarantor of cheque by a cheque issued blank. payment. He may prohibit a under the conditions further endorsement; in that provided in Article 12 The endorsement to the case, he is not bound to paragraph 3 of the present drawee is valid only as a guarantee toward the law. receipt, except in the case persons to whom the
+
+#### Article 20 where the drawee has cheque is subsequently several establishments and endorsed.
+
+where the endorsement is
+
+Any person who delivers a made to the benefit of an
+
+#### Article 27
+
+cheque in payment must establishment other than the prove his identity by means one on which the cheque has of an official document been drawn. The holder of an currently valid bearing his endorsable cheque is photograph.
+
+#### Article 24 considered as a lawful bearer
+
+if he proves his right by an
+
+The endorsement must be uninterrupted series of
+
+# CHAPITRE III written on the cheque or on endorsements, even if the
+
+ON TRANSMISSION a sheet attached thereto last endorsement is in blank. (allonge). It must be signed Cancelled endorsements
+
+#### Article 21
+
+by the endorser. The are, in this respect, deemed signature of the latter is unwritten. When an The cheque stipulated affixed, either by hand, or by endorsement in blank is payable to the benefit of a any non-manuscript process. followed by another named person with or endorsement, the signatory without an express clause "to The endorsement may not of the latter is deemed to order" is transferable by way designate the beneficiary or have acquired the cheque by of endorsement. may consist simply in the the endorsement in blank. signature of the endorser
+
+The cheque stipulated (endorsement in blank). Article 28 payable to the benefit of a In the latter case, the named person with the endorsement, to be valid, An endorsement appearing clause "not to order" or an must be written on the back on a cheque to bearer equivalent clause is of the cheque or on the renders the endorser liable transferable only in the form allonge. under the terms of the and with the effects of an provisions governing ordinary assignment.
+
+#### Article 25 recourse; it does not,
+
+moreover, convert the
+
+#### Article 22 The endorsement transfers instrument into an order
+
+all the rights arising from the cheque.
+
+The endorsement may be cheque and in particular the made even to the benefit of ownership of the provision. Article 29 the drawer or of any other obligor. These persons may If the endorsement is in When a person has been endorse the cheque anew. blank, the bearer may: dispossessed of an order cheque by any event whatsoever, the beneficiary who proves his right in the manner indicated in Article 27
+
+CODE PENAL
+
+Senegal of the present law is not the protest or before the His undertaking is valid bound to part with the expiration of the time limit even though the obligation cheque unless he has referred to in the preceding he has guaranteed would be acquired it in bad faith or if, paragraph. void for any cause other in acquiring it, he has than a defect of form. committed gross negligence. It is forbidden to antedate orders on pain of forgery. When he pays the cheque,
+
+
+This excerpt sits under: CHAPITRE PREMIER banker must inform himself 2°-The mandate pure and of the
+
+Reproduce the Markdown structure exactly: every heading keeps its own level (the same number of leading # characters), and every list marker, number and clause marker is preserved. Do not add, remove, merge or reorder any heading, list item or paragraph. Do not wrap the output in a code fence.
+
+#### Article 30 the aval guarantor acquires the
+
+# CHAPTER IV rights arising from the cheque
+
+Persons sued DES GUARANTEES DU against the guaranteed party and against en vertu du chèque ne CHEQUE those who are bound towards the peuvent pas opposer au latter under the cheque. porteur les exceptions SECTION PREMIERE fondées sur leurs rapports DE L'AVAL personnels avec le tireur ou SECTION Il avec les porteurs antérieurs, Article 33 DU VISA à moins que le porteur en acquérant le chèque, n'ait agi The payment of a cheque Article 36 sciemment au détriment du may be guaranteed for all or débiteur. part of its amount by an Le visa est une garantie aval. of the existence of the provision
+
+#### Article 31 at the time it is affixed
+
+This guarantee is provided on the cheque.
+
+When the endorsement par un tiers, sauf le tiré ou contains the mention "value in même par un signataire du The drawee banker may not recouvrement", "pour chèque. refuse to affix the visa if there encaissement", "par is provision. procuration" or any other Article 34 mention implying a simple Toutefois, l'apposition du mandate, the holder may L'aval est donné soit sur le visa n'implique pas pour le exercise all the rights chèque ou sur une allonge, banquier l'obligation de arising from the cheque, but soit par un acte séparé bloquer la provision. he may only endorse it indiquant la date et le lieu où il as a procuration. est intervenu.
+
+## SECTION III
+
+Les obligés ne peuvent, It is expressed by the words DE LA CERTIFICATION dans ce cas, invoquer contre <,bon pour aval» or by any le porteur que les exceptions other equivalent formula; it Article 37 qui seraient opposables à is signed by the aval l'endosseur. guarantor with indication of his Le tireur ou le porteur d'un name and address. chèque peut en demander la
+
+The mandate contained in un endorsement de It is considered as s'il y a provision au compte. procuration ne prend pas fin resulting from the mere par le décès du mandant ou signature of the aval Toutefois, le chèque ne la survenance de son guarantor, affixed peut être certifié que sur incapacité. au recto du chèque, except accord écrit du tireur. when it is the signature du tireur.
+
+#### Article 32 When the cheque is
+
+L'aval doit indiquer pour le certified, the provision is then compte de qui il est donné. A blocked under the
+
+L'endossement fait après défaut de cette indication, il responsabilité du tiré au profit le protêt ou après l'expiration est réputé donné pour le of the holder until the expiration du délai de présentation, ne tireur. of the time limit for presentation produit que les effets d'une visé à l'article 40 de la cession ordinaire.
+
+#### Article 35 présente loi.
+
+Sauf preuve contraire, Le donneur d'aval est tenu La certification résulte de l'endossement sans date est de la même manière que l'apposition sur le chèque par présumé avoir été fait avant celui dont il s'est porté garant. the drawee of a formula
+
+CODE PENAL
+
+Senegal comportant, outre sa Senegal must be presented In case of dispute by the signature, the mentions dans le délai de 70 jours. holder, with regard to an relatives to the certification and à opposition by the drawer, the la date de celle-ci, au montant Le point de départ de ces juge des référés, even in the for which the cheque has been délais est le jour porté sur le case where principal établi et à la désignation de chèque comme date proceedings are initiated, may l'établissement tiré. Ces d'émission . order the lifting of mentions doivent être l'opposition. apposées au moyen d'un For the surplus, the rules procédé mécanique de posées aux articles 70 et 71 Article 44 marquage ou d'impression de la présente loi s'appliquent indélébile offrant toute à la présentation du chèque. In case of loss of the garantie de sécurité. chèque, the person to whom it
+
+#### Article 41 appartient peut en poursuivre
+
+Dans tous les cas où la the payment on a second, remise d'un chèque certifié When a cheque payable troisième, quatrième, etc. est exigée, il peut être au Sénégal is issued in a valablement satisfait à cette pays où est en usage un The owner of the lost exigence par la remise d'un calendrier autre que le chèque must, in order to obtain chèque émis dans les calendrier grégorien, le jour a second one, apply to his conditions prévues par de l'émission sera ramené au immediate endorser who is l'article 19 de la présente loi. jour correspondant au tenu de lui prêter son nom et calendrier grégorien. his services to act towards
+
+# CHAPITRE V his own endorser, and
+
+DE LA PRESENTATION ET Article 42 thus going back DU PAIEMENT d'endosseur à endosseur
+
+La présentation à une jusqu'au tireur du chèque. The
+
+#### Article 39 chambre de compensation owner of the lost chèque
+
+équivaut à la présentation au supportera les frais. The cheque is payable à paiement. on view. Any mention to the contrary Si celui qui a perdu le is deemed unwritten.
+
+#### Article 43 chèque ne peut représenter le
+
+second, he may request the
+
+The cheque presented for When the provision paiement du chèque perdu et payment before the day indicated existe, le tiré doit payer même l'obtenir par ordonnance du as date of issue is après l'expiration du délai de juge en justifiant de sa payable on the day of présentation. propriété par ses livres et en présentation; donnant caution.
+
+It must also pay even if L'engagement de la caution
+
+#### Article 40 the cheque was issued in est éteint après six mois, si
+
+mépris de l'injonction pendant ce temps, il n'y a eu
+
+The cheque issued and payable prescrite par l'article 74 ou en ni demandes ni poursuites en au Sénégal must be presented violation de l'interdiction justice. for payment within the time limit of prévue à l'article 85 (alinéa eight days if payment is to be made premier) de la présente loi. En cas de refus de s'effectuer paiement, upon the request
+
+It is only admitted opposition formée en vertu de l'alinéa at the place of issue, and, au paiement du chèque par le preceding, the owner of the dans les autres cas, dans le tireur qu'en cas de perte, de chèque perdu conserve tous délai de 20 jours. vol, d'utilisation frauduleuse his rights by an act of du chèque ou d'ouverture des protestation. This act must
+
+The cheque issued in a procédures collectives contre be made at the latest on the Etat membre de l'Union the holder. The drawer must premier jour ouvrable qui suit Monétaire Ouest Africaine immédiatement confirmer son l'expiration du délai de (UMOA) and payable in opposition et en indiquer le présentation. The notices Senegal must be presented motif par écrit, quel que soit le prescrits par l'article 54 dans le délai de 45 jours. support de cet écrit. Cette must be given to the drawer défense de payer ne prend fin and to the endorsers within the
+
+The cheque issued outside the que par mainlevée ou par délais fixés par cet article. l'UMOA and payable in prescription.
 
 CODE PENAL
 
 Senegal
 
-- the Public Treasury and The check forms mention CHAPTER II any other organization duly the address and telephone OF THE CREATION AND authorized by law. number of the bank branch FORM OF THE CHECK with which the check is
+#### Article 45 Article 48 Crossing is effected by
 
-For the purposes of this payable. Article 7 law, the term banker designates the organizations They also mention the The check contains: referred to in the preceding name and address of the paragraph without prejudice account holder. 1°-the denomination of to the particular provisions check, inserted in the text which are applicable to them. itself of the instrument and
+means of two parallel
 
-#### Article 4 expressed in the language
+Ni le décès du tireur, ni When a cheque is barres apposées au recto. son incapacité survenant stipulé payable en une It may be general or special. après l'émission ne touchent monnaie n'ayant pas cours au aux effets du chèque. Sénégal, le montant peut en The crossing is general être payé, dans le délai de s'il ne porte entre les deux
 
-# TITLE ONE used for the drafting of this
 
-OF THE CHECK instrument;
+This excerpt sits under: CHAPITRE III inscrit sur le chèque ou sur justifie de son droit par une
 
-Before any delivery of # CHAPTER ONE check forms, the banker OF THE OPENING AND must inform himself of the 2°-The pure and simple OPERATION OF ACCOUNTS situation of the applicant by mandate to pay a consulting the payment determined sum; incident file provided for by
+#### Article 46 presentation of the cheque, crossings no designation or
 
-#### Article 2
+based on its value in francs the mention "banker" or an
 
-article 93 of this law. 3°-The name of the one who is to pay (drawee);
+The person who presents a CFA on the day of payment. If equivalent term; it is a special cheque for payment must the payment has not been cheque if the name of a banker provide proof of identity by made on presentation, the is written between the two means of an official document bearer may, at his option, lines. bearing his photograph. request that the amount of the cheque be paid in francs The general crossing may
 
-Prior to opening a check Pre-barred check forms account, the banker must non-endorsable except to the 4°-The indication of the verify the identity and benefit of a banker may be place where payment must be address of the applicant upon issued. made; presentation of an official document currently valid The other check forms are 5°-The indication of the bearing his photograph. subject to a stamp duty the date and place where the amount of which shall be check is created;
+The drawee may require, in CFA based on the rate, either be transformed into a special paying the cheque, that it be of the day of presentation, or crossing, but a special crossing receipted by the bearer. of the day of payment. cannot be transformed into a general payment.
 
-He is bound by the same fixed by ministerial order. diligence with regard to the This duty is borne by the 6°-The handwritten co-holder of a collective person requesting the signature of the one who account. issuance of such forms. issues the check (drawer).
+If the provision is The practices in force inferior to the amount of the for the quotation of currencies The cancellation of the cheque, the bearer has the right in which the cheques are crossing or of the name of the to demand payment up to the denominated must be banker designated is deemed amount of the provision. followed to determine the null and void. value of these currencies in
 
-The banker must inform Article 5 Article 8 clients to whom a checkbook is issued of the penalties The instrument in which incurred in case of When issued, check forms one of the statements prohibition to pay made in are free of charge. indicated in article 7 of this violation of article 43 law fails to appear does not paragraph 3 of this law. Article 6 qualify as a check, except in the cases determined by the
+In case of partial francs CFA. However, the Article 50
 
-He is also required to The banker may, by duly following paragraphs. send his client a statement of motivated decision, refuse to account at least once per issue to the holder of an In the absence of special quarter. account check forms other indication, the place than those which are issued designated next to the name
+# payment, the drawee may require that drawer may stipulate that the
 
-#### Article 3
+mention of such payment be amount to be paid shall be A cheque with a general made on the cheque and that a calculated according to a rate crossing can only be paid by receipt be given to him. determined in the cheque. the drawee to a banker.
 
-for a withdrawal of funds by of the drawee is deemed to the drawer from the drawee be the place of payment. If
+This receipt, issued The rules stated above do A cheque with a special on a separate instrument, enjoys not apply to the case where, crossing can only be paid by with regard to stamp duty the in accordance with the the drawee to the designated same exemption as the receipt provisions of the exchange banker or, if the latter is the given on the cheque itself. regulations, the drawer has drawee, to his client. However, stipulated that payment must the designated banker may
 
-Check forms are subject or for a certification. He may, several places are indicated to standardization defined by at any time, request the next to the name of the Instructions of the Central return of previously issued drawee, the check is payable Bank of West African States forms. at the first place indicated. hereinafter referred to as Central Bank, or, where The return must be In the absence of these appropriate, by ministerial requested upon closure of the indications or any other order. account. indication, the check is payable at the place where
+Partial payments on be made in a certain currency resort for collection to the amount of a cheque are indicated (clause for actual another banker. to the discharge of drawers and payment in a foreign endorsers. currency). A banker can only acquire a crossed cheque from
 
-The check forms mention The check without the drawee has his the address and telephone indication of the place of its principal establishment. number of the bank branch creation is
+The bearer may protest If the amount of the cheque one of his clients, or from the cheque for the is indicated in a currency another banker. He can only difference. having the same denomination, collect it for the account of but a different value, in the such persons.
 
-CODE PENAL
+#### Article 47 country of issue and in
 
-Senegal considered as drawn in the - to a named person, Article 15 place designated next to the with or without express name of the drawer. clause "to order,>; The check whose amount is written both in full
+that of payment, it is A cheque bearing
 
-#### Article 9 - to a named person letters and in figures is valid, in
+The person who pays a cheque presumed to have referred to several special crossings can without opposition is presumed the currency of the place of only be paid by the drawee in to be validly discharged. payment. the case where there are two crossings, one of which is for
 
-named, with the clause case of difference, for the
-
-The cheque cannot be drawn "not to order" or an equivalent sum written in full upon a banker having at the clause; to bearer. words. time of the creation of the instrument, sufficient funds A cheque to the benefit of a The cheque whose amount at the disposal of the drawer named person, with the is written several times, and in accordance with an mention "to bearer", or a either in full words or in agreement, express or tacit, term equivalent thereto is figures, is valid, in case of whereby the drawer has the valid as a cheque to bearer. difference, only for the right to dispose of these funds smaller sum. by cheque. A cheque without indication Article 16 of the beneficiary is valid as
-
-Instruments drawn and a cheque to bearer. If the cheque bears payable in Senegal in the signatures of persons form of cheques on any other Article 12 incapable of binding person than those referred to themselves by cheque, forged in the first paragraph of this The cheque may be to the signatures, or signatures of article are not valid as order of the drawer himself. fictitious persons, or cheques. The cheque may be drawn for signatures which, for any the account of a third party. other reason, could not bind The provision must be made the persons who have signed by the drawer or by the The cheque may not be the cheque, or in whose person for whose account the drawn on the drawer himself, names it has been signed, the cheque is to be drawn, except in cases where it is a obligations of the other without the drawer acting for cheque drawn between signatories are nevertheless the account of another ceasing different establishments of the valid. to be personally liable to the same drawer and on endorsers and the bearer condition that this cheque is Article 17 only. not to bearer.
-
-Whoever affixes his The drawer alone is bound to Article 13 signature on a cheque as prove in case of denial that representative of a person for the drawee had provision at Any stipulation of interest whom he had no power to the time of creation of the inserted in the cheque is act, is himself bound by instrument; otherwise he is deemed unwritten. virtue of the cheque and, if he bound to guarantee it even if has paid, has the same rights the protest is made after the
-
-#### Article 10 Article 14 that the purported principal time limits fixed. would have had. The same
-
-The cheque cannot be The cheque may be applies to a representative accepted. A mention of payable at the domicile of a who has exceeded his acceptance placed on the third party, either in the powers. cheque is deemed locality where the drawee has unwritten. his domicile, or in another Article 18 locality, provided however
-
-However, the drawee has that the third party is a The drawer is guarantor of the power to visa the cheque banker within the meaning of payment. Any clause by in accordance with the Article first paragraph 2 of the which the drawer exonerates provisions of Article 36 of the present law. himself from this guarantee is present law. deemed unwritten.
-
-#### Article 11 This domiciliation may not be made against the The delivery of a cheque in will of the holder. payment accepted by a
-
-The cheque may be creditor does not entail stipulated payable: novation. Consequently, the
-
-CODE PENAL original debt subsists
-
-Senegal with all the guarantees Article 23 1°-Fill in the blank, either attached thereto until the with his name, or with the said cheque is paid. The endorsement must be name of another person; pure and simple. Any
-
-#### Article 19 condition to which it is 2°-Endorse the cheque subordinated is deemed again either in blank or to unwritten. another person; Any cheque for which the
-
-corresponding provision Partial endorsement is null 3°-Deliver the cheque to exists at the disposal of the and void. a third party, without filling drawer must be certified by in the blank or endorsing it. the drawee if the drawer or Also null and void is the the bearer, with the Article 26 endorsement to the drawee. agreement of the drawer,
-
-requests it, subject to the The endorser is, unless power of the drawee to The endorsement to bearer otherwise stipulated, replace this cheque with a is valid as an endorsement in guarantor of payment. He cheque issued under the blank. may prohibit a further conditions provided for in endorsement; in that case, he Article 12 paragraph 3 of the The endorsement to the is not bound by guarantee present law. drawee is valid only as a towards the persons to
-
-#### Article 20 receipt, except in the case whom the cheque is where the drawee has several subsequently endorsed. establishments and where the
-
-Any person who delivers a endorsement is made for the Article 27 cheque in payment must benefit of an establishment justify his identity by means other than the one on which The holder of an endorsable of an official document in the cheque was drawn. cheque is considered as a course of validity bearing his lawful bearer if he justifies photograph.
-
-#### Article 24 his right by an uninterrupted
-
-series of endorsements, even
-
-The endorsement must be if the last endorsement is in
-
-# CHAPITRE III inscribed on the cheque or blank. Endorsements
-
-OF THE TRANSMISSION on a sheet attached thereto crossed out are, in this (allonge). It must be signed respect, deemed unwritten.
-
-#### Article 21 by the endorser. The When an endorsement in signature of the latter is blank is followed by another affixed either by hand or by endorsement, the signatory of The cheque stipulated any non-manuscript process. the latter is deemed to have payable to the benefit of a acquired the cheque by the unnamed person with or The endorsement may not endorsement in blank. without the express clause designate the beneficiary or "to order" is transferable by may consist simply in the Article 28 way of endorsement. signature of the endorser
-
-(endorsement in blank). An endorsement appearing The cheque stipulated In the latter case, the on a cheque to bearer makes payable to the benefit of a endorsement, to be valid, the endorser liable under the named person with the clause must be inscribed on the back terms of the provisions "not to order" or an of the cheque or on the governing recourse; it does equivalent clause is allonge. not, moreover, convert the transferable only in the form instrument into a cheque to and with the effects of an
-
-#### Article 25 order. ordinary assignment.
-
-Article 29
-
-#### Article 22 The endorsement transfers
-
-all the rights resulting from When a person has been The endorsement may be the cheque and in particular dispossessed of a cheque to made even to the benefit of the ownership of the order by any event the drawer or of any other provision. whatsoever, the beneficiary obligor. These persons may who justifies his right in the endorse the cheque again. If the endorsement is in manner indicated in Article blank, the holder may: 27
-
-CODE PENAL
-
-Senegal of the present law is not the protest or before the His commitment is valid, bound to divest himself of expiration of the period even though the obligation the cheque unless he referred to in the preceding he guaranteed would be null acquired it in bad faith or if, paragraph. for any cause other than a in acquiring it, he committed defect of form. gross negligence. It is forbidden to antedate
-
-orders on pain of forgery. When he pays the cheque,
-
-
-This excerpt sits under: CHAPITRE PREMIER banker must inquire into the 2°-The mandate pure and
-
-#### Article 30 the guarantor by aval acquires the
-
-# CHAPITRE IV rights arising from the cheque
-
-Persons sued DES GARANTIES DU against the guaranteed party and against en vertu du chèque ne CHEQUE those who are bound towards the peuvent pas opposer au latter under the cheque. porteur les exceptions SECTION PREMIERE fondées sur leurs rapports DE L'AVAL personnels avec le tireur ou SECTION Il avec les porteurs antérieurs, Article 33 DU VISA à moins que le porteur en acquérant le chèque, n'ait agi Le paiement d'un chèque Article 36 sciemment au détriment du peut être garanti pour tout ou débiteur. partie de son montant par un Le visa est une garantie aval. de l'existence de la provision
-
-#### Article 31 at the time it is affixed
-
-Cette garantie est fournie on the cheque.
-
-When the endorsement par un tiers, sauf le tiré ou contains the mention "value in même par un signataire du The drawee banker may not recovery", "for chèque. refuse to affix the visa if there encaissement", "par is provision. procuration" or any other Article 34 mention implying a simple Toutefois, l'apposition du However, affixing the mandate, the holder may L'aval est donné soit sur le visa does not imply for the exercer tous les droits chèque ou sur une allonge, banker the obligation to découlant du chèque, mais il soit par un acte séparé block the provision. ne peut endosser celui-ci qu'à indiquant la date et le lieu où il titre de procuration. est intervenu.
-
-## SECTION III
-
-Les obligés ne peuvent, Il est exprimé par les mots DE LA CERTIFICATION dans ce cas, invoquer contre <,bon pour aval» ou par toute le porteur que les exceptions autre formule équivalente; il Article 37 qui seraient opposables à est signé par le donneur l'endosseur. d'aval avec indication de ses Le tireur ou le porteur d'un nom et adresse. chèque peut en demander la
-
-Le mandat renfermé dans certification au banquier tiré, un endossement de Il est considéré comme s'il y a provision au compte. procuration ne prend pas fin résultant de la seule signature par le décès du mandant ou du donneur d'aval, apposée Toutefois, le chèque ne la survenance de son au recto du chèque, sauf peut être certifié que sur incapacité. quand il s'agit de la signature accord écrit du tireur. du tireur.
-
-#### Article 32 Lorsque le chèque est
-
-L'aval doit indiquer pour le certifié, la provision est alors compte de qui il est donné. A bloquée sous la
-
-L'endossement fait après défaut de cette indication, il responsabilité du tiré au profit le protêt ou après l'expiration est réputé donné pour le du porteur jusqu'à l'expiration du délai de présentation, ne tireur. du délai de la présentation produit que les effets d'une visé à l'article 40 de la cession ordinaire.
-
-#### Article 35 présente loi.
-
-Sauf preuve contraire, Le donneur d'aval est tenu La certification résulte de l'endossement sans date est de la même manière que l'apposition sur le chèque par présumé avoir été fait avant celui dont il s'est porté garant. le tiré d'une formule
-
-CODE PENAL
-
-Sénégal comportant, outre sa Sénégal doit être présenté En cas de contestation du signature, les mentions dans le délai de 70 jours. porteur, à l'égard d'une relatives à la certification et à opposition du tireur, le juge la date de celle-ci, au montant Le point de départ de ces des référés, même dans le pour lequel le chèque a été délais est le jour porté sur le cas où une instance au établi et à la désignation de chèque comme date principal est engagée, peut l'établissement tiré. Ces d'émission . ordonner la mainlevée de mentions doivent être l'opposition. apposées au moyen d'un Pour le surplus, les règles procédé mécanique de posées aux articles 70 et 71 Article 44 marquage ou d'impression de la présente loi s'appliquent indélébile offrant toute à la présentation du chèque. En cas de perte du garantie de sécurité. chèque, celui à qui il
-
-#### Article 41 appartient peut en poursuivre
-
-Dans tous les cas où la le paiement sur un second, remise d'un chèque certifié Lorsqu'un chèque payable troisième, quatrième, etc. est exigée, il peut être au Sénégal est émis dans un valablement satisfait à cette pays où est en usage un Le propriétaire du chèque exigence par la remise d'un calendrier autre que le égaré doit, pour s'en procurer chèque émis dans les calendrier grégorien, le jour un second, s'adresser à son conditions prévues par de l'émission sera ramené au endosseur immédiat qui est l'article 19 de la présente loi. jour correspondant au tenu de lui prêter son nom et calendrier grégorien. ses soins pour agir envers
-
-# CHAPITRE V son propre endosseur, et
-
-DE LA PRESENTATION ET Article 42 ainsi en remontant DU PAIEMENT d'endosseur à endosseur
-
-La présentation à une jusqu'au tireur du chèque. Le
-
-#### Article 39 chambre de compensation propriétaire du chèque égaré
-
-équivaut à la présentation au supportera les frais. Le chèque est payable à paiement. vue. Toute mention contraire Si celui qui a perdu le est réputée non écrite.
-
-#### Article 43 chèque ne peut représenter le
-
-second, il peut demander le
-
-Le chèque présenté au Lorsque la provision paiement du chèque perdu et paiement avant le jour indiqué existe, le tiré doit payer même l'obtenir par ordonnance du comme date d'émission est après l'expiration du délai de juge en justifiant de sa payable le jour de la présentation. propriété par ses livres et en présentation; donnant caution.
-
-Il doit aussi payer même si L'engagement de la caution
-
-#### Article 40 le chèque a été émis au est éteint après six mois, si
-
-mépris de l'injonction pendant ce temps, il n'y a eu
-
-Le chèque émis et payable prescrite par l'article 74 ou en ni demandes ni poursuites en au Sénégal doit être présenté violation de l'interdiction justice. au paiement dans le délai de prévue à l'article 85 (alinéa huit jours si le paiement doit premier) de la présente loi. En cas de refus de s'effectuer paiement, sur la demande
-
-Il n'est admis d'opposition formée en vertu de l'alinéa au lieu d'émission, et, au paiement du chèque par le précédent, le propriétaire du dans les autres cas, dans le tireur qu'en cas de perte, de chèque perdu conserve tous délai de 20 jours. vol, d'utilisation frauduleuse ses droits par un acte de du chèque ou d'ouverture des protestation. Cet acte doit
-
-Le chèque émis dans un procédures collectives contre être fait au plus tard le Etat membre de l'Union le porteur. Le tireur doit premier jour ouvrable qui suit Monétaire Ouest Africaine immédiatement confirmer son l'expiration du délai de (UMOA) et payable au opposition et en indiquer le présentation. Les avis Sénégal doit être présenté motif par écrit, quel que soit le prescrits par l'article 54 dans le délai de 45 jours. support de cet écrit. Cette doivent être donnés au tireur défense de payer ne prend fin et aux endosseurs dans les
-
-Le chèque émis hors de que par mainlevée ou par délais fixés par cet article. l'UMOA et payable au prescription.
-
-CODE PENAL
-
-Sénégal
-
-#### Article 45 Article 48 Le barrement s'effectue au
-
-moyen de deux barres
-
-Ni le décès du tireur, ni Lorsqu'un chèque est parallèles apposées au recto. son incapacité survenant stipulé payable en une Il peut être général ou spécial. après l'émission ne touchent monnaie n'ayant pas cours au aux effets du chèque. Sénégal, le montant peut en Le barrement est général être payé, dans le délai de s'il ne porte entre les deux
-
-#### Article 46 presentation of the check, crossings no designation or
-
-The person presenting a CFA on the day of payment. If according to its value in francs the mention "banker" or an check for payment must the payment has not been equivalent term; it is a special justify their identity by made at presentation, the check if the name of a banker means of an official document holder may, at their choice, is written between the two bearing their photograph. request that the amount of crossings. the check be paid in CFA
-
-The drawee may require, francs according to the rate, The general crossing may when paying the check, that it either of the day of be transformed into a special be receipted by the holder. presentation or of the day of crossing, but the special payment. crossing cannot be
-
-If the provision is transformed into a general inferior to the amount of the The practices in force for crossing. check, the holder has the right the quotation of currencies to demand payment up to the in which the checks are The cancellation of the amount of the provision. denominated must be crossing or of the name of the followed to determine the designated banker is deemed
-
-In case of partial value of these currencies in of no effect. payment, the drawee may CFA francs. However, the require that mention of this drawer may stipulate that the Article 50 payment be made on the check amount to be paid will be and that a receipt be given for calculated according to a rate A check with general it. determined in the check. crossing can only be paid by
-
-This receipt, issued on The aforementioned rules the drawee to a banker. a separate instrument, enjoys do not apply to the case in respect of stamp duty the where, in accordance with A check with special same exemption as the receipt the provisions of the exchange crossing can only be paid by given on the check itself. control regulations, the the drawee to the designated drawer has stipulated that banker or, if the latter is the payment must be made in a drawee, to their client.
-
-Partial payments on the certain indicated currency However, the designated amount of a check discharge (effective payment clause in banker may have recourse for the drawers and endorsers. a foreign currency). collection to another banker.
-
-The holder may protest If the amount of the check A banker can only the check for the difference. is indicated in a currency acquire a crossed check from having the same one of their clients, or from
-
-#### Article 47 denomination, but a different another banker. They can value, in the country of issue only collect it for the account and in that of payment, one of those persons.
-
-The person who pays a check is presumed to have referred without opposition is presumed to the currency of the place of A check bearing several validly discharged. payment. special crossings can only be paid by the drawee in the case
-
-The drawee who pays an where there are two crossings endorsable check is obliged to CHAPTER VI of which one is for collection verify the regularity of the OF THE CROSSED CHECK through a clearing house. series of endorsements, but not the signature of the endorsers.
+The drawee who pays a CHAPTER VI collection by a clearing negotiable cheque is obliged to OF THE CROSSED CHEQUE house. verify the regularity of the series of endorsements, but not
 
 #### Article 49
 
-The drawee or the banker
+the signature of the endorsers.
 
-The drawer or the holder of a who does not observe the check may cross it. above provisions is liable for
+The drawee or the banker who
+
+The drawer or the bearer of a does not comply with the cheque may cross it. above provisions is liable for
 
 CODE PENAL
 
-Senegal the damage up to the amount gives rise, for the benefit of clause "return without costs", of the check. the notary or bailiff, to the "without protest", or any correspondence fee set by the other equivalent clause,
+Senegal damage up to the amount of gives rise, for the benefit of clause "return without costs", the cheque. the notary or the bailiff, to the "without protest", or any other correspondence fee fixed by equivalent clause, written
 
-#### Article 51 tariff applicable to them. inscribed on the instrument and signed, may exempt the
+#### Article 51 the tariff applicable to him. on the instrument and signed,
 
-Checks to be carried to Each endorser must, within holder, in order to exercise account issued abroad and two business days following their recourse, from having payable on Senegalese the day on which they received a protest drawn up. territory shall be treated as the notice, communicate to crossed checks. their endorser the notice they This clause does not have received, indicating the exempt the holder from the names and addresses of those presentation of the check
+shall exempt the bearer, for Cheques to be credited to Each endorser must, within the exercise of his recourse, account issued abroad and two business days following from having a protest drawn payable on Senegalese the day on which he received up. territory shall be treated as the notice, inform his crossed cheques. endorser of the notice he has This clause does not received, indicating the names exempt the bearer from the and addresses of those who presentation of the cheque gave the preceding notices, within the prescribed period,
 
-# CHAPTER VII who gave the preceding within the prescribed time OF RECOURSE FOR NON- notices, and so on, going back limit, nor from the notices to PAYMENT to the drawer. The above time be given. The proof of non-limits run from receipt of the observance of the time limit
+# CHAPTER VII and so on, going back to the nor from giving notices. The
 
-#### Article 52 preceding notice. lies with the person who relies on it against the holder.
+OF RECOURSE FOR WANT OF drawer. The time limits proof of non-observance of PAYMENT indicated above run from the the time limit lies with the receipt of the preceding person who relies on it
 
-The holder may exercise When, in accordance with their recourse against the the preceding paragraph, a If the clause is inscribed endorsers, the drawer and the notice is given to a signatory by the drawer, it produces its other obligors, if the check, of the check, the same notice effects with regard to all the presented within the time limit must be given within the signatories; if it is inscribed provided in Article 40, is not same time limit to their by an endorser or an avalizor, paid and if the refusal of guarantor. it produces its effects only payment is evidenced by an with regard to the latter. If, authentic act (protest). In the case where an despite the clause inscribed endorser has not indicated by the drawer, the holder has
+#### Article 52
 
-#### Article 53 their address or has indicated the protest drawn up, the costs it illegibly, it is sufficient remain at their expense.
+notice. against the bearer.
 
-The protest must be made that the notice be given to the When the clause emanates before expiry of the time limit preceding endorser. from an endorser or an for presentation. avalizor, the costs of the
+The bearer may exercise If, in accordance with the If the clause is written by his recourse against the preceding paragraph, a notice the drawer, it produces its endorsers, the drawer and the is given to a signatory of the effects with regard to all other obligors, if the cheque, cheque, the same notice must signatories; if it is written by presented within the period be given within the same an endorser or a surety, it provided in Article 40 is not period to his surety. produces its effects only with paid and if the refusal of regard to such person. If, payment is established by an In the case where an despite the clause written by authentic act (protest). endorser has not indicated his the drawer, the bearer has a address or has indicated it in protest drawn up, the costs
 
-The person who has a protest, if one is drawn up,
+#### Article 53 an illegible manner, it suffices remain at his charge. When that the notice be given to the the clause emanates from an
 
-If the presentation takes notice to give may do so in may be recovered against all place on the last day of the any form whatsoever, even by the signatories. time limit, the protest may be a simple sending of the check. drawn up on the first following business day. They must prove that they Article 56 gave the notice within the
+The protest must be made endorser who precedes him. endorser or a surety, the costs before the expiry of the period of the protest, if one is drawn of presentation. The person who has to give up, may be recovered from notice may do so in any form all the signatories.
 
-#### Article 54 prescribed time limit. This time All persons bound by limit shall be considered as virtue of a check are jointly
+If the presentation takes whatsoever, even by a simple place on the last day of the return of the cheque. Article 56 period, the protest may be drawn up on the first business He must prove that he gave All persons liable by day following. the notice within the prescribed virtue of a cheque are jointly period. This period shall be and severally liable to the
 
-The holder must give observed if a missive letter and severally liable to the notice of the non-payment to giving the notice has been holder. their endorser and to the posted within that time limit. drawer within the four business The holder has the right to days following the day of the The person who does not take action against all these protest or, in case of a return give the notice within the persons, individually or without costs clause, the day of above time limit does not collectively, without being the presentation. incur forfeiture; they are bound to observe the order in liable, if applicable, for the which they became bound;
+#### Article 54 deemed to be observed if a bearer. letter giving the notice has
 
-The notaries and bailiffs damage caused by their are bound, on pain of negligence, without the The same right belongs to damages, to notify the drawer damages being able to exceed any signatory of a check who within the forty-eight hours the amount of the check. has reimbursed it. following registration, by post and by registered letter, of the
+The bearer must give been posted within the said The bearer has the right to notice of the want of payment period. act against all these persons, to his endorser and to the individually or collectively, drawer within the four business The person who does not without being required to days following the day of the give notice within the above- observe the order in which protest or, in case of a clause mentioned period does not they became liable; of return without costs, the day incur forfeiture; he is liable, if of presentation. applicable, for the damage The same right belongs to caused by his negligence, any signatory of a cheque
 
-#### Article 55 The action brought against reasons for refusal to pay. This one of the obligors does not letter gives rise, for the The drawer, an endorser or prevent action being taken benefit of the notary or bailiff, an avalizor may, by the against the others, even those to the correspondence fee set subsequent to the one who by the tariff applicable to was first pursued. them.
+The notaries and bailiffs without the damages being who has reimbursed it. are obliged, on pain of able to exceed the amount of damages, to notify the drawer the cheque. within the forty-eight hours An action brought against following the registration, by
 
-Each endorser must, within CODE PENAL two business days following the day on which they received Senegal the notice, communicate to their endorser the notice they have received, indicating the names and addresses of those who gave the preceding notices, and so on, going back to the drawer. The above time limits run from receipt of the preceding notice.
+#### Article 55 one of the obligors does not
 
-When, in accordance with the preceding paragraph, a notice is given to a signatory of the check, the same notice must be given within the same time limit to their guarantor.
+post and by registered letter, prevent action against the of the reasons for the refusal The drawer, an endorser or others, even those subsequent to pay. This letter gives rise, a surety may, by the clause to the one who was first sued.
 
-In the case where an endorser has not indicated their address or has indicated it illegibly, it is sufficient that the notice be given to the preceding endorser.
+CODE PENAL
 
-The person who has a notice to give may do so in any form whatsoever, even by a simple sending of the check.
+Senegal
 
-They must prove that they gave the notice within the prescribed time limit. This time limit shall be considered as observed if a missive letter giving the notice has been posted within that time limit.
+#### Article 57 protest within the time limits cheque and endorsements
 
-The person who does not give the notice within the above time limit does not incur forfeiture; they are liable, if applicable, for the damage caused by their negligence, without the damages being able to exceed the amount of the check.
+prescribed is prevented by as well as the demand to
 
-#### Article 55
+The holder may claim from an insurmountable obstacle pay the amount of the cheque. the person against whom he (legal prescription or other He states the presence or exercises his case of force majeure), these absence of the person who recourse: time limits are extended. must pay, the reasons for the refusal to
 
-The drawer, an endorser or an avalizor may, by the
+1°-The amount of the cheque pay and the inability or the not paid; The holder is required to refusal to sign and, in case of give, without delay, notice of partial payment, the amount
 
-#### Article 57 protest within the deadlines cheque and endorsements
+2°-The interest from the force majeure to his of the sum which has been paid. day of presentment, due endorser and to mention at the legal rate for this notice, dated and signed by Les notaires et huissiers cheques issued and payable in him, on the cheque or on a sont tenus, à peine de Senegal and at the rate of 6% slip; for the remainder, the dommages intérêts, de faire, for other cheques; provisions of article 54 of sous leur signature, mention the present law are sur le chèque du protêt avec
 
-prescribed is prevented by as well as the notice to
-
-The holder may claim to an insurmountable obstacle pay the amount of the cheque. the one against whom he (legal prescription or other He states the presence or exercises his recourse: case of force majeure), these absence of the one who must deadlines are extended. pay, the reasons for refusal to
-
-1°-The amount of the cheque pay and the inability or the not paid; The holder is bound to refusal to sign and, in case of give, without delay, notice of partial payment, the amount
-
-2°-Interest from the case of force majeure to his of the sum which has been paid. day of presentation, due endorser and to mention to at the legal rate for cheques this notice, dated and signed by Notaries and bailiffs are issued and payable in him, on the cheque or on an bound, under penalty of Senegal and at the rate of 6% allonge; for the remainder, the damages, to make, under for other cheques; provisions of Article 54 of their signature, mention on this law are applicable. the cheque of the protest with
-
-3°-The costs of protest, its date. those of the notices given, as well as other costs. After the cessation of the Article 63 force majeure, the holder must,
+3°-The costs of protest, applicable. sa date. those of the notices given, as well as other costs. After the cessation of the Article 63 force majeure, the holder must,
 
 #### Article 58 without delay, present the No act on the part of the
 
-cheque for payment and, if holder of the cheque may
+cheque for payment and, if holder of the cheque can
 
-The one who has reimbursed necessary, have the protest substitute for the act of protest, the cheque may claim from his drawn up. except in the case provided for guarantors: by Article 44 of this law If the force majeure persists concerning the loss of the
+The person who has reimbursed the necessary, have the protest substitute for the act of protest, cheque may claim from his drawn up. except in the case provided for guarantors: by article 44 of the present law
 
-1°-The full sum which he beyond fifteen days from the cheque. has paid date on which the holder has, even before the expiration of Article 64
+If the force majeure concerning the loss of the
 
-2°-Interest on said sum, the time limit for presentation, from the day on which he given notice of the force Notaries and bailiffs are disbursed it, calculated at the majeure to his endorser, the bound, under penalty of costs legal rate for cheques issued recourses may be exercised, and damages towards the and payable in Senegal and at without either presentation or parties, to leave an exact copy the rate of 6% for other protest being necessary. of the protests. cheques;
+1°-The full amount persists beyond fifteen cheque. which he has paid days from the date on which the holder has, even Article 64
 
-Facts purely personal to the The service of the protest
+2°-The interest on said before the expiration of the amount, from the day on time limit for presentment, Les notaires et les which he disbursed it, calculated given notice of the huissiers sont tenus, à peine at the legal rate for cheques force majeure to his de dépens, dommages issued and payable in Senegal endorser, the recourses intérêts envers les parties, de and at the rate of 6% for may be exercised, without laisser copie exacte des other cheques; either presentment or protêts. protest being necessary.
 
-3°-The costs which he has are not considered as bearer or to the one he has on the drawer by a bailiff or incurred. constituting cases of force charged with the presentation notary is equivalent to a
+Ne sont pas considérés La signification du protêt
 
-majeure. of the cheque or the drawing up command to pay. In default of
+3°-The costs which he as constituting cases au tireur par ministère has incurred. of force majeure the facts d'huissier ou de notaire vaut purely personal to the commandement de payer. A
 
-#### Article 59 of the protest. payment of the amount of the
+#### Article 59 holder or to the person he has défaut de paiement du assigned to present the montant du chèque et des
 
-cheque and the costs upon the
+Any obligor against whom cheque or to draw up frais à l'expiration d'un délai a recourse is exercised or who the protest. de quinze jours, le notaire ou is exposed to a recourse may l'huissier doit, sous les require, upon CHAPITRE VIII sanctions précitées, remettre reimbursement, the delivery of the DES PROTETS au greffe du Tribunal contre cheque with the protest and a récépissé deux copies statement of account settled.
 
-Every obligated party against CHAPTER VIII expiration of a period of fifteen whom a recourse is exercised or OF PROTESTS days, the notary or bailiff who is exposed to a recourse must, under the aforesaid may require, against sanctions, deliver to the
+#### Article 61 exactes des protêts dont l'une
 
-#### Article 61 reimbursement, the delivery of registry of the Court against the cheque with the protest and receipt two exact copies of an acquitted account. The protest must be made, by the protests, one of which is a notary or by a bailiff, at the intended for the public
+est destinée au parquet.
 
-Every endorser who has domicile of the one on whom prosecutor's office. reimbursed the cheque may the cheque was payable or at strike out his endorsement and his last known domicile. CHAPTER IX those of subsequent OF THE PLURALITY endorsers. OF COPIES
-
-#### Article 60 Article 62
+Any endorser who has The protest must be made, by reimbursed the cheque may un notaire ou par un huissier, CHAPITRE IX cancel his endorsement and au domicile de celui sur qui le DE LA PLURALITE those of subsequent chèque était payable ou à son D'EXEMPLAIRES endorsers. dernier domicile connu.
 
 #### Article 65
 
-When the presentation of the The act of protest contains the cheque or the drawing up of literal transcription of the Every cheque issued in one the protest within the cheque, the statement of country and payable in another prescribed time limits is summons to pay and the country may be drawn in prevented by an absence or presence or
+#### Article 60 Article 62
 
-PENAL CODE
+Any cheque issued in one
 
-Senegal in several identical insurmountable obstacle refusal of the one who must copies. (legal prescription or other pay, the reasons for the refusal SECTION ONE case of force majeure), these to pay and the inability or OF THE COMPUTATION OF time limits are extended. refusal to sign and, in case of TIME LIMITS partial payment, the amount of
+When the presentment of L'acte de protêt contient la country and payable in another the cheque or the drawing up of the transcription littérale du country may be drawn in
 
-The recourse actions of the the sum which has been paid. Article 70 In such case, these copies various parties obligated to must be numbered in the text payment of a cheque against Notaries and bailiffs are Presentation and protest of a itself of the instrument, failing each other are time-barred by bound, under penalty of cheque may only be made on a which, each of them is six months from the day on damages, to make, under their business day. considered as a separate which the obligated party signature, mention on the cheque. reimbursed the cheque or the cheque of the protest with its When the last day of the time day on which he was himself date. limit granted by law for the However, a cheque to sued. performance of acts relating to bearer may not be drawn in the cheque, and in particular for several copies. Nevertheless, in case of Article 63 presentation or for the drawing forfeiture or prescription, up of the protest is a legal
+CODE PENAL
 
-#### Article 66 there remains an action No act on the part of the holiday, such time limit is against the drawer who has holder of the cheque may extended until the first business Payment made on one of the not made provision or the substitute for the act of day which follows its copies is liberatory, even other obligated parties who protest, except in the case expiration. Intervening though it is not stipulated that would have been unjustly provided for by Article 44 of holidays are included in the this payment cancels the effect enriched. this law concerning the loss of computation of the time limit. of the other copies. the cheque.
+Senegal plusieurs exemplaires l'expiration du délai de SECTION PREMIERE identiques. présentation. DE LA COMPUTATION DES
 
-The action of the holder of Days assimilated to legal The endorser who has the cheque against the drawee Article 64 holidays are days on which, transmitted the copies to is time-barred by three years under the laws in force, no different persons, as well as from the expiration of the time Notaries and bailiffs are payment may be demanded nor subsequent endorsers, are limit for presentation referred bound, under penalty of costs any protest drawn up. bound by reason of all the to in Article 40 of this law. and damages towards the copies bearing their signature parties, to leave an exact copy Article 71 which have not been returned. Article 69 of the protests.
+DELAIS
 
-# CHAPTER X The service of the protest The time limits provided for OF ALTERATIONS AND Prescriptions in case of on the drawer by a bailiff or by this law do not include the PRESCRIPTION action brought in court run notary is equivalent to a day which serves as their only from the day of the last command to pay. In default of starting point.
+In this case, these Les actions en recours exemplaires doivent être des divers obligés au Article 70 copies must be numérotés dans le texte paiement d'un chèque les uns numbered in the text même du titre, faute de quoi, contre les autres se La présentation et le protêt itself of the instrument, failing which, chacun d'eux est considéré prescrivent par six mois à d'un chèque ne peuvent être each of them is considered comme un chèque distinct. partir du jour où l'obligé a faits qu'un jour ouvrable. as a separate cheque. remboursé le chèque ou du
 
-## SECTION ONE act of procedure. payment of the amount of the OF ALTERATIONS cheque and the costs upon the No period of grace, either They do not apply if there expiration of a period of legal or judicial, is allowed
+Toutefois, un chèque au jour où il a été lui-même Lorsque le dernier jour du However, a cheque to porteur ne peut être établi en actionné. délai accordé par la loi pour bearer cannot be drawn in plusieurs exemplaires. l'accomplissement des actes several copies.
 
-#### Article 67 has been a condemnation or if fifteen days, the notary or except in the cases provided the debt has been acknowledged bailiff must, under the for by the legislation relating In the event of alteration of by separate instrument. aforesaid sanctions, deliver to to the extension of protest and the text of a cheque, the the registry of the Court to that of the maturity dates of signatories subsequent to this The interruption of the against receipt two exact negotiable instruments. alteration are bound in the prescription has effect only copies of the protests, one of terms of the altered text; the against the one with regard to which is intended for the SECTION II prior signatories are bound in whom the interruptive act was public prosecutor's office. OF THE WARNING, THE the terms of the original text. made. BANKING PROHIBITION
+Toutefois, en cas de relatifs au chèque, et
 
-AND THE
+#### Article 66 déchéance ou de notamment pour la présen-
 
-## SECTION II Nevertheless, the alleged CHAPTER IX REGULARIZATION OF PRESCRIPTION debtors shall be bound, if OF THE PLURALITY required, to affirm under oath OF COPIES Article 72
+prescription, il subsiste une tation ou pour l'établissement
 
-#### Article 68 that they are no longer indebted and their surviving Article 65 Cheque forms spouses, heirs or successors in
+Payment made on one action contre le tireur qui n'a du protêt est un jour férié of the copies is pas fait provision ou les légal, ce délai est prorogé liberating, even though it autres obligés qui se seraient jusqu'au premier jour is not stipulated that this enrichis indûment. ouvrable qui en suit payment cancels the effect of the l'expiration. Les jours fériés other copies. L'action du porteur du intermédiaires sont compris chèque contre le tiré se dans la computation du délai.
 
-The recourse actions of the title, that they believe in good Every cheque issued in one holder of the cheque against faith that nothing more is due. country and payable in another the endorsers and the drawer country may be drawn in are time-barred by six months Senegal in several identical from the expiration of the time copies. limit for presentation.
+The endorser who has transmitted prescrit par trois ans à partir the copies to different de l'expiration du délai de Aux jours fériés légaux persons, as well as subsequent présentation visé à l'article 40 sont assimilés les jours où, endorsers, de la présente loi. aux sont tenus à raison de tous les exemplaires portant leur Article 69 termes des lois en vigueur, are liable on account of all the signature qui n'ont pas été aucun paiement ne peut être copies bearing their restitués. Les prescriptions en cas exigé ni aucun protêt dressé. signature which have not been d'action exercée en justice ne returned.
 
-In such case, these copies The recourse actions of the must be numbered in the text various parties obligated to itself of the instrument, failing payment of a cheque against which, each of them is each other are time-barred by considered as a separate six months from the day on cheque. which the obligated party reimbursed the cheque or the However, a cheque to day on which he was himself bearer may not be drawn in sued. several copies.
+# CHAPITRE X courent que du jour du Article 71
 
-Nevertheless, in case of
+DES ALTERATIONS ET DE dernier acte de procédure.
 
-#### Article 66 forfeiture or prescription, there remains an action Payment made on one of the against the drawer who has copies is liberatory, even not made provision or the though it is not stipulated that other obligated parties who this payment cancels the effect would have been unjustly of the other copies. enriched.
+LA PRESCRIPTION Elles ne s'appliquent pas s'il y Les délais prévus par la a eu condamnation ou si la présente loi ne comprennent
 
-The endorser who has The action of the holder of transmitted the copies to the cheque against the drawee different persons, as well as is time-barred by three years subsequent endorsers, are from the expiration of the time bound by reason of all the limit for presentation referred copies bearing their signature to in Article 40 of this law. which have not been returned.
+## SECTION PREMIERE dette a été reconnue par acte pas le jour qui leur sert de
 
-Article 69
+DES ALTERATIONS séparé. point de départ.
 
-# CHAPTER X OF ALTERATIONS AND Prescriptions in case of PRESCRIPTION action brought in court run only from the day of the last
+#### Article 67 L'interruption de la Aucun délai de grâce, ni
 
-## SECTION ONE act of procedure. OF ALTERATIONS
+prescription n'a d'effet que légal, ni judiciaire, n'est admis
 
-They do not apply if there
+In case of alteration of the contre celui à l'égard duquel sauf dans les cas prévus par text of a cheque, the l'acte interruptif a été fait. la législation relative à la signatories subsequent to this prorogation de protêt et à alteration are liable in the Néanmoins, les prétendus celle des échéances des terms of the altered text; the débiteurs seront tenus, s'ils valeurs négociables. signatories prior thereto are liable en sont requis, d'affirmer in the terms of the original sous serment qu'ils ne sont SECTION Il text. plus redevables et leurs DE L'AVERTISSEMENT, DE conjoints survivants, héritiers L'INTERDICTION BANCAIRE
 
-#### Article 67 has been a condemnation or if the debt has been acknowledged In the event of alteration of by separate instrument. the text of a cheque, the signatories subsequent to this The interruption of the alteration are bound in the prescription has effect only terms of the altered text; the against the one with regard to prior signatories are bound in whom the interruptive act was the terms of the original text. made.
+## SECTION Il ou ayant causes, qu'ils ET DE LA
 
-## SECTION II Nevertheless, the alleged OF PRESCRIPTION debtors shall be bound, if required, to affirm under oath
+DE LA PRESCRIPTION estiment de bonne foi qu'il REGULARISATION n'est plus rien dû.
 
-#### Article 68 that they are no longer indebted and their surviving The recourse actions of the spouses, heirs or successors in holder of the cheque against title, that they believe in good the endorsers and the drawer faith that nothing more is due. are time-barred by six months from the expiration of the time SECTION ONE limit for presentation. OF THE COMPUTATION OF TIME LIMITS
+#### Article 68 Article 72
 
-The recourse actions of the various parties obligated to Article 70 payment of a cheque against each other are time-barred by Presentation and protest of a six months from the day on cheque may only be made on a which the obligated party business day. reimbursed the cheque or the day on which he was himself When the last day of the time sued. limit granted by law for the performance of acts relating to Nevertheless, in case of the cheque, and in particular for forfeiture or prescription, presentation or for the drawing there remains an action up of the protest is a legal against the drawer who has holiday, such time limit is not made provision or the extended until the first business other obligated parties who day which follows its would have been unjustly expiration. Intervening enriched. holidays are included in the computation of the time limit.
-
-The action of the holder of the cheque against the drawee Days assimilated to legal is time-barred by three years holidays are days on which, from the expiration of the time under the laws in force, no limit for presentation referred payment may be demanded nor to in Article 40 of this law. any protest drawn up.
-
-Article 69 Article 71
-
-Prescriptions in case of The time limits provided for action brought in court run by this law do not include the only from the day of the last day which serves as their act of procedure. starting point.
-
-They do not apply if there No period of grace, either has been a condemnation or if legal or judicial, is allowed the debt has been acknowledged except in the cases provided by separate instrument. for by the legislation relating to the extension of protest and
-
-The interruption of the to that of the maturity dates of prescription has effect only negotiable instruments. against the one with regard to whom the interruptive act was SECTION II made. OF THE WARNING, THE BANKING PROHIBITION
-
-Nevertheless, the alleged AND THE debtors shall be bound, if REGULARIZATION required, to affirm under oath that they are no longer Article 72 indebted and their surviving spouses, heirs or successors in Cheque forms title, that they believe in good faith that nothing more is due.
-
-SECTION ONE OF THE COMPUTATION OF TIME LIMITS
-
-Article 70
-
-Presentation and protest of a cheque may only be made on a business day.
-
-When the last day of the time limit granted by law for the performance of acts relating to the cheque, and in particular for presentation or for the drawing up of the protest is a legal holiday, such time limit is extended until the first business day which follows its expiration. Intervening holidays are included in the computation of the time limit.
-
-Days assimilated to legal holidays are days on which, under the laws in force, no payment may be demanded nor any protest drawn up.
-
-Article 71
-
-The time limits provided for by this law do not include the day which serves as their starting point.
-
-No period of grace, either legal or judicial, is allowed except in the cases provided for by the legislation relating to the extension of protest and to that of the maturity dates of negotiable instruments.
-
-SECTION II OF THE WARNING, THE BANKING PROHIBITION AND THE REGULARIZATION
-
-Article 72
-
-Cheque forms
+Actions in recourse of the Des formules de chèques
 
 # CHAPTER XI
 
-bearer against others than those which are
+holder against the others than those which are
 
-PROVISIONS
+GENERAL
 
-endorsers, the drawer and remittances for a withdrawal of
+endorsers. the drawer and remittances for a withdrawal of
 
-GENERAL AND PENAL
+AND PENAL PROVISIONS
 
-other obligors are prescribed funds by the drawer with the by six months from drawee or for a certification
-
-PENAL CODE
-
-Senegal or bank checks Article 74 provisions of articles 72 and cannot, subject to the 76 of this law are provisions of article 76 of The drawee bank must, in fully applicable to this law, be issued the absence of regularization other account holders in without delay of one month from respect of said account. to the account holder or his date of dispatch of the agent for 5 warning letter: Article 76 years from an incident of payment recorded in the 1°- Notify the Central Bank The account holder name of the account holder of the incident on the 4th recovers the power to issue for lack of funds and working day following the checks when, from declared to the Central Bank. date of expiry of the deadline; the aforementioned injunction, he proves that he has: The provisions of this 2°- Notify the account article must be observed by holder that he is prohibited, 1°- Paid the amount of the the bank that refused for a period of 5 unpaid check or constituted payment of a check for lack years, from issuing checks sufficient and available funds of funds and by any bank other than those which and made available for its that has been informed of the exclusively the withdrawal of payment by the drawee; payment incident, by the funds by the drawer with the Central Bank, in application drawee or those which are of articles 93 and 95 of this certified. 2° Paid a release law. At the same time, the penalty under the conditions drawee bank must enjoin the and subject to the reservations
-
-#### Article 73 account holder to return to set by articles 77 to 79 of all banks of which he is a this law.
-
-The drawee bank that has client the check forms in his refused payment of a possession and that of his In these cases, the prohibition check for lack or agents. The latter are also pronounced in application of insufficiency of funds must: informed by the drawee article 74 of this law bank. is lifted under the conditions
-
-1°- Issue a rejection fixed by instructions of the certificate to the beneficiary, When the warning letter Central Bank, and the specifying the reason for the has not been sent in drawee bank issues, upon refusal of payment application of article 73 request, a certificate of paragraph 2 of this law, the payment to the drawer.
-
-2°- Record in its drawee bank must notify the books the payment incident Central Bank no later than The release penalty due at the latest on the second the 2nd working day is acquired by the Public working day following the following the recording of Treasury under the conditions refusal of payment. the incident. and procedures set by ministerial order.
-
-3°- Send to the account The drawee bank is also Article 77 holder, at the latter's bound to the other diligences expense, a warning letter referred to in article 74 The release penalty is not specifying the reason for the paragraph 1-2° of this law, due when the account holder refusal of payment and the relating to the notification of who issued the check or his penalties incurred in the banking prohibition to agent justifies, within a default of regularization. issue checks and the period of 30 days from the injunction to return check injunction provided for by
-
-The warning letter is sent forms to the account holder. article 74, having paid the to the account holder only if amount of the check or the account has not recorded Article 75 constituted sufficient and any payment incident in the available funds intended for six months preceding the When the payment incident its payment by the drawee. recording referred to in 2°. is the act of the holder of a joint account with or In this case, the without joint and several exemption from penalty liability, the applies to
+other obligors are barred funds by the drawer from the by six months from drawn or for a certification
 
 PENAL CODE
 
-Senegal all checks Article 80 check despite the absence, rejected subsequently for insufficiency or lack of funds on the The banking prohibition can unavailability of the funds same account and also be lifted when it has is, with regard to the account regularized within the been pronounced as a result holder, subrogated in the aforementioned period. of circumstances not rights of the bearer up to attributable to the drawer, the amount of the sum of The release penalty is not particularly following errors which he has made the due when the drawer was committed by the bank. advance. unable to regularize within the required time limits. This SECTION III In the absence of automatic inability must be justified CERTIFICATE OF NON- deduction from the account before the Public Treasury PAYMENT and without prejudice to any which assesses its legitimacy. other legal remedy, he may:
+Senegal or bank checks Article 74 provisions of articles 72 and may not, subject to the 76 of this law are of provisions of article 76 of The drawee bank must, in full right applicable to this law, be issued absence of regularization other account holders with to the account holder or to within one month from respect to said account. his agent for 5 years from the date of sending the from a payment incident warning letter: Article 76 recorded in the name of the account holder for 1°- Notify the Central Bank The account holder lack of funds and declared to of the incident on the 4th recovers the ability to issue the Central Bank. business day following the checks when, from date of expiry of the period; the aforementioned injunction,
 
-#### Article 81 1°- Establish the absence
+The provisions of the he justifies having: present article must be 2°- Notify the account observed by the banker who holder that he is prohibited, 1°- Paid the amount of the has refused payment of a for a period of 5 years, from unpaid check or constituted check for lack of funds and by issuing checks other than sufficient and available funds any banker who has been those which permit intended for its payment by informed of the payment exclusively the withdrawal of the care of the drawee; incident by the Central Bank, funds by the drawer from the in application of articles 93 drawee or those which are 2° Paid a release and 95 of this law. certified. penalty under the conditions and subject to the reservations
 
-#### Article 78 or insufficiency of the
+#### Article 73 At the same time, the set by articles 77 to 79 of
 
-In default of payment of available funds;
+drawee bank must enjoin the this law.
 
-The amount of the release the check within thirty days penalty provided for by from the first presentation or 2°- Serve a formal notice article 76 of this law is the constitution of the funds by bailiff to the account doubled when the account within the same period, the holder to pay the sum due to holder or his agent has drawee issues a certificate of him. already proceeded with two non-payment to the bearer of regularizations allowing him the check under the If there is no payment to recover the power to issue conditions determined by within 20 days from the checks in application of the ministerial order. formal notice, proceedings aforementioned article during are taken as stated in the twelve months preceding The effective notification or article 81 of this law. the payment incident. service of the certificate of non-payment to the drawer by SECTION IV The amount of the release bailiff constitutes a PENAL AND CIVIL penalty is determined in commandment to pay. SANCTIONS relation to the fraction of the unpaid amount. The bailiff who has not Article 83 received proof of payment of
+The drawee bank which account holder to return to has refused payment of a all banks of which he is a In these cases, the prohibition check for lack or insufficiency client the check forms in his pronounced in application of of funds must: possession and in that of his article 74 of this law agents. The latter are also is lifted under the conditions
 
-#### Article 79 the amount of the check and
+1°- Issue a rejection informed by the drawee bank. set by instructions of the certificate to the beneficiary, Central Bank, and the specifying the reason for the When the warning letter drawee bank issues, upon refusal of payment has not been sent in request, a payment certificate application of article 73 to the drawer.
 
-costs within a period of Is punished by Disputes relating to the fifteen days from receipt of imprisonment of one to three prohibition to issue checks the notification or service years and a fine of 100,000 F and to the release penalty establishes non-payment. to 2,500,000 F or one of referred to in articles 76 and The deed drawn up is then these two penalties only: 78 of this law are referred to handed over by the bailiff to the civil jurisdiction within the clerk in chief of the 1°- The account holder or the time limits for ordinary competent Court who issues, agent who, in bad faith, will appeal. without further procedure, an have issued a check without enforceable title. funds, or will have, after
+2°-Record in its books paragraph 2 of this law, the the payment incident no later drawee bank must notify the The release penalty due than the second business day Central Bank no later than is acquired by the Public following the refusal of the 2nd business day Treasury under the conditions payment. following the recording of the and terms set by ministerial incident. order.
 
-Legal action before this issuing a check, withdrawn jurisdiction has no In any event, costs of any by any means whatsoever, all suspensive effect. However, nature occasioned by the or part of the funds; the court seized may, even rejection of a check without in summary proceedings, funds are chargeable to the 2°- The drawer or agent order the suspension of the drawer. who, in bad faith, will have prohibition to issue checks in case of serious dispute.
+3°-Send to the account holder, at the expense of the The drawee bank is also Article 77 latter, a warning letter bound by the other diligences specifying the reason for the referred to in article 74 1- The release penalty is not refusal of payment and the paragraph 1-20 of this law, due when the account holder sanctions incurred in the relating to the notification of who issued the check or his event of non-regularization. the banking prohibition agent justifies, within 30 from issuing checks and the days from the injunction
 
-#### Article 82 issued a check drawn on
+The warning letter is only injunction to return the check provided for by article 74, addressed to the account forms to the account holder. having paid the amount of the holder if the account has not check or constituted recorded any payment incident Article 75 sufficient and available funds in the six months preceding intended for its payment by the recording referred to in When the payment incident the care of the drawee. 2°. is the act of the holder of a joint account with or In this case, the penalty without solidarity, the exemption applies to
+
+PENAL CODE
+
+Senegal all checks Article 80 check despite the absence, rejected subsequently for insufficiency or lack of funds on the The banking prohibition may unavailability of the funds same account and regularized also be lifted when it has is, with regard to the account within the aforementioned been pronounced as a result holder, subrogated in the period. of circumstances not rights of the holder up attributable to the drawer, to the amount of the sum
+
+The release penalty is not particularly following errors advanced. due when the drawer was committed by the banker. unable to regularize within the In the absence of automatic required periods. This SECTION III deduction from the account impossibility must be justified OF THE CERTIFICATE OF and without prejudice to any before the Public Treasury NON-PAYMENT other legal remedy, he may: which assesses its legitimacy.
+
+#### Article 81 1°-Have established the ab-
+
+#### Article 78 sence or insufficiency of the
+
+In the event of non-payment available funds;
+
+The amount of the release of the check within thirty penalty provided for by days from the first 2°-Have a formal notice article 76 of this law is presentation or the delivered by bailiff to the doubled when the account constitution of the funds account holder to pay the holder or his agent has within the same period, the sum due to him. already carried out two drawee issues a certificate regularizations which allowed of non-payment to the holder If there is no payment him to recover the ability to of the check under the within 20 days from the issue checks in application of conditions determined by formal notice, the procedure the aforementioned article ministerial order. described in article 81 of this during the twelve months law is followed. preceding the payment The effective notification or incident. service of the certificate of SECTION IV non-payment to the drawer by PENAL AND CIVIL
+
+The amount of the release bailiff serves as SANCTIONS penalty is determined in commandment to pay. relation to the fraction of the Article 83 sum remaining unpaid. The bailiff who has not received proof of payment
+
+#### Article 79 of the amount of the check Is punished by and costs within fifteen days imprisonment of one to three
+
+Disputes relating to the from receipt of the years and a fine of 100,000 F prohibition from issuing notification or service to 2,500,000 F or only one of checks and to the release establishes non-payment. The these two penalties: penalty referred to in articles act drawn up is then 76 and 78 of this law are submitted by the bailiff to the 1°- The account holder referred to the civil chief clerk of the competent or agent who, in bad faith, jurisdiction within the ordinary Tribunal which issues shall have issued a check periods of appeal. without further procedure, an without funds, or shall have, enforceable title. after issuing a check,
+
+The legal action before this withdrawn by any means jurisdiction has no In any event, all costs whatsoever, all or part of the suspensive effect. However, incurred by the rejection of a funds; the court seized may, even in check without funds are summary proceedings, order borne by the drawer. 2°-The drawer or agent the suspension of the who, in bad faith, shall have prohibition from issuing checks in case of serious dispute.
+
+#### Article 82 issued a check domiciled on
 
 a closed account;
 
-Except in the case provided for in Article 92 of this law, 3°-The drawer who, in defiance the banker who paid a of the injunction that was
+Except in the case provided for in Article 92 of this law, 3°-The drawer who, in defiance the banker who paid one of the injunction addressed to him
 
 CODE PENAL
 
-Sénégal addressed in application of funds by the drawer with the the issuance was prohibited to his Article 74 of this law, drawee or those that are certified. principal in application of shall have issued one or more This prohibition may be Article 85 paragraph one. checks; declared enforceable by provision. It is accompanied Article 87
+Sénégal addressed in application of funds by the drawer with the the issuance was prohibited to his Article 74 of this law, drawee or those that are certified. principal in application of has issued one or more This prohibition may be Article 85 first paragraph. checks; declared enforceable by provision. It is accompanied Article 87
 
-4°-The agent who, in by an injunction addressed to bad faith, shall have issued one or the convicted person to restore All facts combined by several checks of which to the bankers who had Articles 83 and 84 of this the issuance was prohibited to his delivered them the forms in his law are considered, principal in application of possession and in that of his for the application of Article 74 of this law agents. The Court provisions concerning may order, at the expense of recidivism, as constituting
+4°-The agent who, in by an injunction addressed to bad faith, has issued one or the convicted person to return All the facts punished by several checks the issuance of to the bankers who had Articles 83 and 84 of this which was prohibited to his delivered them the forms in his law are considered, for the principal in application of possession and in that of his application of the provisions Article 74 of this law agents. The Court may order, concerning recidivism, as at the expense of the constituting a single offense.
 
-5°-Any person who the convicted person, the publication by a single offense. shall have forbidden the drawee to extracts of the decision imposing pay outside the cases prohibition in the newspapers In case of recidivism, the provided for by this law. that it designates and according to the maximum penalty is modalities that it determines; incurred.
+5°-Any person who has convicted person, the publication by forbidden the drawee to pay extracts of the decision In case of recidivism, the outside the cases provided for imposing the prohibition in the maximum penalty is by this law. newspapers it designates and incurred. according to the terms it sets;
 
-6°-Any person who accepts in bad faith a As a consequence of Article 88 check without provision. the aforementioned prohibition, any banker informed thereof At the occasion of
+6°-Any person who accepts in bad faith a As a consequence of Article 88 check without provision. the aforementioned prohibition, any banker informed thereof In connection with
 
-The aforementioned fine by the Central Bank criminal proceedings brought may be increased to in accordance with Articles 93 against the drawer, the bearer who 3,000,000 F if the drawer is and 95 of this law, must has constituted himself a civil party is a merchant. refrain from delivering to the entitled to request before convicted person and to his the judges of the criminal action
+The fine referred to above by the Central Bank in criminal proceedings brought may be increased to accordance with Articles 93 against the drawer, the holder 3,000,000 F if the drawer is a and 95 of this law, must who has constituted himself a merchant. refrain from delivering to the civil party is admissible to convicted person and to his claim before the judges of the
 
-#### Article 84 agents check forms a sum equal to the amount
+#### Article 84 agents check forms other public action a sum equal to
 
-other than those of the check, without prejudice,
+than those mentioned in the the amount of the check,
 
-Is punished by mentioned in the where applicable, of all imprisonment of one year to preceding paragraph. damages. He may, five years and a fine of nevertheless, if he prefers, bring
+Is punished by preceding paragraph. without prejudice, where imprisonment of one year to applicable, to all damages. He five years and a fine of may, however, if he prefers, 100,000 F to 5,000,000 F or When the conviction is bring an action for payment of one of these two penalties pronounced following a his claim before the civil only: payment incident noted on a jurisdiction. joint account with or without
 
-100,000 F to 5,000,000 F or When the conviction action for payment of his debt one of these two penalties is pronounced following a before the civil court. only: payment incident observed on a joint account with In the absence of
+1°-Any person who has joint and several liability, the In the absence of counterfeited or forged a prohibition provided for in the constitution as a civil party check; first paragraph is automatically and if proof of payment of applicable to the other holders the check does not result from
 
-1°-Any person who or without joint liability, constitution as civil party and shall have counterfeited or falsified a the prohibition provided for in the if proof of payment of the check; first paragraph is automatically check does not result from the applicable to the other elements of the proceedings, the
+2°-Any person who, in with respect to said account. the elements of the procedure, bad faith, has used or the judge of the public action attempted to use a Article 86 may, even ex officio, counterfeited or forged check; condemn the drawer to pay to
 
-2°- Any person who, account holders with respect to judge of the criminal action may, in bad faith, shall have made said account. even ex officio, condemn the use or attempted to make use drawer to pay to the beneficiary, of a counterfeited or Article 86 in addition to the execution costs of falsified check; the decision, a sum equal
+Is punished by the beneficiary, in addition to
 
-Is punished by to the amount of the check, 3°-Any person who, in imprisonment of one year to increased, where applicable, by bad faith, shall have accepted to five years and a fine of interest from the day of receive a counterfeited 100,000 F to 2,500,000 F, or presentation in accordance with or falsified check. one of these two penalties Article 54 of this law only, the drawer who shall have and costs resulting from non
+3°-Any person who, in imprisonment of one year to the costs of execution of the bad faith, has accepted to five years and a fine of decision, a sum equal to the receive a counterfeited or 100,000 F to 2,500,000 F, or amount of the check, forged check. one of these two penalties increased, where applicable, only, the drawer who has by interest from the day of
 
-#### Article 85 issued one or several checks payment, when the check
+#### Article 85 issued one or more checks presentation in accordance
 
-in violation of the prohibition has not been endorsed except
+in violation of the prohibition with Article 54 of this law
 
-In all cases provided for pronounced in application of for the purposes of in Articles 83 and 84 of this Article 85 paragraph one of collection. law, the Court must this law. prohibit the convicted person, for When application is made of a period of one year to five years, Shall be punished with the same the provisions of the preceding from issuing checks other penalties the agent who, in paragraph, the judge issues to the than those that allow bad faith, shall have issued one or beneficiary an expedited copy of exclusively the withdrawal of several checks of which the decision in enforceable
+In all cases provided for imposed in application of and costs resulting from non-in Articles 83 and 84 of this Article 85 first paragraph of payment, when the check has law, the Court must prohibit this law. not been endorsed except for the convicted person, for a the purpose of collection. period of one year to five Will be punished by the years, from issuing checks same penalties the agent who, When the provisions of the other than those that in bad faith, has issued one or preceding paragraph are exclusively allow the several checks the issuance of applied, the judge issues to withdrawal of
 
 CODE PENAL
 
-Sénégal enforceable under the same must be in a position to ANNEXE Il conditions as a civil party justify that he has complied with CODE DES duly constituted; the legal and CONTRAVENTIONS regulatory requirements relating to
+Sénégal enforceable in the same must be in a position to ANNEX II conditions as a civil party justify that he has complied CODE OF duly constituted; with the legal and regulatory PETTY OFFENSES provisions relating to the
 
-#### Article 89 the opening of the account and the CODE DES
+#### Article 89 opening of the account and to CODE OF
 
-issuance of check CONTRAVENTIONS
+the delivery of check forms as PETTY OFFENSES
 
-Is liable to a forms as well as the LOI N° 65-557 DU 21 fine of 100,000 F to legal and JUILLET 1965
+Is liable to a fine of well as to the legal and LAW NO. 65-557 OF JULY 100,000 F to 2,000,000 F the regulatory obligations 21, 1965 drawee who, without having resulting from payment ENACTING THE CODE OF complied with the provisions incidents, particularly with PETTY OFFENSES of Article 43 paragraph 3 of regard to the injunction to this law refuses payment of a return the check forms. check on the ground that the
 
-2,000,000 F the drawee who, without regulatory obligations resulting from PORTANT CODE DES having complied with the provisions payment incidents, CONTRAVENTIONS of Article 43 paragraph 3 of this particularly with regard law refuses the to the injunction to payment of a check on the restore the check ground that the drawer has made forms. LE PRESIDENT DE LA stop payment thereon. REPUBLIQUE,
+THE PRESIDENT OF THE drawer has stopped payment REPUBLIC, thereof.
 
-#### Article 92 Vu la Constitution,
+#### Article 92 Considering the
 
-The drawee must pay, notamment ses articles 37 et
+Constitution, particularly its
 
-#### Article 90 notwithstanding the absence, 65;
+#### Article 90 The drawee must pay, Articles 37 and 65;
 
-insufficiency or
+notwithstanding the absence,
 
-Is liable to a unavailability of the provision, Vu la loi no 65-60 du 21 fine of 100,000 F to any check: juillet 1965, portant Code
+Is liable to a fine of insufficiency or Considering law no. 65-60 100,000 F to 3,000,000 F: unavailability of the of July 21, 1965, enacting the provision, any check: Penal Code, particularly in
 
-3,000,000 F: pénal, notamment en ses
+1°-The drawee who its Articles 33 and 434; indicates a provision lower 1°-Issued by means of a than the existing and available form of which he has not The Supreme Court provision; obtained the return under the having been heard; conditions provided for in
 
-1°-The drawee who indicates a 1°-Issued by means of a articles 33 et 434; provision less than the form of which he has not obtained existing and the restitution under the La Cour suprême available provision; conditions provided for in Article entendue;
+2°-The drawee who Article 74 of this law, unless On the report of the rejects a check for he proves that he has Keeper of the Seals, Minister insufficiency or unavailability implemented the diligences of Justice, of the provision without provided for by that article; indicating, when such is the
 
-2°-The drawee who rejects a 74 of this law, unless he check for insufficiency or justifies that he has implemented Sur le rapport du Garde unavailability of the provision the diligence provided for by this des Sceaux, Ministre de la without indicating, when such is article; Justice,. the case, that the check was
+DECREES:
 
-DECRETE:
+case, that the check was 2°-Issued by means of a issued in defiance of an form that he has delivered in PRELIMINARY injunction addressed in violation of the provisions of
 
-issued in defiance of an 2°-Issued by means of a injunction addressed in form that he delivered in DISPOSITIONS application of Article 74 or violation of the provisions of
+PROVISIONS
 
-PRELIMINAIRES
-
-in violation of a prohibition Articles 72 and 85 paragraphs 1 and 2 pronounced in application of of this law.
+application of Article 74 or in Articles 72 and 85 paragraphs violation of a prohibition 1 and 2 of this law.
 
 #### Article premier
 
-Article 85 paragraph one of this law ; The drawee who refuses The penalties for police offenses are - payment of a check issued imprisonment;
+pronounced in application of Article 85 first paragraph of The drawee who refuses Police penalties are: this law; payment of a check issued by - imprisonment; means of one of the
 
-3°-The drawee who has not by means of one of the declared, under the conditions aforementioned forms is - the fine; provided for, the payment incidents jointly liable to pay, - and the confiscation of as well as the offenses provided for by in addition to a sum equal to the certain seized objects. Articles 83 (1 0 to 60), 84 and 86 amount of the check, the of this law ; damages awarded Article 2 to the beneficiary by reason of
+3°-The drawee who has aforementioned forms is - the fine; not declared, under the jointly and severally liable to - and the confiscation of conditions provided for, the pay, in addition to a sum certain seized objects. payment incidents as well as equal to the amount of the the offenses provided for by check, the damages granted to Article 2 Articles 83 (1 0 to 60), 84 and the beneficiary by reason of 86 of this law; non-payment. Imprisonment for petty
 
-4°-The drawee who contravenes non payment. Imprisonment for the provisions of Articles contravention of police offenses 72, 74, 81 and 85 paragraph 2; may not be less than one day,
+offenses may not be less than
 
-nor exceed one month.
+4°-The drawee who one day, nor exceed one contravenes the provisions of month. Articles 72, 74, 81 and 85 paragraph 2;
 
-5°-The drawee who contravenes The month of impristhe provisions of Articles 2 onment is thirty and 4. days.
+The month of imprison-
 
-#### Article 91 The days of impris-
+5°-The drawee who ment is thirty days. contravenes the provisions of Articles 2 and 4.
 
-onment are full days
+Days of imprisonment
 
-When he has refused the of twenty four payment of a check, the drawee hours.
+#### Article 91 are complete days of
 
-CODE PENAL
+twenty-four hours.
+
+When he has refused CODE PENAL payment of a check, the drawee
 
 Sénégal
 
-#### Article 3 15 days at most or one and enclosures belonging to others, or in
+#### Article 3 15 days at most or one of enclosures of others, or in these two penalties only; it gardens or enclosed spaces;
 
-of these two penalties the gardens or enclosed spaces;
+Fines for petty offenses shall proceed again with the may be pronounced from 200 full execution of the posting Innkeepers, hoteliers, francs up to 20,000 francs at the expense of the lodging-house keepers or inclusive. convicted person. landlords of furnished houses who have neglected to register upon arrival, without any blank space, on a
 
-Fines for only; the posting shall be contravention may be carried out again in its Innkeepers, hotelkeepers, imposed from 200 entirety at the expense of lodging-house keepers or lessors of francs up to 20,000 francs the convicted person. furnished houses who shall have inclusive. neglected to register upon arrival, without any blank space, in a
+
+This excerpt sits under: CHAPITRE XI
 
 #### Article 4 register kept regularly,
 
-# TITLE ONE first names, surnames, capacities,
+# TITLE ONE first names, names, qualities,
 
-There corporal constraint has OFFENSES habitual residence and date place for the payment of AGAINST THE PUBLIC d'entrée of any person the fine. THING sleeping or spending all or part of the night in their
+There imprisonment for debt has CONTRAVENTIONS habitual residence and date place for the payment of AGAINST THE PUBLIC of entry of any person the fine. THING sleeping or spending all or part of the night in their
 
 #### Article 5 CHAPTER ONE houses, as well as, upon
 
 In case of insufficiency of
 
-PUBLIC exit; those among them who property, the restitutions and the would have failed to compensation owed to the party
+SAFETY AND TRANQUILITY his departure, the date of his
 
-#### Article 8 present this register to
+PUBLIC exit; those among them who goods, restitutions and would have failed to compensations due to the injured party
 
-injured are preferred to times determined by the the fine. Shall be punished by the penalties regulations, or when they provided for in articles 2 and 3 or would have been required to
+#### Article 8 present this register at the
 
-#### Article 6 of one of these two penalties mayors, deputies,
+are preferred over times determined by the fine. Shall be punished by the penalties regulations, or when they would provided for in Articles 2 and 3 or have been required by the
+
+#### Article 6 by only one of these two penalties mayors, deputy mayors,
 
 only: commissioners or officers of
 
 In the cases provided for by the police, or to citizens present Code or by the laws
 
-1) Those who will have committed to this effect; the whole, and particular regulations, contravened the decrees and without prejudice to cases of shall or may be confiscated either the things legally made by responsibility mentioned in seized in contravention, or the administrative authority or Article 54 of the Penal Code, to the orders published by relating to crimes or the things produced by the municipal authority; to offenses of those who, having contravention, or the lodged or stayed with them, materials or instruments
+1) Those who shall have committed for this purpose; all, and particular regulations, violated the decrees and without prejudice to cases of shall or may be lawfully made by responsibility mentioned in confiscated either the things the administrative authority or Article 54 of the Penal Code, seized in contravention, or the orders published by with respect to crimes or things produced by the the municipal authority; offenses of those who, having contravention, or the lodged or stayed with them, materials or instruments
 
-2) Those who will have neglected would not have been who served or were to maintain, repair or regularly registered; intended to commit it. clean the ovens, chimneys or factories where one makes use 7) Those who will have established
+2) Those who shall have neglected would not have been which served or were to maintain, repair or regularly registered; intended to commit it. clean the ovens, chimneys or factories where use is made 7) Those who shall have established
 
 #### Article 7
 
-fire; or held in streets, roads, squares or public places, lottery games or In specifically provided cases, those who, being required to other games of chance; the courts may order that their provide lighting, shall have decision shall be posted in very neglected it and those who 8) Those who shall have conspicuous characters, in the shall have neglected to clean allowed insane or furious places they indicate, at the the streets or passages, in persons under their care, or expense of the convicted localities where this duty is harmful or ferocious animals, person. left to the charge of the to roam at large; inhabitants;
+fire; or held in streets, roads, squares or public places, lottery games or In cases specifically regulated by other games of chance; provided, the courts may order that their decision shall
+
+3) Those who, obliged to lighting, shall have neglected it be posted in very prominent and those who shall have characters, in the places they neglected to clean the streets 8) Those who would have indicate, at the expense of or passages, in localities let lunatics or madmen the convicted person. where this care is left to the wander under their charge of the inhabitants; guardianship, or harmful or ferocious animals;
 
 Unless otherwise provided,
 
-4) Those who shall have left 9) Those who shall have such posting shall be ordered in fields or public places accepted, held or used means for a duration which may not instruments or weapons which of payment intended to exceed 15 days. may be abused by malefactors; supplement or replace
+4) Those who shall have this posting shall be ordered left in fields or public places 9) Those who shall have for a duration which may not instruments or weapons which accepted, held or used exceed 15 days. evildoers may abuse; means of payment intended to supplement or replace
 
-monetary signs having legal The suppression, tender; concealment and total or
+The suppression, monetary signs having legal
 
-5) Those who shall have partial tearing of posters thrown or placed on the posted in accordance with this public way things likely to 10) Those who shall have article, carried out cause harm by their fall or by refused to receive national voluntarily, shall be punished unsanitary fumes; those who coins and currency, not false by a fine of 500 francs to shall have thrown hard bodies nor altered, according to the 18,000 francs and by or filth upon persons, against value for which they have imprisonment from 1 day to buildings legal tender;
-
-CODE PENAL
-
-Sénégal
-
-11) Those who, being able, public service, and shall notwithstanding all remedies, shall have refused or neglected thereby have affected public the suppression of the to do the work, the service, or order or hindered the proper incriminated objects which, if to lend the assistance for functioning of administrative it is not voluntary, shall be which they shall have been or judicial services; carried out immediately and at required, in circumstances of the expense of the convicted accidents, tumults, 17) Those who, without person; shipwreck, flood, fire, or authorization from the other calamities, as well as in administration, shall have by 3) Those who, by gestures, cases of brigandage, pillage, any process whatsoever, words, writings or by any flagrant offense, public placed inscriptions, traced other means, shall publicly outcry or judicial execution, signs or drawings on movable proceed to solicit persons, of except for the application if or immovable property of the either sex, with a view to there be occasion of the domain of the State, of provoking them to debauchery. penalties provided by Article territorial communities, or on 49 of the Penal Code and by property located on this CHAPTER III the laws and regulations in domain, either with a view to ROADS AND TRAFFIC force; permitting the execution of a public service, or because it
-
-12) Those who shall use is made available to the Article 10 weights and measures public; different from those which are Those punishable by the established by the laws in 18) Those who shall have penalties provided in Articles force; voluntarily diverted or 2 and 3 or by one of these two unduly used waters intended penalties only:
-
-13) Authors or accomplices for irrigation by law or by of noises, disturbances or regulatory provisions 1) Those who shall have nocturnal gatherings, insulting emanating from the encumbered the public way, or disturbing the tranquility administration or distribution by depositing or leaving there of the inhabitants, organizations. without necessity materials
-
-or things of any kind which
-
-14) Those who, without prevent or diminish the being duly authorized thereto, CHAPTER II freedom or safety of passage; shall have removed from the HYGIENE AND PUBLIC public domain turf, earth or HEALTH stones, or who, in the national 2) Those who shall have domain, shall have removed Article 9 neglected to light the earth or materials subject to materials stored by them or usufruct rights; Those punishable by the the excavations made by them penalties provided in Articles in streets and squares;
-
-15) Those who shall have 2 and 3 or by one of these two worn in public insignia, penalties only: 3) Those who shall have ribbons or rosettes presenting neglected or refused to with those of decorations 1) Those who, without execute decrees or orders conferred by the State, a authorization or proper concerning roads or to obey resemblance of a nature to declaration, shall offer, put the summons brought by the cause a mistake in the mind on sale or display for sale administrative authority, to of the public; goods in public places in repair or demolish buildings contravention of regulatory threatening ruin;
-
-16) Those who, outside the provisions on the policing of cases provided in Articles 185 those places; 4) Those who shall et seq. of the Penal Code, contravene the provisions of shall have opposed, by acts, 2) Those who shall have laws and regulations having as words, gestures, any displayed or caused to be their object: maneuvers whatsoever, or by displayed on the public way or any voluntary, premeditated, in public places posters or - The solidity of public repeated or concerted images contrary to decency. vehicles; abstentions, the exercise of The judgment of conviction - Their weight; the legitimate authority of an shall order, notwithstanding - The manner of their agent depositary of the public all remedies, the suppression loading; force or of any citizen charged of the incriminated objects - The number and safety with a ministry of which, if it is not voluntary, of passengers, shall be carried out
+5) Those who shall have concealment and total or tender; thrown or exposed on the partial tearing of posters public way things likely to affixed in accordance with cause harm by their fall or 10) Those who would have this article, carried out by unhealthy fumes; those refused to receive national voluntarily, shall be punished who shall have thrown hard coins and currency, not by a fine of 500 francs to bodies or filth at persons, false, nor altered, 18,000 francs and against buildings according to the value for imprisonment of 1 day to which they have currency;
 
 CODE PENAL
 
 Sénégal
 
-- The indication, inside 1) Those who, by immediately and at the the vehicles, of the places clumsiness, imprudence, expense of the convicted they contain and the price of inattention, negligence or person; the places; non-observance of
+11) Those who, being able, public service, and shall notwithstanding all remedies, shall have refused or thereby have undermined the suppression of the neglected to do works, the public order or hindered the incriminated objects which, service, or to lend the proper functioning of if it is not voluntary, shall be assistance which they shall administrative or judicial carried out ex officio and have been required, in services; without delay at the expense circumstances of accidents, of the convicted person; riots, shipwreck, flooding, 17) Those who, without fire, or other calamities, as authorization from 3) Those who, by gestures, well as in cases of the administration, shall by words, writings or by any brigandage, looting, flagrant any process whatsoever, have other means, would publicly offense, public outcry or made inscriptions, drawn proceed to solicit persons of judicial execution, subject to signs or drawings on a either sex, with a view to application if applicable of movable or immovable good provoking them to the penalties provided for by of the domain of the State, debauchery. Article 49 of the Penal Code territorial collectivities, or and by the laws and on a good located on this CHAPTER III regulations in force; domain, either with a view to ROADS AND TRAFFIC allowing the execution of a
 
-regulations, shall have 5) Those who shall have
+12) Those who shall use public service, or because it weights and measures is made available to the Article 10 different from those which public; are established by the laws in Those who shall be punished force; 18) Those who shall have with the penalties provided voluntarily diverted or for in Articles 2 and 3 or
 
-- The indication, on the involuntarily caused the death degraded ditches or fences; outside, of the name of the or injury of animals or owner. livestock belonging to others; 6) Those who, outside the
+13) The authors or unduly used waters with one of these two accomplices of noises, intended for irrigation by penalties only: uproars or injurious or law or by regulatory nocturnal gatherings, provisions emanating from 1) Those who shall have disturbing the tranquility of the administration or obstructed the public way, the inhabitants, distribution organizations. by depositing or leaving there without necessity
 
-cases provided from Article
+14) Those who, without materials or any things being duly authorized, shall which prevent or diminish have removed from the CHAPTER II the freedom or safety of public domain turf, earth or HYGIENE AND PUBLIC passage; stones, or who, in the national HEALTH domain would have removed earth or materials subject to 2) Those who shall have Article 9 usufructuary rights; neglected to light the materials by them stored or
 
-5) Those who shall have 2) Those who shall have 406 up to and including degraded or damaged, in any exercised without necessity, Article 429 of the Penal Code, manner whatsoever, public publicly or not, ill-treatment shall have voluntarily caused roads or encroached upon toward a domestic or tame damage to the movable or their width. animal, or held in captivity; immovable properties of in case of conviction of the others;
+15) Those who shall have Those who shall be punished the excavations by them made worn in public insignia, with the penalties provided in the streets and squares; ribbons or rosettes for in Articles 2 and 3 or presenting with those of with one of these two 3) Those who shall have decorations conferred by the penalties only: neglected or refused to State, a resemblance of a execute the decrees or orders nature to cause confusion in 1) Those who, without concerning roads or to obey the mind of the public; authorization or regular the summons brought by the declaration, shall offer, put administrative authority, to
 
-# TITLE II owner of the animal or if the
+16) Those who, except in on sale or expose with a repair or demolish buildings the cases provided for in view to selling goods in threatening ruin; Articles 185 and following of public places in the Penal Code, opposed, by contravention of regulatory 4) Those who shall acts, words, gestures, any provisions on the police of contravene the provisions of maneuvers whatsoever, or by these places; laws and regulations having all premeditated, repeated or as their object: concerted voluntary 2) Those who shall have abstentions to the exercise of exposed or caused to be - The solidity of public the legitimate authority of an exposed on the public way or vehicles; agent depositary of the public in public places posters or - Their weight; force or of any citizen images contrary to decency. - The mode of their charged with a ministry of The judgment of conviction loading;
 
-CONTRAVENTIONS owner is unknown, the court 7) Those who steal crops or AGAINST INDIVIDUALS may decide that the animal other useful products of the shall be handed over to an earth which, before being
+CODE PENAL
 
-# CHAPTER FIRST animal protection organization removed, were not yet DAMAGE TO PERSONS recognized as being of public detached from the soil; utility or declared as such, which may freely dispose of 8) Those who without being it. owners, usufructuaries or tenants of an immovable, or without being authorized thereto by one of these persons, shall have, therein,
+Sénégal
+
+- The number and safety 1) Those who, by 5) Those who shall have of travelers, clumsiness, imprudence, degraded ditches or
+
+- The indication, inside inattention, negligence or enclosures; the vehicles, of the places non-observance of which they contain and the regulations, shall have 6) Those who, except in price of seats; involuntarily caused the death cases provided for from
+
+- The indication, on the or injury of animals or Article 406 up to and outside, of the name of the livestock belonging to including Article 429 of the owner. another; Penal Code, shall have voluntarily caused damage
+
+2) Those who shall have to the movable or immovable
+
+5) Those who shall have exercised without necessity, properties of another; degraded, or deteriorated, in publicly or not, bad any manner whatsoever, treatment towards a 7) Those who steal crops public roads or encroached domestic or tamed animal, or or other useful productions upon their width. held in captivity; in case of of the earth which, before conviction of the owner of being removed, were not yet
+
+# TITRE Il the animal or if the owner is detached from the soil; CONTRAVENTIONS unknown, the court may AGAINST decide that the animal shall 8) Those who without being PARTICULARS be handed over to an animal owners, usufructuaries or protection organization lessees of an immovable, or
+
+# CHAPITRE PREMIER recognized as of public without being authorized by DAMAGE TO utility or declared, which one of these persons, shall PERSONS may freely dispose of it. have therein,
 
 
-This excerpt sits under: TITLE FIRST surnames, names, qualities,
+This excerpt sits under: TITRE PREMIER names, forenames, qualities,
 
-#### Article 11 CHAPTER III by whatever process that
+#### Article 11 CHAPTER III by any means whatsoever
 
-DAMAGES TO either, made inscriptions, PRIVATE PROPERTY traced signs or
+DAMAGES TO soit, made inscriptions, PRIVATE PROPERTY traced signs or
 
-Shall be punished by the penalties drawings. provided for in articles 2 and 3 or Article 13 by only one of these two penalties: Shall be punished by the penalties provided for in articles 2 and 3 or
+Shall be punished by the penalties drawings. provided for in Articles 2 and 3 or Article 13 by only one of these two penalties: Shall be punished by the penalties provided for in Articles 2 and 3 or
 
-by only one of these two penalties:
+1 ) Those who, without having by only one of these two been provoked, shall have uttered penalties: against someone non-public insults; 1 ) Those who shall have picked or eaten, on the spot itself,
 
-1 ) Those who, without having by only one of these two penalties been provoked, shall have uttered only: against someone non-public insults; 1 ) Those who shall have picked or eaten, on the very place,
+2) Those who shall have incited fruits belonging to or shall not have restrained their others; dogs, when they attack or pursue passers-by 2) Those who shall have gleaned, even if no harm or raked or gathered grapes in damage resulted therefrom; fields not yet entirely cleared of their crops or during the night;
 
-2) Those who shall have incited fruits belonging to or shall not have restrained their others; dogs, when they attack or pursue passers-by 2) Those who shall have gleaned, even if there resulted raked or gathered grapes in the no harm or fields not yet damage; entirely cleared of their crops or during the night;
+3) The authors and accomplices of brawls, acts 3) Those who without right of violence or minor shall have passed or allowed to pass assaults. animals on the land of others prepared for sowing,
 
-3) The authors and accomplices of brawls, acts 3) Those who without right of fact or of violence have passed or allowed to pass light. animals on the land of others in prepared seed,
+# CHAPTER Il loaded with fruits or before
 
-# CHAPTER II laden with fruits or before
-
-DAMAGES TO ANIMALS the removal of the harvest;
+DAMAGES TO ANIMALS the removal of the crop;
 
 #### Article 12 4) Those who shall have caused
 
 the fire of movable properties
 
-Shall be punished by the penalties of others by provided for in articles 2 and 3 or imprudence, clumsiness, by only one of these two penalties inattention, negligence or only: non-observance of regulations
+Shall be punished by the penalties of others by provided for in Articles 2 and 3 or imprudence, clumsiness, by only one of these two penalties: inattention, negligence or non-observance of regulations
 
 PENAL CODE
 
@@ -3149,22 +3431,22 @@ Senegal
 
 # TITLE III TITLE IV
 
-COMPLEMENTARY GENERAL
+SUPPLEMENTARY GENERAL
 
 PROVISIONS PROVISIONS
 
 #### Article 14 Article 15
 
-Shall be additionally seized and In all matters confiscated: which have not been regulated by the present Code and which are
+Shall moreover be seized and In all matters confiscated: which have not been regulated by the present Code and which are
 
-1) the instruments or governed by particular laws weapons mentioned in article and regulations, the 8,4°; Courts and Tribunals shall continue to observe them.
+1) the instruments or governed by special laws and weapons mentioned in Article regulations, the Courts and 8,4°; Tribunals shall continue to observe them.
 
-2) The tables, instruments, appliances for games or Article 16 lotteries established in the streets, roads and public The Keeper of the Seals, ways, as well as the Minister of Justice is wagers, funds, foodstuffs, responsible for the execution of objects or prizes offered to the present decree which shall players in the case of article enter into force on February 1, 1966 and 8, 7°; which shall be published in the Official Journal.
+2) The tables, instruments, apparatus for games or Article 16 lotteries established in the streets, roads and public The Keeper of the Seals, ways, as well as the Minister of Justice is stakes, funds, foodstuffs, charged with the execution of the objects or prizes offered to present decree which shall enter into players in the case of Article force on February 1, 1966 and 8, 7°; which shall be published in the Official Journal.
 
-3) The means of payment intended to supplement or replace the monetary signs having Had in Dakar, on July 21 legal tender in the case of article 1965
+3) The means of payment intended to supplement or replace monetary signs having Made in Dakar, on July 21 legal tender in the case of Article 1965
 
-4) The weights and measures different from those that the law has established in the case of article 8, 12°;
+4) The weights and measures different from those which the law has established in the case of Article 8, 12°;
 
-5) The insignia, ribbons or rosettes mentioned in article 8, 15°;
+5) The insignia, ribbons or rosettes mentioned in Article 8, 15°;
 
-6) The goods offered, put on sale or displayed for sale in the case of article 9, 1°.
+6) The goods offered, put up for sale or displayed with a view to sale in the case of Article 9, 1°.

@@ -1,7 +1,7 @@
 {
   "policy_file": "ARM_1_a.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T13:22:11.714200+00:00",
+  "evaluated_at": "2026-11-26T13:47:16.816370+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -19,8 +19,8 @@
       "id": "1.1",
       "indicator": "Domestic violence",
       "included": "Yes",
-      "evidence": "LAW OF THE REPUBLIC OF ARMENIA ON PREVENTION OF DOMESTIC VIOLENCE, PROTECTION OF PERSONS SUBJECTED TO DOMESTIC VIOLENCE AND RESTORATION OF SOLIDARITY IN THE FAMILY\nDomestic violence is considered to be a violent act of physical, sexual, psychological or economic nature, as well as neglect, as defined by this law, committed between family members.\n3. A protection order is issued for the purpose of protecting the person subjected to domestic violence and persons under their care and preventing new manifestations of domestic violence.",
-      "rationale": "The cited sentences show an operative domestic-violence law, define domestic violence and its types, and establish protective orders and measures for persons subjected to domestic violence, meeting the substantive coding rules.",
+      "evidence": "1. This Law regulates the organizational and legal foundations for the prevention of domestic violence and the protection of persons subjected to domestic violence, defines the concept of domestic violence, the powers of competent bodies in the field of prevention of domestic violence and protection of persons subjected to domestic violence, types of protection measures, grounds for their application, peculiarities of legal protection of information concerning persons subjected to domestic violence and persons who committed domestic violence, and reconciliation of persons subjected to domestic violence and persons who committed domestic violence.\n1. Domestic violence is considered to be an act of violence of a physical, sexual, psychological or economic nature established by this Law, as well as neglect, committed between family members.",
+      "rationale": "The candidate sentences are from a dedicated law on prevention of domestic violence and include operative provisions regulating prevention/protection and defining domestic violence and its types, which meets the substantive coding rules.",
       "coverage": "Substantive",
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -33,15 +33,15 @@
         "verbalized": 0.98
       },
       "evidence_verified": true,
-      "evidence_original": "ՎՎԵԵՐՐԱԱԿԿԱԱՆՆԳԳՆՆՄՄԱԱՆՆ ՄՄԱԱՍՍԻԻՆՆ\n\nԸնտանիքում բռնություն Է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n3. Պաշտպանական որոշումը կայացվում է ընտանիքում բռնության ենթարկվածի և նրա խնամքի տակ եղող անձանց պաշտպանելու և ընտանիքում բռնության նոր դրսևորումները կանխարգելելու նպատակով:",
+      "evidence_original": "1. Սույն օրենքը կանոնակարգում է ընտանիքում բռնության կանխարգելման և ընտանիքում բռնության ենթարկված անձանց պաշտպանության կազմակերպաիրավական հիմքերը, սահմանում է ընտանիքում բռնության հասկացությունը, ընտանիքում բռնության կանխարգելման և ընտանիքում բռնության ենթարկված անձանց պաշտպանության բնագավառում իրավասու մարմինների լիազորությունները, պաշտպանության միջոցների տեսակները, դրանց կիրառման հիմքերը, ընտանիքում բռնության ենթարկված և ընտանիքում բռնություն գործադրած անձանց հաշտեցման, ընտանիքում բռնության ենթարկված անձանց վերաբերյալ տեղեկությունների իրավական պաշտպանության առանձնահատկությունները:\n\n1. Ընտանիքում բռնություն է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:",
       "evidence_original_aligned": true
     },
     "1.2": {
       "id": "1.2",
       "indicator": "Sexual violence",
       "included": "Yes",
-      "evidence": "Domestic violence is considered to be a violent act of physical, sexual, psychological or economic nature, as well as neglect, as defined by this law, committed between family members.\n2) sexual violence - crimes directed against sexual integrity and sexual freedom, as provided by the Criminal Code of the Republic of Armenia;",
-      "rationale": "Sexual violence is explicitly included as a type of domestic violence and defined as crimes against sexual integrity and sexual freedom, which is an operative classification with legal consequences under the domestic violence framework.",
+      "evidence": "1. Domestic violence is considered to be an act of violence of a physical, sexual, psychological or economic nature established by this Law, as well as neglect, committed between family members.\n2) sexual violence - crimes against sexual inviolability and sexual freedom as provided for by the Criminal Code of the Republic of Armenia;",
+      "rationale": "Sexual violence is explicitly included as a type/category of domestic violence in an operative definition/classification, with reference to crimes against sexual inviolability and freedom, satisfying substantive coverage under the rules.",
       "coverage": "Substantive",
       "confidence": 0.95,
       "confidence_source": "verbalized",
@@ -54,20 +54,20 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "Ընտանիքում բռնություն Է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n2) սեռական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված՝ սեռական անձեռնմխելիության և սեռական ազատության դեմ ուղղված հանցագործությունները.",
+      "evidence_original": "1. Ընտանիքում բռնություն է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n2) սեռական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված՝ սեռական անձեռնմխելիության և սեռական ազատության դեմ ուղղված հանցագործությունները.",
       "evidence_original_aligned": true
     },
     "1.3": {
       "id": "1.3",
       "indicator": "Physical violence",
       "included": "Yes",
-      "evidence": "Domestic violence is considered to be a violent act of physical, sexual, psychological or economic nature, as well as neglect, as defined by this law, committed between family members.\n1) physical violence - beatings and other violent actions, intentional infliction of damage to health, unlawful deprivation of liberty, intentional infliction of strong physical pain, as provided by the Criminal Code of the Republic of Armenia;",
-      "rationale": "Physical violence is explicitly included as a type of domestic violence and described (e.g., beatings and other violent actions) in operative provisions, satisfying substantive coverage via an operative definition/classification.",
+      "evidence": "1. Domestic violence is considered to be an act of violence of a physical, sexual, psychological or economic nature established by this Law, as well as neglect, committed between family members.\n1) physical violence - beatings and other violent acts, intentional harm to health, illegal deprivation of liberty, intentional infliction of severe physical pain, as provided for by the Criminal Code of the Republic of Armenia;",
+      "rationale": "Physical violence is explicitly included and defined as a type of domestic violence in operative provisions, meeting the criterion’s requirement for an operative definition/classification of physical violence.",
       "coverage": "Substantive",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.96
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -75,20 +75,20 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "Ընտանիքում բռնություն Է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n1) ֆիզիկական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված ծեծը և այլ բռնի գործողությունները, դիտավորությամբ առողջությանը վնաս պատճառելը, ազատությունից ապօրինի զրկելը, դիտավորությամբ ֆիզիկական ուժեղ ցավ պատճառելը.",
+      "evidence_original": "1. Ընտանիքում բռնություն է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n1) ֆիզիկական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված ծեծը և այլ բռնի գործողությունները, դիտավորությամբ առողջությանը վնաս պատճառելը, ազատությունից ապօրինի զրկելը, դիտավորությամբ ֆիզիկական ուժեղ ցավ պատճառելը.",
       "evidence_original_aligned": true
     },
     "1.4": {
       "id": "1.4",
       "indicator": "Psychological violence",
       "included": "Yes",
-      "evidence": "Domestic violence is considered to be a violent act of physical, sexual, psychological or economic nature, as well as neglect, as defined by this law, committed between family members.\n3) psychological violence - intentional infliction of strong mental suffering, including real threat of committing physical, sexual or economic violence, intentional periodic commission of actions that raise in a person reasonable fear about danger threatening the personal safety of himself or a family member, periodic humiliation of dignity, extreme social isolation, coercion to artificial termination of pregnancy;",
-      "rationale": "Psychological violence is explicitly included as a type of domestic violence and defined in operative text (intentional infliction of strong mental suffering, threats, humiliation, isolation, etc.), meeting the substantive criterion.",
+      "evidence": "1. Domestic violence is considered to be an act of violence of a physical, sexual, psychological or economic nature established by this Law, as well as neglect, committed between family members.\n3) psychological violence - intentional infliction of severe mental suffering, including real threats to commit physical, sexual or economic violence, intentional periodic commission of acts that cause reasonable fear in a person about danger threatening his or her personal safety or that of a family member, periodic humiliation of dignity, extreme social isolation, forced termination of pregnancy;",
+      "rationale": "Psychological violence is expressly included and defined as a type of domestic violence in operative provisions, which satisfies the substantive coding rules.",
       "coverage": "Substantive",
-      "confidence": 0.95,
+      "confidence": 0.96,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.96
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -96,20 +96,20 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "Ընտանիքում բռնություն Է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n3) հոգեբանական բռնություն' դիտավորությամբ հոգեկան ուժեղ տառապանք պատճառելը, այդ թվում՝ ֆիզիկական, սեռական կամ տնտեսական բռնություն գործադրելու իրական սպառնալիքը, դիտավորությամբ պարբերաբար այնպիսի գործողություններ կատարելը, որոնք անձի մեջ հիմնավոր վախ են հարուցում իր կամ ընտանիքի անդամի անձնական անվտանգությանը սպառնացող վտանգի մասին, արժանապատվության պարբերական նվաստացումը, սոցիալական ծայրահեղ մեկուսացումը, հղիության արհեստական ընդհատման հարկադրանքը.",
+      "evidence_original": "1. Ընտանիքում բռնություն է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n3) հոգեբանական բռնություն դիտավորությամբ հոգեկան ուժեղ տառապանք պատճառելը, այդ թվում ֆիզիկական, սեռական կամ տնտեսական բռնություն գործադրելու իրական սպառնալիքը, դիտավորությամբ պարբերաբար այնպիսի գործողություններ կատարելը, որոնք անձի մեջ հիմնավոր վախ են հարուցում իր կամ ընտանիքի անդամի անձնական անվտանգությանը ապառնացող վտանգի մասին, արժանապատվության պարբերական նվաստացումը, սոցիալական ծայրահեղ մեկուսացումը, հղիության արհեստական ընդհատման հարկադրանքը.",
       "evidence_original_aligned": true
     },
     "1.5": {
       "id": "1.5",
       "indicator": "Economic violence",
       "included": "Yes",
-      "evidence": "Domestic violence is considered to be a violent act of physical, sexual, psychological or economic nature, as well as neglect, as defined by this law, committed between family members.\n4) economic violence - depriving a person of means necessary for existence (food, clothing, shelter, medicine) for the purpose of creating forced material dependence or domination, unlawfully restricting the rights to manage, possess and use property owned by property or common property right, restricting the person's right to receive education or freedom of choice of employment;\n5) neglect - intentional failure by a parent or legal representative to satisfy minimum conditions necessary for the child's living (food, clothing, shelter, medical care and service, education), and by adult able-bodied children to satisfy minimum conditions necessary for the living of their disabled and needy parents (food, clothing, shelter, medical care and service), if the parent or legal representative or adult able-bodied children possess appropriate information and opportunities, and if the relevant services are available to them:",
-      "rationale": "The framework explicitly includes economic violence and neglect as types of domestic violence and defines economic violence (deprivation of means necessary for existence; restricting property/education/employment choices) and neglect, which constitutes substantive operative coverage.",
+      "evidence": "1. Domestic violence is considered to be an act of violence of a physical, sexual, psychological or economic nature established by this Law, as well as neglect, committed between family members.\n4) economic violence - depriving a person of means necessary for existence (food, clothing, housing, medicine) for the purpose of creating forced material dependence or domination, unlawfully restricting the rights to dispose of, possess and use property owned or co-owned, restricting a person's rights to freedom of education or choice of work;\n5) neglect - intentional failure by a parent or legal representative to provide the minimum conditions necessary for the child's existence (food, clothing, housing, medical care and service, education), and by adult able-bodied children to provide the minimum conditions necessary for the existence of their disabled and needy parents (food, clothing, housing, medical care and service), if the parent or legal representative or adult able-bodied children possess appropriate information and opportunities, and if the relevant services are available to them.",
+      "rationale": "The operative definition/classification of domestic violence includes economic violence and neglect, and provides an explicit definition of economic violence (deprivation of means/property restrictions) and neglect, meeting the substantive criteria.",
       "coverage": "Substantive",
-      "confidence": 0.93,
+      "confidence": 0.96,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.96
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -117,7 +117,7 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "Ընտանիքում բռնություն Է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n4) տնտեսական բռնություն' անձին հարկադրված նյութական կախվածություն ստեղծելու կամ իշխելու նպատակով նրան գոյության անհրաժեշտ միջոցներից (սնունդ, հագուստ, կացարան, դեղորայք) զրկելը, սեփականության կամ ընդհանուր սեփականության իրավունքով պատկանող գույքը տնօրինելու, տիրապետելու և օգտագործելու իրավունքները ոչ իրավաչափ սահմանափակելը, անձի կրթություն ստանալու կամ աշխատանքի ընտրության ազատության իրավունքները սահմանափակելը.\n\n5) անտեսում՝ ծնողի կամ օրինական ներկայացուցչի կողմից երեխայի կեցությանն անհրաժեշտ նվազագույն պայմանները (սնունդ, հագուստ, կացարան, բժշկական օգնություն և սպասարկում, կրթություն), իսկ չափահաս աշխատունակ զավակների կողմից իրենց անաշխատունակ և կարիքավոր ծնողների կեցությանն անհրաժեշտ նվազագույն պայմանները (սնունդ, հագուստ, կացարան, բժշկական օգնություն և սպասարկում) դիտավորությամբ չբավարարելը, եթե ծնողը կամ օրինական ներկայացուցիչը կամ չափահաս աշխատունակ զավակները տիրապետում են պատշաճ տեղեկատվության և հնարավորությունների, և եթե համապատասխան ծառայությունները նրանց համար հասանելի են:",
+      "evidence_original": "1. Ընտանիքում բռնություն է համարվում սույն օրենքով սահմանված ֆիզիկական, սեռական, հոգեբանական կամ տնտեսական բնույթի բռնի արարքը, ինչպես նաև անտեսումը, որը կատարվել է ընտանիքի անդամների միջև:\n\n4) տնտեսական բռնություն' անձին հարկադրված նյութական կախվածություն ստեղծելու կամ իշխելու նպատակով նրան գոյության անհրաժեշտ միջոցներից (մտնող, հագուստ, կացարան, դեղորայք) զրկելը, սեփականության կամ ընդհանուր սեփականության իրավունքով պատկանող գույքը տնօրինելու, տիրապետելու և օգտագործելու իրավունքները ոչ իրավաչափ սահմանափակելը, անձի կրթություն ստանալու կամ աշխատանքի ընտրության ազատության իրավունքները սահմանափակելը.\n\n5) անտեսում՝ ծնողի կամ օրինական ներկայացուցչի կողմից երեխայի կեցությանն անհրաժեշտ նվազագույն պայմանները (անունդ, հագուստ, կացարան, բժշկական օգնություն և սպասարկում, կրթություն), իսկ չափահաս աշխատունակ զավակների կողմից իրենց անաշխատունակ և կարիքավոր ծնողների կեցությանն անհրաժեշտ նվազագույն պայմանները (անունդ, հագուստ, կացարան, բժշկական օգնություն և սպասարկում) դիտավորությամբ չբավարարելը, եթե ծնողը կամ օրինական ներկայացուցիչը կամ չափահաս աշխատունակ զավակները տիրապետում են պատշաճ տեղեկատվության և հնարավորությունների, և եթե համապատասխան ծառայությունները նրանց համար հասանելի են:",
       "evidence_original_aligned": true
     },
     "1.6": {
@@ -125,12 +125,12 @@
       "indicator": "Harmful practices",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, forced marriage, or any comparable harmful practice; the excerpts focus on domestic violence types and institutional measures only.",
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice; the text focuses on domestic violence types and related measures only.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -144,12 +144,12 @@
       "indicator": "Femicide/feminicide",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific aggravation, registries, or prevention/monitoring mechanisms tied to lethal violence.",
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor any femicide-specific prevention/monitoring mechanisms.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -163,12 +163,12 @@
       "indicator": "Human trafficking",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences contain no reference to human trafficking/trafficking in persons or trafficking-related exploitation, and do not identify trafficking victims as a protected group or service target.",
+      "rationale": "The candidate sentences contain no mention of trafficking in persons/human trafficking or trafficking victims; they address domestic violence and related services/measures only.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -182,7 +182,7 @@
       "indicator": "Sexual slavery/exploitation",
       "included": "No",
       "evidence": null,
-      "rationale": "The excerpts reference sexual violence within domestic violence, but do not mention sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes, nor any trafficking-to-sexual-exploitation linkage.",
+      "rationale": "While the text mentions sexual violence as a type of domestic violence, it does not mention sexual exploitation, sexual slavery, coerced prostitution, or exploitation for sexual purposes as required by the criterion.",
       "coverage": null,
       "confidence": 0.88,
       "confidence_source": "verbalized",
@@ -201,12 +201,12 @@
       "indicator": "Technology-facilitated violence",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention cyber/online/digital forms of violence (e.g., cyber harassment, cyberbullying, online sexual exploitation). References are to general domestic-violence measures and information/privacy, not technology-facilitated violence as a form of violence.",
+      "rationale": "The candidate sentences do not reference cyber/online/digital forms of violence or harassment; they address domestic violence generally and service/administrative mechanisms (e.g., hotlines/communication means) without defining technology-facilitated violence as a form of violence.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -218,41 +218,43 @@
     "2.1": {
       "id": "2.1",
       "indicator": "Criminal penalty",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences define domestic violence and its types and reference that some acts are “as provided by the Criminal Code,” and note that protection measures do not impede criminal proceedings. However, none of the provided sentences define any VAW-related offence elements as a criminal offence with an attached criminal sanction (imprisonment/fine range/other penalty), nor do they even generally state that violence against women/domestic violence is punishable by law. References to “liability provided by law” relate to non-compliance with orders and do not specify criminal penalties for acts of violence themselves.",
-      "coverage": null,
-      "confidence": 0.74,
+      "included": "Yes",
+      "evidence": "1) physical violence - beatings and other violent acts, intentional harm to health, illegal deprivation of liberty, intentional infliction of severe physical pain, as provided for by the Criminal Code of the Republic of Armenia;\n2) sexual violence - crimes against sexual inviolability and sexual freedom as provided for by the Criminal Code of the Republic of Armenia;",
+      "rationale": "The framework defines types of domestic violence and explicitly links physical and sexual violence to crimes “as provided for by the Criminal Code,” indicating these acts are criminal offences under the national criminal law framework (even though specific sanctions are not quoted in the provided sentences).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) ֆիզիկական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված ծեծը և այլ բռնի գործողությունները, դիտավորությամբ առողջությանը վնաս պատճառելը, ազատությունից ապօրինի զրկելը, դիտավորությամբ ֆիզիկական ուժեղ ցավ պատճառելը.\n\n2) սեռական բռնություն' Հայաստանի Հանրապետության քրեական օրենսգրքով նախատեսված՝ սեռական անձեռնմխելիության և սեռական ազատության դեմ ուղղված հանցագործությունները.",
+      "evidence_original_aligned": true
     },
     "2.2": {
       "id": "2.2",
       "indicator": "Protection order",
       "included": "Yes",
-      "evidence": "1. A person subjected or allegedly subjected to domestic violence, or with their consent, a support center, may apply to the court for a protection order.\n4. A protection order is issued for a period of up to 6 months and may be extended 2 times by a reasoned court decision based on an appropriate application justifying its necessity, each time for a maximum period of up to 3 months.\n14. Non-compliance by the person who committed violence in the family with the requirements of the urgent intervention decision results in liability provided for by law.",
-      "rationale": "The text provides a protection order mechanism: it specifies who may apply (victim or support center; also relatives/guardians for minors/incompetent persons), the issuing authority (court), and the duration (up to 6 months with possible extensions). It also states that non-compliance with an urgent intervention decision results in liability provided by law, indicating a consequence for breach within the protective-order system described.",
+      "evidence": "1. A person subjected or allegedly subjected to domestic violence, or with their consent, the support center, may apply to the court for a protection order.\n4. A protection order is issued for a period of up to 6 months and may be extended 2 times by a reasoned decision of the court on the basis of an appropriate application justifying its necessity, each time for a maximum period of up to 3 months.\n11. Failure of the perpetrator of domestic violence to comply with the requirements of the protection order gives rise to liability provided for by law.",
+      "rationale": "The text specifies who may apply for a protection order (victim/alleged victim or support center with consent), identifies the issuing authority (court), provides the duration and extension rules, and states that failure to comply triggers liability provided by law, satisfying the required elements for a substantive protection/restraining order mechanism.",
       "coverage": "Substantive",
-      "confidence": 0.86,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.92
       },
-      "coverage_confidence": 0.62,
+      "coverage_confidence": 0.86,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.62
+        "verbalized": 0.86
       },
       "evidence_verified": true,
-      "evidence_original": "1. Պաշտպանական որոշման համար դատարան կարող է դիմել ընտանիքում բռնության ենթարկված կամ ենթադրաբար ենթարկված անձը կամ նրա համաձայնությամբ' աջակցության կենտրոնը: Եթե ընտանիքում բռնության ենթարկվածն անչափահաս կամ դատական կարգով անգործունակ կամ սահմանափակ գործունակ ճանաչված անձ է, ապա պաշտպանական որոշման համար դատարան կարող են դիմել նրա մերձավոր ազգականները, օրինական ներկայացուցիչը և խնամակալության ու հոգաբարձության մարմինը:\n\n4. Պաշտպանական որոշումը կայացվում է մինչև 6 ամիս ժամկետով և կարող է դրա անհրաժեշտությունը հիմնավորող համապատասխան դիմումի հիման վրա դատարանի պատճառաբանված որոշմամբ 2 անգամ երկարաձգվել' յուրաքանչյուր անգամ առավելագույնը մինչև 3 ամիս ժամկետով:\n\n14. Անհետաձգելի միջամտության որոշման պահանջներն ընտանիքում բռնություն գործադրած անձի կողմից չկատարելն առաջացնում է օրենքով նախատեսված պատասխանատվություն:",
+      "evidence_original": "1. Պաշտպանական որոշման համար դատարան կարող է դիմել ընտանիքում բռնության ենթարկված կամ ենթադրաբար ենթարկված անձը կամ նրա համաձայնությամբ' աջակցության կենտրոնը: Եթե ընտանիքում բռնության ենթարկված անչափահաս կամ դատական կարգով անգործունակ կամ սահմանափակ գործունակ ճանաչված անձ է, ապա պաշտպանական որոշման համար դատարան կարող են դիմել նրա մերձավոր ազգականները, օրինական ներկայացուցիչը և խնամակալության ու հոգաբարձության մարմինը:\n\n4. Պաշտպանական որոշումը կայացվում է մինչև 6 ամիս ժամկետով և կարող է դրա անհրաժեշտությունը հիմնավորող համապատասխան դիմումի հիման վրա դատարանի պատճառաբանված որոշմամբ 2 անգամ երկարաձգվել' յուրաքանչյուր անգամ առավելագույնը մինչև 3 ամիս ժամկետով:\n\n11. Պաշտպանական որոշման պահանջներն ընտանիքում բռնություն գործադրած անձի կողմից չկատարելն առաջացնում է օրենքով նախատեսված պատասխանատվություն:",
       "evidence_original_aligned": true
     },
     "2.3": {
@@ -260,17 +262,17 @@
       "indicator": "Specialised service unit for victims of VAW in police offices",
       "included": "Yes",
       "evidence": "1) ensures the operation of a specialized subdivision in the field of prevention of domestic violence and protection of persons subjected to domestic violence.",
-      "rationale": "An operative provision requires the police to ensure the operation of a “specialized subdivision” in the field of prevention of domestic violence and protection of persons subjected to domestic violence, which constitutes a designated unit/division with a defined mandate to handle such cases.",
+      "rationale": "The framework mandates that police ensure the operation of a “specialized subdivision” in the field of prevention of domestic violence and protection of persons subjected to domestic violence, which constitutes a designated unit/division within police services with a defined mandate relevant to VAW/domestic violence cases.",
       "coverage": "Substantive",
-      "confidence": 0.93,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.9
       },
-      "coverage_confidence": 0.9,
+      "coverage_confidence": 0.84,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.84
       },
       "evidence_verified": true,
       "evidence_original": "1) ապահովում է ընտանիքում բռնության կանխարգելման և ընտանիքում բռնության ենթարկված անձանց պաշտպանության բնագավառում մասնագիտացված ստորաբաժանման գործունեությունը: Մասնագիտացված ստորաբաժանման հատուկ համազգեստը սահմանում է Կառավարությունը, իսկ վերապատրաստման կարգը և գործունեության այլ առանձնահատկությունները՝ ոստիկանության պետը.",
@@ -281,12 +283,12 @@
       "indicator": "Specialised court",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences describe applications to the court for protection orders and general principles such as accessibility of justice, but they do not designate any specialised court/chamber/judicial officer or any expedited/specialised judicial procedure for VAW cases.",
+      "rationale": "While the framework provides for court-issued protection orders and references ordinary procedures (e.g., Civil Procedure Code), none of the provided sentences designate a specialised court/chamber, specialised judicial officer, or expedited/specialised judicial procedure specifically for VAW cases.",
       "coverage": null,
-      "confidence": 0.83,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.83
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -300,7 +302,7 @@
       "indicator": "Marital rape / spousal exemption",
       "included": "No",
       "evidence": null,
-      "rationale": "The sentences describe domestic violence occurring between family members and define “sexual violence” as crimes against sexual integrity/freedom under the Criminal Code, but they do not expressly criminalise rape/sexual assault within marriage, state that spousal status is not a defence, or otherwise remove a marital exemption. Under the coding rules, general references to sexual violence are insufficient without explicit applicability to spouses/intimate partners.",
+      "rationale": "The provided sentences define domestic violence to include sexual violence and refer generally to crimes under the Criminal Code, but they do not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption. Under the coding rules, such general references are insufficient to code Yes.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -318,13 +320,13 @@
       "id": "3.1",
       "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
       "included": "Yes",
-      "evidence": "2. The Council for the Prevention of Domestic Violence operates under the head of the Authorized Body, which submits to him/her recommendations on the state strategy in the field of prevention of domestic violence, programs arising therefrom, legislative reforms, public awareness measures and other issues.\nThe Council includes in equal numbers:\n1) representatives of republican executive authorities, police, Investigative Committee of the Republic of Armenia, prosecution;",
-      "rationale": "The framework establishes a formal multi-stakeholder coordination mechanism: a Council for the Prevention of Domestic Violence operating under the head of the Authorized Body, with defined membership including multiple state agencies (e.g., executive authorities, police, Investigative Committee, prosecution) and other actors. This constitutes an institutional coordination mechanism across agencies/sectors to support implementation.",
+      "evidence": "2. The Council for the Prevention of Domestic Violence operates under the head of the Authorized Body, which submits proposals to him/her on the state strategy in the field of prevention of domestic violence, programs arising therefrom, legislative reforms, public awareness measures and other issues.",
+      "rationale": "The framework establishes a formal multi-stakeholder coordination mechanism by creating a Council for the Prevention of Domestic Violence operating under the head of the Authorized Body, which functions as an institutional forum involving multiple agencies and other actors.",
       "coverage": "Substantive",
-      "confidence": 0.93,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.95
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -332,25 +334,25 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "2. Լիազոր մարմնի ղեկավարին կից գործում է Ընտանիքում բռնության կանխարգելման խորհուրդը, որը նրան առաջարկություններ է ներկայացնում ընտանիքում բռնության կանխարգելման բնագավառում պետական ռազմավարության, դրանից բխող ծրագրերի, օրենսդրական բարեփոխումների, հանրության իրազեկման միջոցառումների և այլ հարցերի վերաբերյալ: Խորհրդի անդամներն իրենց գործունեությունն իրականացնում են հասարակական հիմունքներով: Խորհրդի կազմում հավասար թվով ընդգրկվում են՝\n\n1) հանրապետական գործադիր իշխանության, ոստիկանության, Հայաստանի Հանրապետության քննչական կոմիտեի, դատախազության ներկայացուցիչներ.",
+      "evidence_original": "2. Լիազոր մարմնի ղեկավարին կից գործում է Ընտանիքում բռնության կանխարգելման խորհուրդը, որը նրան առաջարկություններ է ներկայացնում ընտանիքում բռնության կանխարգելման բնագավառում պետական ռազմավարության, դրանից բխող ծրագրերի, օրենսդրական բարեփոխումների, հանրության իրազեկման միջոցառումների և այլ հարցերի վերաբերյալ: Խորհրդի անդամներն իրենց գործունեությունն իրականացնում են հասարակական հիմունքներով: Խորհրդի կազմում հավասար թվով ընդգրկվում են՝",
       "evidence_original_aligned": true
     },
     "3.2": {
       "id": "3.2",
       "indicator": "Data collection or information system",
       "included": "Yes",
-      "evidence": "2) implements centralized registration of cases of domestic violence in the manner established by government decision, including data provided by the police, investigative committee, special investigative service, prosecution and Judicial Department of the Republic of Armenia, as well as support centers not registered by the latter, guardianship and trusteeship bodies, authorized republican executive bodies in the fields of healthcare and education, and maintains statistics on their progress, as well as annual publication of such statistics on its official website;",
-      "rationale": "The framework assigns the Authorized Body responsibility to implement centralized registration of domestic violence cases, including data from multiple agencies, and to maintain and publish statistics. This is an explicit duty to collect/manage/report case data.",
+      "evidence": "2) maintains centralized registration of cases of domestic violence in the manner established by government decision, including data provided by the police, the investigative committee, the special investigative service, the prosecutor's office and the Judicial Department of the Republic of Armenia, as well as support centers not registered by the latter, guardianship and trusteeship bodies, authorized republican executive bodies in the fields of health care and education, and maintains statistics on their progress, as well as annual publication of such statistics on its official website;",
+      "rationale": "The framework assigns the Authorized Body responsibility to maintain a centralized registration of domestic violence cases, including receiving data from multiple entities and maintaining/publishing statistics, which constitutes an explicit data collection and management function.",
       "coverage": "Substantive",
-      "confidence": 0.95,
+      "confidence": 0.97,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.97
       },
-      "coverage_confidence": 0.92,
+      "coverage_confidence": 0.93,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.93
       },
       "evidence_verified": true,
       "evidence_original": "2) իրականացնում է ընտանիքում բռնության դեպքերի կենտրոնացված հաշվառում՝ կառավարության որոշմամբ սահմանված կարգով՝ ընդգրկելով ինչպես ոստիկանության, քննչական կոմիտեի, հատուկ քննչական ծառայության, դատախազության և Հայաստանի Հանրապետության դատական դեպարտամենտի, այնպես էլ վերջիններիս չգրանցած աջակցության կենտրոնների, խնամակալության և հոգաբարձության մարմինների, առողջապահության և կրթության բնագավառներում լիազոր հանրապետական գործադիր մարմինների տրամադրած տվյալները, և դրանց ընթացքի վերաբերյալ վիճակագրության վարում, ինչպես նաև այդ վիճակագրության ամենամյա հրապարակում իր պաշտոնական կայքում.",
@@ -361,12 +363,12 @@
       "indicator": "Gender mainstreaming institutionalisation",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences include general principles such as equality and non-discrimination, and institutional arrangements for domestic violence prevention/response, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, working groups, or mainstreaming requirements in planning/budgeting).",
+      "rationale": "The candidate sentences include general principles such as equal rights and non-discrimination and describe institutional bodies and functions, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal points, or mainstreaming in planning/budgeting).",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -379,13 +381,13 @@
       "id": "3.4",
       "indicator": "Training and capacity building",
       "included": "Yes",
-      "evidence": "4) organizes periodic training of its relevant officers on prevention of domestic violence and protection of persons subjected to domestic violence, and also ensures the participation of its relevant officers in training organized by other bodies and organizations;\n3) conducts periodic trainings in medical institutions on informing persons who have applied for medical assistance as a result of domestic violence about available psychological and other services, referring them to support centers.\n6) periodically organizes training of staff of support centers and shelters http://www.arlis.am/DocumentView.aspx?",
-      "rationale": "The framework explicitly provides for periodic trainings for implementing personnel: police officers, medical institution staff, and staff of support centers and shelters. These are direct training/capacity-building provisions for service providers and implementing agencies.",
+      "evidence": "4) organizes periodic retraining of its relevant officers on the prevention of domestic violence and protection of persons subjected to domestic violence, as well as ensures the participation of its relevant officers in retraining organized by other bodies and organizations;",
+      "rationale": "The framework explicitly provides for training/capacity building by requiring the police to organize periodic retraining of relevant officers on prevention and protection related to domestic violence (implementing personnel).",
       "coverage": "Substantive",
-      "confidence": 0.94,
+      "confidence": 0.96,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.94
+        "verbalized": 0.96
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -393,141 +395,74 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "4) կազմակերպում է իր համապատասխան ծառայողների' ընտանիքում բռնության կանխարգելման և ընտանիքում բռնության ենթարկված անձանց պաշտպանության վերաբերյալ պարբերական վերապատրաստումներ, ինչպես նաև ապահովում է այլ մարմինների և կազմակերպությունների կողմից կազմակերպվող վերապատրաստումներին իր համապատասխան ծառայողների մասնակցությունը.\n\n3) բժշկական հաստատություններում պարբերական վերապատրաստումներ է իրականացնում ընտանիքում բռնության արդյունքում բժշկական օգնության դիմած անձանց հասանելի հոգեբանական և այլ ծառայությունների մասին տեղեկացնելու, նրանց աջակցության կենտրոններ ուղղորդելու վերաբերյալ:\n\n6) պարբերաբար կազմակերպում է աջակցության կենտրոնների և ապաստարանների աշխատակիցների http://www.arlis.am/DocumentView.aspx?",
+      "evidence_original": "4) կազմակերպում է իր համապատասխան ծառայողների' ընտանիքում բռնության կանխարգելման և ընտանիքում բռնության ենթարկված անձանց պաշտպանության վերաբերյալ պարբերական վերապատրաստումներ, ինչպես նաև ապահովում է այլ մարմինների և կազմակերպությունների կողմից կազմակերպվող վերապատրաստումներին իր համապատասխան ծառայողների մասնակցությունը.",
       "evidence_original_aligned": true
     },
     "3.5": {
       "id": "3.5",
       "indicator": "Monitoring and evaluation",
-      "included": "Yes",
-      "evidence": "4) monitors the compliance by shelters with the requirements for the shelter and its staff established by the Government, and also carries out certification of the provision of social services through a shelter to persons subjected to domestic violence by non-commercial legal entities, in the manner established by the Government;",
-      "rationale": "The framework designates the Authorized Body to monitor compliance by shelters with government-established requirements and to supervise shelter activities (including use of financial resources). This is a specific monitoring mechanism tied to service delivery under the domestic violence response system.",
-      "coverage": "Substantive",
-      "confidence": 0.72,
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions monitoring within preventive registration and supervision over compliance with orders, it does not establish monitoring and evaluation of overall policy implementation or service delivery (no M&E mechanism/process for implementation assessment is specified).",
+      "coverage": null,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.78
       },
-      "coverage_confidence": 0.66,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.66
-      },
-      "evidence_verified": true,
-      "evidence_original": "4) վերահսկում է ապաստարանների կողմից Կառավարության սահմանած՝ ապաստարանին և դրա անձնակազմին ներկայացվող պահանջների պահպանումը, ինչպես նաև իրականացնում է ոչ առևտրային իրավաբանական անձանց կողմից ընտանիքում բռնության ենթարկվածներին ապաստարանի միջոցով սոցիալական ծառայություններ տրամադրվելու հավաստագրում՝ Կառավարության սահմանած կարգով.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "3.6": {
       "id": "3.6",
       "indicator": "National budget allocation",
-      "included": "Yes",
-      "evidence": "The account funds are formed from state budget allocations, donations from natural and legal persons, and funds received from other sources not prohibited by law;\nFinancing of support centers and shelters is carried out at the expense of their founders' resources, in cases established by this law and the legislation of the Republic of Armenia from the state budget, as well as other sources of financing not prohibited by law.",
-      "rationale": "The framework establishes financing arrangements: an assistance account whose funds are formed from state budget allocations (among other sources), and provisions that financing of support centers and shelters can come from the state budget in cases established by law. These provisions address funding sources for implementation, though they do not clearly impose a binding obligation to allocate a specific budget amount.",
-      "coverage": "Referenced only",
-      "confidence": 0.67,
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited financing provision states that support centers and shelters may be financed from founders’ funds and, in cases established by law, from the state budget, but it does not create a binding requirement to allocate national budget funding for implementation; it describes possible sources rather than mandating an allocation.",
+      "coverage": null,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.67
+        "verbalized": 0.74
       },
-      "coverage_confidence": 0.55,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.55
-      },
-      "evidence_verified": true,
-      "evidence_original": "8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.\n\nԱջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին: ԳԳ ԼԼ ՈՈՒՒ ԽԽ 44",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "4.1": {
       "id": "4.1",
       "indicator": "Integrated service unit for VAW",
       "included": "Yes",
-      "evidence": "2) organizes the provision of necessary and free psychological and http://www.arlis.am/DocumentView.aspx?\nDocID=118672 11/13 legal assistance and other necessary social services to persons subjected to domestic violence;",
-      "rationale": "The law establishes a dedicated victim-support mechanism (“support center”) that organizes multiple services for persons subjected to domestic violence, including psychological and legal assistance and other social services, indicating an integrated service mechanism rather than isolated services.",
+      "evidence": "6) special structures providing support to persons subjected to domestic violence:\n2) organizes the provision of necessary and immediate psychological and legal assistance and other necessary social services to those subjected to domestic violence.",
+      "rationale": "The law recognises dedicated victim-support structures (support centers and shelters) and assigns them functions that combine multiple services (e.g., psychological and legal assistance and other social services), which constitutes an integrated/multiservice mechanism for persons subjected to domestic violence (including women).",
       "coverage": "Substantive",
-      "confidence": 0.83,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.83
-      },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
         "verbalized": 0.78
       },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
       "evidence_verified": true,
-      "evidence_original": "2) կազմակերպում է ընտանիքում բռնության ենթարկվածներին անհրաժեշտ և անհատույց հոգեբանական և http://www.arlis.am/DocumentView.aspx?\n\nDocID=118672 11/13 իրավաբանական օգնության և այլ անհրաժեշտ սոցիալական ծառայությունների տրամադրումը.",
+      "evidence_original": "6) ընտանիքում բռնության ենթարկվածներին աջակցություն ցույց տվող հատուկ կառույցները՝ ա.\n\n2) կազմակերպում է ընտանիքում բռնության ենթարկվածներին անհրաժեշտ և անհատույց հոգեբանական և իրավաբանական օգնության և այլ անհրաժեշտ սոցիալական ծառայությունների տրամադրումը.",
       "evidence_original_aligned": true
     },
     "4.2": {
       "id": "4.2",
       "indicator": "Reporting/hotline service",
       "included": "Yes",
-      "evidence": "7) regularly publishes in a manner accessible to the public a list of means of communication (including telephone numbers of the free \"Hot Line\" service intended for persons subjected to domestic violence, which support centers are required to have) through which persons subjected to domestic violence, their family members and other persons can immediately contact an employee of a support center or a relevant specialist engaged by the center and receive necessary immediate assistance, and in the case of persons with disabilities, also assistance accessible to them;",
-      "rationale": "The framework provides for a free hotline service intended for persons subjected to domestic violence, with published contact means enabling victims and others to immediately contact support center staff/specialists for immediate assistance.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "7) հանրության համար հասանելի կերպով պարբերաբար հրապարակում է կապի այն միջոցների ցանկը (ներառյալ՝ ընտանիքում բռնության ենթարկվածների համար նախատեսված անվճար «Թեժ գիծ» ծառայության հեռախոսահամարները, որոնք աջակցության կենտրոնները պարտավոր են ունենալ), որոնցով ընտանիքում բռնության ենթարկվածները, նրանց ընտանիքի անդամները և այլ անձինք կարող են անհապաղ կապվել աջակցության կենտրոնների աշխատողի կամ կենտրոնի կողմից ներգրավված համապատասխան մասնագետի հետ և ստանալ անհրաժեշտ անհատույց, իսկ հաշմանդամություն ունեցող անձանց դեպքում՝ նաև նրանց համար մատչելի օգնություն.",
-      "evidence_original_aligned": true
-    },
-    "4.3": {
-      "id": "4.3",
-      "indicator": "Safety/protection shelter",
-      "included": "Yes",
-      "evidence": "The State undertakes necessary measures to ensure the availability and operation of shelters.\n5. Persons subjected to domestic violence, upon their application, together with persons under their care (hereinafter referred to as beneficiaries), may be placed in a shelter if there is a reasonable assumption regarding the danger of repetition or continuation of violence.",
-      "rationale": "The law explicitly provides for shelters and mandates state measures to ensure their availability and operation, and allows persons subjected to domestic violence to be placed in a shelter upon application under specified risk conditions.",
-      "coverage": "Substantive",
-      "confidence": 0.92,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.92
-      },
-      "coverage_confidence": 0.92,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.92
-      },
-      "evidence_verified": true,
-      "evidence_original": "Պետությունն անհրաժեշտ միջոցներ է ձեռնարկում ապաստարանների առկայությունը և գործունեությունն ապահովելու ուղղությամբ: Ապաստարանը հիմնադրվում է Լիազոր մարմնի, տեղական ինքնակառավարման մարմնի հիմնած ոչ առևտրային կազմակերպության կամ այլ ոչ առևտրային իրավաբանական անձանց կողմից:\n\n5. Ընտանիքում բռնության ենթարկվածներն իրենց դիմումի դեպքում իրենց խնամքի տակ եղող անձանց հետ (այսուհետ՝ շահառուներ) կարող են ապաստարանում տեղավորվել, եթե առկա է բռնության կրկնման կամ շարունակման վտանգի վերաբերյալ հիմնավոր ենթադրություն: Ապաստարանում չեն կարող տեղավորվել երեխաներ՝ առանց առնվազն մեկ ծնողի կամ այլ օրինական ներկայացուցչի: Անձին ապաստարանում տեղավորելու վերաբերյալ որոշում կարող են կայացնել՝",
-      "evidence_original_aligned": true
-    },
-    "4.4": {
-      "id": "4.4",
-      "indicator": "Legal assistance",
-      "included": "Yes",
-      "evidence": "2) organizes the provision of necessary and free psychological and http://www.arlis.am/DocumentView.aspx?\nDocID=118672 11/13 legal assistance and other necessary social services to persons subjected to domestic violence;",
-      "rationale": "The support center is tasked with organizing provision of legal assistance (alongside psychological assistance) to persons subjected to domestic violence, establishing a legal assistance service within the victim-support mechanism.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.88,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.88
-      },
-      "evidence_verified": true,
-      "evidence_original": "2) կազմակերպում է ընտանիքում բռնության ենթարկվածներին անհրաժեշտ և անհատույց հոգեբանական և http://www.arlis.am/DocumentView.aspx?\n\nDocID=118672 11/13 իրավաբանական օգնության և այլ անհրաժեշտ սոցիալական ծառայությունների տրամադրումը.",
-      "evidence_original_aligned": true
-    },
-    "4.5": {
-      "id": "4.5",
-      "indicator": "Health/medical services",
-      "included": "Yes",
-      "evidence": "1) ensures free primary medical care for persons subjected to domestic violence, establishes the procedure for recording information regarding persons who have applied for medical assistance as a result of domestic violence and the conditions for reporting cases of domestic violence to the police, the Investigative Committee of the Republic of Armenia or the prosecutor's office;",
-      "rationale": "The law assigns the healthcare authority responsibility to ensure free primary medical care for persons subjected to domestic violence and to establish procedures related to medical assistance sought due to domestic violence, directly linking health services to victims of violence.",
+      "evidence": "7) regularly publishes in a publicly accessible manner a list of means of communication (including toll-free \"hotline\" service telephone numbers for persons subjected to domestic violence, which support centers are obliged to have) by which persons subjected to domestic violence, their family members and other persons can immediately contact an employee of a support center or a relevant specialist engaged by the center and receive necessary round-the-clock, and in the case of persons with disabilities, also accessible assistance;",
+      "rationale": "The framework provides for toll-free hotline telephone numbers for persons subjected to domestic violence and describes them as means to immediately contact support center staff/specialists for round-the-clock assistance, which is an operative help-seeking mechanism.",
       "coverage": "Substantive",
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -540,6 +475,69 @@
         "verbalized": 0.86
       },
       "evidence_verified": true,
+      "evidence_original": "7) հանրության համար հասանելի կերպով պարբերաբար հրապարակում է կապի այն միջոցների ցանկը (ներառյալ ընտանիքում բռնության ենթարկվածների համար նախատեսված անվճար «Թեժ գիծ» ծառայության հեռախոսահամարները, որոնք աջակցության կենտրոնները պարտավոր են ունենալ), որոնցով ընտանիքում բռնության ենթարկվածները, նրանց ընտանիքի անդամները և այլ անձինք կարող են անհապաղ կապվել աջակցության կենտրոնների աշխատողի կամ կենտրոնի կողմից ներգրավված համապատասխան մասնագետի հետ և ստանալ անհրաժեշտ անհատույց, իսկ հաշմանդամություն ունեցող անձանց դեպքում' նաև նրանց համար մատչելի օգնություն.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. The State takes necessary measures towards ensuring the availability and operation of shelters.\n5. Persons subjected to domestic violence, upon their application, together with persons under their care (hereinafter referred to as beneficiaries), may be placed in a shelter if there is a reasonable assumption regarding the danger of repetition or continuation of violence.",
+      "rationale": "The law expressly provides for shelters, including state measures to ensure their availability/operation and the possibility for persons subjected to domestic violence to be placed in a shelter, meeting the requirement for accommodation-based protection.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Պետությունն անհրաժեշտ միջոցներ է ձեռնարկում ապաստարանների առկայությունը և գործունեությունն ապահովելու ուղղությամբ: Ապաստարանը հիմնադրվում է Լիազոր մարմնի, տեղական ինքնակառավարման մարմնի հիմնած ոչ առևտրային կազմակերպության կամ այլ ոչ առևտրային իրավաբանական անձանց կողմից:\n\n5. Ընտանիքում բռնության ենթարկվածներն իրենց դիմումի դեպքում իրենց խնամքի տակ եղող անձանց հետ (այսուհետ՝ շահառուներ) կարող են ապաստարանում տեղավորվել, եթե առկա է բռնության կրկնման կամ շարունակման վտանգի վերաբերյալ հիմնավոր ենթադրություն: Ապաստարանում չեն կարող տեղավորվել երեխաներ՝ առանց առնվազն մեկ ծնողի կամ այլ օրինական ներկայացուցչի: Անձին ապաստարանում տեղավորելու վերաբերյալ որոշում կարող են կայացնել",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "2) organizes the provision of necessary and immediate psychological and legal assistance and other necessary social services to those subjected to domestic violence.",
+      "rationale": "The support center is tasked to organize provision of immediate legal assistance (alongside psychological assistance and other social services) to persons subjected to domestic violence, which is an operative legal-assistance service mechanism for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "2) կազմակերպում է ընտանիքում բռնության ենթարկվածներին անհրաժեշտ և անհատույց հոգեբանական և իրավաբանական օգնության և այլ անհրաժեշտ սոցիալական ծառայությունների տրամադրումը.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "1) ensures immediate primary medical care for persons subjected to domestic violence, establishes the procedure for recording information regarding persons who have applied for medical assistance as a result of domestic violence and the conditions for reporting to the police, the Investigative Committee of the Republic of Armenia or the prosecutor's office regarding cases of domestic violence.",
+      "rationale": "The healthcare authority is assigned responsibility to ensure immediate primary medical care for persons subjected to domestic violence and to establish related procedures, which is an explicit violence-linked health service obligation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
       "evidence_original": "1) ապահովում է ընտանիքում բռնության ենթարկված անձանց համար անհատույց առաջնային բժշկական օգնություն, սահմանում է ընտանիքում բռնության արդյունքում բժշկական օգնության դիմած անձանց վերաբերյալ տեղեկության գրանցման կարգը և ընտանիքում բռնության դեպքերի վերաբերյալ ոստիկանությանը, Հայաստանի Հանրապետության քննչական կոմիտեին կամ դատախազությանը հայտնելու պայմանները.",
       "evidence_original_aligned": true
     },
@@ -547,21 +545,21 @@
       "id": "4.6",
       "indicator": "Psychosocial counselling services",
       "included": "Yes",
-      "evidence": "5) in accordance with the procedure established by the Authorized Body, organizes the rehabilitation of perpetrators of domestic violence, including, after receiving copies of warning and urgent intervention orders, as soon as possible, offers the perpetrator of domestic violence to receive appropriate support that is part of the rehabilitation program and participate in certain activities;\n6) after receiving copies of warning and urgent intervention orders, as soon as possible, offers the provision of psychological support to the person subjected to domestic violence;",
-      "rationale": "The support center is required to offer psychological support to persons subjected to domestic violence and includes psychological support within its service functions, meeting the criterion for psychosocial/psychological support services for victims.",
+      "evidence": "2) organizes the provision of necessary and immediate psychological and legal assistance and other necessary social services to those subjected to domestic violence.\n6) after receiving copies of warning and urgent intervention decisions, as soon as possible, offers psychological support to the person subjected to domestic violence.",
+      "rationale": "The support center must organize immediate psychological assistance and also offer psychological support to persons subjected to domestic violence, which constitutes psychosocial/psychological support services for victims.",
       "coverage": "Substantive",
-      "confidence": 0.88,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.92
       },
-      "coverage_confidence": 0.85,
+      "coverage_confidence": 0.88,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.88
       },
       "evidence_verified": true,
-      "evidence_original": "5) Լիազոր մարմնի սահմանած կարգի համաձայն՝ կազմակերպում է ընտանիքում բռնություն գործադրած անձանց ռեաբիլիտացիան, այդ թվում՝ նախազգուշացման և անհետաձգելի միջամտության որոշումների պատճեններն ստանալուց հետո հնարավորին չափ սեղմ ժամկետում ընտանիքում բռնություն գործադրած անձին առաջարկում է ստանալ ռեաբիլիտացիոն ծրագրի մաս կազմող համապատասխան աջակցություն և մասնակցել որոշակի միջոցառումների.\n\n6) նախազգուշացման և անհետաձգելի միջամտության որոշումների պատճեններն ստանալուց հետո հնարավորին չափ սեղմ ժամկետում ընտանիքում բռնության ենթարկվածին առաջարկում է հոգեբանական աջակցության տրամադրում.",
+      "evidence_original": "2) կազմակերպում է ընտանիքում բռնության ենթարկվածներին անհրաժեշտ և անհատույց հոգեբանական և իրավաբանական օգնության և այլ անհրաժեշտ սոցիալական ծառայությունների տրամադրումը.\n\n6) նախազգուշացման և անհետաձգելի միջամտության որոշումների պատճեններն ստանալուց հետո հնարավորին չափ սեղմ ժամկետում ընտանիքում բռնության ենթարկվածին առաջարկում է հոգեբանական աջակցության տրամադրում.",
       "evidence_original_aligned": true
     },
     "4.7": {
@@ -569,7 +567,7 @@
       "indicator": "Religious/spiritual counselling",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences mention religious leaders, spiritual counselling, pastoral care, or any faith-based support service for victims/survivors of violence.",
+      "rationale": "None of the provided sentences mention religious leaders, faith-based institutions, or spiritual counselling/support services for victims; the text focuses on social, legal, psychological, medical, and shelter services.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -587,18 +585,18 @@
       "id": "4.8",
       "indicator": "Recovery and support for victims",
       "included": "Yes",
-      "evidence": "8) assists persons subjected to domestic violence in matters of employment and receiving social assistance from the state or relevant organizations;",
-      "rationale": "The support center is tasked with assisting persons subjected to domestic violence with employment and receiving social assistance, which constitutes longer-term recovery/reintegration support beyond immediate protection.",
+      "evidence": "8) assists persons subjected to domestic violence in matters of employment and receiving social support from the state or relevant organizations.",
+      "rationale": "The support center is tasked with assisting persons subjected to domestic violence with employment and receiving social support from the state or relevant organizations, which is a longer-term recovery/reintegration support measure beyond immediate protection.",
       "coverage": "Substantive",
-      "confidence": 0.78,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.84
       },
-      "coverage_confidence": 0.72,
+      "coverage_confidence": 0.74,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.74
       },
       "evidence_verified": true,
       "evidence_original": "8) ընտանիքում բռնության ենթարկվածներին աջակցում է աշխատանքի տեղավորման և պետությունից կամ համապատասխան կազմակերպություններից սոցիալական աջակցություն ստանալու հարցերում.",
@@ -608,53 +606,55 @@
       "id": "4.9",
       "indicator": "Perpetrator programmes",
       "included": "Yes",
-      "evidence": "8) rehabilitation program: comprehensive program of measures aimed at preventing the person who committed violence from committing violence again through providing psychological and social support, health recovery, and liberation from harmful habits (alcoholism, drug addiction, substance abuse, gambling addiction).\n8) to impose an obligation on the person who committed domestic violence to undergo a rehabilitation program.",
-      "rationale": "The law defines a rehabilitation program aimed at preventing reoffending by perpetrators through psychological and social support and related measures, and provides for imposing an obligation on the perpetrator to undergo a rehabilitation program via a protection order.",
+      "evidence": "8) to impose an obligation on the perpetrator of domestic violence to undergo a rehabilitation program.\n8) rehabilitation program - a comprehensive program of measures aimed at preventing the re-commission of violence by a person who committed violence through the provision of psychological and social assistance, health restoration, and liberation from harmful habits (alcoholism, drug addiction, substance abuse, gambling addiction).",
+      "rationale": "The framework includes a defined rehabilitation program aimed at preventing re-commission of violence by perpetrators and allows a protection order to impose an obligation on the perpetrator to undergo such a rehabilitation program, establishing perpetrator-focused intervention/behaviour-change programming.",
       "coverage": "Substantive",
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
       },
-      "coverage_confidence": 0.88,
+      "coverage_confidence": 0.86,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.86
       },
       "evidence_verified": true,
-      "evidence_original": "8) ռեաբիլիտացիոն ծրագիր՝ համալիր միջոցառումների ծրագիր, որն ուղղված է բռնություն գործադրած անձին հոգեբանական և սոցիալական աջակցության տրամադրման, առողջության վերականգնման, վնասակար սովորույթներից (ալկոհոլամոլություն, թմրամոլություն, թունամոլություն, խաղամոլություն) ձերբազատման միջոցով նրա կողմից կրկին բռնություն գործադրելու կանխմանը:\n\n8) ընտանիքում բռնություն գործադրած անձի վրա դնել պարտականություն անցնելու ռեաբիլիտացիոն ծրագիր:",
+      "evidence_original": "8) ընտանիքում բռնություն գործադրած անձի վրա դնել պարտականություն անցնելու ռեսբիլիտացիոն ծրագիր:\n\n8) ռեսբիլիտացիոն ծրագիր՝ համալիր միջոցառումների ծրագիր, որն ուղղված է բռնություն գործադրած անձին հոգեբանական և սոցիալական աջակցության տրամադրման, առողջության վերականգնման, վնասակար սովորույթներից (ալկոհոլամոլություն, թմրամոլություն, թունամոլություն, խաղամոլություն) ձերբազատման միջոցով նրա կողմից կրկին բռնություն գործադրելու կանխմանը:",
       "evidence_original_aligned": true
     },
     "5.1": {
       "id": "5.1",
       "indicator": "Information and education about VAW",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited provisions address domestic violence generally (e.g., public awareness in the field of domestic violence; training of teachers/educators and inclusion of materials on the nature/impact of domestic violence). None of the candidate sentences explicitly direct information/education/awareness activities at violence against women or gender-based violence specifically, as required by the criterion.",
-      "coverage": null,
+      "included": "Yes",
+      "evidence": "The mentioned bodies also participate in public awareness in the mentioned field, implementation of measures aimed at providing social and material support to persons subjected to domestic violence.\n2) for the purpose of preventing domestic violence, reviews educational programs and excludes manifestations of encouragement of domestic violence in textbooks and educational materials, as well as includes in educational programs materials on the nature of domestic violence, its impact on the family and society, and values in the traditional family.",
+      "rationale": "The text includes operative provisions requiring public awareness activities in the field of domestic violence and requiring education authorities to review curricula/textbooks and include materials on the nature and impacts of domestic violence explicitly for prevention purposes. These are information/education measures explicitly linked to preventing domestic violence (a form of violence that can include violence against women).",
+      "coverage": "Substantive",
       "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Պետական և տեղական ինքնակառավարման մարմիններ իրենց լիազորությունների շրջանակներում աջակցում են ընտանիքում բռնության դեմ պայքարին և այդ բնագավառում համագործակցում են Լիազոր մարմնի հետ: Նշված մարմինները նաև մասնակցում են նշված բնագավառում հանրության իրազեկմանը, ընտանիքում բռնության ենթարկվածներին սոցիալական և նյութական աջակցություն ցուցաբերելուն ուղղված միջոցառումների իրականացմանը:\n\n2) ընտանիքում բռնության կանխարգելման նպատակով վերանայում է կրթական ծրագրերը և բացառում ընտանիքում բռնության խրախուսման դրսևորումները դասագրքերում և կրթական նյութերում, ինչպես նաև կրթական ծրագրերում ընդգրկում է նյութեր ընտանիքում բռնության բնույթի, ընտանիքի և հանրության վրա դրա ազդեցության և ավանդական ընտանիքում արժեքների մասին:",
+      "evidence_original_aligned": true
     },
     "5.2": {
       "id": "5.2",
       "indicator": "Information and education about gender equality",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences include a general principle of “ensuring equality and prohibition of discrimination” and prevention/education measures focused on domestic violence (e.g., training teachers; revising curricula to exclude encouragement of domestic violence). They do not provide education/awareness activities specifically about gender equality or women’s rights, nor do they explicitly link such gender-equality education to preventing violence against women.",
+      "rationale": "While the law lists “ensuring equal rights and prohibition of discrimination” as a guiding principle, the candidate sentences do not provide any operative requirement for information/education/awareness activities specifically about gender equality or women’s rights, nor do they explicitly link such gender-equality education to preventing violence against women. The education-related provisions shown focus on domestic violence content rather than gender equality/women’s rights.",
       "coverage": null,
-      "confidence": 0.84,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.84
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -668,12 +668,12 @@
       "indicator": "Information and education about VAW laws and policies",
       "included": "No",
       "evidence": null,
-      "rationale": "Some provisions involve informing applicants about their rights and means of protection, and raising public awareness in the field of domestic violence. However, the candidate sentences do not specify dissemination/education about laws or policies concerning violence against women (or even explicitly about domestic-violence laws/policies as such). The information described is service-oriented (rights/services) rather than public legal-awareness about VAW laws/policies, so the criterion is not met.",
+      "rationale": "The candidate sentences include public awareness “in the mentioned field” (domestic violence) and informing victims about their rights and available services/protection measures, but they do not specify dissemination or education about laws/policies/legal protections as such (e.g., public legal-awareness about the domestic violence law or VAW legal framework). The provisions are framed as service information to applicants rather than public education about laws/policies.",
       "coverage": null,
-      "confidence": 0.67,
+      "confidence": 0.7,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.67
+        "verbalized": 0.7
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -686,18 +686,18 @@
       "id": "5.4",
       "indicator": "Prevention through education and improving the quality of education",
       "included": "Yes",
-      "evidence": "1) periodically conducts training with teachers and educators on their role in the field of prevention of domestic violence, the procedure for reporting cases of domestic violence to competent authorities;\n2) for the purpose of preventing domestic violence, reviews educational programs and excludes manifestations of encouragement of domestic violence in textbooks and educational materials, and also includes in educational programs materials on the nature of domestic violence, its impact on family and society, and values in the traditional family.",
-      "rationale": "The cited sentences assign responsibilities to the education authority to conduct trainings with teachers/educators on their role in prevention and to review educational programs/materials (including excluding encouragement of domestic violence and including materials on the nature/impact of domestic violence) explicitly “for the purpose of preventing domestic violence,” which constitutes an education/curriculum-based prevention measure.",
+      "evidence": "1) regularly conducts retraining with teachers and educators on their role in the field of prevention of domestic violence, the procedure for reporting cases of domestic violence to competent authorities;\n2) for the purpose of preventing domestic violence, reviews educational programs and excludes manifestations of encouragement of domestic violence in textbooks and educational materials, as well as includes in educational programs materials on the nature of domestic violence, its impact on the family and society, and values in the traditional family.",
+      "rationale": "The law assigns the education authority responsibilities in the field of prevention of domestic violence, including retraining teachers/educators and reviewing educational programs and materials to remove encouragement of domestic violence and to include materials on domestic violence and its impacts explicitly “for the purpose of preventing domestic violence.” This explicitly identifies curricula/education-system measures as prevention.",
       "coverage": "Substantive",
-      "confidence": 0.9,
+      "confidence": 0.88,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.88
       },
-      "coverage_confidence": 0.9,
+      "coverage_confidence": 0.86,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.86
       },
       "evidence_verified": true,
       "evidence_original": "1) ուսուցիչների և դաստիարակների հետ պարբերաբար անցկացնում է ընտանիքում բռնության կանխարգելման բնագավառում նրանց դերի, ընտանիքում բռնության դեպքերի մասին իրավասու մարմիններին հայտնելու կարգի վերաբերյալ վերապատրաստումներ.\n\n2) ընտանիքում բռնության կանխարգելման նպատակով վերանայում է կրթական ծրագրերը և բացառում ընտանիքում բռնության խրախուսման դրսևորումները դասագրքերում և կրթական նյութերում, ինչպես նաև կրթական ծրագրերում ընդգրկում է նյութեր ընտանիքում բռնության բնույթի, ընտանիքի և հանրության վրա դրա ազդեցության և ավանդական ընտանիքում արժեքների մասին:",
@@ -708,12 +708,12 @@
       "indicator": "Engagement of men and boys",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss domestic-violence prevention generally, including public awareness and training, and include measures for perpetrators and minors, but none explicitly target men or boys for engagement as a prevention strategy (e.g., programmes aimed at men/boys, masculinity/gender-norm change among men/boys).",
+      "rationale": "None of the candidate sentences establish prevention activities specifically targeting or engaging men and boys (e.g., programmes to change masculinities/gender norms among men/boys). The text discusses general prevention structures, education-sector actions, and rehabilitation/monitoring, but not male- or boy-focused engagement for primary prevention of violence against women.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -726,13 +726,13 @@
       "id": "6.1",
       "indicator": "Engagement/collaboration with civil society organisations and NGOs",
       "included": "Yes",
-      "evidence": "DocID=118672 9/13, including in cooperation with public organizations in the field;\n2) representatives of public organizations;",
-      "rationale": "The law contains operative provisions requiring/authorising cooperation with public organizations (civil society) in domestic violence prevention, including cooperation in training and inclusion of public-organization representatives in a formal Council mechanism.",
+      "evidence": "2) representatives of public organizations;\nThe Council includes in equal numbers:",
+      "rationale": "The law creates an operative coordination mechanism (the Council for the Prevention of Domestic Violence) that includes representatives of public organizations, establishing formal participation of civil society in domestic-violence prevention policy/strategy processes.",
       "coverage": "Substantive",
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -740,7 +740,7 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "DocID=118672 9/13 վերապատրաստում, այդ թվում' ոլորտի հասարակական կազմակերպությունների հետ համագործակցությամբ.\n\n2) հասարակական կազմակերպությունների ներկայացուցիչներ.",
+      "evidence_original": "2) հասարակական կազմակերպությունների ներկայացուցիչներ.\n\n2. Լիազոր մարմնի ղեկավարին կից գործում է Ընտանիքում բռնության կանխարգելման խորհուրդը, որը նրան առաջարկություններ է ներկայացնում ընտանիքում բռնության կանխարգելման բնագավառում պետական ռազմավարության, դրանից բխող ծրագրերի, օրենսդրական բարեփոխումների, հանրության իրազեկման միջոցառումների և այլ հարցերի վերաբերյալ: Խորհրդի անդամներն իրենց գործունեությունն իրականացնում են հասարակական հիմունքներով: Խորհրդի կազմում հավասար թվով ընդգրկվում են՝",
       "evidence_original_aligned": true
     },
     "6.2": {
@@ -748,12 +748,12 @@
       "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference “traditional values” but do not establish or require engagement/collaboration with religious or traditional/cultural organisations or leaders in preventing or responding to domestic violence/VAW.",
+      "rationale": "The retrieved provisions reference “traditional values” as a principle, but do not establish or require engagement/collaboration with religious or traditional/cultural organisations or leaders in domestic violence prevention or response.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -766,21 +766,21 @@
       "id": "6.3",
       "indicator": "Engagement/collaboration with education institutions",
       "included": "Yes",
-      "evidence": "1) periodically conducts training with teachers and educators on their role in the field of prevention of domestic violence, the procedure for reporting cases of domestic violence to competent authorities;\n2) for the purpose of preventing domestic violence, reviews educational programs and excludes manifestations of encouragement of domestic violence in textbooks and educational materials, and also includes in educational programs materials on the nature of domestic violence, its impact on family and society, and values in the traditional family.",
-      "rationale": "The law assigns the education authority responsibilities that directly involve educational settings (teachers/educators and educational programs/materials) in domestic-violence prevention, indicating engagement with the education sector as part of prevention measures.",
+      "evidence": "1) regularly conducts retraining with teachers and educators on their role in the field of prevention of domestic violence, the procedure for reporting cases of domestic violence to competent authorities;",
+      "rationale": "The law assigns the education authority responsibility to conduct retraining with teachers and educators on their role in preventing domestic violence and reporting, which constitutes engagement with education institutions/actors in prevention and response.",
       "coverage": "Substantive",
-      "confidence": 0.75,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.75
+        "verbalized": 0.78
       },
-      "coverage_confidence": 0.7,
+      "coverage_confidence": 0.72,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.72
       },
       "evidence_verified": true,
-      "evidence_original": "1) ուսուցիչների և դաստիարակների հետ պարբերաբար անցկացնում է ընտանիքում բռնության կանխարգելման բնագավառում նրանց դերի, ընտանիքում բռնության դեպքերի մասին իրավասու մարմիններին հայտնելու կարգի վերաբերյալ վերապատրաստումներ.\n\n2) ընտանիքում բռնության կանխարգելման նպատակով վերանայում է կրթական ծրագրերը և բացառում ընտանիքում բռնության խրախուսման դրսևորումները դասագրքերում և կրթական նյութերում, ինչպես նաև կրթական ծրագրերում ընդգրկում է նյութեր ընտանիքում բռնության բնույթի, ընտանիքի և հանրության վրա դրա ազդեցության և ավանդական ընտանիքում արժեքների մասին:",
+      "evidence_original": "1) ուսուցիչների և դաստիարակների հետ պարբերաբար անցկացնում է ընտանիքում բռնության կանխարգելման բնագավառում նրանց դերի, ընտանիքում բռնության դեպքերի մասին իրավասու մարմիններին հայտնելու կարգի վերաբերյալ վերապատրաստումներ.",
       "evidence_original_aligned": true
     },
     "6.4": {
@@ -788,7 +788,7 @@
       "indicator": "Engagement/collaboration with international organisations",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention international organisations or establish any cooperation mechanism with them regarding domestic violence/VAW.",
+      "rationale": "None of the retrieved sentences mention cooperation with international organisations or establish any mechanism for international collaboration related to domestic violence/VAW.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -807,12 +807,12 @@
       "indicator": "Engagement/collaboration with media",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences address confidentiality and prohibit publication of identifying information in mass media, but do not establish or require engagement/collaboration with media actors for prevention or response to domestic violence/VAW.",
+      "rationale": "The retrieved text includes a prohibition on publishing victim-identifying information through mass media, but it does not establish or require engagement/collaboration with media actors for prevention, awareness, or response to domestic violence/VAW.",
       "coverage": null,
-      "confidence": 0.8,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -826,12 +826,12 @@
       "indicator": "Engagement/collaboration with communities and society",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text mentions “public organizations” and public awareness generally, the candidate sentences do not establish community/public participation mechanisms (community groups/members of the public) as partners distinct from civil society organisations, nor do they set out community mobilisation/referral roles.",
+      "rationale": "While the law mentions public awareness and cooperation with civil society, the retrieved sentences do not establish a mechanism for community/public participation or collaboration (as distinct from civil society organisations) in preventing or responding to domestic violence/VAW.",
       "coverage": null,
-      "confidence": 0.65,
+      "confidence": 0.67,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.65
+        "verbalized": 0.67
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -845,12 +845,12 @@
       "indicator": "Engagement/collaboration with business and private sector",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention businesses, employers, private-sector actors, or any public-private collaboration mechanism related to domestic violence/VAW.",
+      "rationale": "The retrieved provisions do not mention businesses, employers, private-sector actors, or any public-private partnership mechanism linked to domestic violence/VAW prevention or response.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.88,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -864,12 +864,12 @@
       "indicator": "Local government budget",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences discuss financing from state budget allocations, founders' resources, donations, and other lawful sources, and note that shelters may be founded by local self-government bodies. However, none of the provided sentences explicitly identify a local government budget as a funding/budget source.",
+      "rationale": "The cited provisions mention financing from founders, the state budget, and other sources not prohibited by law, and discuss local self-government bodies as potential founders of shelters, but they do not explicitly identify a local government budget as a funding source.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.72
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -882,8 +882,8 @@
       "id": "7.2",
       "indicator": "National government budget",
       "included": "Yes",
-      "evidence": "The account funds are formed from state budget allocations, donations from natural and legal persons, and funds received from other sources not prohibited by law;\nFinancing of support centers and shelters is carried out at the expense of their founders' resources, in cases established by this law and the legislation of the Republic of Armenia from the state budget, as well as other sources of financing not prohibited by law.",
-      "rationale": "The policy explicitly states that funds are formed from state budget allocations and that financing may come from the state budget, which constitutes national government budget funding.",
+      "evidence": "1. The financing of support centers and shelters is carried out at the expense of the funds of their founders, in cases established by this Law and the legislation of the Republic of Armenia from the state budget, as well as from other sources of financing not prohibited by law.\nThe funds of the account are formed from state budget allocations, donations from physical and legal persons and funds received from other sources not prohibited by law;",
+      "rationale": "The text explicitly states that financing may come from the state budget and that an assistance account is formed from state budget allocations, which constitutes national government budget funding.",
       "coverage": "Substantive",
       "confidence": 0.95,
       "confidence_source": "verbalized",
@@ -896,7 +896,7 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.\n\nԱջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին: ԳԳ ԼԼ ՈՈՒՒ ԽԽ 44",
+      "evidence_original": "1. Աջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին:\n\n8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.",
       "evidence_original_aligned": true
     },
     "7.3": {
@@ -904,7 +904,7 @@
       "indicator": "International support/donors",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences mention state budget allocations, donations from natural and legal persons, founders' resources, and cooperation with public organizations, but do not explicitly reference any international organizations, donors, foreign aid, UN agencies, or other international assistance/support.",
+      "rationale": "The candidate sentences reference state/local bodies, public organizations, donations from physical and legal persons, and other sources not prohibited by law, but do not explicitly mention any international organizations, donors, foreign governments, UN agencies, or international assistance/cooperation.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -922,21 +922,21 @@
       "id": "7.4",
       "indicator": "Other legal sources",
       "included": "Yes",
-      "evidence": "Financing of support centers and shelters is carried out at the expense of their founders' resources, in cases established by this law and the legislation of the Republic of Armenia from the state budget, as well as other sources of financing not prohibited by law.\nThe account funds are formed from state budget allocations, donations from natural and legal persons, and funds received from other sources not prohibited by law;",
-      "rationale": "The policy explicitly includes non-state sources beyond budgets—e.g., founders' resources, donations, and other sources not prohibited by law—thereby identifying other legal sources of financing.",
+      "evidence": "1. The financing of support centers and shelters is carried out at the expense of the funds of their founders, in cases established by this Law and the legislation of the Republic of Armenia from the state budget, as well as from other sources of financing not prohibited by law.\nThe funds of the account are formed from state budget allocations, donations from physical and legal persons and funds received from other sources not prohibited by law;",
+      "rationale": "The policy explicitly allows financing from \"other sources of financing not prohibited by law\" and includes donations and other non-prohibited sources for the support account, which qualifies as other legal sources beyond government budgets.",
       "coverage": "Substantive",
-      "confidence": 0.93,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.9
       },
-      "coverage_confidence": 0.86,
+      "coverage_confidence": 0.78,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.78
       },
       "evidence_verified": true,
-      "evidence_original": "Աջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին: ԳԳ ԼԼ ՈՈՒՒ ԽԽ 44\n\n8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.",
+      "evidence_original": "1. Աջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին:\n\n8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.",
       "evidence_original_aligned": true
     },
     "7.5": {
@@ -944,12 +944,12 @@
       "indicator": "Provincial government budget",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences explicitly mention provincial/regional government budgets as a funding source; financing is described in terms of state budget, founders' resources, and other lawful sources.",
+      "rationale": "The cited provisions mention the state budget and other non-prohibited sources, but do not explicitly identify a provincial government budget as a funding source.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.85
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",

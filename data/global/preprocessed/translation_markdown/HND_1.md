@@ -1,6 +1,6 @@
-# CRIMINAL CODE OF HONDURAS
+# PENAL CODE OF HONDURAS
 
-CRIMINAL CODE OF HONDURAS
+PENAL CODE OF HONDURAS
 
 DECREE NUMBER 144-83
 
@@ -10,129 +10,129 @@ DECREES:
 
 The following:
 
-CRIMINAL CODE
+PENAL CODE
 
-FIRST BOOK
+BOOK FIRST
 
 GENERAL PART
 
 # TITLE I
 
-APPLICATION OF CRIMINAL LAW
+APPLICATION OF THE PENAL LAW
 
 #### ARTICLE 1. No one shall be punished for infractions that are not determined in a law
 
 prior to the perpetration of a crime.
 
-#### ARTICLE 2. No penalties or security measures other than those previously established
+#### ARTICLE 2. No penalties or security measures shall be imposed other than those
 
-by Law shall be imposed.
+previously established by Law.
 
-#### ARTICLE 2-A. Actions or omissions susceptible to being classified according to two or
+#### ARTICLE 2-A. Actions or omissions that may be classified according to two or more
 
-more provisions of this Code shall be sanctioned observing the following rules:
+provisions of this Code shall be punished observing the following rules:
 
 - 1) The special provision shall be applied in preference to the general provision;
-- 2) The subsidiary provision shall be applied in default of the principal one when such subsidiarity is expressly declared or it appears tacitly; and,
-- 3) The complex criminal provision shall absorb those that sanction the infractions consumed therein.
+- 2) The subsidiary provision shall be applied in default of the principal when such subsidiarity is expressly declared or it appears in tacit form; and,
+- 3) The complex penal provision shall absorb those that punish the infractions consumed therein.
 
-#### ARTICLE 2-B. Every person to whom a crime or misdemeanor is attributed has the right
+#### ARTICLE 2-B. Every person to whom a crime or misdemeanor is attributed has the right to be
 
-to be treated with the respect due to the inherent dignity of the human being. Consequently, penalties or security measures that imply inhuman or degrading treatment may not be imposed.
+treated with the respect due to the inherent dignity of the human being. Consequently, penalties or security measures that involve inhuman or degrading treatment may not be imposed.
 
-#### ARTICLE 2-C. No penalty or security measure may be imposed if the action or omission
+#### ARTICLE 2-C. No penalty or security measure may be imposed if the action or
 
-does not harm or effectively endanger a legal interest protected by criminal law.
+omission does not injure or effectively endanger a legal interest protected by penal law.
 
-#### ARTICLE 2-D. Penalties and security measures shall only be imposed when necessary
+#### ARTICLE 2-D. Penalties and security measures shall only be imposed when they are
 
-and in proportion to the gravity of the act committed.
+necessary and in proportion to the gravity of the act committed.
 
-In no case may a security measure be imposed unless it is as a consequence of an action or omission described as a crime by criminal law.
+In no case may a security measure be imposed if it is not as a consequence of an action or omission described as a crime by penal law.
 
-#### ARTICLE 3. Honduran Criminal Law shall be applied to any person who commits a
+#### ARTICLE 3. Honduran Penal Law shall apply to any person who commits a punishable act
 
-punishable act in the national territory and other places subject to the jurisdiction of Honduras, except for the exceptions stipulated in International Law.
+in the national territory and other places subject to the jurisdiction of Honduras, except for the exceptions stipulated in International Law.
 
-#### ARTICLE 4. Honduran Criminal Law shall be applied to those who have committed
+#### ARTICLE 4. Honduran Penal Law shall apply to those who have committed abroad crimes
 
-abroad crimes against public health, public faith, the economy or the exterior or interior security of the State, regulated in titles V, IX, X, XI and XII of the Second Book of this Code. It shall also be applied when a Honduran public official or employee has committed abroad crimes against the national public administration regulated in Title XIII of the aforementioned Second Book.
+against public health, public faith, the economy or the external or internal security of the State, regulated in Titles V, IX, X, XI and XII of Book Second of this Code. It shall likewise apply when a Honduran public official or employee has committed abroad crimes against the national public administration regulated in Title XIII of the aforementioned Book Second.
 
-#### ARTICLE 5. Honduran courts shall also have jurisdiction over crimes committed abroad
+#### ARTICLE 5. Honduran courts shall also have jurisdiction over crimes committed
 
-when the accused is in Honduras and any of the following situations occur:
+abroad when the accused is located in Honduras and any of the following situations concurs:
 
-- 1) When he has not been tried for the crime perpetrated aboard a Honduran vessel or aircraft, merchant or private, or when having been tried he has escaped and has not served the sentence totally or partially;
-- 2) If the accused being Honduran, his extradition is requested by the State in whose territory the punishable act was committed;
+- 1) When the person has not been tried for the crime perpetrated aboard a Honduran vessel or aircraft, merchant or private, or when having been tried the person has escaped and has not fully or partially served the sentence;
+- 2) If the accused being Honduran, extradition is requested by the State in whose territory the punishable act was committed;
 - 3) If the person responsible for the crime is an official of the Government of Honduras and enjoys diplomatic or official immunity;
-- 4) If the person responsible for the crime committed against a Honduran has not been tried in the country in which it was perpetrated nor has his extradition been requested or when having been tried he has escaped and failed to serve the sentence totally or partially; and,
-- 5) When in accordance with international agreements of which Honduras is a party, the crime is subject to Honduran criminal law for reasons other than those mentioned in the preceding numerals or seriously violates universally recognized human rights. Preference shall be given, however, to the claim of the State in whose territory the punishable act was committed provided that it asserts it before the respective criminal action is exercised in the competent Honduran court.
+- 4) If the person responsible for the crime committed against a Honduran has not been tried in the country in which it was perpetrated nor has extradition been requested or when having been tried the person has escaped and failed to fully or partially serve the sentence; and,
+- 5) When in accordance with international agreements of which Honduras is a party, the crime is subject to Honduran penal law for reasons other than those mentioned in the preceding numerals or seriously violates universally recognized human rights. Preference shall be given, however, to the claim of the State in whose territory the punishable act was committed provided that it asserts it before the respective penal action is exercised in the competent Honduran court.
 
-#### ARTICLE 6. Foreign criminal sentences concerning the crimes referred to in the
+#### ARTICLE 6. Foreign penal sentences concerning the crimes referred to in the preceding
 
-preceding articles 3 and 4 shall not have the value of res judicata. However, the sentence that the convict has served, totally or partially, by virtue of any of said sentences, or those issued in relation to numerals 1), 2) and 4) of article 5, above, shall be deducted from that imposed on him in accordance with Honduran law if both are of similar nature; if they are not, the new sentence shall be prudentially mitigated.
+Articles 3 and 4 shall not have the value of res judicata. Nevertheless, the penalty that the offender has served, fully or partially, by virtue of any of such sentences, or of those issued in relation to numerals 1), 2) and 4) of the preceding Article 5, shall be deducted from that imposed in accordance with Honduran law if both are of similar nature; if they are not, the new penalty shall be prudently mitigated.
 
-#### ARTICLE 7. With the exception of the cases set forth in the preceding article, the
+#### ARTICLE 7. With the exception of the cases set forth in the preceding article, a foreign
 
-acquitting foreign criminal sentence shall have the value of res judicata for all legal effects. The condemning one shall have it to determine the recidivism or habitual nature of the convict, and for the civil effects of the sentence which shall be governed by Honduran Law.
+penal sentence of acquittal shall have the value of res judicata for all legal effects. A conviction shall have it for determining recidivism or habituality of the offender, and for the civil effects of the sentence which shall be governed by Honduran Law.
 
-#### ARTICLE 8. Honduran Criminal Law shall not be applied to foreign Heads of State who
+#### ARTICLE 8. Honduran Penal Law shall not apply to foreign Heads of State who are in
 
-are in the national territory nor to diplomatic agents and other persons who, according to International Law, enjoy immunity.
+the national territory nor to diplomatic agents and other persons who, according to International Law, enjoy immunity.
 
-#### ARTICLE 9. Criminal laws have retroactive effect insofar as they favor the accused,
+#### ARTICLE 9. Penal laws have retroactive effect insofar as they favor the accused, even
 
-even if when they enter into force a final sentence has been issued and the convict is serving the sentence.
+if upon their entry into force a final sentence has been rendered and the offender is serving the sentence.
 
-#### ARTICLE 10. In no case shall extradition of Hondurans who having committed a crime
+#### ARTICLE 10. In no case shall extradition be granted of Hondurans who, having committed
 
-abroad are found in the national territory be granted. Extradition of foreigners may only be granted by virtue of Law or Treaty, for common crimes that merit a penalty of not less than one year of deprivation of liberty; and never for political crimes, even if as a consequence thereof a common crime results.
+crimes abroad, are found in the national territory. Extradition of foreigners may only be granted by virtue of Law or Treaty, for common crimes that merit a penalty of no less than one year of deprivation of liberty; and never for political crimes, even if a common crime results as a consequence thereof.
 
 #### ARTICLE 11. Judicial authorities may not create any type of criminal offenses.
 
-#### ARTICLE 12. The general provisions of this Code shall be applied to all crimes punished
+#### ARTICLE 12. The general provisions of this Code shall apply to all crimes punished by
 
-by special laws, insofar as the latter do not provide otherwise.
+special laws, insofar as they do not provide otherwise.
 
 # TITLE II
 
 THE CRIME
 
-#### ARTICLE 13. The crime may be committed by action or omission and must necessarily be
+#### ARTICLE 13. A crime may be committed by action or by omission and must necessarily
 
-intentional or negligent.
+be intentional or negligent.
 
-The crime is intentional when the result corresponds to the intention that was had when executing it or when the author knows, or is obliged to know, that as a consequence of the action or omission there is the possibility that a harmful effect constituting a crime may occur, notwithstanding which he executes the act and therefore accepts the consequences that derive from it.
+A crime is intentional when the result corresponds to the intention that was had in executing it or when the author knows, or is obliged to know, that as a consequence of the action or omission there exists the possibility that a harmful effect constituting a crime may occur, notwithstanding which the person executes the act and accepts, therefore, the consequences that derive therefrom.
 
-The crime is negligent when it is the result of recklessness, lack of skill or negligence or when it is the product of non-observance of a law, regulation or orders, resolutions or duties, considering the circumstances and personal situation of the offender. Negligent crime shall only be punishable in cases expressly determined by law.
+A crime is negligent when it is the result of imprudence, lack of skill or negligence or when it is the product of non-observance of a law, a regulation or of orders, resolutions or duties, considering the circumstances and the personal situation of the offender. A negligent crime shall only be punishable in cases expressly determined by law.
 
-In no case may the penalty for a negligent crime be greater than that corresponding to that same crime if it had been committed intentionally; when this occurs, the penalty for the intentional crime reduced by one-sixth shall be imposed.
+In no case may the penalty for a negligent crime be greater than that corresponding to that same crime if it had been committed intentionally when this occurs, the penalty for the intentional crime reduced by one sixth shall be imposed.
 
-#### ARTICLE 13-A. For criminal purposes, political crimes are considered those included in
+#### ARTICLE 13-A. For penal purposes, political crimes are considered to be those included
 
-Chapters I, II and III of Title XI and II, V, VI and VII of Title XII of the Second Book of the Criminal Code.
+in Chapters I, II and III of Title XI and II, V, VI and VII of Title XII of Book Second of the Penal Code.
 
-Common crimes connected with political crimes are those that have a direct or immediate relation with a political crime or are a natural and frequent means of preparing, carrying out or favoring it.
+Common crimes connected with political crimes are those that have a direct or immediate relation with a political crime or are a natural and frequent means of preparing, carrying out or favoring the latter.
 
-#### ARTICLE 14. The crime is consummated when all the elements of its legal classification
+#### ARTICLE 14. A crime is consummated when all the elements of its legal classification
 
 concur therein.
 
-#### ARTICLE 15. There is an attempt when, with the intention of committing a specific
+#### ARTICLE 15. There is an attempt when, with the intention of committing a specific crime,
 
-crime, unequivocal acts of execution are carried out and it is not consummated for reasons beyond the will of the agent.
+unequivocal acts of execution are carried out and it is not consummated for reasons beyond the will of the agent.
 
-#### ARTICLE 16. If the attempt is made with inadequate means or on improper objects, the
+#### ARTICLE 16. If the attempt is carried out with inadequate means or on improper objects,
 
-penalty may be mitigated or the act declared not punishable, according to the dangerousness revealed by its author.
+the penalty may be mitigated or the act declared not punishable, according to the dangerousness revealed by its author.
 
 #### ARTICULO 17. Conspiracy and proposal to commit a crime are only punishable
 
-in cases where the law expressly declares so.
+in cases where the law expressly declares it.
 
-Conspiracy exists when two or more persons agree to execute the crime.
+Conspiracy exists when two or more persons agree to the execution of the crime.
 
-Proposal is configured when one who has resolved to commit a crime proposes its execution to another or other persons.
+Proposal is configured when one who has resolved to commit a crime proposes its execution to another person or persons.
 
 #### ARTICULO 18. The crime is considered committed at the moment of the action or omission,
 
@@ -146,9 +146,9 @@ even when the moment of the result is different.
 
 3) In omissive crimes, in the place where the omitted action should have been executed.
 
-#### ARTICULO 20. Whoever by error or any other accident commits a crime to
+#### ARTICULO 20. Whoever by error or by any other accident commits a crime to the
 
-the detriment of a person other than the one against whom the action was directed, shall be charged with the crime, but not the aggravating circumstances that arise from the victim or from ties with the victim. The mitigating circumstances that would arise from the act if it had been perpetrated to the detriment of the other person, shall be considered in their favor.
+detriment of a person other than the one against whom the action was directed, shall be charged with the crime, but not the aggravating circumstances that proceed from the victim or from ties with the victim. The mitigating circumstances that would arise from the act if it had been perpetrated to the harm of the other person shall be considered in their favor.
 
 #### ARTICULO 21. There is no crime if, on the occasion of performing a lawful act with due
 
@@ -158,7 +158,7 @@ diligence, the author causes harm by mere accident.
 
 CAUSES THAT EXEMPT FROM LIABILITY
 
-#### ARTICULO 22. The exempting causes of criminal liability are of three classes,
+#### ARTICULO 22. The causes exempting from criminal liability are of three classes,
 
 namely:
 
@@ -170,17 +170,17 @@ namely:
 
 CAUSES OF NON-IMPUTABILITY
 
-#### ARTICULO 23. Not imputable:
+#### ARTICULO 23. The following are not imputable:
 
-1) The minor under twelve (12) years old. Both this person and those over said age but under eighteen (18) years old shall be subject to a special law; and,
+1) A person under twelve (12) years of age. Both such person and those over that age but under eighteen (18) years of age shall be subject to a special law; and,
 
-2) Whoever at the moment of the action or omission suffers from psychosis, severe mental retardation or transitory psychosis and lacks, therefore, the capacity to understand the unlawful character of the act or to determine themselves in accordance with that understanding, unless the transitory mental disorder has been provoked by the agent intentionally or negligently.
+2) Whoever at the moment of the action or omission suffers from psychosis, severe mental retardation or transitory psychosis and lacks, therefore, the capacity to understand the unlawful nature of the act or to determine themselves in accordance with that understanding, unless the transitory mental disorder has been provoked by the agent intentionally or negligently.
 
 # CAPITULO II
 
 CAUSES OF JUSTIFICATION
 
-#### ARTICULO 24. Exempt from criminal liability:
+#### ARTICULO 24. The following are exempt from criminal liability:
 
 1) Whoever acts in defense of their person or rights provided that the following circumstances concur:
 
@@ -188,43 +188,43 @@ CAUSES OF JUSTIFICATION
 - b) Rational necessity of the means employed to prevent or repel it; and,
 - c) Lack of sufficient provocation on the part of the person defending themselves.
 
-It shall be understood that the first two circumstances concur with respect to whoever during the night repels the climbing or breaking of fences, walls or entrances of an inhabited house or apartment, or its dependencies, or employs violence against the stranger to it who is surprised within the indicated places. If the acts occur during the day, it shall only be understood that unlawful aggression concurs.
+It shall be understood that the first two circumstances concur with respect to whoever during the night repels the scaling or breaking of the fences, walls or entrances of an inhabited house or apartment, or its dependencies, or employs violence against the individual foreign to it who is surprised within the indicated places. If the acts occur during the day, it shall only be understood that unlawful aggression concurs.
 
-2) Whoever acts in defense of the person or rights of their spouse or their relatives up to the fourth degree of consanguinity or second degree of affinity, or relatives by adoption in the same degrees, provided that the circumstances provided in the previous paragraphs a) and b) concur, and that, in case sufficient provocation has preceded on the part of the defended, the defender has not participated in it;
+2) Whoever acts in defense of the person or rights of their spouse or their relatives up to the fourth degree of consanguinity or second degree of affinity, or relatives by adoption in the same degrees, provided that the circumstances set forth in the preceding subsections a) and b) concur, and that, in case sufficient provocation on the part of the defended person has preceded, the defender has not participated in it;
 
-3) Whoever acts in defense of the person or rights of a stranger, provided that the circumstances provided in the previous number concur and that the defender is not driven by vengeance, resentment or other illegitimate motive;
+3) Whoever acts in defense of the person or rights of a stranger, provided that the circumstances set forth in the preceding paragraph concur and that the defender is not driven by vengeance, resentment or other illegitimate motive;
 
-4) Whoever has committed an act compelled by the necessity of saving themselves or saving another or others from a danger not voluntarily caused by them nor avoidable in another manner, provided that the act is proportionate to the danger.
+4) Whoever has committed an act compelled by the necessity of saving themselves or saving another or others from a danger not caused by them voluntarily nor avoidable in another manner, provided that the act is proportionate to the danger.
 
 This exemption extends to whoever has caused damage to another's property, if the following conditions concur:
 
-- a) Reality of the harm sought to be avoided;
-- b) That said harm be greater than that caused to avoid it; and,
-- c) That there be no other practicable and less harmful means to prevent it.
+- a) Reality of the harm that is sought to be avoided;
+- b) That said harm is greater than that caused to avoid it; and,
+- c) That there is no other practicable and less harmful means to prevent it.
 
-One who had the duty to face the danger cannot allege state of necessity.
+Whoever had the duty to face the danger cannot allege a state of necessity.
 
-5) Whoever acts in compliance with a duty or in the legitimate exercise of a right, trade or office.
+5) Whoever acts in fulfillment of a duty or in the legitimate exercise of a right, trade or office.
 
-It shall be understood that this last circumstance exists with respect to the authority or its agents and the persons who concur in their assistance, who in case of disobedience or resistance or to prevent the escape of a delinquent employ proportionate means of repression, provided that formal warning precedes;
+It shall be understood that this last circumstance exists with respect to the authority or its agents and the persons who come to their aid, who in case of disobedience or resistance or to prevent the escape of a criminal employ proportionate means of repression, provided that formal warning precedes;
 
 6) Whoever executes an act by legitimate obedience, provided that:
 
 - a) The order emanates from competent authority;
 - b) The agent has the obligation to comply with it; and,
-- c) The ordered action or omission does not violate or restrict the exercise of the rights and guarantees enshrined in the Constitution of the Republic and in the international treaties on human rights to which Honduras is a party.
+- c) The ordered action or omission does not violate or restrict the exercise of the rights and guarantees enshrined in the Constitution of the Republic and in the international human rights treaties to which Honduras is a party.
 
 # CAPITULO III
 
 CAUSES OF NON-CULPABILITY
 
-#### ARTICULO 25. Also not incur criminal liability:
+#### ARTICULO 25. Neither do the following incur criminal liability:
 
 1) Whoever acts driven by irresistible physical force or insurmountable fear.
 
-2) Whoever incurs in some omission, being impeded by legitimate or insurmountable cause.
+2) Whoever incurs in any omission, being prevented by legitimate or insurmountable cause.
 
-3) Whoever in the rational belief that an unjust aggression exists against their person, reacts against the supposed aggressor, provided that the reaction is proportionate to the supposed risk.
+3) Whoever in the rational belief that there exists an unjust aggression against their person, reacts against the supposed aggressor, provided that the reaction is proportionate to the supposed risk.
 
 # TITULO IV
 
@@ -234,168 +234,168 @@ CIRCUMSTANCES THAT MODIFY CRIMINAL LIABILITY
 
 MITIGATING CIRCUMSTANCES
 
-#### ARTICULO 26. Mitigating circumstances are:
+#### ARTICULO 26. The following are mitigating circumstances:
 
-1) Those expressed in the previous Title, when not all the necessary requirements to exempt from liability in their respective cases concur.
+1) Those expressed in the preceding Title, when not all the necessary requirements to exempt from liability in their respective cases concur.
 
-2) The guilty party being under twenty-one years old and over seventy.
+2) The guilty party being under twenty-one years of age or over seventy.
 
-3) Executing the act in a state of intoxication, when this is not habitual or subsequent to the project of committing the crime, provided that these situations are scientifically proven.
+3) Executing the act in a state of intoxication, when it is not habitual or subsequent to the plan to commit the crime, provided that these situations are scientifically proven.
 
 4) Provocation or threat proportionate to the crime having immediately preceded on the part of the victim.
 
-5) Having executed the act in proximate vindication of a grave offense, caused to the author of the crime, their spouse or person with whom they have marital life, their ascendants, descendants, siblings or relatives by affinity up to the second degree.
+5) Having executed the act in proximate vindication of a serious offense, caused to the author of the crime, to their spouse or person with whom they have marital life, their ascendants, descendants, siblings or relatives by affinity up to the second degree.
 
-6) Acting by stimuli so powerful that they have naturally produced outburst or blindness.
+6) Acting by stimuli so powerful that they have naturally produced outburst or obsession.
 
-7) The guilty party having attempted, with effective means, to repair the harm caused or prevent its pernicious consequences.
+7) The guilty party having sought, by effective means, to repair the harm caused or prevent its pernicious consequences.
 
-8) If, being able to elude the action of justice by flight or other suitable means, the defendant has presented themselves voluntarily to the competent authority.
+8) If, being able to elude the action of justice by flight or other suitable means, the accused has presented themselves voluntarily to the competent authority.
 
-9) There being no other direct evidence in the process than the confession of the accused.
+9) There being no other direct evidence in the proceeding than the confession of the accused.
 
 10) Having proceeded driven by collective or tumultuous suggestion, provided that the guilty party has not provoked it nor acted in it as director of the group.
 
-11) The woman having acted under the influence of physiological disorders particular to her sex.
+11) The woman having acted under the influence of physiological disorders specific to her sex.
 
-12) Having acted by noble, altruistic or pious motives.
+12) Having acted for noble, altruistic or compassionate motives.
 
-13) The delinquent not having had the intention to cause harm of as much gravity as that which was produced.
+13) The criminal not having had the intention to cause a harm of such gravity as that which was produced.
 
-14) Any other circumstance analogous to the previous ones.
+14) Any other circumstance analogous to the foregoing.
 
 # CAPITULO II
 
 AGGRAVATING CIRCUMSTANCES
 
-#### ARTICULO 27. Son circunstancias agravantes:
+#### ARTICLE 27. The following are aggravating circumstances:
 
-1) Obrar por motivos fútiles o abyectos.
+1) Acting for trivial or despicable motives.
 
-2) Ejecutar el delito con alevosía.
+2) Executing the crime with treachery.
 
-Hay alevosía cuando el culpable comete cualquiera de los delitos contra la vida y la integridad corporal, empleando medios, modos o formas en la ejecución que tiendan directa y especialmente a asegurarla, sin riesgo para su persona que proceda de la defensa que pudiera hacer el ofendido.
+There is treachery when the guilty party commits any of the crimes against life and bodily integrity, employing means, methods or forms in the execution that tend directly and especially to secure it, without risk to their person arising from the defense that the victim could make.
 
-3) Cometer el delito mediante precio, recompensa o promesa remuneratoria.
+3) Committing the crime for a price, reward or promise of remuneration.
 
-4) Ejecutarlo por medio de inundación, incendio, venenos, explosión, descarrilamiento, varamiento o avería de nave u otro artificio que pueda ocasionar grandes estragos.
+4) Executing it by means of flood, fire, poison, explosion, derailment, grounding or damage to a vessel or other device that may cause great havoc.
 
-5) Aumentar deliberadamente la gravedad del delito, causando otros males innecesarios para su ejecución.
+5) Deliberately increasing the gravity of the crime, causing other harm unnecessary for its execution.
 
-6) Obrar con premeditación conocida o emplear astucia, fraude o disfraz
+6) Acting with evident premeditation or employing cunning, fraud or disguise
 
-7) Abusar de superioridad o emplear medios que debiliten la defensa.
+7) Abusing superiority or employing means that weaken the defense.
 
-8) Obrar con abuso de confianza.
+8) Acting with abuse of trust.
 
-9) Prevalerse del carácter público que tenga el culpable.
+9) Taking advantage of the public character held by the guilty party.
 
-10) Emplear medios o hacer que concurran circunstancias que añadan la ignominia a los efectos propios del hecho.
+10) Employing means or causing circumstances to concur that add ignominy to the inherent effects of the act.
 
-11) Cometer el delito con ocasión de incendio, naufragio, u otra calamidad o desgracia.
+11) Committing the crime on the occasion of a fire, shipwreck, or other calamity or misfortune.
 
-12) Ejecutarlo con auxilio de gente armada o de personas que aseguren o proporcionen la impunidad.
+12) Executing it with the assistance of armed people or of persons who ensure or provide impunity.
 
-13) Ejecutar el hecho en despoblado o aprovechándose de la oscuridad de la noche.
+13) Executing the act in an uninhabited place or taking advantage of the darkness of night.
 
-Los Tribunales podrán no tomar en consideración esta circunstancia según la naturaleza y accidentes del delito.
+The Courts may not take this circumstance into consideration according to the nature and circumstances of the crime.
 
-14) Cometer el hecho con desprecio u ofensa de la autoridad pública, o en su presencia, o donde ejerza sus funciones.
+14) Committing the act with contempt or offense to public authority, or in its presence, or where it exercises its functions.
 
-15) Ejecutarlo en lugar que merezca respeto o reverencia o en la morada del ofendido, cuando éste no haya provocado el suceso.
+15) Executing it in a place that deserves respect or reverence or in the dwelling of the victim, when the victim has not provoked the incident.
 
-16) Ejecutar el hecho con ofensa o desprecio del respeto que por la dignidad, edad o sexo mereciere el ofendido.
+16) Executing the act with offense or contempt of the respect that the victim deserves due to dignity, age or sex.
 
-17) Ejecutarlo con escalamiento.
+17) Executing it with scaling.
 
-18) Ejecutar el hecho con rompimiento de pared, techo o pavimento, o con fractura de puertas o ventanas.
+18) Executing the act with breaking of wall, ceiling or pavement, or with breaking of doors or windows.
 
-19) Ejecutarlo en cuadrilla.
+19) Executing it as a gang.
 
-20) Embriagarse o intoxicarse deliberadamente para preparar o ejecutar el delito, siempre que esta situación sea científicamente comprobada.
+20) Deliberately becoming intoxicated or inebriated to prepare or execute the crime, provided this situation is scientifically verified.
 
-21) Cometerlo utilizando automóvil, nave o aeronave, o cualquier otro medio análogo de eficacia bastante para asegurar la agresión o la huida.
+21) Committing it using an automobile, vessel or aircraft, or any other analogous means of sufficient effectiveness to ensure the aggression or escape.
 
-22) Ejecutar el delito interrumpiendo antes los medios de comunicación, o después de cortar o interrumpir el servicio eléctrico exterior o interior, el servicio de elevadores en el lugar del suceso de cualquiera de los que haya de utilizar el culpable.
+22) Executing the crime by interrupting beforehand the means of communication, or after cutting or interrupting the exterior or interior electrical service, the elevator service at the place of the incident from any that the guilty party is to use.
 
-23) Estar vinculados el agraviado y el ofensor por el matrimonio o la unión de hecho, o ser entre sí ascendientes y descendientes por consanguinidad, o colaterales hasta el cuarto grado; por vínculos de adopción, o por afinidad hasta el segundo grado.
+23) The aggrieved party and the offender being linked by marriage or common-law union, or being ascendants and descendants to each other by consanguinity, or collaterals up to the fourth degree; by bonds of adoption, or by affinity up to the second degree.
 
-Esta circunstancia podrá no ser tomada en consideración por los Tribunales, o ser apreciada, como atenuante, según la naturaleza, los accidentes y los efectos del delito.
+This circumstance may not be taken into consideration by the Courts, or be appreciated as a mitigating factor, according to the nature, circumstances and effects of the crime.
 
-24) La violación de deberes especiales que las relaciones de respeto, amistad, gratitud, dependencia u hospitalidad impongan al inculpado respecto del ofendido.
+24) The violation of special duties that relations of respect, friendship, gratitude, dependence or hospitality impose on the accused with respect to the victim.
 
-25) La de ser reincidente.
+25) Being a repeat offender.
 
-26) Prevalerse de sujetos inimputables para la comisión del delito.
+26) Taking advantage of non-imputable subjects for the commission of the crime.
 
-# CAPITULO III
+# CHAPTER III
 
-REINCIDENCIA Y HABITUALIDAD
+RECIDIVISM AND HABITUAL OFFENDING
 
-#### ARTICULO 28. Es reincidente el que incurre en un nuevo delito antes de transcurridos
+#### ARTICLE 28. A repeat offender is one who commits a new crime before the expiration of
 
-cinco años desde la condena por un delito anterior cometido en el país o en el extranjero, haya cumplido la pena o no. No se computará en el indicado plazo de cinco años el tiempo en que el agente permaneciere privado de libertad, por detención preventiva o por la pena.
+five years from the conviction for a previous crime committed in the country or abroad, whether having served the sentence or not. The time during which the agent remained deprived of liberty, by preventive detention or by the sentence, shall not be counted in the indicated period of five years.
 
-#### ARTICULO 29. Se considera delincuente habitual a quien habiendo sido condenado por
+#### ARTICLE 29. A habitual offender is considered to be one who having been convicted of
 
-dos o más delitos anteriores, cometidos en el país o en el extranjero, ya sea que haya cumplido las penas o no, manifestare tendencia definida al delito, en concepto del tribunal, por el género de vida que lleva, su inclinación a la ociosidad, inferioridad del medio en que actúa, relaciones que cultiva, móviles del delito, y demás antecedentes de análogo carácter.
+two or more previous crimes, committed in the country or abroad, whether having served the sentences or not, manifests a definite tendency toward crime, in the opinion of the court, based on the lifestyle they lead, their inclination to idleness, inferiority of the environment in which they act, relations they cultivate, motives for the crime, and other antecedents of analogous character.
 
-#### ARTICULO 30.
+#### ARTICLE 30.
 
-No existe reincidencia ni habitualidad entre delito doloso y culposo; entre delito común y militar; entre delito común y político; entre delito militar y político; y, entre delito y falta.
+There is no recidivism or habitual offending between intentional and negligent crime; between common and military crime; between common and political crime; between military and political crime; and, between crime and misdemeanor.
 
-# TITULO V
+# TITLE V
 
-CONCURSO DE DELINCUENTES Y DE DELITOS
+CONCURRENCE OF OFFENDERS AND OF CRIMES
 
-# CAPITULO I
+# CHAPTER I
 
-PARTICIPACION EN EL DELITO
+PARTICIPATION IN CRIME
 
-#### ARTICULO 31. Son responsables criminalmente del delito los autores y los cómplices.
+#### ARTICLE 31. The authors and accomplices are criminally liable for the crime.
 
-#### ARTICULO 32. Se considera autores a quienes toman parte directa en la ejecución del
+#### ARTICLE 32. Authors are considered to be those who take direct part in the execution of
 
-hecho, los que fuerzan o inducen directamente a otros a ejecutarlo y los que cooperan a la ejecución del hecho por un acto sin el cual no se hubiera efectuado.
+the act, those who force or directly induce others to execute it and those who cooperate in the execution of the act by an act without which it would not have been carried out.
 
-En los delitos por omisión, son autores los que dejan de hacer lo que la ley manda, causan la omisión o cooperan a ella.
+In crimes of omission, authors are those who fail to do what the law commands, cause the omission or cooperate in it.
 
-#### ARTICULO 33. Son cómplices los que, no hallándose comprendidos en el Artículo
+#### ARTICLE 33. Accomplices are those who, not being included in the Article
 
-anterior, cooperan a la ejecución del hecho por actos anteriores o simultáneos. Si de las circunstancias particulares del proceso resultare que el acusado de complicidad no quiso cooperar sino en un acto menos grave que el cometido por el autor, la pena será aplicada al cómplice solamente en razón del acto que pretendió ejecutar.
+above, cooperate in the execution of the act through prior or simultaneous acts. If from the particular circumstances of the proceedings it results that the accused of complicity wished to cooperate only in a less serious act than that committed by the author, the penalty shall be applied to the accomplice only by reason of the act they intended to execute.
 
-#### ARTICULO 34. Cuando se tratare de delitos cometidos por una muchedumbre, se
+#### ARTICLE 34. When dealing with crimes committed by a crowd,
 
-aplicarán las disposiciones siguientes:
+the following provisions shall apply:
 
-- 1) Si la reunión tuvo por objeto cometer determinados delitos, responderán como autores todos los que hubieren participado materialmente en su ejecución, así como los que, sin haber tenido participación material, asumieren el carácter de directores.
-- 2) Si la reunión no tuvo por objeto cometer delitos y éstos se cometieren después por impulso de la muchedumbre en tumulto, responderán como cómplices todos los que hubieren participado materialmente en la ejecución; y como autores, los que revistieren el carácter de instigadores, hayan tenido o no participación material en la ejecución de los hechos delictivos. Quedarán exentos de pena quienes participaren en la muchedumbre y no fueren autores o cómplices.
+- 1) If the gathering had as its object to commit certain crimes, all those who have materially participated in their execution shall be liable as authors, as well as those who, without having had material participation, assumed the character of directors.
+- 2) If the gathering did not have as its object to commit crimes and these are committed afterwards by impulse of the crowd in tumult, all those who have materially participated in the execution shall be liable as accomplices; and as authors, those who assume the character of instigators, whether or not they have had material participation in the execution of the criminal acts. Those who participate in the crowd and are not authors or accomplices shall be exempt from punishment.
 
-#### ARTICULO 34-A. Por los delitos cometidos en nombre y por cuenta de una persona
+#### ARTICLE 34-A. For crimes committed in the name and on behalf of a legal
 
-jurídica responderán personalmente los representantes legales de la misma que hayan hecho posible la acción u omisión ilícita.
+person, the legal representatives thereof who have made the unlawful action or omission possible shall be personally liable.
 
-La responsabilidad civil, sin embargo, recaerá en la persona jurídica.
+Civil liability, however, shall fall upon the legal person.
 
-# CAPITULO II
+# CHAPTER II
 
-CONCURSO DE DELITOS
+CONCURRENCE OF CRIMES
 
-#### ARTICULO 35. Al culpable de dos o más delitos se le impondrán todas las penas
+#### ARTICLE 35. The guilty party of two or more crimes shall be imposed all the penalties
 
-correspondientes a las diversas infracciones.
+corresponding to the various infractions.
 
-El sentenciado cumplirá sus condenas simultáneamente, si fuere posible. Cuando no lo fuere, o si de ello resulta ilusoria alguna de las penas, las cumplirá sucesivamente, principiando por las mayores, o sean las señaladas a los delitos más graves. Sin embargo, la duración de las penas acumuladas por varios delitos no excederá de treinta año (sic).
+The convicted person shall serve their sentences simultaneously, if possible. When it is not possible, or if any of the penalties results therefrom illusory, they shall serve them successively, beginning with the greater ones, or those assigned to the most serious crimes. However, the duration of the penalties accumulated for several crimes shall not exceed thirty years.
 
-#### ARTICULO 36. Las disposiciones del artículo anterior no se aplicarán en el caso de que
+#### ARTICLE 36. The provisions of the preceding article shall not apply in the case that
 
-un solo hecho constituya dos o más delitos o cuando uno de ellos sea medio necesario para cometer el otro.
+a single act constitutes two or more crimes or when one of them is a necessary means to commit the other.
 
-En estos casos se impondrá la pena correspondiente al delito que tenga señalada mayor sanción, aumentada en una cuarta parte.
+In these cases, the penalty corresponding to the crime that has the greater sanction assigned shall be imposed, increased by one fourth.
 
-#### ARTICULO 37. When the same crime against property is committed two or more times,
+#### ARTICULO 37. When the same offense against property is committed two or more times,
 
-whether at a single moment or at different moments, through actions or omissions executed in fulfillment of a preconceived plan or taking advantage of identical or similar circumstances, such crimes shall be considered as a (sic) single continuing crime. In such situation, the most severe penalty shall be applied to the agent, increased by two-thirds. In case of doubt, the penalty with the highest maximum shall be considered the most severe. The provisions of the previous paragraph shall not apply if the imposition of all penalties applicable to the concurrent crimes is more favorable to the offender.
+whether at a single moment or at different moments, through actions or omissions executed in fulfillment of a preconceived plan or taking advantage of identical or similar circumstances, said offenses shall be considered as a single continuous offense. In such situation, the most severe penalty, increased by two-thirds, shall be applied to the agent. In case of doubt, the penalty that has the highest maximum assigned shall be considered more severe. The provisions in the previous paragraph shall not apply if the imposition of all penalties applicable to the concurrent offenses is more favorable to the offender.
 
 What is prescribed in the last part of the second paragraph of this Article and in the previous paragraph shall be applicable to what is established in article 36.
 
@@ -413,101 +413,99 @@ Principal penalties are: confinement, imprisonment, fine, absolute disqualificat
 
 Accessory penalties are: civil interdiction and confiscation.
 
-Absolute or special disqualification shall be imposed as an accessory penalty to confinement, provided that the law does not impose it as a principal penalty for a specific crime.
+Absolute or special disqualification shall be imposed as an accessory penalty to that of confinement, provided that the law does not impose it as a principal penalty in a particular offense.
 
 # CAPITULO II
 
 DURATION, NATURE AND EFFECTS OF PENALTIES
 
-#### ARTICULO 39. The penalty of confinement subjects the offender to work for the duration of the sentence
+#### ARTICULO 39. The penalty of confinement subjects the convict to work for the duration of the sentence
 
-in public works or in labor within the facility, in accordance with the law that regulates the penitentiary system.
+in public works or in labor within the establishment, in accordance with the law that regulates the penitentiary system.
 
 #### ARTICULO 40. When confinement exceeds three years, it shall be served in a
 
-national penitentiary; and when it does not exceed said period, it must be served in departmental or sectional jails, without prejudice to what the following article provides.
+national penitentiary; and when it does not exceed said period, it shall be served in departmental or sectional jails, without prejudice to what the following article provides.
 
 #### ARTICULO 41. The Executive Power, whenever it deems it convenient for reasons of greater
 
-security or for any other reason, may, with notice to the Supreme Court of Justice, order the transfer to a penitentiary of offenders sentenced to confinement who are serving their sentences in other jails.
+security or for any other reason, may, with knowledge of the Supreme Court of Justice, order that convicts sentenced to confinement who are serving their sentences in other jails be transferred to a penitentiary.
 
-#### ARTICULO 42. If confinement does not exceed six months, they may be detained in their
+#### ARTICULO 42. If confinement does not exceed six months, women of good reputation and persons over seventy years of age or in poor health may be detained in their
 
-own homes, women of good repute and persons over seventy years of age or in poor health. The same treatment shall be given to these persons if the applicable penalty is imprisonment.
+own homes. The same treatment shall be given to these persons if the applicable penalty were imprisonment.
 
 #### ARTICULO 43. Women and males under twenty-one years of age and over
 
-eighteen shall serve the penalty of confinement in special facilities; and, if there are none, in separate (sic) and independent sections, where they shall perform work appropriate to their condition.
+eighteen shall serve the penalty of confinement in special establishments; and, if there are none, in separate and independent sections, where they shall perform work appropriate to their condition.
 
 #### ARTICULO 44. The following are exempt from the obligation to perform work in the manner
 
 set forth in Article 39:
 
-- 1) Offenders who have reached seventy years of age.
-- 2) Offenders who have a physical impediment or suffer from an illness that makes work impossible or dangerous for them, in accordance with the corresponding medical opinion.
+- 1) Convicts who have reached seventy years of age.
+- 2) Convicts who have a physical impediment or suffer from an illness that makes work impossible or dangerous for them, in accordance with the corresponding medical opinion.
 
-#### ARTICULO 45. When penal centers are not properly equipped,
+#### ARTICULO 45. When penal centers are not adequately equipped,
 
-the penalty of deprivation of liberty of women who are pregnant shall not be executed until six (6) months after childbirth has occurred. If the child dies, the penalty of deprivation of liberty shall begin to be served four (4) weeks after childbirth or miscarriage. In these cases, and in that of preventive detention, what is provided in
+the penalty of deprivation of liberty of women who are pregnant shall not be executed until six (6) months after childbirth has occurred. If the infant dies, the penalty of deprivation of liberty shall begin to be served four (4) weeks after childbirth or miscarriage. In these cases, and in the case of preventive detention, what is provided in
 
-#### artículo 42.
+#### article 42.
 
-#### ARTICULO 46. Offenders for political crimes shall be kept separate from offenders
+#### ARTICULO 46. Convicts for political offenses shall be kept separate from convicts
 
-for common crimes.
+for common offenses.
 
-#### ARTICULO 47. The penalty of imprisonment subjects the convicted person to deprivation of liberty in
+#### ARTICULO 47. The penalty of imprisonment subjects the convict to the deprivation of liberty in
 
-local jails, with the obligation to work in labor within the facility.
+local jails, with the obligation to work in labor within the establishment.
 
-#### ARTICULO 48. Absolute disqualification applies to public positions or offices,
+#### ARTICULO 48. Absolute disqualification is understood for public offices or positions,
 
-political rights and licensed professions during the time of the sentence and produces:
+political and professional rights during the duration of the sentence and produces:
 
-- 1) The deprivation of all public positions or offices and practice of licensed professions held by the convicted person, even when the positions are by popular election.
-- 2) The deprivation of all political rights and incapacity to obtain them.
-- 3) The incapacity to obtain the public positions or offices, professions and rights mentioned.
+- 1) The deprivation of all public offices or positions and exercise of professional degrees that the convict was in possession of, even when the offices are by popular election.
+- 2) The deprivation of all political rights and the incapacity to obtain them.
+- 3) The incapacity to obtain the offices or public positions, professions and rights mentioned.
 
-#### ARTICULO 49. The penalty of special disqualification applies to a specific position
+#### ARTICULO 49. The penalty of special disqualification is understood for a particular office
 
-or public office, political right or licensed profession for the duration of the sentence and produces:
+or public position, political right or professional degree for the duration of the sentence and produces:
 
-- 1) The deprivation of the position, office, right or practice of the profession upon which it falls.
-- 2) The incapacity to obtain said position, office, right, profession or similar ones.
+- 1) The deprivation of the office, position, right or exercise of the profession upon which it falls.
+- 2) The incapacity to obtain said office, position, right, profession or others analogous.
 
 #### ARTICULO 50. (REPEALED)
 
-#### ARTICULO 51. The penalty of fine obligates the offender to pay to the State the sum of money that
+#### ARTICULO 51. The penalty of fine obliges the convict to pay to the State the sum of money that
 
-this Code or special laws determine or that the judge sets in each case within the legal limits, taking into account the economic capacity of the convicted person and the severity of the damage caused by the crime.
+this Code or special laws determine or that the judge sets in each case within the legal limits, taking into account the economic capacity of the convict and the severity of the damage caused by the offense.
 
 Fines shall be made effective at the General Treasury of the Republic or at the Institution of the National Financial System that the Secretariat of State in the Office of Finance has authorized for such purpose.
 
-#### ARTICULO 52. Upon granting of real or personal surety, payment may be authorized
+#### ARTICULO 52. Upon granting of real or personal security, payment may be authorized
 
-of the fine in installments, the amount and payment date of which shall be set by the judge, taking into account the economic conditions of the convicted person.
+of the fine in installments, the amount and payment date of which the judge shall set, taking into account the economic conditions of the sentenced person.
 
-#### ARTICULO 53. If the penal fine is not paid in whole or in part, whether in
+#### ARTICULO 53. If the criminal fine is not paid in total or in part, whether voluntarily or by way of enforcement, it shall be commuted to imprisonment at the rate of one (1) day for each five Lempiras (L.5.00) when it corresponds to a misdemeanor, or to confinement at the rate of one (1) day for each ten Lempiras (L.10.00) per day when it corresponds to an offense.
 
-voluntary form or by compulsion, it shall be commuted to imprisonment at the rate of one (1) day for every five Lempiras (L.5.00) when it corresponds to a misdemeanor, or to confinement at the rate of one (1) day for every ten Lempiras (L.10.00) per day when it corresponds to a felony.
+The imprisonment commuted according to the previous paragraph may not exceed six (6) months and confinement five (5) years. The convict, however, may pay the fine that has been imposed, in which case his release shall be decreed. From the fine shall be deducted the value corresponding to the time that the convict has been detained, at the rate of five Lempiras (L.5.00) per day when the fine corresponds to a misdemeanor and ten Lempiras (L.10.00) per day when it corresponds to an offense.
 
-The imprisonment commuted according to the previous paragraph may not exceed six (6) months and confinement five (5) years. The convicted person, however, may pay the fine that has been imposed upon him, in which case his release shall be decreed. From the fine shall be deducted the value corresponding to the time that the offender has been detained, at the rate of five Lempiras (L.5.00) per day when the fine corresponds to a misdemeanor and ten Lempiras (L.10.00) per day when it corresponds to a felony.
-
-The confinement and imprisonment to which this Article refers shall not give rise to the application of accessory penalties nor to the provision of services in public works or other types of labor inside or outside the penal facility.
+The confinement and imprisonment to which this Article refers shall not give rise to the application of accessory penalties nor to the provision of services in public works or other kind of labor inside or outside the penal establishment.
 
 Payment of the maximum fine shall extinguish any liability for the quantifiable excess thereof.
 
-#### ARTICULO 54. Civil interdiction consists of the suspension of parental
+#### ARTICULO 54. Civil interdiction consists in the suspension of the rights of parental
 
 authority, guardianship, custody and administration of property; but the interdicted person may dispose of his own by will.
 
-#### ARTICULO 55. Confiscation consists of the forfeiture of the effects that come from a
+#### ARTICULO 55. Confiscation consists in the loss of the effects that come from an
 
-crime or misdemeanor, and of the instruments with which it is executed, unless they belong to a third party not responsible for the act.
+offense or misdemeanor, and of the instruments with which it is executed, unless they belong to a third party not responsible for the act.
 
-#### ARTICULO 56. In all cases where it is appropriate to impose payment of costs, there shall
+#### ARTICULO 56. In all cases where it is appropriate to impose the payment of costs,
 
-be included both procedural and personal ones and, in addition, the expenses occasioned by the trial and not included in the costs, which shall be assessed in the same manner as those.
+both procedural and personal costs shall be included and, in addition, the expenses occasioned by the trial and not included in the costs, which shall be assessed in the same manner as those.
 
 #### ARTICULO 57. If the property of the guilty party is not sufficient to cover the
 
@@ -515,167 +513,167 @@ pecuniary liabilities, these shall be satisfied in the following order:
 
 - 1) Procedural and personal costs.
 - 2) Expenses occasioned by the trial.
-- 3) Compensation for damages.
+- 3) Compensation for damages and losses.
 - 4) The fine.
 
-In case of insolvency or bankruptcy, these credits shall be ranked being considered as a (sic) single one among those that do not enjoy preference.
+In case of insolvency or bankruptcy, these credits shall be ranked considering them as a single one among those that do not enjoy preference.
 
-#### ARTICULO 58. Las penas de reclusión y de prisión empezarán a contarse desde el día
+#### ARTICLE 58. Sentences of confinement and imprisonment shall begin to be counted from the day
 
-en que el reo fuere aprehendido, descontándose el tiempo que permanezca excarcelado. La inhabilitación absoluta y la especial, como penas principales, se contarán desde la declaratoria de reo o de haber sido declarado con lugar a formación de causa.
+on which the offender is apprehended, deducting the time that he remains released. Absolute disqualification and special disqualification, as principal penalties, shall be counted from the declaration of guilt or from having been declared with grounds for prosecution.
 
-#### ARTICULO 59. No se reputarán como penas:
+#### ARTICLE 59. The following shall not be considered as penalties:
 
-1) La detención y la prisión preventiva de los procesados.
+1) The detention and preventive imprisonment of the accused.
 
-2) La suspensión de empleo o cargo público acordada durante el proceso o para instituirlo.
+2) The suspension from employment or public office agreed during the proceeding or to institute it.
 
-3) Las multas y demás correcciones que, en uso de las atribuciones gubernativas o disciplinarias, impongan los superiores a sus subordinados o administrados.
+3) The fines and other corrections that, in the exercise of governmental or disciplinary powers, superiors impose on their subordinates or those under their administration.
 
-4) Las privaciones de derecho (sic) y las reparaciones que en forma penal establezcan las leyes civiles.
+4) The deprivations of rights (sic) and the reparations that civil laws establish in penal form.
 
-#### ARTICULO 60. Para los efectos de este Código, los días se contarán de veinticuatro
+#### ARTICLE 60. For the purposes of this Code, days shall be counted as twenty-four
 
-horas consecutivas, y los meses y años de fecha a fecha.
+consecutive hours, and months and years from date to date.
 
-#### ARTICULO 61. Solamente será conmutable de derecho:
+#### ARTICLE 61. Only the following shall be commutable by right:
 
-1) La prisión a razón de cinco Lempiras (L.5.00) por cada día; y,
+1) Imprisonment at the rate of five Lempiras (L.5.00) per day; and,
 
-2) La reclusión hasta de cinco (5) años, a razón de diez Lempiras (L.10.00) por día. Las conmutas se pagarán en efectivo en la Tesorería General de la República o en la institución del sistema financiero nacional que la Secretaría de Estado en los Despachos de Finanzas haya autorizado para el efecto.
+2) Confinement of up to five (5) years, at the rate of ten Lempiras (L.10.00) per day. Commutations shall be paid in cash at the General Treasury of the Republic or at the institution of the national financial system that the Secretariat of State for Finance has authorized for this purpose.
 
-La conmuta no procederá en caso de reincidencia.
+Commutation shall not be allowed in case of recidivism.
 
-# CAPITULO III
+# CHAPTER III
 
-PENAS QUE LLEVAN CONSIGO OTRAS ACCESORIAS
+PENALTIES THAT CARRY WITH THEM OTHER ACCESSORY PENALTIES
 
-#### ARTICULO 62. La reclusión por más de cinco años lleva como accesorias la
+#### ARTICLE 62. Confinement for more than five years carries as accessory penalties
 
-inhabilitación absoluta por el tiempo de la condena y la interdicción civil.
+absolute disqualification for the duration of the sentence and civil interdiction.
 
-#### ARTICULO 63. La pena de reclusión que no excediere de cinco años lleva como
+#### ARTICLE 63. The penalty of confinement that does not exceed five years carries as
 
-accesorias las de inhabilitación especial e interdicción civil.
+accessory penalties those of special disqualification and civil interdiction.
 
-#### ARTICULO 64. La sentencia condenatoria comprenderá el comiso y el pago de las costas
+#### ARTICLE 64. The conviction sentence shall include confiscation and payment of costs
 
-en los casos en que sea aplicable.
+in cases where it is applicable.
 
-# CAPITULO IV
+# CHAPTER IV
 
-APLICACION DE LAS PENAS
+APPLICATION OF PENALTIES
 
-#### ARTICULO 65. Siempre que la ley señalare generalmente la pena de un delito, se
+#### ARTICLE 65. Whenever the law generally indicates the penalty for a crime, it shall be
 
-entenderá que la impone el autor de delito consumado.
+understood that it is imposed on the perpetrator of a consummated crime.
 
-#### ARTICULO 66. Al autor de una tentativa y el cómplice de un delito consumado, se
+#### ARTICLE 66. The perpetrator of an attempt and the accomplice of a consummated crime shall be
 
-sancionarán con la pena aplicable al autor del delito consumado rebajada en un tercio. En el caso que el delito esté penado con privación de la libertad por vida, se les aplicará de veinte (20) a treinta (30) años de reclusión.
+sanctioned with the penalty applicable to the perpetrator of the consummated crime reduced by one third. In the event that the crime is punishable by life imprisonment, they shall be sentenced to twenty (20) to thirty (30) years of confinement.
 
-#### ARTICULO 67. Al cómplice de tentativa se le rebajará de cuatro a cinco sextas partes la
+#### ARTICLE 67. The accomplice of an attempt shall have the penalty applicable to the perpetrator
 
-pena aplicable al autor de delito consumado.
+of a consummated crime reduced by four to five sixths.
 
-En el caso de que el delito esté penado con privación de libertad de por vida, se le aplicará al cómplice de tentativa, la pena de veinte (20) a treinta (30) años de reclusión.
+In the event that the crime is punishable by life imprisonment, the accomplice of an attempt shall be sentenced to twenty (20) to thirty (30) years of confinement.
 
-#### ARTICULO 68. Cuando el presente Código disponga que se aumente o disminuya una
+#### ARTICLE 68. When this Code provides that a penalty be increased or decreased by
 
-pena en una cuota o fracción determinada, se aumentará o disminuirá, en su caso, el máximo y el mínimo en la proporción correspondiente, quedando así fijada la nueva pena, dentro de cuyos límites se graduará su aplicación conforme al Artículo siguiente.
+a determined quota or fraction, the maximum and minimum shall be increased or decreased, as the case may be, in the corresponding proportion, thus establishing the new penalty, within whose limits its application shall be graduated in accordance with the following Article.
 
-#### ARTICULO 69. El juez determinará en la sentencia la pena aplicable al indiciado dentro
+#### ARTICLE 69. The judge shall determine in the sentence the penalty applicable to the accused within
 
-del máximo y el mínimo señalado por la ley para cada delito y las circunstancias en que el mismo se haya cometido. Para ello tendrá en cuenta sus antecedentes personales, su mayor o menor peligrosidad, las circunstancias atenuantes y agravantes que hayan concurrido en el hecho apreciadas tanto por su número como, sobre todo, por su magnitud e importancia, y la mayor o menor extensión de los males producidos por el delito, en particular los de naturaleza económica.
+the maximum and minimum established by law for each crime and the circumstances under which it was committed. To this end, the judge shall take into account the personal background, the greater or lesser dangerousness, the mitigating and aggravating circumstances that have occurred in the act, assessed both by their number and, above all, by their magnitude and importance, and the greater or lesser extent of the harm caused by the crime, particularly those of an economic nature.
 
-En la motivación de la sentencia el juez consignará expresamente las circunstancias señaladas en el párrafo anterior que ha tenido en cuenta para determinar la extensión de la pena.
+In the reasoning of the sentence, the judge shall expressly state the circumstances indicated in the preceding paragraph that have been taken into account to determine the extent of the penalty.
 
-# CAPITULO V
+# CHAPTER V
 
-SUSPENSION CONDICIONAL DE LA EJECUCION DE LA PENA
+CONDITIONAL SUSPENSION OF THE EXECUTION OF THE PENALTY
 
-#### ARTICULO 70. En la sentencia condenatoria podrán los tribunales suspender la
+#### ARTICLE 70. In the conviction sentence, the courts may suspend the
 
-ejecución de la pena, por un período de prueba de cinco años, tratándose de delitos, y de dos años, en el caso de faltas, si concurrieren los siguientes requisitos:
+execution of the penalty, for a probationary period of five years in the case of crimes, and two years in the case of misdemeanors, if the following requirements are met:
 
-- 1) Que la condena consista en privación de la libertad que no exceda de tres años.
-- 2) Que el procesado no haya sido condenado anteriormente por delito o falta.
-- 3) Que la naturaleza o modalidades del hecho criminoso imputado, el carácter o los antecedentes del reo y los móviles que lo impulsaron a delinquir debidamente investigados, lleven al Juez a la convicción de que el agente no es peligroso y pueda presumir, en consecuencia, que no volverá a delinquir.
+- 1) That the sentence consists of deprivation of liberty not exceeding three years.
+- 2) That the accused has not been previously convicted of a crime or misdemeanor.
+- 3) That the nature or modalities of the criminal act charged, the character or background of the offender and the motives that led him to commit the crime, duly investigated, lead the Judge to the conviction that the agent is not dangerous and can presume, consequently, that he will not commit crimes again.
 
-#### ARTICULO 71. No se otorgará el beneficio establecido en el Artículo que antecede, a
+#### ARTICLE 71. The benefit established in the preceding Article shall not be granted to
 
-quien, según las reglas dadas en el presente Código, deba ser sometido a medidas de seguridad.
+anyone who, according to the rules set forth in this Code, must be subjected to security measures.
 
-#### ARTICULO 72. La suspensión condicional de la ejecución de la pena no se extenderá a
+#### ARTICLE 72. The conditional suspension of the execution of the penalty shall not extend to
 
-las penas accesorias y demás efectos de la condena. Tampoco eximirá de las obligaciones civiles derivadas del delito.
+accessory penalties and other effects of the conviction. Neither shall it exempt from civil obligations derived from the crime.
 
-#### ARTICULO 73. El juez de la causa hará al reo, personalmente, las advertencias
+#### ARTICLE 73. The trial judge shall personally make to the offender the necessary warnings
 
-necesarias acerca de la naturaleza del beneficio otorgado y de los motivos que pueden producir su cesación, lo que hará constar en el expediente por acta.
+regarding the nature of the benefit granted and the reasons that may cause its cessation, which shall be recorded in the case file by minutes.
 
-#### ARTICULO 74. Deberá hacerse efectiva la pena suspendida condicionalmente, cuando el
+#### ARTICLE 74. The conditionally suspended penalty shall be enforced when the
 
-condenado dentro de los plazos establecidos:
+convicted person within the established time periods:
 
-- 1) Delinquiere nuevamente o no cumpliere las obligaciones civiles derivadas del delito o falta.
-- 2) Se le impusiere otra condena por un delito o falta cometidos con anterioridad al que fue objeto de la suspensión de la pena.
+- 1) Commits a crime again or fails to fulfill the civil obligations derived from the crime or misdemeanor.
+- 2) Is given another sentence for a crime or misdemeanor committed prior to the one that was the subject of the suspension of the penalty.
 
-#### ARTICULO 75. Si durante el período de prueba, el delincuente no incurriera en los
+#### ARTICLE 75. If during the probationary period the offender does not incur in the
 
-hechos de que trata el artículo anterior, se tendrá por extinguida la condena mediante resolución del Tribunal sentenciador.
+acts referred to in the preceding article, the sentence shall be considered extinguished by resolution of the sentencing Court.
 
-# CAPITULO VI
+# CHAPTER VI
 
-LIBERTAD CONDICIONAL
+CONDITIONAL RELEASE
 
-#### ARTICULO 76. El Tribunal de primera instancia que conoció de la causa, podrá conceder
+#### ARTICLE 76. The Court of first instance that heard the case may grant
 
-la libertad condicional al reo que haya cumplido más de la mitad de la pena, en los casos de condena a reclusión que exceda de tres años y no pase de doce; o que haya sufrido las tres cuartas partes de la pena, cuando ésta exceda de doce años, y concurran además, en ambos casos, las siguientes circunstancias:
+conditional release to the offender who has served more than half of the sentence, in cases of conviction to confinement exceeding three years and not more than twelve; or who has served three-quarters of the sentence, when it exceeds twelve years, and in addition, in both cases, the following circumstances are met:
 
-- 1) Que el reo no haya sido condenado ejecutoriamente con anterioridad, por otro delito doloso.
-- 2) Haber observado buena conducta durante su permanencia en el establecimiento penal y contraído hábitos de trabajo, orden y moralidad, que patenticen su arrepentimiento y propósito de enmienda.
-- 3) Que haya restituido la cosa y reparado el daño en los casos de delitos contra la propiedad y cumplido las demás obligaciones civiles, derivadas del delito, o demuestre su incapacidad económica para satisfacer las últimas.
+- 1) That the offender has not been previously convicted by final judgment for another intentional crime.
+- 2) Having observed good conduct during his stay in the penal establishment and acquired habits of work, order and morality, that demonstrate his repentance and purpose of reform.
+- 3) That he has restored the thing and repaired the damage in cases of crimes against property and fulfilled the other civil obligations derived from the crime, or demonstrates his economic inability to satisfy the latter.
 
-#### ARTICULO 77.
+#### ARTICLE 77.
 
-En la resolución en que se conceda el beneficio de la libertad condicional, el Juez podrá imponer cualquiera de las medidas de seguridad indicadas en los incisos d),
+In the resolution granting the benefit of conditional release, the Judge may impose any of the security measures indicated in subsections d),
 
-e) y f) del Artículo 83.
+e) and f) of Article 83.
 
-#### ARTICULO 78. El período de prueba a que estará sujeto quien goce del beneficio de la
+#### ARTICLE 78. The probationary period to which the person enjoying the benefit of
 
-libertad condicional será igual al que le falte para cumplir la pena impuesta.
+conditional release shall be subject will be equal to the time remaining to serve the imposed sentence.
 
-Si durante el período de prueba incurriere en un nuevo delito o violare las medidas de seguridad impuestas, se revocará la libertad condicional y se hará efectiva la parte de la pena que haya dejado de cumplir, sin computar en la misma, el tiempo que haya permanecido en libertad.
+If during the probationary period he commits a new crime or violates the security measures imposed, the conditional release shall be revoked and the part of the sentence that he has failed to serve shall be enforced, without counting the time that he has remained at liberty.
 
-#### ARTICULO 79. Transcurrido el período de prueba sin que el beneficiario haya incurrido
+#### ARTICLE 79. Once the probationary period has elapsed without the beneficiary having incurred
 
-en los hechos que dan motivo a la revocación de la libertad condicional, se tendrá por extinguida la pena.
+in the acts that give rise to the revocation of conditional release, the penalty shall be considered extinguished.
 
-# TITULO VII
+# TITLE VII
 
-MEDIDAS DE SEGURIDAD
+SECURITY MEASURES
 
-#### ARTICULO 80. No se decretarán medidas de seguridad sin disposición legal que las
+#### ARTICLE 80. No security measures shall be decreed without legal provision authorizing
 
-autorice, o fuera de los casos que la ley determine.
+them, or outside the cases determined by law.
 
-#### ARTICULO 81. Security measures may be decreed by the Judge in the sentence,
+#### ARTICLE 81. Security measures may be decreed by the Judge in the sentence,
 
-whether conviction or acquittal, but at any moment of the proceeding, before the ruling, said official may order, on a provisional basis, the internment of the non-imputable person included in numeral 2 of Article 23, in the corresponding establishment.
+whether conviction or acquittal, but at any moment of the process, before the ruling, said official may order, provisionally, the confinement of the non-imputable person included in numeral 2 of Article 23, in the corresponding establishment.
 
-#### ARTICULO 82. Unless otherwise provided by law, security measures shall be applied
+#### ARTICLE 82. Unless otherwise provided by law, security measures shall be applied
 
-for an indeterminate period of time. At any time, judges may modify or revoke their resolutions in this regard, if the state of dangerousness of the defendant is modified or ceases.
+for an indeterminate time. At any time, judges may modify or revoke their resolutions in this regard, if the state of dangerousness of the accused is modified or ceases.
 
-#### ARTICULO 83. The security measures that may be applied are the following:
+#### ARTICLE 83. The security measures that may be applied are the following:
 
-1) Internment in a psychiatric establishment.
+1) Confinement in a psychiatric establishment.
 
 2) Internment in a work institution or penal farm.
 
-3) Internment in a re-educational establishment or special treatment facility.
+3) Confinement in a re-educational establishment or special treatment facility.
 
 4) Supervised release.
 
@@ -683,414 +681,278 @@ for an indeterminate period of time. At any time, judges may modify or revoke th
 
 6) Prohibition from attending certain places.
 
-7) Guarantee of good conduct.
+7) Bond for good conduct.
 
 8) Expulsion of foreigners.
 
-When the measures included in numerals 4), 5) and 7) are applied, the sanctioned person shall be obligated to declare before the Judge who has jurisdiction over the matter, his current domicile and to inform of changes that such domicile may have.
+When the measures included in numerals 4), 5) and 7) are applied, the sanctioned person shall be obligated to declare before the Judge who has knowledge of the matter, their current domicile and inform of any changes to said domicile.
 
-#### ARTICULO 84. Judges who declare defendants exempt from punishment, in the cases
+#### ARTICLE 84. Judges who declare the accused exempt from penalty, in the cases
 
-of numerals 2 and 3 of Article 23, shall order their internment in a psychiatric establishment, for at least one year.
+of numerals 2 and 3 of Article 23, shall order their confinement in a psychiatric establishment, for at least one year.
 
-#### ARTICULO 85. They may also order, after the sentence has been served if they still
+#### ARTICLE 85. They may also order, after the sentence is served if they still
 
-consider the offender dangerous, that the deaf-mute or the person who suffers from mental abnormality that does not result in absolute non-imputability, be interned in an educational establishment or special treatment facility.
+deem the offender dangerous, that the deaf-mute or the person suffering from mental abnormality that does not result in absolute non-imputability, be interned in an educational establishment or special treatment facility.
 
-#### ARTICULO 86. The offenders referred to in Article 29 shall be subject, according to the
+#### ARTICLE 86. The offenders referred to in Article 29 shall be subjected, according to the
 
-degree of dangerousness they demonstrate, to the work regime corresponding to the institutions mentioned in numeral 2 of Article 83; internment that shall be decreed when, the sentence having been served, the Judge deems that the penalty has been ineffective with regard to the offender's rehabilitation.
+degree of dangerousness they demonstrate, to the work regime corresponding to the institutions mentioned in numeral 2 of Article 83; confinement that shall be decreed when, after the sentence is served, the Judge deems that the penalty has been ineffective with regard to the rehabilitation of the offender.
 
-#### ARTICULO 87. In the cases of Article 16, the Judge shall subject the defendants, according
+#### ARTICLE 87. In the cases of Article 16, the Judge shall subject the accused, according
 
 to their degree of dangerousness, to a special work regime in one of the institutions mentioned in numeral 3 of Article 83.
 
-#### ARTICULO 88. Where there is no adequate establishment, the measure of internment
+#### ARTICLE 88. Where there is no adequate establishment, the confinement measure,
 
-according to its nature, shall be served in an annex or special section of a penal establishment.
+according to its nature, shall be carried out in an annex or special section of a penal establishment.
 
-#### ARTICULO 89. The measure of internment shall not cease, except by virtue of a judicial resolution
+#### ARTICLE 89. The confinement measure shall not cease, except by virtue of judicial resolution
 
-issued with hearing of the Public Prosecutor's Office, and subject to prior medical opinion, demonstrating that the defendant may be subjected to supervised release without danger of causing harm.
+issued with a hearing of the Public Ministry, and prior medical opinion, demonstrating that the accused can be subjected to supervised release without danger of causing harm.
 
-#### ARTICULO 90. Supervised release, while the causes that motivated it last, shall consist
+#### ARTICLE 90. Supervised release, while the causes that motivated it last, shall consist,
 
-for the mentally ill, drug addicts or habitual drunkards, in entrusting them to the care of their family or a guardian, under the immediate inspection of the competent authority, with the obligation to submit them to medical treatment and to report periodically to the respective judge.
+for the mentally ill, drug addicts or habitual drunkards, in entrusting them to the care of their family or a guardian, under the immediate inspection of the competent authority, with the obligation to subject them to medical treatment and to periodically inform the respective judge.
 
 In other cases, surveillance shall correspond to the judicial police in the manner ordered by the judge.
 
-In applying this measure, the judge shall prescribe the rules of conduct intended to prevent new violations of criminal law. The judicial police shall be organized and shall be under the authority of the Supreme Court of Justice.
+When applying this measure, the judge shall prescribe the rules of behavior intended to prevent new violations of the criminal law. The judicial police shall be organized and shall be under the authority of the Supreme Court of Justice.
 
-#### ARTICULO 91.
+#### ARTICLE 91.
 
-When circumstances require it, the judge may, at his prudent discretion, impose upon the convicted person who has served a sentence or a security measure, the prohibition from residing in a certain place, for a minimum of one year.
+When circumstances so require, the judge may, at their prudent discretion, impose on the convicted person who has served a sentence or a security measure, the prohibition from residing in a determined place, for a minimum of one year.
 
-#### ARTICULO 92. The prohibition from attending certain places shall be imposed upon the
+#### ARTICLE 92. The prohibition from attending certain places shall be imposed on
 
-person convicted of a crime under the influence of alcohol or toxic, narcotic, or stupefacient drugs. These prohibitions shall last at least one year and their violation shall require substitution by supervised release.
+those convicted of a crime under the influence of alcohol or toxic, enervating, or narcotic drugs. These prohibitions shall last at least one year and their violation shall require that it be substituted by supervised release.
 
-#### ARTICULO 93. The guarantee of good conduct consists of a personal,
+#### ARTICLE 93. The bond for good conduct consists of a personal guarantee,
 
-mortgage, pledge or deposit guarantee, rendered to the satisfaction of the judge and for the term indicated in the (sic) sentence, that the dangerous subject will not perpetrate new punishable acts and that he will comply with the conduct rules imposed upon him during a probationary period, which shall not be less than one year nor more than five.
+mortgage, pledge or deposit, provided to the satisfaction of the judge and for the term indicated in the (sic) sentence, that the dangerous subject will not perpetrate new punishable acts and that they will comply with the conduct rules imposed on them during a probation period, which shall not be less than one year nor more than five.
 
-This measure shall be applied in all cases in which the judge deems it appropriate, especially to the perpetrators of crimes of danger, without prejudice to the penalty when applicable. The guarantee shall be made effective in favor of the Treasury when the person subject to this measure violates the conduct rules imposed; otherwise, upon expiration of the term, restitution of the deposited sum, extinction of the bond or cancellation of the pledge or mortgage obligation that has been constituted shall be ordered.
+This measure shall be applied in all cases where the judge deems it appropriate, especially to the perpetrators of danger crimes, without prejudice to the penalty when applicable. The bond shall be made effective in favor of the Treasury when the person subjected to this measure violates the imposed conduct rules; otherwise, at the end of the term, the restitution of the deposited sum, the extinction of the guarantee or the cancellation of the pledge or mortgage obligation that has been established shall be ordered.
 
-#### ARTICULO 94. The judge who imposes a sentence of more than three years of imprisonment upon a
+#### ARTICLE 94. The judge who imposes a sentence of more than three years of imprisonment on a
 
-foreigner, or when the latter is a repeat offender, whatever the sentence, may decree his expulsion from the national territory, in accordance with the law, which shall be executed once the sentence has been served.
+foreigner, or when the latter is a repeat offender, whatever the sentence may be, may decree their expulsion from the national territory, in accordance with the law, which shall be executed once the sentence is served.
 
-#### ARTICULO 95. The imposition of security measures shall not prevent the
+#### ARTICLE 95. The imposition of security measures shall not prevent the administrative expulsion
 
-administrative expulsion of the foreigner in the cases provided by Law.
+of the foreigner in the cases provided for by Law.
 
-# TITULO VIII
+# TITLE VIII
 
 EXTINCTION OF CRIMINAL LIABILITY AND ITS EFFECTS
 
-#### ARTICULO 96. Criminal liability is extinguished:
+#### ARTICLE 96. Criminal liability is extinguished:
 
 1. By the death of the convict;
 
-2. By the fulfillment of the sentence, which produces by right the rehabilitation of the convicted person;
+2. By the fulfillment of the sentence, which produces by law the rehabilitation of the convicted person;
 
 3. By amnesty, which extinguishes the penalty and completely all its legal effects, except as provided in Article 103;
 
-4. By pardon, which only extinguishes the principal penalty when it does not include the accessory penalties; but does not benefit the pardoned person with regard to recidivism and other effects of penalties that the laws expressly determine.
+4. By pardon, which only extinguishes the principal penalty when it does not include the accessory ones; but does not favor the pardoned person with regard to recidivism and other effects of penalties that the laws expressly determine.
 
-The pardoned person may not inhabit, without the consent of the offended party, the domicile in which the latter lives, or, failing that, his spouse, ascendants, descendants and siblings. This prohibition shall last for the entire time that, had he not been pardoned, the sentence should last;
+The pardoned person may not reside, without the consent of the offended party, in the domicile where the latter lives, or, in their absence, their spouse, ascendants, descendants and siblings. This prohibition shall last for the entire time that, had they not been pardoned, the sentence should have lasted;
 
-5. By express forgiveness of the offended party or of whoever has his legal representation in crimes that are only prosecutable by virtue of complaint or denunciation by the aggrieved party. The provisions of this paragraph shall not be applicable to those responsible for the crime of rape nor to those responsible for crimes or misdemeanors committed to the detriment of boys or girls.
+5. By the express pardon of the offended party or of whoever has their legal representation in crimes that are only prosecutable by virtue of a complaint or denunciation of the aggrieved party. The provisions of this paragraph shall not be applicable to those responsible for the crime of rape nor to those responsible for crimes or misdemeanors committed to the detriment of boys or girls.
 
-In crimes or misdemeanors committed against incapacitated persons not included in the last part of the preceding paragraph, judges or courts shall reject the effectiveness of the forgiveness granted by their representatives if there are rational grounds to think that it was granted in consideration of pecuniary or direct personal interests of the respective representative. In such case, they shall order the continuation of the proceeding with intervention of the Public Prosecutor's Office or the fulfillment of the sentence.
+In crimes or misdemeanors committed against incapacitated persons not included in the last part of the previous paragraph, judges or courts shall reject the effectiveness of the pardon granted by their representatives if there are rational reasons to think that it was granted in consideration of pecuniary or direct personal interests of the respective representative. In such case, they shall order the continuation of the proceeding with intervention of the Public Ministry or the fulfillment of the sentence.
 
-To reject the forgiveness referred to in the preceding paragraph, the judge or court must hear the representative of the incapacitated person.
+To reject the pardon referred to in the previous paragraph, the judge or court must hear the representative of the incapacitated person.
 
-6. By prescription of the criminal action; and,
+6. By the statute of limitations of criminal prosecution; and,
 
-7. By prescription of the penalty.
+7. By the statute of limitations of the penalty.
 
-Notwithstanding the provisions of numerals 6) and 7) of this Article, the criminal action and the penalty are imprescriptible in those crimes to which deprivation of liberty for life is applicable or which establishes it as its maximum limit.
+Notwithstanding the provisions of numerals 6) and 7) of this Article, criminal prosecution and the penalty are imprescriptible in those crimes to which deprivation of liberty for life is applicable or in which this is set as its maximum limit.
 
-#### ARTICULO 97. La acción penal prescribe:
+#### ARTICLE 97. The criminal action prescribes:
 
-1) Por el transcurso de un período igual al máximo de duración de la sanción señalada para el delito, aumentado en la mitad, si fuere la de reclusión.
-
-Sin embargo, el término de prescripción no será, en ningún caso, inferior a dos (2) años;
-
-2) A los cinco (5) años cuando se tratare de un hecho para el cual estuviere establecida, como pena principal, la de inhabilitación.
-
-3) En tres (3) años, cuando la multa se imponga como pena principal; y
-
-4) A los seis (6) meses, si se tratare de faltas.
-
-Las reglas precedentes se entienden sin perjuicio de las que establecen la Constitución de la República.
-
-#### ARTICLE 97. Criminal action prescribes:
-
-1) Upon the passage of a period equal to the maximum duration of the penalty established for the crime, increased by half, if it were imprisonment.
+1) By the passage of a period equal to the maximum duration of the penalty indicated for the crime, increased by half, if it were imprisonment.
 
 However, the prescription term shall not be, in any case, less than two (2) years;
 
-2) At five (5) years when it concerns an act for which disqualification is established as the principal penalty.
+2) After five (5) years when it concerns an act for which disqualification is established as the principal penalty.
 
-3) In three (3) years, when a fine is imposed as the principal penalty; and
+3) In three (3) years, when the fine is imposed as the principal penalty; and
 
-4) At six (6) months, if it concerns petty offenses.
+4) After six (6) months, if it concerns misdemeanors.
 
 The preceding rules are understood without prejudice to those established by the Constitution of the Republic.
 
-#### ARTICULO 98. La prescripción de la acción penal empezarán a correr desde el día en
-
-que se cometió la infracción; y en los delitos continuados, desde el día en que se ejecutare el último hecho o se realizare la última acción.
-
-En el caso de tentativa, la prescripción se contará desde el día en que se suspendió su ejecución.
-
-La prescripción de la acción penal en el delito de quiebra, correrá desde el día en que haya quedado firme la declaratoria de insolvencia fraudulenta o culpable.
-
-#### ARTICLE 98. The prescription of criminal action shall begin to run from the day on
+#### ARTICLE 98. The prescription of the criminal action shall begin to run from the day on
 
 which the offense was committed; and in continuous crimes, from the day on which the last act was executed or the last action was performed.
 
 In the case of attempt, the prescription shall be counted from the day on which its execution was suspended.
 
-The prescription of criminal action in the crime of bankruptcy shall run from the day on which the declaration of fraudulent or culpable insolvency becomes final.
+The prescription of the criminal action in the crime of bankruptcy shall run from the day on which the declaration of fraudulent or culpable insolvency becomes final.
 
-#### ARTICULO 99. La prescripción de la acción penal se interrumpirá desde que se inicie
+#### ARTICLE 99. The prescription of the criminal action shall be interrupted from the time
 
-procedimiento contra el culpable, corriendo de nuevo el tiempo de la prescripción desde que se paralice su prosecución por cualquier circunstancia.
-
-#### ARTICLE 99. The prescription of criminal action shall be interrupted from the time
-
-proceedings against the guilty party are initiated, with the prescription period running anew from the time its prosecution is suspended for any reason.
-
-#### ARTICULO 100. Las penas impuestas por sentencia firme prescriben en los términos
-
-señalados en el Artículo 97.
-
-El tiempo de esta prescripción se contará desde la fecha en que la sentencia quede firme, o desde el día del quebrantamiento de la condena, en su caso.
+proceedings are initiated against the guilty party, with the prescription period running anew from the time its continuation is stayed for any reason.
 
 #### ARTICLE 100. Penalties imposed by final judgment prescribe within the terms
 
-established in Article 97.
+indicated in Article 97.
 
-The time of this prescription shall be counted from the date on which the judgment becomes final, or from the day of breach of the sentence, as the case may be.
+The time for this prescription shall be counted from the date on which the judgment becomes final, or from the day of the breach of the sentence, as applicable.
 
-#### ARTICULO 101. La prescripción de la pena se interrumpirá quedando sin efecto el tiempo
+#### ARTICLE 101. The prescription of the penalty shall be interrupted, rendering the elapsed time
 
-transcurrido, cuando el reo cometiere otro delito, sin perjuicio de que comience a correr de nuevo.
-
-#### ARTICLE 101. The prescription of the penalty shall be interrupted, rendering void the time
-
-elapsed, when the offender commits another crime, without prejudice to it beginning to run anew.
-
-#### ARTICULO 102. El ejercicio de la acción para reclamar las responsabilidades civiles
-
-derivadas del delito no interrumpe su prescripción, la de la acción penal o de la pena.
+without effect, when the offender commits another crime, without prejudice to it beginning to run anew.
 
 #### ARTICLE 102. The exercise of the action to claim civil liabilities
 
-arising from the crime does not interrupt its prescription, that of the criminal action or of the penalty.
-
-#### ARTICULO 103. La amnistía y el indulto no extinguen el derecho a la indemnización del
-
-daño causado por el delito.
+arising from the crime does not interrupt its prescription, that of the criminal action, or that of the penalty.
 
 #### ARTICLE 103. Amnesty and pardon do not extinguish the right to compensation for
 
 damage caused by the crime.
 
-#### ARTICULO 104. Cuando el reo se presente o sea habido después de transcurrido la
+#### ARTICLE 104. When the offender appears or is apprehended after the elapse of
 
-mitad del tiempo necesario para prescribir la acción penal o la pena, el Juez deberá tener en cuenta dicho lapso para hacer una disminución de un tercio a la mitad en la pena que corresponde aplicar o en la impuesta por la sentencia.
-
-Esta disminución no se aplicará a las prescripciones que no excedan de un año.
-
-#### ARTICLE 104. When the offender appears or is apprehended after half
-
-of the time necessary for the criminal action or the penalty to prescribe has elapsed, the Judge must take such period into account to make a reduction of one-third to one-half in the penalty to be applied or in that imposed by the sentence.
+half the time necessary for the criminal action or the penalty to prescribe, the Judge must take into account such period to make a reduction of one-third to one-half in the penalty to be applied or in that imposed by the sentence.
 
 This reduction shall not apply to prescriptions that do not exceed one year.
-
-# TITULO IX
-
-RESPONSABILIDAD CIVIL
 
 # TITLE IX
 
 CIVIL LIABILITY
 
-#### ARTICULO 105. Todo aquél que incurra en responsabilidad penal por un delito o falta, lo
-
-es también civilmente.
-
-#### ARTICLE 105. Anyone who incurs criminal liability for a crime or petty offense, is
+#### ARTICLE 105. Anyone who incurs criminal liability for a crime or misdemeanor, is
 
 also civilly liable.
 
-#### ARTICULO 106. La exención de responsabilidad penal declarada en los numerales 2 y 3
-
-del Artículo 23, en el numeral 2 del Artículo 24 y en el numeral 1 del Artículo 25, no comprende la de la responsabilidad civil, la cual se hará efectiva con sujeción a las reglas siguientes:
-
-- 1) En los casos de inimputabilidad mencionados en el párrafo precedente, son responsables con sus bienes los enfermos y deficientes mentales o sordomudos por los daños que causaren. Si fueren insolventes, responderán subsidiariamente quienes los tengan bajo su potestad o guarda legal, a no ser que demuestren su inculpabilidad.
-
-En ambas situaciones habrá lugar al beneficio de competencia.
-
-2) En el caso del numeral 2 del Artículo 24, son responsables las personas en cuyo favor se haya precavido el mal en proporción al beneficio que hubieren reportado.
-
-Los tribunales señalarán, según su prudente arbitrio, la cuota proporcional por la cual cada interesado deba responder.
-
-3) En el caso del numeral 1 del Artículo 25 responderán los que hubieren causado el miedo o ejercido la fuerza.
-
 #### ARTICLE 106. The exemption from criminal liability declared in numerals 2 and 3
 
-of Article 23, in numeral 2 of Article 24 and in numeral 1 of Article 25, does not include civil liability, which shall be enforced subject to the following rules:
+of Article 23, in numeral 2 of Article 24, and in numeral 1 of Article 25, does not include that of civil liability, which shall be enforced subject to the following rules:
 
-- 1) In the cases of non-imputability mentioned in the preceding paragraph, the mentally ill and mentally deficient or deaf-mutes are liable with their property for the damages they cause. If they are insolvent, those who have them under their authority or legal guardianship shall be subsidiarily liable, unless they demonstrate their blamelessness.
+- 1) In cases of non-imputability mentioned in the preceding paragraph, the mentally ill and mentally deficient or deaf-mutes are liable with their assets for the damages they cause. If they are insolvent, those who have them under their authority or legal custody shall be subsidiarily liable, unless they demonstrate their blamelessness.
 
-In both situations there shall be entitlement to the benefit of competence.
+In both situations there shall be a right to the benefit of competence.
 
-2) In the case of numeral 2 of Article 24, the persons in whose favor the harm has been prevented are liable in proportion to the benefit they have obtained.
+2) In the case of numeral 2 of Article 24, the persons for whose benefit the harm was averted are liable in proportion to the benefit they have obtained.
 
 The courts shall determine, according to their prudent discretion, the proportional share for which each interested party must be liable.
 
-3) In the case of numeral 1 of Article 25, those who caused the fear or exercised the force shall be liable.
+3) In the case of numeral 1 of Article 25, those who have caused the fear or exercised the force shall be liable.
 
-#### ARTICULO 107. La responsabilidad civil comprende:
-
-1) La restitución.
-
-2) La reparación de los daños materiales y morales.
-
-3) La indemnización de perjuicios.
-
-#### ARTICLE 107. Civil liability includes:
+#### ARTICLE 107. Civil liability comprises:
 
 1) Restitution.
 
 2) Reparation for material and moral damages.
 
-3) Compensation for losses.
+3) Indemnification for losses.
 
-#### ARTICULO 108. La restitución deberá hacerse de la misma cosa, siempre que fuere
+#### ARTICLE 108. Restitution must be made of the same thing, whenever it is
 
-posible, con abono de deterioro o menoscabo a juicio del Tribunal y aunque la cosa se hallare en poder de un tercero que la haya adquirido legalmente, salvo su derecho a repetir contra quien corresponda. Esto último no es aplicable al tercero que hubiere adquirido la cosa en la forma y con los requisitos establecidos por las leyes para hacerla irreivindicable.
+possible, with payment for deterioration or impairment at the judgment of the Court and even if the thing is in the possession of a third party who has legally acquired it, without prejudice to their right to claim against whomever it may concern. This latter provision does not apply to a third party who has acquired the thing in the manner and with the requirements established by law to make it non-recoverable.
 
-#### ARTICLE 108. Restitution must be made of the same thing, whenever
+#### ARTICLE 109. Reparation for material damage shall be made by means of a pecuniary
 
-possible, with payment for deterioration or impairment in the judgment of the Court and even if the thing is in the possession of a third party who has legally acquired it, without prejudice to their right to seek recourse against the appropriate party. This last provision is not applicable to a third party who has acquired the thing in the manner and with the requirements established by law to make it non-recoverable.
+indemnification that shall be fixed by valuing the extent of all patrimonial damages caused by the punishable act or omission, taking into account the price of the thing, and whenever possible, the sentimental value it has had for the aggrieved party; and it shall only be required when there is no place for restitution.
 
-#### ARTICULO 109. La reparación del daño material se hará mediante una indemnización
+#### ARTICLE 110. Reparation for moral damage, in offenses against honor, dignity
 
-pecuniaria que se fijará valorando la entidad de todos los daños patrimoniales causados con la acción u omisión punible, atendiendo el precio de la cosa, y siempre que fuere posible, el valor de afección que haya tenido para el agraviado; y sólo se exigirá cuando no haya lugar a la restitución.
+or decency, or in other cases of damages to interests of a moral nature, shall consist of a pecuniary indemnification that the Judge shall determine prudently according to the circumstances of the offense, the conditions of the offended person, and the nature and consequences, actual or possible, of the injury suffered.
 
-#### ARTICLE 109. Reparation for material damage shall be made through pecuniary compensation
+#### ARTICLE 111. Indemnification for losses shall comprise not only those that have
 
-that shall be set by valuing the extent of all patrimonial damages caused by the punishable action or omission, considering the price of the thing, and whenever possible, the sentimental value it had for the aggrieved party; and it shall only be required when there is no grounds for restitution.
+been caused to the offended party, but also those that have been occasioned, by reason of the crime, to their family or to a third party. The Court shall regulate the amount of this indemnification in the same terms established in Articles 109 and 110 for the reparation of damage.
 
-#### ARTICULO 110. La reparación del daño moral, en las infracciones contra la honra, la
-
-dignidad o la honestidad, o en otros casos de daños a intereses de orden moral, consistirá en una indemnización pecuniaria que el Juez determinará prudencialmente según las circunstancias de la infracción, las condiciones de la persona ofendida y la naturaleza y consecuencias habidas o posibles del agravio sufrido.
-
-#### ARTICLE 110. Reparation for moral damage, in offenses against honor,
-
-dignity or decency, or in other cases of damage to interests of a moral nature, shall consist of pecuniary compensation that the Judge shall prudently determine according to the circumstances of the offense, the conditions of the offended person and the nature and consequences occurred or possible of the injury suffered.
-
-#### ARTICULO 111. La indemnización de perjuicio comprenderá, no solamente los que se
-
-hubieren causado al ofendido, sino también los que se hubieren irrogado, por razón del delito, a su familia o a un tercero. El Tribunal regulará el importe de esta indemnización en los mismos términos establecidos en los Artículos 109 y 110 para la reparación del daño.
-
-#### ARTICLE 111. Compensation for losses shall include not only those
-
-caused to the offended party, but also those inflicted, by reason of the crime, on their family or on a third party. The Court shall regulate the amount of this compensation under the same terms established in Articles 109 and 110 for reparation of damage.
-
-#### ARTICULO 112. La obligación de restituir, reparar los daños e indemnizar los perjuicios
-
-se transmiten a los herederos del responsable.
-
-La acción para pedir la restitución, reparación e indemnización se transmite igualmente a los herederos del perjudicado.
-
-#### ARTICLE 112. The obligation to make restitution, repair damages and compensate for losses
+#### ARTICLE 112. The obligation to restore, repair damages and indemnify losses
 
 is transmitted to the heirs of the responsible party.
 
-The action to request restitution, reparation and compensation is likewise transmitted to the heirs of the injured party.
+The action to request restitution, reparation and indemnification is likewise transmitted to the heirs of the injured party.
 
-#### ARTICULO 113. En caso de ser dos o más las personas que deban responder civilmente
+#### ARTICLE 113. In the event that two or more persons must be civilly liable
 
-por un delito, la sentencia deberá señalar la cuota de responsabilidad de cada una. Los autores y los cómplices, sin embargo, cada uno dentro de su respectiva clase, serán responsables solidariamente entre sí por sus cuotas y subsidiariamente por las correspondientes a los de la otra clase.
+for a crime, the judgment must indicate the share of liability of each one. The principals and accomplices, however, each within their respective class, shall be jointly and severally liable among themselves for their shares and subsidiarily for those corresponding to the other class.
 
-La responsabilidad subsidiaria se hará efectiva, primero en los bienes de los autores y después en los de los cómplices.
+Subsidiary liability shall be enforced, first on the assets of the principals and then on those of the accomplices.
 
-Tanto en los casos en que se haga efectiva la responsabilidad solidaria como la subsidiaria, quedará a salvo el derecho de repetir del que hubiera pagado por otro.
-
-#### ARTICLE 113. In the case of two or more persons who must respond civilly
-
-for a crime, the judgment must specify the share of liability of each. The principals and the accomplices, however, each within their respective class, shall be jointly and severally liable among themselves for their shares and subsidiarily for those corresponding to those of the other class.
-
-Subsidiary liability shall be enforced first against the property of the principals and then against that of the accomplices.
-
-In cases where either joint and several liability or subsidiary liability is enforced, the right of recourse of the one who has paid for another shall remain unaffected.
-
-#### ARTICULO 114. Quien, sin haber participado en algún delito, hubiere obtenido de él
-
-algún beneficio económico, está obligado a la devolución del tanto en que se hubiere lucrado.
+Both in cases where joint and several liability is enforced as well as subsidiary liability, the right to claim reimbursement of the one who has paid for another shall remain preserved.
 
 #### ARTICLE 114. Whoever, without having participated in any crime, has obtained from it
 
-any economic benefit, is obligated to return the amount by which they have profited.
-
-#### ARTICULO 115. La responsabilidad civil por delito se extingue según los modos
-
-establecidos por el Código Civil respecto de las obligaciones de esta naturaleza.
+any economic benefit, is obliged to return the amount by which they have profited.
 
 #### ARTICLE 115. Civil liability for crime is extinguished according to the methods
 
 established by the Civil Code with respect to obligations of this nature.
 
-LIBRO SEGUNDO
-
-PARTE ESPECIAL
-
 BOOK TWO
 
 SPECIAL PART
-
-# TITULO I
-
-# DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
 
 # TITLE I
 
 # CRIMES AGAINST LIFE AND BODILY INTEGRITY
 
-# CAPITULO I
-
-HOMICIDIO
-
 # CHAPTER I
 
 HOMICIDE
 
-#### ARTICULO 116. Quien dé muerte a una persona sin concurrir las circunstancias que se
+#### ARTICLE 116. Whoever causes the death of a person without the circumstances
 
-mencionan en los siguientes Artículos del presente Capítulo, comete el delito de homicidio simple, e incurrirá en la pena de quince (15) a veinte (20) años de reclusión.
+mentioned in the following Articles of this Chapter being present, commits the crime of simple homicide, and shall incur the penalty of fifteen (15) to twenty (20) years of imprisonment.
 
-La pena será de veinte (20) a treinta (30) años de reclusión, cuando la víctima del delito fuese autoridad judicial, policial, miembro del Ministerio Público, funcionario o empleado de Centros Penales, cuando el delito fuese cometido con ocasión o en el ejercicio de su cargo o función.
+The penalty shall be twenty (20) to thirty (30) years of imprisonment, when the victim of the crime is a judicial or police authority, member of the Public Prosecutor's Office, official or employee of Penal Centers, when the crime is committed on the occasion of or in the exercise of their office or function.
 
-#### ARTICLE 116. Whoever causes the death of a person without the concurrence of the circumstances
-
-mentioned in the following Articles of this Chapter, commits the crime of simple homicide, and shall incur the penalty of fifteen (15) to twenty (20) years of imprisonment.
-
-The penalty shall be twenty (20) to thirty (30) years of imprisonment, when the victim of the crime is a judicial authority, police officer, member of the Public Prosecutor's Office, official or employee of Penal Centers, when the crime is committed on the occasion of or in the exercise of their position or function.
-
-#### ARTICULO 117. Is guilty of murder, whoever causes the death of a person executing it with the
+#### ARTICLE 117. A person is guilty of murder, who causes the death of a person executing it with the
 
 concurrence of any of the following circumstances:
 
 - 1) Treachery;
 - 2) With known premeditation;
-- 3) By means of flooding, fire, poisoning, explosion, derailment, overturning, stranding or shipwreck or other artifice that may cause great havoc, provided there is malice and intent; and,
+- 3) By means of flooding, fire, poisoning, explosion, derailment, overturning, grounding or damage to a ship or other device that may cause great havoc, provided there is malice and intent; and,
 - 4) With cruelty, deliberately and inhumanly increasing the pain of the victim.
 
-The penalty for murder shall be twenty (20) to thirty (30) years of imprisonment and when committed by payment, reward or remunerative promise, or accompanied by robbery or rape, the penalty shall be thirty (30) years to lifelong deprivation of liberty.
+The penalty for murder shall be twenty (20) to thirty (30) years of imprisonment and when committed through payment, reward or remunerative promise, or accompanied by robbery or rape, the penalty shall be thirty (30) years to lifelong deprivation of liberty.
 
-#### ARTICULO 118. Is guilty of parricide, whoever causes the death of any of their ascendants or
+#### ARTICLE 118. A person is guilty of parricide, who causes the death of any of their ascendants or
 
 descendants, their spouse or the person with whom they live in a marital relationship, and shall suffer the penalty of thirty (30) to forty (40) years of imprisonment.
 
-#### ARTICULO 119. If death has been produced by several persons fighting among themselves,
+#### ARTICLE 119. If death has been produced by several persons fighting among themselves,
 
-confusedly and tumultuously without being able to determine who caused the fatal injuries, a penalty of three to six years of imprisonment shall be imposed on all those who exercised violence upon the victim.
+in a confused and tumultuous manner without being able to determine the cause of the mortal injuries, a penalty of three to six years of imprisonment shall be imposed on all those who have exercised violence on the victim.
 
-#### ARTICULO 120. Whoever with the purpose of causing injuries to a person produces their
+#### ARTICLE 120. Whoever with the purpose of causing injuries to a person produces their
 
-death when the means employed should not reasonably have caused it, shall be sanctioned with the penalty applicable to simple homicide reduced by one third.
+death when the means employed should not reasonably cause it, shall be punished with the penalty applicable to simple homicide reduced by one third.
 
-#### ARTICULO 121. The perpetrator of culpable homicide shall be punished with three (3) to five (5)
+#### ARTICLE 121. The author of a culpable homicide shall be punished with three (3) to five (5)
 
 years.
 
-If the perpetrator has committed the act as a consequence of being in a state of intoxication or having consumed drugs prohibited by law, they shall be punished with imprisonment of five (5) to eight (8) years.
+If the author has committed the act as a consequence of being in a state of intoxication or having consumed drugs prohibited by law, they shall be punished with imprisonment of five (5) to eight (8) years.
 
-#### ARTICULO 122. (REPEALED)
+#### ARTICLE 122. (REPEALED)
 
-#### ARTICULO 123. The mother who to hide her dishonor causes the death of her child who has not
+#### ARTICLE 123. A mother who to conceal her dishonor causes the death of a child who has not
 
-reached three (3) days of age, shall be sanctioned with six (6) to nine (9) years of imprisonment.
+completed three (3) days of being born, shall be punished with six (6) to nine (9) years of imprisonment.
 
-#### ARTICULO 124. Whoever attempts suicide shall be imposed a security measure
+#### ARTICLE 124. Whoever attempts suicide, shall be imposed a security measure
 
 consisting of adequate psychiatric treatment.
 
-#### ARTICULO 125.
+#### ARTICLE 125.
 
-Whoever induces another to commit suicide or provides assistance for them to do so, shall be punished with imprisonment of three to six years, if the suicide is completed. In the event that the suicide is not completed, the collaborator in the attempt thereof shall be sanctioned with imprisonment of one to three years.
+Whoever induces another to commit suicide or provides assistance to do so, shall be punished with imprisonment of three to six years, if the suicide is consummated. In the event that the suicide is not consummated, the collaborator in the attempt thereof shall be punished with imprisonment of one to three years.
 
-# CAPITULO II
+# CHAPTER II
 
-ABORTO
+ABORTION
 
-#### ARTICULO 126. Abortion is the death of a human being at any moment of
+#### ARTICLE 126. Abortion is the death of a human being at any moment of
 
 pregnancy or during childbirth. Whoever intentionally causes an abortion shall be punished:
 
@@ -1098,122 +960,122 @@ pregnancy or during childbirth. Whoever intentionally causes an abortion shall b
 - 2. With six (6) to eight (8) years of imprisonment if the agent acts without the consent of the mother and without employing violence or intimidation;
 - 3. With eight (8) to ten (10) years of imprisonment if the agent employs violence, intimidation or deception.
 
-#### ARTICULO 127. The penalties indicated in the previous article and a fine
+#### ARTICLE 127. The penalties indicated in the previous article and a fine
 
 of fifteen thousand (L.15,000.00) to thirty thousand (L.30,000.00) Lempiras shall be imposed on the physician who, abusing their profession, causes or cooperates in the abortion.
 
-The same sanctions shall apply to medical practitioners, paramedics, nurses, midwives or birth attendants who commit or participate in the commission of abortion.
+The same sanctions shall be applied to medical practitioners, paramedics, nurses, midwives or birth attendants who commit or participate in the commission of abortion.
 
-#### ARTICULO 128. The woman who produces her own abortion or consents that another person causes it,
+#### ARTICLE 128. A woman who produces her abortion or consents that another person
 
-shall be sanctioned with imprisonment of three (3) to six (6) years.
+cause it, shall be punished with imprisonment of three (3) to six (6) years.
 
-#### ARTICULO 129. (REPEALED)
+#### ARTICLE 129. (REPEALED)
 
-#### ARTICULO 130. (REPEALED)
+#### ARTICLE 130. (REPEALED)
 
-#### ARTICULO 131. (REPEALED)
+#### ARTICLE 131. (REPEALED)
 
-#### ARTICULO 132. Whoever by acts of violence causes abortion without the purpose of
+#### ARTICLE 132. Whoever by acts of violence causes the abortion without the purpose of
 
-causing it, being aware of the pregnancy state of the victim, shall be sanctioned with imprisonment of four (4) to six (6) years.
+causing it, being aware of the state of pregnancy of the victim, shall be punished with imprisonment of four (4) to six (6) years.
 
-# CAPITULO III
+# CHAPTER III
 
-LESIONES
+INJURIES
 
-#### ARTICULO 133. Commits the crime of injuries whoever causes damage that affects the body or
+#### ARTICLE 133. Commits the crime of injuries whoever causes damages that affect the body or
 
 the physical or mental health of another person.
 
-#### ARTICULO 133-A. Whoever purposely castrates, sterilizes by deception or by violent means
+#### ARTICLE 133-A. Whoever purposely castrates, sterilizes through deception or by violent
 
-or blinds another person, shall be sanctioned with imprisonment of six (6) to ten
+means or leaves another person blind, shall be punished with imprisonment of six (6) to ten
 
 (10) years.
 
-#### ARTICULO 134. The mutilation of a principal limb or organ of a human being,
+#### ARTICLE 134. The mutilation of a principal limb or organ of a human being,
 
 executed purposely, shall be punished with imprisonment of five (5) to eight (8) years; if it is of a non-principal limb or organ, with imprisonment of three (3) to six (6) years.
 
-#### ARTICULO 135. Shall be sanctioned with imprisonment:
+#### ARTICLE 135. Shall be punished with imprisonment:
 
-1) Of four (4) to eight (8) years whoever causes another person an injury that produces a mental or physical illness, certain or incurable or that permanently incapacitates them for work or causes them the loss of a sense;
+1) Of four (4) to eight (8) years whoever causes to another person an injury that produces a mental or physical illness, certain or incurable or that permanently incapacitates them for work or causes the loss of a sense;
 
-2) Of four (4) to seven (7) years whoever causes another person an injury that causes them the loss or use of a principal organ or limb, of speech or of the capacity to procreate or conceive; and,
+2) Of four (4) to seven (7) years whoever causes to another person an injury that causes the loss or use of a principal organ or limb, of speech or of the capacity to beget or conceive; and,
 
-3) Of three (3) to six (6) years if the injury produces permanent deterioration of health, of a sense, of a principal organ or limb, or if it causes a permanent problem in making normal use of speech, or if it disables the victim for work for more than thirty (30) days or causes them a permanent deformation of the face.
+3) Of three (3) to six (6) years if the injury produces permanent deterioration of health, of a sense, of a principal organ or limb, or if it causes a permanent problem to make normal use of speech, or if it incapacitates the victim for work for more than thirty (30) days or causes a permanent deformity on the face.
 
-#### ARTICULO 136. Shall be punished with imprisonment of one (1) to three (3) years whoever produces an
+#### ARTICLE 136. Shall be punished with imprisonment of one (1) to three (3) years whoever produces an
 
-injury in which none of the harmful circumstances referred to in the three previous articles concurs but which causes illness or incapacity for work for a period not less than ten (10) days nor more than thirty (30), or which produces the loss, disablement or weakening of a non-principal limb or organ or leaves a visible and permanent scar on the face.
+injury in which none of the harmful circumstances referred to in the three previous articles occur but which causes illness or incapacity for work for a term of not less than ten (10) days nor more than thirty (30), or that produces the loss, disablement or weakening of a non-principal limb or organ or leaves a visible and permanent scar on the face.
 
-#### ARTICULO 137. In the case of injuries caused in tumultuous fighting, without being able to
+#### ARTICLE 137. In the case of injuries caused in a tumultuous fight, without being able to
 
-determine the perpetrator or perpetrators thereof, a penalty reduced by one third of that indicated by law for the injuries inflicted shall be applied to all those who exercised violence on the victim.
+determine the author or authors thereof, a penalty reduced by one third of that indicated by law for the injuries inflicted shall be applied to all those who have exercised violence on the victim.
 
-#### ARTICULO 138. Culpable injuries shall be sanctioned with a penalty equal to half of
+#### ARTICLE 138. Culpable injuries shall be punished with a penalty equal to half of
 
-that corresponding to intentional injury.
+that corresponding to the intentional injury.
 
-If the perpetrator has committed the act as a consequence of being in a state of intoxication or having consumed drugs prohibited by law, they shall be punished with two thirds of the penalty applicable to the corresponding intentional injury.
+If the author has committed the act as a consequence of being in a state of intoxication or having consumed drugs prohibited by law, they shall be punished with two thirds of the penalty applicable to the corresponding intentional injury.
 
-# CAPITULO IV
+# CHAPTER IV
 
-ABANDONO DE NIÑOS Y DE PERSONAS DESVALIDAS
+ABANDONMENT OF CHILDREN AND HELPLESS PERSONS
 
-#### ARTICULO 139. Whoever abandons a child under twelve years of age, or a person
+#### ARTICLE 139. Whoever abandons a child under twelve years of age, or a person
 
-incapable of caring for themselves, due to mental or bodily illness or old age, who is under their care or custody, shall be punished with one to three years of imprisonment. If as a consequence of the abandonment the death of the abandoned person results, or their life has been placed in serious danger, or they have been caused serious injury or illness, the sanction shall be three to six years of imprisonment, if the act does not constitute a crime of greater gravity.
+incapable of supporting themselves, due to mental or bodily illness or old age, who is under their care or custody, shall be punished with one to three years of imprisonment. If as a consequence of the abandonment the death of the abandoned person results, or the life of the same has been placed in grave danger, or serious injury or illness has been caused to them, the sanction shall be three to six years of imprisonment, if the act does not constitute a crime of greater severity.
 
-# TITULO II
+# TITLE II
 
-# DELITOS CONTRA LA LIBERTAD SEXUAL Y LA HONESTIDAD
+# CRIMES AGAINST SEXUAL FREEDOM AND DECENCY
 
-# CAPITULO I
+# CHAPTER I
 
-VIOLACION, ESTUPRO, ULTRAJE AL PUDOR, RAPTO
+RAPE, STATUTORY RAPE, OUTRAGE TO DECENCY, ABDUCTION
 
-#### ARTICULO 140. Sexual intercourse with a person of either sex through violence or
+#### ARTICULO 140. Carnal access with a person of either sex through violence or
 
-threat of causing serious and imminent harm to the victim, the victim's spouse or domestic partner, or one of their relatives within the fourth degree of consanguinity or second degree of affinity, constitutes the crime of rape.
+threat of causing to the victim, their spouse or domestic partner, or one of their relatives within the fourth degree of consanguinity or second degree of affinity, a grave and imminent harm, constitutes the crime of rape.
 
-Special cases of rape are sexual intercourse with a person of either sex when any of the following circumstances occur:
+Special cases of rape are carnal access with a person of either sex when any of the following circumstances are present:
 
 - 1) That the victim is under fourteen (14) and over twelve (12) years of age;
-- 2) That the victim is deprived of reason or will or when for any cause cannot offer resistance.
+- 2) That the victim is deprived of reason or will or when for any reason cannot offer resistance.
 
 The same penalty shall be incurred by whoever intentionally drugs or intoxicates a person for the purpose of raping them;
 
-3) When the perpetrator is in charge of the care or custody of the victim and takes advantage of their position of authority to have access to them; and,
+3) When the perpetrator is in charge of the guard or custody of the victim and takes advantage of their position of authority to have access to the victim; and,
 
-4) When the perpetrator impersonates another person.
+4) When the culprit impersonates another person.
 
-The perpetrator of the crime of rape shall be punished with imprisonment of nine (9) to thirteen (13) years. If the victim is under twelve (12) or over seventy (70) years of age or if the rape is committed by more than one person, or by a repeat offender, the penalty shall be fifteen (15) to twenty (20) years.
+The perpetrator of the crime of rape shall be punished with imprisonment of nine (9) to thirteen (13) years. If the victim is under twelve (12) or over seventy (70) years of age or if the rape is committed by more than one person, or by someone who is a repeat offender, the penalty shall be fifteen (15) to twenty (20) years.
 
-The penalty referred to in the preceding paragraph shall also apply to those who, knowing that they are carriers of Acquired Immune Deficiency Syndrome/Human Immunodeficiency Virus (AIDS/HIV) or an incurable contagious disease, commit rape.
+The penalty referred to in the preceding paragraph shall also apply to those who knowingly being carriers of Acquired Immune Deficiency Syndrome/Human Immunodeficiency Virus (AIDS/HIV) or an incurable contagious disease, commit rape.
 
-For the purposes of this Article, sexual intercourse shall be understood as that which occurs vaginally, anally or orally.
+For the purposes of this Article, carnal access shall be understood as that which occurs vaginally, anally or orally.
 
 #### ARTICULO 141. Whoever, taking advantage of the conditions or employing the means indicated
 
-in the preceding Article, victimizes another person through acts of lewdness other than sexual intercourse, shall be punished with three (3) to five (5) years of imprisonment.
+in the preceding Article, makes another person a victim of acts of lust other than carnal access, shall be punished with three (3) to five (5) years of imprisonment.
 
-When the acts of lewdness consist of the introduction of objects or instruments of any nature into the sexual organs or other natural or artificial orifices that simulate the sexual organs of the victim's body, the perpetrator shall be punished with nine (9) to thirteen (13) years of imprisonment.
+When the acts of lust consist of the introduction of objects or instruments of any nature into the sexual organs or other natural or artificial orifices that simulate the sexual organs of the body of the victim, the culprit shall be punished with nine (9) to thirteen (13) years of imprisonment.
 
 #### ARTICULO 142. The statutory rape of a woman over fourteen (14) but under eighteen
 
 (18) years of age, taking advantage of trust, hierarchy or authority, shall be punished with six (6) to eight (8) years of imprisonment.
 
-When statutory rape is committed through deceit, it shall be punished with a penalty of four (4) to six (6) years of imprisonment.
+When the statutory rape is committed through deceit it shall be punished with a penalty of four (4) to six (6) years of imprisonment.
 
-Any other indecent abuse committed under any of the circumstances provided for in this Article shall be punished with a penalty of two (2) to four (4) years of imprisonment.
+Any other dishonest abuse committed when any of the circumstances provided in this Article are present shall be punished with a penalty of two (2) to four (4) years of imprisonment.
 
-The penalties applicable to the indecent abuses referred to in this article and the first paragraph of the preceding article shall be increased by one third if the offended person is under fourteen (14) years of age even when they have consented to the act, or if being over that age the victim suffers from mental illness or incomplete or delayed psychological development or is deprived of reason or will or when for any cause cannot offer resistance.
+The penalties applicable to the dishonest abuses referred to in this article and the first paragraph of the preceding one shall be increased by one third if the offended person is under fourteen (14) years of age even when they consented to the act, or if being over that age the victim suffers from mental illness or incomplete or retarded psychological development or is deprived of reason or will or when for any reason cannot offer resistance.
 
-#### ARTICULO 143. Whoever in a public place or place exposed to the public
+#### ARTICULO 143. Commits outrage to decency whoever in a public place or place exposed to the public
 
-performs obscene acts or utters expressions of similar character commits outrage against decency. This crime shall be punished with a fine of five thousand (L.5,000.00) to ten thousand (L.10,000.00) Lempiras. Whoever publicly offers theatrical, televised, cinematographic or circus performances that are obscene or transmits them by radio or other similar means, or makes, distributes or sells publications of identical character, shall be punished with a fine equal to double the preceding amount.
+performs obscene acts or utters expressions of analogous character. This crime shall be punished with a fine of five thousand (L.5,000.00) to ten thousand (L.10,000.00) Lempiras. Whoever publicly offers theatrical, televised, cinematographic or circus shows that are obscene or transmits them by radio or other analogous means, or makes, distributes or sells publications of identical character, shall be punished with a fine equal to twice the foregoing.
 
 #### ARTICULO 144. Whoever with dishonest intentions and through force, intimidation or deceit
 
@@ -1223,13 +1085,13 @@ abducts or detains a person over eighteen (18) years of age, shall incur in the 
 
 with the penalty provided in the preceding Article, increased by one third.
 
-#### ARTICULO 146. (DEROGADO)
+#### ARTICULO 146. (REPEALED)
 
-#### ARTICULO 147. (DEROGADO)
+#### ARTICULO 147. (REPEALED)
 
-#### ARTICULO 147-A. Whoever, taking advantage of a situation of hierarchical superiority in employment,
+#### ARTICULO 147-A. Whoever taking advantage of a situation of hierarchical superiority in employment,
 
-administration, teaching or similar, causes the victim job instability, disqualification in the performance of their work or for job promotions or prevents them from accessing a job position; as retaliation for the rejection of indecent acts carried out through insinuations or requests for sexual favors for themselves or for a third party, shall incur in the crime of sexual harassment and shall be punished with a penalty of imprisonment of one (1) to three (3) years or special disqualification for the same period, when applicable, provided that the insinuations or request for sexual favors have been rejected before the person making them or have been, in a timely manner, brought to the attention of the hierarchical labor authority or the union to which the victim is affiliated.
+administrative, educational or analogous matters, causes the victim employment instability, disqualification in the performance of their work or for employment promotions or prevents them from accessing a job position; as reprisal for the rejection of indecent acts carried out through insinuations or solicitation of sexual favors for themselves or for a third party, shall incur in the crime of sexual harassment and shall be punished with a penalty of imprisonment of one (1) to three (3) years or special disqualification for that same period, when applicable, provided that the insinuations or solicitation of sexual favors have been rejected before the person who makes them or have been, in a timely manner, brought to the attention of the hierarchical employment authority or the union to which the victim is affiliated.
 
 #### ARTICULO 148. Whoever habitually or with abuse of authority or trust or for profit
 
@@ -1237,42 +1099,42 @@ promotes or facilitates the prostitution or corruption of persons of either sex 
 
 (L.100,000.00).
 
-The preceding penalty shall be increased by half when the victim is under eighteen (18) years of age.
+The foregoing penalty shall be increased by half when the victim is under eighteen (18) years of age.
 
 In the same manner shall be punished those who prevent a person from abandoning the practice of prostitution.
 
-#### ARTICULO 149. Whoever promotes or facilitates the entry into the country of persons of any sex or age to engage in prostitution and whoever promotes or facilitates the departure from the country of such persons to engage in prostitution abroad shall be punished with imprisonment of five (5) to eight (8) years and a fine of
+#### ARTICULO 149. Shall be punished with imprisonment of five (5) to eight (8) years and a fine of
 
-one hundred thousand (L.100,000.00) to two hundred thousand (L.200,000.00) lempiras.
+one hundred thousand (L.100,000.00) to two hundred thousand (L.200,000.00) lempiras whoever promotes or facilitates the entry into the country of persons of any sex or age to practice prostitution and whoever promotes or facilitates the departure from the country of such persons to practice prostitution abroad.
 
-#### ARTICULO 150. Those guilty of abduction who do not give an account of the whereabouts of the abducted person
+#### ARTICULO 150. Those guilty of abduction who do not give account of the whereabouts of the abducted person
 
-or of their disappearance or death, shall be punished with imprisonment of nine (9) to twelve (12) years. This penalty shall be reduced to the ordinary penalty for abduction if at any time the missing person is found or it is demonstrated that they survived the disappearance or that the accused is not responsible for their death, without prejudice to any other liabilities they may have incurred.
+or of their disappearance or death, shall be punished with imprisonment of nine (9) to twelve (12) years. This penalty shall be reduced to the ordinary penalty for abduction if at any time the disappeared person is found or it is proven that they survived the disappearance or that the accused is not responsible for their death, without prejudice to any other liabilities in which they may have incurred.
 
-#### ARTICULO 151. In cases of statutory rape or abduction, the offender shall be exempt from all
+#### ARTICULO 151. In cases of statutory rape or abduction the offender shall be exempt from all
 
-penalty if they marry the offended person. For the foregoing to be applicable to abduction, it shall be essential that the victim has been released.
+penalty if they marry the offended person. For the foregoing to be applicable to abduction it shall be essential that the victim has been released.
 
-#### ARTICULO 152. In the crimes included in Chapter I of this Title,
+#### ARTICULO 152. In the crimes included in Chapter I of this Title proceedings shall be initiated
 
-proceedings shall be initiated by complaint or accusation of the offended party.
+through complaint or denunciation by the offended party.
 
-Notwithstanding the provisions of the preceding paragraph and Article 15 of the Code of Criminal Procedure, the judge may act ex officio or at the request of the Attorney General's Office, the respective Municipal Mayor or any person, when:
+Notwithstanding the provisions of the preceding paragraph and Article 15 of the Code of Criminal Procedure, the judge may act ex officio or at the request of the Office of the Attorney General of the Republic, the respective Municipal Mayor or any person of the people, when:
 
 - 1) The victim is under fourteen (14) years of age;
 - 2) It involves a minor without father, mother or representative;
 - 3) The crime is accompanied by another offense prosecutable ex officio or has been committed by the parents, guardians or representatives;
-- 4) It involves the crime of outrage against decency or any of the cases provided for in Articles 148 and 149, preceding; and,
+- 4) It involves the crime of outrage to decency or any of the cases provided in the preceding Articles 148 and 149; and,
 - 5) It involves the crime of rape.
 
 #### ARTICULO 153. Those guilty of rape or statutory rape shall also be sentenced, by way of
 
-compensation, to:
+indemnification, to:
 
-- 1) Provide support to the offended party and to those conceived as a consequence of the sexual intercourse, as applicable; and
-- 2) Recognize those conceived as a consequence of the sexual intercourse, except when opposed by the mother.
+- 1) Provide support to the offended party and to those conceived as a consequence of the sexual relationship, as applicable; and
+- 2) Recognize those conceived as a consequence of the sexual relationship, except for opposition by the mother.
 
-#### ARTICULO 154. Ascendants, guardians, teachers and any persons who, with abuse of authority or position, cooperate as accomplices to the perpetration of the crimes included in the preceding Chapter, shall be punished as principals.
+#### ARTICULO 154. Ascendants, guardians, teachers and any persons who with abuse of authority or charge, cooperate as accomplices in the perpetration of the crimes included in the preceding Chapter, shall be punished as principals.
 
 # TITULO III
 
@@ -1282,17 +1144,17 @@ compensation, to:
 
 SLANDER, INSULT AND DEFAMATION
 
-#### ARTICULO 155. Slander or false imputation of a crime of those that give rise to ex officio proceedings shall be punished with imprisonment of two (2) to three (3) years. If the slandered party requests it, the operative part of the judgment declaring the slander shall be published in one of the newspapers with the largest circulation in the country, at the expense of the accused.
+#### ARTICULO 155. Slander or false imputation of a crime that gives rise to ex officio proceedings, shall be punished with imprisonment of two (2) to three (3) years. If the slandered party requests it, the operative part of the judgment declaring the slander shall be published in one of the most widely circulated newspapers in the country, at the expense of the accused.
 
-#### ARTICULO 156. The accused of the crime of slander shall be exempt from all punishment by proving the criminal act that he had imputed.
+#### ARTICULO 156. The accused of the crime of slander shall be exempt from all penalty by proving the criminal act that he had imputed.
 
-#### ARTICULO 157. Whoever utters an expression or executes an action in dishonor, discredit or contempt of another person shall be punished for insult with imprisonment of one (1) to two (2) years.
+#### ARTICULO 157. Shall be punished for insult with imprisonment of one (1) to two (2) years, whoever utters expression or executes action in dishonor, discredit or contempt of another person.
 
-#### ARTICULO 158. The accused of insult shall not be admitted proof of the truth of the imputation, except when the offended party is a public official or employee and it concerns facts relating to the exercise of his position. In this case the accused shall be acquitted if he proves the imputation to be true.
+#### ARTICULO 158. The accused of insult shall not be admitted proof of the truth of the imputation, except when the offended party is a public official or employee and it concerns facts relating to the exercise of his office. In this case the accused shall be acquitted if he proves the imputation to be true.
 
-#### ARTICULO 159. When the insults are reciprocal, the Judge may, according to the circumstances, declare them not punishable with respect to both parties or one of them. The judge shall have the same power when it concerns insults uttered in a state of anger, caused by the unjust act of another and immediately after becoming aware of it.
+#### ARTICULO 159. When insults are reciprocal, the Judge may according to the circumstances, declare them not punishable with respect to both parties or to one of them. The same power shall be had by the judge when dealing with insults uttered in a state of anger, caused by the unjust act of another and immediately after becoming aware of it.
 
-#### ARTICULO 160. Defamation is incurred, and the penalty for slander or insult, as applicable, increased by one third, shall be imposed on the guilty party, when the imputations constituting insult or slander are made in a manner or by means of dissemination that may incite hatred or public contempt against the offended party.
+#### ARTICULO 160. Defamation is committed, and the penalty for slander or insult, as applicable, increased by one third, shall be imposed on the guilty party, when imputations constituting insult or slander are made in a form or by means of dissemination that may incite public hatred or contempt against the offended party.
 
 #### ARTICULO 161. Whoever publishes or reproduces, by any means, insults or slanders inflicted by another, shall be punished as the author of the insults or slanders in question.
 
@@ -1302,25 +1164,25 @@ COMMON PROVISIONS
 
 #### ARTICULO 162. The crime of slander, insult or defamation is committed not only manifestly, but also by means of allegories, caricatures, emblems or allusions.
 
-#### ARTICULO 163. There shall be no grounds to continue the proceedings for insult, slander or defamation:
+#### ARTICULO 163. There shall be no grounds to continue the case for insult, slander or defamation:
 
 1) If the accused publicly retracts before answering the complaint or in the act of doing so and the offended party accepts the retraction.
 
-2) If in the case of concealed or equivocal slander or insults, the accused gives satisfactory explanations before answering the complaint or at the moment of doing so.
+2) If in the case of slander or insults that are concealed or equivocal, the accused provides satisfactory explanations before answering the complaint or at the time of doing so.
 
-#### ARTICULO 164. The owners, managers or directors of media outlets are obligated to exhibit the signature covering the original writing, or the magnetic tape or film containing the recordings or images, in whose publications slander, insult or defamation has occurred; and failing to do so, they shall be responsible for the crime in question.
+#### ARTICULO 164. The owners, managers or directors of media outlets are obligated to exhibit the signature covering the original document, or the magnetic tape or film containing the recordings or images, in whose publications slander, insult or defamation has been committed; and failing to do so, they shall be responsible for the crime in question.
 
-#### ARTICULO 165. If the offended party requests it, the directors and, in their absence, the owners or managers of the media in which the slander, insult or defamation has been made public, shall insert in them the retraction, satisfactory explanation or conviction sentence, within three (3) days following the date of its receipt or the term that the court has indicated.
+#### ARTICULO 165. If the offended party requests it, the directors and failing that, the owners or managers of the media in which the slander, insult or defamation has been made public, shall insert in them the retraction, satisfactory explanation or conviction, within three (3) days following the date of its receipt or the term that the court has set.
 
 The violation of this rule, after a second request of equal term, shall be sanctioned with a fine of fifteen thousand (L.15,000.00) to thirty thousand (L.30,000.00) Lempiras, without prejudice to the respective publication.
 
-#### ARTICULO 166. The crimes of slander, insult or defamation may only be prosecuted by virtue of a complaint from the aggrieved party, except when the offense is directed against public authority or State institutions, and, in general, if they constitute another crime specially punished in this Code.
+#### ARTICULO 166. The crimes of slander, insult or defamation can only be prosecuted by virtue of a complaint from the aggrieved party, except when the offense is directed against public authority or State institutions, and, in general, if they constitute another crime specially punished in this Code.
 
-For this purpose, the heads of friendly or allied nations, their diplomatic representatives and others who, according to International Law, must be included in this provision are also considered authority. In these cases proceedings may only be initiated at the request of the Executive Power.
+For this purpose, the heads of friendly or allied nations, their diplomatic representatives and others who, according to International Law, should be included in this provision are also deemed to be authorities. In these cases, proceedings may only be initiated at the request of the Executive Power.
 
-#### ARTICULO 167. No one may bring an action for slander or insult caused in a trial without prior authorization from the Judge or Court hearing it.
+#### ARTICULO 167. No one may bring an action for slander or insult caused in trial without prior authorization from the Judge or Court hearing it.
 
-#### ARTICULO 168. If the offended party dies before the expiration of the term established for the statute of limitations of the action, or the crime has been committed against the memory of a deceased person, the complaint may be filed by the spouse or any of the ascendants, descendants and siblings of the deceased or heirs thereof.
+#### ARTICULO 168. If the offended party dies before the expiration of the term set for the statute of limitations of the action, or the crime has been committed against the memory of a deceased person, the complaint may be filed by the spouse or any of the ascendants, descendants and siblings of the deceased or heirs thereof.
 
 #### ARTICULO 169. The pardon of the offended party extinguishes the crimes of slander, insult and defamation against private individuals, or the penalty as the case may be.
 
@@ -1332,9 +1194,9 @@ For this purpose, the heads of friendly or allied nations, their diplomatic repr
 
 SIMULATION OF CHILDBIRTH AND USURPATION OF CIVIL STATUS
 
-#### ARTICULO 170. The simulation of childbirth and the substitution of one child for another shall be punished with a penalty of three (3) to six (6) years of imprisonment. The same penalty shall be incurred by whoever:
+#### ARTICULO 170. The simulation of childbirth and the substitution of one child for another, shall be punished with a penalty of three (3) to six (6) years of imprisonment. The same penalty shall be incurred by whoever:
 
-- 1) Conceals or exposes a child with the intention of making him lose his civil status;
+- 1) Conceals or exposes a child with the intent of making him lose his civil status;
 - 2) Reports or causes to be falsely registered in the National Registry of Persons the birth, death or any other fact that alters the civil status of a person or knowingly takes advantage of the false registration; and
 - 3) Usurps the civil status of another person.
 
@@ -1342,19 +1204,19 @@ SIMULATION OF CHILDBIRTH AND USURPATION OF CIVIL STATUS
 
 CELEBRATION OF ILLEGAL MARRIAGES
 
-#### ARTICULO 171. The person who contracts a second or subsequent marriage without the previous one being legitimately dissolved shall be punished with a penalty of two to five years of imprisonment. The same penalty shall be imposed on whoever, being single, knowingly contracts marriage with a married person.
+#### ARTICULO 171. The person who contracts a second or subsequent marriage without the previous one being legitimately dissolved, shall be punished with the penalty of two to five years of imprisonment. The same penalty shall be imposed on whoever being single knowingly contracts marriage with a married person.
 
-#### ARTICULO 172. The following shall incur the penalty of imprisonment of one to four years:
+#### ARTICULO 172. Shall incur the penalty of imprisonment of one to four years:
 
-1) Whoever, deceiving a person, simulates marriage with him or her.
+1) Whoever by deceiving a person, simulates marriage with her.
 
 2) Whoever contracts marriage knowing that he has a non-dispensable diriment impediment.
 
-#### ARTICULO 173. Officials who authorize marriages prohibited by law, knowingly, or without the concurrence of any of the requirements for its existence or validity, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of four (4) to six (6) years.
+#### ARTICULO 173. Officials who authorize marriages prohibited by law, knowingly, or without the concurrence of any of the requirements of existence or validity thereof, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of four (4) to six (6) years.
 
-#### ARTICULO 174. In all cases of this Chapter the fraudulent party shall be condemned to compensate according to his ability the other party, if the latter had contracted marriage in good faith.
+#### ARTICULO 174. In all cases of this Chapter the fraudulent contracting party shall be condemned to indemnify according to his ability the other contracting party, if the latter has contracted marriage in good faith.
 
-#### ARTICULO 175. The fine provided for in Article 173, preceding, shall be applicable to ministers of any religion who authorize religious marriage without the celebration of civil marriage being proper.
+#### ARTICULO 175. The fine provided in the preceding Article 173, shall be applicable to ministers of any worship who authorize religious marriage without the celebration of civil marriage proceeding.
 
 # CAPITULO III
 
@@ -1364,117 +1226,125 @@ INCEST
 
 Whoever commits incest with a descendant or sibling under eighteen (18) years of age shall be punished with four (4) to seven (7) years of imprisonment. Such minors shall not incur any penalty, but shall be subject to the protective measures that special laws determine.
 
-In the crime of incest, proceedings shall be initiated by virtue of a complaint from the offended party or his legal representative if he is absolutely or relatively incapacitated. To this crime shall apply the provisions of numerals 1, 2 and 3 of the second paragraph of Article 152, preceding.
+In the crime of incest, proceedings shall be initiated by virtue of a complaint from the offended party or his legal representative if he is absolutely or relatively incapacitated. To this crime shall be applied the provisions of numerals 1, 2 and 3 of the second paragraph of the preceding Article 152.
 
 # CAPITULO IV
 
-DENIAL OF FAMILY SUPPORT
+DENIAL OF FAMILY ASSISTANCE
 
-#### ARTICULO 177. Whoever, being legally obligated, or by virtue of a final judgment,
+#### ARTICULO 177. Whoever being legally obligated, or by virtue of a final judgment,
 
-after having been formally required, fails without just cause to provide for the subsistence of the spouse, of children under twenty-one years of age, or of the ward under their guardianship, shall be punished with imprisonment of one to three years.
+after having been reliably required, without just cause fails to provide for the subsistence of the spouse, children under twenty-one years of age or the ward under their guardianship, shall be punished with imprisonment of one to three years.
 
-The same penalty shall be incurred by whoever, under the same circumstances, fails to provide the necessary resources to their ascendants or descendants who are disabled, ill, or for any reason incapacitated for work.
+The same penalty shall be incurred by whoever under the same circumstances, fails to provide the necessary resources to their ascendants or descendants who are disabled, ill or for any reason incapacitated for work.
 
-#### ARTICULO 178. Whoever, to evade compliance with the alimentary obligation, places
+#### ARTICULO 178. Whoever to evade compliance with the support obligation, places
 
-themselves in a situation of insolvency, transfers their assets to third parties, renounces their work, simulates obligations, or employs any other fraudulent means, shall be punished with imprisonment of two (2) to five (5) years.
+themselves in a situation of insolvency, transfers their property to third parties, resigns from their job, simulates obligations or employs any other fraudulent means, shall be punished with imprisonment of two (2) to five (5) years.
 
-#### ARTICULO 179. The sanctions established in this Chapter shall not exempt the
+#### ARTICULO 179. The penalties established in this Chapter shall not exempt the
 
-accused from their alimentary obligations.
+accused from their support obligations.
 
 # CAPITULO V
 
-OF INTRAFAMILY VIOLENCE
+DE LA VIOLENCIA INTRAFAMILIAR
 
-#### ARTICULO 179-A. Whoever employs force, intimidation, or subjects to persecution their
+#### ARTICULO 179-A. Whoever employs force, intimidation or subjects to persecution their
 
-spouse or ex-spouse, the person with whom they live or have maintained a cohabitation relationship, or the person with whom they have procreated a child, with the purpose of causing physical or emotional harm or to damage their property, shall be punished with imprisonment of one
+spouse or ex-spouse, the person with whom they live or have maintained a common-law relationship or the person with whom they have procreated a child, with the purpose of causing physical or emotional harm or to damage their property, shall be punished with imprisonment of one
 
-(1) to three (3) years, without prejudice to the penalty corresponding to the injuries or damages caused. The same penalty shall apply when the violence is exercised upon common children or upon the children of the mentioned persons who are subject to parental authority, or upon the minor or incapacitated person subject to guardianship or curatorship, or upon the ascendants.
+(1) to three (3) years, without prejudice to the penalty corresponding to the injuries or damages caused. The same penalty shall apply when the violence is exercised on the common children or on the children of the mentioned persons who are subject to parental authority, or on the minor or incapacitated person subject to guardianship or curatorship or on the ascendants.
 
-#### ARTICULO 179-B. Whoever subjects to maltreatment through acts their spouse, ex-spouse, cohabitant or ex-cohabitant, or the person with whom they have procreated a child, under any of the following circumstances, shall be punished with imprisonment of two (2) to four (4) years:
+#### ARTICULO 179-B. Whoever subjects to physical mistreatment their spouse, ex-spouse,
 
-- a) Enters the dwelling of the person or the place where they are sheltered or lodged to consummate the act;
-- b) Inflicts serious bodily harm upon them;
+concubine or ex-concubine or the person with whom they have procreated a child, in any of the following circumstances, shall be punished with imprisonment of two (2) to four (4) years:
+
+- a) Enters the dwelling of the person or the place where they are sheltered or housed to commit the act;
+- b) Inflicts serious bodily harm;
 - c) Performs the action with a deadly weapon even if they have not acted with the intention to kill or mutilate;
 - d) Acts in the presence of minors;
-- e) Induces, incites, or forces the person to consume drugs, narcotics, or other psychotropic or intoxicating substances;
-- f) Also subjects a minor to maltreatment; and
+- e) Induces, incites or forces the person to consume drugs, narcotics or other psychotropic or intoxicating substances;
+- f) Also subjects a minor to mistreatment; and
 - g) Uses as a pretext to restrict their freedom that the victim suffers from an illness or mental defect.
 
-The provisions of this Article shall be understood without prejudice to the penalty corresponding to the other crimes committed.
+The provisions of this Article shall be understood without prejudice to the penalty corresponding to the other offenses committed.
 
-#### ARTICULO 179-C. Notwithstanding what is established in Article 15 of the Code of
+#### ARTICULO 179-C. Notwithstanding the provisions of article 15 of the Code of
 
-Criminal Procedures, the crimes contemplated in this Chapter and in the previous one shall be prosecutable ex officio.
+Criminal Procedure, the offenses contemplated in this Chapter and in the previous one shall be prosecuted as public actions.
 
 # TITULO V
 
-# CRIMES AGAINST PUBLIC HEALTH
+# DELITOS CONTRA LA SALUD PUBLICA
 
-#### ARTICULO 180. Whoever deliberately spreads a dangerous disease or causes
+#### ARTICULO 180. Whoever intentionally propagates a dangerous disease or causes
 
-an epidemic through the diffusion of pathogenic germs, shall be subject to imprisonment of three to six years.
+an epidemic by spreading pathogenic germs, shall be imposed imprisonment of three to six years.
 
 #### ARTICULO 181. Whoever knowingly distributes or sells food products,
 
-medications, or consumable substances in general, even without nutritional value, that represent a risk to health or may cause diseases due to their contamination, improper preparation, or poor hygiene, shall be punished depending on the severity of the injury, with imprisonment of two (2) to five (5) years plus a fine of up to twenty (20) times the value of the product, without prejudice to the sanctions corresponding to other crimes committed as a consequence of the same actions.
+medications or consumable substances in general, even without nutritional value, that represent a risk to health or may cause diseases due to their contamination, improper preparation or poor hygiene, shall be punished depending on the severity of the injury, with imprisonment of two (2) to five (5) years plus a fine of up to twenty (20) times the value of the product without prejudice to the penalties corresponding to other offenses committed as a consequence of the same actions.
 
 #### ARTICULO 181-A. Whoever contaminates all or part of the national territory, including
 
-the waters, with waste, refuse, garbage, or substances brought from abroad that produce or are likely to produce harm to the health of persons or to the ecosystem, shall be punished with imprisonment of six (6) to twelve (12) years and a fine of one hundred thousand lempiras (L.100,000.00) to five hundred thousand lempiras (L.500,000.00).
+waters, with waste, refuse, garbage or substances brought from abroad that produce or are likely to produce harm to the health of persons or to the ecosystem, shall be punished with imprisonment of six (6) to twelve (12) years and a fine of one hundred thousand lempiras (L.100,000.00) to five hundred thousand lempiras (L.500,000.00).
 
 #### ARTICULO 181-B. The penalties established in the previous Article shall also be imposed on
 
-whoever, within or outside the country, promotes or in any manner manages the introduction into the national territory of waste, refuse, garbage, or substances that cause or are likely to cause contamination to the environment or harm to the health of persons.
+whoever within or outside the country promotes or in any way manages the introduction into the national territory of waste, refuse, garbage or substances that cause or are likely to cause contamination to the environment or harm to the health of persons.
 
-#### ARTICULO 182. Whoever manufactures food or therapeutic substances in a manner dangerous
+#### ARTICULO 182. Whoever produces food or therapeutic substances in a manner dangerous
 
 to health, shall be punished with imprisonment of one to five years.
 
-The same penalty shall be incurred by whoever, knowingly, imports, distributes, sells, exports, or maintains in storage for distribution or sale, substances harmful to health or falsified, adulterated, deteriorated, contaminated, or expired foods.
+The same penalty shall be incurred by whoever knowingly, imports, distributes, sells, exports or keeps in storage for distribution or sale, substances harmful to health or food that is falsified, adulterated, deteriorated, contaminated or expired.
 
-#### ARTICULO 182-A. Whoever, without being legally authorized for such purpose, sells substances, narcotics, stimulants, or similar substances of strictly pharmaceutical regulation, sells or serves as an intermediary in the sale to persons under twenty-one (21) years of age of products containing organic compounds such as plastic cements, paint thinners, and all types of adhesives that when inhaled produce habit, habituation, or dependency, whether psychic or psychophysical, shall be punished with imprisonment of one (1) to six (6) years.
+#### ARTICULO 182-A. Whoever without being legally authorized for such purpose dispenses
 
-#### ARTICULO 183. Whoever, in the exercise of the trade of medications, duly authorized by law, sells them without a medical prescription when one is necessary, or in disagreement with it, or supplies them in species, quantity, or quality different from that prescribed by the physician, shall be punished with a penalty of one to three years of imprisonment.
+substances, narcotics, depressants or similar substances of strictly pharmaceutical regulation, dispenses or acts as an intermediary in the sale to minors of twenty-one (21) years of products containing organic compounds such as plastic cements, paint thinners and all types of adhesives that when inhaled produce habit, habituation or dependence, both psychic and psychophysical, shall be punished with imprisonment of one (1) to six (6) years.
 
-The same sanction shall apply to whoever, in the same case, sells medicinal substances knowing that they have lost their therapeutic properties.
+#### ARTICULO 183. Whoever, exercising the trade of medications, duly authorized by law,
 
-#### ARTICULO 184. If from the crimes configured in the four preceding articles
+dispenses them without a medical prescription, when such is necessary, or in disagreement with it, or supplies them in species, quantity or quality different from that prescribed by the physician, shall be punished with a penalty of one to three years of imprisonment.
 
-the death of any person results, the responsible party shall be punished with the penalty for simple homicide or for aggravated homicide, according to the circumstances occurring in the act.
+The same penalty shall apply to whoever, in the same case, sells medicinal substances knowing that they have lost their therapeutic properties.
 
-#### ARTICULO 185. In all cases, the harmful food or medicinal substances shall be
+#### ARTICULO 184. If from the offenses configured in the four preceding articles
 
-confiscated and remitted to the Secretariat of Public Health, for the corresponding legal purposes.
+results the death of any person, the responsible party shall be punished with the penalty for simple homicide or qualified homicide, according to the circumstances concurring in the act.
 
-#### ARTICULO 186. Whoever violates the measures adopted by the health authority with the purpose of preventing the introduction or propagation of an epidemic, or of an epizootic susceptible to affecting human beings, shall be punished with imprisonment of six months to two years.
+#### ARTICULO 185. In any case, the harmful food or medicinal substances shall be
 
-The penalty shall be increased by one fourth when the perpetrator is an official or employee of health services, physician, pharmacist, or dentist, or exercises any of the auxiliary activities of these professions.
+confiscated, and remitted to the Secretary of Public Health, for the corresponding legal purposes.
 
-#### ARTICULO 187. Whoever corrupts or
+#### ARTICULO 186. Whoever violates the measures adopted by the sanitary authority
 
-dirties a fountain, well, or river whose water serves as drinking water, rendering it harmful to health, shall be subject to imprisonment of one to three years.
+with the purpose of preventing the introduction or propagation of an epidemic, or of an epizootic susceptible to affecting human beings, shall be punished with imprisonment of six months to two years.
+
+The penalty shall be increased by one-fourth when the perpetrator is a sanitation official or employee, physician, pharmacist or dentist, or exercises any of the auxiliary activities of these professions.
+
+#### ARTICULO 187. Imprisonment of one to three years shall be imposed on whoever corrupts or
+
+fouls a spring, well or river whose water serves as drinking water, rendering it harmful to health.
 
 #### ARTICULO 188. The physician or professional who, having intervened in the diagnosis or
 
-treatment of a transmissible disease, omits the notification required by the Sanitary Code, shall incur imprisonment of three months to one year and a fine of one hundred to three hundred lempiras.
+treatment of a communicable disease, omits the notification required by the Sanitary Code, shall incur imprisonment of three months to one year and a fine of one hundred to three hundred lempiras.
 
-#### ARTICULO 189. Whoever, without title or authorization for the exercise of professions
+#### ARTICULO 189. Whoever without title or authorization for the exercise of professions
 
-related to health, or exceeding the limits of their authorization, advertises, prescribes, administers, or applies any chemical means intended for the treatment of diseases of persons, even free of charge, shall be punished with one to two years of imprisonment.
+related to health, or exceeding the limits of their authorization, announces, prescribes, administers or applies any chemical means intended for the treatment of diseases of persons, even free of charge, shall be punished with one to two years of imprisonment.
 
-#### ARTICULO 190. Whoever practices inhumation, exhumation, or transfer of corpses or
+#### ARTICULO 190. Whoever practices burial, exhumation or transfer of corpses or
 
 human remains in contravention of the pertinent legal or regulatory provisions, shall be punished with a fine of five thousand (L.5,000.00) to ten thousand Lempiras
 
 (L.10,000.00).
 
-#### ARTICULO 191. Crimes against public health committed in a culpable manner,
+#### ARTICLE 191. Crimes against public health committed through negligence,
 
-shall be punished with the corresponding penalty, reduced by two thirds.
+shall be punished with the corresponding penalty, reduced by two-thirds.
 
 (REPEALED)
 
@@ -1482,13 +1352,13 @@ shall be punished with the corresponding penalty, reduced by two thirds.
 
 # CRIMES AGAINST THE ENVIRONMENT
 
-#### ARTICULO 191-A. (REPEALED)
+#### ARTICLE 191-A. (REPEALED)
 
-#### ARTICULO 191-B. (REPEALED)
+#### ARTICLE 191-B. (REPEALED)
 
-#### ARTICULO 191-C. (REPEALED)
+#### ARTICLE 191-C. (REPEALED)
 
-#### ARTICULO 191-D. (REPEALED)
+#### ARTICLE 191-D. (REPEALED)
 
 # TITLE VI
 
@@ -1496,36 +1366,36 @@ shall be punished with the corresponding penalty, reduced by two thirds.
 
 # CHAPTER I
 
-KIDNAPPING AND ILLEGAL DETENTIONS
+KIDNAPPING AND ILLEGAL DETENTION
 
-#### ARTICULO 192. Whoever kidnaps a person to obtain from them or from a third party,
+#### ARTICLE 192. Whoever kidnaps a person to obtain from them or from a third party,
 
-as the price of their freedom, money, goods, titles or documents that produce profit or benefit in favor of the kidnapper or another person designated by them, shall be punished as follows:
+as the price of their freedom, money, goods, titles or documents that produce profit or utility in favor of the kidnapper or another person designated by them, shall be punished as follows:
 
-- 1) With a penalty of deprivation of liberty for thirty (30) years to life imprisonment if they cause or give rise to the death of the kidnapped person (sic), even if they do not achieve their objective;
+- 1) With a penalty of deprivation of liberty for thirty (30) years to deprivation of liberty for life if they cause or give rise to the death of the kidnapped person (sic), even if they do not achieve their objective;
 - 2) From thirty (30) to forty (40) years, if the kidnapped person dies during the rescue process;
-- 3) From twenty (20) to thirty (30) years, if they release the person having collected the demanded price; and,
-- 4) From five (5) to ten (10) years, if they desist by releasing them and have not obtained the demanded price.
+- 3) From twenty (20) to thirty (30) years, if they release the person having collected the ransom demanded; and,
+- 4) From five (5) to ten (10) years, if they desist by releasing them and have not obtained the ransom demanded.
 
-If (sic) members of the authority die as a result of the release, the provisions of numeral 2) of this Article shall apply. If injuries are caused to members of the authority for the same reason, the penalties shall be increased by one third.
+If (sic) during the liberation members of the authority die, the provisions of numeral 2) of this Article shall apply. If for the same reason injuries are caused to members of the authority, the penalties shall be increased by one third.
 
-The same penalties referred to in this Article shall be applicable to whoever kidnaps or detains a person with the purpose of having them do or refrain from doing something for publicity purposes of a political nature.
+The same penalties referred to in this Article shall apply to whoever kidnaps or detains a person with the purpose of making them do or refrain from doing something for publicity purposes of a political nature.
 
-#### ARTICULO 193. Whoever outside the cases provided for in the previous article unjustly deprives
+#### ARTICLE 193. Whoever outside the cases provided for in the preceding article unjustly
 
-another of their liberty, shall be punished with imprisonment from three (3) to six (6) years.
+deprives another of their liberty, shall be punished with imprisonment from three (3) to six (6) years.
 
-#### ARTICULO 194. Where applicable, the penalties set forth in Articles 192,
+#### ARTICLE 194. Where applicable, the penalties specified in Articles 192,
 
 193 and 195, shall be increased by one third, when the following circumstances concur:
 
 - 1) Threat or cruel treatment of the kidnapped person;
 - 2) Deprivation of liberty for more than twenty-four (24) hours; and
-- 3) Application of drugs or any other means that weakens or nullifies the will of the kidnapped person.
+- 3) Administration of drugs or any other means that weakens or nullifies the will of the kidnapped person.
 
-#### ARTICULO 195. Whoever traffics Hondurans or persons of any nationality or
+#### ARTICLE 195. Whoever traffics with Hondurans or persons of any nationality or
 
-origin, conducting them or having them conducted through the national territory, to illegally introduce them into another State for any purpose, shall be punished with imprisonment from six
+origin, transporting them or having them transported through the national territory, to introduce them illegally into another State for any purpose, shall be punished with imprisonment from six
 
 (6) to nine (9) years.
 
@@ -1533,85 +1403,85 @@ The penalty shall be increased by one third when those responsible for the crime
 
 If as a consequence of the commission of this crime the victims suffer deprivations of liberty abroad, are victims of crimes of any kind or die from violent causes, even if accidentally, the penalty referred to in the first paragraph shall be increased by two thirds.
 
-#### ARTICULO 196. (REPEALED)
+#### ARTICLE 196. (REPEALED)
 
-#### ARTICULO 196-A. Hondurans who participate or collaborate in Honduras with
+#### ARTICLE 196-A. Hondurans who participate or collaborate in Honduras with
 
-foreign organizations or authorities in the illegal detention of fellow nationals so that they are tried abroad for crimes committed within or outside the national territory, shall be punished with imprisonment from nine (9) to twelve (12) years. If they are public officials the penalty shall be from twelve (12) to fifteen (15) years, plus absolute disqualification for double the time of the imprisonment.
+foreign organizations or authorities in the illegal detention of nationals so that they may be tried abroad for crimes committed inside or outside the national territory, shall be punished with imprisonment from nine (9) to twelve (12) years. If they are public officials the penalty shall be from twelve (12) to fifteen (15) years, plus absolute disqualification for twice the duration of the imprisonment.
 
 # CHAPTER II
 
 ABDUCTION OF MINORS
 
-#### ARTICULO 197. The abduction of a minor under twelve (12) years of age by persons other than
+#### ARTICLE 197. The abduction of a minor under twelve (12) years of age by persons other than
 
-their parents shall be punished with imprisonment from six (6) to eight (8) years. In the same case, the abduction of a person over twelve (12) years of age and under eighteen (18) years of age shall be punished with imprisonment from four (4) to six (6) years.
+their parents shall be punished with imprisonment from six (6) to eight (8) years. In the same case, the abduction of a person over twelve (12) years and under eighteen (18) years of age shall be punished with imprisonment from four (4) to six (6) years.
 
-#### ARTICULO 198. The same penalty established in the previous article shall be incurred by whoever
+#### ARTICLE 198. The same penalty established in the preceding article shall be incurred by whoever
 
-being in charge of the person of a minor, does not present them to their parents or guardians, nor provides a satisfactory explanation regarding their disappearance.
+being in charge of the person of a minor, does not present them to their parents or guardians, nor gives a satisfactory explanation regarding their disappearance.
 
-#### ARTICULO 199. Whoever induces a minor under eighteen (18) years of age to abandon the
+#### ARTICLE 199. Whoever induces a minor under eighteen (18) years of age to abandon the
 
 home of their parents, guardians or those in charge of their care, shall be punished with imprisonment from two (2) to four (4) years.
 
-#### ARTICULO 200. Whoever having in their charge the upbringing of a minor under eighteen (18)
+#### ARTICLE 200. Whoever having in their charge the upbringing of a minor under eighteen (18)
 
-years of age delivers them to a public establishment or to another person without the consent of the person who had entrusted them, or of the authority, in their absence, shall be punished with imprisonment from two (2) to four (4) years.
+years of age delivers them to a public establishment or to another person without the consent of the person who had entrusted them to their care, or of the authority, in their absence, shall be punished with imprisonment from two (2) to four (4) years.
 
 # CHAPTER III
 
-COMMON PROVISION FOR THE TWO PRECEDING CHAPTERS
+PROVISION COMMON TO THE TWO PRECEDING CHAPTERS
 
-#### ARTICULO 201. Whoever kidnaps any person with motives other than those
+#### ARTICLE 201. Whoever kidnaps any person with motives different from those
 
-indicated in Article 192 shall be punished with a penalty of twenty (20) to thirty (30) years if the person is found unharmed; when they do not account for their whereabouts or do not prove having released them, the penalty shall be from thirty (30) to forty (40) years.
+indicated in Article 192 shall be punished with a penalty from twenty (20) to thirty (30) years if the person is found unharmed; when they do not give account of their whereabouts or do not prove having released them, the penalty shall be from thirty (30) to forty (40) years.
 
 # CHAPTER IV
 
 TRESPASS OF DWELLING
 
-#### ARTICULO 202. The private individual who enters another's dwelling against the will of its
+#### ARTICLE 202. The private individual who enters another's dwelling against the will of its
 
-occupant or having entered with their express or tacit consent, remains in it despite having been ordered to leave, shall be punished with three months to one year of imprisonment.
+occupant or having entered with the express or tacit consent thereof, remains therein despite having been ordered to leave it, shall be punished with three months to one year of imprisonment.
 
-If the aforementioned acts are executed with violence or intimidation or simulation of authority, the penalty shall be from one to three years of imprisonment.
+If the foregoing acts are carried out with violence or intimidation or impersonation of authority, the penalty shall be from one to three years of imprisonment.
 
-#### ARTICULO 203. The agent of authority, official or public employee who searches
+#### ARTICLE 203. The agent of the authority, official or public employee who searches
 
-a house without complying with the requirements prescribed by law, shall be punished with two (2) to five (5) years of imprisonment and special disqualification for a time equal to double that applied to the imprisonment.
+a house without complying with the requirements prescribed by law, shall be punished with two (2) to five (5) years of imprisonment and special disqualification for a time equal to twice that applied to the imprisonment.
 
-#### ARTICULO 204. The provision of the first paragraph of Article 202 is not applicable to
+#### ARTICLE 204. The provision of the first paragraph of Article 202 is not applicable to
 
-whoever enters another's dwelling to prevent serious harm to themselves, to the occupants or to a third party, nor to whoever does so to provide some service to humanity or when required by judicial authority.
+whoever enters another's dwelling to prevent serious harm to themselves, to the occupants or to a third party, nor to whoever does so to render some service to humanity or when required by the judicial authority.
 
-#### ARTICULO 205. The provisions of this Chapter do not apply with respect to cafes,
+#### ARTICLE 205. The provisions of this Chapter do not apply with respect to cafés,
 
-taverns and other establishments serving the public while they are open.
+bars and other establishments serving the public while they are open.
 
 # CHAPTER V
 
 COERCION AND THREATS
 
-#### ARTICULO 206. Whoever without being legitimately authorized prevents another with violence,
+#### ARTICLE 206. Whoever without being legitimately authorized prevents another with violence,
 
 from doing what the law does not prohibit, or compels them to do what they do not wish, whether just or unjust, shall suffer imprisonment from three months to two years.
 
-#### ARTICULO 207.
+#### ARTICLE 207.
 
-The private individual who threatens another with causing harm to them or their family, in their person, honor or property, whether it constitutes a crime or not, shall be punished with imprisonment from six months to two years, and in addition, with the security measures that the Judge determines.
+The private individual who threatens another with causing harm to them or their family, to their person, honor or property, whether it constitutes a crime or not, shall be punished with imprisonment from six months to two years, and in addition, with the security measures that the Judge determines.
 
-#### ARTICULO 208. Whoever with violence seizes a thing belonging to their
+#### ARTICLE 208. Whoever with violence seizes a thing belonging to their
 
-debtor to pay themselves with it, shall be punished with the penalty of imprisonment from three months to one year.
+debtor to collect payment with it, shall be punished with the penalty of imprisonment from three months to one year.
 
-#### ARTICULO 209. The agent of authority, official or public employee who in order to
+#### ARTICLE 209. The agent of the authority, official or public employee who to
 
-obtain the confession of being responsible for a specific crime or with another similar purpose threatens any person with physical or moral violence, shall be punished with imprisonment from three (3) to six (6) years, and absolute disqualification for a time equal to double that applied to the imprisonment.
+obtain a confession of being responsible for a specific crime or with another similar purpose threatens any person with physical or moral violence, shall be punished with imprisonment from three (3) to six (6) years, and absolute disqualification for a time equal to twice that applied to the imprisonment.
 
-#### ARTICULO 209-A. A public employee or official commits torture, including those of
+#### ARTICULO 209-A. Commits torture the public employee or official, including those from
 
-penitentiary institutions or centers for the protection of minors, who, abusing their position and with the purpose of obtaining a confession or information from any person or punishing them for any act they have committed or are suspected of having committed, subjects them to conditions or procedures that by their nature, duration or other circumstances cause them physical or mental suffering, the suppression or diminution of their faculties of knowledge, discernment or decision, or that in any other way violate their moral integrity. The person guilty of torture shall be punished with imprisonment of ten (10) to fifteen (15) years if the harm is serious, and five (5) to ten (10) years if it is not, plus absolute disqualification for twice the duration of the imprisonment. The foregoing penalties shall be understood without prejudice to those applicable to injuries or harm to the life, bodily integrity, health, sexual freedom or property of the victim or a third party.
+penitentiary institutions or youth protection centers who, abusing their position and with the purpose of obtaining a confession or information from any person or of punishing them for any act they have committed or are suspected of having committed, subjects them to conditions or procedures that by their nature, duration or other circumstances cause them physical or mental suffering, the suppression or diminution of their faculties of knowledge, discernment or decision, or that in any other way violate their moral integrity. The person guilty of torture shall be punished with imprisonment of ten (10) to fifteen (15) years if the harm is serious, and five (5) to ten (10) years if it is not, plus absolute disqualification for double the time of the imprisonment. The foregoing penalties shall be understood without prejudice to those applicable to injuries or damages to the life, bodily integrity, health, sexual freedom or property of the victim or a third party.
 
 When the crime of torture is committed by private individuals, the penalties provided in the first paragraph of this article shall be reduced by one third.
 
@@ -1627,27 +1497,27 @@ prevents them from participating in a ceremony of the same nature, shall be puni
 
 #### ARTICULO 211. The same penalty as established in the preceding article shall be incurred by whoever
 
-interrupts or prevents, without justified cause, the celebration of a ceremony or religious function of any worship permitted in the nation.
+interrupts or prevents, without justified cause, the celebration of a religious ceremony or function, of any worship permitted in the nation.
 
 #### ARTICULO 212. Whoever causes damage to objects intended for worship or to the symbols
 
-of any legally permitted religion, or publicly offends such worships or their members by reason of their investiture, shall incur imprisonment of three months to one year.
+of any legally permitted religion, or publicly offends such worship or its members by reason of their investiture, shall incur imprisonment of three months to one year.
 
-#### ARTICULO 213. Whoever violates a burial, sepulcher or a funeral home, or in any other
+#### ARTICULO 213. Whoever violates a grave, sepulcher or funeral home, or in any other
 
-serious manner desecrates a human corpse or its remains, shall be punished with imprisonment of six months to two years.
+serious manner profanes a human corpse or its remains, shall be punished with imprisonment of six months to two years.
 
 # CHAPTER VII
 
 VIOLATION AND DISCLOSURE OF SECRETS
 
-#### ARTICULO 214. Whoever without proper judicial authorization, with any purpose,
+#### ARTICULO 214. Whoever without proper judicial authorization, for any purpose,
 
-seizes the papers or correspondence of another, intercepts or causes to be intercepted their telephone, telegraph, electronic media or computer, facsimile or any other nature communications, including electronic ones, shall be punished with six (6) to eight (8) if a private individual and eight (8) to twelve (12) years if a public official or employee.
+seizes the papers or correspondence of another, intercepts or causes to be intercepted their telephone, telegraph, electronic media or computer, facsimile or any other nature communications, including electronic ones, shall be sanctioned with six (6) to eight (8) if a private individual and eight (8) to twelve (12) years if a public official or employee.
 
-#### ARTICULO 215. Whoever discloses without just cause or uses for their own benefit or that of others a
+#### ARTICULO 215. Whoever reveals without just cause or uses for their own or another's benefit a
 
-secret of which they became aware by reason of their office, employment, profession or art and thereby causes harm to someone, shall be punished with imprisonment of three (3) to six (6) years.
+secret of which they have learned by reason of their office, employment, profession or art and thereby causes harm to someone, shall be sanctioned with imprisonment of three (3) to six (6) years.
 
 # CHAPTER VII
 
@@ -1655,7 +1525,7 @@ secret of which they became aware by reason of their office, employment, profess
 
 #### ARTICULO 216. Whoever outside the cases provided for in the respective special laws,
 
-by means of violence or threats prevents or restricts the exercise of any political right, shall be punished with six months to two years of imprisonment.
+by means of violence or threats prevents or restricts the exercise of any political right, shall be sanctioned with six months to two years of imprisonment.
 
 # TITLE VII
 
@@ -1665,19 +1535,19 @@ by means of violence or threats prevents or restricts the exercise of any politi
 
 ROBBERY
 
-#### ARTICULO 217. Whoever seizes movable property belonging to others, including animals, by employing
+#### ARTICULO 217. Commits the crime of robbery whoever takes possession of another's movable property
 
-violence or intimidation against persons or force against things commits the crime of robbery.
+animals included using violence or intimidation against persons or force against things.
 
-The act of snatching by surprise from the victim the thing they carry with them or the use of means that weaken or annul their resistance is equivalent to violence against persons.
+Equivalent to violence against persons is the act of snatching by surprise from the victim the thing they carry with them or the use of means that weaken or nullify their resistance.
 
 #### ARTICULO 218. The person guilty of robbery shall be punished with five (5) to nine (9) years of
 
 imprisonment.
 
-The person guilty of the crime of robbery of land motor vehicles, aircraft, ships and other similar property shall be subject to a penalty of ten (10) to fifteen (15) years of imprisonment.
+The person guilty of the crime of robbery of land motor vehicles, aircraft, ships and other similar property, shall be subject to a penalty of ten (10) to fifteen (15) years of imprisonment.
 
-The penalty applicable to the crime of robbery of land motor vehicles, aircraft, ships and other similar property shall be a penalty of ten (10) to fifteen (15) years of imprisonment.
+The penalty applicable to the crime of robbery of land motor vehicles, aircraft, ships and other similar property, shall be subject to a penalty of ten (10) to fifteen (15) years of imprisonment.
 
 The penalty applicable to the robbery of large livestock shall be seven (7) to ten (10) years of imprisonment. The robbery of small livestock shall be punished with imprisonment of three (3) to seven (7) years. The robbery of three (3) or more heads of large or small livestock constitutes an aggravating circumstance of this crime.
 
@@ -1685,24 +1555,24 @@ The penalty applicable to the robbery of large livestock shall be seven (7) to t
 
 when the robbery is committed:
 
-- 1) In an uninhabited place or in a gang;
-- 2) While the wrongdoers are carrying weapons, in an inhabited house or in a public office, in a building intended for religious worship, in a public or private educational or cultural center, in a commercial, banking or social assistance establishment, provided that any of the following circumstances occur:
-  - a) Climbing;
+- 1) In an uninhabited area or in a gang;
+- 2) The criminals carrying weapons, in an inhabited house or in a public office, in a building intended for religious worship, in a public or private educational or cultural center, in a commercial, banking or social assistance establishment, provided that any of the following circumstances are present:
+  - a) Scaling;
   - b) Breaking of walls, ceilings, floors or pavements or breaking of doors or windows;
-  - c) Using false keys, lock picks or other similar instruments. A legitimate key stolen from the owner shall be considered a false key; and
-  - d) Breaking of cabinets, safes or other kinds of sealed or closed furniture or objects or by removing them to be opened or violated outside the place of the robbery.
+  - c) Using false keys, lock picks or other similar instruments. The legitimate key stolen from the owner shall be considered a false key; and
+  - d) Breaking of cabinets, safes or other kind of furniture or sealed or closed objects or by removing them to be opened or forced outside the place of the robbery.
 
-The increase referred to in the first paragraph shall also be made when any of the circumstances mentioned in Article 225 occur.
+The increase referred to in the first paragraph shall also be made when any of the circumstances mentioned in Article 225 are present.
 
-#### ARTICULO 220. An inhabited house is considered to be any shelter that constitutes the dwelling of
+#### ARTICULO 220. An inhabited house is considered any shelter that constitutes the dwelling of
 
 one or more persons, even if they are accidentally absent from it when the robbery takes place.
 
-Dependencies of an inhabited house, or of the establishments listed in paragraph 2 of the preceding article, are considered to be the corrals, cellars, granaries, hay lofts, garages, stables and other departments or enclosed sites adjacent to the building, and in interior communication with it and with which they form a single whole.
+Dependencies of an inhabited house, or of the establishments listed in subsection 2 of the preceding article, are considered the corrals, warehouses, granaries, haylofts, garages, stables and other departments or fenced sites adjacent to the building, and in interior communication with it and with which they form a single whole.
 
 #### ARTICULO 221. Whoever has in their possession lock picks or other instruments intended
 
-especially for committing the crime of robbery, and does not provide sufficient explanation for their acquisition or possession, shall be punished with imprisonment of three months to one year. The same penalty shall be incurred by those who with the same purpose manufacture such instruments. If they are locksmiths, they shall be subject to one to two years of imprisonment.
+especially to commit the crime of robbery, and does not provide sufficient explanation for their acquisition or possession, shall be punished with imprisonment of three months to one year. Those who with the same purpose manufacture such instruments shall incur the same penalty. If they are locksmiths they shall be subject to one to two years of imprisonment.
 
 # CHAPTER II
 
@@ -1710,9 +1580,9 @@ EXTORTION AND BLACKMAIL
 
 #### ARTICULO 222. Shall incur imprisonment of three to nine years:
 
-1) Whoever by means of violence or threats, compels someone to do or refrain from doing something, in order to obtain for themselves or for others an unjust benefit.
+1) Whoever by means of violence or threats, compels someone to do or refrain from doing something, in order to obtain for themselves or others an unjust benefit.
 
-2) Whoever in order to defraud another compels them with violence or intimidation to subscribe, grant, deliver or destroy a public deed or any other public or private document.
+2) Whoever in order to defraud another compels them with violence or intimidation to sign, grant, deliver or destroy a public deed or any other public or private document.
 
 3) Whoever with threats of imputations against honor or prestige, or of violation or disclosure of secrets with harm in either case to the offended party, their family or the entity in whose management they intervene or have an interest, demands the delivery of a sum of money, reward or effects.
 
@@ -1722,172 +1592,172 @@ THEFT
 
 #### ARTICULO 223. Commits the crime of theft whoever:
 
-1) Without the will of their owner takes movable property belonging to others, including animals, without violence or intimidation against persons or force against things;
+1) Without the will of their owner takes another's movable property, animals included without violence or intimidation against persons or force against things;
 
-2) Finding a lost thing does not deliver it to the authority or to its owner if they know who it is and seizes it with the intention of ownership; and,
+2) Finding a lost thing does not deliver it to the authority or to its owner if they know who it is and takes possession of it with intent of ownership; and,
 
-3) Removes or uses the fruits or objects of the damage they have caused, except in the cases provided for in Book Three.
+3) Removes or uses the fruits or objects of the damage they have caused, except for the cases provided for in Book Three.
 
-Electrical energy, the radio spectrum and other kinds of waves or energy in telephone, television, facsimile, computer systems or any others that have economic value are equivalent to movable property.
+Equivalent to movable property is electrical energy, the radio spectrum and other classes of waves or energy in telephone, television, facsimile, computer systems or any others that have economic value.
 
-#### ARTICLE 224. Theft shall be punished with two (2) to five (5) years of imprisonment if the
+#### ARTICULO 224. Theft shall be punished with two (2) to five (5) years of imprisonment if the
 
 value of the stolen thing does not exceed five thousand Lempiras (L.5,000.00) and with four (4) to seven (7) years if it exceeds said sum.
 
-Theft of land motor vehicles, aircraft, ships and other similar property shall be punished with imprisonment of five (5) to eight (8) years.
+The theft of land motor vehicles, aircraft, ships and other similar goods shall be punished with imprisonment of five (5) to eight (8) years.
 
-#### ARTICLE 225. The applicable penalties according to the previous article shall be increased by one
+#### ARTICULO 225. The applicable penalties according to the previous article shall be increased by one
 
 third if the act is committed:
 
-- 1) By a domestic employee or involving grave abuse of trust.
+- 1) By a domestic employee or involving serious breach of trust.
 - 2) Taking advantage of a public or private calamity or a common danger.
-- 3) At night, or if, to execute it, the agent remained surreptitiously in a building or place intended for habitation.
-- 4) With the cooperation of two or more persons or by a single person who pretends to be an agent of authority, or employee of a public service.
-- 5) In the luggage of travelers, in any kind of vehicles, in stations, docks, hotels, or in establishments where food or beverages are served.
-- 6) In houses intended for worship or for public ornamental use or when it falls upon funerary monuments.
-- 7) In objects of scientific, artistic or cultural value that are found in museums or other public establishments or that belong to the national historical heritage, even when they have remained hidden or undiscovered.
+- 3) At night, or if, in order to execute it, the agent remained surreptitiously in a building or place intended for habitation.
+- 4) With the cooperation of two or more persons or by one person who pretends to be an agent of authority, or an employee of a public service.
+- 5) From the luggage of travelers, in any kind of vehicles, in stations, docks, hotels, or in establishments where food or beverages are served.
+- 6) In houses intended for worship or public ornament or when it concerns funerary monuments.
+- 7) Of objects of scientific, artistic or cultural value that are found in museums or other public establishments or that belong to the national historical heritage, even if they had remained hidden or undiscovered.
 
-#### ARTICLE 226. Theft of large livestock shall be punished with imprisonment of six (6) to
+#### ARTICULO 226. The theft of large livestock shall be punished with imprisonment of six (6) to
 
-nine (9) years if the value of the stolen property exceeds five thousand lempiras (L.5,000.00) and four (4) to seven (7) years if it does not exceed said value.
+nine (9) years if the value of what is stolen exceeds five thousand lempiras (L.5,000.00) and four (4) to seven (7) years if it does not exceed said value.
 
-Theft of small livestock shall be punished with imprisonment of two (2) to six (6) years, if the value of the stolen property exceeds five thousand Lempiras (L.5,000.00), and two (2) to five (5) years if it does not exceed said value.
+The theft of small livestock shall be punished with imprisonment of two (2) to six (6) years, if the value of what is stolen exceeds five thousand Lempiras (L.5,000.00), and two (2) to five (5) years if it does not exceed said value.
 
-The theft of three (3) or more head of large or small livestock constitutes an aggravating circumstance of this crime.
+The theft of three (3) or more heads of large or small livestock constitutes an aggravating circumstance of this crime.
 
-# CHAPTER IV
+# CAPITULO IV
 
-USURPATION
+USURPACION
 
-#### ARTICLE 227. Whoever usurps real property or a real right shall be punished with
+#### ARTICULO 227. Whoever usurps real property or a real right shall be punished with
 
-imprisonment of two (2) to four (4) years, without prejudice to the fact that as soon as the corresponding right is proven in the proceedings, the judge hearing the case shall order the eviction of the property in question or the restitution of the usurped right.
+imprisonment of two (2) to four (4) years, without prejudice to the judge hearing the case ordering the eviction from the property in question or the restoration of the usurped right as soon as the corresponding right is established in the proceedings.
 
-#### ARTICLE 228. Whoever alters boundaries or limits of towns, or estates, or any kind of
+#### ARTICULO 228. Whoever alters boundaries or limits of towns, or estates, or any kind of
 
-markers intended to fix the limits of contiguous properties shall incur the same penalties of the previous article.
+markers intended to establish the limits of adjacent properties shall incur the same penalties as in the previous article.
 
-#### ARTICLE 229. Whoever, outside the mentioned cases, disturbs with violence or
+#### ARTICULO 229. Whoever, outside the mentioned cases, disturbs through violence or
 
 threats against persons, the peaceful possession of real property, shall be punished with three months to one year of imprisonment.
 
-#### ARTICLE 230. Whoever without due authorization and to the detriment of another dams, diverts or
+#### ARTICULO 230. Whoever without due authorization and to the detriment of another dams, diverts or
 
-detains the waters of a river, ravine, stream, canal or spring, or usurps any right related to the course of such waters, shall be punished with imprisonment of one
+detains the waters of a river, stream, brook, canal or spring, or usurps any right related to the course of such waters, shall be punished with imprisonment of one
 
-(1) to three (3) years, without prejudice to destroying the works improperly made.
+(1) to three (3) years, without prejudice to the destruction of the works improperly made.
 
-#### ARTICLE 231. Whoever holds the land or space corresponding to a right of way,
+#### ARTICULO 231. Whoever unlawfully holds the land or space corresponding to the right of way,
 
-highway, street, garden, park, green area, promenade or other places of public use or domain or of any other real property of the State or of the municipalities, shall be punished with imprisonment of three (3) to five (5) years, without prejudice to vacating the land or space held. When the property held is a beach, the penalty shall be increased by two thirds.
+highway, street, garden, park, green area, promenade or other places of public use or domain or any other real property of the State or the municipalities, shall be punished with imprisonment of three (3) to five (5) years, without prejudice to vacating the land or space held. When the property held is a beach the penalty shall be increased by two thirds.
 
-#### ARTICLE 232. (REPEALED)
+#### ARTICULO 232. (REPEALED)
 
-# CHAPTER V
+# CAPITULO V
 
 PUNISHABLE INSOLVENCY
 
-#### ARTICLE 233. The merchant declared in fraudulent bankruptcy in accordance with the
+#### ARTICULO 233. The merchant declared in fraudulent bankruptcy according to the Commercial
 
-Commercial Code, shall be punished with imprisonment of two to six years and special disqualification of three to seven years.
+Code, shall be punished with imprisonment of two to six years and special disqualification of three to seven years.
 
-#### ARTICLE 234. The merchant declared in culpable bankruptcy for any of the causes
+#### ARTICULO 234. The merchant declared in culpable bankruptcy for any of the causes included
 
-included in the Commercial Code shall incur imprisonment of six months to two years and special disqualification of one to three years.
+in the Commercial Code shall incur imprisonment of six months to two years and special disqualification of one to three years.
 
-#### ARTICLE 235. Those who execute any of the following acts shall be punished as accomplices
+#### ARTICULO 235. Those who execute any of the following acts shall be punished as accomplices
 
-of the crime of fraudulent bankruptcy:
+to the crime of fraudulent bankruptcy:
 
-- 1) Conspiring with the bankrupt person to fabricate credits against him or to increase them, alter their nature or maturity date with the purpose of taking precedence in ranking, to the detriment of other creditors, even when this occurs before the declaration of bankruptcy.
-- 2) Having assisted the bankrupt person in the removal, abstraction or concealment of his property.
-- 3) Concealing from the bankruptcy administrators the existence of property that, belonging to it, is in the power of the guilty party, or delivering it to the bankrupt person and not to said administrators.
-- 4) Making with the bankrupt person private arrangements to the detriment of other creditors.
+- 1) Colluding with the bankrupt to suppose credits against them or to increase them, alter their nature or maturity date in order to gain preference in ranking, to the detriment of other creditors, even if this occurs before the declaration of bankruptcy.
+- 2) Having assisted the bankrupt in the removal, abstraction or concealment of their assets.
+- 3) Concealing from the administrators of the bankruptcy the existence of assets that, belonging to it, are in the possession of the guilty party, or delivering them to the bankrupt and not to said administrators.
+- 4) Making private arrangements with the bankrupt to the detriment of other creditors.
 
-#### ARTICLE 236. When a commercial enterprise is declared bankrupt, any director
+#### ARTICULO 236. When a commercial enterprise is declared bankrupt, any director
 
-or administrator thereof who has cooperated in the execution of any of the illicit acts that motivated it, shall be punished with the penalty of the fraudulent or culpable bankrupt, as the case may be.
+or administrator thereof who has cooperated in the execution of any of the illegal acts that caused it, shall be punished with the penalty of the fraudulent or culpable bankrupt, as the case may be.
 
-#### ARTICLE 237. The debtor who, to evade payment of his obligations, alienates or
+#### ARTICULO 237. The debtor who, in order to evade payment of their obligations, alienates
 
-encumbers his property without notifying his creditors in authentic form, at least fifteen days in advance; or conceals his property, simulates alienations or credits, or transfers abroad without leaving a person to represent him, or sufficient property to respond to the payment of his debts, shall be punished with imprisonment of three to six years, if he is a merchant, and two to five, if he is not.
+or encumbers their assets without notifying their creditors in authentic form, at least fifteen days in advance; or conceals their assets, simulates alienations or credits, or moves abroad without leaving a representative, or sufficient assets to answer for the payment of their debts, shall be punished with imprisonment of three to six years, if a merchant, and two to five, if not.
 
-#### ARTICLE 238. The non-merchant debtor in concourse whose insolvency is the result, in
+#### ARTICULO 238. The non-merchant debtor in insolvency proceedings whose insolvency is
 
-whole or in part, of any of the following facts shall incur imprisonment of one to two years:
+the result, in whole or in part, of any of the following acts shall incur imprisonment of one to two years:
 
-- 1) Having made excessive domestic or personal expenses, and disproportionate in relation to his fortune, considering the circumstances of his rank and family.
-- 2) Having suffered, in any kind of game, losses that exceed what a good father of a family would venture by way of recreation, in entertainment of this kind.
-- 3) Having had losses in substantial bets, simulated purchases and sales and other speculative operations, whose success depends exclusively on chance.
-- 4) Having alienated, with notable depreciation, property whose price is owed.
-- 5) Delaying his presentation in concourse, when his liabilities are greater by twenty-five percent in relation to his assets.
+- 1) Having made domestic or personal expenses that are excessive and disproportionate in relation to their fortune, considering the circumstances of their rank and family.
+- 2) Having suffered, in any kind of gambling, losses exceeding what a good father of a family would risk by way of recreation in entertainment of this kind.
+- 3) Having had losses in substantial wagers, simulated purchases and sales and other speculation operations, whose success depends exclusively on chance.
+- 4) Having alienated, with notable depreciation, assets whose price is still owed.
+- 5) Delaying their filing for insolvency proceedings, when their liabilities are greater by twenty-five percent in relation to their assets.
 
-#### ARTICLE 239. Those who execute with respect to the debtor in concourse any of the acts
+#### ARTICULO 239. Those who execute with respect to the debtor in insolvency proceedings
 
-enumerated in Article 235 shall be punished as accomplices of the crime provided in the preceding article.
+any of the acts enumerated in Article 235 shall be punished as accomplices to the crime provided for in the preceding article.
 
-# CHAPTER VI
+# CAPITULO VI
 
-FRAUD AND OTHER FRAUDS
+FRAUD AND OTHER DECEPTIONS
 
-#### ARTICLE 240. Whoever commits the crime of fraud with a false name, false titles,
+#### ARTICULO 240. Whoever commits the crime of fraud by using a false name, false titles,
 
-simulated influence or quality, abuse of trust, pretending to be owner of property, credits, enterprises or business or using any artifice, cunning or deceit, induces another into error, defrauding him for his own or another's benefit.
+simulated influence or quality, breach of trust, pretending to be the owner of goods, credits, enterprises or business or using any artifice, cunning or deceit, induces another into error, defrauding them for their own or another's benefit.
 
-#### ARTICLE 241. The crime of fraud shall be punished:
+#### ARTICULO 241. The crime of fraud shall be punished:
 
-1) With two (2) to five (5) years of imprisonment when the value of the defrauded amount does not exceed five thousand lempiras (L.5,000.00);
+1) With two (2) to five (5) years of imprisonment when the value of what is defrauded does not exceed five thousand lempiras (L.5,000.00);
 
 2) With four (4) to seven (7) years of imprisonment if the amount exceeds five thousand lempiras (L.5,000.00) and does not exceed one hundred thousand Lempiras (L.100,000.00); and
 
 3) With six (6) to nine (9) years of imprisonment if the amount exceeds one hundred thousand (L.100,000.00) Lempiras.
 
-The agent, in addition, shall be punished with a fine equal to ten percent (10%) of the defrauded value. The foregoing shall be understood without prejudice to what is prescribed by Articles 36, 37 and 53, when applicable.
+The agent, in addition, shall be punished with a fine equal to ten percent (10%) of the defrauded value. The foregoing shall be understood without prejudice to the provisions of Articles 36, 37 and 53, when applicable.
 
-#### ARTICLE 242. The following shall incur the penalties of the preceding article:
+#### ARTICLE 242. The following shall incur the penalties of the previous article:
 
 1) Whoever defrauds another in the substance, quality or quantity of things delivered to them by virtue of contract or obligatory title.
 
 2) Whoever, in order to defraud someone, causes them to sign, destroy or mutilate, through deceit, any document.
 
-3) Whoever commits any fraud by abuse of another's blank signature, executing with it any document to the detriment of that person or a third party.
+3) Whoever commits any fraud by abusing another's blank signature, extending with it any document to the detriment of the same person or a third party.
 
 4) Whoever, to the detriment of another, grants simulated contracts or false receipts.
 
-5) The commission agent, agent, administrator or mandatory who commits fraud by altering in their accounts the prices or conditions of contracts, supposing expenses or exaggerating those incurred.
+5) The commission agent, agent, administrator or proxy who commits fraud by altering in their accounts the prices or conditions of contracts, inventing expenses or exaggerating those they have incurred.
 
-6) Whoever defrauds through concealment, substitution or mutilation of any proceeding, file, document or other important paper.
+6) Whoever defrauds through the concealment, substitution or mutilation of any proceeding, file, document or other important paper.
 
 7) Whoever in gambling uses artifice or deceit to ensure the outcome.
 
-8) Whoever to the detriment of another appropriates or diverts money, effects or any other movable thing received in deposit, commission or administration, or by other title that entails obligation to deliver or return it, or denies having received it.
+8) Whoever to the detriment of another appropriates or diverts money, effects or any other movable thing that they have received on deposit, commission or administration, or by other title that entails obligation to deliver or return it, or denies having received it.
 
-9) Whoever sells or encumbers, as free, property that is in litigation, seized or encumbered, and whoever sells, encumbers or leases, property of others as their own.
+9) Whoever sells or encumbers, as free, property that is in litigation, seized or encumbered, and whoever sells, encumbers or leases the property of another as their own.
 
-10) Whoever defrauds another under pretext of supposed remuneration, gratuity or gift to judges or other public employees, without prejudice to the action for calumny that corresponds to them.
+10) Whoever defrauds another under pretext of supposed remuneration, gratuity or gift to judges or other public employees, without prejudice to the action for defamation that corresponds to them.
 
-11) Whoever, to obtain the price of insurance, or some undue benefit, destroys, damages or conceals the insured thing or any other of their property.
+11) Whoever, to obtain the price of an insurance policy, or some undue benefit, destroys, damages or conceals the insured thing or any other of their property.
 
-12) Whoever, with identical purpose, causes themselves or through a third party, a personal injury or aggravates that caused by an accident; and
+12) Whoever, with the same purpose, causes themselves, by themselves or through a third party, a personal injury or aggravates one caused by an accident; and
 
 13) Whoever, abusing the needs, inexperience, or passions of a minor, or the state of illness or mental deficiency of a person, causes them to sign a document or execute any other act that has legal effect.
 
 #### ARTICLE 243. Whoever defrauds or harms another using any deceit that is not
 
-included in the preceding Articles of this Chapter, shall be punished with a fine of five thousand (L.5,000.00) to ten thousand Lempiras (L.10,000.00). In case of recidivism the penalty shall be equal to double the previous one.
+included in the previous Articles of this Chapter, shall be punished with a fine of five thousand (L.5,000.00) to ten thousand Lempiras (L.10,000.00). In case of recidivism the penalty shall be equal to double the previous one.
 
 # CHAPTER VII
 
-USURY AND PROFITEERING
+USURY AND SPECULATION
 
 #### ARTICLE 244. The lender who demands from their debtors in
 
-any form, an interest rate greater than the average interest rate in effect in the National Financial System on the date of the loan contract, increased by six points, commits the crime of usury, even when said interest is concealed or disguised in any manner or given another denomination. Loans made by persons registered as non-bank lenders or recognized as such by notoriety shall be considered as loans, even when the obligation is formalized through a security or any other document. The crime of usury shall be punished with imprisonment of four (4) to six (6) years, plus a fine equal to twenty-five percent (25%) of the credit amount.
+any form, an interest rate greater than the average interest rate in force in the National Financial System on the date of the loan contract, increased by six points, commits the crime of usury, even when said interest is concealed or disguised in any manner or given another name. Loans made by persons registered as non-bank lenders or recognized as such by notoriety shall be considered as loans, even when the obligation is formalized through a negotiable instrument or any other document. The crime of usury shall be punished with imprisonment of four (4) to six (6) years, plus a fine equal to twenty-five percent (25%) of the credit amount.
 
-#### ARTICLE 245. The same penalty of the preceding article shall be incurred by whoever, taking advantage of the
+#### ARTICLE 245. The same penalty of the previous article shall be incurred by whoever, taking advantage of the
 
-pressing need, thoughtlessness or inexperience of a person, causes them to give or propose in any form, for themselves or another, pecuniary advantage exceeding thirty percent of their performance, or grants guarantee of an extortionate nature.
+urgent need, frivolity or inexperience of a person, causes them to give or propose in any form, for themselves or for another, a pecuniary advantage exceeding thirty percent of their performance, or grants a guarantee of an extortionate nature.
 
 #### ARTICLE 246. Whoever habitually lends money with or without guarantee and is not
 
@@ -1909,33 +1779,31 @@ artistic works and others protected by the Copyright and Related Rights Law, sha
 
 (L.50,000.00) to one hundred thousand Lempiras (L.100,000.00).
 
-#### ARTICLE 248-A. With the same penalties of Article 248 shall be punished
+#### ARTICLE 248-A. With the same penalties of Article 248, natural or legal
 
-natural or legal persons who without authorization from the respective holders of copyright or related rights use for commercial purposes, television signals transmitted by satellite or reproduce or project videos, films or other analogous works that, by their nature, are or should be protected by the Law on the Matter.
+persons who without authorization from the respective holders of copyright or related rights use for commercial purposes, television signals transmitted by satellite or reproduce or project videos, films or other analogous works that, by their nature, are or should be protected by the Law on the Matter, shall be punished.
 
-With the same penalties shall be punished those who use frequencies of the radio spectrum without authorization from the corresponding authority.
+With the same penalties shall be punished those who use the frequencies of the radio spectrum without authorization from the corresponding authority.
 
-#### ARTICLE 249. The same penalty of the preceding Article 248 shall be incurred by whoever manufactures or
+#### ARTICLE 249. The same penalty of the previous Article 248 shall be incurred by whoever manufactures or
 
-places for sale articles that by their name, brand, wrapping, presentation or appearance may be confused with similar products patented or registered in the name of another.
+offers for sale articles that by their name, trademark, packaging, presentation or appearance may be confused with similar products patented or registered in the name of another.
 
 #### ARTICLE 250. (REPEALED)
 
-#### ARTICLE 251. With the penalties provided in the preceding Article 248, shall be
+#### ARTICLE 251. With the penalties provided in the preceding Article 248, the following shall be
 
-punished those who:
+punished:
 
-- 1) Falsify, imitate or fraudulently use any of the forms or legal assets protected by the Industrial Property Law;
-- 2) With knowledge that said forms or legal assets are falsified, trade them in any manner; and
-- 3) Knowingly commercialize merchandise, articles or products covered by the indicated forms or legal assets falsified, imitated or fraudulently used.
+- 1) Those who falsify, imitate or fraudulently use any of the figures or legal assets protected by the Industrial Property Law;
+- 2) Those who, with knowledge that said figures or legal assets are falsified, negotiate them in any form; and
+- 3) Those who knowingly commercialize the merchandise, articles or products covered by the indicated figures or legal assets that are falsified, imitated or fraudulently used.
 
 #### ARTICLE 252. Those who use or permit the use of the elements referred to in the
 
-preceding article, contravening morality, public order, good customs, or that ridicule persons or offend religious sentiments, shall be punished with imprisonment of six months to two years.
+previous article, contravening morality, public order, good morals, or that ridicule persons or offend religious sentiments, shall be punished with imprisonment of six months to two years.
 
-#### ARTICLE 253. Shall be punished with the penalties provided in the preceding Article 248,
-
-those who commit any of the infractions provided in Title VI of the Industrial Property Law that are not included in the preceding Articles of this Chapter.
+#### ARTICLE 253. Those who commit any of the infractions provided in Title VI of the Industrial Property Law that are not included in the previous Articles of this Chapter shall be punished with the penalties provided in the previous Article 248.
 
 # CHAPTER IX
 
@@ -1943,287 +1811,253 @@ DAMAGES
 
 #### ARTICLE 254. Imprisonment of three (3) to five (5) years shall be imposed on whoever destroys,
 
-renders useless, causes to disappear or in any manner, damages movable or immovable property or animals belonging to another, provided that the act does not constitute a crime of those provided in the following chapter.
+renders useless, causes to disappear or in any way, damages movable or immovable property or animals belonging to another, provided that the act does not constitute a crime of those provided in the following chapter.
 
-The same penalty shall be imposed on whoever by any means destroys, alters, renders useless or in any other manner damages data, programs or electronic documents of another, contained in networks, media or computer systems.
+The same penalty shall be imposed on whoever by any means destroys, alters, renders useless or in any other way damages data, programs or electronic documents belonging to others, contained in networks, media or computer systems.
 
-#### ARTICULO 255. Será sancionado con reclusión de tres (3) a seis (6) años quien cause
+#### ARTICULO 255. Whoever causes any of the damages referred to in the preceding Article shall be punished with imprisonment of three (3) to six (6) years:
 
-alguno de los daños a que se refiere el Artículo anterior:
+- 1) With the purpose of preventing the free exercise of authority or in revenge for its decisions, whether the crime is committed against public officials or employees or against private individuals who, as witnesses or in any other way, have contributed or may contribute to the application of the laws;
+- 2) By any means that produces infection or contagion in animals or plants;
+- 3) Using poisonous, corrosive, explosive or flammable substances;
+- 4) In a gang or in an uninhabited area;
+- 5) On objects of scientific, historical, welfare, educational, cultural or artistic interest or in laboratories, archives, libraries, museums, monuments or on property of social utility;
+- 6) On means or routes of communication or transit, bridges, canals, parks, walkways or other State property or national property for public use;
+- 7) Through the destruction of property to the detriment of a creditor; and
+- 8) Destroying forests or large plantations.
 
-- 1) Con el propósito de impedir el libre ejercicio de la autoridad o en venganza por sus determinaciones, bien sea que el delito se cometa contra funcionarios o empleados públicos o bien contra particulares que, como testigos o de cualquier otra manera, hayan contribuido o puedan contribuir a la aplicación de las leyes;
-- 2) Por cualquier medio que produzca infección o contagio en animales o plantas;
-- 3) Empleando sustancias venenosas, corrosivas, explosivas o inflamables;
-- 4) En cuadrilla o en despoblado;
-- 5) Sobre objetos de interés científico, histórico, asistencial, educativo, cultural o artístico o en laboratorios, archivos, bibliotecas, museos, monumentos o sobre un bien de utilidad social;
-- 6) Sobre medios o vías de comunicación o de tránsito, puentes, canales, parques, paseos u otros bienes del Estado o bienes nacionales de uso público;
-- 7) Mediante la destrucción de bienes en perjuicio de un acreedor; y
-- 8) Destruyendo bosques o grandes plantaciones.
+Negligent damages shall be punished with a penalty equal to half of that corresponding to intentional damage. If the perpetrator committed the act as a consequence of having consumed alcohol or drugs, they shall be punished with two-thirds of the penalty applicable to the corresponding intentional damage.
 
-Los daños culposos se sancionarán con una pena igual a la mitad de la correspondiente al daño doloso. Si el autor hubiese cometido el hecho como consecuencia de haber consumido alcohol o drogas, se castigará con las dos terceras partes de la pena aplicable al correspondiente daño doloso.
+# CHAPTER X
 
-# CAPITULO X
+FIRE AND OTHER DEVASTATION
 
-INCENDIO Y OTROS ESTRAGOS
+#### ARTICULO 256. Whoever causes a fire, endangering the life, bodily integrity or property of another, shall incur imprisonment of three to six years. The penalty shall be six to twelve years if the fire is committed:
 
-#### ARTICULO 256. Quien cause incendio, poniendo en peligro la vida, la integridad corporal
+- 1) With intent of profit, for one's own or another's benefit.
+- 2) In a building, farmhouse, hut or shelter inhabited or intended for habitation.
+- 3) In a public building or intended for public use or for works of social welfare or culture.
+- 4) In a vessel, aircraft, convoy or collective transport vehicles.
+- 5) In an airport, railway station or motor vehicles.
+- 6) In a shipyard, factory or workshop.
+- 7) In a depot of explosive or flammable substances.
+- 8) In an oil well or mine gallery.
+- 9) In a sown field, grazing field or forest.
 
-o el patrimonio de otro, incurrirá en reclusión de tres a seis años. La pena será de seis a doce años si el incendio se comete:
+#### ARTICULO 257. Those who cause devastation by means of the collapse of a building, flood, explosion, and in general, by any agent or means of destruction as powerful as those mentioned shall incur imprisonment of six to twelve years.
 
-- 1) Con intensión de lucro, en provecho propio o ajeno.
-- 2) En edificio, alquería, choza o albergue habitados o destinados a habitación.
-- 3) En edificio público o destinado a uso público o a obra de asistencia social o de cultura.
-- 4) En embarcación, aeronave, convoy o vehículos de transporte colectivo.
-- 5) En aeropuerto, estación ferroviaria o vehículos automotores.
-- 6) En astillero, fábrica o taller.
-- 7) En depósito de sustancias explosivas o inflamables.
-- 8) En pozo petrolífero o galería de mina.
-- 9) En sembrado, campo de pastoreo o bosque.
+The same penalty shall apply to those who, in the act of a fire, flood, shipwreck or any other disaster occurring, remove, conceal or render useless materials, instruments or other means intended to prevent such disasters.
 
-#### ARTICULO 257. Incurrirán en reclusión de seis a doce años quienes causaren estragos
+#### ARTICULO 258. If the fire or devastation results in the death of a person, the penalty shall be ten to fifteen years of imprisonment.
 
-por medio de derrumbe de un edificio, inundación, explosión, y en general, por cualquier agente o medio de destrucción tan poderoso como los expresados.
+#### ARTICULO 259. Whoever causes fire or other devastation negligently shall be punished with imprisonment of six months to two years.
 
-La misma pena se aplicará a quienes en el acto de producirse el incendio, inundación, naufragio o cualquier otro desastre, sustrajeren, ocultaren o inutilizaren materiales, instrumentos u otros medios destinados a impedir tales siniestros.
+If the omission or negligent act results in the death of any person, the imprisonment shall be two to five years.
 
-#### ARTICULO 258. Si del incendio o del estrago resultare la muerte de una persona, la pena
+# CHAPTER XI
 
-será de diez a quince años de reclusión.
+GAMES
 
-#### ARTICULO 259. Quien causare incendio u otros estragos de manera culposa será
+#### ARTICULO 260. The owners and managers of casinos, gambling houses or houses of chance, betting or games of chance not legally authorized, shall be punished with imprisonment of three (3) to seven (7) years, plus a fine of fifty thousand (L.50,000.00) to one hundred thousand Lempiras (L.100,000.00), without prejudice to the definitive closure of the business.
 
-sancionado con reclusión de seis meses a dos años.
+Those who gamble in such houses shall be punished with imprisonment of one (1) to three (3) years, plus a fine equal to half of the foregoing.
 
-Si de la omisión o hecho culposo resultare la muerte de alguna persona, la reclusión será de dos a cinco años.
+#### ARTICULO 261. The producers and sellers of lottery tickets not legally authorized and those who conduct raffles that have not been legally authorized either, shall be punished with imprisonment of two (2) to four (4) years plus a fine of ten thousand (L.10,000.00) to fifty thousand lempiras (L.50,000.00). Raffles conducted by centers or establishments dedicated to these activities for charitable, educational or arts or sports promotion purposes are excepted.
 
-# CAPITULO XI
-
-JUEGOS
-
-#### ARTICULO 260. Los propietarios y los administradores de casinos, casas de juego o de
-
-suerte, envite o azar no autorizados legalmente, serán sancionados con reclusión de tres
-
-(3) a siete (7) años, más una multa de cincuenta mil (L.50,000.00) a cien mil Lempiras (L.100,000.00), sin perjuicio del cierre definitivo del negocio.
-
-A quienes jueguen en dichas casas se les sancionará con reclusión de uno (1) a tres (3) años, más una multa igual a la mitad de la anterior.
-
-#### ARTICULO 261. Los productores y expendedores de billetes de loterías no autorizadas
-
-legalmente y quienes efectúen rifas que tampoco hayan sido legalmente autorizadas, serán sancionados con reclusión de dos (2) a cuatro (4) años más una multa de diez mil (L.10,000.00) a cincuenta mil lempiras (L.50,000.00). Se exceptúan las rifas que para fines benéficos, educativos o de fomento a las artes o al deporte realicen los centros o establecimientos dedicados a estas actividades.
-
-Quienes en el juego o rifas usen medios fraudulentos serán sancionados como estafadores.
+Those who use fraudulent means in gambling or raffles shall be punished as swindlers.
 
 #### ARTICULO 262.
 
-El dinero o efectos y los instrumentos y útiles destinados al juego o rifa, caerán en comiso.
+The money or effects and the instruments and tools intended for gambling or raffles, shall be subject to confiscation.
 
-# CAPITULO XII
+# CHAPTER XII
 
-DISPOSICIONES GENERALES
+GENERAL PROVISIONS
 
-#### ARTICULO 263. (DEROGADO)
+#### ARTICULO 263. (REPEALED)
 
-#### ARTICULO 264. Están exentos de responsabilidad criminal y sujetos únicamente a la civil
+#### ARTICULO 264. They are exempt from criminal liability and subject only to civil liability for thefts, frauds or damages that they reciprocally cause to each other:
 
-por los hurtos, defraudaciones o daños que recíprocamente se causaren:
+- 1) Spouses, the man and woman who live together as a married couple and ascendants or descendants by blood or affinity.
+- 2) The widower or widow, with respect to things belonging to their deceased spouse, as long as they have not passed into the possession of another.
+- 3) Brothers and sisters-in-law, if they live under the same roof.
 
-- 1) Los cónyuges, el hombre y la mujer que hacen vida marital y los ascendientes o descendientes consanguíneos o afines.
-- 2) El viudo o viuda, respecto a las cosas de la pertenencia de su difunto cónyuge, mientras no hayan pasado a poder de otro.
-- 3) Los hermanos y cuñados, si vivieren bajo el mismo techo.
+The exemption of this article is not applicable to strangers who participate in the crime.
 
-La exención de este artículo no es aplicable a los extraños que participen del delito.
+# TITLE VIII
 
-# TITULO VIII
+# CRIMES AGAINST MEANS OF COMMUNICATION
 
-# DELITOS CONTRA LOS MEDIOS DE COMUNICACION
+AND OTHER PUBLIC SERVICES
 
-Y OTROS SERVICIOS PUBLICOS
+#### ARTICULO 265. Whoever prevents or disturbs railway service in any of the following ways shall be punished with imprisonment of two to five years:
 
-#### ARTICULO 265. Será penado con reclusión de dos a cinco años, quien impidiere o
-
-perturbare el servicio ferroviario en alguna de las siguientes formas:
-
-- 1) Destruyendo, dañando o desarreglando, total o parcialmente, línea férrea, material rodante o de tracción, obra o instalación.
-- 2) Colocando obstáculos en la vía.
-- 3) Transmitiendo aviso falso acerca del movimiento de los vehículos ferroviarios.
-- 4) Practicando cualquier otro acto del que pueda resultar desastre.
+- 1) Destroying, damaging or disarranging, totally or partially, railway line, rolling stock or traction material, work or installation.
+- 2) Placing obstacles on the track.
+- 3) Transmitting false notice about the movement of railway vehicles.
+- 4) Performing any other act from which disaster may result.
 
 #### ARTICULO 266.
 
-Si de los hechos a que se refiere el Artículo anterior resultare desastre, la pena será de reclusión de cuatro a doce años.
+If the acts referred to in the preceding Article result in disaster, the penalty shall be imprisonment of four to twelve years.
 
-#### ARTICULO 267. Quien ponga en peligro embarcación o aeronave, propia o ajena o
+#### ARTICULO 267. Whoever endangers a vessel or aircraft, one's own or another's or performs any act tending to prevent or hinder water or air navigation, shall be punished with imprisonment of four to twelve years.
 
-practique cualquier acto tendiente a impedir o dificultar la navegación acuática o aérea, será penado con reclusión de cuatro a doce años.
+#### ARTICULO 268. If the act referred to in the preceding article results in shipwreck or grounding of a vessel, or the crash or destruction of an aircraft, the penalty shall be imprisonment of four to twelve years.
 
-#### ARTICULO 268. Si del hecho a que se refiere el artículo anterior resulta naufragio o
+#### ARTICULO 269. Whoever exposes another means of public transport to danger, prevents or hinders its operation, shall be punished with imprisonment of one to two years. If the act results in a disaster, the penalty shall be imprisonment of four to twelve years.
 
-varamiento de embarcación, o la caída o destrucción de aeronave, la pena será de reclusión de cuatro a doce años.
+#### ARTICULO 270. In any of the crimes provided for in the preceding Articles of this Title, if the act results in death or injuries of those included in Article 135, the penalty shall be imprisonment of six to fifteen years, unless the crime committed deserves a greater penalty according to other provisions of this Code.
 
-#### ARTICULO 269. Quien exponga a peligro otro medio de transporte público, impida o
+If the act is negligent it shall be punished with imprisonment of six months to four years, this penalty being increased by half if it results in death or injuries of those mentioned in the preceding paragraph.
 
-dificulte su funcionamiento, será penado con reclusión de uno a dos años. Si del hecho resulta siniestro, la pena será de reclusión de cuatro a doce años.
+#### ARTICULO 271. Whoever destroys or damages postal, telegraph, telephone, electrical, radio service or other means serving telecommunications, shall be punished with imprisonment of six (6) to nine (9) years.
 
-#### ARTICULO 270. En cualquiera de los delitos previstos en los anteriores Artículos del
+Whoever hinders or interrupts the services referred to in the preceding paragraph or prevents or hinders their restoration shall be punished with imprisonment of three (3) to six (6) years.
 
-presente Título, si del hecho resulta muerte o lesiones de las comprendidas en el Artículo 135, la pena será de reclusión de seis a quince años, salvo que el delito cometido mereciere mayor pena conforme a otras disposiciones de este Código.
+#### ARTICULO 272. Whoever attacks a carrier of public correspondence to intercept or detain it, or to seize it or in any way render it useless shall incur imprisonment of two to six years.
 
-Si el hecho fuere culposo será sancionado con reclusión de seis meses a cuatro años, aumentándose esta pena en la mitad si resultare muerte o lesiones de las mencionadas en el párrafo precedente.
+#### ARTICULO 273. Imprisonment of six months to two years shall be imposed on whoever by any means harms the security or normal operation of an establishment or installation intended to distribute water, light, energy, heat or other good for public use to the public.
 
-#### ARTICULO 271. Quien destruya o dañe el servicio postal, telegráfico, telefónico,
+If the act results in harm, not only to the establishment or installation, but also to the public service, the imprisonment shall be two to six years.
 
-eléctrico, de radio u otro medio que sirva a las telecomunicaciones, será penado con reclusión de seis (6) a nueve (9) años.
+# TITULO IX
 
-Será sancionado con reclusión de tres (3) a seis (6) años quien entorpezca o interrumpa los servicios a que se refiere el párrafo anterior o impida o dificulte su restablecimiento.
+# DELITOS CONTRA LA FE PUBLICA
 
-#### ARTICULO 272. Incurrirá en reclusión de dos a seis años quien acometiere a un
+# CAPITULO I
 
-conductor de la correspondencia pública para interceptarla o detenerla, o para apoderarse de ella o de cualquier modo inutilizarla.
+FALSIFICACION DE MONEDA, BILLETES DE BANCO
 
-#### ARTICULO 273. Se impondrá reclusión de seis meses a dos años, a quien por cualquier
+Y TITULOS DE VALORES
 
-medio perjudicare la seguridad o el funcionamiento normal de un establecimiento o de una instalación destinada a distribuir al público agua, luz, energía, calor u otro bien de uso público.
+#### ARTICULO 274. Shall incur imprisonment of three to twelve years:
 
-Si del hecho resultare perjuicio, no sólo para el establecimiento o instalación, sino también para el servicio público, la reclusión será de dos a seis años.
+1) Whoever counterfeits or alters national or foreign currency inside or outside the country, that has legal or commercial tender.
 
-# TITLE IX
+2) Whoever knowingly introduces into the country counterfeit or altered currency that imitates that which has legal tender in the Republic.
 
-# CRIMES AGAINST PUBLIC FAITH
+3) Whoever, knowingly, acquires or receives counterfeit or altered coins and puts them into circulation in any manner.
 
-# CHAPTER I
+#### ARTICULO 275. Whoever clips legitimate coins or knowingly introduces into the country
 
-COUNTERFEITING OF CURRENCY, BANK NOTES
-
-AND SECURITIES
-
-#### ARTICLE 274. The following shall incur imprisonment of three to twelve years:
-
-1) Whoever counterfeits or alters national or foreign currency inside or outside the country, which has legal or commercial tender.
-
-2) Whoever knowingly introduces into the country counterfeited or altered currency that imitates that which has legal tender in the Republic.
-
-3) Whoever, knowingly, acquires or receives counterfeited or altered coins and puts them in circulation in any manner.
-
-#### ARTICLE 275. Whoever clips legitimate coins or knowingly introduces into the country
-
-clipped coins or puts them in circulation, shall be punished with imprisonment of five
+clipped coins or puts them into circulation, shall be punished with imprisonment of five
 
 (5) to eight (8) years.
 
-#### ARTICLE 276. Whoever having received in good faith false, altered or
+#### ARTICULO 276. Whoever having received in good faith counterfeit, altered or
 
-clipped coins puts them in circulation knowing they are illegitimate, shall be punished with imprisonment of three (3) to six (6) years.
+clipped coins puts them into circulation knowing they are illegitimate, shall be punished with imprisonment of three (3) to six (6) years.
 
-#### ARTICLE 277. For the purposes of the three preceding articles, the counterfeiting or alteration of
+#### ARTICULO 277. For the purposes of the three preceding articles, equated to the
 
-legally authorized bank notes, of titles and coupons of the national or municipal public debt, of money orders or warrants of the State or Municipal treasury and of titles, certificates or shares issued by banks or companies authorized to do so are deemed equivalent to the counterfeiting or alteration of coins.
+counterfeiting or alteration of currency is that of legally authorized banknotes, of securities and coupons of national or municipal public debt, of drafts or warrants of the State or Municipal Treasury and of securities, certificates or shares issued by banks or companies authorized for such purpose.
 
-#### ARTICLE 278. The counterfeiting, clipping or alteration of foreign coins or notes
+#### ARTICULO 278. The counterfeiting, clipping or alteration of foreign coins or banknotes
 
-that do not have legal tender in the Republic or of securities, public debt titles and other foreign credit instruments referred to in the preceding Article, shall be punished with imprisonment of four (4) to six (6) years in the case of Article 274; of three (3) to five (5) years in the case of Article 275 and of two (2) to four (4) years in the case of Article 276.
+that do not have legal tender in the Republic or of securities, public debt securities and other foreign credit documents to which the previous Article refers, shall be punished with imprisonment of four (4) to six (6) years in the case of Article 274; of three (3) to five (5) years in the case of Article 275 and of two (2) to four (4) years in the case of Article 276.
 
-#### ARTICLE 279. The public official or employee or the director, manager or administrator
+#### ARTICULO 279. The public official or employee or the director, manager or administrator
 
-of a bank or of a company who authorizes the manufacture or issue of coins or bank notes or any titles, certificates or bearer shares in amounts exceeding those authorized or under conditions different from those agreed or prescribed for the case, shall be punished with imprisonment of ten (10) to fifteen (15) years, plus a fine equal to three times the value of the operation in question.
+of a bank or a company who authorizes the manufacture or issuance of coins or banknotes or any securities, certificates or bearer shares in amounts greater than those authorized or under conditions different from those agreed upon or prescribed for the case, shall be punished with imprisonment of ten (10) to fifteen (15) years, plus a fine equal to three times the value of the operation in question.
 
-Public officials or employees and the others to which this Article refers shall also be punished with absolute disqualification from eight (8) to ten (10) years.
+Public officials or employees and others to whom this Article refers shall also be punished with absolute disqualification of eight (8) to ten (10) years.
 
-# CHAPTER II
+# CAPITULO II
 
-COUNTERFEITING OF SEALS, STAMPED PAPER
+FALSIFICACION DE SELLOS, PAPEL SELLADO
 
-AND OTHER OFFICIAL EFFECTS
+Y OTROS EFECTOS OFICIALES
 
-#### ARTICLE 280. The following shall be punished with imprisonment of one to five years:
+#### ARTICULO 280. Shall be punished with imprisonment of one to five years:
 
 1) Whoever counterfeits official seals.
 
-2) Whoever counterfeits stamped paper, postage stamps, telegraph stamps, revenue stamps or any other class of stamped or sealed effects, whose issue is reserved to the State or its institutions, intended for the collection of taxes, duties or services. In these cases, as in those included in the following articles, the fraudulent printing or use of the true seal shall be considered counterfeiting.
+2) Whoever counterfeits stamped paper, postage stamps, telegraph stamps, revenue stamps or any other class of sealed or stamped instruments, whose issuance is reserved to the State or its institutions, that have as their object the collection of taxes, duties or services. In these cases, as in those included in following articles, the fraudulent printing or use of the genuine seal shall be considered counterfeiting.
 
-3) Whoever sells counterfeit fiscal species or under conditions that make their use and circulation illicit.
+3) Whoever sells counterfeit revenue stamps or under conditions that make their use and circulation illicit.
 
-#### ARTICLE 281. Imprisonment of six months to three years shall be imposed:
+#### ARTICULO 281. Shall be imposed imprisonment of six months to three years:
 
-1) On whoever counterfeits marks, countersigns or signatures used in public offices to verify weights or measures or identify any object.
+1) To whoever counterfeits marks, countersigns or signatures that are used in public offices to verify weights or measures or identify any object.
 
-2) On whoever applies legitimate seals, marks or countersigns of official use to objects, works or articles other than those to which they should be applied.
+2) To whoever applies legitimate seals, marks or countersigns of official use to objects, works or items other than those to which they should be applied.
 
-#### ARTICLE 282. Whoever causes to disappear from the seals, stamps, marks or countersigns of official use
+#### ARTICULO 282. Shall be punished with imprisonment of two (2) to five (5) years whoever causes
 
-referred to in the preceding Articles, the sign or mark placed by the authorities to denote that it has already been used or that it was rendered unusable for circulation or sale, shall be punished with imprisonment of two (2) to five (5) years.
+to disappear from seals, stamps, marks or countersigns of official use to which the previous Articles refer, the sign or mark placed by the authorities to denote that it has already been used or that it was invalidated for its circulation or sale.
 
-The same penalty shall be incurred by whoever, knowingly, offers for sale the adulterated seals, stamps, marks or countersigns or uses them or delivers them to another person to use them or gives rise to their being able to be used.
+Shall incur the same penalty whoever, knowingly, puts up for sale the adulterated seals, stamps, marks or countersigns or uses them or delivers to another person to use them or gives rise to them being able to be used.
 
-#### ARTICLE 283. When the person responsible for any of the crimes included in the
+#### ARTICULO 283. When the person responsible for any of the crimes included in the
 
-preceding articles is a public official or employee and commits the act by abusing his position, he shall be imposed, in addition, absolute disqualification from two to ten years.
+preceding articles is a public official or employee and commits the act by abusing his position, shall be imposed upon him, in addition, absolute disqualification of two to ten years.
 
-# CHAPTER III
+# CAPITULO III
 
-COUNTERFEITING OF DOCUMENTS IN GENERAL
+FALSIFICACION DE DOCUMENTOS EN GENERAL
 
-#### ARTICLE 284. Whoever makes in whole or in part a false public document or alters a true one, in a manner
+#### ARTICULO 284. Shall be punished with imprisonment of three to nine years, whoever makes in
 
-that may result in damage, by executing any of the following acts, shall be punished with imprisonment of three to nine years:
+whole or in part a false public document or alters a genuine one, in a manner that may result in harm, by executing any of the following acts:
 
-- 1) Counterfeiting or forging handwriting, signature or rubric.
-- 2) Assuming in an act the intervention of persons who have not had it.
-- 3) Attributing to those who have intervened in it, declarations or statements different from those they would have made.
+- 1) Forging or feigning handwriting, signature or flourish.
+- 2) Supposing in an act the intervention of persons who have not had it.
+- 3) Attributing to those who have intervened in it, declarations or statements different from those they have made.
 - 4) Failing to tell the truth in the narration of the facts.
 - 5) Altering the true dates and amounts.
-- 6) Making in a true document any alteration or insertion that changes its meaning.
-- 7) Giving a copy in authentic form of a supposed document or stating in it something contrary or different from that contained in the true original.
-- 8) Unduly inserting any writing in a protocol, register or official book.
+- 6) Making in a genuine document any alteration or interpolation that varies its meaning.
+- 7) Giving a copy in authentic form of a supposed document or manifesting in it something contrary or different from that which the true original contains.
+- 8) Unduly inserting any writing in an official protocol, register or book.
 - 9) Destroying, mutilating, suppressing or concealing a document.
 
-The religious minister who commits any of the acts included in the preceding numerals, with respect to acts or ecclesiastical documents that may produce effects on the status of persons or in the civil order, shall also incur the penalty provided in the first paragraph of this article.
+Shall also incur the penalty indicated in the first paragraph of this article, the religious minister who commits any of the acts included in the previous numerals, with respect to records or ecclesiastical documents that may produce effects on the status of persons or in the civil order.
 
-#### ARTICLE 285. Whoever to the detriment of a third party or with intent to cause it commits in
+#### ARTICULO 285. Whoever to the detriment of a third party or with intent to cause it commits in
 
 a private document any of the falsifications designated in the preceding article, shall be punished with imprisonment of six months to three years.
 
-#### ARTICLE 286. The official or employee of the telecommunications service who
+#### ARTICULO 286. The official or employee of the telecommunications service who
 
-suppresses or falsifies a telegraphic dispatch, shall incur the penalty of imprisonment of one to two years.
+suppresses or falsifies a telegraph message, shall incur the penalty of imprisonment of one to two years.
 
-Whoever makes use of the false dispatch with intent for profit or intent to harm another, shall be punished as the author of the falsification.
+Whoever makes use of the false message with intent to profit or intent to harm another, shall be punished as the author of the falsification.
 
-#### ARTICLE 287. Whoever counterfeits lottery tickets or tickets or those used
+#### ARTICULO 287. Whoever counterfeits lottery tickets or vouchers or those used
 
-for raffles or by transportation companies, public spectacles or other similar entities and puts them in circulation or takes advantage of them personally or benefits another person, and whoever knowing that they are counterfeit puts them in circulation, shall be punished with imprisonment of three (3) to six (6) years, plus a fine of one hundred thousand (L.100,000.00) to two hundred thousand lempiras (L.200,000.00).
+for raffles or by transport companies, public spectacles or other analogous entities and puts them into circulation or takes advantage of them personally or benefits another person, and whoever knowing they are counterfeit puts them into circulation, shall be punished with imprisonment of three (3) to six (6) years, plus a fine of one hundred thousand (L.100,000.00) to two hundred thousand lempiras (L.200,000.00).
 
-#### ARTICLE 288. The physician who issues a certificate or statement containing false information
+#### ARTICULO 288. Shall be punished with imprisonment of three (3) to six (6) years and a fine of ten
 
-about the existence or non-existence, present or past, of any disease or injury, even if no damage results therefrom, shall be punished with imprisonment of three (3) to six (6) years and a fine of ten thousand (L.10,000.00) to twenty thousand lempiras (L.20,000.00).
+thousand (L.10,000.00) to twenty thousand lempiras (L.20,000.00) to the doctor who issues a certificate or attestation that contains false information about the existence or non-existence, present or past, of any illness or injury, even if no harm results therefrom.
 
-The penalty shall be doubled when as a consequence of the false certificate or statement a healthy person is confined or detained in a psychiatric treatment center, hospital or other similar establishment; it serves to obtain undue benefits from social security or other equivalent services or to achieve the release from prison of a person or evade the action of justice. The same penalty shall be applied to whoever requests the false certificate or statement.
+The penalty shall be doubled when as a consequence of the false certificate or attestation a healthy person is confined or detained in a psychiatric treatment center, hospital or other analogous establishment; serves to obtain undue benefits from social security or from other equivalent services or to achieve the release from prison of a person or evade the action of justice. The same penalty shall be applied to whoever requests the false certificate or attestation.
 
-#### ARTICLE 289. Whoever, knowingly, makes use of a document false in whole or in
+#### ARTICULO 289. Whoever, knowingly, makes use of a document false in whole or in
 
 part shall be punished as if he were the author of the falsification.
 
-#### ARTICLE 290. When any of the crimes provided for in this Chapter is committed
+#### ARTICULO 290. When any of the crimes provided for in this Chapter is committed
 
-by a public official or employee with abuse of his position, the guilty party shall suffer, in addition, absolute disqualification from two to ten years.
+by a public official or employee with abuse of his position, the guilty party shall suffer, in addition, absolute disqualification of two to ten years.
 
 #### ARTICULO 291.
 
-Whoever manufactures, imports or keeps in their possession machinery or equipment, instruments or materials intended to commit any of the falsifications set forth in this Title shall be punished with imprisonment of three (3) to six (6) years.
+Whoever manufactures, imports, or keeps in their possession machinery or equipment, instruments or materials intended to commit any of the falsifications set forth in this Title shall be sanctioned with imprisonment of three (3) to six (6) years.
 
 # CAPITULO IV
 
 USURPATION OF FUNCTIONS AND TITLES AND IMPROPER USE
 
-OF NAME, UNIFORMS, INSIGNIA AND DECORATIONS
+OF NAMES, UNIFORMS, INSIGNIA AND DECORATIONS
 
-#### ARTICULO 292. Whoever without title or legitimate cause exercises acts proper to an
+#### ARTICULO 292. Whoever without legitimate title or cause exercises acts proper to an
 
-authority or official attributing official character to themselves, shall be punished with two to three years of imprisonment.
+authority or official by attributing official character to themselves shall be sanctioned with two to three years of imprisonment.
 
 #### ARTICULO 293. Whoever improperly attributes to themselves an academic title or degree, exercises a
 
-profession or maintains an office, clinic, law firm, laboratory or premises for the purpose of offering academic, professional or technical services without having the legally required authorization from a public or private entity, shall be punished with imprisonment of three
+profession or maintains an office, clinic, law firm, laboratory or premises for the purpose of offering academic, professional or technical services without having the legally required authorization from a public or private entity, shall be sanctioned with imprisonment of three
 
 (3) to six (6) years.
 
@@ -2231,11 +2065,11 @@ profession or maintains an office, clinic, law firm, laboratory or premises for 
 
 (L.50,000.00):
 
-- 1) Whoever usurps the functions proper to a minister of a religious cult that has followers in Honduras;
+- 1) Whoever usurps the functions proper to the minister of a religious cult that has proselytes in Honduras;
 - 2) The public official who, abusing their office, attributes to any person a title, rank or name that does not belong to them;
 - 3) Whoever publicly or improperly uses a uniform proper to a public office they do not hold or insignia or decorations that have not been legally granted to them.
 
-Whoever publicly uses a false name with the purpose of concealing a crime, evading a penalty or causing harm, shall be subject to imprisonment of two (2) to five (5) years.
+Whoever publicly uses an assumed name for the purpose of concealing any crime, evading a penalty or causing any harm shall be imposed imprisonment of two (2) to five (5) years.
 
 # TITULO X
 
@@ -2243,7 +2077,7 @@ Whoever publicly uses a false name with the purpose of concealing a crime, evadi
 
 #### ARTICULO 295. Whoever maliciously and as the sole consequence of their acts endangers
 
-the national economy or public credit, shall be punished with imprisonment of three
+the national economy or public credit shall be sanctioned with imprisonment of three
 
 (3) to six (6) years and a fine of twenty thousand (L.20,000.00) to fifty thousand lempiras
 
@@ -2251,38 +2085,38 @@ the national economy or public credit, shall be punished with imprisonment of th
 
 #### ARTICULO 296. Whoever destroys raw materials, agricultural or industrial products or
 
-instruments of production with the purpose of causing damage to the country's economy or to consumers, shall be punished with imprisonment of two (2) to five (5) years and a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00). If the damage is serious, the penalties indicated shall be doubled.
+instruments of production with the purpose of causing damage to the country's economy or to consumers shall be sanctioned with imprisonment of two (2) to five (5) years and a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00). If the damage were serious, the prescribed penalties shall be doubled.
 
-#### ARTICULO 297. Whoever fraudulently causes in the market or in the trade or securities
+#### ARTICULO 297. Whoever fraudulently causes in the market or in commerce or securities exchanges
 
-exchanges an increase or decrease in wages or in the price of foodstuffs, goods, merchandise, shares, securities, currencies or other effects, shall be punished with imprisonment of three (3) to six (6) years and a fine of twenty-five thousand
+an increase or decrease in wages or in the price of foodstuffs, goods, merchandise, shares, securities, currencies or other effects shall be sanctioned with imprisonment of three (3) to six (6) years and a fine of twenty-five thousand
 
 (L.25,000.00) to fifty thousand Lempiras (L.50,000.00).
 
-If the crime is committed by public officials or employees, exchange or stock agents or commercial brokers, the above penalties shall be increased by one-third.
+If the crime is committed by public officials or employees, exchange or stock agents or commercial brokers, the previous penalties shall be increased by one-third.
 
-#### ARTICULO 298. (REPEALED)
+#### ARTICULO 298. (DEROGADO)
 
-#### ARTICULO 299. Whoever commits any of the following shall be punished with imprisonment of three (3) to five (5) years and a fine of
+#### ARTICULO 299. Whoever does the following shall be sanctioned with imprisonment of three (3) to five (5) years and a fine of
 
 fifty thousand (L.50,000.00) to one hundred thousand Lempiras (L.100,000.00):
 
-- 1) Hoards items used in the construction industry with the purpose of causing an increase in prices;
-- 2) Through improper acts or procedures obstructs free competition in the production and marketing of goods or the practice of public tenders or auctions;
-- 3) Performs acts of unfair competition, according to the rules established by the Commercial Code, other special laws or international agreements;
-- 4) Exports articles of basic necessity or basic raw materials, without permission from the competent authority when required, if this produces scarcity or shortage.
+- 1) Hoards articles used in the construction industry with the purpose of provoking an increase in prices;
+- 2) Through improper acts or procedures obstructs free competition in the production and marketing of merchandise or the practice of public bidding or auctions;
+- 3) Executes acts of unfair competition, according to the rules established by the Code of Commerce, other special laws or international agreements;
+- 4) Exports articles of basic necessity or basic raw materials without permission from the competent authority when required, if this produces scarcity or high prices.
 
-The public official who, knowing that scarcity or shortage of certain articles of basic necessity or basic raw materials may occur, issues the permit and as a consequence thereof scarcity or shortage actually occurs shall incur the same penalty;
+The public official who, knowing that scarcity or high prices of certain articles of basic necessity or basic raw materials may be produced, extends the permission and as a consequence thereof the scarcity or high prices are effectively produced shall incur the same penalty;
 
-5) Being duly authorized by the Central Bank of Honduras to conduct transactions in foreign currency, conducts them in contravention of legal provisions or those issued by said bank;
+5) Being duly authorized by the Central Bank of Honduras to conduct transactions in foreign currency, does so in contravention of legal provisions or those issued by the latter;
 
-6) Not being part of the institutions of the National Financial System or even being part of such System, carries out operations for which it is not authorized by law; except for those foundations or non-profit organizations that strengthen micro and small enterprises; and,
+6) Not being part of the institutions of the National Financial System or even being part of such System, performs operations for which they are not authorized by law; excepting those foundations or non-profit organizations that strengthen micro and small enterprises; and,
 
-7) Refuses to comply with the pecuniary sanctions established by the Law on Income of Foreign Currency from Exports contained in Decree 108-90 of September 20, 1990 and its amendments. In addition to the sanction provided for in this Article, violators shall be subject to confiscation of the objects or effects of the crime where applicable. The corresponding amounts shall enter the General Treasury of the Republic or the Institution of the National Financial System that the Secretariat of State in the Office of Finance has authorized for such purpose.
+7) Whoever refuses to comply with the pecuniary sanctions established by the Law on Income of Foreign Currency from Exports contained in Decree 108-90 of September 20, 1990 and its amendments. In addition to the sanction contemplated in this Article, violators in cases where appropriate shall become subject to the confiscation of the objects or proceeds of the crime. The corresponding values shall be deposited into the General Treasury of the Republic or into the Institution of the National Financial System that the Secretariat of State in the Office of Finance has authorized for such purpose.
 
-#### ARTICULO 300. (REPEALED)
+#### ARTICULO 300. (DEROGADO)
 
-#### ARTICULO 301. (REPEALED)
+#### ARTICULO 301. (DEROGADO)
 
 # TITULO XI
 
@@ -2292,85 +2126,87 @@ The public official who, knowing that scarcity or shortage of certain articles o
 
 TREASON
 
-#### ARTICULO 302. Whoever performs acts that directly tend to undermine the territorial integrity of the Republic, subject it totally or partially to foreign rule, compromise its sovereignty or threaten the unity of the State commits the crime of treason and shall be punished with imprisonment of fifteen to twenty years.
+#### ARTICULO 302. Whoever commits the crime of treason and executes acts that tend directly to undermine the territorial integrity of the Republic, subject it totally or partially to foreign dominion, compromise its sovereignty or attack the unity of the State shall be punished with the penalty of imprisonment
+
+of fifteen to twenty years.
 
 #### ARTICULO 303. The Honduran, even if they have lost their nationality, or the foreigner who
 
-owes allegiance to Honduras by reason of their employment or public function, who takes part in an act of military hostility against the nation, or enters the service of the foreign enemy in the event of armed conflict, shall incur ten to fifteen years of imprisonment.
+owes obedience to Honduras by reason of their public employment or function, who takes part in an act of military hostility against the nation, or places themselves in the service of the foreign enemy in the event of armed conflict, shall incur ten to fifteen years of imprisonment.
 
-If it concerns a foreigner who does not owe special allegiance to the country by reason of their employment or public function, the sanction shall be reduced by half.
+If it were a foreigner who does not owe special obedience to the country by reason of their public employment or function, the sanction shall be reduced by half.
 
 #### ARTICULO 304. In the case referred to in the preceding article, the penalty shall be fifteen to
 
-twenty years of imprisonment if as a consequence of the services rendered to the enemy, any part of the national territory, body of troops, depot of war material, supplies and provisions, or any other element indispensable for the defense of the State falls into the enemy's power, or if the arms of the Republic suffer defeat.
+twenty years of imprisonment if as a consequence of the services rendered to the enemy, any part of the national territory, body of troops, deposit of war materiel, provisions and foodstuffs, or any other element indispensable for the defense of the State falls into the enemy's power, or if the arms of the Republic suffer defeat.
 
 #### ARTICULO 305. The Honduran, even if they have lost their nationality, or the foreigner who
 
-owes allegiance to Honduras by reason of their employment or public function, who with the purpose of provoking aggression or hostilities against Honduras from one or more nations, performs acts that directly tend toward that end, shall suffer imprisonment of ten to fifteen years.
+owes obedience to Honduras by reason of their public employment or function, who with the purpose of provoking aggression or hostilities against Honduras from one or more nations, executes acts that tend directly to that end, shall suffer imprisonment of ten to fifteen years.
 
-If the aggression or hostilities from a foreign State or States actually occur, the penalty shall be fifteen to twenty years of imprisonment.
+If aggression or hostilities from a foreign State or States are actually produced, the penalty shall be fifteen to twenty years of imprisonment.
 
 The final paragraph of Article 303 shall be applicable where appropriate.
 
-#### ARTICULO 306. Whoever, entrusted by the Honduran Government to deal with State affairs with
+#### ARTICULO 306. Whoever, being charged by the Honduran Government with dealing with matters of
 
-a foreign government or with persons or groups from another country, acts disloyally in the exercise of their mandate, shall incur five to ten years of imprisonment.
+State with a foreign government or with persons or groups from another country, acts disloyally in the exercise of their mandate, shall incur five to ten years of imprisonment.
 
-#### ARTICULO 307. Whoever reveals political, diplomatic or military secrets relating to
+#### ARTICULO 307. Whoever reveals political, diplomatic or military secrets concerning
 
-the security of the State, whether by communicating or publishing documents, drawings, plans or other data relating to military material, fortifications or operations or any other matter essential for the defense of national interests, or by facilitating their disclosure in another manner, shall incur imprisonment of four (4) to seven (7) years, a fine of one hundred thousand (L.100,000.00) to five hundred thousand Lempiras (L.500,000.00), plus absolute disqualification for double the time of the imprisonment.
+the security of the State, whether by communicating or publishing documents, drawings, plans or other data relating to materiel, fortifications or military operations or any other matter essential to the defense of national interests, or by otherwise facilitating their disclosure, shall incur imprisonment of four (4) to seven (7) years, a fine of one hundred thousand (L.100,000.00) to five hundred thousand Lempiras (L.500,000.00), plus absolute disqualification for twice the duration of the imprisonment.
 
-If the secrets are revealed to a foreign government or its agents or subjects, the imprisonment shall be five (5) to eight (8) years, the fine equal to double the previous one and the disqualification equal to double the duration of the imprisonment sentence. If the revelation of secrets is made to a State that is at war with Honduras, or to its agents or subjects, the penalty shall be ten (10) to fifteen (15) years of imprisonment, the fine equal to triple that established in the first paragraph of this Article and absolute disqualification equal to double the time of the imprisonment.
+If the secrets are revealed to a foreign government or its agents or subjects, the imprisonment shall be five (5) to eight (8) years, the fine equal to double the foregoing and the disqualification equal to twice the duration of the imprisonment sentence. If the revelation of secrets is made to a State that is at war with Honduras, or to its agents or subjects, the penalty shall be ten (10) to fifteen (15) years of imprisonment, the fine equal to triple that established in the first paragraph of this Article and absolute disqualification equal to twice the duration of the imprisonment.
 
-The previous penalties shall be increased by one third if the responsible party had known the secrets by virtue of their character as a public official or employee or had used violence or fraud to obtain such knowledge.
+The foregoing penalties shall be increased by one third if the offender had learned of the secrets by virtue of his or her status as a public official or employee or had used violence or fraud to obtain such knowledge.
 
-#### ARTICULO 308. Whoever without being duly authorized draws up plans of
+#### ARTICULO 308. Whoever without being duly authorized draws plans of
 
-fortifications, barracks, ships, arsenals, roads or military works intended for the defense of the country or whoever with such purpose enters clandestinely or fraudulently into places whose access is prohibited by military authorities, shall be sanctioned with imprisonment of three (3) to six (6) years and a fine of one hundred thousand (L.100,000.00) to two hundred thousand lempiras
+fortifications, barracks, ships, arsenals, roads or military works intended for the defense of the country or whoever for such purpose enters clandestinely or fraudulently into places whose access is prohibited by military authorities, shall be sanctioned with imprisonment of three (3) to six (6) years and a fine of one hundred thousand (L.100,000.00) to two hundred thousand lempiras
 
 (L.200,00.00).
 
-#### ARTICULO 309. Whoever destroys or removes the landmarks, buoys or signs that mark the
+#### ARTICULO 309. Whoever destroys or removes the boundary markers, buoys or signs that mark the
 
 national borders shall be sanctioned with imprisonment of three (3) to six (6) years and a fine of one hundred thousand (L.100,000.00) to two hundred thousand Lempiras (L.200,000.00).
 
-If as a consequence of the destruction or removal of the landmarks, buoys or border signs Honduras becomes involved in any conflict, or if such destruction or removal takes place during a war with a bordering State, the previous penalties shall be doubled.
+If as a consequence of the destruction or removal of the boundary markers, buoys or border signs Honduras becomes involved in any conflict, or if such destruction or removal occurs during a war with a bordering State, the foregoing penalties shall be doubled.
 
 #### ARTICULO 310. Whoever during an armed conflict with a foreign country induces
 
 Honduran troops or officers to desert or to serve the enemy, or puts into practice any other means to achieve that end, shall be sanctioned with imprisonment of six (6) to ten
 
-(10) years, a fine of two hundred thousand (L.200,000.00) to five hundred thousand Lempiras (L.500,000.00) and absolute disqualification for double the time of the imprisonment.
+(10) years, a fine of two hundred thousand (L.200,000.00) to five hundred thousand Lempiras (L.500,000.00) and absolute disqualification for twice the duration of the imprisonment.
 
-#### ARTICULO 310-A. The crimes of treason to the Homeland typified in Articles 2 and 19 of
+#### ARTICULO 310-A. The crimes of treason against the Nation defined in Articles 2 and 19 of
 
 the Constitution of the Republic shall be sanctioned with the penalty of imprisonment of fifteen
 
 (15) to twenty (20) years.
 
-#### ARTICULO 310-B. Honduran nationality may only be acquired in the form prescribed
+#### ARTICULO 310-B. Honduran nationality may only be acquired in the manner prescribed
 
-by the Constitution of the Republic and International Agreements or Treaties. Whoever grants it following different procedures shall commit the crime of treason to the homeland and shall be sanctioned with the penalty provided in the previous Article.
+by the Constitution of the Republic and International Conventions or Treaties. Whoever grants it following different procedures shall commit the crime of treason against the nation and shall be sanctioned with the penalty provided in the preceding Article.
 
-#### ARTICULO 311. The attempt of any of the crimes included in the previous Articles
+#### ARTICULO 311. The attempt of any of the crimes included in the
 
-shall be punished as if it were a consummated crime. The conspiracy to commit any of said crimes shall be sanctioned with the penalty of the consummated crime reduced by two thirds. The proposition shall be sanctioned with the same penalty reduced by five sixths. Withdrawal from the conspiracy or proposition exempts from all penalty if notice is given to the authority or its circumstances are brought to its knowledge before the execution of the crime has begun.
+preceding Articles shall be punished as if it were a consummated crime. The conspiracy to commit any of said crimes shall be sanctioned with the penalty for the consummated crime reduced by two thirds. The proposition shall be sanctioned with the same penalty reduced by five sixths. Desistance from the conspiracy or proposition exempts from all penalty if notice is given to the authority or its circumstances are brought to its knowledge before having begun the execution of the crime.
 
-If the responsible party effectively achieves the proposed purpose when the consummation of the crime does not require that such purpose be achieved, the corresponding penalty shall be increased by one third.
+If the offender actually achieves the proposed objective when the consummation of the crime does not require that said objective be achieved, the corresponding penalty shall be increased by one third.
 
 # CAPITULO II
 
-# CRIMES THAT COMPROMISE PEACE, EXTERNAL SECURITY
+# DELITOS QUE COMPROMETEN AL PAZ, LA SEGURIDAD EXTERIOR
 
-OR THE DIGNITY OF THE NATION
+# O LA DIGNIDAD DE LA NACION
 
-#### ARTICULO 312. Whoever commits any of the crimes provided in the previous chapter,
+#### ARTICULO 312. Whoever commits any of the crimes provided for in the
 
-against a State allied with Honduras in war or armed conflict against a common enemy, shall incur the respective penalty reduced by one third.
+preceding chapter, against a State allied with Honduras in war or armed conflict against a common enemy, shall incur the respective penalty reduced by one third.
 
-#### ARTICULO 313. Whoever provokes the rupture of relations of Honduras with another
+#### ARTICULO 313. Whoever provokes the rupture of Honduras's relations with another
 
-State giving rise to the imminence of a warlike conflict or to Hondurans suffering affronts or reprisals in their persons or their property, shall be sanctioned with imprisonment of four (4) to seven (7) years, a fine of one hundred thousand (L.100,000.00) to three hundred thousand Lempiras (L.300,000.00) and absolute disqualification for double the time of the imprisonment. If war results from the rupture of relations, the penalty shall be eight (8) to twelve (12) years, a fine equal to double the previous one and absolute disqualification equal to double the time of the imprisonment.
+State giving rise to the imminence of a military conflict or to Hondurans suffering vexations or reprisals in their persons or property, shall be sanctioned with imprisonment of four (4) to seven (7) years, a fine of one hundred thousand (L.100,000.00) to three hundred thousand Lempiras (L.300,000.00) and absolute disqualification for twice the duration of the imprisonment. If war results from the rupture of relations, the penalty shall be eight (8) to twelve (12) years, a fine equal to double the foregoing and absolute disqualification equal to twice the duration of the imprisonment.
 
 #### ARTICULO 314. Whoever violates the truces or armistices agreed between the Republic and
 
@@ -2378,54 +2214,54 @@ another State or between the armed forces of both countries, or duly issued safe
 
 #### ARTICULO 315. Whoever outrages any of the national symbols shall be sanctioned with
 
-imprisonment of two (2) to four (4) years, a fine of fifty thousand (L.50,000.00) to one hundred thousand Lempiras (L.100,000.00) and special disqualification for double the time of the imprisonment.
+imprisonment of two (2) to four (4) years, a fine of fifty thousand (L.50,000.00) to one hundred thousand Lempiras (L.100,000.00) and special disqualification for twice the duration of the imprisonment.
 
 #### ARTICULO 316. Whoever violates the immunity of a foreign Head of State or of a
 
-diplomatic agent accredited before the government of Honduras shall be sanctioned with imprisonment of two (2) to five (5) years.
+diplomatic agent accredited to the government of Honduras shall be sanctioned with imprisonment of two (2) to five (5) years.
 
-#### ARTICULO 317. Whoever recruits troops in Honduras for the service of a foreign nation,
+#### ARTICULO 317. Whoever recruits
 
-whatever the objective proposed, shall be sanctioned with three to six years of imprisonment.
+troops in Honduras for the service of a foreign nation, whatever the purpose intended, shall be sanctioned with three to six years of imprisonment.
 
 The same penalty shall be incurred by those who use the national territory to invade or attack another nation.
 
 # CAPITULO III
 
-# CRIMES AGAINST THE LAW OF NATIONS
+# DELITOS CONTRA EL DERECHO DE GENTES
 
-#### ARTICULO 318. Whoever kills a foreign Head of State or Head of Government,
+#### ARTICULO 318. Whoever causes the death of a foreign Head of State or Head of Government,
 
 who is in Honduras in an official capacity, shall be sanctioned with imprisonment of thirty
 
 (30) to deprivation of liberty for life.
 
-#### ARTICULO 319. Whoever, with the purpose of destroying totally or partially a national
+#### ARTICULO 319. Whoever, with the purpose of destroying totally or partially a national, ethnic or religious group, performs any of the following acts, shall be sanctioned with imprisonment of sixteen (16) to twenty (20) years plus
 
-ethnic or religious group, performs any of the following acts, shall be sanctioned with imprisonment of sixteen (16) to twenty (20) years plus absolute disqualification for equal time:
+absolute disqualification for an equal period:
 
-- 1) Killing any member of the group;
+- 1) Causing the death of any member of the group;
 - 2) Seriously injuring the physical or mental integrity of any of the members of the group;
-- 3) Subjecting the group to conditions of existence likely to produce its physical destruction or cause it serious moral harm;
+- 3) Subjecting the group to conditions of existence likely to bring about its physical destruction or cause it serious moral harm;
 - 4) Adopting measures aimed at preventing the birth of children within the group; or
-- 5) Compulsively transferring minors under eighteen (18) years of age from one group to another.
+- 5) Compulsorily transferring children under eighteen (18) years of age from one group to another.
 
 The imprisonment shall not be less than twenty (20) years when those responsible for the crime of genocide are civil or military public officials or employees.
 
-The proposition and the conspiracy shall be punished with imprisonment of eight (8) to twelve (12) years; direct instigation shall be sanctioned with the penalty applicable to the author and indirect instigation shall be punished with imprisonment of five (5) to eight (8) years.
+Proposition and conspiracy shall be punished with imprisonment of eight (8) to twelve (12) years; direct incitement shall be sanctioned with the penalty applicable to the perpetrator and indirect incitement shall be punished with imprisonment of five (5) to eight (8) years.
 
-#### ARTICULO 320. Shall be sanctioned as a pirate, with imprisonment of five (5) to ten (10)
+#### ARTICULO 320. Whoever shall be punished as a pirate, with imprisonment of five (5) to ten (10)
 
 years:
 
-- 1) Whoever without political purposes violently or under threat seizes aircraft or public transport vehicles; and
-- 2) Whoever in the territorial sea or in the rivers of the Republic seizes a ship or practices acts of violence or depredation against the vessel or against persons or things found therein.
+- 1) Whoever without political purposes seizes violently or under threat aircraft or public transport vehicles; and
+- 2) Whoever in the territorial sea or in the rivers of the Republic seizes a ship or practices acts of violence or depredation against the vessel or against the persons or things found therein.
 
-The provisions of this article shall be understood without prejudice to crimes resulting against life, bodily integrity, honesty, property and liberty, which shall be punished separately.
+The provisions of this article shall be understood without prejudice to the crimes that result against life, bodily integrity, honesty, property and freedom, which shall be punished separately.
 
-#### ARTICULO 321. Whoever makes another person the object of discrimination on grounds of sex, race, age, class, religion, partisan or political affiliation, suffering from any disability and any other harmful to human dignity shall be sanctioned with imprisonment of three (3) to five (5) years and a fine of
+#### ARTICULO 321. Whoever subjects another person to discrimination on grounds of sex, race, age, class, religion, party or political affiliation, suffering from any disability and any other harmful to human dignity shall be punished with imprisonment of three (3) to five (5) years and a fine of
 
-thirty thousand (L.30,000.00) to fifty thousand Lempiras (L.50,000.00). If the offender is a foreigner they shall be expelled from the national territory once the sentence is served.
+thirty thousand (L.30,000.00) to fifty thousand Lempiras (L.50,000.00). If the responsible party is a foreigner, they shall be expelled from the national territory once the sentence is served.
 
 # TITULO XII
 
@@ -2435,79 +2271,79 @@ thirty thousand (L.30,000.00) to fifty thousand Lempiras (L.50,000.00). If the o
 
 # CRIMES AGAINST HIGH OFFICIALS OF THE STATE
 
-#### ARTICULO 322. Whoever causes the death of the President of a Branch of the State, shall
+#### ARTICULO 322. Whoever causes the death of the President of a Branch of State, shall be
 
-be sanctioned with thirty (30) years to life imprisonment.
+punished with thirty (30) years to life imprisonment.
 
-#### ARTICULO 323. Whoever offends against the President of the Republic in their bodily integrity
+#### ARTICULO 323. Whoever harms the President of the Republic in their bodily integrity
 
-or liberty shall be punished with eight to twelve years of imprisonment.
+or in their freedom shall be punished with eight to twelve years of imprisonment.
 
 #### ARTICULO 324. Conspiracy to commit any of the crimes included in the
 
-preceding articles shall be sanctioned with two to six years of imprisonment; and the proposal, with one to three years.
+preceding articles shall be punished with two to six years of imprisonment; and the proposal, with one to three years.
 
 #### ARTICULO 325. The crimes dealt with in the three preceding articles committed
 
-against the Secretaries of State, Deputies to the National Congress and Justices of the Supreme Court of Justice, shall be sanctioned respectively with the penalties indicated in said articles, reduced by one-fifth.
+against the Secretaries of State, Deputies to the National Congress and Justices of the Supreme Court of Justice, shall be punished respectively with the penalties indicated in said articles, reduced by one-fifth.
 
-#### ARTICULO 326. Those who violently or with intimidation invade the place where
+#### ARTICULO 326. Whoever violently or with intimidation invades the place where
 
-the National Congress, the Supreme Court of Justice or the Council of Ministers is convened, shall be punished with imprisonment of six months to three years.
+the National Congress, the Supreme Court of Justice or the Council of Ministers is meeting, shall be punished with imprisonment of six months to three years.
 
-#### ARTICULO 327. Shall incur imprisonment of six months to two years.
+#### ARTICULO 327. Shall incur imprisonment of six months to two years:
 
 1) Those who violently or with intimidation invade the premises where the office of a Secretary of State is established.
 
-2) Those who restrict or in any way place obstacles to the freedom of the Ministers convened in Council.
+2) Those who restrict or in any way place obstacles to the freedom of the Ministers assembled in Council.
 
-3) Those who employ force or serious intimidation to prevent a Minister from attending their office or the Council of Ministers.
+3) Those who use force or serious intimidation, to prevent a Minister from attending their office or the Council of Ministers.
 
 # CAPITULO II
 
 # CRIMES AGAINST THE FORM OF GOVERNMENT
 
-#### ARTICULO 328. Commit crimes against the form of Government and shall be sanctioned with
+#### ARTICULO 328. Those who commit crimes against the form of Government and shall be punished with
 
 imprisonment of six to twelve years, those who execute acts directly aimed at achieving by force, or outside legal means, any of the following purposes:
 
 - 1) To replace the republican, democratic and representative Government with any other form of Government.
-- 2) To alter the constitution of any of the Branches of the State, Legislative, Executive or Judicial, or attack their independence.
-- 3) To divest in whole or in part the Congress, the Executive Branch or the Supreme Court of Justice, of the prerogatives and powers attributed to them by the Constitution.
-- 4) To change the legitimate order of succession to the Presidency, or deprive the President's successor of the powers granted by the Constitution.
+- 2) To alter the constitution of any of the Branches of State, Legislative, Executive or Judicial, or attack their independence.
+- 3) To deprive in whole or in part the Congress, the Executive Branch or the Supreme Court of Justice, of the prerogatives and powers attributed to them by the Constitution.
+- 4) To vary the legitimate order of succession to the Presidency, or deprive the successor of the President of the powers granted by the Constitution.
 - 5) To deprive the Council of Ministers or the person in charge of the Executive Branch, of the power to provisionally govern the State in the cases provided for in the Constitution.
 
-#### ARTICULO 329. When the perpetrators of these crimes are officials they shall
+#### ARTICULO 329. When the perpetrators of these crimes are officials they shall be
 
-be sanctioned, in addition, with absolute disqualification for six to twelve years.
+punished, in addition, with absolute disqualification from six to twelve years.
 
-#### ARTICULO 330. Whoever having exercised under any title the Presidency of the Republic, promotes or executes acts violating the constitutional article that prohibits them from exercising again
+#### ARTICULO 330. Whoever having exercised under any title the Presidency of the Republic, promotes or executes acts in violation of the constitutional article that prohibits them from
 
-the Presidency of the Republic or performing again said position under any title, shall be sanctioned with imprisonment of six to ten years.
+exercising again the Presidency of the Republic or holding said office again under any title, shall be punished with imprisonment of six to ten years.
 
 Those who directly support them or propose to reform said article shall incur the same penalty.
 
-When the perpetrators of these crimes are officials they shall be sanctioned in addition with absolute disqualification for ten years counted from the date of the violation or its attempted reform.
+When the perpetrators of these crimes are officials they shall be punished in addition with absolute disqualification for ten years counted from the date of the violation or its attempted reform.
 
 # CAPITULO III
 
-# CRIMES COMMITTED BY PRIVATE INDIVIDUALS, EXCEEDING IN THE
+# CRIMES COMMITTED BY PRIVATE INDIVIDUALS, EXCEEDING THE
 
 EXERCISE OF THE RIGHTS GUARANTEED TO THEM BY THE CONSTITUTION
 
-#### ARTICULO 331. Those who convene or direct in an unlawful manner any meeting or demonstration shall be sanctioned with imprisonment of two (2) to four (4) years and a fine of
+#### ARTICULO 331. Those who unlawfully convene or lead any meeting or demonstration shall be punished with imprisonment of two (2) to four (4) years and a fine of
 
-thirty thousand Lempiras (L.30,000.00) to sixty thousand Lempiras (L.60,000.00). All those meetings attended by persons with weapons, explosive devices or blunt objects or otherwise dangerous, for the purpose of committing a crime, shall have the character of unlawful.
+thirty thousand Lempiras (L.30,000.00) to sixty thousand Lempiras (L.60,000.00). All those meetings attended by persons with weapons, explosive devices or blunt objects or in any other way dangerous, with the purpose of committing a crime, shall have the character of unlawful.
 
-Attendees of an unlawful meeting or demonstration who carry weapons, devices, explosives or blunt objects or otherwise dangerous, shall be sanctioned with the same penalty as those who convene or direct them. Mere attendees shall be sanctioned with half of the foregoing penalties.
+Attendees at an unlawful meeting or demonstration who carry weapons, devices, explosives or blunt objects or in any other way dangerous, shall be punished with the same penalty as those who convene or lead them. Mere attendees shall be punished with half of the aforementioned penalties.
 
-Persons who on the occasion of the holding of an unlawful meeting or demonstration commit acts of violence against the authority, its agents, persons or public or private property, shall be sanctioned with the penalty provided in the first paragraph of this Article, without prejudice to those corresponding to other crimes committed. Those who on their own initiative attend a lawful meeting or demonstration, carrying weapons, explosive devices or blunt objects or otherwise dangerous for the purpose of committing a crime, shall be sanctioned with the same penalty applicable to those who convene or direct an unlawful meeting or demonstration.
+Persons who on the occasion of the holding of an unlawful meeting or demonstration carry out acts of violence against the authority, its agents, persons or public or private properties, shall be punished with the penalty provided in the first paragraph of this Article, without prejudice to those corresponding to the other crimes committed. Those who on their own initiative attend a lawful meeting or demonstration, carrying weapons, explosive devices or blunt objects or in any other way dangerous with the purpose of committing a crime, shall be punished with the same penalty applicable to those who convene or lead an unlawful meeting or demonstration.
 
-#### ARTICULO 332. The founders, ringleaders or leaders of gangs or unlawful groups shall be sanctioned with three (3) to six (6) years of imprisonment and a fine of one
+#### ARTICULO 332. The founders, ringleaders or leaders of gangs or unlawful groups shall be punished with three (3) to six (6) years of imprisonment and a fine of one
 
-hundred thousand (L.100,000.00) to two hundred thousand Lempiras (L.200,000.00). The other members shall be sanctioned with the same penalties reduced by one-third.
+hundred thousand (L.100,000.00) to two hundred thousand Lempiras (L.200,000.00). The other members shall be punished with the same penalties reduced by one-third.
 
-Whoever is found carrying national or war weapons without the corresponding authorization or permit shall be sanctioned with imprisonment of three (3) to five (5) years and a fine of five thousand (L.5,000.00) to ten thousand Lempiras (L.10,000.00) and confiscation. Whoever carries a commercial weapon without the proper permit shall have it confiscated. Confiscated weapons shall be delivered to the national police after an inventory is prepared for that purpose.
+Whoever is found carrying national or war weapons without corresponding authorization or permit shall be punished with imprisonment of three (3) to five (5) years and a fine of five thousand (L.5,000.00) to ten thousand Lempiras (L.10,000.00) and confiscation. Whoever carries a commercial weapon without the proper permit shall have it confiscated. The confiscated weapons shall be delivered to the national police after an inventory is drawn up for that purpose.
 
 # CAPITULO IV
 
@@ -2519,60 +2355,54 @@ THE RIGHTS GUARANTEED BY THE CONSTITUTION
 
 fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) shall be applied to the official or public employee who:
 
-- 1) Detains or holds incommunicado illegally a person or does not give immediate compliance to the writ of habeas corpus issued by competent authority;
-- 2) Does not timely order the release of a detainee when legally appropriate or who retains them after having received the order for their release;
-- 3) Makes victims of vexations or illegal coercion the persons entrusted to their custody;
+- 1) Illegally detains or holds incommunicado a person or does not immediately comply with the writ of habeas corpus issued by competent authority;
+- 2) Does not timely order the release of a detainee when legally appropriate or who retains them after having received the order of release;
+- 3) Makes victims of harassment or illegal pressure to persons entrusted to their custody;
 - 4) Does not process or resolve within the legal terms a petition for habeas corpus or amparo or by any means obstructs its processing; and,
 - 5) Orders, executes or consents to the expatriation of a Honduran.
 
-#### ARTICLE 334. With the penalties provided in the previous Article, public
+#### ARTICLE 334. With the penalties provided in the preceding Article, public officials or employees who commit any of the following acts shall be sanctioned:
 
-officials or employees who commit any of the following acts shall be sanctioned:
-
-- 1) Retain, conceal, destroy or violate postal, telegraphic, facsimile or any other type of correspondence;
-- 2) Illegally restrict a person's freedom of movement within the national territory;
-- 3) Force a person to change their domicile, except by order of a competent judge;
-- 4) Force an individual to provide their personal services without legal compensation, except by judicial order;
-- 5) Force a person to join an association dedicated to the execution of illegal acts.
-- 6) Prevent or suspend a legally authorized meeting;
-- 7) Prevent or hinder the free circulation of a printed matter whose authors or editors have fulfilled the legal requirements for its publication and sale;
-- 8) Deprive a person of their books and publications of a scientific, philosophical, political or artistic nature or any other printed matter with the intention of restricting or preventing the free circulation of ideas; and,
-- 9) Impose on prisoners or sentenced persons sanctions, deprivations or regulations not provided for or authorized by law or that exceed them.
+- 1) They retain, conceal, destroy or violate postal, telegraphic, facsimile or any other class of correspondence;
+- 2) They illegally restrict the freedom of movement of a person within the national territory;
+- 3) They compel a person to change domicile, except by sentence of a competent judge;
+- 4) They compel a private individual to provide personal services without legal remuneration, except by judicial sentence;
+- 5) They compel a person to become part of an association dedicated to the execution of illicit acts.
+- 6) They prevent or suspend a legally authorized meeting;
+- 7) They prevent or hinder the free circulation of a printed material whose authors or publishers have fulfilled the legal requirements for its publication and sale;
+- 8) They deprive a person of their books and publications of a scientific, philosophical, political or artistic nature or of any other printed materials with the intention of restricting or preventing the free circulation of ideas; and,
+- 9) They impose on prisoners or sentenced persons sanctions, deprivations or regulations not provided for or authorized by law or that exceed the same.
 
 # CHAPTER V
 
 TERRORISM
 
-#### ARTICLE 335. Those who, for political purposes, attack the security of the State by
+#### ARTICLE 335. Those who, for political purposes, attempt against the security of the State by executing any of the following acts commit the crime of terrorism:
 
-executing any of the following acts commit the crime of terrorism:
+- 1) Being part of the crew of a civil or military aircraft, national or foreign, that is flying over Honduran territory or whose destination is an airport of the Republic, or that is located at any of these, they rise up against the commander or captain thereof, taking control or seizing its cargo;
+- 2) They assault and seize a civil or military aircraft, national or foreign, diverting it from its destination, taking it from the place where it is located or holding it against the wishes of its owner, commander or captain or forcing any of them to execute acts against their will;
+- 3) They manufacture, possess, trade or transport without the proper legal authorization, firearms, explosives, detonators, flammable products and communications equipment, clothing, uniforms and any other material or equipment for exclusive use of the Armed Forces of Honduras;
+- 4) They perform acts intended to damage, deteriorate, harm or destroy the physical facilities of a productive company or sabotage its operation;
+- 5) They plan, organize, coordinate or participate in the kidnapping or illegal detention of one or more persons;
+- 6) They form gangs, bands or armed groups that invade or assault towns, hospitals, health centers, banking, financial or insurance institutions, commercial centers or workplaces, temples and other similar places or take or obstruct highways or other public roads;
+- 7) They form gangs, bands or armed groups that exercise violence against persons or seize by means of threats property of any kind or compel their owners, possessors, administrators or guardians to deliver them or collect periodic sums of money or valuables under the pretext of guaranteeing, defending or causing the life or rights of one or more persons to be respected;
+- 8) They damage property of others through the use of bombs, explosives, chemical or flammable substances or other analogous means;
+- 9) They compel another person to deliver, send, deposit or place at their disposal goods, money or other valuable objects, or documents capable of producing legal effects, by means of threats or violence or by impersonating a public authority or simulating an order from the same; and,
+- 10) They compel another person, by any of the means provided in the preceding paragraph, to sign or destroy documents or negotiable instruments in their possession.
 
-- 1) Being part of the crew of a civil or military aircraft, national or foreign, that is flying over Honduran territory or whose destination is an airport of the Republic, or that is located at one of these, they mutiny against the commander or captain thereof, taking its control or seizing its cargo;
-- 2) Assault and seize a civil or military aircraft, national or foreign, diverting it from its destination, taking it from the place where it is located or retaining it against the wishes of its owner, commander or captain or forcing any of them to execute acts against their will;
-- 3) Manufacture, possess, trade or transport without proper legal authorization, firearms, explosives, detonators, flammable products and communication equipment, clothing, uniforms and any other material or equipment for exclusive use of the Armed Forces of Honduras;
-- 4) Perform acts that have the purpose of damaging, deteriorating, harming or destroying the physical facilities of a productive company or sabotaging its operation;
-- 5) Plan, organize, coordinate or participate in the kidnapping or illegal detention of one or more persons;
-- 6) Form bands, gangs or armed groups that invade or assault towns, hospitals, health centers, banking, financial or insurance institutions, shopping or work centers, temples and other similar places or take or obstruct highways or other public roads;
-- 7) Form bands, gangs or armed groups that exercise violence against persons or seize through threats property of any kind or force their owners, possessors, administrators or guardians to deliver them or collect periodic sums of money or securities under the pretext of guaranteeing, defending or ensuring respect for the life or rights of one or more persons;
-- 8) Damage the property of others through the use of bombs, explosives, chemical or flammable substances or other similar means;
-- 9) Force another person to deliver, send, deposit or place at their disposal property, money or other valuable objects, or documents capable of producing legal effects, by means of threats or violence or by impersonating a public authority or simulating an order thereof; and,
-- 10) Force another person, by any of the means provided in the previous paragraph, to sign or destroy documents or securities in their possession.
-
-The crime of terrorism shall be punished with imprisonment of fifteen (15) to twenty (20) years and absolute disqualification for the same period. The attempt, in the cases referred to in paragraphs 1) and 2) of this Article, shall be punished with the indicated penalty reduced by one quarter.
+The crime of terrorism shall be punished with imprisonment of fifteen (15) to twenty (20) years and absolute disqualification for the same period of time. The attempt, in the cases referred to in paragraphs 1) and 2) of this Article, shall be punished with the indicated penalty reduced by one quarter.
 
 # CHAPTER VI
 
 REBELLION
 
-#### ARTICLE 336. Those who rise up in arms to overthrow the legally constituted
-
-government or to change or suspend in whole or in part the existing constitutional regime with regard to the formation, operation or renewal of public powers are guilty of rebellion.
+#### ARTICLE 336. Those who rise up in arms to overthrow the legally constituted government or to change or suspend in whole or in part the existing constitutional regime regarding the formation, functioning or renewal of public powers are guilty of rebellion.
 
 The promoters, leaders or ringleaders of the crime of rebellion shall be punished with imprisonment of ten (10) to fifteen (15) years, a fine of one hundred thousand (L.100,000.00) to two hundred thousand Lempiras (L.200,000.00) and absolute disqualification for the duration of the imprisonment.
 
 Those who, by designation of the rebels, perform administrative or jurisdictional functions, shall suffer the same penalties reduced by one third.
 
-The mere executors of the rebellion shall incur imprisonment of three (3) to six (6) years, plus a fine of thirty thousand (L.30,000.00) to fifty thousand Lempiras (L.50,000.00), if there has been combat between the rebel force and the public force loyal to the government or the former has caused havoc to private property, of the State or its institutions, if it has destroyed or interrupted any public service, exercised serious violence against persons, or demanded contributions or diverted public funds from their legitimate use; and the penalty of imprisonment of three (3) to five (5) years, plus a fine of ten thousand (L.10,000.00) to thirty thousand Lempiras (L.30,000.00) when such circumstances do not occur.
+The mere executors of the rebellion shall incur imprisonment of three (3) to six (6) years, plus a fine of thirty thousand (L.30,000.00) to fifty thousand Lempiras (L.50,000.00), if there has been combat between the rebel force and the public force loyal to the government or the former has caused damage to private property, of the State or its institutions, if it has destroyed or interrupted any public service, exercised serious violence against persons, or demanded contributions or diverted public funds from their legitimate investment; and the penalty of imprisonment of three (3) to five (5) years, plus a fine of ten thousand (L.10,000.00) to thirty thousand Lempiras (L.30,000.00) when such circumstances do not concur.
 
 The proposal and conspiracy to commit the crime of rebellion shall be punished with imprisonment of two (2) to four (4) years, plus a fine of five thousand (L.5,000.00) to ten thousand Lempiras (L.10,000.00).
 
@@ -2580,347 +2410,447 @@ The proposal and conspiracy to commit the crime of rebellion shall be punished w
 
 SEDITION
 
-#### ARTICLE 337. Those who, without being included in the crime of rebellion, rise up
+#### ARTICLE 337. Those who, without being included in the crime of rebellion, rise up publicly and tumultuously to achieve by force or outside legal channels any of the following purposes are guilty of sedition:
 
-publicly and riotously to achieve by force or outside legal channels any of the following purposes are guilty of sedition:
-
-- 1) Prevent the holding of elections for national, departmental or municipal authorities;
-- 2) Prevent legitimately elected or appointed officials from taking office;
-- 3) Prevent any authority from the free exercise of its functions or the fulfillment of its resolutions;
-- 4) Prevent the approval, sanction, promulgation, publication or execution of any law;
-- 5) Carry out any act of hatred or revenge against individuals or against servants of the State or against their property with political or social purposes; or
-- 6) Break into penal centers or attack the custodians of prisoners, either to rescue or to mistreat them.
+- 1) To prevent the holding of elections for national, departmental or municipal authorities;
+- 2) To prevent legitimately elected or appointed officials from taking possession of their offices;
+- 3) To prevent any authority from the free exercise of its functions or the fulfillment of its resolutions;
+- 4) To prevent the approval, sanction, promulgation, publication or execution of any law;
+- 5) To perform any act of hatred or revenge against private individuals or against State servants or against their property with political or social purpose; or
+- 6) To break into penal centers or attack custodians of prisoners, either to rescue or to mistreat them.
 
 Those guilty of sedition shall be punished with imprisonment of five (5) to ten (10) years, a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and absolute disqualification for the duration of the imprisonment, if they act as instigators, ringleaders or leaders, and with imprisonment of three (3) to six (6) years and a fine of twenty-five thousand (L.25,000.00) to fifty thousand lempiras (L.50,000.00) if they are mere executors.
 
-#### ARTICLE 338. The proposal and conspiracy to commit the crime of sedition shall be
-
-punished with imprisonment of one (1) to three (3) years and a fine of three thousand (L.3,000.00) to six thousand lempiras (L.6,000.00).
+#### ARTICLE 338. The proposal and conspiracy to commit the crime of sedition shall be punished with imprisonment of one (1) to three (3) years and a fine of three thousand (L.3,000.00) to six thousand lempiras (L.6,000.00).
 
 # CHAPTER VIII
 
-PROVISIONS COMMON TO THE TWO PRECEDING CHAPTERS
+COMMON PROVISIONS TO THE TWO PRECEDING CHAPTERS
 
-#### ARTICLE 339. When the rebels or seditionists dissolve or submit to the demand made to
+#### ARTICLE 339. When the rebels or seditionists disband or submit to the summons made to that effect by the legitimate authority, the mere executors of any of those crimes are exempt from punishment, if they are not public employees.
 
-them for that purpose by the legitimate authority, the mere executors of any of those crimes are exempt from punishment, if they are not public employees.
+#### ARTICLE 340. Those who publicly incite formally or directly to rebellion or
 
-#### ARTICULO 340. Those who publicly incite formally or directly to a rebellion or
+sedition, communicate instructions or indicate the means to consummate said crimes, shall be sanctioned with imprisonment of one (1) to three (3) years and a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00) when those have not been attempted or consummated.
 
-sedition, communicate instructions or indicate the means to consummate said crimes, shall be punished with imprisonment of one (1) to three (3) years and a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00) when those have not been attempted or consummated.
+#### ARTICLE 341. Persons who, whether or not participating in a rebellion or sedition or who
 
-#### ARTICULO 341. Persons who, whether or not participating in a rebellion or sedition or who
+by reason thereof, commit other special crimes typified in this Code, shall be sanctioned in accordance with the provisions of the corresponding chapters.
 
-by reason thereof, commit other special crimes defined in this Code, shall be punished in accordance with what is established in the corresponding chapters.
-
-#### ARTICULO 342. When it is not possible to discover the perpetrators, the principal leaders
+#### ARTICLE 342. When it is not possible to discover the perpetrators, the principal leaders
 
 of the rebellion or sedition shall be punished as such.
 
-# CAPITULO IX.
+# CHAPTER IX.
 
-ATTACK
+ATTACK ON AUTHORITY
 
-#### ARTICULO 343. Commit attack:
+#### ARTICLE 343. Commit an attack on authority:
 
-1) Those who, without rising up publicly, use force or intimidation for any of the purposes indicated in the crimes of rebellion and sedition.
+1) Those who, without rising up publicly, employ force or intimidation for any of the purposes indicated in the crimes of rebellion and sedition.
 
-2) Those who attack the authority or its agents, or use force against them, or seriously intimidate them, or offer them serious resistance, while they are exercising the functions of their offices or by reason thereof.
+2) Those who attack the authority or its agents, or employ force against them, or intimidate them seriously, or offer serious resistance to them, while they are exercising the functions of their positions or by reason thereof.
 
-#### ARTICULO 344. The attacks covered in the preceding article shall be punished
+#### ARTICLE 344. The attacks on authority included in the preceding article shall be punished
 
 with the penalty of imprisonment of one to three years, provided that any of the following circumstances concur:
 
 - 1) If the aggression is carried out while armed.
-- 2) If the accused are officials.
+- 2) If the accused are public officials.
 - 3) If they lay hands on the authority.
 - 4) If as a consequence of the coercion, the authority has acceded to the demands of the accused.
 
-# TITULO XIII
+# TITLE XIII
 
-# CRIMES AGAINST PUBLIC ADMINISTRATION
+# CRIMES AGAINST THE PUBLIC ADMINISTRATION
 
-# CAPITULO I
+# CHAPTER I
 
 CONTEMPT
 
-#### ARTICULO 345. Imprisonment of two (2) to four (4) years shall be imposed on whoever
+#### ARTICLE 345. Whoever threatens, slanders, insults, offends or in any other manner
 
-threatens, slanders, injures, insults or in any other way offends in their dignity a public authority on the occasion of the exercise of their functions, whether in fact, orally or in writing.
+offends the dignity of a public authority by reason of the exercise of their functions, whether in fact, in word or in writing, shall be sanctioned with imprisonment of two (2) to four (4) years.
 
 If the offended party is the President of the Republic or any of the high officials referred to in Article 325 of this Code, the imprisonment shall be two (2) to five (5) years.
 
-# CAPITULO II
+# CHAPTER II
 
 DISOBEDIENCE
 
-#### ARTICULO 346. Whoever disobeys an authority by openly refusing to give
+#### ARTICLE 346. Whoever disobeys an authority by openly refusing to give due compliance
 
-due compliance to judgments, resolutions or orders issued within the limits of its jurisdiction and clothed with legal formalities, shall be punished with imprisonment of one (1) to three (3) years.
+to judgments, resolutions or orders issued within the limits of its competence and vested with legal formalities, shall be punished with imprisonment of one (1) to three (3) years.
 
-#### ARTICULO 347. The foreigner who, legally expelled from Honduras, enters again
+#### ARTICLE 347. The foreigner who, having been legally expelled from Honduras, enters
 
-the national territory violating the corresponding order, shall be punished with imprisonment of six (6) months to three (3) years and once the penalty is served shall be expelled from the country.
+the national territory again violating the corresponding order, shall be sanctioned with imprisonment of six (6) months to three (3) years and upon completion of the sentence shall be expelled from the country.
 
-#### ARTICULO 348. Whoever refuses or declines to perform a public office of popular election
+#### ARTICLE 348. Whoever refuses or declines to perform a public office of popular election
 
-without justified cause or after it has been dismissed by the competent authority, shall incur a fine of ten thousand (L.10,000.00) to thirty thousand lempiras
+without justified cause or after such cause has been dismissed by the competent authority, shall incur a fine of ten thousand (L.10,000.00) to thirty thousand lempiras
 
 (L.30,000.00).
 
-#### ARTICULO 348-A. The penalty provided in Article 348, above, plus imprisonment of six (6)
+#### ARTICLE 348-A. The penalty provided in Article 348, above, plus imprisonment of six (6)
 
-months to two (2) years, shall be imposed on whoever, legally summoned as an expert or witness, abstains without just cause from giving the respective statement or from appearing before the competent judge.
+months to two (2) years, shall be imposed on whoever, legally summoned as an expert or witness, abstains without just cause from rendering the respective statement or from appearing before the competent judge.
 
-# CAPITULO III
+# CHAPTER III
 
 ABUSE OF AUTHORITY AND VIOLATION
 
-OF THE DUTIES OF OFFICIALS
+OF THE DUTIES OF PUBLIC OFFICIALS
 
-#### ARTICULO 349. Shall be punished with imprisonment of three (3) to six (6) years and special
+#### ARTICLE 349. Shall be punished with imprisonment of three (3) to six (6) years and special
 
-disqualification for double the time that the imprisonment lasts, the public official or employee who:
+disqualification for twice the duration of the imprisonment, the public official or employee who:
 
-- 1) Refuses to give due compliance to orders, judgments, rulings, resolutions, agreements or decrees issued by judicial or administrative authorities within the limits of their respective jurisdictions and with legal formalities;
-- 2) Issues or executes orders, judgments, rulings, resolutions, agreements or decrees contrary to the Constitution of the Republic or to the laws or abstains from complying with what is provided by any of said legal systems;
-- 3) Omits, refuses or delays any act that must be executed in accordance with the duties of their office;
-- 4) When required by competent authority does not provide due cooperation for the effective administration of justice or of another public service. When the lack of cooperation consists of not complying through malice or negligence with an arrest warrant issued by competent authorities, the penalty shall be increased by one third; or
-- 5) Reveals or facilitates the revelation of a fact of which they have knowledge by reason of their office and which must remain secret. When the revelation is not of serious importance, the penalty shall be reduced by one sixth.
+- 1) Refuses to give due compliance to orders, judgments, rulings, resolutions, agreements or decrees issued by judicial or administrative authorities within the limits of their respective competences and with legal formalities;
+- 2) Issues or executes orders, judgments, rulings, resolutions, agreements or decrees contrary to the Constitution of the Republic or to the laws or abstains from complying with the provisions of any of said legal systems;
+- 3) Omits, refuses or delays any act that must be executed in accordance with the duties of their position;
+- 4) When required by competent authority does not provide due cooperation for the effective administration of justice or of another public service. When the lack of cooperation consists in not complying, through malice or negligence, with an arrest warrant issued by competent authorities, the penalty shall be increased by one third; or
+- 5) Reveals or facilitates the revelation of a fact of which they have knowledge by reason of their position and which must remain secret. When the revelation is not of serious significance, the penalty shall be reduced by one sixth.
 
-The same penalty shall apply to the officer or agent of the public force who refuses, omits or delays, without justified cause, the provision of assistance legally required by competent authority.
+The same penalty shall apply to the officer or agent of the police force who refuses, omits or delays, without justified cause, the provision of assistance legally required by competent authority.
 
-#### ARTICULO 350. Whoever begins to perform a public office or employment without having
+#### ARTICLE 350. Whoever begins to perform a public position or employment without having
 
-provided the bond required by law or without having made the sworn declaration of assets ordered by the Law against Illicit Enrichment of Public Servants or without having taken the corresponding oath of law, shall incur a fine equal to triple the monthly salary of the corresponding employee or official, without prejudice to the obligation to fulfill the legal requirements.
+rendered the bond required by law or without having made the sworn declaration of assets ordered by the Law against Illicit Enrichment of Public Servants or without having taken the corresponding oath of office, shall incur a fine equal to triple the monthly salary of the corresponding employee or official, without prejudice to the obligation to fulfill the legal requirements.
 
-The same sanction shall be incurred by the public official or employee who has made it possible for a subordinate to begin to perform the office or employment before having fulfilled any of the requirements indicated in the preceding paragraph.
+The same penalty shall be incurred by the public official or employee who has made it possible for a subordinate to begin to perform the position or employment before having complied with any of the requirements indicated in the preceding paragraph.
 
-#### ARTICULO 350-A. Whoever continues to perform an employment, commission or public office
+#### ARTICLE 350-A. Whoever continues to perform an employment, commission or public
 
-after they should cease in the same in accordance with the law, shall be punished with a fine of fifteen thousand (L.15,000.00) to twenty thousand lempiras (L.20,000.00) and special disqualification of one (1) year to two (2) years.
+position after they should cease in the same in accordance with the law, shall be sanctioned with a fine of fifteen thousand (L.15,000.00) to twenty thousand lempiras (L.20,000.00) and special disqualification of one (1) year to two (2) years.
 
-#### ARTICULO 351. The person responsible for any of the crimes referred to in the two
+#### ARTICLE 351. The person responsible for any of the crimes referred to in the two
 
-preceding Articles who has received salaries, wages, fees or emoluments by reason of the office or employment, whether before being able to perform it or after having been legally suspended, must return to the Treasury the sums received. If they do not do so, the restitution shall be commuted to imprisonment in the manner established for the fine.
+preceding Articles who has received salaries, wages, fees or emoluments by reason of the position or employment, either before being able to perform it or after having been legally suspended, must return to the Treasury the sums received. If they do not do so, the restitution shall be commuted to imprisonment in the manner established for fines.
 
-#### ARTICULO 352. The public official or employee who abandons their office without having
+#### ARTICLE 352. The public official or employee who abandons their position without
 
-their resignation accepted, shall be punished with a fine equal to the last three monthly salaries they have earned and with special disqualification for two (2) to four (4) years, if the abandonment causes damages to the State. If it does not cause such damages, the penalty shall be special disqualification of one (1) to two (2) years.
+having had their resignation accepted shall be sanctioned with a fine equal to the last three monthly salaries received and with special disqualification for two (2) to four (4) years, if the abandonment causes damages to the State. If it does not cause such damages, the penalty shall be special disqualification of one (1) to two (2) years.
 
-If the public official or employee abandons the office in order not to prosecute or punish any of the crimes against the existence and security of the State or against the internal security of the State, they shall be punished with imprisonment of four (4) to seven (7) years, plus special disqualification for double the time that the imprisonment lasts. If the sought purpose is not to prosecute or punish any other crime, they shall be punished with imprisonment of one (1) to three (3) years, plus special disqualification for double the time that the imprisonment lasts. The provisions of this Article shall not be applicable if within thirty (30) days following the date of submission of the resignation it has not been accepted or rejected.
+If the public official or employee abandons the position in order not to prosecute or punish any of the crimes against the existence and security of the State or against the internal security of the State, they shall be sanctioned with imprisonment of four (4) to seven (7) years, plus special disqualification for twice the duration of the imprisonment. If the purpose sought is not to prosecute or punish any other crime, they shall be sanctioned with imprisonment of one (1) to three (3) years, plus special disqualification for twice the duration of the imprisonment. The provisions of this Article shall not be applicable if within thirty (30) days following the date of submission of the resignation it has not been accepted or rejected.
 
-#### ARTICULO 353. A fine of five thousand (L.5,000.00) to ten thousand Lempiras
+#### ARTICLE 353. A fine of five thousand (L.5,000.00) to ten thousand Lempiras
 
-(L.10,000.00) and special disqualification of three (3) to six (6) years shall be imposed on the official or employee who, knowingly, detains, prosecutes or judges a public official who enjoys immunity without having previously exhausted the procedures established by law.
+(L.10,000.00) and special disqualification of three (3) to six (6) years shall be imposed on the official or employee who, knowingly, detains, prosecutes or tries a public official who enjoys immunity without having previously exhausted the procedures established by law.
 
-#### ARTICULO 354. A public official or employee who usurps functions proper to another
+#### ARTICULO 354. El funcionario o empleado público que usurpe funciones propias de otro
+
+The public official or employee who usurps functions proper to another
+
+cargo será sancionado con reclusión de dos (2) a cinco (5) años, más multa de cinco mil (L.5,000.00) a diez mil lempiras (L.10,000.00) e inhabilitación especial por el doble del tiempo que dure la reclusión.
 
 position shall be punished with imprisonment of two (2) to five (5) years, plus a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00) and special disqualification for double the time of the imprisonment.
 
-#### ARTICULO 355. An official who, legally required to recuse, continues acting
+#### ARTICULO 355. El funcionario que legalmente requerido de inhibición continúe actuando
+
+The official who, legally required to recuse themselves, continues acting
+
+antes de que quede resuelta la cuestión de competencia, será sancionado con multa de cinco mil (L.5,000.00) a diez mil lempiras (L.10,000.00).
 
 before the question of jurisdiction is resolved, shall be punished with a fine of five thousand (L.5,000.00) to ten thousand lempiras (L.10,000.00).
 
-#### ARTICULO 356. A public official or employee, civil or military, who directs orders or
+#### ARTICULO 356. El funcionario o empleado público, civil o militar, que dirija órdenes o
 
-demands or in any way interferes in causes, matters or business that are within the exclusive jurisdiction of a judicial authority, shall be punished with imprisonment of three
+The public official or employee, civil or military, who directs orders or
+
+intimaciones o de cualquier modo interfiera en las causas, asuntos o negocios que son de la exclusiva competencia de una autoridad judicial, será sancionado con reclusión de tres
+
+summons or in any way interferes in causes, matters or business that are of the exclusive jurisdiction of a judicial authority, shall be punished with imprisonment of three
+
+(3) a seis (6) años y multa una multa igual al triple del último sueldo percibido por el correspondiente funcionario o empleado público, civil o militar.
 
 (3) to six (6) years and a fine equal to triple the last salary received by the corresponding public official or employee, civil or military.
 
-#### ARTICULO 357. A public official or employee who, knowingly, proposes or appoints
+#### ARTICULO 357. El funcionario o empleado público que, a sabiendas, proponga o nombre
 
-to a public office or position persons who do not meet the requirements established by Law, shall be punished with a fine of twenty-five thousand (L.25,000.00) to fifty thousand lempiras (L.50,000.00) and special disqualification of one (1) to three (3) years.
+The public official or employee who, knowingly, proposes or appoints
+
+para un cargo o empleo público a personas que no reúnen los requisitos establecidos por la Ley, será penado con multa de veinticinco mil (L.25,000.00) a cincuenta mil lempiras (L.50,000.00) e inhabilitación especial de uno (1) a tres (3) años.
+
+for a public position or employment persons who do not meet the requirements established by Law, shall be punished with a fine of twenty-five thousand (L.25,000.00) to fifty thousand lempiras (L.50,000.00) and special disqualification of one (1) to three (3) years.
+
+Se exceptúan aquellos casos en los cuales el nombramiento tiene carácter interino y se hace en base a leyes especiales.
 
 Excepted are those cases in which the appointment is of an interim nature and is made based on special laws.
 
 # CAPITULO IV
 
+# CHAPTER IV
+
+VIOLACION DE SELLOS Y DOCUMENTOS
+
 VIOLATION OF SEALS AND DOCUMENTS
 
-#### ARTICULO 358. Whoever violates seals placed by a public official or employee to ensure
+#### ARTICULO 358. Se sancionará con reclusión de uno (1) a tres (3) años, más multa de
 
-the preservation, identity or privacy of the contents of a thing shall be punished with imprisonment of one (1) to three (3) years, plus a fine of fifty thousand (L.50,000.00) to seventy-five thousand lempiras (L.75,000.00).
+Whoever violates the seals placed by a public official or employee to ensure the preservation, identity or privacy of the contents of a thing shall be punished with imprisonment of one (1) to three (3) years, plus a fine of
 
-If the perpetrator is a public official or employee and has committed the act with abuse of office, in addition to the penalty provided in the preceding paragraph, he shall be punished with special disqualification for double the time of the imprisonment.
+cincuenta mil (L.50,000.00) a setenta y cinco mil lempiras (L.75,000.00), a quien viole los sellos puestos por un funcionario o empleado público para asegurar la conservación, la identidad o la privacidad del contenido de una cosa.
 
-If the act has been committed through the fault of a public official or employee, he shall be punished with a fine of twenty-five thousand (L.25,000.00) to fifty thousand lempiras
+fifty thousand (L.50,000.00) to seventy-five thousand lempiras (L.75,000.00).
+
+Si el autor fuere un funcionario o empleado público y hubiese cometido el hecho con abuso de su cargo, además de la pena prevista en el párrafo anterior se le sancionará con inhabilitación especial por el doble del tiempo que dure la reclusión.
+
+If the perpetrator were a public official or employee and had committed the act with abuse of their position, in addition to the penalty provided in the preceding paragraph they shall be punished with special disqualification for double the time of the imprisonment.
+
+Si el hecho se hubiese cometido por culpa de un funcionario o empleado público, se sancionará con multa de veinticinco mil (L.25,000.00) a cincuenta mil lempiras
+
+If the act had been committed through the fault of a public official or employee, they shall be punished with a fine of twenty-five thousand (L.25,000.00) to fifty thousand lempiras
 
 (L.50,000.00).
 
-#### ARTICULO 358-A. Whoever removes, conceals, destroys or renders useless records or documents
+(L.50,000.00).
 
-entrusted to the custody of a public official or another person in the interest of public service or objects intended to serve as evidence before a competent authority, shall be punished with imprisonment of three (3) to six (6) years.
+#### ARTICULO 358-A. Quien sustraiga, oculte, destruya o inutilice registros o documentos
 
-If the perpetrator of the act is the custodian himself, in addition to the preceding penalty, he shall be subject to absolute disqualification for double the time of the sentence. If the act is committed through the fault of the custodian, he shall be subject to a fine of ten thousand
+Whoever removes, conceals, destroys or renders useless records or documents
+
+confiados a la custodia de un funcionario público o de otra persona en interés del servicio público u objetos destinados a servir de prueba ante autoridad competente, se sancionará con reclusión de tres (3) a seis (6) años.
+
+entrusted to the custody of a public official or another person in the interest of the public service or objects intended to serve as evidence before a competent authority, shall be punished with imprisonment of three (3) to six (6) years.
+
+Si el autor del hecho fuere el mismo depositario, además de la pena anterior se le impondrá la de inhabilitación absoluta por el doble del tiempo que dure la condena. Si el hecho se comete por culpa del depositario, se le impondrá a éste multa de diez mil
+
+If the perpetrator of the act were the depositary themselves, in addition to the previous penalty they shall be imposed with absolute disqualification for double the time of the sentence. If the act is committed through the fault of the depositary, they shall be imposed with a fine of ten thousand
+
+(L10,000.00) a treinta mil lempiras (L.30,000.00).
 
 (L10,000.00) to thirty thousand lempiras (L.30,000.00).
 
-#### ARTICULO 359. A public official or employee who, not being covered by the
+#### ARTICULO 359. El funcionario o empleado público que, no estando comprendido en el
 
-preceding Article, opens or consents to the opening, without proper authorization, of closed or sealed papers or documents whose custody has been entrusted to him, shall be punished with imprisonment of one (1) to three (3) years.
+The public official or employee who, not being included in the
 
-#### ARTICULO 360. The penalties indicated in the three preceding articles are also applicable
+Artículo anterior, abra o consienta en que se abran, sin la debida autorización, papeles o documentos cerrados o sellados cuya custodia se le hubiera confiado, se sancionará con reclusión de uno (1) a tres (3) años.
 
-to ministers of any religion and to private individuals accidentally entrusted with the dispatch or custody of documents or papers by commission of the Government, or of officials to whom those have been entrusted by reason of their office.
+preceding Article, opens or consents to the opening, without due authorization, of papers or documents closed or sealed whose custody had been entrusted to them, shall be punished with imprisonment of one (1) to three (3) years.
+
+#### ARTICULO 360. Las penas señaladas en los tres artículos anteriores, son aplicables
+
+The penalties indicated in the three preceding articles are applicable
+
+también a los ministros de cualquier culto y a los particulares encargados accidentalmente del despacho o custodia de documentos o papeles por comisión del Gobierno, o de funcionarios a quienes hubieren sido confiados aquellos por razón de su cargo.
+
+also to ministers of any religion and to private individuals accidentally charged with the dispatch or custody of documents or papers by commission of the Government, or of officials to whom those had been entrusted by reason of their position.
 
 # CAPITULO V
 
+# CHAPTER V
+
+COHECHO
+
 BRIBERY
 
-#### ARTICULO 361. A public official or employee who solicits, receives or accepts, by himself or
+#### ARTICULO 361. El funcionario o empleado público que solicite, reciba o acepte, por sí o
 
-through another person, gifts, presents, offers, promises or any other undue advantage to execute an act contrary to his duties that constitutes a crime, shall be punished with imprisonment of five (5) to seven (7) years, plus absolute disqualification for double the time of the imprisonment, without prejudice to the penalty applicable to the crime committed by reason of the gift or promise.
+The public official or employee who solicits, receives or accepts, by themselves or
 
-#### ARTICULO 362. A public official who solicits, receives or accepts, directly or
+a través de otra persona, dádivas, presentes, ofrecimientos, promesas o cualquier otra ventaja indebida para ejecutar un acto contrario a sus deberes que sea constitutivo de delito, será sancionado con reclusión de cinco (5) a siete (7) años, más inhabilitación absoluta por el doble del tiempo que dure la reclusión, sin perjuicio de la pena aplicable al delito cometido en razón de la dádiva o promesa.
 
-indirectly, gifts, presents, offers, promises or any other undue advantage to perform an unjust act not constituting a crime relating to the exercise of his office, shall be punished with imprisonment of two (2) to five (5) years. If said act is not consummated, the offender shall be punished with imprisonment of one (1) to three (3) years. In both cases, absolute disqualification equal to double the time of the imprisonment shall be applied.
+through another person, gifts, presents, offers, promises or any other undue advantage to execute an act contrary to their duties that constitutes a crime, shall be punished with imprisonment of five (5) to seven (7) years, plus absolute disqualification for double the time of the imprisonment, without prejudice to the penalty applicable to the crime committed by reason of the gift or promise.
 
-#### ARTICULO 363. When the gift or present solicited, received or promised has as its object
+#### ARTICULO 362. El funcionario público que solicite, reciba o acepte, directa o
 
-that the public official or employee refrain from executing an act that he should perform in fulfillment of his legal obligations, the penalty shall be imprisonment of two
+The public official who solicits, receives or accepts, directly or
+
+indirectamente, dádivas, presentes, ofrecimientos, promesas o cualquier otra ventaja indebida para realizar un acto injusto no constitutivo de delito relativo al ejercicio de su cargo, será sancionado con reclusión de dos (2) a cinco (5) años. Si dicho acto no llega a consumarse, se sancionará al reo con reclusión de uno (1) a tres (3) años. En ambos casos se aplicará inhabilitación absoluta igual al doble del tiempo que dure la reclusión.
+
+indirectly, gifts, presents, offers, promises or any other undue advantage to perform an unjust act not constituting a crime related to the exercise of their position, shall be punished with imprisonment of two (2) to five (5) years. If said act is not consummated, the offender shall be punished with imprisonment of one (1) to three (3) years. In both cases absolute disqualification equal to double the time of the imprisonment shall be applied.
+
+#### ARTICULO 363. Cuando la dádiva o presente solicitado, recibido o prometido tuviere por
+
+When the gift or present solicited, received or promised has as its
+
+objeto que el funcionario o empleado público se abstenga de ejecutar un acto que debiera practicar en el cumplimiento de sus obligaciones legales, la pena será de reclusión de dos
+
+object that the public official or employee abstain from executing an act that they should perform in fulfillment of their legal obligations, the penalty shall be imprisonment of two
+
+(2) a cinco (5) años más inhabilitación especial igual al doble del tiempo que dure la reclusión.
 
 (2) to five (5) years plus special disqualification equal to double the time of the imprisonment.
 
-#### ARTICULO 364. The provisions of the three preceding articles shall apply to
+#### ARTICULO 364. Lo dispuesto en los tres artículos precedentes tendrá aplicación a los
+
+The provisions in the three preceding articles shall apply to
+
+árbitros, arbitradores, peritos o cualesquiera personas que desempeñen una función pública.
 
 arbitrators, arbiters, experts or any persons who perform a public function.
 
-#### ARTICULO 365. A public official or employee who accepts a gift or benefit of
+#### ARTICULO 365. El funcionario o empleado público que acepte un regalo o beneficio de
 
-any kind from a person who has any matter submitted to his knowledge, shall be punished with imprisonment of one (1) to four (4) years, plus special disqualification equal to double the time of the imprisonment.
+The public official or employee who accepts a gift or benefit of
 
-#### ARTICULO 366. Whoever with gifts, presents, offers or promises corrupts or
+cualquier clase de parte de quien tenga algún asunto sometido a su conocimiento, se sancionará con reclusión de uno (1) a cuatro (4) años, más inhabilitación especial igual al doble del tiempo que dure la reclusión.
 
-attempts to corrupt a public official or employee, shall be punished with the same penalties applicable to passive bribery, increased by two thirds.
+any kind from anyone who has any matter submitted to their knowledge, shall be punished with imprisonment of one (1) to four (4) years, plus special disqualification equal to double the time of the imprisonment.
+
+#### ARTICULO 366. Quien con dádivas, presentes, ofrecimientos o promesas corrompa o
+
+Whoever with gifts, presents, offers or promises corrupts or
+
+intente corromper a un funcionario o empleado público, será sancionado con las mismas penas aplicables al cohecho pasivo, aumentadas en dos tercios.
+
+attempts to corrupt a public official or employee, shall be punished with the same penalties applicable to passive bribery, increased by two-thirds.
+
+#### ARTICULO 367. (DEROGADO)
 
 #### ARTICULO 367. (REPEALED)
 
-#### ARTICULO 368. The gifts or presents referred to in the preceding Articles shall be
+#### ARTICULO 368. Las dádivas o presentes a que se refieren los Artículos anteriores serán
 
-confiscated and publicly delivered to the municipal corporation having jurisdiction in the place where the crime was committed for works of social interest.
+The gifts or presents referred to in the preceding Articles shall be
 
-#### ARTICULO 369. A judge who accepts a gift, a present, a promise or a loan
+decomisados y entregados públicamente a la corporación municipal que tenga jurisdicción en el lugar en que se cometió el delito para obras de interés social.
 
-to issue, delay or refrain from issuing a ruling, resolution or judgment in any matter of which he has knowledge, shall be punished with imprisonment of five (5) to seven (7) years, plus absolute disqualification for double the time of the imprisonment. The penalties provided in this Article and in the preceding ones of this Chapter shall be applicable, as the case may be, to whoever, being a member of a collegiate body or tribunal, votes in a certain sense due to bribery.
+confiscated and publicly delivered to the municipal corporation that has jurisdiction in the place where the crime was committed for works of social interest.
+
+#### ARTICULO 369. El juez que acepte una dádiva, un presente, una promesa o un préstamo
+
+The judge who accepts a gift, a present, a promise or a loan
+
+para dictar, demorar o abstenerse de dictar una providencia, resolución o fallo en cualquier asunto de que estuviere conociendo, será sancionado con reclusión de cinco (5) a siete (7) años, más inhabilitación absoluta por el doble del tiempo que dure la reclusión. Las penas previstas en este Artículo y en los precedentes de este Capítulo serán aplicables, según el caso, a quien siendo miembro de un órgano colegiado o tribunal, vote en un determinado sentido gracias al cohecho.
+
+to issue, delay or abstain from issuing a ruling, resolution or judgment in any matter of which they were cognizant, shall be punished with imprisonment of five (5) to seven (7) years, plus absolute disqualification for double the time of the imprisonment. The penalties provided in this Article and in the preceding ones of this Chapter shall be applicable, as the case may be, to whoever being a member of a collegiate body or tribunal, votes in a particular manner thanks to bribery.
 
 # CAPITULO V-A
 
-#### ARTICULO 369-A. A public official or employee who influences another public official or
+# CHAPTER V-A
 
-employee by taking advantage of the powers of his office or any other situation derived from his personal or hierarchical relationship with him or with another official or employee to obtain a resolution that may generate directly or indirectly an economic benefit or of any other nature for himself or for a third party, shall incur the penalties of imprisonment of four (4) to seven (7) years, plus a fine of one hundred thousand (L.100,000.00) to one hundred fifty thousand Lempiras (L.150,000.00) and absolute disqualification for double the time of the imprisonment. If he obtains the benefit sought, the imprisonment shall be six (6) to nine (9) years, the fine equal to double the benefit obtained and the disqualification from five (5) to eight (8) years.
+#### ARTICULO 369-A. El funcionario o empleado público que influya en otro funcionario o
 
-#### ARTICULO 369-B. A private individual who influences a public official or employee
+The public official or employee who influences another official or
 
-by taking advantage of any situation derived from his personal relationship with him or with another public official or employee to obtain a resolution that may generate, directly or indirectly, an economic benefit or of any other nature for himself or for a third party, shall be punished, as the case may be, with the penalties of imprisonment and fine established in the preceding Article.
+empleado público prevaliéndose de las facultades de su cargo o de cualquier otra situación derivada de su relación personal o jerárquica con éste o con otro funcionario o empleado para conseguir una resolución que le pueda generar directa o indirectamente un beneficio económico o de cualquier otra naturaleza para sí o para un tercero, incurrirá en las penas de reclusión de cuatro (4) a siete (7) años, más una multa de cien mil (L.100,000.00) a ciento cincuenta mil Lempiras (L.150,000.00) e inhabilitación absoluta por el doble del tiempo que dure la reclusión. Si obtiene el beneficio perseguido, la reclusión será de seis (6) a nueve (9) años, la multa igual al doble del beneficio obtenido y la inhabilitación de cinco (5) a ocho (8) años.
 
-#### ARTICLE 369-C. Those who, offering to carry out the conducts described in the
+public employee taking advantage of the powers of their position or any other situation derived from their personal or hierarchical relationship with them or with another official or employee to obtain a resolution that may generate directly or indirectly an economic benefit or of any other nature for themselves or for a third party, shall incur the penalties of imprisonment of four (4) to seven (7) years, plus a fine of one hundred thousand (L.100,000.00) to one hundred fifty thousand Lempiras (L.150,000.00) and absolute disqualification for double the time of the imprisonment. If they obtain the pursued benefit, the imprisonment shall be six (6) to nine (9) years, the fine equal to double the benefit obtained and the disqualification of five (5) to eight (8) years.
 
-previous Articles, solicit from third parties gifts, presents or any other remuneration or gratification, or accept offers or promises, shall be sanctioned with the penalty of imprisonment of three (3) to six (6) years plus a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00).
+#### ARTICULO 369-B. El particular que influya en un funcionario o empleado público
 
-In any of the scenarios referred to in this Article, the judicial authority shall also impose the suspension of the activities of the natural or legal person, organization or office, and the closure of its establishments or offices open to the public for a term of two (2) to four (4) years.
+The private individual who influences a public official or employee
 
-#### ARTICLE 369-D. In the cases provided for in this Chapter and in the previous one, gifts,
+prevaliéndose de cualquier situación derivada de su relación personal con éste o con otro funcionario o empleado público para conseguir una resolución que le pueda generar, directa o indirectamente, un beneficio económico o de cualquier otra naturaleza para sí o para un tercero, será sancionado, según los casos, con las penas de reclusión y multa establecidas en el Artículo anterior.
 
-presents, commissions or gifts shall be confiscated.
+taking advantage of any situation derived from their personal relationship with them or with another public official or employee to obtain a resolution that may generate, directly or indirectly, an economic benefit or of any other nature for themselves or for a third party, shall be punished, as the case may be, with the penalties of imprisonment and fine established in the preceding Article.
 
-# CHAPTER VI
+#### ARTICULO 369-C. Those who, offering to perform the conducts described in the
 
-EMBEZZLEMENT OF PUBLIC FUNDS
+previous Articles, solicit from third parties gifts, presents or any other remuneration or gratuity, or accept an offer or promise, shall be sanctioned with the penalty of imprisonment of three (3) to six (6) years plus a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00).
 
-#### ARTICLE 370. The public official or employee who appropriates funds, assets or
+In any of the cases referred to in this Article, the judicial authority shall also impose the suspension of the activities of the natural or legal person, organization or office and the closure of its establishments or offices open to the public for a term of two (2) to four (4) years.
 
-effects whose administration, collection or custody has been entrusted to him by reason of his position or who, without having been entrusted with them, intervenes in said acts for any reason, shall be punished with imprisonment of two (2) to five (5) years if the value thereof does not exceed one thousand lempiras (L.1,000.00) and from six (6) to twelve (12) years if it exceeds said amount, plus absolute disqualification for double the time of imprisonment.
+#### ARTICULO 369-D. In the cases provided for in this Chapter and in the previous one, the gifts,
 
-The provisions of this Article shall also apply to the directors of trade unions, peasant associative enterprises, cooperatives, patronages, charitable or sports associations and, in general, to all other similar civil entities.
+presents, commissions or gratuities shall be confiscated.
 
-#### ARTICLE 371. The public official or employee and the directors of the associations
+# CAPITULO VI
 
-referred to in the previous Article who negligently allow another person to appropriate the funds, assets or effects referred to in the same provision, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of two (2) to four (4) years.
+MISAPPROPRIATION OF PUBLIC FUNDS
 
-#### ARTICLE 372. The public official or employee who allocates the funds, assets or
+#### ARTICULO 370. The public official or employee who appropriates funds, property or
 
-effects he administers to a purpose different from that which corresponds to them and if thereby he does not cause damage to the patrimonial interests of the State, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of three (3) to five (5) years.
+effects whose administration, collection or custody has been entrusted to him by reason of his position or who without having been entrusted intervenes in said acts for any cause, shall be punished with imprisonment of two (2) to five (5) years if the value thereof does not exceed one thousand lempiras (L.1,000.00) and from six (6) to twelve (12) years if it exceeds said amount, plus absolute disqualification for twice the time the imprisonment lasts.
+
+The provisions of this Article shall also be applicable to the directors of unions, peasant associative enterprises, cooperatives, boards of trustees, charitable or sports associations and, in general, to all other similar civil entities.
+
+#### ARTICULO 371. The public official or employee and the directors of the associations
+
+referred to in the previous Article who negligently give rise to another person appropriating the funds, property or effects referred to in the same provision, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of two (2) to four (4) years.
+
+#### ARTICULO 372. The public official or employee who allocates the funds, property or
+
+effects that he administers to a purpose different from that which corresponds to them and if thereby he does not cause damage to the patrimonial interests of the State, shall be sanctioned with a fine of fifty thousand (L.50,000.00) to one hundred thousand lempiras (L.100,000.00) and special disqualification of three (3) to five (5) years.
 
 If he causes damage to said interests or hinders a public service, the fine shall be equal to one hundred percent (100%) of the value of the damage caused or of the expenses that the State must incur to normalize the corresponding public service, plus absolute disqualification of five (5) to eight (8) years. In no case shall the fine be less than that indicated in the preceding paragraph.
 
-#### ARTICLE 373. The public official or employee who, having available funds, unjustifiably delays a legally demandable payment, shall be sanctioned in the manner provided in the first paragraph of the previous
+#### ARTICULO 373. The public official or employee who, having available funds, unjustifiably
 
-Article.
+delays a legally demandable payment shall be sanctioned in the manner provided in the first paragraph of the previous Article.
 
-The same sanction shall be imposed on the public official or employee who, being legally required, refuses to deliver a sum of money or the funds, assets or effects that are under his administration or custody.
+The same sanction shall be imposed on the public official or employee who, legally required, refuses to deliver a sum of money or the funds, property or effects that are under his administration or custody.
 
-#### ARTICLE 373-A. The provisions of this Chapter shall be applicable to those who are
+#### ARTICULO 373-A. The provisions of this Chapter shall be applicable to those who are
 
-entrusted by any concept with the management of departmental or municipal funds, revenues or effects or that belong to an educational or charitable institution, as well as to the administrators or depositaries of funds seized, sequestered or deposited by a public authority even if they belong to private individuals.
+in charge by any concept of the management of funds, revenues or effects of departments or municipalities or that belong to an educational or charitable institution, as well as to the administrators or depositaries of funds seized, sequestered or deposited by a public authority even if they belong to private individuals.
 
-# CHAPTER VII
+# CAPITULO VII
 
-TRANSACTIONS INCOMPATIBLE WITH THE EXERCISE
+DEALINGS INCOMPATIBLE WITH THE EXERCISE
 
 OF PUBLIC FUNCTIONS
 
-#### ARTICLE 374. The public official or employee who directly or through another
+#### ARTICULO 374. The public official or employee who directly or through another
 
-person, or through simulated acts, has an interest, with intent of personal gain, in any contract or transaction in which he is participating by reason of his position, shall be sanctioned with imprisonment of three (3) to six (6) years and absolute disqualification for double the time of imprisonment.
+person, or by simulated acts, has an interest, with intent of personal profit, in any contract or transaction in which he is participating by reason of his position, shall be sanctioned with imprisonment of three (3) to six (6) years and absolute disqualification for twice the time the imprisonment lasts.
 
-The provisions of the preceding paragraph shall apply to experts and private accountants who have participated in the appraisal, partition or adjudication of property and to guardians or curators and to the trustees of a bankruptcy.
+The provisions of the preceding paragraph shall be applicable to expert appraisers and private accountants who have participated in the appraisal, partition or adjudication of property and to guardians or curators and to trustees of a bankruptcy.
 
-#### ARTICLE 375. The sanction established in the previous article shall apply to the official or
+#### ARTICULO 375. The sanction established in the previous article shall be applied to the official or
 
-employee who, with the purpose of profit, interposes his influence to obtain a resolution from any authority, or opinion that must be pronounced before it.
+employee who, with purpose of profit, interposes his influence to obtain a resolution from any authority, or opinion that must be pronounced before it.
 
-# CHAPTER VIII
+# CAPITULO VIII
 
 FRAUD AND ILLEGAL EXACTIONS
 
-#### ARTICLE 376. The public official or employee who by reason of his position participates
+#### ARTICULO 376. The public official or employee who by reason of his position participates
 
-in any legal act in which the State has an interest and agrees with any of the interested parties to defraud the Treasury or with that same purpose takes advantage of his position to favor a third party or to facilitate his personal participation, direct or indirect, in the benefits that such matters may produce or uses any other artifice with the same purpose, shall be sanctioned with imprisonment of six (6) to nine (9) years, plus absolute disqualification for double the time of imprisonment.
+in any legal act in which the State has an interest and reaches an agreement with any of the interested parties to defraud the Treasury or with that same purpose uses his position to favor a third party or to facilitate his personal participation, direct or indirect, in the benefits that such matters may produce or uses any other artifice with the same purpose, shall be sanctioned with imprisonment of six (6) to nine (9) years, plus absolute disqualification for twice the time the imprisonment lasts.
 
-#### ARTICLE 377. The public official or employee who demands payment of a tax or
+#### ARTICULO 377. The public official or employee who demands payment of a tax or
 
-tribute, contribution or fee knowing that it is illegal or who, it being legal, uses vexatious or burdensome means for its collection or payment or falsely invokes a judicial mandate or other legitimate authorization, shall be sanctioned with imprisonment of three (3) to five (5) years, plus special disqualification for double the time of imprisonment. The public official or employee who uses for his own benefit or that of third parties the exactions referred to in the previous paragraph, shall be sanctioned with imprisonment of four
+tribute, contribution or fee knowing that it is illegal or who, being legal, employs vexatious or burdensome means for its collection or charges or falsely invokes a judicial order or other legitimate authorization, shall be sanctioned with imprisonment of three (3) to five (5) years, plus special disqualification for twice the time the imprisonment lasts. The public official or employee who uses for his own benefit or that of third parties the exactions referred to in the previous paragraph, shall be sanctioned with imprisonment of four
 
-(4) to eight (8) years, plus absolute disqualification for a time equal to double that of imprisonment.
+(4) to eight (8) years, plus absolute disqualification for a time equal to twice that of the imprisonment.
 
-# CHAPTER IX
+# CAPITULO IX
 
-PERVERSION OF JUSTICE
+MALFEASANCE
 
-#### ARTICLE 378. The judge who with malice or awareness of the injustice renders a judgment contrary to the law to favor or harm a defendant in criminal matters, shall incur imprisonment of three (3) to nine (9) years, plus special
+#### ARTICULO 378. The judge who with malice or awareness of the injustice issues a sentence
 
-disqualification for double the time of imprisonment.
+contrary to law to favor or harm a defendant in criminal matters shall incur imprisonment of three (3) to nine (9) years, plus special disqualification for twice the time the imprisonment lasts.
 
-#### ARTICLE 379. The following shall be sanctioned with imprisonment of three (3) to five (5) years:
+#### ARTICULO 379. Shall be sanctioned with imprisonment of three (3) to five (5) years:
 
-1) The judge who with malice and true awareness of its injustice renders a judgment contrary to the law in a non-criminal trial; and,
+1) The judge who with malice and true awareness of its injustice issues a sentence contrary to law in a non-criminal trial; and,
 
-2) The official who with malice or awareness of the injustice renders a resolution, agreement or decree contrary to the law in purely administrative matters.
+2) The official who with malice or awareness of the injustice issues a resolution, agreement or decree contrary to law in purely administrative matters.
 
-#### ARTICLE 380. The following shall incur the penalty of special disqualification of three (3) to five (5)
+#### ARTICULO 380. Shall incur the penalty of special disqualification of three (3) to five (5)
 
 years:
 
-- 1) The Judge who refuses to render judgment alleging obscurity, insufficiency or silence of the law;
-- 2) The Judge who through negligence or inexcusable ignorance renders a manifestly illegal judgment; and,
-- 3) The administrative official who through negligence or inexcusable ignorance renders a manifestly illegal agreement or resolution, in a purely administrative matter.
+- 1) The Judge who refuses to rule under the pretext of obscurity, insufficiency or silence of the law;
+- 2) The Judge who by negligence or inexcusable ignorance issues a manifestly illegal sentence; and,
+- 3) The administrative official who by negligence or inexcusable ignorance issues a manifestly illegal agreement or resolution, in a merely administrative matter.
 
-#### ARTICLE 381. The notary, lawyer, licentiate in legal and social sciences or attorney who through abuse in the performance of his mandate or through negligence or inexcusable ignorance harms his client or discloses secrets thereof that he has learned due to the exercise of his profession, shall be sanctioned with imprisonment of two (2) to four (4) years, plus
+#### ARTICULO 381. Shall be sanctioned with imprisonment of two (2) to four (4) years, plus
 
-special disqualification for double the time of imprisonment.
+special disqualification for twice the time the imprisonment lasts, the notary, attorney, licentiate in juridical and social sciences or procurator who by abuse in the performance of his mandate or by negligence or inexcusable ignorance harms his client or discloses secrets thereof that he has learned due to the exercise of his profession.
 
-#### ARTICLE 382. The legal professional Attorney who has acted or is
+#### ARTICULO 382. The legal professional Procurator who has acted or is
 
-acting as attorney for a person and represents without the consent of the latter the opposing party or advises it in the same matter, shall be sanctioned with imprisonment of three (3) to five (5) years.
+acting as representative of a person and represents without his consent the opposing party or advises it in the same matter, shall be sanctioned with imprisonment of three (3) to five (5) years.
 
-# CHAPTER X
+# CAPITULO X
 
 DENIAL AND DELAY OF JUSTICE
 
-#### ARTICULO 383. A Judge who does not process a petition, lawsuit, accusation, complaint, or report filed in legal form or who maliciously or irresponsibly delays the administration of justice, shall be sanctioned with special disqualification from three (3) to six (6) years.
+#### ARTICULO 383. The Judge who does not give course to a request, petition, accusation, complaint or
 
-#### ARTICULO 384. A public official or employee who, failing the obligations of their position, does not adopt the necessary measures to achieve the detention and prosecution of a suspected offender, shall be sanctioned with a fine from thirty thousand (L.30,000.00) to sixty thousand Lempiras (L.60,000.00) and special disqualification from three (3) to six (6) years.
+report presented in legal form or who maliciously or irresponsibly delays the administration of justice, shall be sanctioned with special disqualification from three (3) to six
+
+(6) years.
+
+#### ARTICULO 384. The public official or employee who, failing the obligations of their
+
+office, does not adopt the necessary measures to achieve the detention and prosecution of a presumed offender, shall be sanctioned with a fine of thirty thousand (L.30,000.00) to sixty thousand Lempiras (L.60,000.00) and special disqualification from three (3) to six (6) years.
 
 # CAPITULO XI
 
@@ -2928,114 +2858,134 @@ FALSE TESTIMONY, FALSE ACCUSATION AND REPORT
 
 #### ARTICULO 385.
 
-A witness, expert, or interpreter who in their deposition, report, translation, or interpretation, made before competent authority, falsifies totally or partially the truth or conceals it, shall be sanctioned with imprisonment from three (3) to five (5) years.
+The witness, expert or interpreter who in their deposition, report, translation or interpretation, made before competent authority, totally or partially falsifies the truth or conceals it, shall be sanctioned with imprisonment of three (3) to five (5) years.
 
-The sanction shall be from three (3) to six (6) years, if the false testimony is committed in a criminal case to the detriment of the accused.
+The sanction shall be from three (3) to six (6) years, if the false testimony is committed in criminal proceedings to the detriment of the accused.
 
-In all cases, absolute disqualification from three (3) to eight (8) years shall additionally be imposed.
+In all cases, absolute disqualification from three (3) to eight (8) years shall also be imposed.
 
-#### ARTICULO 386. Whoever knowingly presents false witnesses in court shall incur the respective penalties of the preceding article.
+#### ARTICULO 386. Whoever knowingly presents
 
-#### ARTICULO 387. The crime of false accusation or report is committed when facts are imputed to a person that, if true, would constitute crimes giving rise to ex officio proceedings, if the imputation is made before an administrative or judicial official who by reason of their position must proceed to its investigation or punishment. However, proceedings may not be brought against the reporter or accuser except after the case has been dismissed or an acquittal has been issued.
+false witnesses in trial shall incur the respective penalties of the preceding article.
 
-False accusation or report shall be sanctioned with imprisonment from three (3) to six (6) years.
+#### ARTICULO 387. The crime of false accusation or report is committed when facts are imputed to
+
+a person that, if true, would constitute crimes that give rise to ex officio proceedings, if the imputation is made before an administrative or judicial official who by reason of their office must proceed to its investigation or punishment. However, proceedings may not be initiated against the reporter or accuser until after the case has been dismissed or an acquittal sentence has been issued.
+
+False accusation or report shall be sanctioned with imprisonment of three (3) to six (6) years.
 
 # CAPITULO XII
 
 CONCEALMENT
 
-#### ARTICULO 388. Whoever, without prior agreement with the perpetrators or accomplices of a crime, but with sufficient reasons to suppose its commission, shall incur imprisonment from three (3) to five (5) years:
+#### ARTICULO 388. Whoever, without prior agreement
 
-- 1) Conceals the offender or facilitates their escape to avoid their trial;
-- 2) Procures the disappearance of the evidence of the crime;
-- 3) Keeps, hides, buys, sells, or receives as pledge or exchange the effects or instruments of the crime;
-- 4) Denies the authority, without justified reason, permission to enter their dwelling to capture the offender found therein;
-- 5) Fails to communicate to the authority the information they have regarding the commission of any crime when obligated to do so by their profession or employment. In this case, in addition to the established sanction, special disqualification for double the time of imprisonment shall be imposed; or
-- 6) Assists the perpetrators or accomplices in benefiting from the product or price of objects coming from the crime or personally profits from said product or price.
+with the perpetrators or accomplices of a crime, but with sufficient grounds to suppose the commission thereof, shall incur imprisonment of three (3) to five (5) years:
 
-When concealment is executed with intent for profit, the penalty shall be increased by one-third. If the concealer executes the acts referred to in this Article habitually, the penalty shall be increased by fifty percent (50%).
+- 1) Conceals the offender or facilitates their escape to avoid their prosecution;
+- 2) Procures the disappearance of evidence of the crime;
+- 3) Guards, hides, buys, sells or receives in pledge or exchange the effects or instruments of the crime;
+- 4) Denies the authority, without justified reason, permission to enter their domicile to capture the offender who is found therein;
+- 5) Fails to communicate to the authority the information they may have regarding the commission of any crime when obligated to do so by their profession or employment. In this case, in addition to the established sanction, special disqualification for double the time of the imprisonment shall be imposed; or
+- 6) Assists the perpetrators or accomplices so that they benefit from the product or price of the objects proceeding from the crime or personally takes advantage of the mentioned product or price.
 
-#### ARTICULO 389. Those who conceal their spouse or the person with whom they live in a marital relationship, or their relatives within the fourth degree of consanguinity or second degree of affinity, shall not be sanctioned, unless they have profited themselves or have assisted the offenders in profiting from the effects of the crime.
+When the concealment is executed with intent of profit, the penalty shall be increased by one third. If the concealer executes the acts referred to in this Article habitually, the penalty shall be increased by fifty percent (50%).
+
+#### ARTICULO 389. Those who are concealers of their spouse or of the
+
+person with whom they live maritally, or of their relatives within the fourth degree of consanguinity or second degree of affinity, shall not be sanctioned, except when they have taken advantage themselves or have assisted the offenders so that they take advantage of the effects of the crime.
 
 # CAPITULO XIII
 
 ESCAPE
 
-#### ARTICULO 390. Whoever escapes while being legally detained or convicted shall additionally be sanctioned with imprisonment from five (5) to ten (10) years. If the escape is produced by means of intimidation or violence against persons or force against things, the penalty shall be increased by one-third, without prejudice to the sanction that must be applied to the crimes arising from the intimidation, violence, or force.
+#### ARTICULO 390. Whoever escapes while being legally detained or convicted shall be
 
-#### ARTICULO 391. Whoever collaborates in the escape of a detainee or convict shall be sanctioned with imprisonment from five (5) to ten (10) years. If the person who has favored the escape is a public servant, in addition to the increase by one-third in the penalty for their status as such, special disqualification for double the time established for imprisonment shall be imposed.
+sanctioned in addition, with imprisonment of five (5) to ten (10) years. If the escape is produced by means of intimidation or violence against persons or force against things, the penalty shall be increased by one third, without prejudice to the sanction that must be applied to the crimes to which the intimidation, violence or force give rise.
 
-However, they are exempt from criminal liability if the person who collaborates in the escape of a detainee or convict is their spouse or person with whom they live in a marital relationship, or their relatives within the fourth degree of consanguinity or second degree of affinity, of the person who has escaped, excepting public servants.
+#### ARTICULO 391. Whoever
 
-#### ARTICULO 392. The custodian through whose fault the escape of a detainee or convict has occurred shall be sanctioned with imprisonment from one (1) to three (3) years. If the escape is through the fault of the warden or other prison official, the imprisonment shall be from three (3) to six (6) years.
+collaborates in the escape of a detainee or convict shall be sanctioned with imprisonment of five (5) to ten (10) years. If the person who has favored the escape is a public servant, in addition to the increase by one third in the penalty due to their condition as such, special disqualification for double the time established for the imprisonment shall be imposed.
 
-If the escape is produced by the intentional act of the custodian, warden, or other prison official or employee, it shall be sanctioned with imprisonment from four (4) to nine (9) years, a fine from fifty thousand (L.50,000.00) to seventy thousand lempiras (L.70,000.00), plus special disqualification for double the time of imprisonment.
+However, they are exempt from criminal liability, if the person who collaborates in the escape of a detainee or convict is their spouse or person with whom they live maritally, or their relatives within the fourth degree of consanguinity or second degree of affinity, of the person who has escaped, except for public servants.
+
+#### ARTICULO 392. The custodian by
+
+whose fault the escape of a detainee or convict has been produced shall be sanctioned with imprisonment of one (1) to three (3) years. If the escape is by fault of the warden or other penitentiary official, the imprisonment shall be from three (3) to six
+
+(6) years.
+
+If the escape is produced by intent of the custodian, warden or other penitentiary official or employee, they shall be sanctioned with imprisonment of four (4) to nine (9) years, fine of fifty thousand (L.50,000.00) to seventy thousand lempiras (L.70,000.00), plus special disqualification for double the time of the imprisonment.
 
 # CAPITULO XIV
 
 GENERAL PROVISION
 
-#### ARTICULO 393. For all purposes of this Code, any natural person who, by provision of law or by appointment of competent authority, participates in the exercise of public functions or holds a public office or employment, shall be considered a public official or employee.
+#### ARTICULO 393. For all purposes of this Code, any natural person who, by provision of law or by
 
-Mayors and municipal councilors shall also be considered public officials.
+appointment of competent authority, participates in the exercise of public functions or performs a public office or employment, shall be deemed a public official or employee.
+
+Municipal mayors and councilors shall also be deemed public officials.
 
 LIBRO TERCERO
 
-INFRACTIONS
+OFFENSES
 
 # TITULO I
 
 GENERAL PROVISIONS
 
-#### ARTICULO 394. The provisions contained in Book One of this Code are applicable to infractions, as pertinent, with the following modifications:
+#### ARTICULO 394. The provisions contained
 
-- 1) Only infractions committed in the national territory are punishable.
-- 2) Only consummated infractions are punished.
-- 3) Only the perpetrators are liable for infractions.
-- 4) Conditional suspension of sentence shall be applicable to prison imposed for infractions, during a probation period of two years.
-- 5) The security measures established in Article 83 of this Code may be applied to perpetrators of infractions, but in no case shall it exceed one year.
-- 6) Recidivism in infractions may not be considered after one year has elapsed from the date of the conviction.
-- 7) The seizure of the instruments and effects of infractions shall be decreed by the courts at their prudent discretion according to the circumstances.
+in Book First of this Code are applicable to offenses, as pertinent, with the following modifications:
 
-#### ARTICULO 395. The judge may exempt from penalty in the sentence whoever commits an infraction for the first time, when due to the minor nature of the act, the determining motives, and the minimal dangerousness of the subject, there are probabilities that they will not offend again, without prejudice to the corresponding civil liability.
+- 1) Only offenses committed in the national territory are punishable.
+- 2) Only consummated offenses are punished.
+- 3) Only the perpetrators are liable for offenses.
+- 4) Conditional suspension of the sentence shall be applicable to imprisonment imposed for offenses, during a probation period of two years.
+- 5) The security measures established in Article 83 of this Code may be applied to the perpetrators of offenses, but in no case shall it exceed one year.
+- 6) Recidivism in offenses may not be assessed after one year has elapsed from the date of the conviction sentence.
+- 7) The confiscation of the instruments and effects of offenses shall be decreed by the courts at their prudent discretion according to the circumstances.
+
+#### ARTICULO 395. The judge may exempt from penalty in the sentence whoever for the first time
+
+commits an offense, when due to the levity of the act, the determining motives and the minimal dangerousness of the subject, there are probabilities that they will not offend again, without prejudice to the corresponding civil liability.
 
 # TITULO II
 
-INFRACTIONS AGAINST PERSONS
+OFFENSES AGAINST PERSONS
 
-#### ARTICULO 396. Shall be sanctioned with prison from thirty to ninety days:
+#### ARTICULO 396. Shall be sanctioned with imprisonment of thirty to ninety days:
 
-1) Whoever causes injuries to another that produce illness or incapacity for work for up to ten days.
+1) Whoever causes another injuries that produce illness or incapacity for work up to ten days.
 
-2) Whoever, finding an abandoned or lost child under twelve years of age, does not notify their family or the authority, or fails to take them to a safe place within forty-eight hours following the finding.
+2) Whoever finding a minor under twelve years of age abandoned or lost, does not notify their family or the authority, or fails to take them to a safe place within forty-eight hours following the finding.
 
-3) Whoever in a tumultuous brawl has exercised any violence against the person of the victim, provided that no more injuries than those mentioned in the first item of this Article have been inflicted upon them, and the perpetrator is not known.
+3) Whoever in a tumultuous brawl has exercised any violence against the person of the offended party, provided that the latter has not suffered more injuries than those mentioned in the first numeral of this Article, and it is not established who was their perpetrator.
 
-4) Parents or legal guardians, whose means permit it, who do not provide the necessary means to give education to their children while they are minors.
+4) Parents or legal guardians, whose faculties permit them, who do not provide the necessary means to give education to their children while they are minors.
 
-#### ARTICULO 397. Shall incur the penalty indicated in the preceding article, if the act is not
+#### ARTICULO 397. Those who do not engage in conduct covered by Book Two of this Code shall incur the penalty specified in the preceding article.
 
-included in Book Two of this Code.
+1) Whoever does not aid or assist a person found in an uninhabited area, injured or in danger of perishing, when able to do so without risk or detriment to themselves.
 
-1) Whoever does not help or assist a person found in an uninhabited place, injured or in danger of perishing, when able to do so without risk or detriment to oneself.
-
-2) Whoever verbally, in a fit of anger, threatens another with causing harm that constitutes a crime, and through subsequent acts demonstrates that he does not persist in the idea signified by his threat.
+2) Whoever verbally, in the heat of anger, threatens another with causing harm that constitutes a crime, and by their subsequent acts demonstrates that they do not persist in the idea signified by their threat.
 
 3) Whoever causes another unjust coercion or vexation.
 
-4) Spouses who scandalize with their domestic disputes.
+4) Spouses who cause scandal with their domestic disputes.
 
-What is said of spouses applies to the man and woman who live together as a married couple. 5)Whoever threatens another with a weapon, or draws it in a fight except in lawful self-defense.
+What is said of spouses applies to the man and woman who live together as a couple. 5) Whoever threatens another with a weapon, or draws it in a fight unless in lawful self-defense.
 
 #### ARTICULO 398. Shall suffer imprisonment of fifteen to sixty days.
 
-1) Whoever causes injuries that do not prevent the victim from engaging in his usual work.
+1) Whoever causes injuries that do not prevent the victim from engaging in their usual work.
 
-2) Whoever mistreats his wife or the woman with whom he lives as a married couple, when it does not produce injury to her.
+2) Whoever mistreats his wife or the woman with whom he lives as a couple, when it does not produce injury.
 
-3) Whoever stones a person or throws objects or substances at him without causing harm.
+3) Whoever throws stones at any person or throws objects or substances at them without causing harm.
 
-4) Whoever attacks a pregnant woman, without causing harm, when the pregnancy is evident, or he is aware of her condition.
+4) Whoever attacks a pregnant woman, without causing harm, when the pregnancy is evident, or their condition is known to them.
 
 5) Whoever strikes or physically mistreats a person without causing injury.
 
@@ -3043,69 +2993,69 @@ What is said of spouses applies to the man and woman who live together as a marr
 
 7) Parents or guardians who exceed in the correction of their children or wards; provided they do not cause them injuries.
 
-8) Guardians who abandon their wards exposing them to corruption or not providing them assistance and education.
+8) Guardians who abandon their wards exposing them to corruption or not providing them with assistance and education.
 
 #### ARTICULO 399. Shall be punished with imprisonment of ten to thirty days:
 
-1) The woman who mistreats physically or verbally her husband or partner in marital life, without causing him injury.
+1) The woman who mistreats physically or verbally her husband or partner in a marital life, without causing injury.
 
-2) Whoever has himself accompanied by minors under eighteen years of age in vagrancy or begging, or makes them work in violation of labor laws.
+2) Whoever is accompanied by minors under eighteen years of age in vagrancy or begging, or makes them work in violation of labor laws.
 
-3) Whoever slightly injures another, if claimed by the victim, whose pardon shall extinguish the penalty. Articles 159 and 163 are applicable, as the case may be.
+3) Whoever slightly insults another, if claimed by the victim, whose pardon shall extinguish the penalty. Articles 159 and 163 are applicable, as appropriate.
 
-4) Whoever, requested by another or others to prevent harm, fails to provide the assistance requested, if no harm is to result.
+4) Whoever, when requested by another or others to prevent harm, fails to provide the requested assistance, if no harm would result.
 
 # TITULO III
 
-OFFENSES AGAINST PROPERTY
+FALTAS CONTRA LA PROPIEDAD
 
 #### ARTICULO 400. Shall be sanctioned with imprisonment of thirty to ninety days:
 
 1) Whoever commits theft of movable property whose value does not exceed ten lempiras.
 
-2) The perpetrator of fraud who causes patrimonial damage not greater than ten lempiras.
+2) The perpetrator of fraud that causes patrimonial harm not exceeding ten lempiras.
 
-3) Whoever finding a lost thing does not deliver it to the authority or to its owner if he knows who it is and appropriates it with intent to profit, when its value does not exceed ten lempiras.
+3) Whoever finding a lost thing does not deliver it to the authority or to its owner if they know who it is and appropriates it with intent to profit, when its value does not exceed ten lempiras.
 
 4) Whoever for interest or profit interprets dreams, makes predictions or divinations, or abuses public credulity in another similar manner.
 
-5) Whoever fraudulently obtains a benefit or service knowing that he cannot pay for them, if their value does not exceed ten lempiras.
+5) Whoever fraudulently obtains a benefit or service knowing that they cannot pay for them, if their value does not exceed ten lempiras.
 
 6) Whoever acquires objects of suspicious origin, purchased from a minor or from a person who can be presumed not to be their legitimate owner.
 
-7) Whoever destroys, diminishes or damages another's property causing damage that does not exceed ten lempiras.
+7) Whoever destroys, diminishes or damages another's property causing damage not exceeding ten lempiras.
 
 #### ARTICULO 401. Shall be sanctioned with imprisonment of one to twenty days:
 
-1) Whoever enters another's property or field to pick fruits and eat them on the spot.
+1) Whoever enters another's land or field to pick fruits and eat them on the spot.
 
-2) Whoever in the same manner picks fruits, crops and other forest products to give them on the spot to horses or livestock, if the value does not exceed ten lempiras.
+2) Whoever in the same manner picks fruits, crops and other forestry products to immediately give them to horses or livestock, if the value does not exceed ten lempiras.
 
-3) Whoever without the owner's permission enters another's property or field, before the harvests have been completely gathered, to take advantage of gleaning and other remains thereof.
+3) Whoever without the owner's permission enters another's land or field, before the harvests have been completely gathered, to take advantage of gleaning and other remains thereof.
 
-4) Whoever enters another's enclosed property, if the prohibition to enter is evident.
+4) Whoever enters another's enclosed land, if the prohibition to enter is manifest.
 
-5) Whoever enters to hunt or fish on enclosed property or prohibited field without the owner's permission.
+5) Whoever enters to hunt or fish in enclosed land or prohibited field without the owner's permission.
 
-6) Whoever for any reason or pretext crosses plantations or crops without the owner's permission.
+6) Whoever for any reason or pretext crosses plantings or sown fields without the owner's permission.
 
-7) Whoever carrying vehicles of any kind, horses or harmful animals, commits any of the excesses provided in the two preceding subsections, if by reason of the damage does not merit a greater penalty.
+7) Whoever driving vehicles of any kind, horses or harmful animals, commits any of the excesses provided for in the two preceding subsections, if by reason of the damage they do not deserve a greater penalty.
 
-8) Whoever destroys or damages huts, shelters, hedges, fences, enclosures or other defenses of properties, if the act does not merit a greater penalty.
+8) Whoever destroys or tears down huts, shelters, hedges, fences, enclosures or other defenses of properties, if the act does not deserve a greater penalty.
 
-9) Whoever causes damage by throwing stones, materials or projectiles of any kind, if the act does not merit a greater penalty.
+9) Whoever causes damage by throwing stones, materials or projectiles of any kind, if the act does not deserve a greater penalty.
 
 #### ARTICULO 402. Shall be sanctioned with a fine of five hundred (L.500.00) to nine hundred
 
-Lempiras (L.900.00), the owner of livestock that enter another's property or enclosed field and cause damage. If they do not cause damage, the fine shall be two hundred (L.200.00) to five hundred lempiras (L.500.00).
+Lempiras (L.900.00), the owner of livestock that enters another's enclosed land or field and causes damage. If they do not cause damage, the fine shall be two hundred (L.200.00) to five hundred lempiras (L.500.00).
 
-#### ARTICULO 403. If the livestock are introduced deliberately, or by abandonment or
+#### ARTICULO 403. If the livestock were introduced on purpose, or by abandonment or
 
-negligence of the owners or those in charge, in addition to paying the last-mentioned fine, they shall suffer in their respective cases, imprisonment of thirty to ninety days, unless the act constitutes a crime.
+negligence of the owners or those in charge, in addition to paying the fine last mentioned, they shall suffer in their respective cases, imprisonment of thirty to ninety days, unless the act constitutes a crime.
 
 #### ARTICULO 404. Shall be sanctioned with the penalty of imprisonment of thirty to ninety days whoever
 
-executes arson of any kind that is not punished in Book Two of this
+commits arson of any kind not punished in Book Two of this
 
 Code.
 
@@ -3113,12 +3063,12 @@ Code.
 
 (L.400.00):
 
-- 1) Whoever violates the regulations or ordinances on burning of stubble or forest goods or products; and,
+- 1) Whoever violates the regulations or ordinances on burning of stubble or forestry goods or products; and,
 - 2) Whoever violates the ordinances on hunting and fishing.
 
 #### ARTICULO 406. Whoever causes damage whose value does not exceed five hundred lempiras
 
-(L.500.00), shall be sanctioned with a fine equal to twice the respective value.
+(L.500.00), shall be sanctioned with a fine equal to double the respective value.
 
 If the perpetrator of the damage removes or uses the objects or fruits of the damage caused, in addition to the fine provided in the preceding paragraph shall be sanctioned with imprisonment of twenty (20) to thirty
 
@@ -3126,147 +3076,147 @@ If the perpetrator of the damage removes or uses the objects or fruits of the da
 
 #### ARTICULO 407. (REPEALED)
 
-#### ARTICULO 408. Whoever using waters that belong to another or diverting them from
+#### ARTICULO 408. Whoever taking advantage of waters that belong to another or diverting them from
 
 their course, causes damage whose amount does not exceed ten lempiras, shall incur imprisonment of five to twenty days.
 
-#### ARTICULO 409. Whoever intentionally, by negligence or by carelessness causes any damage
+#### ARTICULO 409. Whoever intentionally, through negligence or through carelessness causes any
 
-not punished in this book or in the previous one, shall be punished with a fine of one hundred
+damage not punished in this book or in the preceding one, shall be punished with a fine of one hundred
 
 (L.100.00) to two hundred lempiras (L.200.00).
 
 # TITULO IV
 
-OFFENSES AGAINST GOOD MORALS
+FALTAS CONTRA LAS BUENAS COSTUMBRES
 
-#### ARTICULO 410. Shall be punished with imprisonment of sixty (60) to ninety (90) days and fine
+#### ARTICULO 410. Shall be punished with imprisonment of sixty (60) to ninety (90) days and a fine
 
 of seven hundred (L.700.00) to one thousand Lempiras (L.1,000.00):
 
-- 1) Whoever offends modesty in public form;
-- 2) Whoever exhibits himself naked offending public decency;
-- 3) Whoever becomes intoxicated and provokes scandal or endangers his own safety or that of others. If the intoxication is habitual, the judge may apply the security measure he considers appropriate; and,
-- 4) Whoever in public places addresses a woman in a vulgar manner or with disrespectful phrases or propositions; or bothers her with acts or attitudes offensive to modesty.
+- 1) Whoever offends decency in public;
+- 2) Whoever exhibits themselves naked offending public decency;
+- 3) Whoever becomes intoxicated and causes scandal or endangers their own safety or that of others. If the intoxication is habitual, the judge may apply the security measure deemed appropriate; and,
+- 4) Whoever in public places addresses a woman in a vulgar manner or with disrespectful phrases or propositions; or molests her with acts or attitudes offensive to decency.
 
 # TITULO V
 
-OFFENSES AGAINST GENERAL INTERESTS
+FALTAS CONTRA LOS INTERESES GENERALES
 
-AND REGIME OF POPULATIONS
+Y REGIMEN DE LAS POBLACIONES
 
-#### ARTICLE 411. Shall be sanctioned with imprisonment from ten to thirty days:
+#### ARTICULO 411. Will be sanctioned with imprisonment from ten to thirty days:
 
 1) Whoever fails to comply with the responsibility over persons whom the law has placed under their supervision.
 
-2) Whoever having received counterfeit currency in good faith and after confirming its falsity causes it to circulate in an amount not exceeding ten lempiras.
+2) Whoever having received in good faith counterfeit currency and after being aware of its falsity causes it to circulate in an amount not exceeding ten lempiras.
 
-3) The owners or managers of establishments who sell or serve adulterated beverages or foodstuffs harmful to health, or do not observe in the use and preservation of utensils intended for service, the established rules or customary precautions when the act does not constitute a crime.
+3) Owners or managers of establishments who sell or serve adulterated beverages or foodstuffs harmful to health, or who do not observe in the use and preservation of utensils intended for service the established rules or customary precautions when the act does not constitute a crime.
 
-4) Whoever violates the sanitary provisions issued by authority regarding the transportation of cadavers and burials, in cases not provided for in Book Two of this Code.
+4) Whoever violates the sanitary provisions issued by authority regarding the transport of corpses and burials, in cases not provided for in Book Two of this Code.
 
-5) Whoever, by acts that do not constitute a crime, desecrates cadavers, cemeteries or burial places.
+5) Whoever, through acts that do not constitute a crime, desecrates corpses, cemeteries or burial places.
 
-#### ARTICLE 412. Shall be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
+#### ARTICULO 412. Will be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
 
-from eight hundred (L.800.00) to one thousand lempiras (L.1,000.00), the physician or medical student, dentist or dental student, pharmacist or chemistry and pharmacy student, paramedic, nurse or midwife who, having provided assistance to a person with respect to whom it may be suspected that they have participated in the commission of a crime, does not immediately report to the competent authority.
+of eight hundred (L.800.00) to one thousand lempiras (L.1,000.00), the physician or medical student, dentist or dental student, pharmacist or pharmacy and chemistry student, paramedic, nurse or midwife who, having provided assistance to a person regarding whom it may be suspected that they have participated in the commission of a crime, does not immediately report to the competent authority.
 
-#### ARTICLE 413. Shall be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
+#### ARTICULO 413. Will be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
 
-from eight hundred (L.800.00) to one thousand lempiras (L.1,000.00) whoever violates the regulations or ordinances regarding the production and custody of flammable or corrosive materials or chemical products that may cause havoc.
+of eight hundred (L.800.00) to one thousand lempiras (L.1,000.00) whoever violates the regulations or ordinances regarding the manufacture and custody of flammable or corrosive materials or chemical products that may cause havoc.
 
-#### ARTICLE 414. In the manner provided in the preceding Article shall be sanctioned whoever:
+#### ARTICULO 414. In the manner provided in the preceding Article will be sanctioned whoever:
 
-1) Violating the orders of the authority does not carry out the repair or demolition of dilapidated, unsanitary or unsightly buildings;
+1) Violating the orders of the authority does not carry out the repair or demolition of ruined, unsanitary or unsightly buildings;
 
-2) Throws water, stones or other objects that may cause damage to persons or things into the street or public place, if the act does not have a greater penalty assigned in the preceding book;
+2) Throws into the street or public place water, stones or other objects that may cause harm to persons or things, if the act does not have a greater penalty established in the preceding book;
 
-3) Having left debris, materials or other objects, or made wells, trenches or excavations in a place of public transit, does not place warning signs or protective barriers or does not alert pedestrians to the existence of the danger;
+3) Having left debris, materials or other objects, or made wells, ditches or excavations in a place of public transit, does not place warning signs or protective barriers or does not alert pedestrians to the existence of danger;
 
-4) On balconies, windows, parapets or other exterior points of buildings places or hangs objects that, in case of falling, may cause damage to pedestrians or neighbors;
+4) On balconies, windows, parapets or other exterior points of buildings places or suspends objects that, in case of falling, may cause harm to pedestrians or neighbors;
 
 5) In violation of traffic or police provisions drives animals or vehicles of any kind in places where there is a concentration of persons; and,
 
-6) Drives or leaves on the public road a draft animal, pack animal or racing animal, or any other animal, without having taken sufficient precautions so that it does not cause damage.
+6) Drives or leaves on the public road a draft animal, pack animal or racing animal, or any other animal, without having taken sufficient precautions so that it does not cause harm.
 
-# TITLE VI
+# TITULO VI
 
-OFFENSES RELATING TO THE EXPRESSION OF THOUGHT
+FALTAS RELATIVAS A LA EMISION DEL PENSAMIENTO
 
-#### ARTICLE 415. Shall incur imprisonment from sixty (60) to ninety (90) days and a fine from
+#### ARTICULO 415. Will incur imprisonment from sixty (60) to ninety (90) days and a fine of
 
 eight hundred (L.800.00) to one thousand Lempiras (L.1,000.00), whoever:
 
-- 1) Disseminates false news from which some danger to public order or damage to the interests or credit of the State may result, if the act does not merit a greater penalty; and,
-- 2) Without committing a crime, publicly incites disobedience of the laws or of the constituted authorities, makes an apology for actions or omissions constituting a crime or offends morality, good customs or public decency.
+- 1) Disseminates false news from which may result some danger to public order or harm to the interests or credit of the State, if the act does not merit a greater penalty; and,
+- 2) Without committing a crime, publicly incites disobedience of the laws or of the constituted authorities, makes the apology of actions or omissions constituting a crime or offends morality, good customs or public decency.
 
-# TITLE VII
+# TITULO VII
 
-OFFENSES AGAINST PUBLIC ORDER
+FALTAS CONTRA EL ORDEN PUBLICO
 
-#### ARTICLE 416.
+#### ARTICULO 416.
 
-Whoever causes damage or deterioration to streets, parks, gardens or promenades, to public lighting, to aqueducts or sewers, to telephone or telegraph services; to bridges or other infrastructure works, damages or steals traffic signs or ornamental objects, artistic objects, historical monuments, archaeological or of public utility or recreation, even when they belong to private individuals, shall be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine from eight hundred (L.800.00) to one thousand lempiras (L.1,000.00), if the act by its gravity does not constitute a crime.
+Whoever causes damage or deterioration to streets, parks, gardens or promenades, to public lighting, to aqueducts or sewers, to telephone or telegraph services; to bridges or other infrastructure works, damages or steals road signs or ornamental objects, artistic objects, historical monuments, archaeological or of public utility or recreation, even when they belong to private individuals, will be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine of eight hundred (L.800.00) to one thousand lempiras (L.1,000.00), if the act by its gravity does not constitute a crime.
 
-#### ARTICLE 417. Shall be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
+#### ARTICULO 417. Will be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
 
-from eight hundred (L.800.00) to one thousand lempiras (L.1,000.00) whoever:
+of eight hundred (L.800.00) to one thousand lempiras (L.1,000.00) whoever:
 
-- 1) With words, shouts, loud or repeated whistles or by means of sound instruments or in any other way disturbs public order, the normal functioning of a court of justice or other state office or the peaceful development of a meeting or demonstration or other analogous public act, if the act by its gravity does not constitute a crime;
-- 2) Announces nonexistent disasters, accidents or dangers and thereby causes public alarm.
+- 1) With words, shouts, loud or repeated whistles or by means of sound instruments or in any other way disturbs public order, the normal functioning of a court of justice or other state office or the peaceful development of a meeting or demonstration or other similar public act, if the act by its gravity does not constitute a crime;
+- 2) Announces disasters, accidents or nonexistent dangers and thereby causes public alarm.
 
-#### ARTICLE 418. Shall be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
+#### ARTICULO 418. Will be sanctioned with imprisonment from sixty (60) to ninety (90) days and a fine
 
-from eight hundred (L.800.00) to one thousand (L.1,000.00) Lempiras, whoever:
+of eight hundred (L.800.00) to one thousand (L.1,000.00) Lempiras, whoever:
 
 - 1) By means of prints or engravings or in any other manner offends morality and good customs;
-- 2) Fails to show the respect and consideration due to a public authority or fails to observe a ruling legally issued for reasons of justice, public safety, public order or hygiene;
+- 2) Fails to show the respect and consideration due to a public authority or fails to observe a legally issued order for reasons of justice, public safety, public order or hygiene;
 - 3) Offends or disobeys agents of authority when acting in the exercise of their functions;
-- 4) Does not provide to the public authority the assistance it requests in case of crime, fire, shipwreck, accident, flood or other calamity, being able to do so without damage or personal risk;
+- 4) Does not provide to the public authority the assistance it requests in case of crime, fire, shipwreck, accident, flood or other calamity, being able to do so without harm or personal risk;
 - 5) With noises or uproar or by means of sound instruments or acoustic signals disturbs the occupations or rest of persons; and,
-- 6) In a public place or place open to the public or by means of telephone, bells or other sound means, by impertinence or for another reprehensible reason, causes annoyance or displeasure to a person.
+- 6) In a public place or open to the public or by means of telephone, bells or other sound means, through impertinence or other reprehensible reason, causes annoyance or displeasure to a person.
 
-The provisions of this Article shall not apply if by gravity the act constitutes a crime.
+The provisions of this Article will not apply if by its gravity the act constitutes a crime.
 
-#### ARTICLE 419. In the same penalty as that established in the preceding article shall incur whoever
+#### ARTICULO 419. In the same penalty as that established in the preceding article will incur whoever
 
-conceals their true name, status or domicile from the authority or official who asks them for such information by reason of their office.
+conceals their true name, status or domicile from the authority or official who asks them by reason of their office.
 
-#### ARTICLE 420. In the same sanction of Article 413, shall incur whoever exercises without qualifications
+#### ARTICULO 420. In the same sanction as Article 413, will incur whoever exercises without credentials
 
-acts of a profession that requires them, when the act does not have a greater penalty assigned in this Code or in other laws.
+acts of a profession that requires them, when the act does not have a greater penalty established in this Code or in other laws.
 
-FINAL TITLE
+TITULO FINAL
 
-# SOLE CHAPTER
+# CAPITULO UNICO
 
-TRANSITIONAL AND FINAL PROVISIONS
+DISPOSICIONES TRANSITORIAS Y FINALES
 
-#### ARTICLE 421. If according to this Code the acts being tried or
+#### ARTICULO 421. If in accordance with this Code the acts being tried or
 
-on which no sentence has been rendered, do not constitute a crime or offense, the courts shall issue a dismissal or the imposed penalty shall cease to be executed.
+on which no sentence has been rendered, do not constitute a crime or offense, the courts will issue a dismissal or the imposed penalty will cease to be executed.
 
-#### ARTICLE 422. The penalties of imprisonment, relegation, confinement and banishment applied
+#### ARTICULO 422. The penalties of imprisonment, relegation, confinement and exile applied
 
-in accordance with the Penal Code of 1906, other Codes and other special laws, shall be replaced by confinement without any modification with respect to their duration, unless the sanctions contemplated in this Code are more lenient, in which case these shall be applicable; likewise, the penalty of suspension shall be converted ex officio into that of special disqualification.
+in accordance with the Penal Code of 1906, other Codes and other special laws, will be replaced by imprisonment without any modification regarding their duration, unless the sanctions contemplated in this Code are more lenient, in which case these will be applicable; likewise, the penalty of suspension will be converted ex officio into that of special disqualification.
 
-#### ARTICLE 423. The institutions of "Conditional Suspension of the Execution of the
+#### ARTICULO 423. The institutions of "Conditional Suspension of the Execution of the
 
-Penalty" and "Conditional Release", shall be applicable to those who have been convicted by virtue of prior laws.
+Sentence" and "Parole", will be applicable to those who have been convicted under prior laws.
 
-#### ARTICLE 424. The time periods established in this Code for the prescriptions of the
+#### ARTICULO 424. The time periods established in this Code for the statutes of limitations of the
 
-crime, of the criminal action and of the penalty shall be applied to those who have violated prior penal Laws, provided that the referred time periods are more favorable.
+crime, of the criminal action and of the penalty will be applied to those who have violated prior criminal laws, provided that the aforementioned periods are more favorable.
 
-#### ARTICLE 425. Only persons responsible for crimes, whose maximum penalty does not
+#### ARTICULO 425. Only persons responsible for crimes, whose maximum penalty does not
 
-exceed five years, may be heard at liberty during the proceedings, if they provide the respective bond in accordance with the law.
+exceed five years, may be heard in freedom during the process, if they post the respective bond in accordance with the law.
 
 #### ARTICLE 426. This Code shall enter into force one year after its
 
-publication in the Official Gazette "La Gaceta", and from that date the Penal Code decreed on the eighth of February nineteen hundred and six, its amendments and other provisions that oppose it shall be repealed.
+publication in the Official Gazette "La Gaceta", and from that date the Penal Code decreed on the eighth of February nineteen hundred and six, its amendments and other provisions contrary to it shall be repealed.
 
-Given in the city of Tegucigalpa, Central Distrio (sic), in the Session Hall of the National Congress, on the twenty-third day of the month of August nineteen hundred and eighty-three.
+Given in the city of Tegucigalpa, Distrio (sic) Central, in the Session Hall of the National Congress, on the twenty-third day of the month of August nineteen hundred and eighty-three.
 
 Jóse Efrain Bú Girón, President.
 
@@ -3284,4 +3234,4 @@ ROBERTO SUAZO CORDOVA
 
 President.
 
-The Secretary of State in the Offices of Interior and Justice, Oscar Mejía Arellano.
+The Secretary of State in the Offices of Governance and Justice, Oscar Mejía Arellano.

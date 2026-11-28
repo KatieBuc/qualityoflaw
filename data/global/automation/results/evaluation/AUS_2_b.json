@@ -1,7 +1,7 @@
 {
   "policy_file": "AUS_2_b.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T13:25:19.461248+00:00",
+  "evaluated_at": "2026-11-26T13:45:22.321307+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -20,7 +20,26 @@
       "indicator": "Domestic violence",
       "included": "No",
       "evidence": null,
-      "rationale": "Across the provided candidate sentences, there is no operative provision that defines, prohibits, criminalises, or provides remedies specifically for domestic/household/family/intimate partner violence. The excerpts are largely compilation metadata, amendment history, tables of contents, and some operative provisions about injunctions/cross-examination where allegations of \"family violence\" are referenced, but the criterion requires explicit domestic/household/family/intimate-partner violence (or equivalent) and the shown text does not provide that explicit domestic-violence identification in operative terms.",
+      "rationale": "Across the provided candidate sentences for this criterion, there is no explicit mention of “domestic violence”, “family violence” in the domestic/household/intimate-partner sense, or equivalent terms tied to domestic settings. The excerpts shown are largely amendment histories and procedural/structural provisions; while some passages reference “family violence” in the context of cross-examination protections, the criterion requires explicit identification of domestic/household/family/intimate-partner violence or an equivalent term, and the provided sentences do not clearly establish domestic violence as such within operative provisions for this criterion’s evidence set.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provided do not mention sexual violence, sexual assault, rape, sexual abuse, or sexual harassment as defined/prohibited/criminalised or as a covered category with legal consequences. The only sexual-related reference is to “criminal proceedings involving an offence of a sexual nature (including an act of indecency)” within suppression/non-publication order grounds, which does not constitute substantive legal coverage of sexual violence itself under the coding rules for this indicator.",
       "coverage": null,
       "confidence": 0.74,
       "confidence_source": "verbalized",
@@ -34,12 +53,12 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "1.2": {
-      "id": "1.2",
-      "indicator": "Sexual violence",
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
       "included": "Yes",
-      "evidence": "(d) the order is necessary to avoid causing undue distress or embarrassment to a party to or witness in criminal proceedings involving an offence of a sexual nature",
-      "rationale": "The text includes an operative ground for suppression/non-publication orders tied to criminal proceedings involving an offence of a sexual nature, indicating the framework addresses sexual offences procedurally (protective court order mechanism). This is an operative provision with legal consequences, so it is substantive coverage under the coding rules.",
+      "evidence": "(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or\n(b) must not do anything that is likely to cause the death of, or grievous bodily harm to, the arrestee unless the arrester reasonably believes that doing that thing is necessary to protect life or prevent serious injury to another person (including the arrester); and",
+      "rationale": "The text includes operative provisions addressing violence through references to causing or threatening bodily harm and to grievous bodily harm in the context of enforcement/arrest powers and limits on use of force. These are substantive legal provisions dealing with physical harm/violence concepts (bodily harm/grievous bodily harm), satisfying the criterion’s inclusion of physical violence/bodily harm within operative provisions.",
       "coverage": "Substantive",
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -52,57 +71,34 @@
         "verbalized": 0.7
       },
       "evidence_verified": true,
-      "evidence_original": "(d) the order is necessary to avoid causing undue distress or embarrassment to a party to or witness in criminal proceedings involving an offence of a sexual nature",
-      "evidence_original_aligned": true
-    },
-    "1.3": {
-      "id": "1.3",
-      "indicator": "Physical violence",
-      "included": "Yes",
-      "evidence": "(b) a police officer believes, on reasonable grounds, that the person against whom the injunction is directed (in this section called the respondent) has, since the injunction was granted, breached the injunction by:\n(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or",
-      "rationale": "The policy includes operative provisions enabling arrest without warrant where an injunction for personal protection has been breached by causing or threatening to cause bodily harm. This directly addresses physical violence/bodily harm in an operative legal mechanism (enforcement/protection).",
-      "coverage": "Substantive",
-      "confidence": 0.86,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.86
-      },
-      "coverage_confidence": 0.82,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.82
-      },
-      "evidence_verified": true,
-      "evidence_original": "(b) a police officer believes, on reasonable grounds, that the person against whom the injunction is directed (in this section called the respondent) has, since the injunction was granted, breached the injunction by:\n\n(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or",
+      "evidence_original": "(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or\n\n(b) must not do anything that is likely to cause the death of, or grievous bodily harm to, the arrestee unless the arrester reasonably believes that doing that thing is necessary to protect life or prevent serious injury to another person (including the arrester); and",
       "evidence_original_aligned": true
     },
     "1.4": {
       "id": "1.4",
       "indicator": "Psychological violence",
-      "included": "Yes",
-      "evidence": "(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or",
-      "rationale": "The operative provision on arrest for breach of a personal protection injunction includes breach by \"harassing\" (and also molesting or stalking). Harassment is a form of non-physical/psychological abuse and is treated here as a legally relevant basis for enforcement action, meeting the criterion’s inclusion of psychological/emotional abuse categories in operative provisions.",
-      "coverage": "Substantive",
-      "confidence": 0.7,
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference psychological/emotional abuse, coercive control, mental violence, or similar concepts. References to “harassing, molesting or stalking” appear in the context of arrest powers for breach of an injunction, but these are not framed as psychological violence nor as an operative definition/classification of psychological abuse in the provided excerpts for this criterion.",
+      "coverage": null,
+      "confidence": 0.66,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.66
       },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "(i) causing, or threatening to cause, bodily harm to the person referred to in paragraph (a); or",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "1.5": {
       "id": "1.5",
       "indicator": "Economic violence",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided candidate sentences are compilation metadata, tables of contents, and amendment/legislation history entries for the Family Law Act 1975. None of the sentences mention economic violence/abuse/exploitation, deprivation of economic resources, or neglect as a form of violence against women, nor do they define or prohibit such conduct.",
+      "rationale": "The provided candidate sentences are almost entirely tables of contents, section headings, and amendment-history entries from the Family Law Act 1975. None of the sentences mention economic violence/abuse/exploitation, deprivation of economic resources, financial control, or neglect as a form of violence against women, nor do they include any operative definition/classification of violence against women that includes economic harm.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -121,12 +117,12 @@
       "indicator": "Harmful practices",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences consist of amendment history and other non-substantive metadata and excerpts from the Child Protection Convention that do not mention early/child marriage, FGM/C, honour crimes, or female infanticide. No harmful practice is referenced or regulated in the provided text.",
+      "rationale": "Across the candidate sentences, there is no mention of early/child marriage, forced marriage, FGM/cutting, honour crimes, female infanticide, or similar harmful practices. The excerpts are predominantly amendment-history listings and procedural/structural headings, without operative provisions addressing these practices.",
       "coverage": null,
-      "confidence": 0.98,
+      "confidence": 0.99,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.98
+        "verbalized": 0.99
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -140,7 +136,7 @@
       "indicator": "Femicide/feminicide",
       "included": "No",
       "evidence": null,
-      "rationale": "Across the provided sentences, there is no mention of femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor any related prevention/monitoring mechanism. The excerpts are largely legislative history and procedural provisions unrelated to femicide.",
+      "rationale": "None of the candidate sentences contain the terms femicide/feminicide or any explicit equivalent (e.g., gender-motivated killing of women), nor do they establish a femicide-related offence, aggravating factor, classification, registry, or monitoring obligation. The excerpts are largely amendment histories and procedural provisions unrelated to femicide.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -159,64 +155,7 @@
       "indicator": "Human trafficking",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention human trafficking, trafficking in persons, or trafficking-related exploitation. The excerpts relate to international child protection jurisdiction/cooperation and other procedural matters, without trafficking terminology or provisions.",
-      "coverage": null,
-      "confidence": 0.99,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.99
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "1.9": {
-      "id": "1.9",
-      "indicator": "Sexual slavery/exploitation",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any explicit sexual-exploitation nexus. References to “offence of a sexual nature” appear only in the context of suppression orders/procedure and do not define or address sexual exploitation/slavery as required by the criterion.",
-      "coverage": null,
-      "confidence": 0.97,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.97
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "1.10": {
-      "id": "1.10",
-      "indicator": "Technology-facilitated violence",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The provided sentences reference electronic means, internet publication, and video/audio links in procedural contexts (e.g., publication restrictions, remote testimony), but do not recognise or regulate technology-facilitated violence (cyber harassment, cyberbullying, online sexual exploitation, etc.) as a form of violence or offence. Under the coding rules, such administrative/communication references are insufficient.",
-      "coverage": null,
-      "confidence": 0.96,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.96
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "2.1": {
-      "id": "2.1",
-      "indicator": "Criminal penalty",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The provided sentences are largely compilation metadata, amendment histories, tables of contents, and procedural/enforcement provisions (e.g., contempt, publication restrictions, contravention of suppression orders). None of the candidate sentences define any form of violence against women as a criminal offence with a specified criminal sanction, nor do they even generally state that violence against women is punishable by law.",
+      "rationale": "None of the provided sentences mention human trafficking, trafficking in persons, trafficking-related exploitation, or trafficking victims, nor do they set out any trafficking-related offences, protections, or institutional responsibilities. The excerpts are largely legislative history and provisions on child protection conventions, court procedure, and enforcement, without a trafficking nexus.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -230,17 +169,76 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not define, prohibit, or otherwise address sexual exploitation or sexual slavery. References to \"offence of a sexual nature\" appear only in the context of suppression/non-publication orders and do not establish a sexual exploitation/slavery framework or offences; there is no operative content linking to sexual exploitation, forced prostitution, sexual slavery, or similar conduct.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference technology only for court processes (e.g., video link/audio link, internet publication, electronic means) and open justice/suppression orders. They do not recognise or regulate technology-facilitated violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) as prohibited conduct or as a form of violence with legal consequences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(c) a witness in the proceedings; commits an offence punishable, upon conviction by imprisonment for a period not exceeding one year.",
+      "rationale": "The text includes an explicit offence provision with a specified criminal penalty (imprisonment up to one year) for publishing identifying information about parties/witnesses in proceedings under the Act. This satisfies the requirement that at least one offence in the legal framework has an attached criminal sanction, though it is not framed as a violence-against-women offence per se.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(c) a witness in the proceedings; commits an offence punishable, upon conviction by imprisonment for a period not exceeding one year.",
+      "evidence_original_aligned": true
+    },
     "2.2": {
       "id": "2.2",
       "indicator": "Protection order",
       "included": "No",
       "evidence": null,
-      "rationale": "The text includes operative provisions allowing courts to grant injunctions for personal protection (and related arrest powers for breach), but the coding rule for a substantive 'Yes' requires that the provision specify who may apply, issuing authority, duration, and a defined consequence for breach. The candidate sentences show the issuing authority (court) and some breach-related enforcement (police arrest), but they do not specify the order’s duration and do not clearly set out a defined civil/criminal consequence for breach (arrest power alone is not a stated breach penalty). Therefore, the full required protective-order mechanism elements are not met in the provided excerpts.",
+      "rationale": "While the text provides for injunctions including for personal protection and restraining entry (a protective mechanism), the retrieved sentences do not specify all required elements for a substantive code—particularly the order’s duration and a defined consequence for breach (civil or criminal). The arrest power for breach is described, but not a breach consequence/penalty, and no duration is stated for injunctions.",
       "coverage": null,
-      "confidence": 0.62,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.62
+        "verbalized": 0.74
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -254,12 +252,12 @@
       "indicator": "Specialised service unit for victims of VAW in police offices",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences designate or mandate a specialised police unit/desk/division for violence against women cases, nor do they contain even a general statement that police shall provide specialised services to women victims. The excerpts relate to court procedures, injunction enforcement, and administrative matters, not police organisational structures.",
+      "rationale": "The retrieved sentences discuss court injunctions, arrest powers, and procedural matters, but do not designate or mandate any specialised unit/desk/division within police services for handling violence against women cases.",
       "coverage": null,
-      "confidence": 0.95,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -273,7 +271,7 @@
       "indicator": "Specialised court",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences include general procedural provisions (e.g., hearings in open court, possibility of sitting in chambers, and protections in cross-examination where allegations of family violence exist). However, they do not establish or mandate a specialised court/chamber dedicated to VAW, nor a specialised judicial track explicitly for VAW cases (e.g., fast-track VAW docket, designated VAW judges). The cross-examination protections are case-management/protective measures, not a specialised court or specialised VAW judicial mechanism as defined by the coding rules.",
+      "rationale": "The provided passages describe general court structures (e.g., Federal Circuit and Family Court), general procedural/evidentiary rules, and specific protections in cross-examination where there are allegations of family violence. However, none of the candidate sentences designate a specialised court/chamber/judicial officer for violence against women cases, nor do they mandate an expedited/specialised VAW procedure as such. The cross-examination protections are procedural safeguards within existing proceedings, not the establishment/mandate of a specialised VAW court or dedicated judicial mechanism.",
       "coverage": null,
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -292,12 +290,12 @@
       "indicator": "Marital rape / spousal exemption",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences address rape/sexual assault within marriage, removal of a spousal exemption, or applicability of sexual-offence provisions irrespective of marital status. The excerpts are primarily about family law procedure, injunctions, publication restrictions, and other non-sexual-offence matters; there is no operative provision establishing criminal liability for marital rape or removing a spousal exemption.",
+      "rationale": "The candidate sentences are from the Family Law Act and related endnotes/procedural provisions; they do not contain operative criminal-law provisions on rape/sexual assault, do not state that marriage is not a defence to sexual offences, and do not address a spousal exemption for sexual violence. References to family violence relate to court procedure (e.g., cross-examination protections) rather than criminalisation of marital rape or removal of any spousal exemption.",
       "coverage": null,
-      "confidence": 0.94,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.94
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -310,13 +308,13 @@
       "id": "3.1",
       "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
       "included": "Yes",
-      "evidence": "1 Central Authorities shall co-operate with each other and promote co-operation amongst the competent authorities in their States to achieve the purposes of the Convention.",
-      "rationale": "The text includes an operative provision requiring Central Authorities to cooperate with each other and promote cooperation among competent authorities, which constitutes a formal cross-authority coordination mechanism (even though framed within the Child Protection Convention context).",
+      "evidence": "(1) The Governor-General may make an arrangement with the relevant authority of a State or internal Territory for the performance by an officer of the State or Territory of a function under this Act.",
+      "rationale": "The text provides for formal arrangements between the Governor-General and State/Territory authorities for State/Territory officers to perform functions under the Act, which constitutes an inter-jurisdictional coordination/cooperation mechanism in operative provisions.",
       "coverage": "Substantive",
-      "confidence": 0.74,
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.72
       },
       "coverage_confidence": 0.62,
       "coverage_confidence_source": "verbalized",
@@ -324,7 +322,7 @@
         "verbalized": 0.62
       },
       "evidence_verified": true,
-      "evidence_original": "1 Central Authorities shall co-operate with each other and promote co-operation amongst the competent authorities in their States to achieve the purposes of the Convention.",
+      "evidence_original": "(1) The Governor-General may make an arrangement with the relevant authority of a State or internal Territory for the performance by an officer of the State or Territory of a function under this Act.",
       "evidence_original_aligned": true
     },
     "3.2": {
@@ -332,83 +330,7 @@
       "indicator": "Data collection or information system",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences focus on cooperation and information-sharing for child protection (e.g., informing competent authorities about serious danger to a child) but do not establish or mandate a system/entity to collect, record, monitor, report, manage, or exchange data on violence against women, victims, or cases as required by the criterion.",
-      "coverage": null,
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "3.3": {
-      "id": "3.3",
-      "indicator": "Gender mainstreaming institutionalisation",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences mention gender mainstreaming or establish any gender mainstreaming mechanism; the excerpts are largely legislative history/contents and child protection convention material unrelated to institutionalizing gender mainstreaming for violence against women policies.",
-      "coverage": null,
-      "confidence": 0.86,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.86
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "3.4": {
-      "id": "3.4",
-      "indicator": "Training and capacity building",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not mandate or provide for training, technical guidance, or capacity building for implementing personnel. References shown relate to institutional arrangements, delegation, and child protection cooperation, not training requirements.",
-      "coverage": null,
-      "confidence": 0.82,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.82
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "3.5": {
-      "id": "3.5",
-      "indicator": "Monitoring and evaluation",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The provided sentences do not establish monitoring and evaluation of violence against women policy implementation or service delivery, nor do they state that such implementation shall be monitored/evaluated. The only reporting reference shown concerns a council’s operations report, not VAW implementation monitoring.",
-      "coverage": null,
-      "confidence": 0.76,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.76
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "3.6": {
-      "id": "3.6",
-      "indicator": "National budget allocation",
-      "included": "No",
-      "evidence": null,
-      "rationale": "No candidate sentence creates a requirement to allocate budget/funding for violence against women response or prevention. The excerpts include remuneration/allowances and administrative provisions, but not a binding funding allocation for VAW implementation.",
+      "rationale": "The provided sentences discuss cooperation and information exchange in the context of an international child protection convention and other procedural matters, but do not establish or mandate a system/entity responsible for collecting, recording, monitoring, reporting, managing, or exchanging data specifically on violence against women, victims, or cases, nor assign such responsibility to an agency.",
       "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
@@ -422,12 +344,88 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention gender mainstreaming or establish/require a gender mainstreaming mechanism (e.g., focal points, working groups, integration into planning/budgeting) for women’s protection or violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided excerpts are largely legislative history tables and procedural provisions, and do not contain any explicit mandate or provision for training, technical guidance, or capacity building for officials/service providers implementing violence against women policy. References to “professional training” appear only as an exception context for publication of accounts of proceedings, not as a requirement to train implementing personnel.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish a monitoring/evaluation mechanism for violence against women policy implementation or service delivery. While there is a requirement for a review of the operation of a specific Division (cross-examination protections) and annual reporting by the Family Law Council, these are not framed as monitoring and evaluation of violence against women policy implementation/service delivery as such, and no broader M&E framework for VAW is specified in the provided text.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not contain an operative provision requiring allocation of budget/funding for violence against women response or prevention. The only cost-related language concerns authorities bearing their own costs in applying a convention chapter and general references to grants for the Australian Institute of Family Studies, which are not tied to VAW response/prevention funding requirements.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
     "4.1": {
       "id": "4.1",
       "indicator": "Integrated service unit for VAW",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences are largely compilation metadata, amendment histories, tables of contents, and provisions unrelated to establishing or mandating an integrated/multidisciplinary service mechanism for women victims/survivors of violence. The only substantive excerpts shown concern court procedure (e.g., cross-examination protections) and international child protection cooperation, not an integrated victim service unit for VAW.",
+      "rationale": "The provided sentences are largely amendment-history/contents listings and procedural provisions from the Family Law Act, without any operative provision establishing or recognising an integrated or multidisciplinary victim service mechanism (e.g., one-stop centre) for women victims/survivors of violence, or assigning an agency to coordinate multiple victim services.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -446,7 +444,7 @@
       "indicator": "Reporting/hotline service",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences establish or mandate a hotline, complaint intake service, or other reporting/help-seeking mechanism for women victims/survivors of violence. The excerpts shown focus on legislative history, court procedure, and international child protection cooperation; they do not create a victim reporting channel or designated complaint-receiving service for VAW.",
+      "rationale": "The candidate sentences do not establish or mandate any hotline/helpline or designated reporting/complaints service for victims/survivors of violence. The excerpts shown are primarily amendment-history/contents listings and procedural provisions (e.g., arrests, court rules, cross-examination protections) rather than a victim reporting or assistance mechanism.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -465,12 +463,12 @@
       "indicator": "Safety/protection shelter",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention shelters, safe houses, refuge/crisis accommodation, or any authority duty to provide residential protection for women victims/survivors of violence. The only potentially related provision concerns injunctions about entering/removing from the matrimonial home, which is not the same as providing safe accommodation/shelter services for victims.",
+      "rationale": "No sentence shown establishes or mandates shelters, safe houses, crisis accommodation, or other residential protection for women victims/survivors of violence. While injunctions can restrain entry to a residence, the excerpts do not provide for shelter/safe accommodation services or relocation/residential protection facilities for victims.",
       "coverage": null,
-      "confidence": 0.8,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.85
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -484,12 +482,12 @@
       "indicator": "Legal assistance",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text references legal aid in the context of costs considerations and communications to legal aid bodies, it does not establish or guarantee legal assistance/legal aid specifically for women victims/survivors of violence, nor identify victims of violence as eligible. The excerpts shown are about court costs and administrative handling of legal aid-related documents, not a VAW-targeted legal assistance entitlement or service mechanism.",
+      "rationale": "The excerpts reference legal aid only in general procedural contexts (e.g., communications to a legal aid body; the Family Law Council’s function to advise on legal aid; costs provisions referencing whether a party receives legal aid), but do not establish an entitlement or service providing legal assistance specifically for women victims/survivors of violence.",
       "coverage": null,
-      "confidence": 0.75,
+      "confidence": 0.8,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.75
+        "verbalized": 0.8
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -503,7 +501,7 @@
       "indicator": "Health/medical services",
       "included": "No",
       "evidence": null,
-      "rationale": "No candidate sentences provide for medical examination, treatment, forensic services, or other health services linked to women victims/survivors of violence. The excerpts shown are legislative history and court procedure provisions, without any operative health-sector response to VAW.",
+      "rationale": "The provided sentences do not require or provide medical/health services for women victims/survivors of violence. The only health-related reference concerns medical procedures/examinations of children in evidentiary rules, which is not a VAW victim health-service provision.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -522,12 +520,12 @@
       "indicator": "Psychosocial counselling services",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided candidate sentences are largely compilation metadata, amendment histories, procedural provisions, and evidentiary rules. While one sentence references examination/assessment by a psychiatrist or psychologist in the context of admissibility of evidence about child abuse risk, it does not establish psychosocial/psychological counselling or trauma-support services for women victims/survivors of violence, nor any referral/support mechanism for such services.",
+      "rationale": "The provided candidate sentences are largely amendment-history/contents material and do not contain any operative provision establishing psychosocial/psychological counselling, trauma support, mental-health support, or referral mechanisms for women victims/survivors of violence. Mentions of “family counselling” appear only as a rule-making subject matter and are not framed as psychosocial/trauma services for VAW victims in the excerpts shown.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -541,26 +539,7 @@
       "indicator": "Religious/spiritual counselling",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences include legislative history and a provision mentioning 'religious beliefs or interests' only in the context of identifying information for publication restrictions. There is no operative provision providing religious/spiritual counselling, pastoral care, or faith-based victim support services for women victims/survivors of violence.",
-      "coverage": null,
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "4.8": {
-      "id": "4.8",
-      "indicator": "Recovery and support for victims",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not establish rehabilitation, recovery, reintegration, or longer-term support services for women victims/survivors of violence. The excerpts are primarily legislative history, court procedure, and other unrelated provisions (e.g., sanctions, suppression orders). No victim recovery or reintegration measures are specified.",
+      "rationale": "Across the candidate sentences provided, there is no operative provision that provides religious/spiritual counselling, pastoral care, or faith-based support to women victims/survivors of violence, nor any assignment of such roles to religious leaders or institutions. The excerpts are primarily amendment history/contents and procedural provisions unrelated to faith-based victim support.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -574,17 +553,36 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not set out operative provisions establishing recovery/rehabilitation/reintegration or longer-term support measures (e.g., housing, livelihood, vocational training) specifically for women victims/survivors of violence. The excerpts shown are predominantly amendment history/contents and procedural provisions, without victim recovery services or mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
     "4.9": {
       "id": "4.9",
       "indicator": "Perpetrator programmes",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not establish or mandate perpetrator intervention/rehabilitation/behaviour-change programmes for violence against women. References to 'courses, programs and other services' appear only as a rule-making power context without specifying perpetrator programmes, and other excerpts concern sanctions, procedure, and intervention rights rather than perpetrator treatment or behaviour-change services.",
+      "rationale": "The candidate sentences do not establish perpetrator intervention/rehabilitation/treatment/behaviour-change programmes for violence against women. While there are references to sanctions and procedural matters, nothing in the provided excerpts specifies perpetrator-focused programmes or mandated participation in such programmes.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.88,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -598,12 +596,12 @@
       "indicator": "Information and education about VAW",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences are largely compilation metadata, amendment histories, tables of contents, and procedural provisions (e.g., witness protection, suppression orders). None of the candidate sentences explicitly require or provide information, awareness, communication, campaigns, or education activities directed at violence against women as a primary prevention measure.",
+      "rationale": "The provided candidate sentences are largely amendment-history/section listings and procedural provisions, and do not contain any operative requirement for information, awareness, communication, or education activities specifically directed at violence against women or prevention of violence against women.",
       "coverage": null,
-      "confidence": 0.97,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -617,12 +615,12 @@
       "indicator": "Information and education about gender equality",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences consist of amendment history listings, compilation notes, and Child Protection Convention provisions about cooperation and providing information on laws/services relating to protection of children. There is no operative provision requiring information/education/awareness activities about gender equality or women's rights, nor any explicit link to preventing violence against women.",
+      "rationale": "The candidate sentences do not include operative provisions requiring or providing education/awareness activities about gender equality or women’s rights, nor do they explicitly link any such activities to prevention of violence against women. The excerpts are primarily structural headings and amendment history.",
       "coverage": null,
-      "confidence": 0.97,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -636,12 +634,12 @@
       "indicator": "Information and education about VAW laws and policies",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not specify dissemination or public education about laws/policies concerning violence against women. The only explicit “provide information as to the laws” language shown relates to laws/services for protection of children under the Child Protection Convention, not VAW laws or policies.",
+      "rationale": "None of the candidate sentences provide for dissemination, public education, or awareness-raising about laws/policies/legal protections relating to violence against women. The excerpts are mainly amendment history and procedural/structural references without an information/education mandate tied to VAW laws or policies.",
       "coverage": null,
-      "confidence": 0.96,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.96
+        "verbalized": 0.92
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -655,12 +653,12 @@
       "indicator": "Prevention through education and improving the quality of education",
       "included": "No",
       "evidence": null,
-      "rationale": "The retrieved sentences are mainly legislative history and procedural provisions and do not identify education, educational institutions, curricula, or education-quality improvements as measures to prevent violence against women. No explicit linkage to VAW prevention through formal education mechanisms appears in the provided text.",
+      "rationale": "The provided candidate sentences are amendment-history and table-of-contents style references from the Family Law Act 1975 (e.g., parts, divisions, section numbers, and legislative history). None of the sentences explicitly identify education, educational institutions, curricula, or improving education quality as a primary prevention measure for violence against women, nor do they assign responsibilities to education authorities for such prevention.",
       "coverage": null,
-      "confidence": 0.97,
+      "confidence": 0.98,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.98
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -674,12 +672,12 @@
       "indicator": "Engagement of men and boys",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences describe prevention activities engaging men or boys (e.g., programmes, campaigns, norm-change initiatives) aimed at preventing violence against women. The excerpts shown relate to family law provisions, amendment histories, and child protection convention material, without any targeted engagement of men/boys for VAW prevention.",
+      "rationale": "The candidate sentences consist of section headings, amendment histories, and procedural/institutional provisions (e.g., injunctions, court procedure, establishment of the Australian Institute of Family Studies). None of the provided sentences explicitly require or provide primary prevention activities engaging men or boys (e.g., programmes, campaigns, norm-change initiatives) to prevent violence against women.",
       "coverage": null,
-      "confidence": 0.97,
+      "confidence": 0.98,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.98
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -693,7 +691,7 @@
       "indicator": "Engagement/collaboration with civil society organisations and NGOs",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences are largely compilation metadata, amendment history, and provisions about international child protection cooperation between central authorities/competent authorities, as well as internal staffing/delegation provisions. None of the candidate sentences explicitly establish, require, or authorise collaboration with civil society organisations or NGOs in relation to prevention of or response to violence against women.",
+      "rationale": "The provided sentences are largely amendment-history tables and procedural provisions. None of the candidate sentences explicitly establish, require, or authorise cooperation/collaboration with civil society organisations or NGOs in relation to preventing or responding to violence against women (or family violence).",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -712,12 +710,12 @@
       "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not establish or require engagement with religious or traditional/cultural organisations or leaders in relation to violence against women. The only religion-related content concerns identifying a person's religious beliefs for publication-restriction purposes, which is unrelated to collaboration for VAW prevention/response.",
+      "rationale": "The candidate sentences do not contain operative provisions establishing or requiring engagement with religious or traditional/cultural organisations or leaders in relation to violence against women. The only religion-related reference appears in a legislation history title, which does not establish any collaboration mechanism and is not linked to VAW prevention/response in the provided text.",
       "coverage": null,
-      "confidence": 0.94,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.94
+        "verbalized": 0.92
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -731,7 +729,7 @@
       "indicator": "Engagement/collaboration with education institutions",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention schools, universities, or other education institutions as partners or actors in preventing or responding to violence against women. References to research functions of the Australian Institute of Family Studies are not framed as collaboration with education institutions on VAW.",
+      "rationale": "None of the candidate sentences mention schools, universities, or other education institutions as partners or participants in preventing or responding to violence against women (or family violence). References to students occur only in the context of publication exceptions, not institutional collaboration on VAW.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -750,12 +748,12 @@
       "indicator": "Engagement/collaboration with international organisations",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences address cooperation mechanisms under international conventions (e.g., central authorities/competent authorities of Convention countries) mainly for child protection and maintenance matters, not violence against women. They do not establish cooperation with international organisations specifically concerning VAW, and treaty references alone do not qualify under the coding rules.",
+      "rationale": "The candidate sentences address international conventions and cooperation between central/competent authorities of Convention countries (i.e., state-to-state cooperation mechanisms) concerning child protection, not collaboration with international organisations on violence against women. References to international agreements/conventions alone do not establish collaboration with international organisations on VAW, and no such VAW-specific cooperation with international organisations is shown in the provided text.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -769,12 +767,12 @@
       "indicator": "Engagement/collaboration with media",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference media only in the context of defining 'news publisher' and restricting publication of court proceedings, not as partners for VAW prevention/response. There is no operative provision establishing collaboration with media on violence against women.",
+      "rationale": "The retrieved sentences primarily concern procedural matters, suppression/non-publication orders, and definitions relating to publication and “news publisher” in court proceedings. While media actors (news publishers) are mentioned as entitled to be heard regarding suppression/non-publication orders, there is no explicit establishment/requirement/authorisation of engagement or collaboration with media organisations for the prevention of or response to violence against women (VAW) specifically, nor are media identified as partners in VAW prevention/awareness campaigns.",
       "coverage": null,
-      "confidence": 0.92,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -788,12 +786,12 @@
       "indicator": "Engagement/collaboration with communities and society",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not establish community participation mechanisms for preventing or responding to violence against women. Provisions about open court proceedings or intervention by 'any person' in proceedings are procedural and not framed as community engagement for VAW prevention/response.",
+      "rationale": "The candidate sentences are largely legislative history and procedural provisions (intervention, suppression orders, arrests, etc.). They do not establish or require community participation, community-based programmes, or collaboration with communities/members of the public specifically for preventing or responding to violence against women. References to “public interest” or “members of the public” occur in unrelated procedural contexts (e.g., open justice, searching conveyances in public places) and do not constitute a VAW-focused engagement mechanism.",
       "coverage": null,
-      "confidence": 0.84,
+      "confidence": 0.83,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.84
+        "verbalized": 0.83
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -807,12 +805,12 @@
       "indicator": "Engagement/collaboration with business and private sector",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention businesses, employers, or private-sector actors as partners in preventing or responding to violence against women. References to 'business, official or professional acquaintances' occur only in publication-identification provisions and are unrelated to VAW collaboration mechanisms.",
+      "rationale": "The retrieved sentences do not establish or require cooperation with businesses, employers, private companies, or other private-sector actors in relation to preventing or responding to violence against women. Mentions of workplaces appear only as part of injunction examples (e.g., restraining entry to a place of work) and are not framed as private-sector engagement or partnership for VAW prevention/response.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -826,7 +824,7 @@
       "indicator": "Local government budget",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences are largely headings/amendment history and provisions about costs, legal aid funding, and Commonwealth/State/Territory entities. None explicitly identify a local government/municipal budget as a funding source.",
+      "rationale": "The cited provisions discuss costs borne by central authorities/public authorities and extensive amendment history, but do not explicitly identify local government budgets as a funding source.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -845,17 +843,17 @@
       "indicator": "National government budget",
       "included": "Yes",
       "evidence": "(b) to advise and assist the Minister in relation to the making of grants, and with the approval of the Minister to make grants, out of moneys available under appropriations made by the Parliament, for purposes related to the functions of the Institute and the supervising of the employment of grants so made.",
-      "rationale": "The text explicitly refers to making grants \"out of moneys available under appropriations made by the Parliament,\" which indicates national (Commonwealth) government budget appropriations as a funding source.",
+      "rationale": "The text explicitly refers to making grants out of moneys available under appropriations made by the Parliament, which indicates national government budget/appropriations as a funding source.",
       "coverage": "Substantive",
-      "confidence": 0.9,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.92
       },
-      "coverage_confidence": 0.75,
+      "coverage_confidence": 0.85,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.75
+        "verbalized": 0.85
       },
       "evidence_verified": true,
       "evidence_original": "(b) to advise and assist the Minister in relation to the making of grants, and with the approval of the Minister to make grants, out of moneys available under appropriations made by the Parliament, for purposes related to the functions of the Institute and the supervising of the employment of grants so made.",
@@ -866,12 +864,12 @@
       "indicator": "International support/donors",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss international conventions and cooperation between Contracting States/Convention countries (e.g., requests to assist in implementation of child protection measures), but do not mention international funding, donor support, foreign aid, UN agencies, or other international financial/implementation assistance for women’s protection/VAW measures.",
+      "rationale": "The cited passages describe international cooperation between Contracting States and implementation of international conventions on child protection, but they do not mention international funding, donor support, foreign aid, or international assistance for women’s protection/VAW measures.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -885,12 +883,12 @@
       "indicator": "Other legal sources",
       "included": "No",
       "evidence": null,
-      "rationale": "The retrieved sentences are primarily legislative history/amendment notes and provisions about costs, court powers, and international conventions. They do not identify any funding/budget source categorized as \"other legal sources\" (i.e., non-governmental or alternative funding sources) within the provided text.",
+      "rationale": "The cited text includes legislative history, cost rules, and references to legal aid and charges, but does not specify any distinct 'other legal sources' of funding/budget beyond government appropriations or general cost-bearing provisions.",
       "coverage": null,
-      "confidence": 0.73,
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.73
+        "verbalized": 0.72
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -904,7 +902,7 @@
       "indicator": "Provincial government budget",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention a provincial/regional government budget as a funding source. References to States/Territories relate to legal jurisdiction, intervention, or entities, not budgetary funding streams.",
+      "rationale": "The cited passages do not explicitly mention provincial government budgets as a funding source; references are to Commonwealth/State/Territory laws and appropriations rather than a provincial budget line.",
       "coverage": null,
       "confidence": 0.88,
       "confidence_source": "verbalized",
@@ -920,14 +918,18 @@
     }
   },
   "split_dimensions": {
-    "01_scope_of_violence.txt": 2,
-    "04_Specialised_Support_Services.txt": 2
+    "01_scope_of_violence.txt": 3,
+    "02_Protection_and_Justice.txt": 2,
+    "03_Institutional_mechanisms.txt": 2,
+    "04_Specialised_Support_Services.txt": 2,
+    "05_Primary_prevention.txt": 2,
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
   },
   "indicator_count": 47,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 5,
-    "resolved": 5,
+    "sentence_aligned": 4,
+    "resolved": 4,
     "rate": 1.0
   }
 }

@@ -8,7 +8,7 @@ Date of Adoption: 26/9/2004
 
 Published in the Official Gazette: Date: 12/10/2004 Number: 25611
 
-Published in the Düstur: Series: 5 Volume: 43
+Published in Düstur: Series: 5 Volume: 43
 
 FIRST BOOK
 
@@ -26,204 +26,204 @@ Purpose of the Penal Code
 
 #### Article 1- (1) The purpose of the Penal Code is to protect individual rights and
 
-freedoms, public order and security, the rule of law, public health and the environment, social peace, and to prevent the commission of crimes. The Code regulates the fundamental principles of criminal liability and the types of crimes, punishments and security measures for the realization of this purpose. Principle of legality in crime and punishment
+freedoms, public order and security, the rule of law, public health and the environment, social peace, and to prevent the commission of crimes. The fundamental principles of criminal liability and the types of crimes, penalties and security measures are regulated in the Law for the realization of this purpose. Principle of legality in crimes and punishments
 
-#### Article 2- (1) No person may be punished or subjected to a security measure for an act
+#### Article 2- (1) No one may be punished for an act which is not explicitly defined as a crime by law, and
 
-that is not expressly defined as a crime by law. No punishment or security measure other than those prescribed by law may be imposed.
+no security measure may be imposed. No penalty or security measure other than the penalties and security measures prescribed by law may be imposed.
 
 (2) Crimes and punishments may not be established by regulatory acts of the administration.
 
-(3) Analogy may not be made in the application of provisions containing crimes and punishments. Provisions containing crimes and punishments may not be interpreted broadly in a manner that leads to analogy.
+(3) Analogy may not be used in the application of provisions of laws containing crimes and punishments. Provisions containing crimes and punishments may not be interpreted broadly in a manner that would lead to analogy.
 
 Principle of justice and equality before the law
 
-#### Article 3- (1) A person who commits a crime shall be sentenced to punishment and
+#### Article 3- (1) A penalty and security measure proportionate to the gravity of the act committed shall be
 
-security measures proportionate to the gravity of the act committed.
+imposed on a person who commits a crime.
 
-(2) In the application of the Penal Code, no distinction may be made between persons on the basis of race, language, religion, sect, nationality, color, sex, political or other ideas or thoughts, philosophical belief, national or social origin, birth, economic or other social status, and no privilege may be granted to any person.
+(2) In the application of the Penal Code, no distinction may be made between persons on the basis of race, language, religion, sect, nationality, color, sex, political or other ideas or thoughts, philosophical belief, national or social origin, birth, economic and other social status, and no privilege may be granted to any person.
 
-1 For the entry into force and implementation of this Code and references made to the Turkish Penal Code numbered 765 in various legislation, see Law numbered 5252 dated 4/11/2004.
+1 For the entry into force and manner of application of this Law and references made to the Turkish Penal Code numbered 765 in various legislation, see Law numbered 5252 dated 4/11/2004.
 
 Binding nature of the law
 
-#### Article 4- (1) Ignorance of criminal law is not an excuse.
+#### Article 4- (1) Ignorance of criminal laws is not an excuse.
 
-(2) (Repealed: 29/6/2005 – 5377/1 art.)
+(2) (Repealed: 29/6/2005 – Article 5377/1)
 
 Relationship with special laws
 
-#### Article 5- (1) The general provisions of this Code shall also apply to crimes in special
+#### Article 5- (1) The general provisions of this Law also apply to crimes in special penal laws and laws
 
-criminal laws and laws containing criminal provisions.
+containing penalties.
 
 Definitions
 
 #### Article 6- (1) In the application of criminal laws;
 
-a) The term citizen means a person who is a Turkish citizen at the time of committing the act,
+a) The term citizen means a person who was a Turkish citizen at the time of committing the act,
 
-b) The term child means a person who has not yet completed eighteen years of age,
+b) The term child means a person who has not yet reached the age of eighteen,
 
-c) The term public official means a person who participates in the performance of public activity by appointment or election or in any manner, permanently, for a fixed term or temporarily,
+c) The term public official means a person who participates in the performance of public activity by appointment or election or in any manner on a permanent, temporary or transient basis,
 
-d) The term performing judicial duties means members and judges of high courts, judicial and administrative courts, as well as public prosecutors and lawyers,2
+d) The term performing judicial function means members and judges of high courts, judicial and administrative courts, public prosecutors and lawyers,2
 
-e) The term night time means the period of time beginning one hour after sunset and continuing until one hour before sunrise,
+e) The term nighttime means the period of time that begins one hour after sunset and continues until one hour before sunrise,
 
 f) The term weapon means;
 
 1. Firearms,
 
-2. Explosive materials,
+2. Explosive substances,
 
-3. All kinds of cutting, piercing or blunt instruments made for use in attack and defense,
+3. All types of cutting, piercing or grinding tools made for use in attack and defense,
 
 4. Other things suitable for actual use in attack and defense even if not made for the purpose of attack and defense,
 
-5. Incendiary, corrosive, injurious, asphyxiating, poisonous, nuclear, radioactive, chemical, biological substances causing permanent illness,
+5. Burning, corrosive, injurious, suffocating, poisonous, nuclear, radioactive, chemical, biological substances causing permanent illness,
 
-g) The term by way of press and publication means publications made through all kinds of written, visual, audio and electronic mass media,
+g) The term through press and publication means publications made through all kinds of written, visual, audio and electronic mass media,
 
-h) The term habitual offender means a person who commits the basic form of an intentional crime or its qualified forms requiring more severe or less punishment more than twice at different times within one year,
+h) The term habitual offender means a person who commits the basic form of an intentional crime or its qualified forms requiring heavier or lighter punishment more than twice within one year at different times,
 
-i) The term person who makes crime a profession means a person who is accustomed to providing his livelihood, even partially, with gains obtained from crime,
+i) The term person who has adopted crime as a profession means a person who has become accustomed to providing his livelihood, even partially, with income obtained from crime,
 
-j) The term organization member offender means a person who establishes, manages, joins a criminal organization or commits crimes on behalf of the organization together with others or alone, is understood.
+j) The term organized crime offender means a person who establishes, directs, joins a criminal organization or commits a crime on behalf of the organization together with others or alone.
 
-2 By Article 156 of Decree Law numbered 700 dated 2/7/2018, the phrase "and judicial, administrative and military" in this subparagraph was changed to ", judicial and administrative".
+2 By Article 156 of Decree Law numbered 700 dated 2/7/2018, the phrase "and judicial, administrative and military" in this subparagraph was amended as ", judicial and administrative".
 
 SECOND CHAPTER
 
 Scope of Application of the Law
 
-Application with respect to time
+Application in terms of time
 
-#### Article 7- (1) No person may be punished or subjected to a security measure for an act
+#### Article 7- (1) No one may be punished and no security measure may be imposed for an act which is not
 
-that is not considered a crime according to the law in force at the time it was committed. No person may be punished or subjected to a security measure for an act that is not considered a crime according to a law that enters into force after it was committed. If such a punishment or security measure has been imposed, its execution and legal consequences shall automatically cease.
+considered a crime under the law in force at the time it was committed. No one may be punished and no security measure may be imposed for an act which is not considered a crime under a law that enters into force after it was committed. If such a penalty or security measure has been imposed, its execution and legal consequences shall automatically cease.
 
-(2) If the provisions of the law in force at the time the crime was committed and the laws that subsequently entered into force are different, the law more favorable to the offender shall be applied and executed.
+(2) If the provisions of the law in force at the time the crime was committed and the laws subsequently entering into force differ, the law more favorable to the offender shall be applied and enforced.
 
-(3) (Amended: 29/6/2005 – 5377/2 art.) Provisions relating to the enforcement regime, except those relating to the suspension of imprisonment, conditional release and recidivism, shall be applied immediately.
+(3) (Amended: 29/6/2005 – Article 5377/2) Provisions regarding the execution regime are applied immediately, except for those relating to suspension of imprisonment, conditional release and recidivism.
 
-(4) Temporary or time-limited laws shall continue to be applied to crimes committed during the period they were in force.
+(4) Temporary or time-limited laws continue to be applied to crimes committed during the period they were in force.
 
-Application with respect to place
+Application in terms of place
 
 #### Article 8
 
-(1) Turkish laws shall apply to crimes committed in Turkey. A crime is considered to have been committed in Turkey if the act is committed partially or entirely in Turkey or if the result occurs in Turkey.
+(1) Turkish laws apply to crimes committed in Turkey. If the act is committed partially or completely in Turkey or the result occurs in Turkey, the crime is considered to have been committed in Turkey.
 
-(2) A crime is considered to have been committed in Turkey when committed;
+(2) A crime is considered to have been committed in Turkey when it is committed;
 
 a) In Turkish land and airspace and in Turkish territorial waters,
 
-b) On the high seas and in the airspace above it, on or with Turkish sea and air vessels,
+b) On the high seas and in the airspace above it, in or with Turkish maritime and air vessels,
 
-c) On or with Turkish naval and air war vessels,
+c) In or with Turkish maritime and air military vessels,
 
-d) On or against fixed platforms established on Turkey's continental shelf or exclusive economic zone.
+d) On fixed platforms installed on Turkey's continental shelf or in its exclusive economic zone or against them.
 
 Conviction in a foreign country
 
-#### Article 9- (1) A person who has been convicted in a foreign country for a crime
+#### Article 9- (1) A person who has been convicted in a foreign country for a crime committed in Turkey shall
 
-committed in Turkey shall be retried in Turkey.
+be retried in Turkey.
 
-Official duties crimes
+Official duty crimes
 
-#### Article 10- (1) A person who has undertaken an office or duty on behalf of Turkey in a
+#### Article 10- (1) A person who has assumed an official position or duty on behalf of Turkey in a foreign
 
-foreign country and commits a crime in connection therewith shall be retried in Turkey, even if a conviction has been rendered against him in the foreign country in relation to this act.
+country and commits a crime in this connection shall be retried in Turkey even if a conviction has been issued against him in a foreign country for this act.
 
 Crime committed by a citizen
 
-#### Article 11- (1) If a Turkish citizen commits a crime in a foreign country, other than the
+#### Article 11- (1) If a Turkish citizen commits a crime in a foreign country, other than the crimes specified
 
-crimes specified in Article 13, that requires imprisonment with a lower limit of not less than one year according to Turkish laws and he is in Turkey, he shall be punished according to Turkish laws on condition that no conviction has been rendered in the foreign country for this crime and that prosecution is possible in Turkey.
+in Article 13, which requires imprisonment with a minimum of not less than one year under Turkish laws, and is present in Turkey, he shall be punished under Turkish laws provided that he has not been convicted for this crime in a foreign country and that prosecutability exists in Turkey.
 
-(2) If the crime requires imprisonment with a lower limit of less than one year, prosecution is subject to the complaint of the injured party or the foreign government. In this case, the complaint must be made within six months from the date the citizen enters Turkey.
+(2) If the crime requires imprisonment with a minimum of less than one year, prosecution is subject to a complaint by the victim or the foreign government. In this case, the complaint must be made within six months from the date the citizen entered Turkey.
 
 Crime committed by a foreigner
 
-#### Article 12- (1) A foreigner, with the exception of the offenses specified in Article 13, under Turkish laws
+#### Article 12- (1) A foreigner, except for crimes listed in Article 13,
 
-if they commit in a foreign country an offense that requires, according to its lower limit, at least one year of imprisonment, to the detriment of Turkey, and if they are found in Turkey, shall be punished according to Turkish laws. The prosecution is subject to the request of the Minister of Justice.
+who commits a crime in a foreign country to the detriment of Turkey which requires a minimum sentence of at least one year imprisonment according to Turkish laws, and is present in Turkey, shall be punished according to Turkish laws. The prosecution is subject to the request of the Minister of Justice.
 
-(2) In case the offense specified in the above paragraph is committed to the detriment of a Turkish citizen or a private law legal entity established under Turkish laws, and the perpetrator is found in Turkey, upon the complaint of the victim of the offense, provided that no judgment has been rendered in a foreign country for this offense, the perpetrator shall be punished according to Turkish laws.
+(2) If the crime specified in the above paragraph is committed to the detriment of a Turkish citizen or a private law legal entity established under Turkish laws, and the perpetrator is present in Turkey, the perpetrator shall be punished according to Turkish laws upon the complaint of the victim, provided that no judgment has been rendered for this crime in a foreign country.
 
 (3) If the victim is a foreigner, the perpetrator shall be prosecuted upon the request of the Minister of Justice in the presence of the following conditions:
 
-- a) That the offense requires, according to its lower limit under Turkish laws, not less than three years of imprisonment.
-- b) That no extradition treaty exists or that the extradition request has not been accepted by the government of the country where the offense was committed or of the state of which the perpetrator is a national.
-  - (4) A foreigner who has been convicted by a foreign court for an offense falling within the scope of the first paragraph, or whose case or punishment has lapsed for any reason, or who has been acquitted, or whose offense has ceased to be prosecutable, shall be retried in Turkey upon the request of the Minister of Justice.
-  - (5) (Added: 18/6/2014-6545/56 art.) In cases falling within the scope of the first paragraph, prosecution for bribery and influence peddling offenses is not subject to the request of the Minister of Justice.
+- a) The crime requires a minimum sentence of not less than three years imprisonment according to Turkish laws.
+- b) The absence of an extradition treaty for criminals or the rejection of the extradition request by the government of the country where the crime was committed or the state of which the perpetrator is a national.
+  - (4) A foreigner who has been convicted by a foreign court for a crime falling under the first paragraph, or whose case or sentence has been dismissed for any reason, or who has been acquitted, or whose crime has ceased to be prosecutable, shall be retried in Turkey upon the request of the Minister of Justice.
+  - (5) (Added: 18/6/2014-6545/56 art.) In cases falling under the first paragraph, prosecution for bribery and influence peddling crimes is not subject to the request of the Minister of Justice.
 
-Other offenses
+Other crimes
 
-#### Article 13- (1) When the following offenses are committed by a citizen or foreigner in a foreign country,
+#### Article 13- (1) If the following crimes are committed in a foreign country
 
-Turkish laws shall apply:
+by a citizen or foreigner, Turkish laws shall apply:
 
-- a) Offenses included under the Second Book, First Part.
-- b) Offenses included in the Third, Fourth, Fifth, Sixth, Seventh and Eighth Chapters under the Second Book, Fourth Part.
+- a) Crimes under Book Two, Part One.
+- b) Crimes under Book Two, Part Four, Chapters Three, Four, Five, Six, Seven and Eight.
 - c) Torture (articles 94, 95).
 - d) Intentional pollution of the environment (article 181).
-- e) Production and trafficking of narcotic or stimulant substances (article 188), facilitating the use of narcotic or stimulant substances (article 190).
-- f) Counterfeiting of currency (article 197), production and trafficking of instruments used for counterfeiting currency and valuable stamps (article 200), counterfeiting of seals (article 202).
+- e) Manufacturing and trafficking of narcotics or stimulants (article 188), facilitating the use of narcotics or stimulants (article 190).
+- f) Counterfeiting of currency (article 197), production and trafficking of instruments used for manufacturing currency and valuable stamps (article 200), counterfeiting of seals (article 202).
 - g) Prostitution (article 227).
 - h) (Repealed: 26/6/2009 – 5918/1 art.)
-- i) Offenses of hijacking or detention of maritime, railway or airway transportation vehicles (article 223, paragraphs 2, 3) or damage committed against these vehicles (article 152).
-  - (2) (Added second paragraph: 29/6/2005 – 5377/3 art.) Except for those included in the Third, Fourth, Fifth, Sixth and Seventh Chapters under the Second Book, Fourth Part; prosecution in Turkey for offenses falling within the scope of the first paragraph is subject to the request of the Minister of Justice
-  - (3) Even if a conviction or acquittal decision has been rendered in a foreign country for the offenses specified in subparagraphs (a) and (b) of the first paragraph, prosecution shall be conducted in Turkey upon the request of the Minister of Justice.3 Investigation in alternative punishments
+- i) Crimes of hijacking or detention of maritime, railway or airway transportation vehicles (article 223, paragraphs 2, 3) or causing damage to these vehicles (article 152).
+  - (2) (Added second paragraph: 29/6/2005 – 5377/3 art.) Except for those under Book Two, Part Four, Chapters Three, Four, Five, Six and Seven; prosecution in Turkey for crimes falling under the first paragraph is subject to the request of the Minister of Justice
+  - (3) Even if a conviction or acquittal decision has been rendered in a foreign country for crimes listed in subparagraphs (a) and (b) of the first paragraph, prosecution shall be conducted in Turkey upon the request of the Minister of Justice.3 Investigation in alternative penalties
 
-#### Article 14- (1) In the cases specified in Articles 11 and 12, if in the legal provision containing the offense subject to investigation,
+#### Article 14- (1) In the cases specified in Articles 11 and 12, if the application of either
 
-the application of either imprisonment or judicial fine is considered alternative, no investigation or prosecution shall be initiated.
+imprisonment or judicial fine is considered alternative in the legal provision where the crime subject to investigation is located, no investigation or prosecution shall be initiated.
 
-Calculation of the punishment that constitutes a condition for investigation
+Calculation of the penalty that is a condition for investigation
 
-#### Article 15- (1) In cases where the amount constitutes a condition for investigation, the punishment shall be calculated
+#### Article 15- (1) In cases where the amount constitutes a condition for investigation, the penalty
 
-during the investigation phase taking into account the lower limit of legal aggravating circumstances and the upper limit of legal mitigating circumstances.
+shall be calculated by taking into account the lower limit of the legal aggravating grounds and the upper limit of the legal mitigating grounds asserted at the investigation stage.
 
-Deduction from punishment
+Deduction from penalty
 
-#### Article 16- (1) For an offense committed anywhere, the time spent in a foreign country in
+#### Article 16- (1) Regardless of where it was committed, the time spent in a foreign country
 
-detention, observation, arrest or imprisonment shall be deducted from the punishment to be imposed in Turkey
+in custody, under observation, in detention or imprisonment for a crime shall be deducted from the penalty
 
-for the same offense.
+to be imposed in Turkey for the same crime.
 
-Deprivations of rights
+Deprivation of rights
 
-#### Article 17- (1) In the cases explained in the above articles, the court, upon the request of the Public Prosecutor,
+#### Article 17- (1) In the cases explained in the above articles, if a judgment rendered by foreign
 
-shall decide on the validity of the consequences under Turkish laws if the judgment rendered by foreign courts, which is not contrary to the Turkish legal order, requires a deprivation of a right under Turkish laws.
+courts and not contrary to the Turkish legal order requires a deprivation of a right according to Turkish laws, the court shall decide upon the request of the public prosecutor that the consequences under Turkish laws shall be valid.
 
 Extradition
 
 #### Article 18- (Repealed: 23/4/2016-6706/36 art.)
 
-3 While this paragraph was numbered (2), it has been sequentially numbered as (3) since a second paragraph was added after the first paragraph by Article 3 of Law No. 5377 dated 29/6/2005. Consideration of foreign law
+3 While the number of this paragraph was (2), it has been sequenced as (3) because a second paragraph was added to the article by Article 3 of Law No. 5377 dated 29/6/2005 to come after the first paragraph. Consideration of foreign law
 
-#### Article 19- (1) When prosecuting in Turkey for offenses committed outside Turkey's sovereign territory,
+#### Article 19- (1) When conducting prosecution in Turkey for crimes committed outside
 
-the punishment to be imposed according to Turkish law cannot exceed the upper limit of the punishment provided for in the law of the country where the offense was committed.
+Turkey's sovereign territory, the penalty to be imposed according to Turkish law cannot exceed the upper limit of the penalty prescribed in the law of the country where the crime was committed.
 
-(2) However, if the offense is committed;
+(2) However, if the crime is;
 
 a) Against or to the detriment of Turkey's security,
 
-b) Against a Turkish citizen or to the detriment of a private law legal entity established under Turkish laws, the provision of the above paragraph shall not apply.
+b) Against a Turkish citizen or to the detriment of a private law legal entity established under Turkish laws, Committed, the provision of the above paragraph shall not apply.
 
-SECOND PART
+PART TWO
 
 Principles of Criminal Liability
 
-FIRST CHAPTER
+CHAPTER ONE
 
 Personal Nature of Criminal Liability, Intent and Negligence
 
@@ -231,101 +231,119 @@ Personal nature of criminal liability
 
 #### Article 20
 
-(1) Criminal liability is personal. No one can be held responsible for another person's act.
+(1) Criminal liability is personal. No one can be held responsible for the act of another.
 
-(2) Criminal sanctions cannot be applied to legal entities. However, sanctions of the nature of security measures provided for in law due to an offense are reserved. Intent
+(2) Criminal sanctions cannot be imposed on legal entities. However, sanctions of a security measure nature prescribed by law due to a crime are reserved. Intent
 
 #### Article 21
 
-(1) The commission of an offense is contingent upon the existence of intent. Intent is the knowing and willing realization of the elements in the legal definition of the offense.
+(1) The constitution of a crime depends on the existence of intent. Intent is the knowing and willing realization of the elements in the legal definition of the crime.
 
-(2) If a person commits the act despite foreseeing that the elements in the legal definition of the offense may occur, there is eventual intent. In this case, for offenses requiring aggravated life imprisonment, life imprisonment shall be imposed; for offenses requiring life imprisonment, imprisonment of twenty to twenty-five years shall be imposed; for other offenses, the basic punishment shall be reduced from one-third to one-half.
+(2) If a person commits the act despite foreseeing that the elements in the legal definition of the crime may occur, there is eventual intent. In this case, in crimes requiring aggravated life imprisonment, life imprisonment shall be imposed, in crimes requiring life imprisonment, imprisonment from twenty to twenty-five years shall be imposed; in other crimes, the basic penalty shall be reduced from one-third to one-half.
 
 Negligence
 
 #### Article 22
 
-(1) Negligent acts are punished in cases expressly specified by law.
+(1) Acts committed with negligence shall be punished in cases expressly indicated by law.
 
-(2) Negligence is the realization of a behavior without foreseeing the consequence specified in the legal definition of the offense, due to a breach of the obligation of attention and care.
+(2) Negligence is the realization of a behavior without foreseeing the consequence specified in the legal definition of the crime, due to a violation of the duty of care and diligence.
 
-(3) If the consequence occurs despite the person not desiring the consequence they foresaw, there is conscious negligence; in this case, the punishment for the negligent offense shall be increased from one-third to one-half.
+(3) If the consequence occurs despite the person not wanting the foreseen consequence, there is conscious negligence; in this case, the penalty related to the negligent crime shall be increased from one-third to one-half.
 
-(4) The punishment to be imposed for an offense committed through negligence shall be determined according to the fault of the perpetrator.
+(4) The penalty to be imposed for a crime committed with negligence shall be determined according to the fault of the perpetrator.
 
-(5) In offenses committed through negligence by more than one person, everyone shall be responsible for their own fault. The punishment of each perpetrator shall be determined separately according to their fault.
+(5) In crimes committed with negligence by more than one person, each person shall be responsible for their own fault. The penalty of each perpetrator shall be determined separately according to their fault.
 
-(6) If the consequence caused by the negligent act has led to the perpetrator becoming a victim to such a degree as to render the imposition of a punishment unnecessary, solely with respect to the perpetrator's personal and family situation, no punishment shall be imposed; in case of conscious negligence, the punishment to be imposed may be reduced from one-half to one-sixth.
+(6) If the consequence caused by the negligent act has led to the perpetrator being victimized to such an extent that the imposition of a penalty is no longer necessary, solely with respect to the perpetrator's personal and family situation, no penalty shall be imposed; in case of conscious negligence, the penalty to be imposed may be reduced from one-half to one-sixth.
 
-Offense aggravated by consequence
+Crime aggravated by consequence
 
-#### Article 23- (1) For a person to be held responsible for an act causing the occurrence of a more serious or different consequence than intended,
+#### Article 23- (1) If an act causes the formation of a more severe or different consequence than
 
-they must have acted at least negligently with respect to this consequence.
+intended, for a person to be held responsible for this, they must have acted at least with negligence with respect to this consequence.
 
-SECOND CHAPTER
+CHAPTER TWO
 
-Grounds Eliminating or Reducing Criminal Liability
+Grounds that Remove or Reduce Criminal Liability
 
 Provision of law and superior's order
 
-#### Article 24- (1) No punishment shall be imposed on a person who executes a provision of law.
+#### Article 24- (1) No penalty shall be imposed on a person who carries out the provision of law.
 
-(2) A person who executes an order given by a competent authority, the execution of which is mandatory by duty, shall not be responsible.
+(2) A person who executes an order given by a competent authority and whose execution is mandatory by duty shall not be responsible.
 
-(3) An order that constitutes an offense cannot be executed under any circumstances. Otherwise, both the executor and the one who gave the order shall be responsible.
+(3) An order whose subject constitutes a crime cannot be executed under any circumstances. Otherwise, both the executor and the person giving the order shall be responsible.
 
-(4) In cases where the law prevents the review of the lawfulness of the order, the one who gave the order shall be responsible for its execution.
+(4) In cases where the law prevents the review of the lawfulness of the order, the person giving the order shall be responsible for its execution.
 
-Legitimate defense and necessity
+Legitimate defense and state of necessity
 
-#### Article 25- (1) No penalty shall be imposed on the perpetrator for acts committed out of necessity to repel, in a manner proportionate to the attack according to the circumstances at that moment, an unlawful attack that has occurred, is occurring, or is certain to occur or recur, directed against a right belonging to oneself or another.
+#### Article 25- (1) No penalty shall be imposed on the perpetrator for acts committed
 
-(2) No penalty shall be imposed on the perpetrator for acts committed out of necessity to save oneself or another from a grave and imminent danger directed against a right belonging to oneself or another, which was not knowingly caused and from which there is no other means of protection, provided that there is proportionality between the gravity of the danger and the subject matter and the means used. Exercise of rights and consent of the concerned party
+out of the necessity to repel an unlawful attack directed against a right belonging to oneself or to another, which has occurred, is occurring or its occurrence or repetition is imminent, in a manner proportionate to the attack according to the circumstances at that moment.
 
-#### Article 26- (1) No penalty shall be imposed on a person exercising their right.
+(2) No penalty shall be imposed on the perpetrator for acts committed out of the necessity to escape or to rescue another from a grave and imminent danger directed against a right belonging to oneself or to another, which one did not knowingly cause and for which there is no possibility of protection by other means, and provided that there is proportionality between the gravity of the danger and the subject matter and means used. Exercise of rights and consent of the concerned person
 
-(2) No penalty shall be imposed on anyone for an act committed within the scope of the declared consent relating to a right over which the person has absolute disposal. Exceeding the limit
+#### Article 26- (1) No penalty shall be imposed on a person who exercises their right.
 
-#### Article 27- (1) In the event that the limit is exceeded without intent in grounds that eliminate criminal liability, if the act is also punishable when committed through negligence, a sentence shall be imposed by reducing the penalty prescribed by law for the negligent offense by one-sixth to one-third.
+(2) No penalty shall be imposed on anyone for an act committed within the scope of the declared consent of a person, in relation to a right over which the person has absolute power of disposal. Exceeding the limit
 
-(2) If exceeding the limit in lawful defense results from excusable excitement, fear or panic, no penalty shall be imposed on the perpetrator.
+#### Article 27- (1) In case of exceeding the limit without intent in the circumstances that
 
-Coercion and violence, intimidation and threat
+eliminate criminal liability, if the act is also punishable when committed by negligence, a sentence reduced by one-sixth to one-third of the penalty prescribed by law for the negligent offense shall be imposed.
 
-#### Article 28- (1) No penalty shall be imposed on a person who commits a crime as a result of coercion and violence that they cannot resist or escape, or a certain and grave intimidation or threat. In such cases, the person who employs coercion and violence, intimidation and threat shall be deemed the perpetrator of the crime. Unjust provocation
+(2) If exceeding the limit in legitimate defense arose from excusable agitation, fear or panic, no penalty shall be imposed on the perpetrator.
 
-#### Article 29- (1) A person who commits a crime under the influence of anger or severe distress caused by an unjust act shall be sentenced to imprisonment from eighteen to twenty-four years instead of aggravated life imprisonment, and from twelve to eighteen years instead of life imprisonment. In other cases, the penalty to be imposed shall be reduced by one-fourth to three-fourths. Mistake
+Force and violence, intimidation and threat
 
-#### Article 30- (1) A person who does not know the material elements in the legal definition of the crime during the commission of the act does not act intentionally. The case of negligent liability due to this mistake is reserved.
+#### Article 28- (1) No penalty shall be imposed on a person who commits a crime as a
 
-(2) A person who makes a mistake regarding the occurrence of qualified circumstances of a crime requiring more severe or less severe punishment shall benefit from this mistake.
+result of force and violence that one cannot resist or escape from, or as a result of imminent and grave intimidation or threat. In such cases, the person who uses force and violence, intimidation and threat shall be deemed the perpetrator of the crime. Unjust provocation
 
-(3) A person who falls into an unavoidable mistake regarding the occurrence of conditions relating to grounds that eliminate or reduce criminal liability shall benefit from this mistake.
+#### Article 29- (1) A person who commits a crime under the influence of rage or severe
 
-(4) (Additional paragraph: 29/6/2005 – 5377/4 art.) A person who falls into an unavoidable mistake regarding the fact that their act constitutes a wrongful act shall not be punished.
+grief caused by an unlawful act shall be sentenced to imprisonment from eighteen years to twenty-four years instead of aggravated life imprisonment and from twelve years to eighteen years instead of life imprisonment. In other cases, the sentence to be imposed shall be reduced by one-fourth to three-fourths. Mistake
+
+#### Article 30- (1) A person who does not know the material elements in the legal
+
+definition of the crime during the commission of the act does not act intentionally. Negligent liability arising from this mistake is reserved.
+
+(2) A person who makes a mistake regarding the occurrence of qualified circumstances of a crime that require a heavier or lighter penalty shall benefit from this mistake.
+
+(3) A person who makes an unavoidable mistake regarding the occurrence of conditions pertaining to circumstances that eliminate or reduce criminal liability shall benefit from this mistake.
+
+(4) (Supplementary paragraph: 29/6/2005 – Art. 4 of Law No. 5377) A person who makes an unavoidable mistake regarding the fact that the act committed constitutes wrongfulness shall not be punished.
 
 Minority
 
-#### Article 31- (1) Children who have not completed twelve years of age at the time of committing the act have no criminal liability. No criminal prosecution may be conducted against such persons; however, security measures specific to children may be applied.
+#### Article 31- (1) Children who have not completed twelve years of age at the time of
 
-(2) (Amended: 29/6/2005 – 5377/5 art.) Those who have completed twelve years of age but have not completed fifteen years of age at the time of committing the act have no criminal liability if they are unable to perceive the legal meaning and consequences of the act they committed or if their capacity to direct their behavior has not developed sufficiently. However, security measures specific to children shall be imposed on such persons. In the case of the existence of the capacity to perceive the legal meaning and consequences of the act committed and to direct their behavior in relation to this act, if the crime requires aggravated life imprisonment, these persons shall be sentenced to imprisonment from twelve to fifteen years; if it requires life imprisonment, from nine to eleven years. Half of the other penalties shall be reduced, and in this case, the imprisonment sentence to be imposed for each act may not exceed seven years.
+committing the act have no criminal liability. No criminal prosecution may be conducted against these persons; however, security measures specific to children may be applied.
 
-(3) (Amended: 29/6/2005 – 5377/5 art.) For persons who have completed fifteen years of age but have not completed eighteen years of age at the time of committing the act, if the crime requires aggravated life imprisonment, a sentence of imprisonment from eighteen to twenty-four years shall be imposed; if it requires life imprisonment, from twelve to fifteen years. One-third of the other penalties shall be reduced, and in this case, the imprisonment sentence to be imposed for each act may not exceed twelve years.
+(2) (Amended: 29/6/2005 – Art. 5 of Law No. 5377) Those who have completed twelve years of age but have not completed fifteen years of age at the time of committing the act have no criminal liability if they cannot comprehend the legal meaning and consequences of the act they committed or if their capacity to direct their behavior is not sufficiently developed. However, security measures specific to children shall be imposed on these persons. If they have the capacity to comprehend the legal meaning and consequences of the act they committed and to direct their behavior in relation to this act, these persons shall be sentenced to imprisonment from twelve years to fifteen years if the crime requires aggravated life imprisonment; from nine years to eleven years if it requires life imprisonment. Half of other penalties shall be reduced and in this case the imprisonment penalty to be imposed for each act cannot exceed seven years.
+
+(3) (Amended: 29/6/2005 – Art. 5 of Law No. 5377) Persons who have completed fifteen years of age but have not completed eighteen years of age at the time of committing the act shall be sentenced to imprisonment from eighteen years to twenty-four years if the crime requires aggravated life imprisonment; from twelve years to fifteen years if it requires life imprisonment. One-third of other penalties shall be reduced and in this case the imprisonment penalty to be imposed for each act cannot exceed twelve years.
 
 Mental illness
 
-#### Article 32- (1) No penalty shall be imposed on a person who, due to mental illness, is unable to perceive the legal meaning and consequences of the act they committed or whose capacity to direct their behavior in relation to this act has been significantly diminished. However, security measures shall be imposed on such persons.
+#### Article 32- (1) No penalty shall be imposed on a person who, due to mental illness,
 
-(2) A person whose capacity to direct their behavior in relation to the act they committed has been diminished, though not to the degree specified in the first paragraph, shall be sentenced to twenty-five years of imprisonment instead of aggravated life imprisonment, and twenty years of imprisonment instead of life imprisonment. In other cases, the penalty to be imposed may be reduced by not more than one-sixth. The sentence imposed may also be applied, partially or wholly, as a security measure specific to the mentally ill, provided the duration is the same.
+cannot comprehend the legal meaning and consequences of the act committed or whose capacity to direct their behavior in relation to this act is significantly diminished. However, a security measure shall be imposed on these persons.
 
-Deaf-mutism
+(2) A person whose capacity to direct their behavior in relation to the act committed is diminished, although not to the degree specified in the first paragraph, shall be sentenced to twenty-five years of imprisonment instead of aggravated life imprisonment, and twenty years of imprisonment instead of life imprisonment. In other cases, the sentence to be imposed may be reduced by up to one-sixth. The imposed sentence may also be applied, partially or completely, as a security measure specific to the mentally ill, provided that the duration is the same.
 
-#### Article 33- (1) The provisions of this Code relating to children who have not completed twelve years of age at the time of committing the act shall also apply to deaf-mutes who have not completed fifteen years of age; the provisions relating to those who have completed twelve years of age but have not completed fifteen years of age shall apply to deaf-mutes who have completed fifteen years of age but have not completed eighteen years of age; the provisions relating to those who have completed fifteen years of age but have not completed eighteen years of age shall apply to deaf-mutes who have completed eighteen years of age but have not completed twenty-one years of age. Temporary causes, being under the influence of alcohol or drugs
+Deaf-muteness
 
-#### Article 34- (1) No penalty shall be imposed on a person who, due to a temporary cause or the effect of alcohol or drugs taken involuntarily, is unable to perceive the legal meaning and consequences of the act they committed or whose capacity to direct their behavior in relation to this act has been significantly diminished.
+#### Article 33- (1) The provisions of this Code regarding children who have not
 
-(2) The provision of the first paragraph shall not apply to a person who commits a crime under the influence of alcohol or drugs taken voluntarily.
+completed twelve years of age at the time of committing the act shall also apply to deaf-mutes who have not completed fifteen years of age; the provisions regarding those who have completed twelve years of age but have not completed fifteen years of age shall also apply to deaf-mutes who have completed fifteen years of age but have not completed eighteen years of age; the provisions regarding those who have completed fifteen years of age but have not completed eighteen years of age shall also apply to deaf-mutes who have completed eighteen years of age but have not completed twenty-one years of age. Temporary causes, being under the influence of alcohol or drugs
+
+#### Article 34- (1) No penalty shall be imposed on a person who, due to a temporary
+
+cause or due to the influence of involuntarily taken alcohol or drugs, cannot comprehend the legal meaning and consequences of the act committed or whose capacity to direct their behavior in relation to this act is significantly diminished.
+
+(2) The provision of the first paragraph shall not apply to a person who commits a crime under the influence of voluntarily taken alcohol or drugs.
 
 THIRD PART
 
@@ -333,13 +351,17 @@ Attempt to Commit a Crime
 
 Attempt to commit a crime
 
-#### Article 35- (1) If a person begins the direct commission of a crime they intend to commit with suitable acts but cannot complete it due to reasons beyond their control, they shall be held liable for attempt.
+#### Article 35- (1) If a person begins to directly execute a crime that one intends to
 
-(2) In the case of attempt to commit a crime, the perpetrator shall be punished, according to the gravity of the damage or danger that has occurred, with imprisonment from thirteen to twenty years instead of aggravated life imprisonment, from nine to fifteen years instead of life imprisonment. In other cases, the penalty to be imposed shall be reduced by one-fourth to three-fourths.
+commit through suitable acts but cannot complete it due to reasons beyond one's control, that person shall be held liable for attempt.
+
+(2) In case of attempt to commit a crime, the perpetrator shall be punished with imprisonment from thirteen years to twenty years instead of aggravated life imprisonment, from nine years to fifteen years instead of life imprisonment, according to the gravity of the damage or danger that occurred. In other cases, the sentence to be imposed shall be reduced by one-fourth to three-fourths.
 
 Voluntary abandonment
 
-#### Article 36- (1) If the perpetrator voluntarily abandons the commission acts of the crime or prevents the completion of the crime or the occurrence of the result through their own efforts, they shall not be punished for attempt; however, if the completed part essentially constitutes a crime, they shall be punished only with the penalty for that crime.
+#### Article 36- (1) If the perpetrator voluntarily abandons the acts of execution of the
+
+crime or prevents the completion of the crime or the occurrence of the result through one's own efforts, that person shall not be punished for attempt; however, if the completed part itself constitutes a crime, that person shall be punished only with the penalty for that crime.
 
 FOURTH PART
 
@@ -347,297 +369,307 @@ Participation in Crime
 
 Perpetration
 
-#### Article 37- (1) Each of the persons who jointly commit the act specified in the legal definition of the crime shall be liable as a perpetrator.
+#### Article 37- (1) Each of the persons who jointly realize the act specified in the legal
 
-(2) A person who uses another person as an instrument in the commission of the crime shall also be held liable as a perpetrator. The penalty of a person who uses those without the capacity for fault as an instrument in the commission of the crime shall be increased by one-third to one-half.
+definition of the crime shall be held liable as a perpetrator.
+
+(2) A person who uses another as an instrument in committing the crime shall also be held liable as a perpetrator. The penalty of a person who uses persons lacking the capacity for culpability as an instrument in committing the crime shall be increased by one-third to one-half.
 
 Instigation
 
-#### Article 38- (1) A person who instigates another to commit a crime shall be punished with the penalty for the crime committed.
+#### Article 38- (1) A person who instigates another to commit a crime shall be punished
 
-(2) In the case of instigation to crime by using influence arising from ascendant and descendant relationship, the penalty of the instigator shall be increased by one-third to one-half. In the case of instigation of children to crime, the existence of an ascendant and descendant relationship shall not be required for the penalty to be increased according to the provision of this paragraph.
+with the penalty for the crime committed.
 
-(3) If the instigator is not identified, the perpetrator or other accomplice who causes their identity to be revealed may be sentenced to imprisonment from twenty to twenty-five years instead of aggravated life imprisonment, from fifteen to twenty years instead of life imprisonment. In other cases, a reduction of one-third may be made in the penalty to be imposed. Aiding and abetting
+(2) In case of instigation to commit a crime by using the influence arising from the relationship between ascendants and descendants, the penalty of the instigator shall be increased by one-third to one-half. In case of instigation of children to commit a crime, the existence of a relationship between ascendants and descendants is not required for the increase of the penalty according to this paragraph.
 
-#### Article 39- (1) A person who aids in the commission of a crime shall be sentenced to imprisonment from fifteen to twenty years if the crime committed requires an aggravated life imprisonment sentence; and from ten to fifteen years if it requires a life imprisonment sentence. In other cases, half of the sentence is reduced. However, the sentence to be imposed in this case cannot exceed eight years.
+(3) If the instigator is not identified, the perpetrator or other accomplice who ensures the revelation of their identity may be sentenced to imprisonment from twenty years to twenty-five years instead of aggravated life imprisonment, from fifteen years to twenty years instead of life imprisonment. In other cases, a reduction of one-third may be made in the sentence to be imposed. Aiding
 
-(2) In the following cases, a person shall be held liable as an aider for the crime committed:
+#### Madde 39- (1) A person who aids in the commission of a crime shall be sentenced to imprisonment from fifteen to twenty years if the crime committed requires aggravated life imprisonment; from ten to fifteen years if it requires life imprisonment. In other cases, half of the sentence shall be reduced. However, the sentence to be imposed in this case may not exceed eight years.
+
+(2) In the following cases, a person shall be held responsible as an aider for the crime committed:
 
 - a) Encouraging the commission of a crime or strengthening the decision to commit a crime or promising to provide assistance after the commission of the act.
-- b) Providing guidance on how to commit the crime or providing the instruments used in the commission of the act.
+- b) Giving guidance on how the crime will be committed or providing the means used in the commission of the act.
 - c) Facilitating its execution by providing assistance before or during the commission of the crime.
 
-Principle of accessoriness
+Rule of accessoriness
 
-#### Article 40- (1) For participation in a crime, the existence of an act committed intentionally and unlawfully is sufficient. Every person who participates in the commission of a crime shall be punished according to their own culpable act, without regard to personal reasons preventing the punishment of another.
+#### Madde 40- (1) For participation in a crime, the existence of an act committed intentionally and unlawfully is sufficient. Every person who participates in the commission of a crime shall be punished according to their own culpable act, without regard to personal reasons that prevent the punishment of another.
 
-(2) In special offenses, only a person with special perpetrator qualification can be a perpetrator. Other persons who participate in the commission of these crimes shall be held liable as instigators or aiders.
+(2) In special crimes, only a person who possesses the special perpetrator qualification can be a perpetrator. Other persons who participate in the commission of these crimes shall be held responsible as instigators or aiders.
 
-(3) In order to be held liable for participation in a crime, the relevant crime must have reached at least the attempt stage.
+(3) To be held responsible for participation in a crime, the relevant crime must have reached at least the attempt stage.
 
-Voluntary abandonment in crimes committed with participation
+Voluntary withdrawal in crimes committed in participation
 
-#### Article 41
+#### Madde 41
 
-(1) In crimes committed with participation, only the accomplice who voluntarily abandons shall benefit from the provisions on voluntary abandonment.
+(1) In crimes committed in participation, only the accomplice who voluntarily withdraws benefits from the provisions on voluntary withdrawal.
 
-(2) In cases where the crime:
+(2) If the crime:
 
-a) Has not been committed for a reason other than the effort shown by the person who voluntarily abandoned,
+a) Has not been committed for a reason other than the effort shown by the person who voluntarily withdrew,
 
-b) Has been committed despite all efforts of the person who voluntarily abandoned, The provisions on voluntary abandonment shall also be applied.
+b) Has been committed despite all the efforts of the person who voluntarily withdrew, The provisions on voluntary withdrawal shall also apply in these cases.
 
-FIFTH CHAPTER
+PART FIVE
 
 Concurrence of Crimes
 
-Compound crime
+Composite crime
 
-#### Article 42- (1) A crime that is considered a single act because one constitutes an element or aggravating reason of the other is called a compound crime. In such crimes, the provisions on concurrence are not applied.
+#### Madde 42- (1) A crime that is considered a single act because one constitutes an element or aggravating reason of the other is called a composite crime. The provisions on concurrence do not apply to such crimes.
 
 Continuing crime
 
-#### Article 43- (1) In case the same crime is committed more than once against a person at different times within the scope of the execution of a decision to commit a crime, a single sentence shall be imposed. However, this sentence shall be increased from one-fourth to three-fourths. The basic form of a crime and its qualified forms requiring more severe or less severe punishment are considered the same crime. (Additional sentence: 29/6/2005 – 5377/6 art.) This paragraph provision shall also be applied to crimes without a specific victim.
+#### Madde 43- (1) In the case where the same crime is committed more than once against one person at different times within the scope of the execution of a decision to commit a crime, a single sentence shall be imposed. However, this sentence shall be increased from one-fourth to three-fourths. The basic form of a crime and its qualified forms requiring more severe or less severe punishment are considered the same crime. (Additional sentence: 29/6/2005 – 5377/6 art.) The provision of this paragraph shall also apply to crimes without a specific victim.
 
-(2) In case the same crime is committed against more than one person by a single act, the provision of the first paragraph shall be applied.
+(2) The provision of the first paragraph shall also apply in the case where the same crime is committed against more than one person with a single act.
 
-(3) The provisions of this article shall not be applied to the crimes of intentional killing, intentional injury, torture and plunder.4
+(3) The provisions of this article do not apply to intentional killing, intentional injury, torture and robbery.4
 
-4 The phrase "sexual assault, sexual abuse of children" in this paragraph has been removed from the article text by the 6th article of Law No. 5377 dated 29/6/2005.
+4 The phrase "sexual assault, sexual abuse of children" in this paragraph was removed from the text of the article by Article 6 of Law No. 5377 dated 29/6/2005.
 
 Ideal concurrence
 
-#### Article 44- (1) A person who causes the occurrence of more than one different crime by a single act committed shall be punished for the crime requiring the most severe penalty among them.
+#### Madde 44- (1) A person who causes the formation of more than one different crime by a single act committed shall be punished for the crime requiring the most severe punishment.
 
-THIRD PART
+PART THREE
 
 Sanctions
 
-FIRST CHAPTER
+PART ONE
 
 Punishments
 
 Punishments
 
-#### Article 45- (1) Punishments as sanctions imposed in response to crimes are imprisonment and judicial fines.
+#### Madde 45- (1) Punishments as sanctions imposed in return for a crime are imprisonment and judicial fines.
 
-Imprisonment sentences
+Imprisonment punishments
 
-#### Article 46- (1) Imprisonment sentences are as follows:
+#### Madde 46- (1) Imprisonment punishments are:
 
-a) Aggravated life imprisonment sentence.
+a) Aggravated life imprisonment.
 
-b) Life imprisonment sentence.
+b) Life imprisonment.
 
-c) Fixed-term imprisonment sentence.
+c) Fixed-term imprisonment.
 
-Aggravated life imprisonment sentence5
+Aggravated life imprisonment5
 
-#### Article 47- (1) Aggravated life imprisonment sentence continues for the lifetime of the convict and is served according to the strict security regime specified in law and regulation issued by the President.
+#### Madde 47- (1) Aggravated life imprisonment continues for the life of the convict and is served according to the strict security regime specified in the law and the regulation issued by the President.
 
-Life imprisonment sentence
+Life imprisonment
 
-#### Article 48- (1) Life imprisonment sentence continues for the lifetime of the convict.
+#### Madde 48- (1) Life imprisonment continues for the life of the convict.
 
-Fixed-term imprisonment sentence
+Fixed-term imprisonment
 
-#### Article 49
+#### Madde 49
 
-(1) Fixed-term imprisonment sentence, in cases where not otherwise specified by law, cannot be less than one month or more than twenty years.
+(1) Fixed-term imprisonment, unless otherwise specified in the law, may not be less than one month or more than twenty years.
 
-(2) An imprisonment sentence of one year or less is a short-term imprisonment sentence.
+(2) An imposed imprisonment sentence of one year or less is a short-term imprisonment sentence.
 
-Alternative sanctions to short-term imprisonment sentence
+Alternative sanctions to short-term imprisonment
 
-#### Article 50- (1) Short-term imprisonment sentence, according to the offender's personality, social and economic situation, remorse felt during the trial process and the characteristics of the commission of the crime, may be converted to:
+#### Madde 50- (1) A short-term imprisonment sentence, according to the personality of the offender, their social and economic situation, the remorse they felt during the trial process and the characteristics of the commission of the crime, may be converted to:
 
-a) Judicial fine,
+a) A judicial fine,
 
-b) Complete remediation of the damage suffered by the victim or the public through restitution in kind, restoration to the state before the crime, or compensation,
+b) The complete remedy of the damage suffered by the victim or the public by restitution in kind, restoration to the state before the crime or compensation,
 
-5 By the 156th article of Decree Law No. 700 dated 2/7/2018, the phrase "regulation" in this article has been changed to "regulation issued by the President".
+5 By Article 156 of Decree Law No. 700 dated 2/7/2018, the phrase "in the regulation" in this article was changed to "in the regulation issued by the President".
 
-c) Attending an educational institution, which also provides accommodation when necessary, for at least two years for the purpose of acquiring a profession or craft,
+c) Attendance at an educational institution, which also provides accommodation if necessary, for the purpose of acquiring a profession or craft for a period of at least two years,
 
-d) Prohibition from going to certain places or engaging in certain activities for a period from half to one times the sentence imposed,
+d) A ban from going to certain places or engaging in certain activities for a period from half to the full term of the sentence imposed,
 
-e) In case the crime has been committed through abuse of the rights and powers it provides or by acting contrary to the duty of care and diligence it requires; revocation of the relevant license and permit documents, prohibition from practicing a certain profession or craft for a period from half to one times the sentence imposed,
+e) In the case that a crime has been committed by abusing the rights and powers it provides or by acting contrary to the duty of care and diligence it requires; the withdrawal of the relevant license and permit documents, a ban from practicing a certain profession or craft for a period from half to the full term of the sentence imposed,
 
-f) Working in a public service for a period from half to one times the sentence imposed and on a voluntary basis.
+f) Employment in a public service work for a period from half to the full term of the sentence imposed and on the condition of being voluntary.
 
-(2) In cases where imprisonment sentence and judicial fine are provided as alternatives in the definition of the crime, if an imprisonment sentence has been imposed; this sentence is no longer converted to a judicial fine.
+(2) In cases where imprisonment and judicial fine are provided as alternatives in the definition of the crime, if imprisonment has been imposed; this sentence shall no longer be converted to a judicial fine.
 
-(3) Provided that the person has not been previously sentenced to imprisonment, an imprisonment sentence of thirty days or less, and an imprisonment sentence of one year or less for those who had not completed eighteen years of age or had completed sixty-five years of age at the time of committing the act, shall be converted to one of the alternative sanctions specified in the first paragraph.
+(3) Provided that they have not been previously sentenced to imprisonment, an imprisonment sentence of thirty days or less imposed, as well as an imprisonment sentence of one year or less imposed on those who had not completed eighteen years of age or had completed sixty-five years of age on the date they committed the act, shall be converted to one of the alternative sanctions specified in the first paragraph.
 
-(4) Even if the imprisonment sentence imposed for negligent crimes is long-term; this sentence may be converted to a judicial fine according to subparagraph (a) of the first paragraph if other conditions exist. However, this provision is not applied in cases of conscious negligence.
+(4) Even if the imprisonment sentence imposed for negligent crimes is long-term; this sentence may be converted to a judicial fine according to subparagraph (a) of the first paragraph, if other conditions exist. However, this provision does not apply in cases of conscious negligence.
 
-(5) In practice, the actual conviction is the judicial fine or measure converted according to the provisions of this article.
+(5) The actual conviction in practice is the judicial fine or measure converted according to the provisions of this article.
 
-(6) In case the requirements of the alternative measure are not commenced within thirty days despite the notification made by the Public Prosecutor's Office after the judgment becomes final, or if commenced but not continued, the execution judge shall decide on the full or partial execution of the short-term imprisonment sentence and this decision shall be executed immediately. In this case, the provision of the fifth paragraph is not applied.67
+(6) If, despite the notification made by the Public Prosecutor's Office after the judgment becomes final, the requirements of the alternative measure are not commenced within thirty days or are commenced but not continued, the execution judge shall decide on the full or partial execution of the short-term imprisonment sentence and this decision shall be executed immediately. In this case, the provision of the fifth paragraph does not apply.67
 
-(7) In case the alternative measure imposed cannot be fulfilled due to reasons beyond the convict's control, the measure shall be changed by the execution judge.(7)
+(7) In the event that the imposed alternative measure cannot be fulfilled for reasons beyond the control of the convict, the measure shall be changed by the execution judge.(7)
 
 Suspension of imprisonment sentence
 
-#### Article 51- (1) The sentence of a person sentenced to imprisonment for two years or less for
+#### Article 51- (1) The sentence of a person sentenced to imprisonment for two years or less for the crime committed
 
-the crime committed may be suspended. The upper limit of this period is three years for persons who had not completed eighteen years of age or had completed sixty-five years of age at the time of committing the act. However, for a suspension decision to be made, the person must:
+may be suspended. The upper limit of this period is three years for persons who had not completed eighteen years of age or had completed sixty-five years of age at the time of committing the act. However, for a suspension decision to be made, the person must:
 
-6 By Article 4 of Law No. 5739 dated 26/2/2008, the phrase "sanction" in this paragraph was amended to "measure" and incorporated into the text.
+6 By Article 4 of Law No. 5739 dated 26/2/2008, the phrase "yaptırımın" in this paragraph was changed to "tedbirin" and incorporated into the text.
 
-7 By Article 8 of Law No. 7242 dated 14/4/2020, the phrase "court rendering the judgment" in the sixth paragraph was amended to "enforcement judgeship" and the phrase "by the court rendering the judgment" in the seventh paragraph was amended to "by the enforcement judgeship".
+7 By Article 8 of Law No. 7242 dated 14/4/2020, the phrase "hükmü veren mahkeme" in the sixth paragraph was changed to "infaz hâkimliği" and the phrase "hükmü veren mahkemece" in the seventh paragraph was changed to "infaz hâkimliğince".
 
-a) Not have been previously sentenced to imprisonment for more than three months for an intentional crime,
+a) Not have been previously convicted to imprisonment exceeding three months for an intentional crime,
 
-b) The court must form a conviction that they will not commit a crime again due to the remorse shown during the trial process after committing the crime.
+b) Have formed a conviction in the court that he will not commit a crime again due to the remorse shown during the trial process after committing the crime.
 
-(2) The suspension of the sentence may be made conditional upon the complete remedy of the damage suffered by the victim or the public through return in kind, restoration to the state before the crime, or compensation. In this case, the sentence continues to be served in the penal institution until the condition is fulfilled. Upon fulfillment of the condition, the convict is immediately released from the penal institution by decision of the enforcement judge.8
+(2) The suspension of the sentence may be made conditional upon the complete elimination of the damage suffered by the victim or the public through restitution in kind, restoration to the state before the crime or compensation. In this case, the execution of the sentence continues in the penal institution until the condition is fulfilled. If the condition is fulfilled, the convict is immediately released from the penal institution by the decision of the execution judge.8
 
-(3) For a convict whose sentence is suspended, a probation period of not less than one year and not more than three years is determined. The lower limit of this period cannot be less than the sentence imposed.
+(3) A probation period of not less than one year and not more than three years shall be determined for the convict whose sentence is suspended. The lower limit of this period cannot be less than the duration of the sentence imposed.
 
 (4) During the probation period;
 
-a) A convict who does not have a profession or trade may be ordered to attend a training program for this purpose,
+a) The convict who does not have a profession or craft may be required to attend a training program for this purpose,
 
-b) A convict who has a profession or trade may be employed for a wage under the supervision of another person who practices the same profession or trade in a public institution or privately,
+b) The convict who has a profession or craft may be employed for a fee under the supervision of another person practicing the same profession or craft in a public institution or privately,
 
-c) Convicts under eighteen years of age may be ordered by the court to attend an educational institution, which also has accommodation facilities if necessary, for the purpose of acquiring a profession or trade.
+c) The court may decide that convicts under eighteen years of age shall attend an educational institution, which also provides accommodation when necessary, in order to enable them to acquire a profession or craft.
 
-(5) The court may appoint an expert person to guide the convict during the probation period. This person advises the convict on getting rid of bad habits and leading a good life with a sense of responsibility; consults with the officials of the institution where they receive training or the persons under whom they work; and submits reports to the enforcement judge at three-month intervals on the convict's behavior, social adjustment, and development in their sense of responsibility.(8)
+(5) The court may appoint an expert to guide the convict during the probation period. This person advises the convict on getting rid of bad habits and leading a good life with a sense of responsibility; consults with the officials of the institution where he receives education or the persons under whom he works; prepares reports on the convict's behavior, social adjustment and development in sense of responsibility at three-month intervals and submits them to the execution judge.(8)
 
-(6) The court may also decide, taking into account the personality and social situation of the convict, that the probation period be passed without imposing any obligations or appointing an expert person.
+(6) The court may decide that the probation period shall pass without determining any obligation or appointing an expert, taking into account the personality and social situation of the convict.
 
-(7) If the convict commits an intentional crime during the probation period or insists on not complying with the obligations imposed on them despite the warning of the enforcement judge; a decision is made by the enforcement judgeship to have the suspended sentence served partially or completely in the penal institution.9
+(7) If the convict commits an intentional crime during the probation period or persists in not complying with the obligations imposed on him despite the warning of the execution judge; the execution judgeship shall decide that the suspended sentence be served partially or fully in the penal institution.9
 
-(8) If the probation period is passed in compliance with the obligations or in good conduct, the sentence is deemed to have been executed.
+(8) If the probation period is spent in compliance with the obligations or in good conduct, the sentence shall be deemed to have been executed.
 
-8 By Article 9 of Law No. 7242 dated 14/4/2020, the phrase "judge" in the second paragraph was amended to "enforcement judge", and the phrase "to the judge" in the fifth paragraph was amended to "to the enforcement judge". 9 By Article 9 of Law No. 7242 dated 14/4/2020, the phrase "of the judge" in this paragraph was amended to "of the enforcement judge" and the phrase "by the enforcement judgeship" was added to the same paragraph to follow the phrase "to be served".
+8 By Article 9 of Law No. 7242 dated 14/4/2020, the phrase "hakim" in the second paragraph was changed to "infaz hâkimi", and the phrase "hakime" in the fifth paragraph was changed to "infaz hâkimine". 9 By Article 9 of Law No. 7242 dated 14/4/2020, the phrase "hakimin" in this paragraph was changed to "infaz hâkiminin" and the phrase "infaz hâkimliğince" was added to the same paragraph to follow the phrase "çektirilmesine".
 
 Judicial fine
 
-#### Article 52- (1) A judicial fine consists of the payment to the State Treasury by the convict of
+#### Article 52- (1) A judicial fine consists of the payment to the State Treasury by the convict of the amount calculated by multiplying the number of full days determined to be not less than five days and not more than seven hundred and thirty days in cases where there is no provision to the contrary in the law, by the amount determined as the equivalent of one day.
 
-the amount calculated by multiplying the total number of days determined as not less than five days and, in cases where the law does not provide otherwise, not more than seven hundred thirty days, by the amount assessed as the equivalent of one day.
+(2) The amount of the judicial fine per day, which is at least twenty and at most one hundred Turkish Liras, shall be determined taking into account the economic and other personal circumstances of the person.
 
-(2) The amount of the judicial fine per day, which is at least twenty and at most one hundred Turkish Liras, is assessed taking into account the person's economic and other personal circumstances.
+(3) In the judgment, the total number of days used as the basis for determining the judicial fine and the amount determined as the equivalent of one day shall be indicated separately.
 
-(3) In the judgment, the total number of days taken as the basis for determining the judicial fine and the amount assessed as the equivalent of one day are shown separately.
-
-(4) The judge, taking into account their economic and personal circumstances, may grant the person a grace period of not more than one year from the date the judgment becomes final to pay the judicial fine, and may also decide that this penalty be paid in installments. The installment period cannot exceed two years and the number of installments cannot be less than four. The judgment states that in case one of the installments is not paid on time, the entire remaining portion will be collected and the unpaid judicial fine will be converted into imprisonment.
+(4) The judge, taking into account the economic and personal circumstances, may grant the person a period not exceeding one year from the date of finalization of the judgment to pay the judicial fine, or may decide that this penalty be paid in certain installments. The installment period cannot exceed two years and the number of installments cannot be less than four. The judgment shall state that if any of the installments is not paid on time, the entire remaining part will be collected and the unpaid judicial fine will be converted to imprisonment.
 
 SECOND PART
 
 Security Measures
 
-Deprivation of the use of certain rights1011
+Deprivation of the exercise of certain rights1011
 
-#### Article 53- (1) A person, as a legal consequence of conviction to imprisonment for a crime committed intentionally;
+#### Article 53- (1) A person, as a legal consequence of conviction to imprisonment for an intentionally committed crime;
 
-a) From undertaking a permanent, fixed-term or temporary public office; within this scope, from membership of the Grand National Assembly of Turkey or from being employed in all civil service positions and services subject to appointment or election granted by the State, province, municipality, village or institutions and organizations under their supervision and control,
+shall be deprived of:
 
-b) From the capacity to vote and be elected (…)(11),
+a) Assuming a permanent, fixed-term or temporary public office; within this scope, from membership of the Grand National Assembly of Turkey or from being employed in all civil service positions and services subject to appointment or election granted by the State, provinces, municipalities, villages or institutions and organizations under their supervision and control,
 
-c) From the right of custody; from serving in a service related to guardianship or trusteeship,
+b) The right to vote and to be elected (…)(11),
 
-d) From being a manager or auditor of legal persons such as foundations, associations, trade unions, companies, cooperatives and political parties,
+c) The right of custody; from serving in a function pertaining to guardianship or trusteeship,
 
-e) From exercising a profession or craft subject to the permission of a public institution or a professional organization in the nature of a public institution, as a freelance professional or merchant under their own responsibility, shall be deprived. The section "A person, as a legal consequence of conviction to imprisonment for a crime committed intentionally;…" in the first paragraph of the article, the phrase "…the capacity to be elected…" in subparagraph (b) of the same paragraph, and the phrase "…to imprisonment…" in the same paragraph in respect of the phrase "The capacity to vote and…" in subparagraph (b) have been annulled. The phrase "…and from exercising other political rights" in the first paragraph of the article and the second paragraph of the same article have been annulled in respect of the phrase "From the capacity to vote and be elected…" in subparagraph (b) of the first paragraph.
+d) Being a manager or auditor of legal entities such as foundations, associations, trade unions, companies, cooperatives and political parties,
 
-(2) A person cannot exercise these rights until the execution of the imprisonment sentence to which they have been convicted for the crime committed is completed.
+e) Practicing a profession or craft subject to the authorization of a public institution or a professional organization with the status of a public institution, as a freelance professional or merchant under one's own responsibility. The portion "A person, as a legal consequence of conviction to imprisonment for an intentionally committed crime;…" in the first paragraph of the article, the phrase "…the right to be elected…" in subparagraph (b) of the same paragraph, and the phrase "…to imprisonment…" in the same paragraph have been annulled with respect to the phrase "The right to vote and…" in subparagraph (b). The phrase "…and from exercising other political rights" in the first paragraph of the article and the second paragraph of the same article have been annulled with respect to the phrase "The right to vote and to be elected…" in subparagraph (b) of the first paragraph.
 
-(3) The provisions of the above paragraphs do not apply with respect to the custody, guardianship and trusteeship powers over their own descendants of a convict whose imprisonment sentence has been suspended or whose sentence has been executed by application of the supervised release measure or who has been conditionally released. It may be decided not to apply the deprivation of rights referred to in subparagraph (e) of the first paragraph in respect of a convict whose imprisonment sentence has been suspended or whose sentence has been executed by application of the supervised release measure or who has been conditionally released.12
+(2) A person may not exercise these rights until the execution of the imprisonment sentence for which he has been convicted is completed.
+
+(3) The provisions of the above paragraphs do not apply with respect to the custody, guardianship and trusteeship powers over their own descendants of a convict whose imprisonment sentence has been suspended or whose sentence has been executed through the application of supervised release measure or who has been conditionally released. It may be decided not to apply the deprivation of rights mentioned in subparagraph (e) of the first paragraph with respect to a convict whose imprisonment sentence has been suspended or whose sentence has been executed through the application of supervised release measure or who has been conditionally released.12
 
 (4) The provision of the first paragraph does not apply to persons whose short-term imprisonment sentence has been suspended or who had not completed eighteen years of age at the time of committing the act.13
 
-(5) In case of conviction to imprisonment for crimes committed through abuse of one of the rights and powers listed in the first paragraph, a prohibition on exercising this right and power shall additionally be decided, to take effect after the execution of the sentence, for a period from half to double the sentence imposed. In case of conviction only to judicial fine for crimes committed through abuse of one of these rights and powers, a prohibition on exercising this right and power shall be decided for a period from half to double the number of days specified in the judgment. The period related to the prohibition put into execution upon finalization of the judgment begins to run from the complete execution of the judicial fine.
+(5) In case of conviction to imprisonment for crimes committed through the abuse of one of the rights and powers listed in the first paragraph, it shall additionally be decided to prohibit the exercise of this right and power for a period from half to one time the sentence imposed, to take effect after the execution of the sentence. In case of conviction to only judicial fine for crimes committed through the abuse of one of these rights and powers, it shall be decided to prohibit the exercise of this right and power for a period from half to one time the number of days specified in the judgment. The period related to the prohibition put into execution upon the finalization of the judgment shall begin to run from the complete execution of the judicial fine.
 
-(6) In case of conviction for a negligent crime committed due to violation of the duty of care and attention required by a particular profession or craft or traffic regulations, a prohibition on exercising this profession or craft or revocation of the driver's license may be decided for not less than three months and not more than three years. The prohibition and revocation enter into force upon finalization of the judgment and the period begins to run from the complete execution of the sentence.
+(6) In case of conviction for a negligent crime committed due to violation of the obligation of care and attention required by a certain profession or craft or traffic regulations, it may be decided to prohibit the practice of this profession or craft or to withdraw the driver's license for not less than three months and not more than three years. The prohibition and withdrawal shall enter into force upon the finalization of the judgment and the period shall begin to run from the complete execution of the sentence.
 
 Confiscation of property
 
-#### Article 54- (1) Provided that it does not belong to third parties in good faith, confiscation shall be ordered of property used in the commission of an intentional crime or allocated to the commission of the crime or resulting from the crime. Property prepared for use in the commission of a crime shall be confiscated if it is dangerous in terms of public security, public health or general morality. (Additional sentence: 24/11/2016-6763/11 art.) In case there exists a limited real right established in favor of third parties in good faith on the property, the confiscation decision shall be rendered subject to the reservation of this right.
+#### Article 54- (1) Provided that it does not belong to third parties in good faith, the confiscation of property used in the commission of an intentional crime or allocated to the commission of the crime or resulting from the crime shall be ordered. Property prepared for use in the commission of a crime shall be confiscated if it is dangerous in terms of public safety, public health or public morals. (Additional sentence: 24/11/2016-6763/11 art.) In case there is a limited real right established in favor of third parties in good faith on the property, the confiscation decision shall be given subject to the reservation of this right.
 
-(2) If the property falling within the scope of the first paragraph is eliminated, disposed of, consumed or its confiscation is otherwise made impossible; confiscation of an amount of money equal to the value of this property shall be decided.
+(2) In case the property falling within the scope of the first paragraph has been destroyed, disposed of, consumed or made impossible to confiscate by any other means; it shall be decided to confiscate an amount of money equivalent to the value of this property.
 
-12 By Article 10 of Law No. 7242 dated 14/4/2020, the phrase "by application of the supervised release measure or" was added to the first sentence of this paragraph after the phrase "suspended or" and the phrase "or whose sentence has been executed by application of the supervised release measure or who has been conditionally released" was added to the second sentence after the phrase "whose sentence has been suspended". 13 By the Constitutional Court's Decision dated 8/10/2015 and numbered E.: 2014/140, K.: 2015/85; the phrase "Whose short-term imprisonment sentence has been suspended or…" in this paragraph was annulled in respect of the phrase "…the capacity to be elected…" in the first paragraph of the same article.
+12 By Article 10 of Law No. 7242 dated 14/4/2020, the phrase "through the application of supervised release measure or" was added to the first sentence of this paragraph to follow the phrase "suspended or" and the phrase "or whose sentence has been executed through the application of supervised release measure or who has been conditionally released" was added to the second sentence to follow the phrase "whose sentence has been suspended". 13 By the Decision of the Constitutional Court dated 8/10/2015 and numbered E.: 2014/140, K.: 2015/85; the phrase "Whose short-term imprisonment sentence has been suspended or…" in this paragraph has been annulled with respect to the phrase "…the right to be elected…" in the first paragraph of the same article.
 
-(3) When it is understood that confiscation of the property used in the crime would produce more severe consequences compared to the crime committed and would therefore be contrary to equity, confiscation may not be ordered.
+(3) When it is understood that the confiscation of the property used in the crime would produce more severe consequences compared to the crime committed and would therefore be contrary to equity, it may not be ordered to be confiscated.
 
 (4) Property the production, possession, use, transportation, purchase and sale of which constitutes a crime shall be confiscated.
 
-(5) When only certain parts of a thing need to be confiscated, if it is possible to separate this part without damaging the whole, confiscation of only this part shall be decided.
+(5) When only certain parts of a thing need to be confiscated, if it is possible to separate this part without damaging the whole, it shall be decided to confiscate only this part.
 
-(6) With respect to property in which multiple persons are co-owners, only the share of the person who participated in the crime shall be ordered confiscated.
+(6) With respect to property in which multiple persons are co-owners, it shall be ordered to confiscate only the share of the person who participated in the crime.
 
 Confiscation of gains
 
-#### Article 55- (1) Confiscation shall be decided of material benefits obtained through the commission of the crime or constituting the subject matter of the crime or provided for the commission of the crime and economic gains resulting from their utilization or conversion. For a confiscation decision to be rendered pursuant to the provision of this paragraph, it is necessary that the material benefit cannot be returned to the victim of the crime.
+#### Article 55- (1) It shall be decided to confiscate the material benefits obtained through the commission of the crime or constituting the subject of the crime or provided for the commission of the crime, as well as the economic gains resulting from their utilization or conversion. For a confiscation decision to be rendered pursuant to the provision of this paragraph, the material benefit must not be returnable to the victim of the crime.
 
-(2) In cases where the property or material benefits subject to confiscation cannot be seized or are not delivered to the competent authority, confiscation of the values constituting their equivalent shall be ordered.
+(2) In cases where the property or material benefits subject to confiscation cannot be seized or have not been delivered to the authority, it shall be ordered to confiscate the values constituting their equivalent.
 
-(3) (Added: 26/6/2009 – 5918/2 art.) For property falling within the scope of this article to be confiscated, it is necessary that the person who subsequently acquired the property cannot benefit from the provisions on the protection of good faith of the Turkish Civil Code No. 4721 dated 22/11/2001.
+(3) (Added: 26/6/2009 – 5918/2 art.) For property falling within the scope of this article to be confiscated, the person who subsequently acquired the property must not be able to benefit from the provisions regarding the protection of good faith of the Turkish Civil Code No. 4721 dated 22/11/2001.
 
 Security measures specific to children
 
-#### Article 56- (1) What the security measures specific to children are and how they shall be applied are indicated in the relevant law.
+#### Article 56- (1) What the security measures specific to children are and in what manner they shall be applied are indicated in the relevant law.
 
 Security measures specific to the mentally ill
 
-#### Article 57- (1) A security measure shall be imposed for protective and therapeutic purposes on a person who was mentally ill at the time of committing the act. Mentally ill persons sentenced to a security measure shall be placed under protection and treatment in high-security health institutions.
+#### Article 57- (1) A security measure for the purpose of protection and treatment
 
-(2) A mentally ill person sentenced to a security measure may be released by decision of the execution judge upon a report prepared by the health board of the institution where they are placed, stating that their dangerousness to society has ceased or significantly decreased.14 14 By Article 4 of Law No. 7328 dated 17/6/2021, the phrases "court or judge" in the second and seventh paragraphs have been amended as "execution judge" and the phrase "court" in the sixth paragraph has been amended as "execution judge," and the phrase "by the execution judgeship" has been added to the fifth paragraph of the article to follow the phrase "based on,".
+shall be imposed on a person who was mentally ill at the time of committing the act. Mentally ill persons subject to a security measure shall be placed under protection and treatment in high-security health institutions.
 
-(3) In the health board report, according to the nature of the mental illness and the act committed, it shall be stated whether medical control and monitoring of the person is necessary for security purposes, and if so, its duration and intervals shall be specified.
+(2) A mentally ill person subject to a security measure may be released by decision of the enforcement judge upon the indication in the report prepared by the health board of the institution where they are placed that their dangerousness to society has been eliminated or significantly reduced.14 14 By Article 4 of Law No. 7328 dated 17/6/2021, the phrases "court or judge" in the second and seventh paragraphs have been changed to "enforcement judge" and the phrase "court" in the sixth paragraph has been changed to "enforcement judge", and the phrase "by the enforcement judgeship" has been added to the fifth paragraph of the article to follow the phrase "based on,".
 
-(4) Medical control and monitoring shall be ensured by the Public Prosecutor's Office sending these persons to a health institution with technical equipment and authorized specialists, at the duration and intervals specified in the report.
+(3) The health board report shall indicate, according to the nature of the mental illness and the act committed, whether medical control and monitoring of the person is required from a security standpoint, and if so, the duration and intervals thereof.
 
-(5) If it is understood during medical control and monitoring that the person's dangerousness to society has increased in terms of their mental illness, a security measure shall be imposed again for protective and therapeutic purposes by the execution judgeship, based on the prepared report. In this case, the procedures specified in paragraphs one and following shall be repeated.(14)
+(4) Medical control and monitoring shall be ensured by the public prosecutor's office sending these persons to a health institution with technical equipment and authorized specialists at the duration and intervals indicated in the report.
 
-(6) For a person whose ability to direct their behavior has been diminished due to their illness in relation to the act committed, upon a board report prepared at the high-security health institution where they are placed according to the provisions of paragraphs one and two, the imprisonment sentence to which they are convicted may be applied partially or completely as a security measure specific to mentally ill persons by decision of the execution judge, provided that its duration remains the same.(14)
+(5) During medical control and monitoring, when it is understood that the person's dangerousness to society has increased due to their mental illness, a security measure for the purpose of protection and treatment shall be imposed again by the enforcement judgeship, based on, the prepared report. In this case, the procedures specified in the first and subsequent paragraphs shall be repeated.(14)
 
-(7) A decision shall be made for persons who commit crimes and are addicted to alcohol or narcotics or stimulants to be placed under treatment, as a security measure, in a health institution specific to alcohol or narcotic or stimulant addicts. The treatment of these persons shall continue until they are freed from alcohol or narcotic or stimulant addiction. These persons may be released by decision of the execution judge upon a report prepared to this effect by the health board of the institution where they are placed.(14)
+(6) For a person whose ability to direct their behavior has been diminished due to their illness in relation to the act committed, upon the board report prepared at the high-security health institution where they are placed according to the provisions of the first and second paragraphs, the imprisonment sentence to which they are convicted may be applied, partially or wholly, as a security measure specific to mentally ill persons by decision of the enforcement judge, provided that its duration remains the same.(14)
 
-Recidivism and specially dangerous offenders
+(7) A decision shall be made to place persons who commit crimes and are addicted to alcohol or drugs or stimulants under treatment in a health institution specific to alcohol or drug or stimulant addicts as a security measure. The treatment of these persons shall continue until they are free from alcohol or drug or stimulant addiction. These persons may be released by decision of the enforcement judge upon a report to be prepared to this effect by the health board of the institution where they are placed.(14)
 
-#### Article 58- (1) In the event that a new crime is committed after the judgment given for a previously committed crime has become final, the provisions on recidivism shall be applied. For this purpose, it is not necessary that the sentence has been executed.
+Recidivism and especially dangerous offenders
 
-(2) The provisions on recidivism shall not be applied for crimes committed after the following periods have elapsed from a previously committed crime:
+#### Article 58- (1) If a new crime is committed after the judgment given for a previously
 
-a) Five years from the date of execution of the sentence, in case of conviction to imprisonment for more than five years,
+committed crime has become final, the provisions on recidivism shall be applied. For this, it is not necessary that the sentence has been enforced.
 
-b) Three years from the date of execution of the sentence, in case of conviction to imprisonment of five years or less or to a judicial fine.
+(2) The provisions on recidivism shall not be applied for crimes committed after:
 
-(3) In case of recidivism, if the legal provision regarding the subsequent crime provides for imprisonment or judicial fine as alternatives, imprisonment shall be imposed.
+a) Five years have passed from the date of enforcement of the sentence, in case of conviction to imprisonment for more than five years,
 
-(4) The provisions on recidivism shall not be applied between intentional crimes and negligent crimes, and between purely military crimes and other crimes. Except for the crimes of intentional killing, intentional injury, plunder, fraud, manufacturing and trafficking of narcotics or stimulants, and counterfeiting of money or valuable stamps; judgments given by foreign country courts shall not constitute a basis for recidivism.
+b) Three years have passed from the date of enforcement of the sentence, in case of conviction to imprisonment for five years or less or to a judicial fine, for a previously committed crime.
+
+(3) In case of recidivism, if the article of law relating to the subsequent crime provides for imprisonment or a judicial fine as alternatives, imprisonment shall be imposed.
+
+(4) The provisions on recidivism shall not be applied between intentional crimes and negligent crimes and between purely military crimes and other crimes. Except for the crimes of intentional killing, intentional injury, robbery, fraud, manufacture and trade of drugs or stimulants, and counterfeiting of money or valuable stamps; judgments rendered by foreign country courts shall not form the basis for recidivism.
 
 (5) The provisions on recidivism shall not be applied for crimes committed by persons who had not completed eighteen years of age at the time of committing the act.
 
-(6) In case of recidivism, the sentence imposed shall be served according to the execution regime specific to recidivists. In addition, a probation measure shall be applied to the recidivist after the execution of the sentence.
+(6) The sentence imposed in case of recidivism shall be served according to the enforcement regime specific to recidivists. In addition, the probation measure shall be applied to the recidivist after the enforcement of the sentence.
 
-(7) In the conviction decision, it shall be stated that the execution regime specific to recidivists and the probation measure after execution of the sentence shall be applied to the convict.
+(7) The conviction decision shall state that the enforcement regime specific to recidivists and the probation measure after the enforcement of the sentence shall be applied to the convict.
 
-(8) The execution of the sentence to which recidivists are convicted and the application of the probation measure shall be carried out in the manner specified in the law.
+(8) The enforcement of the sentence to which recidivists are convicted and the application of the probation measure shall be carried out in the manner indicated in the law.
 
-(9) It shall be ruled that the execution regime specific to recidivists and the probation measure after execution of the sentence shall also be applied to habitual offenders, persons who make crime their profession, or offenders who are members of an organization.
+(9) It shall be ruled that the enforcement regime specific to recidivists and the probation measure after the enforcement of the sentence shall also be applied to habitual offenders, persons who make crime their profession, or offenders who are members of an organization.
 
 Deportation
 
 #### Article 59
 
-(Amended: 31/3/2005 – Law No. 5328/1 art.)
+(Amended: 31/3/2005 – Article 1 of Law No. 5328)
 
-(1) A foreigner convicted to imprisonment due to the crime committed shall be immediately notified to the Ministry of Interior for evaluation of their status in relation to deportation procedures, after a decision is made for the execution of their sentence through application of a probation measure or for their conditional release, and in any case after the execution of their sentence is completed.15
+(1) A foreigner convicted to imprisonment due to the crime committed shall have their status immediately notified to the Ministry of Interior to be evaluated in relation to deportation procedures, after a decision is made for the enforcement of their sentence by applying the probation measure or for their conditional release and in any case after the enforcement of their sentence is completed.15
 
-Security measures regarding legal persons
+Security measures regarding legal entities
 
-#### Article 60- (1) In case of conviction for intentional crimes committed for the benefit of a private law legal person operating based on a license granted by a public institution, with the participation of the organs or representatives of the legal person and through abuse of the authority granted by this license, cancellation of the license shall be decided.
+#### Article 60- (1) In case of conviction for intentional crimes committed for the benefit of the legal
 
-(2) Confiscation provisions shall also be applied to private law legal persons in crimes committed for their benefit.
+entity through the participation of the organs or representatives of a private law legal entity operating based on a permit granted by a public institution and by abuse of the authority granted by this permit, the cancellation of the permit shall be decided.
 
-(3) In cases where the application of the provisions of the above paragraphs may result in more severe consequences compared to the act committed, the judge may not rule on these measures.
+(2) The provisions on confiscation shall also be applied to private law legal entities in crimes committed for their benefit.
 
-(4) The provisions of this article shall be applied in cases separately specified by law.
+(3) In cases where the application of the provisions of the above paragraphs may produce more severe consequences compared to the act committed, the judge may not impose these measures.
+
+(4) The provisions of this article shall be applied in cases separately specified by the law.
 
 THIRD PART
 
@@ -647,239 +679,328 @@ Determination of punishment
 
 #### ARTICLE 61. - (1) The judge, in the concrete case;
 
-a) The manner in which the offense was committed,
+a) The manner in which the crime was committed,
 
-b) The means used in committing the offense,
+b) The tools used in committing the crime,
 
-c) The time and place where the offense was committed,
+c) The time and place where the crime was committed,
 
-d) The importance and value of the subject of the offense, 15 By Article 5 of Law No. 7328 dated 17/6/2021, the phrase "after benefiting from conditional release" in this article has been amended to read "after a decision has been made for the execution of the sentence through the application of supervised release or for conditional release".
+d) The importance and value of the subject of the crime, 15 By Article 5 of Law No. 7328 dated 17/6/2021, the phrase "having benefited from conditional release" in this article has been amended to read "after a decision has been made for the execution of the sentence or conditional release by applying the supervised release measure".
 
 e) The severity of the damage or danger that occurred,
 
 f) The severity of the perpetrator's fault based on intent or negligence,
 
-g) The purpose and motive pursued by the perpetrator, Taking into consideration, determines the basic sentence between the lower and upper limits of the sentence provided for in the legal definition of the offense committed.
+g) The purpose and motive pursued by the perpetrator, Taking into consideration, determines the base sentence between the lower and upper limits of the sentence provided for in the legal definition of the crime committed.
 
-(2) The reduction or increase due to the offense being committed with possible intent or conscious negligence is made on the sentence determined according to the provision of the first paragraph.
+(2) Reduction or increase due to the commission of the crime with possible intent or conscious negligence shall be made on the sentence determined according to the provision of the first paragraph.
 
-(3) In cases where the matters specified in the first paragraph constitute elements of the offense, they are not separately taken into consideration in determining the basic sentence.
+(3) In cases where the matters specified in the first paragraph constitute an element of the crime, they shall not be separately taken into consideration in determining the base sentence.
 
-(4) In case of the occurrence of more than one qualified circumstance requiring a heavier or lesser sentence compared to the basic form of an offense; an increase is first made to the basic sentence and then a reduction.
+(4) In the event that more than one qualified circumstance requiring a heavier or lesser sentence compared to the basic form of a crime is realized; first an increase and then a decrease is made in the base sentence.
 
-(5) The final sentence is determined by applying, respectively, the provisions regarding attempt, participation, continuing offense, unjust provocation, minority, mental illness and personal reasons requiring a reduction in sentence, as well as discretionary reduction reasons, to the sentence determined according to the above paragraphs.
+(5) The final sentence is determined by applying, respectively, the provisions regarding attempt, participation, continuing crime, unjust provocation, minority, mental illness and personal reasons requiring a reduction in sentence, as well as discretionary reduction reasons, on the sentence determined according to the above paragraphs.
 
-(6) The duration of imprisonment is determined by calculation of days, months and years. One day is twenty-four hours; one month is thirty days. A year is calculated according to the official calendar. Remainders of one day for imprisonment and one Turkish Lira for judicial fine are not taken into account and these sentences are not executed.
+(6) The duration of imprisonment is determined by calculation of days, months and years. One day is twenty-four hours; one month is thirty days. A year is calculated according to the official calendar. For imprisonment, the remainder of one day, and for judicial fines, the remainder of one Turkish Lira is not taken into account and these sentences are not executed.
 
-(7) (Supplementary: 29/6/2005 – 5377/7 art.) The final sentence determined according to the provisions of this article for an offense requiring a fixed-term imprisonment cannot exceed thirty years.
+(7) (Added: 29/6/2005 – 5377/7 art.)The final sentence determined according to the provisions of this article for a crime requiring a fixed-term imprisonment sentence cannot exceed thirty years.
 
-(8) (Supplementary: 29/6/2005 – 5377/7 art.) When calculating the judicial fine, increases and reductions aimed at determining and individualizing the sentence according to the provision of this article are made on a daily basis. The judicial fine is found by multiplying the determined final days by the amount that the person can pay for one day.
+(8) (Added: 29/6/2005 – 5377/7 art.) When calculating judicial fines, increases and decreases for the determination and individualization of the sentence according to the provision of this article are made on a daily basis. The judicial fine is found by multiplying the determined resulting days by the amount a person can pay per day.
 
-(9) (Supplementary: 6/12/2006 – 5560/1 art.) In offenses where the judicial fine is provided as an alternative sentence, the lower limit of the day-unit for this sentence cannot be less than the lower limit of the imprisonment in that offense definition; and the upper limit cannot exceed the upper limit of the imprisonment.
+(9) (Added: 6/12/2006 – 5560/1 art.) In crimes where judicial fines are provided as an alternative sentence, the lower limit of the day unit for this sentence cannot be less than the lower limit of the imprisonment sentence in that crime definition; nor can the upper limit exceed the upper limit of the imprisonment sentence.
 
-(10) Unless explicitly written in the law, sentences can neither be increased, nor reduced, nor changed.1617
+(10) Unless expressly written in the law, sentences can neither be increased, nor reduced, nor changed.1617
 
 Discretionary reduction reasons
 
 #### Article 62
 
-(1) In the presence of discretionary reasons that will mitigate the sentence in favor of the perpetrator, life imprisonment is given instead of aggravated life imprisonment; twenty-five years of imprisonment is given instead of life imprisonment. Up to one-sixth of other sentences is reduced.18
+(1) In the presence of discretionary reasons that would mitigate the sentence in favor of the perpetrator, life imprisonment instead of aggravated life imprisonment; twenty-five years of imprisonment instead of life imprisonment shall be given. Other sentences may be reduced by up to one-sixth.18
 
-16 While the number of this paragraph was (7), since seventh and eighth paragraphs were added to the article to come after the sixth paragraph by Article 1 of Law No. 5377 dated 29/6/2005, it has been sequenced as (9). 17 While the number of this paragraph was (9), since paragraph numbered (9) was added to the article to come after the eighth paragraph by Article 1 of Law No. 5560 dated 6/12/2006, it has been sequenced as (10). 18 The phrase "one-fifth" in this paragraph has been amended to "one-sixth" by Article 2 of Law No. 5328 dated 31/3/2005 and incorporated into the text.
+16 While this paragraph was numbered (7), since the seventh and eighth paragraphs were added to the article by Article 1 of Law No. 5377 dated 29/6/2005 to come after the sixth paragraph, it has been renumbered as (9). 17 While this paragraph was numbered (9), since paragraph numbered (9) was added to the article by Article 1 of Law No. 5560 dated 6/12/2006 to come after the eighth paragraph, it has been renumbered as (10). 18 The phrase "one-fifth" in this paragraph has been amended to "one-sixth" by Article 2 of Law No. 5328 dated 31/3/2005 and incorporated into the text.
 
-(2) As discretionary reduction reasons, the perpetrator's past, social relations, behaviors showing remorse after the act and during the trial process, or the possible effects of the sentence on the perpetrator's future (…)19 may be taken into consideration. (Supplementary sentence: 12/5/2022-7406/1 art.) However, the perpetrator's formal attitudes and behaviors aimed at influencing the court during the hearing are not taken into account as discretionary reduction reasons. Discretionary reduction reasons are indicated in the decision with their justifications.(19) Set-off
+(2) As a discretionary reduction reason, the perpetrator's past, social relationships, behaviors showing remorse after the act and during the trial process, or the possible effects of the sentence on the perpetrator's future (…)19 may be taken into consideration. (Added sentence:12/5/2022-7406/1 art.) However, the perpetrator's formal attitudes and behaviors aimed at influencing the court during the hearing are not taken into account as a discretionary reduction reason. Discretionary reduction reasons are shown in the decision with their justifications.(19) Set-off
 
-#### Article 63- (1) All periods spent due to all circumstances that occurred before the judgment became final and resulted in restriction of personal liberty
+#### Article 63- (1) All periods spent due to circumstances occurring before the judgment becomes final and resulting in restriction of personal liberty
 
-are deducted from the imprisonment sentence imposed. In case a judicial fine is imposed, a deduction is made from this sentence, with one day counted as one hundred Turkish Liras.
+shall be deducted from the imprisonment sentence imposed. In case of a judicial fine being imposed, a deduction shall be made from this sentence, counting one day as one hundred Turkish Liras.
 
-FOURTH SECTION
+FOURTH PART
 
-Abatement of Action and Sentence
+Dismissal of Prosecution and Sentence
 
-Death of the defendant or the convict
+Death of the defendant or convict
 
-#### Article 64- (1) In case of the death of the defendant, a decision is made for the abatement of the public action.
+#### Article 64- (1) In case of the defendant's death, a decision shall be made to dismiss the public prosecution.
 
-However, the action may be continued regarding goods and material benefits subject to confiscation by their nature and their confiscation may be ruled.
+However, the trial may continue regarding goods and material benefits subject to confiscation by their nature, and their confiscation may be ordered.
 
-(2) The death of the convict removes imprisonment and judicial fines that have not yet been executed. However, the judgment relating to confiscation and trial expenses that became final before death is executed.
+(2) The death of the convict eliminates imprisonment and judicial fines not yet executed. However, the judgment regarding confiscation and trial expenses that became final before death shall be executed.
 
 Amnesty
 
-#### Article 65- (1) In case of general amnesty, the public action abates, the sentences imposed with all their consequences
+#### Article 65- (1) In case of general amnesty, the public prosecution is dismissed, the sentences imposed are eliminated with all their consequences.
 
-are removed.
+(2) With special amnesty, the serving of the imprisonment sentence in the execution institution may be terminated, or the period to be served in the execution institution may be shortened, or it may be converted to a judicial fine.
 
-(2) With special amnesty, the serving of the imprisonment sentence in the penal institution may be terminated or the period to be served in the penal institution may be shortened or it may be converted to a judicial fine.
+(3) The deprivation of rights linked to the sentence or specified in the judgment continues its effect despite special amnesty.
 
-(3) Deprivations of rights that are dependent on the sentence or specified in the judgment continue their effect despite special amnesty.
+Statute of limitations for prosecution
 
-Statute of limitations for action
+#### Article 66- (1) Except in cases otherwise written in the law, the public prosecution;
 
-#### Article 66- (1) Except for cases written otherwise in the law, the public action;
+a) In crimes requiring aggravated life imprisonment, thirty years,
 
-a) In offenses requiring aggravated life imprisonment, thirty years,
+b) In crimes requiring life imprisonment, twenty-five years,
 
-b) In offenses requiring life imprisonment, twenty-five years,
+c) In crimes requiring imprisonment of not less than twenty years, twenty years,
 
-c) In offenses requiring imprisonment of not less than twenty years, twenty years,
+d) In crimes requiring imprisonment of more than five years and less than twenty years, fifteen years, 19 By Article 1 of Law No. 7406 dated 12/5/2022, the phrase "behaviors during the process," in this paragraph has been amended to read "behaviors showing remorse during the process or", and the phrase "such matters" has been removed from the article text, and the phrase "with their justifications" has been added to the paragraph to come after the phrase "in the decision".
 
-d) In offenses requiring imprisonment of more than five years and less than twenty years, fifteen years, 19 By Article 1 of Law No. 7406 dated 12/5/2022, the phrase "behaviors during the process," in this paragraph has been amended to read "behaviors showing remorse during the process or" and the phrase "such matters" has been removed from the article text, and the phrase "with their justifications" has been added to the paragraph to come after the phrase "in the decision".
+e) In crimes requiring imprisonment or judicial fines of not more than five years, eight years, is dismissed upon expiration.
 
-e) In offenses requiring imprisonment or judicial fine of not more than five years, eight years, abates upon the lapse thereof.
+(2) For those who had completed twelve years of age but had not completed fifteen years of age at the time of committing the act, upon the expiration of half of these periods; and for persons who had completed fifteen years of age but had not completed eighteen years of age, upon the expiration of two-thirds thereof, the public prosecution is dismissed.
 
-(2) For those who had completed twelve years of age but had not completed fifteen years of age at the time of committing the act, the public action abates upon the lapse of half of these periods; for persons who had completed fifteen years of age but had not completed eighteen years of age, upon the lapse of two-thirds thereof.
+(3) In determining the statute of limitations period, the qualified circumstances of the crime requiring a heavier sentence are also taken into consideration in view of the existing evidence in the file.
 
-(3) In determining the statute of limitations period for the action, the qualified circumstances of the offense requiring heavier sentence are also taken into consideration in view of the existing evidence in the file.
-
-(4) In determining the periods in the above paragraphs, the upper limit of the sentence for the offense in the law is taken into consideration; in offenses requiring alternative sentences, imprisonment is taken as basis with respect to statute of limitations.
+(4) In determining the periods specified in the above paragraphs, the upper limit of the sentence for the crime specified in the law is taken into consideration; in crimes requiring alternative sentences, imprisonment is taken as the basis for the statute of limitations.
 
 (5) (Amended: 29/6/2005 – 5377/8 art.) In cases requiring retrial for the same act, the statute of limitations period for the act starts to run anew from the date the court accepts the request in this regard.
 
-(6) The statute of limitations starts to run from the day the offense was committed in completed offenses, from the day the last act was performed in offenses remaining in attempt, from the day the interruption occurred in continuous offenses and the last offense was committed in continuing offenses, from the day the child completed eighteen years of age in offenses committed against children by ascendants or persons having authority and influence over them.
+(6) The statute of limitations begins to run from the day the crime was committed in completed crimes, from the day the last act was performed in crimes remaining in the attempt stage, from the day the interruption occurred in continuous crimes and the day the last crime was committed in continuing crimes, and from the day the child completes eighteen years of age in crimes committed against children by ascendants or persons having authority and influence over them.
 
-(7) The statute of limitations for action does not apply if the offenses written in the Fourth Part of the Second Book of this Law requiring aggravated life imprisonment or life imprisonment or imprisonment of more than ten years are committed abroad.
+(7) If crimes requiring aggravated life imprisonment or life imprisonment or imprisonment of more than ten years specified in Part Four of the Second Book of this Code are committed abroad, the statute of limitations for prosecution does not apply.
 
-Suspension or interruption of the statute of limitations period for action
+Suspension or interruption of the statute of limitations period for prosecution
 
-#### Madde 67- (1) Soruşturma ve kovuşturma yapılmasının, izin veya karar alınması veya
+#### Article 67- (1) In cases where the investigation and prosecution is dependent on obtaining permission or decision or the outcome of a matter that must be resolved in another authority; the statute of limitations for prosecution is suspended until the permission or decision is obtained or the matter is resolved or, regarding the perpetrator of a crime who has been declared a fugitive by law, until this decision is revoked.
 
-diğer bir mercide çözülmesi gereken bir meselenin sonucuna bağlı bulunduğu hallerde; izin veya kararın alınmasına veya meselenin çözümüne veya kanun gereğince hakkında kaçak olduğu hususunda karar verilmiş olan suç faili hakkında bu karar kaldırılıncaya kadar dava zamanaşımı durur.
+(2) Regarding a crime;
 
-(2) Bir suçla ilgili olarak;
+a) The taking of a statement from or interrogation of one of the suspects or defendants before the prosecutor,
 
-a) Şüpheli veya sanıklardan birinin savcı huzurunda ifadesinin alınması veya sorguya çekilmesi,
+b) The issuance of a detention order regarding one of the suspects or defendants,
 
-b) Şüpheli veya sanıklardan biri hakkında tutuklama kararının verilmesi,
+c) The preparation of an indictment related to the crime,
 
-c) Suçla ilgili olarak iddianame düzenlenmesi,
+d) The rendering of a conviction decision even if regarding only some of the defendants,
 
-d) Sanıklardan bir kısmı hakkında da olsa, mahkûmiyet kararı verilmesi, halinde, dava zamanaşımı kesilir.
+the statute of limitations for prosecution is interrupted.
 
-(3) Dava zamanaşımı kesildiğinde, zamanaşımı süresi yeniden işlemeye başlar. Dava zamanaşımını kesen birden fazla nedenin bulunması halinde, zamanaşımı süresi son kesme nedeninin gerçekleştiği tarihten itibaren yeniden işlemeye başlar.
+(3) When the statute of limitations for prosecution is interrupted, the limitation period begins to run anew. In case there are multiple grounds interrupting the statute of limitations for prosecution, the limitation period begins to run anew from the date the last interrupting ground occurs.
 
-(4) Kesilme halinde, zamanaşımı süresi ilgili suça ilişkin olarak Kanunda belirlenen sürenin en fazla yarısına kadar uzar.
+(4) In case of interruption, the limitation period extends up to a maximum of half of the period specified in the Law regarding the relevant crime.
 
-Ceza zamanaşımı
+Statute of limitations for punishment
 
-#### Madde 68- (1) Bu maddede yazılı cezalar aşağıdaki sürelerin geçmesiyle infaz edilmez:
+#### Article 68- (1) The punishments specified in this article shall not be executed upon the expiration of the following periods:
 
-a) Ağırlaştırılmış müebbet hapis cezalarında kırk yıl.
+a) Forty years for aggravated life imprisonment sentences.
 
-b) Müebbet hapis cezalarında otuz yıl.
+b) Thirty years for life imprisonment sentences.
 
-c) Yirmi yıl ve daha fazla süreli hapis cezalarında yirmidört yıl.
+c) Twenty-four years for imprisonment sentences of twenty years or more.
 
-d) Beş yıldan fazla hapis cezalarında yirmi yıl.
+d) Twenty years for imprisonment sentences exceeding five years.
 
-e) Beş yıla kadar hapis ve adlî para cezalarında on yıl.
+e) Ten years for imprisonment up to five years and judicial fines.
 
-(2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlar hakkında, bu sürelerin yarısının; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında ise, üçte ikisinin geçmesiyle ceza infaz edilmez.
+(2) For those who have completed the age of twelve but not fifteen at the time of committing the act, the punishment shall not be executed upon the expiration of half of these periods; for persons who have completed the age of fifteen but not eighteen, upon the expiration of two-thirds thereof.
 
-(3) Bu Kanunun İkinci Kitabının Dördüncü Kısmında yazılı yurt dışında işlenmiş suçlar dolayısıyla verilmiş ağırlaştırılmış müebbet hapis veya müebbet hapis veya on yıldan fazla hapis cezalarında zamanaşımı uygulanmaz.
+(3) The statute of limitations shall not apply to aggravated life imprisonment or life imprisonment or imprisonment sentences exceeding ten years imposed for crimes committed abroad as specified in the Fourth Part of the Second Book of this Law.
 
-(4) Türleri başka başka cezaları içeren hükümler, en ağır ceza için konulan sürenin geçmesiyle infaz edilmez.
+(4) Judgments containing different types of punishments shall not be executed upon the expiration of the period specified for the most severe punishment.
 
-(5) Ceza zamanaşımı, hükmün kesinleştiği veya infazın herhangi bir suretle kesintiye uğradığı günden itibaren işlemeye başlar ve kalan ceza miktarı esas alınarak süre hesaplanır. Ceza zamanaşımı ve hak yoksunlukları
+(5) The statute of limitations for punishment begins to run from the date the judgment becomes final or the execution is interrupted in any manner, and the period is calculated based on the remaining amount of punishment. Statute of limitations for punishment and deprivation of rights
 
-#### Madde 69- (1) Cezaya bağlı olan veya hükümde belirtilen hak yoksunluklarının süresi
+#### Article 69- (1) The period of deprivation of rights dependent on the punishment or specified in the judgment continues until the statute of limitations for punishment expires.
 
-ceza zamanaşımı doluncaya kadar devam eder.
+Statute of limitations for confiscation
 
-Müsaderede zamanaşımı
+#### Article 70- (1) A judgment regarding confiscation shall not be executed after twenty years have passed from its finalization.
 
-#### Madde 70- (1) Müsadereye ilişkin hüküm, kesinleşmeden itibaren yirmi yıl geçtikten
+Interruption of the statute of limitations for punishment
 
-sonra infaz edilmez.
+#### Article 71- (1) Service made in accordance with the law to the convict by the competent authority for the execution of the conviction judgment or the apprehension of the convict for this purpose interrupts the statute of limitations for punishment.
 
-Ceza zamanaşımının kesilmesi
+(2) If a person convicted of a crime commits an intentional crime requiring imprisonment with an upper limit exceeding two years, the statute of limitations for punishment is interrupted. Calculation and application of statute of limitations
 
-#### Madde 71- (1) Mahkûmiyet hükmünün infazı için yetkili merci tarafından hükümlüye
+#### Article 72- (1) Statute of limitations periods for prosecution and punishment are determined by calculation of days, months and years. One day is twenty-four hours; one month is thirty days. A year is calculated according to the official calendar.
 
-kanuna göre yapılan tebligat veya bu maksatla hükümlünün yakalanması ceza zamanaşımını keser.
+(2) The statute of limitations for prosecution and punishment is applied ex officio and suspects, defendants and convicts cannot waive them.
 
-(2) Bir suçtan dolayı mahkûm olan kimse üst sınırı iki yıldan fazla hapis cezasını gerektiren kasıtlı bir suç işlediği takdirde, ceza zamanaşımı kesilir. Zamanaşımının hesabı ve uygulanması
+Crimes subject to complaint for investigation and prosecution20
 
-#### Madde 72- (1) Dava ve ceza zamanaşımı süreleri gün, ay ve yıl hesabıyla belirlenir.
+#### Article 73- (1) If the authorized person does not file a complaint within six months regarding a crime subject to complaint for investigation and prosecution, no investigation and prosecution may be conducted.
 
-Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir.
+(2) Provided that the limitation period is not exceeded, this period begins from the day the person entitled to file a complaint knows or learns of the act and who the perpetrator is.
 
-(2) Dava ve ceza zamanaşımı re'sen uygulanır ve bundan şüpheli, sanık ve hükümlü vazgeçemezler.
+(3) If one of several persons entitled to file a complaint exceeds the six-month period, the rights of the others are not thereby lost.
 
-Soruşturulması ve kovuşturulması şikayete bağlı suçlar20
+(4) In crimes subject to complaint for prosecution, unless otherwise stated in the law, the waiver by the injured person causes the case to lapse and waiver after the finalization of the judgment does not prevent the execution of the punishment.
 
-#### Madde 73- (1) Soruşturulması ve kovuşturulması şikayete bağlı olan suç hakkında yetkili
+(5) The waiver of complaint regarding one of the defendants who have committed a crime in participation covers the others as well.
 
-kimse altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz.
+(6) Unless otherwise stated in the law, waiver does not affect the defendant who does not accept it.
 
-(2) Zamanaşımı süresini geçmemek koşuluyla bu süre, şikayet hakkı olan kişinin fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar.
+(7) If the lapse of the public prosecution has resulted from the injured person's waiver of complaint and the person has separately declared at the time of waiver that they have also waived their personal rights, they can no longer file a lawsuit in civil court.
 
-(3) Şikayet hakkı olan birkaç kişiden birisi altı aylık süreyi geçirirse bundan dolayı diğerlerinin hakları düşmez.
+(8) (Repealed: 6/12/2006 – 5560/45 art.)
 
-(4) Kovuşturma yapılabilmesi şikayete bağlı suçlarda kanunda aksi yazılı olmadıkça suçtan zarar gören kişinin vazgeçmesi davayı düşürür ve hükmün kesinleşmesinden sonraki vazgeçme cezanın infazına engel olmaz.
+Effect of lapse of prosecution or punishment
 
-(5) İştirak halinde suç işlemiş sanıklardan biri hakkındaki şikayetten vazgeçme, diğerlerini de kapsar.
+#### Article 74- (1) General amnesty, special amnesty and waiver of complaint do not require the return of confiscated items or paid judicial fines.
 
-(6) Kanunda aksi yazılı olmadıkça, vazgeçme onu kabul etmeyen sanığı etkilemez.
+(2) The lapse of the public prosecution does not affect the personal rights lawsuit filed for the recovery of property and compensation for damages suffered.
 
-(7) Kamu davasının düşmesi, suçtan zarar gören kişinin şikayetten vazgeçmiş olmasından ileri gelmiş ve vazgeçtiği sırada şahsi haklarından da vazgeçtiğini ayrıca açıklamış ise artık hukuk mahkemesinde de dava açamaz.
+(3) The lapse of punishment does not affect the provisions regarding personal rights, compensation and litigation costs. However, in case of general amnesty, litigation costs also cannot be claimed. Advance payment21
 
-(8) (Mülga: 6/12/2006 – 5560/45 md.)
+#### Madde 75- (1) Uzlaşma kapsamındaki suçlar hariç olmak üzere, yalnız adlî para
 
-Dava veya cezanın düşmesinin etkisi
+cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının yukarı sınırı altı ayı aşmayan suçların faili;
 
-#### Madde 74- (1) Genel af, özel af ve şikayetten vazgeçme, müsadere olunan şeylerin
+a) Adlî para cezası maktu ise bu miktarı, değilse aşağı sınırını,
 
-veya ödenen adlî para cezasının geri alınmasını gerektirmez.
+b) Hapis cezasının aşağı sınırının karşılığı olarak her gün için otuz Türk Lirası üzerinden bulunacak miktarı, 20 Bu başlıkta yer alan ", uzlaşma" ibaresi, 19/12/2006 tarihli ve 5560 sayılı Kanunun 2 nci maddesiyle metinden çıkarılmıştır.
 
-(2) Kamu davasının düşmesi, malların geri alınması ve uğranılan zararın tazmini için açılan şahsi hak davasını etkilemez.
+21 24/11/2016 tarihli ve 6763 sayılı Kanunun 12 nci maddesiyle, bu maddenin birinci fıkrasında yer alan "üç" ibaresi "altı" şeklinde, "yirmi" ibaresi "otuz" şeklinde değiştirilmiştir.
 
-(3) Cezanın düşmesi şahsi haklar, tazminat ve yargılama giderlerine ilişkin hükümleri etkilemez. Ancak, genel af halinde yargılama giderleri de istenemez. Önödeme21
+c) Hapis cezası ile birlikte adlî para cezası da öngörülmüş ise, hapis cezası için bu fıkranın (b) bendine göre belirlenecek miktar ile adlî para cezasının aşağı sınırını, Soruşturma giderleri ile birlikte, Cumhuriyet savcılığınca yapılacak tebliğ üzerine on gün içinde ödediği takdirde hakkında kamu davası açılmaz. (Ek cümleler:17/10/2019- 7188/16 md.) Failin on gün içinde talep etmesi koşuluyla bu miktarın birer ay ara ile üç eşit taksit hâlinde ödenmesine Cumhuriyet savcısı tarafından karar verilir. Taksitlerin süresinde ödenmemesi hâlinde önödeme hükümsüz kalır ve soruşturmaya devam edilir. (Ek cümle: 24/11/2016-6763/12 md.) Taksirli suçlar hariç olmak üzere, önödemeye bağlı olarak kovuşturmaya yer olmadığına veya kamu davasının düşmesine karar verildiği tarihten itibaren beş yıl içinde önödemeye tabi bir suçu işleyen faile bu fıkra uyarınca teklif edilecek önödeme miktarı yarı oranında artırılır.
 
-#### Article 75- (1) Except for crimes within the scope of reconciliation, the perpetrator of crimes
+(2) Özel kanun hükümleri gereğince işin doğrudan mahkemeye intikal etmesi halinde de fail, hakim tarafından yapılacak bildirim üzerine birinci fıkra hükümlerine göre saptanacak miktardaki parayı yargılama giderleriyle birlikte ödediğinde kamu davası düşer.
 
-that require only a judicial fine or where the upper limit of imprisonment provided in the article of law does not exceed six months;
+(3) Cumhuriyet savcılığınca madde kapsamına giren suç nedeniyle önödeme işlemi yapılmadan dava açılması veya dava konusu fiilin niteliğinin değişmesi suretiyle madde kapsamına giren bir suça dönüşmesi halinde de yukarıdaki fıkra uygulanır.
+
+(4) Suçla ilgili kanun maddesinde yukarı sınırı altı ayı aşmayan hapis cezası veya adlî para cezasından yalnız birinin uygulanabileceği hallerde ödenmesi gereken miktar, yukarıdaki fıkralara göre adlî para cezası esas alınarak belirlenir.22
+
+(5) Bu madde gereğince kamu davasının açılmaması veya ortadan kaldırılması, kişisel hakkın istenmesine, malın geri alınmasına ve müsadereye ilişkin hükümleri etkilemez.
+
+(6) (Ek: 24/11/2016-6763/12 md.) Bu madde hükümleri;
+
+a) Bu Kanunda yer alan;
+
+1. Yardım veya bildirim yükümlülüğünün yerine getirilmemesi (98 inci maddenin birinci fıkrası),
+
+2. Genel güvenliğin taksirle tehlikeye sokulması (madde 171),
+
+3. Çevrenin taksirle kirletilmesi (182 nci maddenin birinci fıkrası),
+
+4. Özel işaret ve kıyafetleri usulsüz kullanma (264 üncü maddenin birinci fıkrası),
+
+5. Suçu bildirmeme (278 inci maddenin birinci ve ikinci fıkraları), suçları,
+
+b) 31/8/1956 tarihli ve 6831 sayılı Orman Kanununun 108 inci maddesinin birinci fıkrasında yer alan suç,
+
+c) (Ek:17/10/2019-7188/16 md.) 21/7/1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun 74 üncü maddesinin ikinci fıkrasının birinci cümlesinde yer alan suç, 22 24/11/2016 tarihli ve 6763 sayılı Kanunun 12 nci maddesiyle, bu fıkrada yer alan "üç" ibaresi "altı" şeklinde değiştirilmiştir.
+
+d) (Ek:17/10/2019-7188/16 md.) 4/11/2004 tarihli ve 5253 sayılı Dernekler Kanununun
+
+32 nci maddesinin birinci fıkrasının (d) bendinde yer alan suç, bakımından da uygulanır. Bu fıkra kapsamındaki suçların beş yıl içinde tekrar işlenmesi hâlinde fail hakkında aynı suçtan dolayı önödeme hükümleri uygulanmaz.
+
+(7) (Ek: 24/11/2016-6763/12 md.) Ödemede bulunulması üzerine verilen kovuşturmaya yer olmadığına dair kararlar ile düşme kararları, bunlara mahsus bir sisteme kaydedilir. Bu kayıtlar, ancak bir soruşturma veya kovuşturmayla bağlantılı olarak Cumhuriyet savcısı, hâkim veya mahkeme tarafından istenmesi hâlinde, bu maddede belirtilen amaç için kullanılabilir.
+
+İKİNCİ KİTAP
+
+Özel Hükümler
+
+BİRİNCİ KISIM
+
+Uluslararası Suçlar
+
+BİRİNCİ BÖLÜM
+
+Soykırım ve İnsanlığa Karşı Suçlar
+
+Soykırım
+
+#### Madde 76
+
+(1) Bir planın icrası suretiyle, milli, etnik, ırki veya dini bir grubun tamamen veya kısmen yokedilmesi maksadıyla, bu grupların üyelerine karşı aşağıdaki fiillerden birinin işlenmesi, soykırım suçunu oluşturur:
+
+- a) Kasten öldürme.
+- b) Kişilerin bedensel veya ruhsal bütünlüklerine ağır zarar verme.
+- c) Grubun, tamamen veya kısmen yokedilmesi sonucunu doğuracak koşullarda yaşamaya zorlanması.
+- d) Grup içinde doğumlara engel olmaya yönelik tedbirlerin alınması.
+- e) Gruba ait çocukların bir başka gruba zorla nakledilmesi.
+  - (2) Soykırım suçu failine ağırlaştırılmış müebbet hapis cezası verilir. Ancak, soykırım kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
+  - (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+  - (4) Bu suçlardan dolayı zamanaşımı işlemez.
+
+İnsanlığa karşı suçlar
+
+#### Madde 77
+
+(1) Aşağıdaki fiillerin, siyasal, felsefi, ırki veya dini saiklerle toplumun bir kesimine karşı bir plan doğrultusunda sistemli olarak işlenmesi, insanlığa karşı suç oluşturur:
+
+- a) Kasten öldürme.
+- b) Kasten yaralama.
+- c) İşkence, eziyet veya köleleştirme.
+- d) Kişi hürriyetinden yoksun kılma.
+- e) Bilimsel deneylere tabi kılma.
+- f) Cinsel saldırıda bulunma, çocukların cinsel istismarı.
+- g) Zorla hamile bırakma.
+- h) Zorla fuhşa sevketme.
+  - (2) Birinci fıkranın (a) bendindeki fiilin işlenmesi halinde, fail hakkında ağırlaştırılmış müebbet hapis cezasına; diğer bentlerde tanımlanan fiillerin işlenmesi halinde ise, sekiz yıldan az olmamak üzere hapis cezasına hükmolunur. Ancak, birinci fıkranın (a) ve (b) bentleri kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
+  - (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+  - (4) Bu suçlardan dolayı zamanaşımı işlemez.
+
+Örgüt
+
+#### Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran
+
+veya yöneten kişi, on yıldan onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
+
+(2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+
+(3) Bu suçlardan dolayı zamanaşımı işlemez.
+
+İKİNCİ BÖLÜM
+
+Göçmen Kaçakçılığı ve İnsan Ticareti
+
+Göçmen kaçakçılığı23
+
+#### Article 75- (1) Except for offenses within the scope of reconciliation, the perpetrator of offenses that only require a judicial fine or whose upper limit of imprisonment provided in the article of law does not exceed six months;
 
 a) If the judicial fine is fixed, this amount, if not, its lower limit,
 
-b) The amount to be calculated at thirty Turkish Liras per day as the equivalent of the lower limit of imprisonment, 20 The phrase ", reconciliation" in this title was removed from the text by Article 2 of Law No. 5560 dated 19/12/2006.
+b) The amount to be found at thirty Turkish Liras per day as the equivalent of the lower limit of imprisonment, 20 The phrase ", uzlaşma" in this heading was removed from the text by Article 2 of Law No. 5560 dated 19/12/2006.
 
-21 By Article 12 of Law No. 6763 dated 24/11/2016, the phrase "three" in the first paragraph of this article was changed to "six", and the phrase "twenty" was changed to "thirty".
+21 By Article 12 of Law No. 6763 dated 24/11/2016, the phrase "üç" in the first paragraph of this article was changed to "altı", and the phrase "yirmi" was changed to "otuz".
 
-c) If a judicial fine is also provided together with imprisonment, the amount to be determined according to subparagraph (b) of this paragraph for imprisonment and the lower limit of the judicial fine, Together with the costs of investigation, if paid within ten days upon notification by the public prosecutor's office, no public prosecution shall be initiated. (Additional sentences:17/10/2019- 7188/16 art.) Upon the perpetrator's request within ten days, it shall be decided by the public prosecutor that this amount be paid in three equal installments with one month intervals. In case of non-payment of installments on time, the pre-payment becomes null and void and the investigation continues. (Additional sentence: 24/11/2016-6763/12 art.) Except for negligent crimes, the pre-payment amount to be offered pursuant to this paragraph to the perpetrator who commits a crime subject to pre-payment within five years from the date of the decision of non-prosecution or dismissal of the public case based on pre-payment shall be increased by half.
+c) If a judicial fine is also provided together with imprisonment, the amount to be determined according to subparagraph (b) of this paragraph for imprisonment together with the lower limit of the judicial fine, If paid within ten days upon notification to be made by the public prosecutor's office, together with investigation expenses, no public case shall be brought against the person. (Additional sentences:17/10/2019- 7188/16 art.) Upon the perpetrator's request within ten days, it shall be decided by the public prosecutor that this amount be paid in three equal installments at one-month intervals. In case the installments are not paid on time, the advance payment becomes null and void and the investigation continues. (Additional sentence: 24/11/2016-6763/12 art.) Except for negligent offenses, the advance payment amount to be offered to the perpetrator who commits an offense subject to advance payment within five years from the date of the decision that there is no place for prosecution or the dismissal of the public case based on advance payment shall be increased by half.
 
-(2) In case the matter is directly transferred to the court pursuant to the provisions of special laws, when the perpetrator pays the amount to be determined according to the provisions of the first paragraph together with the trial costs upon notification by the judge, the public case shall be dismissed.
+(2) In case the matter is directly transferred to the court pursuant to special law provisions, when the perpetrator pays the amount to be determined according to the first paragraph provisions together with trial expenses upon notification to be made by the judge, the public case is dropped.
 
-(3) The above paragraph also applies in case a prosecution is initiated by the public prosecutor's office for a crime within the scope of this article without conducting a pre-payment procedure, or the nature of the act subject to prosecution is transformed into a crime within the scope of this article.
+(3) The above paragraph also applies in case a lawsuit is filed by the public prosecutor's office without conducting an advance payment procedure for an offense within the scope of the article, or the subject of the lawsuit is transformed into an offense within the scope of the article by changing the nature of the act.
 
-(4) In cases where only one of the imprisonment not exceeding six months or judicial fine can be applied in the article of law related to the crime, the amount to be paid shall be determined on the basis of the judicial fine according to the above paragraphs.22
+(4) In cases where only one of imprisonment not exceeding six months or a judicial fine in its upper limit can be applied in the article of law related to the offense, the amount to be paid is determined based on the judicial fine according to the above paragraphs.22
 
-(5) Non-initiation or elimination of public prosecution pursuant to this article does not affect the provisions regarding the claim of personal rights, recovery of property and confiscation.
+(5) The non-opening or elimination of a public case pursuant to this article does not affect the provisions regarding the demand for personal rights, retrieval of property, and confiscation.
 
 (6) (Added: 24/11/2016-6763/12 art.) The provisions of this article;
 
-a) Included in this Code;
+a) In this Law;
 
-1. Non-fulfillment of the obligation to assist or notify (first paragraph of article 98),
+1. Failure to fulfill the obligation of assistance or notification (first paragraph of Article 98),
 
-2. Endangering public safety through negligence (article 171),
+2. Endangering public safety through negligence (Article 171),
 
-3. Polluting the environment through negligence (first paragraph of article 182),
+3. Pollution of the environment through negligence (first paragraph of Article 182),
 
-4. Improper use of special signs and uniforms (first paragraph of article 264),
+4. Improper use of special signs and uniforms (first paragraph of Article 264),
 
-5. Failure to report a crime (first and second paragraphs of article 278), crimes,
+5. Failure to report a crime (first and second paragraphs of Article 278), offenses,
 
-b) The crime in the first paragraph of article 108 of the Forest Law No. 6831 dated 31/8/1956,
+b) The offense contained in the first paragraph of Article 108 of the Forest Law No. 6831 dated 31/8/1956,
 
-c) (Added:17/10/2019-7188/16 art.) The crime in the first sentence of the second paragraph of article 74 of the Law on the Protection of Cultural and Natural Assets No. 2863 dated 21/7/1983, 22 By Article 12 of Law No. 6763 dated 24/11/2016, the phrase "three" in this paragraph was changed to "six".
+c) (Added:17/10/2019-7188/16 art.) The offense contained in the first sentence of the second paragraph of Article 74 of the Law on the Protection of Cultural and Natural Assets No. 2863 dated 21/7/1983, 22 By Article 12 of Law No. 6763 dated 24/11/2016, the phrase "üç" in this paragraph was changed to "altı".
 
-d) (Added:17/10/2019-7188/16 art.) The crime in subparagraph (d) of the first paragraph of article
+d) (Added:17/10/2019-7188/16 art.) The offense contained in subparagraph (d) of the first paragraph of Article
 
-32 of the Associations Law No. 5253 dated 4/11/2004, shall also apply. In case the crimes within the scope of this paragraph are committed again within five years, the provisions of pre-payment shall not be applied to the perpetrator for the same crime.
+32 of the Associations Law No. 5253 dated 4/11/2004, shall also be applied. In case the offenses within the scope of this paragraph are committed again within five years, the advance payment provisions shall not be applied for the same offense with respect to the perpetrator.
 
-(7) (Added: 24/11/2016-6763/12 art.) Decisions of non-prosecution and dismissal decisions given upon payment shall be recorded in a system specific to them. These records may be used for the purpose specified in this article only upon request by the public prosecutor, judge or court in connection with an investigation or prosecution.
+(7) (Added: 24/11/2016-6763/12 art.) The decisions that there is no place for prosecution given upon payment and the dismissal decisions are recorded in a system specific to them. These records can only be used for the purpose specified in this article if requested by the public prosecutor, judge or court in connection with an investigation or prosecution.
 
 SECOND BOOK
 
@@ -897,44 +1018,42 @@ Genocide
 
 #### Article 76
 
-(1) The commission of one of the following acts against members of a national, ethnic, racial or religious group with the intent to destroy that group in whole or in part through the execution of a plan constitutes the crime of genocide:
+(1) The commission of one of the following acts against members of these groups with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group through the execution of a plan constitutes the crime of genocide:
 
 - a) Intentional killing.
-- b) Causing serious harm to the physical or mental integrity of persons.
-- c) Forcing to live under conditions that would result in the destruction of the group in whole or in part.
+- b) Causing serious harm to the bodily or mental integrity of persons.
+- c) Forcing the group to live under conditions that would result in its total or partial destruction.
 - d) Taking measures aimed at preventing births within the group.
-- e) Forcibly transferring children belonging to the group to another group.
-  - (2) The perpetrator of the crime of genocide shall be sentenced to aggravated life imprisonment. However, with respect to the crimes of intentional killing and intentional injury committed within the scope of genocide, the provisions of real concurrence shall be applied for the number of identified victims.
-  - (3) Security measures shall also be imposed on legal entities for these crimes.
-  - (4) There shall be no statute of limitations for these crimes.
+- e) Forcibly transferring children of the group to another group.
+  - (2) The perpetrator of the crime of genocide shall be sentenced to aggravated life imprisonment. However, with respect to the crimes of intentional killing and intentional injury committed within the scope of genocide, real concurrence provisions shall be applied for the number of victims determined.
+  - (3) Security measures shall also be imposed on legal persons for these crimes.
+  - (4) The statute of limitations does not apply to these crimes.
 
 Crimes against humanity
 
 #### Article 77
 
-(1) The systematic commission of the following acts against a section of society in accordance with a plan with political, philosophical, racial or religious motives constitutes crimes against humanity:
+(1) The systematic commission of the following acts against a section of society in accordance with a plan based on political, philosophical, racial or religious motives constitutes a crime against humanity:
 
 - a) Intentional killing.
 - b) Intentional injury.
 - c) Torture, torment or enslavement.
 - d) Deprivation of personal liberty.
-- e) Subjecting to scientific experiments.
+- e) Subjection to scientific experiments.
 - f) Sexual assault, sexual abuse of children.
 - g) Forced impregnation.
 - h) Forcing into prostitution.
-  - (2) In case the act in subparagraph (a) of the first paragraph is committed, the perpetrator shall be sentenced to aggravated life imprisonment; in case the acts defined in other subparagraphs are committed, imprisonment of not less than eight years shall be imposed. However, with respect to the crimes of intentional killing and intentional injury committed within the scope of subparagraphs (a) and (b) of the first paragraph, the provisions of real concurrence shall be applied for the number of identified victims.
-  - (3) Security measures shall also be imposed on legal entities for these crimes.
-  - (4) There shall be no statute of limitations for these crimes.
+  - (2) In case the act in subparagraph (a) of the first paragraph is committed, the perpetrator shall be sentenced to aggravated life imprisonment; in case the acts defined in other subparagraphs are committed, the perpetrator shall be sentenced to imprisonment for not less than eight years. However, with respect to the crimes of intentional killing and intentional injury committed within the scope of subparagraphs (a) and (b) of the first paragraph, real concurrence provisions shall be applied for the number of victims determined.
+  - (3) Security measures shall also be imposed on legal persons for these crimes.
+  - (4) The statute of limitations does not apply to these crimes.
 
 Organization
 
-#### Article 78- (1) A person who establishes or manages an organization with the purpose of committing
+#### Article 78- (1) A person who establishes or manages an organization for the purpose of committing the offenses specified in the above articles shall be punished with imprisonment from ten to fifteen years. Those who are members of these organizations shall be sentenced to imprisonment from five to ten years.
 
-the crimes specified in the above articles shall be punished with imprisonment from ten to fifteen years. Those who are members of these organizations shall be sentenced to imprisonment from five to ten years.
+(2) Security measures shall also be imposed on legal persons for these crimes.
 
-(2) Security measures shall also be imposed on legal entities for these crimes.
-
-(3) There shall be no statute of limitations for these crimes.
+(3) The statute of limitations does not apply to these crimes.
 
 SECOND CHAPTER
 
@@ -942,51 +1061,43 @@ Migrant Smuggling and Human Trafficking
 
 Migrant smuggling23
 
-#### Article 79- (1) For the purpose of obtaining material benefit directly or indirectly,
+#### Article 79- (1) For the purpose of obtaining material benefit directly or indirectly, through illegal means;
 
-through illegal means;
+a) Bringing a foreigner into the country or enabling their stay in the country,
 
-a) Bringing a foreigner into the country or enabling them to remain in the country,
+b) Enabling a Turkish citizen or foreigner to leave the country, The person shall be punished with imprisonment from five years to eight years and a judicial fine from one thousand days to ten thousand days. (Additional sentence: 22/7/2010 - 6008/6 art.) Even if the crime remains at the attempt stage, it shall be sentenced as if completed.2425
 
-b) Enabling a Turkish citizen or foreigner to leave the country,
+(2) (Additional paragraph: 22/7/2010 - 6008/6 art.) If the crime:
 
-The person shall be punished with imprisonment from five to eight years and judicial fine from one thousand to ten thousand days. (Additional sentence: 22/7/2010 - 6008/6 art.) Even if the crime remains at the attempt stage, it shall be sentenced as if completed.2425
+a) Creates a danger to the lives of the victims,
 
-(2) (Additional paragraph: 22/7/2010 - 6008/6 art.) If the crime;
+b) Is committed by subjecting them to degrading treatment, the penalty to be imposed shall be increased from one half to two thirds.(23)
 
-a) Poses a danger to the life of the victims,
+(3) (Amended:6/12/2019-7196/56 art.) If this crime is committed; jointly by more than one person
 
-b) Is committed by subjecting them to degrading treatment,
+23 By article 6 of Law No. 6008 dated 22/7/2010, a new paragraph was added to this article to follow the first paragraph, and the other paragraphs were serialized accordingly. 24 By article 56 of Law No. 7196 dated 6/12/2019, the phrase "one thousand days" was added to this paragraph to follow the phrase "imprisonment from three years to eight years and".
 
-the penalty to be imposed shall be increased from one half to two thirds.(23)
+25 By article 16 of Law No. 7445 dated 28/3/2023, the phrase "three years" in this paragraph was amended as "five years". the penalty to be imposed shall be increased up to one half, and if committed within the activities of an organization, the penalty to be imposed shall be increased from one half to one fold.
 
-(3) (Amended: 6/12/2019-7196/56 art.) If this crime is committed jointly by more than one person
-
-23 A new paragraph was added to this article to come after the first paragraph by article 6 of Law No. 6008 dated 22/7/2010, and other paragraphs were accordingly renumbered.
-24 The phrase "from one thousand days" was added to this paragraph to come after the phrase "imprisonment from three years to eight years and" by article 56 of Law No. 7196 dated 6/12/2019.
-
-25 The phrase "from three years" in this paragraph was amended to read "from five years" by article 16 of Law No. 7445 dated 28/3/2023.
-the penalty to be imposed shall be increased up to one half, and if committed within the framework of an organization's activity, the penalty to be imposed shall be increased from one half to one fold.
-
-(4) If this crime is committed within the framework of a legal entity's activity, security measures specific to them shall be ruled against the legal entity.(23)
+(4) If this crime is committed within the activities of a legal entity, security measures specific to them shall be imposed on the legal entity.(23)
 
 Human trafficking
 
 #### Article 80
 
-(1) (Amended: 6/12/2006 – 5560/3 art.) Any person who brings persons into the country, takes them out of the country, procures, abducts, transports or sends them from one place to another, or harbors them by applying threat, pressure, coercion or violence, abusing influence, deceiving, or obtaining their consent by taking advantage of control opportunities over persons or their desperation, for the purpose of forcing them to work, to provide services, to engage in prostitution or to be subjected to slavery, or to ensure the giving of bodily organs, shall be sentenced to imprisonment from eight to twelve years and judicial fine up to ten thousand days.
+(1) (Amended: 6/12/2006 – 5560/3 art.) A person who brings persons into the country, takes them out of the country, supplies, abducts, transports or sends from one place to another, or shelters them by applying threat, pressure, coercion or violence, abusing influence, deceiving, or obtaining their consent by taking advantage of control opportunities over persons or their helplessness, for the purpose of forcing them to work, serve, engage in prostitution or subjecting them to slavery, or to have their body organs removed, shall be sentenced to imprisonment from eight years to twelve years and a judicial fine up to ten thousand days.
 
-(2) If acts constituting the crime and undertaken for the purposes specified in the first paragraph exist, the victim's consent is invalid.
+(2) When acts constituting the crime and initiated for the purposes specified in the first paragraph exist, the victim's consent is invalid.
 
-(3) In cases where persons who have not completed eighteen years of age are procured, abducted, transported or sent from one place to another, or harbored for the purposes specified in the first paragraph, the penalties specified in the first paragraph shall be imposed on the perpetrator even if none of the instrumental acts of the crime have been resorted to.
+(3) If persons who have not completed eighteen years of age are supplied, abducted, transported or sent from one place to another, or sheltered for the purposes specified in the first paragraph, the perpetrator shall be given the penalties specified in the first paragraph even if none of the instrumental acts of the crime have been resorted to.
 
-(4) Security measures shall also be ruled against legal entities for these crimes.
+(4) Security measures shall also be imposed on legal entities for these crimes.
 
-SECOND PART
+PART TWO
 
 Crimes Against Persons
 
-FIRST CHAPTER
+CHAPTER ONE
 
 Crimes Against Life
 
@@ -998,376 +1109,357 @@ Intentional killing
 
 Qualified circumstances
 
-#### Article 82- (1) If the crime of intentional killing is committed;
+#### Article 82- (1) If the crime of intentional killing is committed:
 
 a) With premeditation,
 
 b) With monstrous feeling or by inflicting torture,
 
-c) By using fire, flood, destruction, sinking or bombing, or by using nuclear, biological or chemical weapons,
+c) By using fire, flood, destruction, sinking or bombing or by using nuclear, biological or chemical weapons,
 
-d) Against an ascendant or descendant, or against a spouse, divorced spouse or sibling,26
+d) Against an ascendant or descendant or spouse, divorced spouse or sibling,26
 
-e) Against a child or a person who is unable to defend himself physically or mentally,
+e) Against a child or a person who is in a state of being unable to defend themselves physically or mentally,
 
-26 The phrase "spouse" in this subparagraph was amended to read "spouse, divorced spouse" by article 6 of Law No. 7331 dated 8/7/2021.
-person,
+26 By article 6 of Law No. 7331 dated 8/7/2021, the phrase "spouse" in this subparagraph was amended as "spouse, divorced spouse". f) (Amended:12/5/2022-7406/2 art.) Against a woman,
 
-f) (Amended: 12/5/2022-7406/2 art.) Against a woman,
+g) Because of the public duty performed by the person,
 
-g) Due to the public duty performed by the person,
+h) For the purpose of concealing a crime, eliminating its evidence or facilitating its commission or to avoid being caught,27
 
-h) For the purpose of concealing a crime, destroying its evidence or facilitating its commission, or to avoid being caught,27
+i) (Added:29/6/2005 - 5377/9 art.) Out of rage felt from being unable to commit a crime,
 
-i) (Additional: 29/6/2005 - 5377/9 art.) With rage felt due to being unable to commit a crime,
+j) With a motive of blood feud,28
 
-j) With the motive of blood feud,28
-
-k) With the motive of custom,(27)
+k) With a motive of custom,(27)
 
 The person shall be punished with aggravated life imprisonment.
 
-Commission of intentional killing by omission
+Intentional killing by omission
 
-#### Article 83- (1) For a person to be held responsible for the death resulting from the failure to perform a certain positive act they are obligated to perform,
+#### Article 83- (1) For a person to be held responsible for the death result occurring due to their failure to perform a certain positive act they are obliged to perform, the omission of the obligation that caused this result must be equivalent to a positive act.
 
-the omission of the obligation that caused the occurrence of this result must be equivalent to a positive act.
+(2) For omissive and positive conduct to be considered equivalent, the person must:
 
-(2) For the omission and positive act to be considered equivalent, the person must have;
+a) Have an obligation arising from legal regulations or contract to perform a certain positive act,
 
-a) An obligation arising from legal regulations or contract to perform a certain positive act,
+b) Have a previously performed act that creates a dangerous situation regarding the lives of others.
 
-b) A previously performed act that creates a dangerous situation regarding the lives of others.
+(3) Regarding a person who causes death by omitting a certain obligation, as a basic penalty, instead of aggravated life imprisonment, imprisonment from twenty years to twenty-five years, instead of life imprisonment, imprisonment from fifteen years to twenty years, and in other cases, imprisonment from ten years to fifteen years may be imposed, or no reduction in penalty may be made.
 
-(3) For a person who causes death by omission of a certain obligation, as a basic penalty, instead of aggravated life imprisonment, imprisonment from twenty to twenty-five years, instead of life imprisonment, imprisonment from fifteen to twenty years, and in other cases, imprisonment from ten to fifteen years may be ruled, and no reduction in penalty may be made.
+Incitement to suicide29
 
-Inciting to suicide29
+#### Article 84- (1) A person who incites, encourages another to suicide, strengthens another's decision to commit suicide, or assists another's suicide in any way shall be punished with imprisonment from two years to five years.
 
-#### Article 84- (1) A person who incites another to suicide, encourages them, strengthens another's decision to commit suicide,
+(2) If suicide is realized, the person shall be punished with imprisonment from four years to ten years.
 
-or assists another's suicide in any way shall be punished with imprisonment from two to five years.
+(3) A person who publicly incites others to suicide shall be punished with imprisonment from three years to eight years. (Repealed second sentence: 29/6/2005 – 5377/10 art.)
 
-(2) In case the suicide is realized, the person shall be punished with imprisonment from four to ten years.
+(4) Those who drive persons whose ability to perceive the meaning and consequences of their act has not developed or has been 27 Following the phrase "facilitating" in this subparagraph, the phrase "or to avoid being caught" was added by article 9 of Law No. 5377 dated 29/6/2005 and incorporated into the text. 28 By article 9 of Law No. 5377 dated 29/6/2005, subparagraph (i) was added to the article to follow subparagraph (h), and the other subparagraphs were serialized accordingly.
 
-(3) A person who publicly incites others to suicide shall be punished with imprisonment from three to eight years. (Repealed second sentence: 29/6/2005 – 5377/10 art.)
-
-(4) Those who drive persons whose ability to perceive the meaning and consequences of their act has not developed or has been eliminated to commit suicide,
-
-27 The phrase "or to avoid being caught" was added to come after the phrase "facilitating" in this subparagraph by article 9 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
-28 Since subparagraph (i) was added to the article to come after subparagraph (h) by article 9 of Law No. 5377 dated 29/6/2005, other subparagraphs were accordingly renumbered.
-
-29 The heading of this article was amended from "Suicide" to "Inciting to suicide" by article 10 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
-or those who force persons to commit suicide by using coercion or threat, shall be held responsible for the crime of intentional killing.
+29 The heading of this article was "Suicide", and was amended as "Incitement to suicide" by article 10 of Law No. 5377 dated 29/6/2005 and incorporated into the text. eliminated to suicide, and those who force persons to commit suicide by using coercion or threat, shall be held responsible for the crime of intentional killing.
 
 Negligent homicide
 
-#### Article 85- (1) A person who causes the death of a human being by negligence shall be punished with imprisonment from two to six years.
+#### Article 85- (1) A person who causes the death of a human being through negligence shall be punished with imprisonment from two years to six years.
 
-(2) If the act has caused the death of more than one person, or the death of one or more persons together with the injury of one or more persons, the person shall be punished with imprisonment from two to fifteen years.30
+(2) If the act has caused the death of more than one person or the death of one or more persons together with the injury of one or more persons, the person shall be punished with imprisonment from two years to fifteen years.30
 
-SECOND CHAPTER
+CHAPTER TWO
 
-Crimes Against Bodily Integrity
+Crimes Against Physical Integrity
 
 Intentional injury31
 
-#### Article 86- (1) A person who intentionally causes pain to another's body or causes the impairment of their health or perception ability
+#### Article 86- (1) A person who intentionally causes pain to another person's body or causes impairment of their health or perception ability shall be punished with imprisonment from one year to three years.
 
-shall be punished with imprisonment from one to three years.
+(2) (Additional paragraph: 31/3/2005 – 5328/4 art.) If the effect of the intentional injury act on the person is minor enough to be remedied by a simple medical intervention, upon the complaint of the victim, imprisonment from four months to one year or a judicial fine shall be imposed. (Additional sentence:12/5/2022-7406/3 art.) If the crime is committed against a woman, the lower limit of the penalty cannot be less than six months.
 
-(2) (Additional paragraph: 31/3/2005 – 5328/4 art.) If the effect of the intentional injury act on the person is light enough to be remedied by a simple medical intervention, upon the victim's complaint, imprisonment from four months to one year or judicial fine shall be ruled. (Additional sentence: 12/5/2022-7406/3 art.) If the crime is committed against a woman, the lower limit of the penalty cannot be less than six months.
-
-(3) If the crime of intentional injury is committed;
+(3) If the crime of intentional injury is committed:
 
 a) Against an ascendant, descendant, spouse, divorced spouse or sibling,32
 
-b) Against a person who is unable to defend himself physically or mentally,
+b) Against a person who is in a state of being unable to defend themselves physically or mentally,
 
-c) Due to the public duty performed by the person,
+c) Because of the public duty performed by the person,
 
-d) By abusing the influence possessed by a public official,
+d) By abusing the influence possessed by the public official,
 
 e) With a weapon,
 
-f) (Additional: 14/4/2020-7242/11 art.) With monstrous feeling,
+f) (Added:14/4/2020-7242/11 art.) With monstrous feeling, Without seeking a complaint, the penalty to be imposed shall be increased by half, and for subparagraph (f) by one fold.33
 
-Without seeking a complaint, the penalty to be imposed shall be increased by half, and with respect to subparagraph (f), by one fold.33
+Injury aggravated by its result
 
-Injury aggravated by its consequence
-
-#### Article 87- (1) The act of intentional injury, if it causes the victim's;
+#### Article 87- (1) The act of intentional injury, if it causes the victim to have;
 
 a) Permanent weakening of the function of one of their senses or organs,
 
 b) Permanent difficulty in speech,
 
-c) Permanent scar on their face, 30 The phrase "three years" in this article was amended to read "two years" by Article 3 of Law No. 5328 dated 31/3/2005 and incorporated into the text.
+c) A permanent scar on their face, 30 Bu maddede yer alan "üç yıldan" ibareleri, 31/3/2005 tarihli ve 5328 sayılı Kanunun 3 üncü maddesiyle "iki yıldan" şeklinde değiştirilmiş ve metne işlenmiştir.
 
-31 A second paragraph was added to this article by Article 4 of Law No. 5328 dated 31/3/2005, the phrase "shall be sentenced to imprisonment from two to five years" in the second paragraph was amended to read "the penalty to be imposed shall be increased by half, without requiring a complaint", and the paragraph numbers were adjusted accordingly.
+31 Bu maddeye, 31/3/2005 tarihli ve 5328 sayılı Kanunun 4 üncü maddesiyle ikinci fıkra eklenmiş, ikinci fıkrasındaki "iki yıldan beş yıla kadar hapis cezasına hükmolunur." ibaresi "şikâyet aranmaksızın, verilecek ceza yarı oranında artırılır." şeklinde değiştirilmiş ve fıkra numaraları buna göre teselsül ettirilmiştir.
 
-32 By Article 7 of Law No. 7331 dated 8/7/2021, the phrase "spouse" in this subparagraph was amended to read "spouse, divorced spouse".
+32 8/7/2021 tarihli ve 7331 sayılı Kanunun 7 nci maddesiyle, bu bentte yer alan "eşe" ibaresi "eşe, boşandığı eşe" şeklinde değiştirilmiştir.
 
-33 By Article 11 of Law No. 7242 dated 14/4/2020, the phrase ", and doubled with regard to subparagraph (f)" was added to this paragraph to follow the phrase "by the proportion".
+33 14/4/2020 tarihli ve 7242 sayılı Kanunun 11 inci maddesiyle, bu fıkraya "oranında" ibaresinden sonra gelmek üzere ", (f) bendi bakımından ise bir kat" ibaresi eklenmiştir.
 
-d) A condition endangering their life,
+d) A situation that endangers their life,
 
-e) If committed against a pregnant woman, premature birth of her child, The penalty determined according to the above article shall be doubled. However, the penalty to be imposed cannot be less than three years in cases falling under the first paragraph, and less than five years in cases falling under the third paragraph.34
+e) When committed against a pregnant woman, the premature birth of her child, If it causes, the penalty determined according to the above article shall be increased by one fold. However, the penalty to be imposed cannot be less than three years in cases falling under the first paragraph, and less than five years in cases falling under the third paragraph.34
 
-(2) The act of intentional injury, if it causes the victim's;
+(2) The act of intentional injury, if it causes the victim to have;
 
-a) Contracting an incurable disease or entering a vegetative state,
+a) An incurable disease or entering a vegetative state,
 
-b) Loss of function of one of their senses or organs,
+b) Loss of the function of one of their senses or organs,
 
-c) Loss of their ability to speak or procreate,
+c) Loss of their ability to speak or reproduce,
 
 d) Permanent disfigurement of their face,
 
-e) If committed against a pregnant woman, miscarriage of her child, The penalty determined according to the above article shall be increased twofold. However, the penalty to be imposed cannot be less than five years in cases falling under the first paragraph, and less than eight years in cases falling under the third paragraph.(33)
+e) When committed against a pregnant woman, the miscarriage of her child, If it causes, the penalty determined according to the above article shall be increased by two fold. However, the penalty to be imposed cannot be less than five years in cases falling under the first paragraph, and less than eight years in cases falling under the third paragraph.(33)
 
-(3) (Amended: 6/12/2006 – 5560/4 art.) In the event that intentional injury causes a bone fracture or dislocation in the body, the penalty determined according to the above article shall be increased up to half, depending on the effect of the fracture or dislocation on vital functions.
+(3) (Amended: 6/12/2006 – 5560/4 art.) In case intentional injury causes bone fracture or dislocation in the body, the penalty determined according to the above article shall be increased up to half, according to the effect of the fracture or dislocation on vital functions.
 
-(4) If death occurs as a result of intentional injury, imprisonment from eight to twelve years shall be imposed in cases falling under the first paragraph of the above article, and from twelve to eighteen years in cases falling under the third paragraph.3536
+(4) If death occurs as a result of intentional injury, an imprisonment penalty of eight to twelve years shall be imposed in cases falling under the first paragraph of the above article, and twelve to eighteen years in cases falling under the third paragraph.3536
 
 Intentional injury by omission37
 
-#### Article 88-(1) In the event that intentional injury is committed by omission, the penalty to be
+#### Article 88-(1) In case intentional injury is committed by omission, the penalty to be imposed
 
-imposed may be reduced up to two-thirds. In applying this provision, the conditions relating to the commission of intentional killing by omission shall be taken into account.
+may be reduced up to two thirds. In applying this provision, the conditions regarding intentional killing by omission shall be taken into consideration.
 
-Negligent injury
+Injury by negligence
 
-#### Article 89- (1) A person who causes pain to another person's body or causes the impairment
+#### Article 89- (1) A person who causes pain to another person's body or causes impairment of their health or perception ability by negligence shall be punished with imprisonment from three months to one year or judicial fine.
 
-of their health or perception ability through negligence shall be punished with imprisonment from three months to one year or a judicial fine.
+(2) The act of injury by negligence, if it causes the victim to have;
 
-(2) The act of negligent injury, if it causes the victim's;
+a) Permanent weakening of the function of one of their senses or organs, 34 Bu fıkralarda geçen "ikinci" ibareleri, 29/6/2005 tarihli ve 5377 sayılı Kanunun 11 inci maddesiyle "üçüncü" olarak değiştirilmiş ve metne işlenmiştir.
 
-a) Permanent weakening of the function of one of their senses or organs, 34 The phrase "second" in these paragraphs was amended to read "third" by Article 11 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
+35 Bu fıkrada yer alan "ikinci" ibaresi, 31/3/2005 tarihli ve 5328 sayılı Kanunun 5 inci maddesiyle "üçüncü" şeklinde değiştirilmiş ve metne işlenmiştir.
 
-35 The phrase "second" in this paragraph was amended to read "third" by Article 5 of Law No. 5328 dated 31/3/2005 and incorporated into the text.
+36 14/4/2020 tarihli ve 7242 sayılı Kanunun 12 inci maddesiyle, bu fıkrada yer alan "onaltı" ibaresi "onsekiz" şeklinde değiştirilmiştir.
 
-36 By Article 12 of Law No. 7242 dated 14/4/2020, the phrase "sixteen" in this paragraph was amended to read "eighteen".
+37 Bu madde başlığı "Daha az cezayı gerektiren haller" iken, 31/3/2005 tarihli ve 5328 sayılı Kanunun 6 ncı maddesiyle metne işlendiği şekilde değiştirilmiş, sözkonusu maddenin birinci fıkrası metinden çıkarılmış, ikinci fıkra birinci fıkra olarak teselsül ettirilmiştir.
 
-37 This article heading was "Cases requiring lesser penalty" and was amended to its current form by Article 6 of Law No. 5328 dated 31/3/2005 and incorporated into the text; the first paragraph of said article was removed from the text, and the second paragraph was adjusted to become the first paragraph.
-
-b) A bone fracture in their body,
+b) Bone fracture in their body,
 
 c) Permanent difficulty in speech,
 
-d) Permanent scar on their face,
+d) A permanent scar on their face,
 
-e) A condition endangering their life,
+e) A situation that endangers their life,
 
-f) Premature birth of a pregnant woman's child, The penalty determined according to the first paragraph shall be increased by half.
+f) The premature birth of a pregnant woman's child, If it causes, the penalty determined according to the first paragraph shall be increased by half.
 
-(3) The act of negligent injury, if it causes the victim's;
+(3) The act of injury by negligence, if it causes the victim to have;
 
-a) Contracting an incurable disease or entering a vegetative state,
+a) An incurable disease or entering a vegetative state,
 
-b) Loss of function of one of their senses or organs,
+b) Loss of the function of one of their senses or organs,
 
-c) Loss of their ability to speak or procreate,
+c) Loss of their ability to speak or reproduce,
 
 d) Permanent disfigurement of their face,
 
-e) Miscarriage of a pregnant woman's child, The penalty determined according to the first paragraph shall be doubled.
+e) The miscarriage of a pregnant woman's child, If it causes, the penalty determined according to the first paragraph shall be increased by one fold.
 
-(4) If the act causes injury to more than one person, imprisonment from six months to three years shall be imposed.
+(4) If the act causes injury to more than one person, an imprisonment penalty of six months to three years shall be imposed.
 
-(5) (Amended: 6/12/2006 – 5560/5 art.) The investigation and prosecution of the crime of negligent injury is subject to complaint. However, if the crime is committed through conscious negligence, no complaint is required, except for injury falling under the first paragraph.
+(5) (Amended: 6/12/2006 – 5560/5 art.) The investigation and prosecution of the crime of injury by negligence is subject to complaint. However, except for injuries falling under the first paragraph, no complaint is required if the crime is committed with conscious negligence.
 
 Experimentation on humans
 
-#### Article 90- (1) A person who conducts a scientific experiment on a human being shall be
+#### Article 90- (1) A person who conducts a scientific experiment on a human being shall be punished with imprisonment from one to three years.
 
-punished with imprisonment from one to three years.
+(2) For a consensual scientific experiment conducted on a human being not to entail criminal liability;
 
-(2) For a scientific experiment on a human being based on consent not to require criminal liability;
+a) The necessary permission must have been obtained from the authorized board or authorities regarding the experiment,
 
-a) The necessary permission has been obtained from the authorized board or authorities regarding the experiment,
+b) The experiment must have been conducted primarily in a non-human experimental environment or on a sufficient number of animals,
 
-b) The experiment has been conducted primarily in a non-human experimental environment or on a sufficient number of animals,
+c) The scientific data obtained as a result of experiments conducted in a non-human experimental environment or on animals must necessitate conducting them on humans as well in terms of reaching the desired goal,
 
-c) The scientific data obtained as a result of experiments conducted in a non-human experimental environment or on animals necessitates conducting them on humans as well in terms of achieving the desired objective,
+d) The experiment must not have a foreseeable harmful and permanent effect on human health,
 
-d) The experiment does not leave a foreseeable harmful and permanent effect on human health,
+e) Methods that would cause pain incompatible with human dignity must not be applied to the person during the experiment,
 
-e) Methods that cause pain to a degree incompatible with human dignity are not applied to the person during the experiment,
+f) The purpose to be achieved by the experiment must outweigh the burden it imposes on the person and the danger to the person's health,
 
-f) The purpose to be achieved through the experiment outweighs the burden it places on the person and the danger to the person's health,
+g) The consent given based on adequate information about the nature and consequences of the experiment must be in writing and not be dependent on obtaining any benefit, is required.
 
-g) The consent given based on adequate information about the nature and consequences of the experiment is in writing and is not contingent upon obtaining any benefit, is required.
+(3) (Amended: 31/3/2005 – 5328/7 art.) For a scientific experiment on children not to entail criminal liability, in addition to the conditions required in the second paragraph;
 
-(3) (Amended: 31/3/2005 – 5328/7 art.) For a scientific experiment on children not to require criminal liability, in addition to the conditions required in the second paragraph;
+a) The scientific data obtained as a result of the experiments conducted must necessitate conducting them on children as well in terms of reaching the desired goal,
 
-a) The scientific data obtained as a result of the experiments necessitates conducting them on children as well in terms of achieving the desired objective,
+b) In addition to the consent of the child capable of giving consent, the written approval of the mother and father or guardian must also be obtained,
 
-b) In addition to the consent of the child capable of expressing consent, the written approval of their mother and father or guardian has been obtained,
+c) A specialist in child health and diseases must be present on the authorized boards that will grant permission for the experiment, is required.
 
-c) A pediatric health and diseases specialist is present on the authorized boards that will grant permission regarding the experiment, is required.
+(4) A person who conducts an experimental treatment on a sick person without consent shall be punished with imprisonment of up to one year. However, upon understanding that the application of known medical intervention methods will not yield results, experimental treatment conducted on the person in accordance with consensual scientific methods does not entail criminal liability. The consent given must be in writing based on adequate information about the nature and consequences of the experiment, and the treatment must be performed by a specialist physician in a hospital setting.
 
-(4) A person who conducts a therapeutic experiment without consent on a sick human being shall be punished with imprisonment up to one year. However, upon the determination that the application of known medical intervention methods would not yield results, a therapeutic experiment conducted on the person in accordance with scientific methods based on consent does not require criminal liability. The consent given must be in writing based on adequate information about the nature and consequences of the experiment, and the treatment must be performed by a specialist physician in a hospital setting.
+(5) If the commission of the crime defined in the first paragraph results in the injury or death of the victim, the provisions regarding intentional injury or intentional killing shall apply.
 
-(5) If the commission of the crime defined in the first paragraph results in the injury or death of the victim, the provisions relating to the crime of intentional injury or intentional killing shall apply.
+(6) If the crimes defined in this article are committed within the framework of the activities of a legal entity, security measures specific to them shall be imposed on the legal entity.
 
-(6) If the crimes defined in this article are committed within the scope of a legal entity's activities, security measures specific to legal entities shall be imposed.
+Organ or tissue trafficking
 
-Trade in organs or tissues
+#### Article 91- (1) A person who removes an organ from another person without legally valid consent,
 
-#### Article 91- (1) Any person who takes an organ from a person without legally valid consent,
+shall be punished with imprisonment from five to nine years. If the subject matter of the offense is tissue, imprisonment from two to five years shall be imposed.
 
-shall be punished with imprisonment from five years to nine years. If the subject of the crime is tissue, imprisonment from two years to five years shall be imposed.
+(2) A person who unlawfully removes an organ or tissue from a deceased person shall be punished with imprisonment of up to one year.
 
-(2) Any person who unlawfully takes an organ or tissue from a deceased person shall be punished with imprisonment up to one year.
+(3) A person who purchases, sells, or intermediates the sale of an organ or tissue shall be subject to the penalties specified in the first paragraph.
 
-(3) The penalties specified in the first paragraph shall be imposed on any person who purchases, sells, or mediates the sale of organs or tissues.
+(4) If the offenses defined in the first and third paragraphs are committed within the framework of an organization's activities, imprisonment from eight to fifteen years and a judicial fine of up to ten thousand days shall be imposed.
 
-(4) If the crimes defined in the first and third paragraphs are committed within the framework of an organization's activities, imprisonment from eight years to fifteen years and a judicial fine up to ten thousand days shall be imposed.
+(5) A person who stores, transports, or transplants an organ or tissue obtained by unlawful means shall be punished with imprisonment from two to five years.
 
-(5) Any person who stores, transfers or transplants an organ or tissue obtained through unlawful means shall be punished with imprisonment from two years to five years.
+(6) A person who gives or publishes announcements or advertisements for the procurement of organs or tissues in exchange for certain benefits shall be punished with imprisonment of up to one year.
 
-(6) Any person who gives or publishes an announcement or advertisement for the procurement of organs or tissues in exchange for a certain benefit shall be punished with imprisonment up to one year.
+(7) If the offenses defined in this article are committed within the framework of a legal entity's activities, security measures specific to them shall be imposed on the legal entity.
 
-(7) If the crimes defined in this article are committed within the framework of a legal person's activities, security measures specific to these shall be imposed on the legal person.
-
-(8) If the victim dies as a result of the commission of the crime defined in the first paragraph, the provisions regarding the crime of intentional killing shall be applied.
+(8) If the commission of the offense defined in the first paragraph results in the death of the victim, the provisions regarding intentional killing shall apply.
 
 State of necessity
 
 #### Article 92- (1) Considering the social and economic
 
-circumstances in which the person who sold their organs or tissues finds themselves, the penalty to be imposed may be reduced, or the imposition of penalty may be waived.
+conditions in which the person who sells his or her organs or tissues finds himself or herself, the sentence to be imposed may be reduced or the imposition of a sentence may be waived.
 
 Effective remorse
 
-#### Article 93- (1) If the person who sold their organs or tissues, before being
+#### Article 93- (1) If the person who sells his or her organs or tissues reports the situation to the authorities before it is learned by the official authorities
 
-notified by the official authorities, reports the situation to the relevant authority and facilitates the apprehension of the offenders, no penalty shall be imposed.
+and facilitates the apprehension of the offenders, no penalty shall be imposed on him or her.
 
-(2) After this crime is notified, if the person who sold their organs or tissues voluntarily serves and assists in the disclosure of the crime and the apprehension of other offenders, the penalty to be imposed shall be reduced from one-quarter to one-half depending on the nature of the assistance.
+(2) After this offense becomes known, if the person who sells his or her organs or tissues voluntarily serves and assists in the revelation of the offense and the apprehension of other offenders; the sentence to be imposed on him or her shall be reduced from one-quarter to one-half, depending on the nature of the assistance.
 
-THIRD SECTION
+THIRD CHAPTER
 
 Torture and Ill-Treatment
 
 Torture
 
-#### Article 94- (1) A public official who performs acts against a person that are incompatible with human dignity and
+#### Article 94- (1) A public official who engages in conduct against a person that is incompatible with human dignity and causes physical or mental
 
-lead to suffering in bodily or mental terms, affect their perception or willpower, or cause their humiliation shall be sentenced to imprisonment from three years to twelve years. (Additional sentence:12/5/2022-7406/4 art.) If the crime is committed against a woman, the lower limit of the penalty shall not be less than five years.
+suffering, affects his or her perception or will, or leads to his or her humiliation shall be sentenced to imprisonment from three to twelve years. (Additional sentence:12/5/2022-7406/4 art.) If the offense is committed against a woman, the lower limit of the penalty cannot be less than five years.
 
-(2) If the crime is committed;
+(2) If the offense is committed;
 
-a) Against a child, a person who is unable to defend themselves physically or mentally, or a pregnant woman,
+a) Against a child, a person who is unable to defend himself or herself physically or mentally, or a pregnant woman,
 
-b) Against a lawyer or another public official by reason of their duty, imprisonment from eight years to fifteen years shall be imposed.
+b) Against a lawyer or other public official by reason of his or her duty, Imprisonment from eight to fifteen years shall be imposed.
 
-(3) If the act is committed in the form of sexual harassment, imprisonment from ten years to fifteen years shall be imposed.
+(3) If the act takes the form of sexual harassment, imprisonment from ten to fifteen years shall be imposed.
 
-(4) Other persons participating in the commission of this crime shall also be punished as public officials.
+(4) Other persons who participate in the commission of this offense shall also be punished as public officials.
 
-(5) If this crime is committed by omission, no reduction shall be made in the penalty to be imposed for this reason.
+(5) If this offense is committed by omission, no reduction shall be made in the sentence to be imposed for this reason.
 
-(6) (Added: 11/4/2013-6459/9 art.) The statute of limitations does not apply to this crime.
+(6) (Added: 11/4/2013-6459/9 art.) The statute of limitations does not apply to this offense.
 
-Aggravated torture by consequence
+Aggravated torture by result
 
-#### Article 95- (1) If the acts of torture cause the victim's;
+#### Article 95- (1) If acts of torture cause;
 
-a) Permanent weakening of the function of one of their senses or organs,
+a) The permanent weakening of the function of one of the victim's senses or organs,
 
-b) Permanent difficulty in speech,
+b) Permanent difficulty in the victim's speech,
 
-c) Permanent scar on their face,
+c) A permanent scar on the victim's face,
 
-d) A situation that endangers their life,
+d) A situation that endangers the victim's life,
 
-e) Premature birth of their child when committed against a pregnant woman, the penalty determined according to the above article shall be increased by half.
+e) The premature birth of the child when committed against a pregnant woman, The penalty determined according to the above article shall be increased by half.
 
-(2) If the acts of torture cause the victim's;
+(2) If acts of torture cause;
 
-a) Incurable illness or entering a vegetative state,
+a) An incurable disease or the victim entering a vegetative state,
 
-b) Loss of function of one of their senses or organs,
+b) The loss of function of one of the victim's senses or organs,
 
-c) Loss of ability to speak or procreate,
+c) The loss of the victim's ability to speak or to have children,
 
-d) Permanent alteration of their face,
+d) Permanent disfigurement of the victim's face,
 
-e) Miscarriage of their child when committed against a pregnant woman, the penalty determined according to the above article shall be increased by one fold.
+e) The miscarriage of the child when committed against a pregnant woman, The penalty determined according to the above article shall be increased by one fold.
 
-(3) If the acts of torture cause bone fracture in the body, imprisonment from eight years to fifteen years shall be imposed according to the effect of the fracture on life functions.
+(3) If acts of torture cause bone fractures in the body, imprisonment from eight to fifteen years shall be imposed depending on the effect of the fracture on vital functions.
 
 (4) If death occurs as a result of torture, aggravated life imprisonment shall be imposed.
 
 Ill-treatment
 
-#### Article 96- (1) Any person who performs acts that lead to a person suffering ill-treatment
+#### Article 96- (1) A person who engages in conduct that causes someone to suffer ill-treatment
 
-shall be sentenced to imprisonment from two years to five years. (Additional sentence:12/5/2022-7406/5 art.) If the crime is committed against a woman, the lower limit of the penalty shall not be less than two years and six months.
+shall be sentenced to imprisonment from two to five years. (Additional sentence:12/5/2022- 7406/5 art.) If the offense is committed against a woman, the lower limit of the penalty cannot be less than two years and six months.
 
-(2) If the acts falling within the scope of the above paragraph are committed;
+(2) If acts falling within the scope of the above paragraph are committed;
 
-a) Against a child, a person who is unable to defend themselves physically or mentally, or a pregnant woman,
+a) Against a child, a person who is unable to defend himself or herself physically or mentally, or a pregnant woman,
 
-b) Against an ascendant or descendant, father or mother, or spouse or divorced spouse,38 the person shall be sentenced to imprisonment from three years to eight years.
+b) Against an ascendant or descendant, father or mother, or spouse or divorced spouse,38 The person shall be sentenced to imprisonment from three to eight years.
 
-FOURTH SECTION
+FOURTH CHAPTER
 
-Violation of the Obligation to Protect, Supervise, Assist or Notify
+Violation of the Obligation of Protection, Supervision, Assistance or Notification
 
 Abandonment
 
-#### Article 97- (1) Any person who abandons a person who is unable to care for themselves due to age or illness and
+#### Article 97- (1) A person who abandons someone who is unable to take care of himself or herself due to age or illness
 
-who is therefore under an obligation of protection and supervision shall be punished with imprisonment from three months to two years.
+and who is therefore under the obligation of protection and supervision shall be punished with imprisonment from three months to two years.
 
-(2) If the victim has contracted an illness, been injured or died due to the abandonment, a penalty shall be imposed according to the provisions of aggravated crime by consequence.
+(2) If the victim has contracted an illness, been injured, or died as a result of abandonment, a penalty shall be imposed according to the provisions on aggravated offenses by result.
 
-Failure to fulfill the obligation to assist or notify
+Failure to fulfill the obligation of assistance or notification
 
-#### Article 98- (1) Any person who does not assist, to the extent permitted by the circumstances, a person who is unable to care for themselves
+#### Article 98- (1) A person who does not assist, to the extent that circumstances permit, someone who is unable to take care of himself or herself due to age, illness, or injury, or for any other reason,
 
-due to age, illness or injury or for any other reason, or who does not immediately report the situation to the relevant authorities, shall be punished with imprisonment up to one year or a judicial fine.
+or who does not immediately notify the relevant authorities of the situation, shall be punished with imprisonment of up to one year or a judicial fine.
 
-38 With Article 8 of Law No. 7331 dated 8/7/2021, the phrase "or divorced spouse" was added to this subparagraph to follow the phrase "spouse".
+38 By Article 8 of Law No. 7331 dated 8/7/2021, the phrase "or divorced spouse" was added to this subparagraph after the phrase "spouse".
 
-(2) In case of the person's death due to failure to fulfill the obligation to assist or notify, imprisonment from one year to three years shall be imposed.
+(2) If a person dies due to failure to fulfill the obligation of assistance or notification, imprisonment from one to three years shall be imposed.
 
-FIFTH SECTION
+FIFTH CHAPTER
 
-Causing Abortion, Abortion or Sterilization
+Causing Abortion, Having an Abortion, or Sterilization
 
 Causing abortion
 
-#### Article 99- (1) Any person who causes a woman to abort her child without her consent shall be punished with
+#### Article 99- (1) A person who causes a woman to abort her child without her consent shall be punished with imprisonment from five to ten
 
-imprisonment from five years to ten years.
+years.
 
-(2) Any person who causes the abortion of the child of a woman whose pregnancy exceeds ten weeks, even if based on consent, where there is no medical necessity, shall be punished with imprisonment from two years to four years. In this case, imprisonment up to one year or a judicial fine shall be imposed on the woman who consented to the abortion of her child.
+(2) A person who causes the abortion of a child of a woman whose pregnancy period exceeds ten weeks, even if based on consent, in the absence of medical necessity, shall be punished with imprisonment from two to four years. In this case, imprisonment of up to one year or a judicial fine shall be imposed on the woman who consents to the abortion of her child.
 
-(3) If the act described in the first paragraph causes harm to the woman's physical or mental health, the person shall be punished with imprisonment from six years to twelve years; if the act causes the woman's death, imprisonment from fifteen years to twenty years shall be imposed.
+(3) If the act specified in the first paragraph causes harm to the woman's physical or mental health, the person shall be punished with imprisonment from six to twelve years; if the act causes the death of the woman, imprisonment from fifteen to twenty years shall be imposed.
 
-(4) If the act described in the second paragraph causes harm to the woman's physical or mental health, the person shall be punished with imprisonment from three years to six years; if the act causes the woman's death, imprisonment from four years to eight years shall be imposed.
+(4) If the act specified in the second paragraph causes harm to the woman's physical or mental health, the person shall be punished with imprisonment from three to six years; if the act causes the death of the woman, imprisonment from four to eight years shall be imposed.
 
-(5) If the child of a woman whose pregnancy has not completed ten weeks is aborted by an unauthorized person, even if based on consent, imprisonment from two years to four years shall be imposed. If the other acts defined in the above paragraphs are committed by an unauthorized person, the penalty to be imposed according to these paragraphs shall be increased by half.
+(5) If the abortion of a child of a woman whose pregnancy period has not reached ten weeks is caused by an unauthorized person, even if based on consent, imprisonment from two to four years shall be imposed. If the other acts defined in the above paragraphs are committed by an unauthorized person, the penalty to be imposed according to those paragraphs shall be increased by half.
 
-(6) If the woman becomes pregnant as a result of a crime of which she is a victim, no penalty shall be imposed on the person who terminates the pregnancy, provided that the duration does not exceed twenty weeks and there is the woman's consent. However, for this purpose, the pregnancy must be terminated by specialist physicians in a hospital setting.
+(6) If a woman becomes pregnant as a result of a crime of which she is a victim, no penalty shall be imposed on the person who terminates the pregnancy, provided that the period does not exceed twenty weeks and the woman consents. However, for this purpose, the pregnancy must be terminated by specialist physicians in a hospital setting.
 
-Abortion
+Having an abortion
 
-#### Article 100- (1) If a woman whose pregnancy exceeds ten weeks voluntarily aborts her child,
+#### Article 100- (1) If a woman whose pregnancy period exceeds ten weeks voluntarily aborts her child,
 
-imprisonment up to one year or a judicial fine shall be imposed.
+imprisonment of up to one year or a judicial fine shall be imposed.
 
 Sterilization
 
-#### Article 101- (1) A person who sterilizes a man or woman without their consent, from three years to
+#### Article 101- (1) A person who sterilizes a man or woman without their consent shall be
 
-six years of imprisonment shall be punished. If the act is committed by a person who is not authorized to perform the sterilization procedure, the penalty shall be increased by one-third.
+punished with imprisonment from three years to six years. If the act is performed by a person who is not authorized to perform sterilization, the penalty shall be increased by one third.
 
-(2) Even if based on consent, in case the act of sterilization is committed by an unauthorized person, imprisonment from one year to three years shall be imposed.
+(2) Even if based on consent, if the act of sterilization is committed by an unauthorized person, imprisonment from one year to three years shall be imposed.
 
 SIXTH PART
 
@@ -1379,23 +1471,23 @@ Sexual assault
 
 (Amended: 18/6/2014-6545/58 art.)
 
-(1) A person who violates the bodily integrity of a person through sexual conduct shall be punished, upon complaint of the victim, with imprisonment from five to ten years. If the sexual conduct remains at the level of molestation, imprisonment from two to five years shall be imposed.
+(1) A person who violates the bodily integrity of a person through sexual conduct shall be punished, upon the complaint of the victim, with imprisonment from five years to ten years. If the sexual conduct remains at the level of molestation, imprisonment from two years to five years shall be imposed.
 
-(2) In case the act is committed by insertion of an organ or any other object into the body, imprisonment of not less than twelve years shall be imposed. If this act is committed against a spouse, the investigation and prosecution shall depend on the complaint of the victim.
+(2) If the act is committed by inserting an organ or other object into the body, imprisonment of not less than twelve years shall be imposed. If this act is committed against a spouse, the investigation and prosecution shall be subject to the complaint of the victim.
 
 (3) If the crime is committed;
 
-a) Against a person who is physically or mentally unable to defend himself or herself,
+a) Against a person who is unable to defend himself/herself physically or mentally,
 
-b) By abusing the influence afforded by public office, guardianship or service relationship,
+b) By abusing the influence provided by public duty, guardianship or service relationship,
 
-c) Against a person in a blood or affinity relationship including the third degree, or by a stepfather, stepmother, stepsibling, adopter or adoptee,
+c) Against a person in a blood or affinal kinship relationship up to and including the third degree, or by a stepfather, stepmother, stepsibling, adopter or adoptee,
 
 d) With a weapon or jointly by more than one person,
 
-e) By taking advantage of the convenience provided by environments where people are obliged to live together collectively, the penalties imposed according to the above paragraphs shall be increased by half.
+e) By taking advantage of the facilities provided by environments where people are obliged to live together collectively, the penalties imposed according to the above paragraphs shall be increased by half.
 
-(4) If the force and violence used for sexual assault causes the aggravated consequences of the crime of intentional injury, the provisions regarding the crime of intentional injury shall also apply.
+(4) If the force and violence used for sexual assault causes the aggravated consequences of the crime of intentional injury, the provisions regarding the crime of intentional injury shall also be applied.
 
 (5) If the crime results in the victim entering a vegetative state or death, aggravated life imprisonment shall be imposed.
 
@@ -1405,65 +1497,61 @@ Sexual abuse of children
 
 (Amended: 18/6/2014-6545/59 art.)39
 
-(1) (First and second sentences reorganized: 24/11/2016-6763/13 art.) A person who sexually abuses a child shall be punished with imprisonment from eight to fifteen years. If the sexual abuse remains at the level of molestation, imprisonment from three to eight years shall be imposed. (Additional sentence: 24/11/2016-6763/13 art.) If the victim has not completed twelve years of age, the penalty to be imposed shall not be less than ten years in case of abuse, and not less than five years in case of molestation. If the perpetrator of the crime that remained at the level of molestation is a child, the investigation and prosecution shall depend on the complaint of the victim, his or her parent or guardian. Sexual abuse means;(38)
+(1) (Reorganized first and second sentence: 24/11/2016-6763/13 art.) A person who sexually abuses a child shall be punished with imprisonment from eight years to fifteen years. If the sexual abuse remains at the level of molestation, imprisonment from three years to eight years shall be imposed. (Additional sentence: 24/11/2016-6763/13 art.) If the victim has not completed twelve years of age, the penalty to be imposed may not be less than ten years in case of abuse and five years in case of molestation. If the perpetrator of the crime that remained at the level of molestation is a child, the investigation and prosecution shall be subject to the complaint of the victim, their parent or guardian. By the term sexual abuse;(38)
 
-39 With respect to the word '…tamamlamamış…' in subparagraph (a) of paragraph (1) of this article,
+39 With respect to the word '…has not completed…' in subparagraph (a) of paragraph (1) of this article,
 
-the first and second sentences of paragraph (1) were annulled by the Constitutional Court's Decision dated 26/5/2016 and numbered E.: 2015/108, K.: 2016/46, and it was stipulated that it shall enter into force six months after the date of publication of the Decision in the Official Gazette on 13/7/2016.
+the first and second sentences of paragraph (1) have been annulled by the Constitutional Court's Decision dated 26/5/2016 and numbered E.: 2015/108, K.: 2016/46, and it has been stipulated that the Decision shall enter into force six months after its publication in the Official Gazette on 13/7/2016.
 
-a) Any sexual conduct committed against children who have not completed fifteen years of age or who, although having completed it, have not developed the ability to perceive the legal meaning and consequences of the act,
+a) Any sexual conduct committed against children who have not completed fifteen years of age or who have completed it but whose ability to perceive the legal meaning and consequences of the act has not developed,
 
-b) Sexual conduct committed against other children only based on force, threat, deception or any other reason affecting the will.
+b) Sexual conduct committed against other children only based on force, threat, deception or another reason affecting the will, is understood.
 
-(2) (Reorganization: 24/11/2016-6763/13 art.) In case the sexual abuse is committed by insertion of an organ or any other object into the body, imprisonment of not less than sixteen years shall be imposed. If the victim has not completed twelve years of age, the penalty to be imposed shall not be less than eighteen years.
+(2) (Reorganization: 24/11/2016-6763/13 art.) If the sexual abuse is committed by inserting an organ or other object into the body, imprisonment of not less than sixteen years shall be imposed. If the victim has not completed twelve years of age, the penalty to be imposed may not be less than eighteen years.
 
 (3) If the crime is committed;
 
 a) Jointly by more than one person,
 
-b) By taking advantage of the convenience provided by environments where people are obliged to live together collectively,
+b) By taking advantage of the facilities provided by environments where people are obliged to live together collectively,
 
-c) Against a person in a blood or affinity relationship including the third degree, or by a stepfather, stepmother, stepsibling or adopter,
+c) Against a person in a blood or affinal kinship relationship up to and including the third degree, or by a stepfather, stepmother, stepsibling or adopter,
 
-d) By a guardian, educator, teacher, caregiver, foster family or health care provider, or persons with protection, care or supervision obligations,
+d) By persons who are guardians, educators, teachers, caregivers, foster families or health care providers or who have an obligation to protect, care for or supervise,
 
-e) By abusing the influence afforded by public office or service relationship, the penalty to be imposed according to the above paragraphs shall be increased by half.
+e) By abusing the influence provided by public duty or service relationship, the penalty to be imposed according to the above paragraphs shall be increased by half.
 
-(4) If the sexual abuse is committed against children in subparagraph (a) of the first paragraph by force or threat, or against children in subparagraph (b) by using a weapon, the penalty to be imposed according to the above paragraphs shall be increased by half.
+(4) If the sexual abuse is committed against the children in subparagraph (a) of the first paragraph by force or threat, or against the children in subparagraph (b) by using a weapon, the penalty to be imposed according to the above paragraphs shall be increased by half.
 
-(5) If the force and violence used for sexual abuse causes the aggravated consequences of the crime of intentional injury, the provisions regarding the crime of intentional injury shall also apply.
+(5) If the force and violence used for sexual abuse causes the aggravated consequences of the crime of intentional injury, the provisions regarding the crime of intentional injury shall also be applied.
 
 (6) If the crime results in the victim entering a vegetative state or death, aggravated life imprisonment shall be imposed.
 
 Sexual intercourse with a minor
 
-#### Article 104- (1) A person who has sexual intercourse with a child who has completed fifteen years of age, without force, threat or deception,
+#### Article 104- (1) A person who has sexual intercourse with a child who has completed fifteen years of age, without force, threat or deception, shall be punished, upon complaint, with imprisonment from two years to five years.40
 
-shall be punished, upon complaint, with imprisonment from two to five years.40
+(2) (Annulled: By the Constitutional Court's decision dated 23/11/2005 and numbered E: 2005/103, K: 2005/89; Reorganization: 18/6/2014-6545/60 art.) If the crime is committed by a person who has a marriage prohibition with the victim, imprisonment from ten years to fifteen years shall be imposed without seeking a complaint.
 
-(2) (Annulled: By the Constitutional Court's decision dated 23/11/2005 and numbered E: 2005/103, K: 2005/89; Reorganization: 18/6/2014-6545/60 art.) If the crime is committed by a person who has a marriage prohibition with the victim, imprisonment from ten to fifteen years shall be imposed without requiring a complaint.
+(3) (Additional: 18/6/2014-6545/60 art.) If the crime is committed by a person who undertakes the pre-adoption care of the child to be adopted or who has an obligation to protect, care for and supervise within the framework of a foster family relationship, a penalty according to the second paragraph shall be imposed without seeking a complaint.
 
-(3) (Added: 18/6/2014-6545/60 art.) If the crime is committed by a person who undertakes the pre-adoption care of the child to be adopted or who has protection, care and supervision obligations within the framework of a foster family relationship, a penalty shall be imposed according to the second paragraph without requiring a complaint.
-
-40 By Article 60 of Law No. 6545 dated 18/6/2014, the phrase "altı aydan iki" in this paragraph was amended as "iki yıldan beş".
+40 By article 60 of Law No. 6545 dated 18/6/2014, the phrase "from six months to two" in this paragraph has been amended as "from two years to five".
 
 Sexual harassment
 
-#### Article 105- (1) A person who harasses someone for sexual purposes, upon complaint of the victim,
-
-shall be sentenced to imprisonment from three months to two years or to a judicial fine, or if the act is committed against a child, to imprisonment from six months to three years.41
+#### Article 105- (1) A person who sexually harasses a person shall be punished, upon the complaint of the victim, with imprisonment from three months to two years or a judicial fine, and if the act is committed against a child, with imprisonment from six months to three years.41
 
 (2) (Amended: 18/6/2014-6545/61 art.) If the crime is committed;
 
-a) By taking advantage of the convenience provided by public office or service relationship or domestic relationship,
+a) By taking advantage of the facilities provided by public duty or service relationship or domestic relationship,
 
-b) By a guardian, educator, teacher, caregiver, foster family or health care provider, or persons with protection, care or supervision obligations,
+b) By persons who are guardians, educators, teachers, caregivers, foster families or health care providers or who have an obligation to protect, care for or supervise,
 
-c) By taking advantage of the convenience provided by working at the same workplace,
+c) By taking advantage of the facilities provided by working in the same workplace,
 
-d) By taking advantage of the convenience provided by postal or electronic communication means,
+d) By taking advantage of the facilities provided by postal or electronic communication tools,
 
-e) By exhibition, the penalty to be imposed according to the above paragraph shall be increased by half. If the victim was forced to quit work, or leave school or family as a result of this act, the penalty to be imposed shall not be less than one year.
+e) By exhibition, the penalty to be imposed according to the above paragraph shall be increased by half. If the victim has been forced to leave work, school or family due to this act, the penalty to be imposed may not be less than one year.
 
 SEVENTH PART
 
@@ -1471,173 +1559,173 @@ Crimes Against Liberty
 
 Threat
 
-#### Madde 106- (1) Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel
+#### Article 106- (1) A person who threatens another person on the grounds that they will
 
-dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. (Ek cümle:12/5/2022-7406/6 md.) Bu suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı dokuz aydan az olamaz. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, altı aya kadar hapis veya adlî para cezasına hükmolunur.
+carry out an assault against the life, bodily or sexual integrity of that person or their relative, shall be punished with imprisonment from six months to two years. (Additional sentence:12/5/2022-7406/6 art.) Where this offense is committed against a woman, the lower limit of the sentence cannot be less than nine months. In the case of a threat on the grounds that they will cause great loss in terms of property or will commit any other harm, upon complaint of the victim, imprisonment for up to six months or judicial fine shall be imposed.
 
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak, İşlenmesi halinde, fail hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
-41 18/6/2014 tarihli ve 6545 sayılı Kanunun 61 inci maddesiyle bu fıkrada yer alan "hükmolunur" ibaresi ", "fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur" şeklinde değiştirilmiştir.
-
-Şantaj
-
-#### Madde 107- (1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya
-
-yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, bir yıldan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(2) (Ek: 29/6/2005 – 5377/14 md.) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
-
-Cebir
-
-#### Madde 108- (1) Bir şeyi yapması veya yapmaması ya da kendisinin yapmasına
-
-müsaade etmesi için bir kişiye karşı cebir kullanılması halinde, kasten yaralama suçundan verilecek ceza üçte birinden yarısına kadar artırılarak hükmolunur.
-
-Kişiyi hürriyetinden yoksun kılma
-
-#### Madde 109- (1) Bir kimseyi hukuka aykırı olarak bir yere gitmek veya bir yerde
-
-kalmak hürriyetinden yoksun bırakan kişiye, bir yıldan beş yıla kadar hapis cezası verilir.
-
-(2) Kişi, fiili işlemek için veya işlediği sırada cebir, tehdit veya hile kullanırsa, iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Bu suçun;
-
-a) Silahla,
-
-b) Birden fazla kişi tarafından birlikte,
-
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
-
-d) Kamu görevinin sağladığı nüfuz kötüye kullanılmak suretiyle,
-
-e) Üstsoy, altsoy veya eşe ya da boşandığı eşe karşı,42
-
-f) Çocuğa ya da beden veya ruh bakımından kendini savunamayacak durumda bulunan kişiye karşı, İşlenmesi halinde, yukarıdaki fıkralara göre verilecek ceza bir kat artırılır.
-
-(4) Bu suçun mağdurun ekonomik bakımdan önemli bir kaybına neden olması halinde, ayrıca bin güne kadar adlî para cezasına hükmolunur.
-
-(5) Suçun cinsel amaçla işlenmesi halinde, yukarıdaki fıkralara göre verilecek cezalar yarı oranında artırılır.
-
-(6) Bu suçun işlenmesi amacıyla veya sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
-42 8/7/2021 tarihli ve 7331 sayılı Kanunun 9 uncu maddesiyle, bu bende "eşe" ibaresinden sonra gelmek üzere "ya da boşandığı eşe" ibaresi eklenmiştir.
-
-Etkin pişmanlık
-
-#### Madde 110- (1) Yukarıdaki maddede tanımlanan suçu işleyen kişi, bu suç nedeniyle
-
-soruşturmaya başlanmadan önce mağdurun şahsına zararı dokunmaksızın, onu kendiliğinden güvenli bir yerde serbest bırakacak olursa cezanın üçte ikisine kadarı indirilir. Tüzel kişiler hakkında güvenlik tedbiri uygulanması
-
-#### Madde 111- (1) Tehdit, şantaj, cebir veya kişiyi hürriyetinden yoksun kılma suçlarının
-
-işlenmesi sonucunda yararına haksız menfaat sağlanan tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-Eğitim ve öğretim hakkının engellenmesi43
-
-#### Madde 112
-
-(Değişik: 2/3/2014-6529/12 md.)
-
-(1) Cebir veya tehdit kullanılarak ya da hukuka aykırı başka bir davranışla;
-
-a) Devletçe kurulan veya kamu makamlarının verdiği izne dayalı olarak yürütülen her türlü eğitim ve öğretim faaliyetlerine,
-
-b) Kişinin eğitim ve öğretim hakkını kullanmasına,
-
-c) Öğrencilerin toplu olarak oturdukları binalara veya bunların eklentilerine girilmesine veya orada kalınmasına, engel olunması hâlinde, fail hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur. Kamu hizmetlerinden yararlanma hakkının engellenmesi44
-
-#### Madde 113
-
-(Değişik: 2/3/2014-6529/13 md.)
-
-(1) Cebir veya tehdit kullanılarak ya da hukuka aykırı başka bir davranışla;
-
-a) Bir kamu faaliyetinin yürütülmesine,
-
-b) Kamu kurumlarında veya kamu kurumu niteliğindeki meslek kuruluşlarında verilen ya da kamu makamlarının verdiği izne dayalı olarak sunulan hizmetlerden yararlanılmasına, engel olunması hâlinde, fail hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
-(2) (Ek:12/5/2022-7406/7 md.) Suçun konusunun sağlık hizmeti olması hâlinde, verilecek ceza altıda biri oranına kadar artırılır.
-
-Siyasi hakların kullanılmasının engellenmesi
-
-#### Madde 114- (1) Bir kimseye karşı;
-
-a) Bir siyasi partiye üye olmaya veya olmamaya, siyasi partinin faaliyetlerine katılmaya veya katılmamaya, siyasi partiden veya siyasi parti yönetimindeki görevinden ayrılmaya, 43 Bu madde başlığı "Eğitim ve öğretimin engellenmesi" iken, 2/3/2014 tarihli ve 6529 sayılı Kanunun 12 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
-
-44 Bu madde başlığı "Kamu kurumu veya kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinin engellenmesi" iken, 2/3/2014 tarihli ve 6529 sayılı Kanunun 13 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir.
-
-b) Seçim yoluyla gelinen bir kamu görevine aday olmamaya veya seçildiği görevden ayrılmaya, Zorlamak amacıyla, cebir veya tehdit kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Cebir veya tehdit kullanılarak ya da hukuka aykırı başka bir davranışla bir siyasi partinin faaliyetlerinin engellenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur. İnanç, düşünce ve kanaat hürriyetinin kullanılmasını engelleme
-
-#### Madde 115
-
-(1) Cebir veya tehdit kullanarak, bir kimseyi dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamaya veya değiştirmeye zorlayan ya da bunları açıklamaktan, yaymaktan meneden kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(2) (Değişik: 2/3/2014-6529/14 md.) Dini inancın gereğinin yerine getirilmesinin veya dini ibadet veya ayinlerin bireysel ya da toplu olarak yapılmasının, cebir veya tehdit kullanılarak ya da hukuka aykırı başka bir davranışla engellenmesi hâlinde, fail hakkında birinci fıkraya göre cezaya hükmolunur.
-
-(3) (Ek: 2/3/2014-6529/14 md.) Cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla bir kimsenin inanç, düşünce veya kanaatlerinden kaynaklanan yaşam tarzına ilişkin tercihlerine müdahale eden veya bunları değiştirmeye zorlayan kişiye birinci fıkra hükmüne göre ceza verilir.
-
-Konut dokunulmazlığının ihlali
-
-#### Article 116- (1) A person who enters another person's dwelling, annexes to the dwelling without their consent
-
-or who, after entering with consent, does not leave, shall be punished with imprisonment from six months to two years upon complaint of the victim.
-
-(2) (Amended: 31/3/2005 – 5328/8 art.) In case the acts falling within the scope of the first paragraph are committed in relation to workplaces and their annexes, excluding places where entry is customary without requiring explicit consent, imprisonment from six months to one year or judicial fine shall be imposed upon complaint of the victim.
-
-(3) (Amended: 31/3/2005 – 5328/8 art.) In the case of marriage union, if there is consent from one of the family members or in the case of joint use of the dwelling or workplace by more than one person, if there is consent from one of these persons, the provisions of the above paragraphs shall not apply. However, for this, the declaration of consent must be directed towards a legitimate purpose.
-
-(4) If the act is committed by using force or threat or at nighttime, imprisonment from one year to three years shall be imposed.
-
-Violation of freedom of business and work
-
-#### Article 117
-
-(1) A person who violates the freedom of business and work by using force or threat or by other unlawful conduct shall be punished with imprisonment from six months to two years or judicial fine upon complaint of the victim.
-
-(2) A person who, by exploiting their helplessness, loneliness and dependency, employs a person or persons without pay or at a wage clearly disproportionately low compared to the service provided, or subjects a person in such condition to working and accommodation conditions incompatible with human dignity, shall be punished with imprisonment from six months to three years or judicial fine of not less than one hundred days.
-
-(3) The same penalty shall be imposed on a person who procures, dispatches or transfers a person from one place to another for the purpose of placing them in the situations specified in the above paragraph.
-
-(4) A person who, by using force or threat, compels workers or employers to reduce or increase wages or to accept agreements under conditions other than those previously accepted, or causes a work to stop, terminate or the stoppage to continue, shall be punished with imprisonment from six months to three years.
-
-Prevention of the exercise of union rights
-
-#### Article 118- (1) A person who uses force or threat against someone for the purpose of
-
-compelling them to become or not to become a member of a union, to participate or not to participate in the activities of the union, to resign from the union or from their position in union management, shall be punished with imprisonment from six months to two years.
-
-(2) In case the activities of a union are prevented by using force or threat or by other unlawful conduct, imprisonment from one year to three years shall be imposed.
-
-Common provision
-
-#### Article 119- (1) If the crimes of prevention of education and instruction, prevention of activities of public institutions or public
-
-professional organizations, prevention of the exercise of political rights, prevention of the exercise of freedom of belief, thought and opinion, violation of inviolability of dwelling and violation of freedom of business and work are committed:
+(2) Where the threat is committed;
 
 a) With a weapon,
 
-b) By the person making themselves unrecognizable, with an unsigned letter or with special signs,
+b) By the person rendering themselves unrecognizable, by unsigned letter or by special signs,
+
+c) By more than one person together,
+
+d) By taking advantage of the intimidating power created by existing or presumed crime organizations, Imprisonment from two years to five years shall be imposed on the perpetrator.
+
+(3) Where the offense of intentional killing, intentional injury or damage to property is committed for the purpose of threatening, punishment shall also be imposed for these offenses.
+
+41 By Article 61 of Law No. 6545 dated 18/6/2014, the phrase "shall be imposed" in this paragraph was changed to ", "where the act is committed against a child, imprisonment from six months to three years shall be imposed".
+
+Blackmail
+
+#### Article 107- (1) A person who forces someone to do or not do something that is
+
+contrary to law or that they are not obliged to do, or to provide unlawful benefit, on the grounds that they will do or not do something they have the right to do or are obliged to do, shall be punished with imprisonment from one year to three years and judicial fine up to five thousand days.
+
+(2) (Added: 29/6/2005 – 5377/14 art.) In the case where a threat is made that matters of a nature to harm the honor or dignity of a person will be disclosed or imputed, with the purpose of providing benefit to oneself or another, punishment shall also be imposed according to the first paragraph.
+
+Coercion
+
+#### Article 108- (1) Where coercion is used against a person to do or not do something or
+
+to allow them to do it, the punishment to be given for the offense of intentional injury shall be imposed by increasing it from one-third to one-half.
+
+Deprivation of liberty
+
+#### Article 109- (1) A person who unlawfully deprives someone of their freedom to go to a
+
+place or to stay in a place shall be given imprisonment from one year to five years.
+
+(2) If the person uses coercion, threat or fraud to commit the act or while committing it, imprisonment from two years to seven years shall be imposed.
+
+(3) Where this offense is committed;
+
+a) With a weapon,
+
+b) By more than one person together,
+
+c) Due to the public duty performed by the person,
+
+d) By abusing the influence provided by public office,
+
+e) Against an ascendant, descendant or spouse or divorced spouse,42
+
+f) Against a child or a person who is unable to defend themselves physically or mentally, The punishment to be given according to the above paragraphs shall be increased by one fold.
+
+(4) Where this offense causes economically significant loss to the victim, judicial fine up to one thousand days shall also be imposed.
+
+(5) Where the offense is committed for sexual purposes, the punishments to be given according to the above paragraphs shall be increased by half.
+
+(6) Where the aggravated forms of the offense of intentional injury occur as a result of committing or during the commission of this offense, the provisions regarding the offense of intentional injury shall also be applied.
+
+42 By Article 9 of Law No. 7331 dated 8/7/2021, the phrase "or divorced spouse" was added to this subparagraph to follow the phrase "spouse".
+
+Effective remorse
+
+#### Article 110- (1) If a person who commits the offense defined in the above article,
+
+before the commencement of an investigation due to this offense, releases the victim voluntarily in a safe place without harming their person, up to two-thirds of the punishment shall be reduced. Application of security measures against legal entities
+
+#### Article 111- (1) Security measures specific to legal entities for whose benefit unlawful
+
+advantage is obtained as a result of the commission of the offenses of threat, blackmail, coercion or deprivation of liberty shall be imposed.
+
+Obstruction of the right to education and instruction43
+
+#### Article 112
+
+(Amended: 2/3/2014-6529/12 art.)
+
+(1) By using coercion or threat or by other unlawful conduct;
+
+a) Any education and instruction activities established by the State or conducted based on permission given by public authorities,
+
+b) A person's exercise of their right to education and instruction,
+
+c) Entry into or staying in buildings where students reside collectively or their annexes, Where obstruction is made, imprisonment from two years to five years shall be imposed on the perpetrator. Obstruction of the right to benefit from public services44
+
+#### Article 113
+
+(Amended: 2/3/2014-6529/13 art.)
+
+(1) By using coercion or threat or by other unlawful conduct;
+
+a) The conduct of a public activity,
+
+b) Benefiting from services provided in public institutions or in professional organizations having the nature of public institutions or offered based on permission given by public authorities, Where obstruction is made, imprisonment from two years to five years shall be imposed on the perpetrator.
+
+(2) (Added:12/5/2022-7406/7 art.) Where the subject of the offense is health service, the punishment to be given shall be increased up to one-sixth.
+
+Obstruction of the exercise of political rights
+
+#### Article 114- (1) Against a person;
+
+a) To force them to become or not become a member of a political party, to participate or not participate in the activities of the political party, to resign from the political party or from their position in the political party administration, 43 This article heading was "Obstruction of education and instruction" and was changed as incorporated into the text by Article 12 of Law No. 6529 dated 2/3/2014.
+
+44 This article heading was "Obstruction of the activities of public institutions or professional organizations having the nature of public institutions" and was changed as incorporated into the text by Article 13 of Law No. 6529 dated 2/3/2014.
+
+b) Not to be a candidate for a public office arrived at by election or to resign from the office to which they were elected, A person who uses coercion or threat for the purpose of forcing them shall be punished with imprisonment from one year to three years.
+
+(2) Where the activities of a political party are obstructed by using coercion or threat or by other unlawful conduct, imprisonment from two years to five years shall be imposed. Obstruction of the exercise of freedom of belief, thought and opinion
+
+#### Article 115
+
+(1) A person who, by using coercion or threat, forces someone to disclose or change their religious, political, social, philosophical beliefs, thoughts and opinions or prevents them from disclosing or disseminating them, shall be punished with imprisonment from one year to three years.
+
+(2) (Amended: 2/3/2014-6529/14 art.) Where the fulfillment of the requirements of religious belief or the performance of religious worship or ceremonies individually or collectively is obstructed by using coercion or threat or by other unlawful conduct, the perpetrator shall be punished according to the first paragraph.
+
+(3) (Added: 2/3/2014-6529/14 art.) A person who interferes with someone's lifestyle choices arising from their beliefs, thoughts or opinions or forces them to change these by using coercion or threat or by other unlawful conduct shall be punished according to the provision of the first paragraph.
+
+Violation of inviolability of residence
+
+#### Article 116- (1) A person who enters someone's residence or its annexes against their consent
+
+or who, after entering with consent, does not leave, shall be punished, upon complaint of the victim, with imprisonment from six months to two years.
+
+(2) (Amended: 31/3/2005 – 5328/8 art.) If the acts within the scope of the first paragraph are committed in relation to workplaces and their annexes, excluding places where entry is customary without the need for explicit consent, imprisonment from six months to one year or a judicial fine shall be imposed upon complaint of the victim.
+
+(3) (Amended: 31/3/2005 – 5328/8 art.) In cases of a family union in marriage or where a residence or workplace is used jointly by more than one person, if one of these persons consents, the provisions of the above paragraphs shall not apply. However, for this, the declaration of consent must be directed towards a legitimate purpose.
+
+(4) If the act is committed by use of force or threat or at night, imprisonment from one year to three years shall be imposed.
+
+Violation of freedom of work and labour
+
+#### Article 117
+
+(1) A person who violates the freedom of work and labour by using force or threat or by another unlawful conduct shall be punished, upon complaint of the victim, with imprisonment from six months to two years or a judicial fine.
+
+(2) A person who, by exploiting their helplessness, destitution and dependency, employs a person or persons without pay or for a wage clearly disproportionately low in relation to the service provided, or subjects a person in such a situation to working and accommodation conditions incompatible with human dignity, shall be punished with imprisonment from six months to three years or a judicial fine of not less than one hundred days.
+
+(3) The same punishment shall be imposed on a person who procures or dispatches or transports from one place to another a person with the purpose of placing them in the situations specified in the above paragraph.
+
+(4) A person who, by using force or threat, compels workers or employers to decrease or increase wages or to accept agreements under conditions other than those previously accepted, or causes the cessation, termination of work or the continuation of such cessation, shall be punished with imprisonment from six months to three years.
+
+Prevention of the exercise of trade union rights
+
+#### Article 118- (1) A person who uses force or threat against someone with the purpose of
+
+compelling them to become or not become a member of a trade union, to participate or not participate in the activities of the trade union, to resign from the trade union or from their position in the trade union administration, shall be punished with imprisonment from six months to two years.
+
+(2) If the activities of a trade union are prevented by using force or threat or by another unlawful conduct, imprisonment from one year to three years shall be imposed.
+
+Common provision
+
+#### Article 119- (1) If the crimes of prevention of education and instruction, prevention of the activities of
+
+public institutions or professional organizations having the character of public institutions, prevention of the exercise of political rights, prevention of the exercise of freedom of belief, thought and opinion, violation of inviolability of residence and violation of freedom of work and labour are committed:
+
+a) With a weapon,
+
+b) By rendering oneself unrecognizable, by unsigned letter or by special signs,
 
 c) By more than one person jointly,
 
 d) By taking advantage of the intimidating power created by existing or presumed criminal organizations,
 
-e) By abusing the influence provided by public office, the penalty to be imposed shall be increased by one fold.
+e) By abusing the influence provided by public office, the punishment to be imposed shall be increased by one fold.
 
-(2) In case the aggravated forms of the crime of intentional injury due to its consequence occur during the commission of these crimes, the provisions regarding the crime of intentional injury shall also be applied.
+(2) If aggravated forms of the crime of intentional injury due to its consequence occur during the commission of these crimes, the provisions regarding the crime of intentional injury shall also be applied.
 
 Unlawful search
 
@@ -1647,9 +1735,9 @@ shall be punished with imprisonment from three months to one year.
 
 Prevention of the exercise of the right to petition
 
-#### Article 121- (1) In case a petition submitted by a person to competent public authorities
+#### Article 121- (1) If a petition submitted by a person to competent public authorities to
 
-to exercise a certain right is not accepted without a legal reason, the perpetrator shall be sentenced to imprisonment of up to six months.
+exercise a certain right is not accepted without a legal reason, the perpetrator shall be sentenced to imprisonment of up to six months.
 
 Hatred and discrimination45
 
@@ -1657,391 +1745,401 @@ Hatred and discrimination45
 
 (Amended: 2/3/2014-6529/15 art.)
 
-(1) A person who, due to hatred arising from differences in language, race, nationality, color, gender, disability, political thought, philosophical belief, religion or sect, prevents:
+(1) Due to hatred stemming from differences in language, race, nationality, colour, sex, disability, political thought, philosophical belief, religion or sect;
 
-a) The sale, transfer or rental of a movable or immovable property offered to the public to a person,
+a) Preventing the sale, transfer or rental of movable or immovable property offered to the public to a person,
 
-b) A person's benefiting from a certain service offered to the public,
+b) Preventing a person from benefiting from a certain service offered to the public,
 
-c) The employment of a person,
+c) Preventing the employment of a person,
 
-d) A person's engaging in an ordinary economic activity, shall be punished with imprisonment from one year to three years.
-
-Disturbing the peace and tranquility of persons
+d) Preventing a person from engaging in an ordinary economic activity, the person who prevents shall be punished with imprisonment from one year to three years. Disturbing the peace and tranquillity of persons
 
 #### Article 123
 
-(1) In case a person is persistently called by telephone, noise is made, or other unlawful conduct is engaged in with the same purpose, solely for the purpose of disturbing their peace and tranquility, the perpetrator shall be punished with imprisonment from three months to one year upon complaint of the victim.
+(1) If, solely for the purpose of disturbing their peace and tranquillity, persistent calling, making noise or engaging in another unlawful conduct with the same purpose is done to a person, upon complaint of the victim, the perpetrator shall be punished with imprisonment from three months to one year. Persistent pursuit
 
-Persistent stalking
+#### ARTICLE 123/A- (Supplemented:12/5/2022-7406/8 art.)
 
-#### ARTICLE 123/A- (Added:12/5/2022-7406/8 art.)
-
-(1) A perpetrator who, in a persistent manner, causes serious distress to a person or causes them to fear for their own safety or the safety of one of their relatives by physically following or attempting to make contact using communication and telecommunication tools, information systems or third persons, shall be punished with imprisonment from six months to two years.
+(1) A perpetrator who, in a persistent manner, by physically following or attempting to establish contact by using means of communication and telecommunication, information systems or third parties, causes serious disturbance to a person or causes them to fear for the safety of themselves or one of their relatives, shall be punished with imprisonment from six months to two years.
 
 (2) If the crime is committed:
 
-a) Against a child or against a spouse from whom a separation decision has been issued or whom they have divorced,
+a) Against a child or a spouse from whom a separation decision has been issued or whom they have divorced,
 
-b) Causing the victim to change their school, workplace, dwelling or to leave their school or work,
+b) Causing the victim to change their school, workplace, residence or to abandon their school or work,
 
-c) By a perpetrator against whom a restraining order or measure not to approach the dwelling, school or workplace has been decided, the perpetrator shall be punished with imprisonment from one year to three years.
+c) By a perpetrator against whom a restraining order or a measure to not approach the residence, school or workplace has been decided, the perpetrator shall be punished with imprisonment from one year to three years.
 
-(3) Investigation and prosecution of the crime regulated in this article is subject to complaint.
+(3) The investigation and prosecution of the crime regulated in this article is subject to complaint.
 
-45 While this article heading was "Discrimination", it has been amended as incorporated into the text by the 15th article of Law No. 6529 dated 2/3/2014.
+45 This article heading was "Discrimination" and was amended as incorporated into the text by the 15th article of Law No. 6529 dated 2/3/2014.
 
 Prevention of communication
 
-#### Article 124- (1) In case communication between persons is unlawfully prevented,
+#### Article 124- (1) If communication between persons is unlawfully prevented,
 
-imprisonment from six months to two years or judicial fine shall be imposed.
+imprisonment from six months to two years or a judicial fine shall be imposed.
 
 (2) A person who unlawfully prevents communication between public institutions shall be punished with imprisonment from one year to five years.
 
-(3) In case the broadcast of any kind of press and broadcasting organ is unlawfully prevented, penalty shall be imposed according to the provision of the second paragraph.
+(3) If the publication of any type of press and broadcasting organ is prevented unlawfully, punishment shall be imposed according to the provision of the second paragraph.
 
 EIGHTH CHAPTER
 
-Crimes Against Honor
+Crimes Against Honour
 
 Insult
 
-#### Article 125- (1) A person who imputes to a person a concrete act or fact of a nature
+#### Article 125- (1) A person who attacks the honour, dignity and reputation of a person by
 
-that may offend their honor, dignity and reputation (...)46 or who assaults a person's honor, dignity and reputation by insulting shall be punished with imprisonment from three months to two years or judicial fine. For the insult to be punishable in the absence of the victim, the act must be committed by communicating with at least three persons.
+imputing (...)46 a concrete act or fact of a nature to injure their honour, dignity and reputation or by insulting shall be punished with imprisonment from three months to two years or a judicial fine. For insult in the absence of the victim to be punishable, the act must be committed by communicating with at least three persons.
 
-(2) If the act is committed by an audio, written or visual message addressed to the victim, the penalty specified in the above paragraph shall be imposed.
+(2) If the act is committed by an audio, written or visual message addressed to the victim, the punishment specified in the above paragraph shall be imposed.
 
 (3) If the crime of insult is committed:
 
 a) Against a public official due to their duty,
 
-b) Due to their disclosure, change, or attempt to disseminate their religious, political, social, philosophical beliefs, thoughts and opinions, or their acting in accordance with the commands and prohibitions of the religion to which they belong,
+b) Due to disclosing, changing, attempting to disseminate their religious, political, social, philosophical beliefs, thoughts and opinions, or acting in accordance with the commandments and prohibitions of the religion they belong to,
 
-c) With reference to values considered sacred according to the religion to which the person belongs, the lower limit of the penalty cannot be less than one year.
+c) By referring to values considered sacred according to the religion to which the person belongs, the lower limit of the punishment cannot be less than one year.
 
-(4) (Amended: 29/6/2005 – 5377/15 art.) If the insult is committed publicly, the penalty shall be increased by one-sixth.
+(4) (Amended: 29/6/2005 – 5377/15 art.) If the insult is committed publicly, the punishment shall be increased by one-sixth.
 
-(5) (Amended: 29/6/2005 – 5377/15 art.) In case public officials working as a board are insulted due to their duties, the crime shall be deemed to have been committed against the members constituting the board. However, in this case, the provisions of the article regarding continuing crime shall be applied.
+(5) (Amended: 29/6/2005 – 5377/15 art.) If public officials working as a board are insulted due to their duties, the crime shall be deemed to have been committed against the members constituting the board. However, in this case, the provisions of the article regarding continuing crime shall be applied.
 
 Determination of the victim
 
-#### Article 126- (1) In the commission of the offense of insult, even if the name of the victim is not explicitly stated or the imputation is implicitly passed over, if there is a situation in which there is no hesitation regarding its nature and that it is directed at the victim's person, both the name shall be deemed to have been specified and the insult shall be deemed to have been expressed.
+#### Madde 126- (1) Hakaret suçunun işlenmesinde mağdurun ismi açıkça belirtilmemiş
+
+veya isnat üstü kapalı geçiştirilmiş olsa bile, eğer niteliğinde ve mağdurun şahsına yönelik bulunduğunda duraksanmayacak bir durum varsa, hem ismi belirtilmiş ve hem de hakaret açıklanmış sayılır.
 
 46 The phrase "or making attributions" contained herein has been removed from the text of the article by Article 15 of Law No. 5377 dated 29/6/2005.
 
 Proof of imputation
 
-#### Article 127- (1) If the imputed act constituting a crime has been proven, no penalty shall be imposed on the person. If a final conviction decision has been rendered against the person insulted due to this crime, the imputation shall be deemed proven. In other cases, acceptance of the request for proof of imputation is dependent upon there being a public interest in determining whether the imputed act is true or not, or upon the complainant's consent to the proof.
+#### Madde 127- (1) İsnat edilen ve suç oluşturan fiilin ispat edilmiş olması halinde kişiye
 
-(2) If a person is insulted by mentioning their proven act, a penalty shall be imposed. Immunity for plea and defense
+ceza verilmez. Bu suç nedeniyle hakaret edilen hakkında kesinleşmiş bir mahkûmiyet kararı verilmesi halinde, isnat ispatlanmış sayılır. Bunun dışındaki hallerde isnadın ispat isteminin kabulü, ancak isnat olunan fiilin doğru olup olmadığının anlaşılmasında kamu yararı bulunmasına veya şikayetçinin ispata razı olmasına bağlıdır.
 
-#### Article 128- (1) In case of making concrete imputations or negative evaluations regarding persons within the scope of written or oral applications, pleas and defenses made before judicial authorities or administrative authorities, no penalty shall be imposed. However, for this, the imputations and evaluations must be based on real and concrete facts and be connected to the dispute.
+(2) İspat edilmiş fiilinden söz edilerek kişiye hakaret edilmesi halinde, cezaya hükmedilir. İddia ve savunma dokunulmazlığı
 
-Due to wrongful act or mutual insult
+#### Madde 128- (1) Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya
 
-#### Article 129- (1) If the offense of insult is committed as a reaction to a wrongful act, the penalty to be imposed may be reduced by up to one-third, or the imposition of penalty may be waived.
+sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez. Ancak, bunun için isnat ve değerlendirmelerin, gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir.
 
-(2) If this offense is committed as a reaction to the offense of intentional injury, no penalty shall be imposed on the person.
+Haksız fiil nedeniyle veya karşılıklı hakaret
 
-(3) If the offense of insult is committed mutually, according to the nature of the incident, the penalty to be imposed on both or one of the parties may be reduced by up to one-third, or the imposition of penalty may be waived.
+#### Madde 129- (1) Hakaret suçunun haksız bir fiile tepki olarak işlenmesi halinde,
 
-Insult to the memory of a person
+verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir.
 
-#### Article 130- (1) A person who insults the memory of a deceased person by communicating with at least three persons shall be punished with imprisonment from three months to two years or a judicial fine. The penalty shall be increased by one-sixth if the insult is committed publicly.
+(2) Bu suçun, kasten yaralama suçuna tepki olarak işlenmesi halinde, kişiye ceza verilmez.
 
-(2) A person who takes the corpse or bones of a deceased person partially or completely or commits degrading acts regarding the corpse or bones shall be punished with imprisonment from three months to two years.
+(3) Hakaret suçunun karşılıklı olarak işlenmesi halinde, olayın mahiyetine göre, taraflardan her ikisi veya biri hakkında verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir.
 
-Condition for investigation and prosecution
+Kişinin hatırasına hakaret
 
-#### Article 131- (1) Except for those committed against a public official due to their duty; the investigation and prosecution of the offense of insult is dependent upon the complaint of the victim.
+#### Madde 130- (1) Bir kimsenin öldükten sonra hatırasına en az üç kişiyle ihtilat ederek
 
-(2) If the victim dies before making a complaint, or if the offense has been committed against the memory of a deceased person; a complaint may be made by the deceased's ascendants and descendants up to the second degree, spouse or siblings.
+hakaret eden kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Ceza, hakaretin alenen işlenmesi halinde, altıda biri oranında artırılır.
 
-NINTH SECTION
+(2) Bir ölünün kısmen veya tamamen ceset veya kemiklerini alan veya ceset veya kemikler hakkında tahkir edici fiillerde bulunan kişi, üç aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-Offenses Against Private Life and the Secret Domain of Life
+Soruşturma ve kovuşturma koşulu
 
-Violation of confidentiality of communication47
+#### Madde 131- (1) Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret
 
-#### Article 132- (1) A person who violates the confidentiality of communication between persons shall be punished with imprisonment from one year to three years. If this violation of confidentiality is realized by recording the communication contents, the penalty to be imposed shall be increased by one fold.(46)
+suçunun soruşturulması ve kovuşturulması, mağdurun şikayetine bağlıdır.
 
-(2) A person who unlawfully discloses the contents of communication between persons shall be punished with imprisonment from two years to five years.(46)
+(2) Mağdur, şikayet etmeden önce ölürse, veya suç ölmüş olan kişinin hatırasına karşı işlenmiş ise; ölenin ikinci dereceye kadar üstsoy ve altsoyu, eş veya kardeşleri tarafından şikayette bulunulabilir.
 
-(3) A person who unlawfully publicly discloses the content of communications made with them without the consent of the other party shall be punished with imprisonment from one year to three years. (Additional sentence: 2/7/2012-6352/79 art.) The same penalty shall be imposed if these disclosed data are published through press and broadcast.(46)
+DOKUZUNCU BÖLÜM
 
-(4) (Repealed: 2/7/2012-6352/79 art.)
+Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar
 
-Listening to and recording conversations between persons48
+Haberleşmenin gizliliğini ihlal47
 
-#### Article 133- (1) A person who listens to non-public conversations between persons without the consent of any of the parties by means of a device or records them with a sound recording device shall be punished with imprisonment from two years to five years.(47)
+#### Madde 132- (1) Kişiler arasındaki haberleşmenin gizliliğini ihlal eden kimse, bir
 
-(2) A person who records a non-public conversation in which they participated with a sound recording device without the consent of the other speakers shall be punished with imprisonment from six months to two years or a judicial fine.(47)
+yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu gizlilik ihlali haberleşme içeriklerinin kaydı suretiyle gerçekleşirse, verilecek ceza bir kat artırılır.(46)
 
-(3) (Amended: 2/7/2012-6352/80 art.) A person who unlawfully discloses data obtained by recording non-public conversations between persons shall be punished with imprisonment from two years to five years and a judicial fine of up to four thousand days. The same penalty shall be imposed if these disclosed data are published through press and broadcast.
+(2) Kişiler arasındaki haberleşme içeriklerini hukuka aykırı olarak ifşa eden kimse, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.(46)
 
-Violation of privacy of private life49
+(3) Kendisiyle yapılan haberleşmelerin içeriğini diğer tarafın rızası olmaksızın hukuka aykırı olarak alenen ifşa eden kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. (Ek cümle: 2/7/2012-6352/79 md.) İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.(46)
 
-#### Article 134- (1) A person who violates the privacy of private life of persons shall be punished with imprisonment from one year to three years. If privacy is violated by recording images or sounds, the penalty to be imposed shall be increased by one fold.(48)
+(4) (Mülga: 2/7/2012-6352/79 md.)
 
-47 By Article 79 of Law No. 6352 dated 2/7/2012, in the first paragraph of this article, the phrase "imprisonment from six months to two years or a judicial fine" has been amended to "imprisonment from one year to three years" and the phrase "imprisonment from one year to three years shall be imposed" has been amended to "the penalty to be imposed shall be increased by one fold"; in the second paragraph, the phrase "imprisonment from one year to three years" has been amended to "imprisonment from two years to five years"; in the third paragraph, the phrase "imprisonment from six months to two years or a judicial fine" has been amended to "imprisonment from one year to three years", and the phrase "unlawfully" has been added to the paragraph to follow the phrase "without consent". The phrase "imprisonment from two months to six months" has been amended to "imprisonment from two years to five years"; in the second paragraph, the phrase "imprisonment up to six months" has been amended to "imprisonment from six months to two years". The phrase "imprisonment from six months to two years or a judicial fine" has been amended to "imprisonment from one year to three years" and the phrase "the lower limit of the penalty cannot be less than one year" has been amended to "the penalty to be imposed shall be increased by one fold".
+Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması48
 
-(2) (Amended: 2/7/2012-6352/81 art.) A person who unlawfully discloses images or sounds relating to the private life of persons shall be punished with imprisonment from two years to five years. The same penalty shall be imposed if these disclosed data are published through press and broadcast.
+#### Madde 133- (1) Kişiler arasındaki aleni olmayan konuşmaları, taraflardan herhangi
 
-Recording of personal data
+birinin rızası olmaksızın bir aletle dinleyen veya bunları bir ses alma cihazı ile kaydeden kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.(47)
 
-#### Article 135- (1) A person who records personal data unlawfully shall be sentenced to imprisonment from one year to three years.50
+(2) Katıldığı aleni olmayan bir söyleşiyi, diğer konuşanların rızası olmadan ses alma cihazı ile kayda alan kişi, altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.(47)
 
-(2) If the personal data relates to persons' political, philosophical or religious views, racial origins; unlawfully to their moral inclinations, sexual lives, health conditions or union affiliations, the penalty to be imposed pursuant to the first paragraph shall be increased by half.51
+(3) (Değişik: 2/7/2012-6352/80 md.) Kişiler arasındaki aleni olmayan konuşmaların kaydedilmesi suretiyle elde edilen verileri hukuka aykırı olarak ifşa eden kişi, iki yıldan beş yıla kadar hapis ve dörtbin güne kadar adlî para cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
-Unlawfully providing or obtaining data
+Özel hayatın gizliliğini ihlal49
 
-#### Article 136- (1) A person who unlawfully provides, disseminates or obtains personal data to another person shall be punished with imprisonment from two years to four years.52
+#### Madde 134- (1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla
 
-(2) (Added:17/10/2019-7188/17 art.) If the subject matter of the offense is statements and images recorded pursuant to the fifth and sixth paragraphs of Article 236 of the Criminal Procedure Code, the penalty to be imposed shall be increased by one fold.
+kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.(48)
 
-Qualified cases
+47 By Article 79 of Law No. 6352 dated 2/7/2012, in the first paragraph of this article, the phrase "imprisonment from six months to two years or a judicial fine" was amended to "imprisonment from one year to three years" and the phrase "imprisonment from one year to three years shall be imposed" was amended to "the punishment to be imposed shall be doubled"; in the second paragraph, the phrase "imprisonment from one year to three years" was amended to "imprisonment from two years to five years"; in the third paragraph, the phrase "imprisonment from six months to two years or a judicial fine" was amended to "imprisonment from one year to three years", and the phrase "unlawfully" was added to the paragraph to come after the phrase "without consent". The phrase "imprisonment from two months to six months" was amended to "imprisonment from two years to five years"; in the second paragraph, the phrase "imprisonment of up to six months" was amended to "imprisonment from six months to two years". The phrase "imprisonment from six months to two years or a judicial fine" was amended to "imprisonment from one year to three years" and the phrase "the lower limit of the punishment cannot be less than one year" was amended to "the punishment to be imposed shall be doubled".
 
-#### Article 137- (1) If the offenses defined in the above articles are committed;
+(2) (Değişik: 2/7/2012-6352/81 md.) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
-a) By a public official and by abusing the authority granted by their duty,
+Kişisel verilerin kaydedilmesi
 
-b) By taking advantage of the facility provided by a certain profession and art, The penalty to be imposed shall be increased by half.
+#### Madde 135- (1) Hukuka aykırı olarak kişisel verileri kaydeden kimseye bir yıldan üç
 
-Failure to destroy data
+yıla kadar hapis cezası verilir.50
 
-#### Article 138- (1) Those who are obliged to destroy data within the system despite the expiration of periods determined by law shall be sentenced to imprisonment from one year to two years if they do not fulfill their duties.53
+(2) Kişisel verinin, kişilerin siyasi, felsefi veya dini görüşlerine, ırki kökenlerine; hukuka aykırı olarak ahlaki eğilimlerine, cinsel yaşamlarına, sağlık durumlarına veya sendikal bağlantılarına ilişkin olması durumunda birinci fıkra uyarınca verilecek ceza yarı oranında artırılır.51
 
-(2) (Added: 21/2/2014-6526/5 art.) If the subject matter of the offense is data that must be eliminated or destroyed pursuant to the provisions of the Code of Criminal Procedure, the sentence to be imposed shall be increased by one fold.
+Verileri hukuka aykırı olarak verme veya ele geçirme
 
-50 By Article 3 of Law No. 6526 dated 21/2/2014, the phrase "from six months" in this paragraph was amended to read "from one year".
+#### Madde 136- (1) Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya
 
-51 By Article 30 of Law No. 6698 dated 24/3/2016, the phrase "Of persons" in this paragraph was amended to read "Of personal data, of persons"; the phrase "whoever records information as personal data shall be punished according to the provision of the above paragraph" was amended to read "in case it exists, the sentence to be given pursuant to the first paragraph shall be increased by half".
+ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.52
 
-52 By Article 4 of Law No. 6526 dated 21/2/2014, the phrase "from one year" in this paragraph was amended to read "from two years".
+(2) (Ek:17/10/2019-7188/17 md.) Suçun konusunun, Ceza Muhakemesi Kanununun
 
-53 By Article 5 of Law No. 6526 dated 21/2/2014, the phrase "imprisonment from six months to one year" in this paragraph was amended to read "imprisonment from one year to two years".
+236 ncı maddesinin beşinci ve altıncı fıkraları uyarınca kayda alınan beyan ve görüntüler olması durumunda verilecek ceza bir kat artırılır.
+
+Nitelikli haller
+
+#### Madde 137- (1) Yukarıdaki maddelerde tanımlanan suçların;
+
+a) Kamu görevlisi tarafından ve görevinin verdiği yetki kötüye kullanılmak suretiyle,
+
+b) Belli bir meslek ve sanatın sağladığı kolaylıktan yararlanmak suretiyle, İşlenmesi halinde, verilecek ceza yarı oranında artırılır.
+
+Verileri yok etmeme
+
+#### Article 138- (1) Those who are obliged to destroy data in the system despite the expiration of the periods determined by laws shall be sentenced to imprisonment from one year to two years if they do not fulfill their duties.53
+
+(2) (Added: 21/2/2014-6526/5 art.) If the subject of the crime is data that must be eliminated or destroyed according to the provisions of the Criminal Procedure Code, the sentence to be imposed shall be increased by one fold.
+
+50 21/2/2014 tarihli ve 6526 sayılı kanunun 3 üncü maddesiyle bu fıkrada yer alan "altı aydan" ibaresi "bir yıldan" şeklinde değiştirilmiştir.
+
+51 24/3/2016 tarihli ve 6698 sayılı Kanunun 30 uncu maddesiyle, bu fıkrada yer alan "Kişilerin" ibaresi "Kişisel verinin, kişilerin" şeklinde; "bilgileri kişisel veri olarak kaydeden kimse, yukarıdaki fıkra hükmüne göre cezalandırılır" ibaresi "olması durumunda birinci fıkra uyarınca verilecek ceza yarı oranında artırılır" şeklinde değiştirilmiştir.
+
+52 21/2/2014 tarihli ve 6526 sayılı kanunun 4 üncü maddesiyle bu fıkrada yer alan "bir yıldan" ibaresi "iki yıldan" şeklinde değiştirilmiştir.
+
+53 21/2/2014 tarihli ve 6526 sayılı kanunun 5 inci maddesiyle bu fıkrada yer alan "altı aydan bir yıla kadar hapis" ibaresi "bir yıldan iki yıla kadar hapis" şeklinde değiştirilmiştir.
 
 Complaint
 
-#### Article 139- (1) Except for recording of personal data, unlawfully providing or obtaining data, and failure to destroy data, the investigation and prosecution of offenses contained in this chapter are subject to complaint.
+#### Article 139- (1) Except for the recording of personal data, unlawfully providing or obtaining data, and failure to destroy data, the investigation and prosecution of the crimes contained in this section are subject to complaint.
 
-Application of security measures against legal entities
+Application of security measures regarding legal entities
 
-#### Article 140- (1) Due to the commission of the offenses defined in the above articles, security measures specific to legal entities shall be imposed against them.
+#### Article 140- (1) Due to the commission of the crimes defined in the above articles, security measures specific to legal entities shall be imposed.
 
 TENTH CHAPTER
 
-Offenses Against Property
+Crimes Against Property
 
 Theft
 
-#### Article 141- (1) A person who takes a movable property belonging to another from its location without the consent of its possessor, with the intent of providing benefit to himself or another, shall be sentenced to imprisonment from one year to three years.
+#### Article 141- (1) A person who takes a movable property belonging to another from its location without the consent of the possessor, with the intent to provide a benefit to himself or another, shall be sentenced to imprisonment from one year to three years.
 
 (2) (Repealed: 2/7/2012-6352/105 art.)
 
-Aggravated theft54
+Qualified theft54
 
-#### Article 142- (1) If the offense of theft is committed:
+#### Article 142- (1) If the crime of theft;
 
-a) With respect to property located in public institutions and organizations or in places reserved for worship, or allocated to public benefit or service, regardless of whom they belong to,
+a) Is committed against property located in public institutions and organizations or in places dedicated to worship, or property dedicated to public benefit or service, regardless of to whom it belongs,
 
 b) (Repealed: 18/6/2014-6545/62 art.)
 
-c) With respect to property located in a means of transportation made available for public use or at their designated arrival or departure points,
+c) Against property located in a vehicle of transportation made available for public use or at their designated arrival or departure points,
 
-d) With respect to property prepared for the purpose of preventing or mitigating the damages that may be caused by a disaster or general calamity,
+d) Against property prepared for the purpose of preventing or mitigating the damages that a disaster or general calamity may cause,
 
-e) With respect to property left outdoors by custom or allocation or use,
+e) Against property left in the open due to custom or allocation or use,
 
 f) (Repealed: 2/7/2012-6352/82 art.)
 
-A sentence of imprisonment from three years to seven years shall be imposed.(53)
+Is committed, imprisonment from three years to seven years shall be imposed.(53)
 
-(2) If the offense is committed:
+(2) If the crime;
 
-a) By taking advantage of a person's inability to protect their property or their death,
+a) Is committed by taking advantage of a person's inability to protect his property or his death,
 
-b) By snatching property carried in hand or on person, or by special skill,
+b) By snatching property carried in hand or on the person, or with special skill,
 
-c) By taking advantage of the fear or turmoil created by a natural disaster or social events,
+c) By taking advantage of fear or chaos caused by a natural disaster or social events,
 
-d) By opening a lock with a key held unlawfully or duplicated, or with another instrument, or by preventing its locking,(53)
+d) By opening a lock or preventing its locking with an unlawfully possessed or counterfeit key or other tool,(53)
 
-e) By using information systems, 54 By Article 62 of Law No. 6545 dated 18/6/2014, the phrase "from two years to five" in the first paragraph of this article was amended to read "from three years to seven"; the phrase "or preventing its locking" was added after the phrase "opening a lock" in subparagraph (d) of the second paragraph; the phrase "Located in shelters, in herds or in open places" in subparagraph (g) was removed from the article text; the phrase "from three years to seven" in the same paragraph was amended to read "from five years to ten".
+e) Through the use of information systems, 54 18/6/2014 tarihli ve 6545 sayılı Kanunun 62 nci maddesiyle bu maddenin birinci fıkrasında yer alan "iki yıldan beş" ibaresi "üç yıldan yedi" şeklinde değiştirilmiş, ikinci fıkrasının (d) bendine "kilit açmak" ibaresinden sonra gelmek üzere "veya kilitlenmesini engellemek" ibaresi eklenmiş, (g) bendinde yer alan "Barınak yerlerinde, sürüde veya açık yerlerde bulunan" ibaresi madde metninden çıkarılmış, aynı fıkrada yer alan "üç yıldan yedi" ibaresi "beş yıldan on" şeklinde değiştirilmiştir.
 
-f) By taking measures not to be recognized or by assuming an official capacity without authorization,
+f) By taking measures not to be recognized or by assuming an official capacity without authority,
 
-g) (…)(53) with respect to large or small livestock,(53)
+g) (…)(53) against large or small livestock,(53)
 
-h) (Added: 18/6/2014-6545/62 art.) With respect to property that, although left in a place accessible to everyone, is kept under protection by being locked or within a building or its appurtenances, A sentence of imprisonment from five years to ten years shall be imposed. If the offense is committed in the manner specified in subparagraph (b) of this paragraph against a person who is unable to defend himself physically or mentally, the sentence to be imposed shall be increased up to one-third.55
+h) (Added: 18/6/2014-6545/62 art.) Against property that, although left in a place accessible to everyone, has been secured by locking or safeguarded within a building or its annexes, Is committed, imprisonment from five years to ten years shall be imposed. If the crime is committed in the manner specified in subparagraph (b) of this paragraph against a person who is unable to defend himself physically or mentally, the sentence to be imposed shall be increased up to one-third.55
 
-(3) If the offense is committed with respect to energy in liquid or gas form and in facilities for their transmission, processing or storage, a sentence of imprisonment from five years to twelve years shall be imposed. If this act is committed within the framework of an organization's activity, the sentence shall be increased by half and a judicial fine of up to ten thousand days shall be imposed.56
+(3) If the crime is committed against energy in liquid or gas form and in facilities related to their transportation, processing or storage, imprisonment from five years to twelve years shall be imposed. If this act is committed within the framework of the activities of an organization, the sentence shall be increased by half and a judicial fine of up to ten thousand days shall be imposed.56
 
-(4) (Added: 6/12/2006 – 5560/6 art.) If the offense of violation of inviolability of residence or damaging property is committed for the purpose of committing the offense of theft, no complaint is required for investigation and prosecution for these offenses.
+(4) (Added: 6/12/2006 – 5560/6 art.) If the crime of violation of the inviolability of residence or the crime of damage to property is committed for the purpose of committing the crime of theft, no complaint is required for the investigation and prosecution of these crimes.
 
-(5) (Added: 18/6/2014-6545/62 art.) If the commission of the offense of theft results in the disruption, even temporarily, of public services in the field of communication, energy or railway or air transportation, the sentence to be imposed pursuant to the provisions of the above paragraphs shall be increased from one-half to two-fold.
+(5) (Added: 18/6/2014-6545/62 art.) If, as a result of the commission of the crime of theft, public service in the field of communication, energy or railway or air transport is disrupted, even temporarily, the sentence to be imposed according to the provisions of the above paragraphs shall be increased from one-half to two-fold.
 
-Commission of the offense at nighttime
+Commission of the crime at nighttime
 
-#### Article 143- (1) If the offense of theft is committed at nighttime, the sentence to be imposed shall be increased by half.57
+#### Article 143- (1) If the crime of theft is committed at nighttime, the sentence to be imposed shall be increased by half.57
 
 Cases requiring lesser punishment
 
-#### Article 144- (1) If the offense of theft is committed:
+#### Article 144- (1) If the crime of theft;
 
-a) With respect to property owned jointly or in partnership,
+a) Is committed against property jointly owned as co-owners or in common,
 
-b) For the purpose of collecting a debt based on a legal relationship, Upon complaint, the perpetrator shall be sentenced to imprisonment from two months to one year or a judicial fine.
+b) For the purpose of collecting a receivable based on a legal relationship, Is committed, upon complaint, the perpetrator shall be sentenced to imprisonment from two months to one year or to a judicial fine.
 
 Low value of the property
 
 #### Article 145
 
-(1) (Amended: 29/6/2005 – 5377/16 art.) Due to the low value of the property constituting the subject matter of the offense of theft, a reduction may be made in the sentence to be imposed, or punishment may also be waived, taking into account the manner and characteristics of the commission of the offense. 55 By Article 62 of Law No. 6545 dated 18/6/2014, the phrase "from three years to seven" in this paragraph was amended to read "from five years to ten".
+(1) (Amended: 29/6/2005 – 5377/16 art.) Due to the low value of the property that constitutes the subject of the crime of theft, a reduction may be made in the sentence to be imposed, and taking into account the manner and characteristics of the commission of the crime, punishment may also be waived. 55 18/6/2014 tarihli ve 6545 sayılı Kanunun 62 nci maddesiyle bu fıkrada yer alan "üç yıldan yedi" ibaresi "beş yıldan on" şeklinde değiştirilmiştir.
 
-56 By Article 82 of Law No. 6352 dated 2/7/2012, the phrase "to the sentence according to the second paragraph" in this paragraph was amended to read "to imprisonment from five years to twelve years", and the phrase "imprisonment up to fifteen years" was amended to read "the sentence shall be increased by half".
+56 2/7/2012 tarihli ve 6352 sayılı Kanunun 82 nci maddesiyle, bu fıkrada yer alan "ikinci fıkraya göre cezaya" ibaresi "beş yıldan oniki yıla kadar hapis cezasına", "onbeş yıla kadar hapis" ibaresi ise "ceza yarı oranında artırılır" şeklinde değiştirilmiştir.
 
-57 By Article 63 of Law No. 6545 dated 18/6/2014, the phrase "up to one-third" in this paragraph was amended to read "by half".
+57 18/6/2014 tarihli ve 6545 sayılı Kanunun 63 üncü maddesiyle bu fıkrada yer alan "üçte birine kadar" ibaresi "yarı oranında" şeklinde değiştirilmiştir.
 
-Theft for use
+Theft of use
 
-#### Article 146- (1) If the offense of theft is committed for the purpose of using the property temporarily and returning it to its possessor, upon complaint, the sentence to be imposed shall be reduced up to half.
+#### Article 146- (1) If the crime of theft is committed with the intention of using the property temporarily and returning it to the possessor, upon complaint, the sentence to be imposed shall be reduced up to half.
 
-However, this provision shall not apply if the property was used to commit an offense.
+However, this provision shall not apply if the property has been used to commit a crime.
 
 State of necessity
 
-#### Article 147- (1) If the offense of theft is committed to meet a severe and urgent need, according to the particularity of the case, a reduction may be made in the sentence to be imposed, or punishment may also be waived.
+#### Article 147- (1) If the crime of theft is committed to meet a grave and urgent need, depending on the nature of the incident, a reduction may be made in the sentence to be imposed, or punishment may be waived.
 
 Robbery
 
-#### Article 148- (1) A person who compels another person to deliver property or not to resist the taking of property by threatening to commit an assault against the life, bodily or sexual integrity of that person or their relative, or by using force, or by stating that they will cause significant damage to their property, shall be punished with imprisonment from six years to ten years.
+#### Article 148- (1) A person who compels another to deliver property or not to resist the taking of property by threatening to carry out an attack against the life, bodily or sexual integrity of himself or his relative, or to cause great damage in terms of property, or by using force, shall be punished with imprisonment from six years to ten years.
 
-(2) The same sentence shall be imposed if the victim is compelled by force or threat to give a document that may place himself or another under debt, or a document declaring that an existing document has become invalid, not to resist the taking of such a document, to sign a paper that may be turned into such a document in the future, or to destroy an existing document or not to resist its destruction.
+(2) The same punishment shall be imposed if the victim is compelled by force or threat to give a document that could place himself or another under obligation or a document declaring that an existing document has become void, not to resist the taking of such a document, to sign a paper that could later be made into such a document, or to destroy an existing document or not to resist its destruction.
 
-(3) Rendering the victim unable to know or defend himself by any means shall also be considered force in the offense of robbery.
+(3) Rendering the victim unconscious and unable to defend himself by any means shall also be considered force in the crime of robbery.
 
-Aggravated robbery
+Qualified robbery
 
-#### Madde 149- (1) Yağma suçunun;
+#### Article 149- (1) If the crime of plunder;
 
-a) Silahla,
+a) With a weapon,
 
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle,
+b) By the person rendering himself/herself unrecognizable,
 
-c) Birden fazla kişi tarafından birlikte,
+c) By more than one person together,
 
-d) (Değişik: 18/6/2014-6545/64 md.) Yol kesmek suretiyle ya da konutta, işyerinde veya bunların eklentilerinde,
+d) (Amended: 18/6/2014-6545/64 art.) By blocking the road or in a dwelling, workplace or their annexes,
 
-e) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+e) Against a person who is in a condition unable to defend himself/herself physically or mentally,
 
-f) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+f) By taking advantage of the intimidating power created by existing or presumed criminal organizations,
 
-g) Suç örgütüne yarar sağlamak maksadıyla,
+g) With the purpose of providing benefit to a criminal organization,
 
-h) Gece vaktinde, İşlenmesi halinde, fail hakkında on yıldan onbeş yıla kadar hapis cezasına hükmolunur.
+h) At nighttime, Is committed, the perpetrator shall be sentenced to imprisonment from ten to fifteen years.
 
-(2) Yağma suçunun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+(2) If during the commission of the crime of plunder, the aggravated forms of the crime of intentional injury due to its result occur, the provisions regarding the crime of intentional injury shall also be applied.
 
-Daha az cezayı gerektiren hâl
+Circumstance requiring lesser punishment
 
-#### Madde 150- (1) Kişinin bir hukuki ilişkiye dayanan alacağını tahsil amacıyla tehdit
+#### Article 150- (1) If a person uses threat or coercion for the purpose of collecting a debt based on a legal relationship, only the provisions regarding the crime of threat or intentional injury shall be applied.
 
-veya cebir kullanması halinde, ancak tehdit veya kasten yaralama suçuna ilişkin hükümler uygulanır.
+(2) Due to the low value of the property constituting the subject of the crime of plunder, the sentence to be imposed may be reduced from one-third to one-half.58
 
-(2) Yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle, verilecek ceza üçte birden yarıya kadar indirilebilir.58
+Damage to property
 
-Mala zarar verme
+#### Article 151- (1) A person who partially or completely demolishes, destroys, annihilates, damages, renders unusable or contaminates another person's movable or immovable property shall, upon complaint of the victim, be punished with imprisonment from four months to three years or a judicial fine.
 
-#### Madde 151- (1) Başkasının taşınır veya taşınmaz malını kısmen veya tamamen yıkan,
+(2) (Repealed:9/7/2021-7332/17 art.)
 
-tahrip eden, yok eden, bozan, kullanılamaz hale getiren veya kirleten kişi, mağdurun şikayeti üzerine, dört aydan üç yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+Qualified forms of damage to property59
 
-(2) (Mülga:9/7/2021-7332/17 md.)
+#### Article 152- (1) If the crime of damage to property;
 
-Mala zarar vermenin nitelikli halleri59
+a) Against places, buildings, facilities or other property belonging to public institutions and organizations, allocated to public service or reserved for public use,
 
-#### Madde 152- (1) Mala zarar verme suçunun;
+b) Against any property or facility allocated for protection against fire, flood and overflow, accident and other disasters,
 
-a) Kamu kurum ve kuruluşlarına ait, kamu hizmetine tahsis edilmiş veya kamunun yararlanmasına ayrılmış yer, bina, tesis veya diğer eşya hakkında,
+c) Against all kinds of planted trees, saplings or vine stocks, wherever they are, excluding places with the status of state forest,
 
-b) Yangına, sel ve taşkına, kazaya ve diğer felaketlere karşı korunmaya tahsis edilmiş her türlü eşya veya tesis hakkında,
+d) Against facilities serving irrigation, provision of drinking water or protection from disasters,
 
-c) Devlet ormanı statüsündeki yerler hariç, nerede olursa olsun, her türlü dikili ağaç, fidan veya bağ çubuğu hakkında,
+e) Against buildings, facilities or property owned or used by employers or workers or employer or worker unions or confederations in cases of strike or lockout,
 
-d) Sulamaya, içme sularının sağlanmasına veya afetlerden korumaya yarayan tesisler hakkında,
+f) Against buildings, facilities or property owned or used by political parties, professional organizations having the nature of public institutions and their umbrella organizations,
 
-e) Grev veya lokavt hallerinde işverenlerin veya işçilerin veya işveren veya işçi sendika veya konfederasyonlarının maliki olduğu veya kullanımında olan bina, tesis veya eşya hakkında,
+g) To the detriment of a public official with the aim of revenge due to his/her duty, even if ended, Is committed, the perpetrator shall be sentenced to imprisonment from one year to four years.(58)
 
-f) Siyasi partilerin, kamu kurumu niteliğindeki meslek kuruluşlarının ve üst kuruluşlarının maliki olduğu veya kullanımında olan bina, tesis veya eşya hakkında,
+(2) If the crime of damage to property;
 
-g) Sona ermiş olsa bile, görevinden ötürü öç almak amacıyla bir kamu görevlisinin zararına olarak, İşlenmesi halinde, fail hakkında bir yıldan dört yıla kadar hapis cezasına hükmolunur.(58)
+a) By burning, using incendiary or explosive materials,
 
-(2) Mala zarar verme suçunun;
+b) By causing landslide, avalanche, flood or overflow,
 
-a) Yakarak, yakıcı veya patlayıcı madde kullanarak,
+c) By exposing to radiation, using nuclear, biological or chemical weapons, is committed, the sentence to be imposed shall be increased up to one fold.(58)
 
-b) Toprak kaymasına, çığ düşmesine, sel veya taşkına neden olmak suretiyle,
+58 The phrase "shall be reduced" in this paragraph has been amended as "may be reduced" by Article 17 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
 
-c) Radyasyona maruz bırakarak, nükleer, biyolojik veya kimyasal silah kullanarak, işlenmesi halinde, verilecek ceza bir katına kadar artırılır.(58)
+59 By Article 65 of Law No. 6545 dated 18/6/2014, the phrase "six" in the first paragraph of this article has been amended as "four", and the phrase "two" in the second paragraph has been amended as "one".
 
-58 Bu fıkrada yer alan "indirilir" ibaresi, 29/6/2005 tarihli ve 5377 sayılı Kanunun 17 nci maddesiyle "indirilebilir" şeklinde değiştirilmiş ve metne işlenmiştir.
+(3) (Added: 18/6/2014-6545/65 art.) If, as a result of the commission of the crime of damage to property, public service in the field of communication, energy or railway or air transportation is disrupted even temporarily, the sentence to be imposed according to the provisions of the above paragraphs shall be increased from one-half to two-fold.
 
-59 18/6/2014 tarihli ve 6545 sayılı Kanunun 65 inci maddesiyle, bu maddenin birinci fıkrasında yer alan "altı" ibaresi "dört", ikinci fıkrasında yer alan "iki" ibaresi "bir" şeklinde değiştirilmiştir.
+Damage to places of worship and cemeteries
 
-(3) (Ek: 18/6/2014-6545/65 md.) Mala zarar verme suçunun işlenmesi sonucunda haberleşme, enerji ya da demiryolu veya havayolu ulaşımı alanında kamu hizmetinin geçici de olsa aksaması hâlinde, yukarıdaki fıkralar hükümlerine göre verilecek ceza yarısından iki katına kadar artırılır.
+#### Article 153
 
-İbadethanelere ve mezarlıklara zarar verme
+(1) A person who damages places of worship, their annexes, property therein, graves, structures on them, facilities in cemeteries, structures built for the protection of cemeteries by demolishing, damaging or breaking shall be punished with imprisonment from one year to four years.
 
-#### Madde 153
+(2) A person who contaminates the places and structures specified in the first paragraph shall be punished with imprisonment from three months to one year or a judicial fine.
 
-(1) İbadethanelere, bunların eklentilerine, buralardaki eşyaya, mezarlara, bunların üzerindeki yapılara, mezarlıklardaki tesislere, mezarlıkların korunmasına yönelik olarak yapılan yapılara yıkmak, bozmak veya kırmak suretiyle zarar veren kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
+(3) If the acts in the first and second paragraphs are committed with the purpose of insulting the segment of society that adopts the relevant religious belief, the sentence to be imposed shall be increased by one-third. Trespass to a place without right
 
-(2) Birinci fıkrada belirtilen yerleri ve yapıları kirleten kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+#### Article 154
 
-(3) Birinci ve ikinci fıkralardaki fiillerin, ilgili dini inanışı benimseyen toplum kesimini tahkir maksadıyla işlenmesi halinde, verilecek ceza üçte biri oranında artırılır. Hakkı olmayan yere tecavüz
+(1) (Amended: 25/2/2009-5841/1 art.) A person who, without being based on a right, occupies wholly or partially immovable property or annexes belonging to another as if he/she were the owner, or changes or damages their boundaries, or prevents the right holder from benefiting from them even partially, shall, upon complaint of the victim of the crime, be sentenced to imprisonment from six months to three years and a judicial fine up to one thousand days.
 
-#### Madde 154
+(2) The penalties specified in the first paragraph shall be applied to a person who, knowing that they belong to the village legal entity or have been left for the common use of the villagers since long ago, seizes partially or completely immovable properties such as pasture, threshing floor, road and wetland, disposes of them or plows and sows them.
 
-(1) (Değişik: 25/2/2009-5841/1 md.) Bir hakka dayanmaksızın başkasına ait taşınmaz mal veya eklentilerini malikmiş gibi tamamen veya kısmen işgal eden veya sınırlarını değiştiren veya bozan veya hak sahibinin bunlardan kısmen de olsa yararlanmasına engel olan kimseye, suçtan zarar görenin şikâyeti üzerine altı aydan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
+(3) The penalties specified in the first paragraph shall be applied to a person who changes the course of waters belonging to the public or private persons.
 
-(2) Köy tüzel kişiliğine ait olduğunu veya öteden beri köylünün ortak yararlanmasına terk edilmiş bulunduğunu bilerek mera, harman yeri, yol ve sulak gibi taşınmaz malları kısmen veya tamamen zapt eden, bunlar üzerinde tasarrufta bulunan veya sürüp eken kimse hakkında birinci fıkrada yazılı cezalar uygulanır.
+Breach of trust
 
-(3) Kamuya veya özel kişilere ait suların mecrasını değiştiren kimse hakkında birinci fıkrada yazılı cezalar uygulanır.
+#### Article 155- (1) A person who, with respect to property belonging to another whose possession has been transferred to him/her for safekeeping or use in a specific manner, disposes of it for his/her own benefit or that of another outside the purpose of the transfer of possession, or denies the fact of this transfer, shall, upon complaint, be punished with imprisonment from six months to two years and a judicial fine.60
 
-Güveni kötüye kullanma
+(2) If the crime is committed with respect to property entrusted and delivered as required by the authority to manage another's property arising from a profession and art, trade or service relationship or for whatever reason, imprisonment from one year to seven years and a judicial fine up to three thousand days shall be imposed.
 
-#### Madde 155- (1) Başkasına ait olup da, muhafaza etmek veya belirli bir şekilde
+60 Following the phrase "belonging to another" in this paragraph, the phrase "for safekeeping or" has been added by Article 18 of Law No. 5377 dated 29/6/2005 and incorporated into the text. Use of an instrument without consideration
 
-kullanmak üzere zilyedliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyedliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.60
+#### Article 156- (1) A person who uses an instrument that has become without consideration shall, upon complaint, be sentenced to imprisonment from six months to two years and a judicial fine.
 
-(2) Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi halinde, bir yıldan yedi yıla kadar hapis ve üçbin güne kadar adlî para cezasına hükmolunur.
+Fraud
 
-60 Bu fıkrada geçen "Başkasına ait olup da," ibaresinden sonra gelmek üzere, 29/6/2005 tarihli ve 5377 sayılı Kanunun 18 inci maddesiyle "muhafaza etmek veya" ibaresi eklenmiş ve metne işlenmiştir. Bedelsiz senedi kullanma
+#### Article 157- (1) A person who deceives someone by fraudulent acts and provides a benefit to himself/herself or another to the detriment of that person or another shall be sentenced to imprisonment from one year to five years and a judicial fine up to five thousand days.
 
-#### Madde 156- (1) Bedelsiz kalmış bir senedi kullanan kimseye, şikayet üzerine, altı
+Qualified fraud
 
-aydan iki yıla kadar hapis ve adlî para cezası verilir.
-
-Dolandırıcılık
-
-#### Madde 157- (1) Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına
-
-olarak, kendisine veya başkasına bir yarar sağlayan kişiye bir yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
-Nitelikli dolandırıcılık
-
-#### Article 158- (1) If the crime of fraud is committed;
+#### Article 158- (1) The crime of fraud;
 
 a) By exploiting religious beliefs and feelings,
 
-b) By taking advantage of the dangerous situation or difficult circumstances in which the person finds themselves,
+b) By taking advantage of the dangerous situation or difficult circumstances in which the person finds himself/herself,
 
 c) By taking advantage of the weakness of the person's perception ability,
 
-d) By using public institutions and organizations, public professional organizations, political parties, foundations or associations as legal entities as instruments,
+d) By using public institutions and organizations, public professional organizations, political parties, foundations or associations' legal personalities as instruments,
 
 e) To the detriment of public institutions and organizations,
 
@@ -2051,167 +2149,187 @@ g) By taking advantage of the facilities provided by press and broadcasting medi
 
 h) During the commercial activities of persons who are merchants or company managers or who act on behalf of the company; by cooperative managers within the scope of the cooperative's activities,
 
-i) By persons in liberal professions, by abusing the trust placed in them due to their professions,
+i) By persons engaged in a liberal profession, by abusing the trust placed in them due to their profession,
 
-j) For the purpose of obtaining the opening of a credit that should not be allocated by banks or other credit institutions,
+j) With the purpose of obtaining the opening of a loan that should not be allocated by a bank or other credit institutions,
 
-k) For the purpose of obtaining insurance proceeds,
+k) With the purpose of receiving insurance compensation,
 
-l) (Added: 24/11/2016-6763/14 art.) By the person introducing themselves as a public official or an employee of banks, insurance or credit institutions or stating that they are affiliated with these institutions and organizations, Imprisonment from three to ten years and judicial fine up to five thousand days shall be imposed. (Additional sentence: 29/6/2005 – 5377/19 art.; Amended: 3/4/2013-6456/40 art.) However, in the cases listed in subparagraphs (e), (f), (j), (k) and (l), the lower limit of imprisonment cannot be less than four years, and the amount of judicial fine cannot be less than twice the benefit obtained from the crime.61
+l) (Added: 24/11/2016-6763/14 art.) By the person presenting himself/herself as a public official or an employee of banks, insurance or credit institutions, or by stating that he/she is affiliated with these institutions and organizations, If committed, imprisonment from three years to ten years and a judicial fine up to five thousand days shall be imposed. (Additional sentence: 29/6/2005 – 5377/19 art.; Amended: 3/4/2013-6456/40 art.) However, in the cases listed in subparagraphs (e), (f), (j), (k) and (l), the lower limit of the imprisonment sentence cannot be less than four years, and the amount of the judicial fine cannot be less than twice the benefit obtained from the crime.61
 
-(2) A person who obtains benefit from another by deceiving them by claiming to have relations with public officials, to be held in regard by them, and by promising to have a certain matter handled, shall be punished according to the provision of the above paragraph.
+(2) A person who obtains benefit from another by deceiving them by claiming to have connections with public officials, to be held in esteem by them, and by promising that a certain task will be accomplished, shall be punished in accordance with the provision of the above paragraph.
 
-61 By the 14th article of Law No. 6763 dated 24/11/2016, in this paragraph, the phrase "from two years to seven years" was changed to "from three years to ten years", the phrase "(j) and (k)" was changed to "(j), (k) and (l)", and the phrase "from three years" was changed to "from four years".
+61 By Article 14 of Law No. 6763 dated 24/11/2016, in this paragraph the phrase "from two years to seven years" has been changed to "from three years to ten years", the phrase "(j) and (k)" has been changed to "(j), (k) and (l)", and the phrase "from three years" has been changed to "from four years".
 
-(3) (Additional paragraph: 24/11/2016-6763/14 art.) If the crimes specified in this article and Article 157 are committed jointly by three or more persons, the penalty to be imposed shall be increased by one-half; if committed within the framework of the activities of an organization established to commit crimes, the penalty to be imposed shall be increased by one fold.
+(3) (Additional paragraph: 24/11/2016-6763/14 art.) If the crimes contained in this article and in Article 157 are committed jointly by three or more persons, the penalty to be imposed shall be increased by half; if committed within the framework of the activities of an organization formed to commit crimes, the penalty to be imposed shall be increased by one fold.
 
-Circumstance requiring lesser penalty
+Circumstance requiring lesser punishment
 
-#### Article 159- (1) If fraud is committed for the purpose of collecting a receivable based on a legal relationship, upon complaint, imprisonment from six months to one year or judicial fine shall be imposed.
+#### Article 159- (1) If fraud is committed for the purpose of collecting a receivable based on a legal relationship,
 
-Disposition over lost or mistakenly obtained property
+upon complaint, imprisonment from six months to one year or a judicial fine shall be imposed.
 
-#### Article 160- (1) A person who, without returning or notifying the competent authorities of the situation, disposes of property that has left the possession of its owner due to being lost or obtained by mistake as if they were the owner, shall be punished, upon complaint, with imprisonment up to one year or judicial fine.
+Disposal over property that has been lost or obtained by mistake
+
+#### Article 160- (1) A person who disposes over property that has left its owner's possession due to being lost
+
+or that has been obtained by mistake, as if he/she were the owner, without returning it or without notifying the competent authorities of the situation, shall be punished, upon complaint, with imprisonment up to one year or a judicial fine.
 
 Fraudulent bankruptcy
 
-#### Article 161- (1) A person who engages in fraudulent dispositions aimed at reducing their assets, if bankruptcy has been declared before or after these fraudulent dispositions, shall be punished with imprisonment from three to eight years. For the existence of fraudulent bankruptcy;
+#### Article 161- (1) A person who engages in fraudulent disposals aimed at reducing his/her assets, if
 
-a) Concealing, hiding or causing a decrease in the value of assets that are in the nature of security for the creditors' claims,
+a decision of bankruptcy has been made before or after these fraudulent disposals, shall be punished with imprisonment from three years to eight years. For the existence of fraudulent bankruptcy;
 
-b) Concealing or destroying commercial books, records or documents to prevent the disclosure of dispositions aimed at concealing assets,
+a) The concealment, hiding or causing the reduction in value of property that is in the nature of security for the creditors' receivables,
 
-c) Preparing documents in a manner that would increase debts as if such a relationship existed, even though there is in fact no creditor-debtor relationship,
+b) The concealment or destruction of commercial books, records or documents to prevent the disclosure of his/her disposals aimed at concealing assets,
 
-d) Showing assets as less than they are through false accounting records or the preparation of false balance sheets, is required.
+c) The preparation of documents in a manner that will cause an increase in debts, as if such a relationship existed, even though there is actually no receivable and debt relationship,
+
+d) Showing the assets as less than they actually are through false accounting records or the preparation of a fraudulent balance sheet, is required.
 
 Negligent bankruptcy
 
-#### Article 162- (1) A person who causes bankruptcy due to failure to exercise the care and diligence required by being a merchant, if bankruptcy has been declared, shall be punished with imprisonment from two months to one year.
+#### Article 162- (1) A person who causes bankruptcy due to failure to exercise the care and diligence required by being a merchant,
+
+if a decision of bankruptcy has been made, shall be punished with imprisonment from two months to one year.
 
 Unauthorized benefit
 
-#### Article 163- (1) A person who benefits from a service offered through automated machines and which can be used upon payment of a fee, without making payment, shall be punished with imprisonment from two months to six months or judicial fine.
+#### Article 163- (1) A person who benefits without payment from a service that is provided through automats and that can be
 
-(2) A person who benefits from encrypted or unencrypted broadcasts made via telephone lines and frequencies or electromagnetic waves without the consent of the owner or possessor, shall be punished with imprisonment from six months to two years or judicial fine.
+used when the price is paid, shall be punished with imprisonment from two months to six months or a judicial fine.
 
-(3) (Added: 2/7/2012-6352/83 art.) If electrical energy, water or natural gas that can be used on a subscription basis is consumed without the consent of the owner and in a manner that prevents the determination of the amount of consumption, imprisonment from one to three years shall be imposed on the person.
+(2) A person who benefits from encrypted or unencrypted broadcasts made through telephone lines and their frequencies or electromagnetic waves without the consent of the owner or possessor, shall be punished with imprisonment from six months to two years or a judicial fine.
+
+(3) (Added: 2/7/2012-6352/83 art.) In case of consumption of electrical energy, water or natural gas that can be used on a subscription basis, without the owner's consent and in a manner that prevents the determination of the amount of consumption, the person shall be sentenced to imprisonment from one year to three years.
 
 False information about companies or cooperatives
 
-#### Article 164- (1) If the founders, partners, directors, managers or representatives of a company or cooperative, or members of the board of directors or supervisory board, or those who hold the position of liquidator, provide or cause to be provided materially false information of a nature that may cause harm to the concerned parties in their public statements or in reports or proposals submitted to the general assembly, they shall be punished with imprisonment from six months to three years or judicial fine up to one thousand days.
+#### Article 164- (1) Those who hold the capacity of founder, partner, administrator, director or
 
-Purchasing or receiving property obtained through crime
+representatives of a company or cooperative, or members of the board of directors or audit committee or liquidator, if they give or have given significant false information of a nature that may cause damage to the interested parties in the statements they make to the public or in the reports or proposals they submit to the general assembly, shall be punished with imprisonment from six months to three years or a judicial fine up to one thousand days.
+
+Purchasing or accepting property obtained through crime
 
 #### Article 165
 
 (Amended: 26/6/2009 – 5918/3 art.)
 
-(1) A person who sells, transfers, purchases or receives property or other assets obtained through the commission of a crime, without participating in the commission of that crime, shall be punished with imprisonment from six months to three years and judicial fine up to ten thousand days.
+(1) A person who, without participating in the commission of this crime, sells, transfers, purchases or accepts property or other assets obtained through the commission of a crime, shall be punished with imprisonment from six months to three years and a judicial fine up to ten thousand days.
 
-Failure to inform
+Failure to provide information
 
-#### Article 166- (1) A person who, despite learning that property obtained based on a legal relationship was in fact obtained through or in connection with the commission of a crime, fails to notify the authorities authorized to prosecute the crime without delay, shall be punished with imprisonment up to six months or judicial fine.
+#### Article 166- (1) A person who, despite learning that property obtained based on a legal relationship was actually
 
-Personal ground for impunity or personal ground requiring reduction of penalty
+obtained through committing a crime or in connection with committing a crime, does not notify the authorities competent to prosecute the crime without delay, shall be punished with imprisonment up to six months or a judicial fine.
 
-#### Article 167- (1) Except for plunder and aggravated plunder, if the crimes specified in this chapter are committed;
+Personal ground for impunity or personal ground requiring reduction of punishment
 
-a) To the detriment of one of the spouses for whom no separation decision has been made,
+#### Article 167- (1) Except for robbery and aggravated robbery, if the crimes contained in this chapter;
 
-b) To the detriment of one's ascendants or descendants or in-laws of this degree or adopter or adoptee,
+a) Are committed to the detriment of one of the spouses who have not been given a separation decision,
 
-c) To the detriment of one of the siblings living together in the same dwelling, No penalty shall be imposed on the relative concerned.
+b) Of his/her ascendants or descendants or one of the in-laws of this degree or the adopter or adoptee,
 
-(2) If these crimes are committed to the detriment of one of the spouses for whom a separation decision has been made, one of the siblings not living together in the same dwelling, or uncles, maternal uncles, paternal aunts, maternal aunts, nephews/nieces or second-degree in-laws living together in the same dwelling; the penalty to be imposed upon complaint against the relative concerned shall be reduced by one-half. Effective remorse
+c) Of one of the siblings living together in the same residence, No punishment shall be imposed on the relevant relative.
+
+(2) If these crimes are committed to the detriment of one of the spouses who have been given a separation decision, one of the siblings not living together in the same residence, paternal uncles, maternal uncles, paternal aunts, maternal aunts, nephews/nieces or second-degree in-laws living together in the same residence; the penalty to be imposed on the relevant relative upon complaint shall be reduced by half. Effective remorse
 
 #### Article 168
 
 (Amended: 29/6/2005 – 5377/20 art.)
 
-(1) If the perpetrator, instigator or aider and abettor, after the crimes of theft, damage to property, breach of trust, fraud, fraudulent bankruptcy, negligent bankruptcy (…)62 are completed but before prosecution is initiated against them, shows remorse personally and completely remedies the damage suffered by the victim by returning it in kind or by compensation, up to two-thirds of the sentence to be imposed shall be reduced.(61)
+(1) After the completion of the crimes of theft, damage to property, breach of trust, fraud, fraudulent bankruptcy, negligent bankruptcy (…)62, but before prosecution is initiated against them for this reason, if the perpetrator, instigator or aider personally shows remorse and completely eliminates the damage suffered by the victim by returning it in kind or by compensation, up to two-thirds of the sentence to be imposed shall be reduced.(61)
 
-(2) If effective remorse is shown after prosecution has commenced but before a judgment is rendered, up to half of the sentence to be imposed shall be reduced.
+(2) If effective remorse is shown after the prosecution has started but before a verdict is given, up to half of the sentence to be imposed shall be reduced.
 
-(3) For a person showing effective remorse for the crime of robbery, up to half of the sentence to be imposed in cases falling under the first paragraph, and up to one-third in cases falling under the second paragraph, shall be reduced.
+(3) For a person showing effective remorse for the crime of robbery, the sentence to be imposed shall be reduced up to half in cases falling under the first paragraph, and up to one-third in cases falling under the second paragraph.
 
 (4) In case of partial return or compensation, the consent of the victim is additionally required for the application of effective remorse provisions.
 
-(5) (Supplemented: 2/7/2012 – 6352/84 art.) In the crime of unjust enrichment, if the perpetrator, instigator or aider and abettor shows remorse and fully compensates the damage suffered by the victim, the public, or the private law legal entity before the investigation is completed, no public prosecution shall be initiated; if the damage is fully compensated until a judgment is rendered, the sentence to be imposed shall be reduced by up to one-third. However, a person may not benefit from this paragraph provision more than twice. Application of security measures against legal entities
+(5) (Added: 2/7/2012 – 6352/84 art.) In the crime of unjust enrichment, if the perpetrator, instigator or aider shows remorse and completely compensates for the damage suffered by the victim, the public, or private law legal entity before the investigation is completed, no public prosecution shall be initiated; if the damage is completely compensated until the verdict is given, the sentence to be imposed shall be reduced up to one-third. However, a person may not benefit from this paragraph provision more than twice. Application of security measures regarding legal entities
 
-#### Article 169- (1) Security measures specific to legal entities shall be ordered against legal entities for whose benefit unlawful advantage has been obtained through the commission of the crimes of theft, breach of trust and fraud.
+#### Article 169- (1) Regarding legal entities that have obtained unlawful benefit through the commission of crimes of theft, breach of trust and fraud,
 
-THIRD PART
+security measures specific to them shall be ordered.
+
+PART THREE
 
 Crimes Against Society
 
-FIRST SECTION
+FIRST CHAPTER
 
 Crimes Creating General Danger
 
-Intentionally endangering general security
+Intentional endangerment of general security
 
-#### Article 170- (1) A person who, in a manner dangerous to the life, health or property of persons or in a way that may create fear, anxiety or panic among persons;
+#### Article 170- (1) A person who, in a manner dangerous to the life, health or property of persons or in a manner that may create fear, anxiety or panic in persons;
 
 a) Starts a fire,
 
-b) Causes a building to collapse, landslide, avalanche, flood or overflow,
+b) Causes the collapse of a building, landslide, avalanche, flood or overflow,
 
 c) Fires a weapon or uses explosive materials, shall be punished with imprisonment from six months to three years.
 
-(2) A person who causes the danger of fire, building collapse, landslide, avalanche, flood or overflow shall be punished with imprisonment from three months to one year or a judicial fine. 62 By article 84 of Law No. 6352 dated 2/7/2012, the phrase "and unjust enrichment" in this paragraph has been removed from the text of the article.
+(2) A person who causes the danger of fire, building collapse, landslide, avalanche, flood or overflow shall be punished with imprisonment from three months to one year or judicial fine. 62 By the 84th article of Law No. 6352 dated 2/7/2012, the phrase "and unjust enrichment" in this paragraph has been removed from the article text.
 
-Negligently endangering general security
+Negligent endangerment of general security
 
 #### Article 171- (1) A person who negligently causes;
 
-a) A fire,
+a) Fire,
 
-b) A building collapse, landslide, avalanche, flood or overflow, shall be punished with imprisonment from three months to one year if the act is dangerous to the life, health or property of others.
+b) Building collapse, landslide, avalanche, flood or overflow, shall be punished with imprisonment from three months to one year if the act is dangerous to the life, health or property of others.
 
 Emission of radiation
 
-#### Article 172- (1) A person who subjects another person to radiation with the intent to harm their health and in a manner capable of achieving this intent shall be punished with imprisonment from three to fifteen years.
+#### Article 172- (1) A person who subjects another person to radiation with the purpose of damaging their health and in a manner capable of achieving this purpose shall be punished with imprisonment from three to fifteen years.
 
-(2) If the act in the first paragraph has been committed against an indefinite number of persons, a sentence of imprisonment of not less than five years shall be imposed.
+(2) If the act in the first paragraph has been committed against an indefinite number of persons, imprisonment of not less than five years shall be imposed.
 
-(3) A person who emits radiation or affects the process of fission of atomic nuclei in a manner capable of causing significant damage to the life, health or property of another person shall be punished with imprisonment from two to five years.
+(3) A person who emits radiation or affects the process of atomic nuclei fission in a manner capable of causing significant damage to the life, health or property of another person shall be punished with imprisonment from two to five years.
 
-(4) A person who causes radiation emission or the process of fission of atomic nuclei during the operation of a laboratory or facility in violation of the obligation of necessary care and diligence shall be punished with imprisonment from six months to three years if the act is capable of causing significant damage to the life, health or property of another person. Causing an explosion by atomic energy
+(4) A person who causes radiation emission or the process of atomic nuclei fission during the operation of a laboratory or facility in violation of the obligation of necessary care and diligence, if the act is capable of causing significant damage to the life, health or property of another person, shall be punished with imprisonment from six months to three years. Causing an explosion with atomic energy
 
 #### Article 173- (1) A person who causes an explosion by releasing atomic energy and thereby causes significant danger to the life, health or property of another person shall be punished with imprisonment of not less than five years.
 
-(2) If the act defined in the above paragraph is committed negligently, a sentence of imprisonment from two to five years shall be imposed.
+(2) If the act defined in the above paragraph is committed negligently, imprisonment from two to five years shall be imposed.
 
-Unauthorized possession or transfer of dangerous materials63
+Unauthorized possession or transfer of dangerous substances63
 
-#### Article 174- (1) A person who, without obtaining the necessary permission from the competent authorities, manufactures, imports or exports, transports from one place to another within the country, stores, sells, purchases or processes explosive, flammable, corrosive, injurious, asphyxiating, poisonous, materials causing permanent disease, nuclear, radioactive, chemical, biological materials shall be punished with imprisonment from four to eight years and a judicial fine of up to five thousand days. A person who, without the permission of the competent authorities, imports, exports, offers for sale, gives to others, transports, stores, purchases, accepts or possesses the materials and equipment necessary for the purpose of manufacturing, processing or using materials falling within the scope of this paragraph shall also be punished with the same penalty.(62) 63 By article 15 of Law No. 6763 dated 24/11/2016, in the first paragraph of this article, the phrase "from three years" was changed to "from four years", the phrase "exports the materials and equipment necessary for the manufacture, processing or use of materials" was changed to "imports, exports, offers for sale, gives to others, transports, stores, purchases, accepts or possesses the materials and equipment necessary for the purpose of manufacturing, processing or using materials", and in the second paragraph, the phrase "half proportion" was changed to "one fold".
+#### Article 174- (1) A person who, without obtaining the necessary permission from competent authorities, manufactures, imports or exports explosive, incendiary, corrosive, injurious, suffocating, poisonous, substances causing permanent illness, nuclear, radioactive, chemical, biological substances, transports them from one place to another within the country, stores, sells, purchases or processes them shall be punished with imprisonment from four to eight years and judicial fine of up to five thousand days. A person who, without the permission of competent authorities, imports, exports, offers for sale, gives to others, transports, stores, purchases, accepts or possesses the materials and equipment necessary for manufacturing, processing or using substances covered by this paragraph shall also be punished with the same penalty.(62) 63 By the 15th article of Law No. 6763 dated 24/11/2016, in the first paragraph of this article, the phrase "from three years" has been changed to "from four years", the phrase "exports the materials and equipment necessary for the manufacture, processing or use of substances" has been changed to "imports, exports, offers for sale, gives to others, transports, stores, purchases, accepts or possesses the materials and equipment necessary for manufacturing, processing or using the substances", and in the second paragraph, the phrase "by half" has been changed to "one fold".
 
-(2) If these acts are committed within the framework of the activity of an organization established to commit crimes, the sentence to be imposed shall be increased by one fold.(62)
+(2) If these acts are committed within the framework of the activities of an organization established for committing crimes, the penalty to be imposed shall be increased one fold.(62)
 
-(3) A person who purchases, accepts or possesses explosive materials of insignificant type and quantity shall be sentenced to imprisonment of up to one year, taking into account the intended use. Violation of the care and supervision obligation over a mentally ill person
+(3) Regarding a person who purchases, accepts or possesses an insignificant type and amount of explosive substance, considering the purpose of use, imprisonment of up to one year shall be imposed. Violation of the duty of care and supervision over a mentally ill person
 
-#### Article 175- (1) A person who neglects the care and supervision obligation over a mentally ill person in a manner that may be dangerous to the life, health or property of others shall be punished with imprisonment of up to six months or a judicial fine.
+#### Article 175- (1) A person who neglects the duty of care and supervision over a mentally ill person in a manner that may be dangerous to the life, health or property of others shall be punished with imprisonment of up to six months or judicial fine.
 
-Failure to comply with safety rules concerning construction or demolition
+Non-compliance with safety rules regarding construction or demolition
 
-#### Article 176- (1) A person who fails to take the necessary measures for human life or bodily integrity during construction or demolition activities shall be punished with imprisonment from three months to one year or a judicial fine.
+#### Article 176- (1) A person who does not take the necessary measures for human life or bodily integrity during construction or demolition activity shall be punished with imprisonment from three months to one year or judicial fine.
 
 Releasing an animal in a manner that may create danger
 
-#### Article 177- (1) A person who releases an animal under their supervision in a manner that may be dangerous to the life or health of others or who shows negligence in bringing them under control shall be punished with imprisonment of up to six months or a judicial fine. Failure to place signs and barriers
+#### Article 177- (1) A person who releases an animal under their supervision in a manner that may be dangerous to the life or health of others or who shows negligence in bringing them under control shall be punished with imprisonment of up to six months or judicial fine.
 
-#### Article 178- (1) A person who fails to place the necessary signs or barriers to prevent danger arising from work being carried out or items left in places where everyone passes, removes the placed signs or barriers, or changes their location shall be punished with imprisonment from two to six months or a judicial fine.
+Failure to place signs and barriers
+
+#### Article 178- (1) A person who does not place the necessary signs or barriers to prevent the danger arising from work being carried out or objects left in places where everyone passes, removes the placed signs or barriers, or changes their location shall be punished with imprisonment from two months to six months or judicial fine.
 
 Endangering traffic safety
 
-#### Article 179- (1) A person who causes danger to the life, health or property of others by altering, rendering unusable, removing from where they were placed any kind of sign placed to ensure the safe flow of land, sea, air or railway transportation, by giving false signals, by placing something on passage, arrival, departure or landing routes, or by interfering with the technical operating system shall be sentenced to imprisonment from one year to six years.
+#### Article 179- (1) A person who causes danger to the life, health or property of others by
 
-(2) A person who operates and manages land, sea, air or railway vehicles in a manner that may be dangerous for the life, health or property of persons shall be punished with imprisonment from three months to two years.64
+altering, rendering unusable, removing from their designated location any type of sign installed to ensure the safe flow of land, sea, air or railway transportation, by giving false signs, by placing something on the passages, arrival, departure or landing routes or by interfering with the technical operating system, shall be sentenced to imprisonment from one year to six years.
 
-(3) A person who operates a vehicle while under the influence of alcohol or drugs or otherwise unable to safely operate and manage a vehicle shall be punished according to the provisions of the above paragraph.
+(2) A person who operates and directs land, sea, air or railway vehicles in a manner that may be dangerous to the life, health or property of persons shall be punished with imprisonment from three months to two years.64
 
-64 By article 16 of Law No. 6763 dated 24/11/2016, the phrase "üç aydan" was added to this paragraph to follow the phrase "idare eden kişi,".
+(3) A person who operates a vehicle despite being unable to operate and direct a vehicle safely due to being under the influence of alcohol or narcotics or for any other reason shall be punished in accordance with the provisions of the above paragraph.
+
+64 By Article 16 of Law No. 6763 dated 24/11/2016, the phrase "from three months" was added to this paragraph to follow the phrase "a person who directs,".
 
 Negligently endangering traffic safety
 
@@ -2221,113 +2339,129 @@ Negligently endangering traffic safety
 
 SECOND CHAPTER
 
-Offenses Against the Environment
+Crimes Against the Environment
 
 Intentional pollution of the environment
 
-#### Article 181- (1) A person who intentionally discharges waste or residues into the soil, water or air in a manner contrary to the technical procedures determined by the relevant laws and in a manner that will harm the environment shall be punished with imprisonment from six months to two years.
+#### Article 181- (1) A person who intentionally discharges waste or residues into the soil,
+
+water or air in a manner contrary to the technical procedures determined by the relevant laws and in a manner that will harm the environment, shall be punished with imprisonment from six months to two years.
 
 (2) A person who brings waste or residues into the country without permission shall be punished with imprisonment from one year to three years.
 
-(3) If the waste or residues show permanent characteristics in soil, water or air, the penalty to be given according to the above paragraphs shall be increased by two times.
+(3) If the waste or residues show permanent characteristics in the soil, water or air, the penalty to be imposed according to the above paragraphs shall be increased by two times.
 
-(4) If the acts defined in the first and second paragraphs are committed in relation to waste or residues having characteristics capable of causing diseases difficult to treat in humans or animals, impairing reproductive capacity, or changing the natural characteristics of animals or plants, imprisonment of not less than five years and a judicial fine up to one thousand days shall be imposed.
+(4) If the acts defined in the first and second paragraphs are committed in relation to waste or residues having characteristics that may cause the emergence of diseases difficult to treat for humans or animals, the blunting of reproductive capacity, or the alteration of the natural characteristics of animals or plants, imprisonment of not less than five years and a judicial fine of up to one thousand days shall be imposed.
 
-(5) For the offenses in the second, third and fourth paragraphs of this article, security measures specific to them shall be imposed on legal entities.
+(5) Legal entities shall be subject to security measures specific to them for the acts in the second, third and fourth paragraphs of this article.
 
 Negligent pollution of the environment
 
-#### Article 182- (1) A person who negligently causes waste or residues to be discharged into soil, water or air in a manner that will harm the environment shall be punished with a judicial fine. If these waste or residues leave a permanent effect on soil, water or air, imprisonment from two months to one year shall be imposed.
+#### Article 182- (1) A person who negligently causes the discharge of waste or residues into
 
-(2) A person who negligently causes waste or residues having characteristics capable of causing diseases difficult to treat in humans or animals, impairing reproductive capacity, or changing the natural characteristics of animals or plants to be discharged into soil, water or air shall be punished with imprisonment from one year to five years. Causing noise
+the soil, water or air in a manner that will harm the environment shall be punished with a judicial fine. If such waste or residues leave a permanent effect in the soil, water or air, imprisonment from two months to one year shall be imposed.
 
-#### Article 183- (1) A person who, contrary to the obligations determined by the relevant laws, causes noise in a manner suitable to harm another person's health shall be punished with imprisonment from two months to two years or a judicial fine.
+(2) A person who negligently causes the discharge into the soil, water or air of waste or residues having characteristics that may cause the emergence of diseases difficult to treat for humans or animals, the blunting of reproductive capacity, or the alteration of the natural characteristics of animals or plants, shall be punished with imprisonment from one year to five years. Causing noise
+
+#### Article 183- (1) A person who causes noise in a manner contrary to the obligations
+
+determined by the relevant laws and in a manner capable of harming the health of another person shall be punished with imprisonment from two months to two years or a judicial fine.
 
 Causing zoning pollution
 
-#### Article 184- (1) A person who constructs or has constructed a building without obtaining a construction permit or contrary to the permit shall be punished with imprisonment from one year to five years.
+#### Article 184- (1) A person who constructs or has constructed a building without obtaining
 
-(2) A person who allows electricity, water or telephone connections to be made to construction sites established for constructions started without a construction permit shall be punished according to the provisions of the above paragraph.
+a building permit or contrary to the permit shall be punished with imprisonment from one year to five years.
 
-(3) A person who allows any industrial activity to be carried out in buildings for which a building use permit has not been obtained shall be punished with imprisonment from two years to five years.
+(2) A person who permits the provision of electricity, water or telephone connection to construction sites established in connection with construction commenced without a building permit shall be punished according to the provisions of the above paragraph.
 
-(4) Except for the third paragraph, the provisions of this article shall only apply within municipal boundaries or in places subject to special zoning regime.
+(3) A person who permits the conduct of any industrial activity in buildings for which a building use permit has not been obtained shall be punished with imprisonment from two years to five years.
 
-(5) If a person brings the building he or she constructed or had constructed without a permit or contrary to the permit into compliance with the zoning plan and permit, a public prosecution shall not be initiated according to the provisions of the first and second paragraphs, an initiated public prosecution shall be dropped, and the sentence imposed shall be annulled with all its consequences.
+(4) Except for the third paragraph, the provisions of this article shall only be applied within municipal boundaries or in places subject to special zoning regime.
 
-(6) (Added: 29/6/2005 – 5377/21 art.) The provisions of the second and third paragraphs shall not apply to structures built before October 12, 2004.
+(5) If a person brings the building that he or she constructed or had constructed without a permit or contrary to the permit into conformity with the zoning plan and permit, no public prosecution shall be initiated pursuant to the provisions of the first and second paragraphs, the initiated public prosecution shall be dismissed, and the convicted penalty shall be eliminated with all its consequences.
+
+(6) (Supplemented: 29/6/2005 – 5377/Art. 21) The provisions of the second and third paragraphs shall not apply to buildings constructed before 12 October 2004.
 
 THIRD CHAPTER
 
-Offenses Against Public Health
+Crimes Against Public Health
 
 Adding poisonous substances
 
-#### Article 185- (1) A person who endangers the life and health of persons by adding poison to drinking water or to any kind of food or things to be eaten or drunk or used or consumed, or by spoiling them in other ways shall be sentenced to imprisonment from two years to fifteen years.
+#### Article 185- (1) A person who endangers the life and health of persons by adding poison
+
+to drinking water or to any kind of food or things to be eaten or drunk or used or consumed or by spoiling them by other means shall be sentenced to imprisonment from two years to fifteen years.
 
 (2) If the acts specified in the above paragraph are committed in violation of the duty of care and diligence, imprisonment from three months to one year shall be imposed.
 
-Trade in spoiled or altered food or medicines
+Trade in spoiled or altered food or medicine
 
-#### Article 186- (1) A person who sells, supplies or possesses all kinds of spoiled or altered food or drink or medicines in a manner that will endanger the life and health of persons shall be sentenced to imprisonment from one year to five years and a judicial fine up to one thousand five hundred days.
+#### Article 186- (1) A person who sells, supplies or possesses any kind of food or beverages
 
-(2) If this offense is committed within the scope of the practice of a profession or craft carried out based on official permission, the penalty to be given shall be increased by one third.
+or medicines that are spoiled or altered in a manner that will endanger the life and health of persons shall be sentenced to imprisonment from one year to five years and a judicial fine of up to one thousand five hundred days.
 
-Manufacturing or selling medicines in a manner that will endanger the life and health of persons
+(2) If this crime is committed within the scope of the practice of a profession or craft conducted based on official permission, the penalty to be imposed shall be increased by one third.
 
-#### Article 187- (1) A person who manufactures or sells medicines in a manner that will endanger the life and health of persons shall be sentenced to imprisonment from one year to five years and a judicial fine.
+Manufacturing or selling medicine in a manner that will endanger the life and health of persons
 
-(2) If this offense is committed by a physician or pharmacist or within the scope of the practice of a profession or craft carried out based on official permission, the penalty to be given shall be increased by one third. Manufacturing and trade of narcotic or stimulant substances6566
+#### Article 187- (1) A person who manufactures or sells medicine in a manner that will
 
-#### Article 188- (1) A person who manufactures, imports or exports narcotic or stimulant substances without a license or contrary to a license shall be punished with imprisonment from twenty years to thirty years and a judicial fine from two thousand days to twenty thousand days.(64)(65)
+endanger the life and health of persons shall be sentenced to imprisonment from one year to five years and a judicial fine.
 
-(2) Due to the fact that the act of exporting narcotic or stimulant substances is characterized as importation with respect to the other country, the executed portion of the sentence ruled as a result of the trial conducted in that country shall be deducted from the sentence ruled as a result of the trial to be conducted in Turkey for the exportation of narcotic or stimulant substances.
+(2) If this crime is committed by a physician or pharmacist or within the scope of the practice of a profession or craft conducted based on official permission, the penalty to be imposed shall be increased by one third. Manufacturing and trade of narcotics or stimulants6566
 
-(3) A person who, without a license or contrary to a license, sells, offers for sale, gives to others, dispatches, transports, stores, purchases, accepts, or possesses narcotic or stimulant substances within the country shall be punished with imprisonment of not less than ten years and a judicial fine from one thousand days to twenty thousand days.(64)67 (Additional sentence: 18/6/2014 – 6545/66 art.) However, in case the person to whom the narcotic or stimulant substance is given or sold is a child, the imprisonment sentence to be given to the person who gives or sells cannot be less than fifteen years.(65)
+#### Article 188- (1) A person who manufactures, imports or exports narcotic or stimulant substances without a license or contrary to a license
 
-(4) (Amended: 27/3/2015-6638/11 art.) a) That the narcotic or stimulant substances specified in the above paragraphs are heroin, cocaine, morphine, bazmorphine, synthetic cannabinoid and derivatives, synthetic cathinone and derivatives, synthetic opioid and derivatives, or amphetamine and derivatives,68
+shall be punished with imprisonment from twenty years to thirty years and a judicial fine from two thousand days to twenty thousand days.(64)(65)
 
-b) That the acts in the third paragraph are committed in public places or places open to the public within a distance of two hundred meters close to the boundaries determined by perimeter walls, wire fences or similar barriers or signs, if any, of buildings and facilities where people gather collectively for treatment, education, military and social purposes such as schools, dormitories, hospitals, barracks or places of worship, the penalty to be given shall be increased by half.
+(2) Due to the fact that the act of exporting narcotic or stimulant substances is qualified as import in terms of the other country, the executed portion of the sentence rendered as a result of the trial conducted in that country shall be deducted from the sentence rendered as a result of the trial to be conducted in Turkey for the export of narcotic or stimulant substances.
 
-(5) (Amended: 18/6/2014 – 6545/66 art.) In case the crimes specified in the above paragraphs are committed jointly by three or more persons, the penalty to be given shall be increased by half, and in case they are committed within the framework of the activity of an organization formed for committing crimes, the penalty to be given shall be increased by one fold.
+(3) A person who sells, offers for sale, gives to others, dispatches, transports, stores, purchases, accepts, or possesses narcotic or stimulant substances within the country without a license or contrary to a license shall be punished with imprisonment of not less than ten years and a judicial fine from one thousand days to twenty thousand days.(64)67 (Additional sentence: 18/6/2014 – 6545/Article 66.) However, if the person to whom the narcotic or stimulant substance is given or sold is a child, the imprisonment to be given to the person who gives or sells cannot be less than fifteen years.(65)
 
-(6) Also with respect to any substance whose production is subject to the permission of official authorities or whose sale is subject to a prescription issued by an authorized physician and which produces the effect of a narcotic or stimulant substance, the provisions of the above paragraphs shall be applied. (Additional sentence: 29/6/2005 – 5377/22 art.) However, the penalty to be given may be reduced up to half.
+(4) (Amended: 27/3/2015-6638/Article 11.) a) The narcotic or stimulant substances specified in the above paragraphs being heroin, cocaine, morphine, bazmorphine, synthetic cannabinoids and their derivatives, synthetic cathinones and their derivatives, synthetic opioids and their derivatives, or amphetamines and their derivatives,68
 
-(7) A person who imports into the country, manufactures, sells, purchases, dispatches, transports, stores or exports a substance which does not produce a narcotic or stimulant effect but is used in the production of narcotic or stimulant substances and whose importation or manufacture is subject to the permission of official authorities shall be punished with imprisonment of not less than eight years and a judicial fine from one thousand days to twenty thousand days.697071
+b) The acts in the third paragraph being committed in public places or places open to the public within a distance of two hundred meters close to the boundaries determined by perimeter walls, wire fences or similar barriers or markers, if any, of buildings and facilities where people gather collectively for treatment, education, military and social purposes such as schools, dormitories, hospitals, barracks or places of worship, in such cases the penalty to be given shall be increased by half.
 
-(8) In case the crimes defined in this article are committed by a physician, dentist, pharmacist, chemist, veterinarian, health officer, laboratory technician, midwife, nurse, dental technician, caregiver, health service provider, person engaged in chemistry or pharmaceutical trade, the penalty to be given shall be increased by half.
+(5) (Amended: 18/6/2014 – 6545/Article 66.) If the crimes specified in the above paragraphs are committed jointly by three or more persons, the penalty to be given shall be increased by half; if committed within the framework of the activity of an organization established for committing crimes, the penalty to be given shall be increased by one fold.
 
-Application of security measures regarding legal entities
+(6) The provisions of the above paragraphs shall also apply to all kinds of substances whose production is subject to the permission of official authorities or whose sale is subject to prescription issued by an authorized physician and which have a narcotic or stimulant effect.
 
-#### Article 189- (1) In case the crimes of manufacturing and trading of narcotic or stimulant substances are committed within the framework of the activity of a legal entity, security measures specific to them shall be ruled regarding the legal entity.
+65 By Article 66 of Law No. 6545 dated 18/6/2014, in the first paragraph of this article the phrase "not less than ten years" was amended as "from twenty years to thirty years", in the third paragraph the phrase "from five years to fifteen years" was amended as "not less than ten years", and in the seventh paragraph the phrase "four" was amended as "eight".
+
+66 By Article 137 of Decree Law No. 694 dated 15/8/2017, the phrase "from two thousand days" was added to the first paragraph of this article to follow the phrase "from twenty years to thirty years imprisonment and", the phrase "from one thousand days" was added to the third paragraph to follow the phrase "not less than ten years imprisonment and", and later this provision was adopted as is by Article 132 of Law No. 7078 dated 1/2/2018 and enacted into law.
+
+By Article 22 of the Law, the phrase "dispatches," was added and incorporated into the text.
+
+68 By Article 17 of Law No. 7445 dated 28/3/2023, the phrase in this paragraph "synthetic cannabinoids and their derivatives or bazmorphine," was amended as "bazmorphine, synthetic cannabinoids and their derivatives, synthetic cathinones and their derivatives, synthetic opioids and their derivatives, or amphetamines and their derivatives,". (Additional sentence: 29/6/2005 – 5377/Article 22.) However, the penalty to be given may be reduced up to half.
+
+(7) A person who imports, manufactures, sells, purchases, dispatches, transports, stores or exports into the country a substance which does not produce a narcotic or stimulant effect but is used in the production of narcotic or stimulant substances and whose import or manufacture is subject to the permission of official authorities shall be punished with imprisonment of not less than eight years and a judicial fine from one thousand days to twenty thousand days.697071
+
+(8) If the crimes defined in this article are committed by a physician, dentist, pharmacist, chemist, veterinarian, health officer, laboratory technician, midwife, nurse, dental technician, caregiver, healthcare provider, or a person engaged in chemistry or pharmaceutical trade, the penalty to be given shall be increased by half.
+
+Application of security measure regarding legal entities
+
+#### Article 189- (1) If the crimes of manufacturing and trade of narcotic or stimulant substances are committed within the framework of the activity of a legal entity, security measures specific to them shall be rendered regarding the legal entity.
 
 Facilitating the use of narcotic or stimulant substances72
 
-#### Article 190- (1) For facilitating the use of narcotic or stimulant substances;
+#### Article 190- (1) A person who, in order to facilitate the use of narcotic or stimulant substances;
 
-a) Providing special place, equipment or materials,
+a) Provides special place, equipment or materials,
 
-b) Taking measures that would make it difficult to apprehend users,
+b) Takes measures to make it difficult to apprehend users,
 
-c) Giving information to others about methods of use, The person shall be punished with imprisonment from five years to ten years and a judicial fine from one thousand days to ten thousand days.(70)73
+c) Provides information to others on methods of use, shall be punished with imprisonment from five years to ten years and a judicial fine from one thousand days to ten thousand days.(70)73
 
-(2) A person who publicly encourages the use of narcotic or stimulant substances or makes publications of this nature shall be punished with imprisonment from five years to ten years and a judicial fine from one thousand days to ten thousand days.747576
-
-65 By Article 66 of Law No. 6545 dated 18/6/2014, the phrase "not less than ten years" in the first paragraph of this article was amended as "from twenty years to thirty years", the phrase "from five years to fifteen years" in the third paragraph was amended as "not less than ten years" and the phrase "four" in the seventh paragraph was amended as "eight".
-
-66 By Article 137 of Decree Law No. 694 dated 15/8/2017, the phrase "from two thousand days" was added to the first paragraph of this article to follow the phrase "from twenty years to thirty years of imprisonment and", and the phrase "from one thousand days" was added to the third paragraph to follow the phrase "not less than ten years of imprisonment and", then this provision was accepted as is and became law by Article 132 of Law No. 7078 dated 1/2/2018.
+(2) A person who openly encourages the use of narcotic or stimulant substances or makes publications of such nature shall be punished with imprisonment from five years to ten years and a judicial fine from one thousand days to ten thousand days.747576
 
 By Article 22 of the Law, the phrase "dispatches," was added and incorporated into the text.
 
-68 By Article 17 of Law No. 7445 dated 28/3/2023, the phrase "synthetic cannabinoid and derivatives or bazmorphine," in this paragraph was amended as "bazmorphine, synthetic cannabinoid and derivatives, synthetic cathinone and derivatives, synthetic opioid and derivatives, or amphetamine and derivatives,".
+70 By Article 66 of Law No. 6545 dated 18/6/2014, in the first paragraph of this article the phrase "not less than ten years" was amended as "from twenty years to thirty years", in the third paragraph the phrase "from five years to fifteen years" was amended as "not less than ten years", and in the seventh paragraph the phrase "four" was amended as "eight".
 
-By Article 22 of the Law, the phrase "dispatches," was added and incorporated into the text.
+71 By Article 137 of Decree Law No. 694 dated 15/8/2017, the phrase "from one thousand days" was added to this paragraph to follow the phrase "not less than eight years imprisonment and", and later this provision was adopted as is by Article 132 of Law No. 7078 dated 1/2/2018 and enacted into law. the phrases "from two years to five" in the paragraphs were amended as "from five years to ten". imprisonment" to follow the phrase "and from one thousand days to ten thousand days judicial fine", and later this provision was adopted as is by Article 133 of Law No. 7078 dated 1/2/2018 and enacted into law. the phrases "from two years to five" in the paragraphs were amended as "from five years to ten".
 
-70 By Article 66 of Law No. 6545 dated 18/6/2014, the phrase "not less than ten years" in the first paragraph of this article was amended as "from twenty years to thirty years", the phrase "from five years to fifteen years" in the third paragraph was amended as "not less than ten years" and the phrase "four" in the seventh paragraph was amended as "eight".
-
-71 By Article 137 of Decree Law No. 694 dated 15/8/2017, the phrase "from one thousand days" was added to this paragraph to follow the phrase "not less than eight years of imprisonment and", then this provision was accepted as is and became law by Article 132 of Law No. 7078 dated 1/2/2018. the phrases "from two years to five" in the paragraphs were amended as "from five years to ten". imprisonment" to be followed by the phrase "and a judicial fine from one thousand days to ten thousand days" was added, then this provision was accepted as is and became law by Article 133 of Law No. 7078 dated 1/2/2018. the phrases "from two years to five" in the paragraphs were amended as "from five years to ten".
-
-(3) In case the crimes defined in this article are committed by a physician, dentist, pharmacist, chemist, veterinarian, health officer, laboratory technician, midwife, nurse, dental technician, caregiver, health service provider, person engaged in chemistry or pharmaceutical trade, the penalty to be given shall be increased by half.(72)
+(3) If the crimes defined in this article are committed by a physician, dentist, pharmacist, chemist, veterinarian, health officer, laboratory technician, midwife, nurse, dental technician, caregiver, healthcare provider, or a person engaged in chemistry or pharmaceutical trade, the penalty to be given shall be increased by half.(72)
 
 Purchasing, accepting or possessing narcotic or stimulant substances for use or using narcotic or stimulant substances77
 
@@ -2335,137 +2469,139 @@ Purchasing, accepting or possessing narcotic or stimulant substances for use or 
 
 (Amended: 18/6/2014 – 6545/68 art.)
 
-(1) A person who purchases, accepts or possesses narcotics or stimulants for use or who uses narcotics or stimulants shall be punished with imprisonment from two years to five years.
+(1) Any person who purchases, accepts or possesses narcotic or stimulant drugs for use or uses narcotic or stimulant drugs shall be punished with imprisonment from two years to five years.
 
-(2) In the investigation initiated for this crime, a decision shall be made to defer the prosecution for five years without seeking the conditions in article 171 of the Code of Criminal Procedure numbered 5271 dated 4/12/2004 regarding the suspect. In this case, the public prosecutor warns the suspect about the consequences that may arise if he fails to comply with the obligations imposed on him during the deferral period or violates the prohibitions. (Additional sentence:28/3/2023-7445/18 art.) The deferral decision shall also be notified to law enforcement units.
+(2) In investigations initiated for this offense, the deferral of public prosecution for five years shall be decided in respect of the suspect without seeking the conditions in Article 171 of the Code of Criminal Procedure No. 5271 dated 4/12/2004. The public prosecutor shall, in this case, warn the suspect about the consequences that may arise for him if he fails to comply with the obligations imposed on him or violates the prohibitions during the deferral period. (Additional sentence:28/3/2023-7445/18 art.) The deferral decision shall also be notified to law enforcement units.
 
-(3) (Amended:28/3/2023-7445/18 art.)During the deferral period, a probation measure shall be applied to the suspect for a minimum period of one year. This period may be extended for a maximum of two more years in six-month periods by the decision of the public prosecutor upon the proposal of the probation directorate or ex officio. A person subject to probation measure may be subjected to treatment during the probation period if deemed necessary. The public prosecutor decides to refer the suspect to the relevant institution at least twice a year to determine whether he has used narcotics or stimulants during the deferral period.
+(3) (Amended:28/3/2023-7445/18 art.) During the deferral period, a probation measure shall be applied to the suspect for a minimum period of one year. This period may be extended for additional periods of six months each, up to a maximum of two more years, by decision of the public prosecutor upon the proposal of the probation directorate or ex officio. The person subject to a probation measure may, if deemed necessary, be subjected to treatment during the probation period. The public prosecutor shall decide to refer the suspect to the relevant institution at least twice a year to determine whether he has used narcotic or stimulant drugs during the deferral period.
 
-(4) If, during the deferral period, the person;
+(4) If during the deferral period the person:
 
-a) Insists on not complying with the obligations imposed on him or the requirements of the treatment applied,
+a) Persists in failing to comply with the obligations imposed on him or the requirements of the treatment applied,
 
-b) Purchases, accepts or possesses narcotics or stimulants for use again,
+b) Purchases, accepts or possesses narcotic or stimulant drugs again for use,
 
-c) Uses narcotics or stimulants, a public prosecution shall be initiated against him.
+c) Uses narcotic or stimulant drugs, public prosecution shall be instituted against him.
 
-(5) During the deferral period, the person's purchasing, accepting or possessing narcotics or stimulants for use again or using narcotics or stimulants shall be considered a ground for violation pursuant to the fourth paragraph and shall not be made the subject of a separate investigation and prosecution.
+(5) If during the deferral period the person purchases, accepts or possesses narcotic or stimulant drugs again for use or uses narcotic or stimulant drugs, this shall be considered a violation pursuant to the fourth paragraph and shall not be made the subject of a separate investigation and prosecution.
 
-75 By article 23 of Law numbered 5377 dated 29/6/2005, the second paragraph of this article was amended as the third paragraph, and the third paragraph was amended as the second paragraph. The phrase "and judicial fine from one thousand days to ten thousand days" was added to follow the phrase "imprisonment", and later this provision was enacted by being accepted as is by article 133 of Law numbered 7078 dated 1/2/2018.
+75 By Article 23 of Law No. 5377 dated 29/6/2005, the second paragraph of this article was changed to the third paragraph and the third paragraph to the second paragraph. The phrase "and judicial fine from one thousand days to ten thousand days" was added after the phrase "imprisonment", and this provision was later adopted as is by Article 133 of Law No. 7078 dated 1/2/2018 and enacted into law.
 
-77 While the title of this article was "Purchasing, accepting or possessing narcotics or stimulants for use", it was amended as incorporated in the text by article 68 of Law numbered 6545 dated 18/6/2014.
+77 The title of this article was "Purchasing, accepting or possessing narcotic or stimulant drugs for use" and was amended as incorporated into the text by Article 68 of Law No. 6545 dated 18/6/2014.
 
-(6) After the initiation of public prosecution pursuant to the fourth paragraph, a decision to defer the prosecution pursuant to the second paragraph cannot be made in investigations initiated with the allegation that the crime defined in the first paragraph has been committed again.
+(6) After the institution of public prosecution pursuant to the fourth paragraph, a decision to defer the institution of public prosecution pursuant to the second paragraph cannot be given in investigations initiated with the allegation that the offense defined in the first paragraph has been committed again.
 
-(7) If the suspect does not act contrary to the obligations specified in the fourth paragraph during the deferral period and does not violate the prohibitions, a decision of no grounds for prosecution shall be rendered regarding him.
+(7) If the suspect does not act contrary to the obligations specified in the fourth paragraph and does not violate the prohibitions during the deferral period, a decision of no grounds for prosecution shall be rendered in respect of him.
 
-(8) If, during the prosecution phase for the crimes of;
+(8) If during the prosecution stage for:
 
-a) Manufacturing and trade of narcotics or stimulants defined in article 188 of this Code,
+a) The manufacture and trade of narcotic or stimulant drugs defined in Article 188 of this Code,
 
-b) Facilitating the use of narcotics or stimulants defined in article 190, it is understood that the crime falls exclusively within the scope of this article, a decision to defer the announcement of judgment shall be rendered regarding the defendant within the framework of the provisions of this article.
+b) The facilitation of the use of narcotic or stimulant drugs defined in Article 190, it is understood that the offense falls exclusively within the scope of this article, a decision to defer the announcement of judgment shall be rendered in respect of the defendant within the framework of the provisions of this article.
 
-(9) In cases where there is no provision to the contrary in this article, the provisions of article 171 of the Code of Criminal Procedure regarding the deferral of prosecution or article 231 regarding the deferral of announcement of judgment shall apply.
+(9) In cases where there is no contrary regulation in this article, the provisions of Article 171 of the Code of Criminal Procedure relating to the deferral of institution of public prosecution or Article 231 relating to the deferral of announcement of judgment shall apply.
 
-(10) (Additional: 27/3/2015-6638/12 art.) If the acts in the first paragraph are committed in public or publicly accessible places within two hundred meters of buildings and facilities where people gather collectively for treatment, education, military and social purposes such as schools, dormitories, hospitals, barracks or places of worship, and their boundaries determined by perimeter walls, wire fences or similar barriers or signs, if any, the penalty to be imposed shall be increased by half.
+(10) (Added: 27/3/2015-6638/12 art.) If the acts in the first paragraph are committed in public places or places open to the public within two hundred meters of buildings and facilities where people gather collectively for treatment, educational, military and social purposes such as schools, dormitories, hospitals, barracks or places of worship, and within the boundaries of these determined by perimeter walls, wire fences or similar barriers or markers, if any, the sentence to be imposed shall be increased by half.
 
 Effective remorse
 
-#### Article 192- (1) If a person who has participated in the crimes of manufacturing and trade of narcotics or stimulants, before being informed by the official authorities, reports to his authority the other accomplices and the places where narcotics or stimulants are stored or manufactured, and if the information provided ensures the apprehension of the accomplices or the seizure of narcotics or stimulants, no penalty shall be imposed on him.
+#### Article 192- (1) If a person who has participated in the offenses of manufacture and trade of narcotic or stimulant drugs reports to the competent authority the other accomplices and the places where the narcotic or stimulant drugs are hidden or manufactured before being learned by the official authorities, and if the information provided leads to the apprehension of the accomplices or the seizure of the narcotic or stimulant drugs, he shall not be sentenced.
 
-(2) If a person who purchases, accepts or possesses narcotics or stimulants for use, before being informed by the official authorities, facilitates the apprehension of the offenders or the seizure of narcotics or stimulants by reporting to his authority from whom, where and when he obtained this substance, no penalty shall be imposed on him.
+(2) If a person who purchases, accepts or possesses narcotic or stimulant drugs for use reports to the competent authority from whom, where and when he obtained this substance before being learned by the official authorities, thereby facilitating the apprehension of the offenders or the seizure of the narcotic or stimulant drugs, he shall not be sentenced.
 
-(3) The penalty to be imposed on a person who, after these crimes are reported, voluntarily serves and assists in the disclosure of the crime and the apprehension of the perpetrator or other accomplices shall be reduced from one-fourth to half depending on the nature of the assistance.
+(3) The sentence to be imposed on a person who, after these offenses are learned, voluntarily serves and assists in the disclosure of the offense and the apprehension of the perpetrator or other accomplices shall be reduced from one-quarter to one-half according to the nature of the assistance.
 
-(4) If a person who uses narcotics or stimulants applies to official authorities or health institutions and requests to be treated before an investigation is initiated regarding him for purchasing, accepting or possessing narcotics or stimulants for use, no penalty shall be imposed. (Additional sentence: 24/11/2016-6763/16 art.) In this case, the obligation of public officials and health professionals to report the crime pursuant to articles 279 and 280 shall not arise.78
+(4) If a person who uses narcotic or stimulant drugs applies to official authorities or health institutions requesting to be treated before an investigation is initiated against him for purchasing, accepting or possessing narcotic or stimulant drugs for use, he shall not be sentenced. (Additional sentence: 24/11/2016-6763/16 art.) In this case, the obligation of public officials and health professionals to report the offense pursuant to Articles 279 and 280 shall not arise.78
 
-Manufacturing and trade of poisonous substances
+Manufacture and trade of poisonous substances
 
-#### Article 193- (1) A person who produces, possesses, sells or transports without permission a substance containing poison whose production, possession or sale is subject to permission shall be punished with imprisonment from two months to one year.
+#### Article 193- (1) Any person who produces, possesses, sells or transports without permission a substance containing poison the production, possession or sale of which is subject to permission shall be punished with imprisonment from two months to one year.
 
 Supply of substances dangerous to health
 
-#### Article 194- (1) A person who gives or offers for consumption substances that may pose a danger to health to children, mental patients or volatile substance users shall be punished with imprisonment from six months to one year.
+#### Article 194- (1) Any person who gives or offers for consumption substances that may pose a danger to health to children, mentally ill persons or persons using volatile substances shall be punished with imprisonment from six months to one year.
 
-Acting contrary to measures regarding contagious diseases
+Acting contrary to measures relating to contagious diseases
 
-#### Article 195- (1) A person who does not comply with the measures taken by the competent authorities regarding the quarantine of the place where a person who has contracted or died from one of the contagious diseases is located shall be punished with imprisonment from two months to one year. Irregular burial of the dead
+#### Article 195- (1) Any person who fails to comply with the measures taken by the competent authorities regarding the quarantine of the place where a person infected with or died from one of the contagious diseases is located shall be punished with imprisonment from two months to one year. Irregular burial of the dead
 
-#### Article 196- (1) A person who buries or has buried a dead body in places other than those designated for burial of the dead shall be punished with imprisonment up to six months.
+#### Article 196- (1) Any person who buries or causes to be buried a dead body in places other than those designated for burial of the dead shall be punished with imprisonment up to six months.
 
 FOURTH PART
 
-Crimes Against Public Confidence
+Offenses Against Public Trust
 
 Counterfeiting of currency
 
-#### Article 197- (1) A person who produces as counterfeit, brings into the country, transports, keeps or puts into circulation currency that is legally in circulation in the country or in foreign countries shall be punished with imprisonment from two years to twelve years and a judicial fine up to ten thousand days.
+#### Article 197- (1) Any person who counterfeitly produces, brings into the country, transports, keeps or puts into circulation currency legally in circulation in the country or in foreign countries shall be punished with imprisonment from two years to twelve years and a judicial fine up to ten thousand days.
 
-(2) A person who knowingly accepts counterfeit currency shall be punished with imprisonment from one year to three years and a judicial fine.
+(2) Any person who knowingly accepts counterfeit currency shall be punished with imprisonment from one year to three years and a judicial fine.
 
-(3) A person who puts into circulation currency that he accepted without knowing its counterfeit nature, knowing this quality, shall be punished with imprisonment from three months to one year.
+(3) Any person who, knowing its nature, puts into circulation currency which he accepted without knowing it was counterfeit shall be punished with imprisonment from three months to one year.
 
-Values considered equivalent to currency
+Values deemed equal to currency
 
-#### Article 198- (1) Bonds, share certificates, bills and coupons issued by the State and written to the bearer, notes, bills and documents issued by authorized institutions and legally in circulation, and national ornamental gold are deemed currency. 78 By article 17 of Law numbered 6763 dated 24/11/2016, the phrase "or health institutions" was added to this paragraph to follow the phrase "authorities".
+#### Article 198- (1) Bearer bonds, shares, bonds and coupons issued by the State, notes, bonds and documents issued by authorized institutions and legally in circulation, and national ornamental gold are deemed currency. 78 By Article 17 of Law No. 6763 dated 24/11/2016, the phrase "or health institutions" was added after the phrase "authorities" in this paragraph.
 
 Counterfeiting of valuable stamps
 
-#### Article 199- (1) A person who produces, brings into the country, transports,
+#### Article 199- (1) A person who counterfeits a valuable stamp, brings it into the country, transports,
 
-keeps or puts into circulation counterfeit stamps shall be punished with imprisonment from one to five years and a judicial fine.
+keeps or puts it into circulation shall be punished with imprisonment from one year to five years and a judicial fine.
 
-(2) A person who knowingly accepts counterfeit stamps shall be punished with imprisonment from three months to one year and a judicial fine.
+(2) A person who knowingly accepts a counterfeit valuable stamp shall be punished with imprisonment from three months to one year and a judicial fine.
 
-(3) A person who puts into circulation a stamp accepted without knowing its counterfeit nature, while knowing this characteristic, shall be punished with imprisonment from one month to six months.
+(3) A person who puts into circulation a valuable stamp that they accepted without knowing it was counterfeit, knowing this quality, shall be punished with imprisonment from one month to six months.
 
-(4) Stamped papers, revenue and postage stamps, and stamps used to certify that a certain amount of tax or fee has been paid shall be deemed stamps.
+(4) Stamped papers, stamps and postage stamps, and stamps used to certify that a certain amount of tax or fee has been paid are considered valuable stamps.
 
-Instruments for making money and stamps
+Tools for making money and valuable stamps
 
-#### Article 200- (1) A person who produces, brings into the country, sells, transfers, purchases, accepts or keeps instruments or
+#### Article 200- (1) A person who produces, brings into the country, sells, transfers, purchases, accepts or keeps without permission a tool or
 
-materials used in the production of money and stamps without permission shall be punished with imprisonment from one to four years and a judicial fine. Effective remorse
+material used in the production of money and valuable stamps shall be punished with imprisonment from one year to four years and a judicial fine.
 
-#### Article 201- (1) A person who produces, brings into the country, transports,
+Effective repentance
 
-keeps or accepts counterfeit money or stamps, if before putting this money or stamps into circulation and before official authorities are notified, reports to the competent authority the other accomplices and the places where the counterfeit money or stamps were produced or kept, shall not be sentenced if the information provided leads to the capture of the accomplices and the seizure of the counterfeit money or stamps.
+#### Article 201- (1) A person who counterfeits money or valuable stamps, brings them into the country,
 
-(2) A person who produces, brings into the country, sells, transfers, purchases, accepts or keeps instruments and materials used in the production of counterfeit money or stamps without permission, if before official authorities are notified, reports to the relevant authority the other accomplices and the places where this material was produced or kept, shall not be sentenced if the information provided leads to the capture of the accomplices and the seizure of this material.
+transports, keeps or accepts them, if they inform the competent authority of other accomplices and the places where the counterfeit money or valuable stamps were produced or hidden, before putting this money or valuable stamps into circulation and before official authorities are informed, and if the information provided enables the capture of accomplices and the seizure of counterfeit money or valuable stamps, no penalty shall be imposed.
 
-Counterfeiting of seals
+(2) A person who produces, brings into the country, sells, transfers, purchases, accepts or keeps without permission tools and materials used in the production of counterfeit money or valuable stamps, if they inform the relevant authority of other accomplices and the places where this material was produced or hidden before official authorities are informed, and if the information provided enables the capture of accomplices and the seizure of this material, no penalty shall be imposed.
 
-#### Article 202- (1) A person who counterfeits or uses the seal used by the Presidency of the Republic, the Presidency of the Grand National Assembly of Turkey and
+Forgery of seals
 
-the Prime Ministry shall be punished with imprisonment from two to eight years.
+#### Article 202- (1) A person who counterfeits or uses a seal used by the Presidency, the Presidency of the Grand National Assembly of Turkey and
 
-(2) A person who counterfeits or uses authenticating or certifying seals used by public institutions and organizations or professional organizations of public institution character shall be punished with imprisonment from one to six years.
+the Prime Ministry shall be punished with imprisonment from two years to eight years.
 
-Breaking seals
+(2) A person who counterfeits or uses an authenticating or certifying seal used by public institutions and organizations or by professional organizations having the status of public institution shall be punished with imprisonment from one year to six years.
 
-#### Article 203- (1) A person who removes a seal placed to ensure the safekeeping of a thing or the preservation of its existence pursuant to law or order of competent authorities,
+Breaking a seal
 
-or acts contrary to the purpose of its placement, shall be punished with imprisonment from six months to three years or a judicial fine.
+#### Article 203- (1) A person who removes a seal placed to ensure the preservation of something or the keeping of its existence as is pursuant to law or the order of competent authorities, or
+
+acts contrary to the purpose for which it was placed shall be punished with imprisonment from six months to three years or a judicial fine.
 
 Forgery of official documents
 
 #### Article 204- (1) A person who forges an official document, alters a genuine official document
 
-in a manner to deceive others, or uses a forged official document shall be punished with imprisonment from two to five years.
+in a manner to deceive others, or uses a forged official document shall be punished with imprisonment from two years to five years.
 
-(2) A public official who forges an official document which he is authorized to prepare by virtue of his duty, alters a genuine document in a manner to deceive others, prepares a document contrary to the truth, or uses a forged official document shall be punished with imprisonment from three to eight years.
+(2) A public official who forges an official document that they are authorized to prepare by virtue of their duty, alters a genuine document in a manner to deceive others, prepares a document contrary to the truth, or uses a forged official document shall be punished with imprisonment from three years to eight years.
 
-(3) If the official document is of the nature of a document that is valid until its forgery is established by provision of law, the sentence to be imposed shall be increased by half.
+(3) If the official document is of the nature of a document that is valid until its forgery is proven pursuant to the provision of law, the penalty to be imposed shall be increased by half.
 
-Destroying, annihilating or concealing official documents
+Destroying, annihilating or concealing an official document
 
 #### Article 205- (1) A person who destroys, annihilates or conceals a genuine official document shall be punished with imprisonment from two
 
-to five years. If the crime is committed by a public official, the sentence to be imposed shall be increased by half.
+years to five years. If the crime is committed by a public official, the penalty to be imposed shall be increased by half.
 
-False statement in preparation of official documents
+False statement in the preparation of an official document
 
-#### Article 206- (1) A person who makes a false statement to a public official authorized to prepare an official document
+#### Article 206- (1) A person who makes a false statement to a public official who has the authority to prepare an official document
 
 shall be punished with imprisonment from three months to two years or a judicial fine.
 
@@ -2473,41 +2609,43 @@ Forgery of private documents
 
 #### Article 207- (1) A person who forges a private document or alters a genuine private document
 
-in a manner to deceive others and uses it shall be punished with imprisonment from one to three years.
+in a manner to deceive others and uses it shall be punished with imprisonment from one year to three years.
 
 (2) A person who knowingly uses a forged private document shall also be punished according to the provision of the above paragraph.
 
-Destroying, annihilating or concealing private documents
+Destroying, annihilating or concealing a private document
 
 #### Article 208 - (1) A person who destroys, annihilates or conceals a genuine private document shall be punished with imprisonment from one
 
-to three years.
+year to three years.
 
 Abuse of signature in blank
 
-#### Article 209- (1) A person who fills in a signed and partially or completely blank paper delivered to him to be filled and used in a certain manner,
+#### Article 209- (1) A person who fills in a signed and partially or completely blank paper delivered to them to be filled in and used in a specific manner,
 
-in a manner different from the reason for its delivery, shall be punished, upon complaint, with imprisonment from three months to one year.
+in a manner different from the reason it was given, shall be punished, upon complaint, with imprisonment from three months to one year.
 
 (2) A person who unlawfully obtains or possesses a signed and partially or completely blank paper and fills it in a manner to produce legal consequences shall be punished according to the provisions on forgery of documents.
 
-Documents deemed official documents
+Documents having the effect of official documents
 
-#### Article 210- (1) If the subject of the crime of forgery of private documents is a bill of exchange written to order or bearer,
+#### Article 210- (1) If the subject of the crime of forgery of private documents is a negotiable instrument payable to order or bearer,
 
-a document representing goods, a share certificate, bond or will, the provisions on the crime of forgery of official documents shall apply.
+a document representing goods, share certificate, bond or will, the provisions on the crime of forgery of official documents shall be applied.
 
-(2) A physician, dentist, pharmacist, midwife, nurse or other health professional who prepares a document contrary to the truth shall be punished with imprisonment from three months to one year. If the document prepared provides an unjust benefit to a person or is of a nature to cause a result detrimental to the public or to persons, a sentence shall be imposed according to the provisions on forgery of official documents. Circumstance requiring lesser punishment
+(2) A physician, dentist, pharmacist, midwife, nurse or other member of the health profession who prepares a document contrary to the truth shall be punished with imprisonment from three months to one year. If the prepared document provides an unjust benefit to a person or has a nature producing a result to the detriment of the public or persons, a penalty shall be imposed according to the provisions on forgery of official documents.
 
-#### Article 211- (1) If the crime of forgery of documents is committed for the purpose of proving a debt based on a legal relationship or documenting a real situation,
+Circumstance requiring lesser penalty
 
-the sentence to be imposed shall be reduced by half.
+#### Article 211- (1) If the crime of forgery of documents is committed for the purpose of proving a claim based on a legal relationship or documenting a real situation,
+
+the penalty to be imposed shall be reduced by half.
 
 Concurrence
 
 #### Article 212- (1) If a forged official or private document is used during the commission of another crime,
 
-separate sentences shall be imposed for both forgery and the related crime.
+separate penalties shall be imposed for both forgery and the related crime.
 
 PART FIVE
 
@@ -2515,213 +2653,329 @@ Crimes Against Public Peace
 
 Threat with the purpose of creating fear and panic among the public
 
-#### Article 213- (1) A person who publicly threatens with regard to life, health, bodily integrity or sexual inviolability or property
+#### Article 213- (1) A person who makes a public threat with the purpose of creating anxiety, fear and panic among the public in terms of life,
 
-with the purpose of creating anxiety, fear and panic among the public shall be punished with imprisonment from two to four years.
+health, bodily integrity or sexual inviolability or property shall be punished with imprisonment from two years to four years.
 
-(2) If the crime is committed with a weapon, the sentence to be imposed may be increased up to half depending on the nature of the weapon used.
+(2) If the crime is committed with a weapon, the penalty to be imposed may be increased up to half, according to the nature of the weapon used.
 
 Incitement to commit a crime
 
-#### Article 214- (1) A person who publicly incites to commit a crime shall be punished with imprisonment from six months to five
+#### Article 214- (1) A person who publicly incites to commit a crime shall be punished with imprisonment from six months to five years.
 
-years.
+(2) A person who incites one part of the public to kill each other by arming them against another part shall be punished with imprisonment from fifteen years to twenty-four years.
 
-(2) A person who incites part of the public to kill each other by arming them against another part shall be punished with imprisonment from fifteen to twenty-four years.
+(3) In case the crimes subject to incitement are committed, the person who incited shall be punished in the capacity of instigator to these crimes.
 
-(3) If the crimes incited are committed, the person who incited shall be punished as an instigator of these crimes.
+Praising the crime and the criminal79
 
-Praising crime and criminal79
+#### Article 215- (1) A person who publicly praises a crime that has been committed or a person for a crime they have committed
 
-#### Article 215- (1) A person who publicly praises a crime that has been committed or a person for the crime he has committed,
+shall be punished with imprisonment up to two years, in case a clear and imminent danger arises in terms of public order.
 
-if as a result a clear and imminent danger arises in terms of public order, shall be punished with imprisonment up to two years.
+79 By Article 10 of Law No. 6459 dated 11/4/2013, the phrase "in case a clear and imminent danger arises in terms of public order," has been added to this article to follow the phrase "A person".
 
-79 By Article 10 of Law No. 6459 dated 11/4/2013, the phrase "if as a result a clear and imminent danger arises in terms of public order," has been added to come after the phrase "A person" in this article.
+Inciting the public to hatred and hostility or denigration
 
-Inciting the public to hatred and hostility or degradation
+#### Article 216- (1) Any person who openly incites a section of the public having different
 
-#### Article 216- (1) A person who openly incites a segment of the population having different characteristics in terms of social class, race, religion, sect or region to enmity and hatred against another segment, if this results in a clear and imminent danger to public security, shall be punished with imprisonment from one year to three years.
+characteristics in terms of social class, race, religion, sect or region to enmity and hatred against another section, in the event that a clear and imminent danger arises in terms of public security for this reason, shall be punished with imprisonment from one year to three years.
 
-(2) A person who openly denigrates a segment of the population based on differences of social class, race, religion, sect, gender or region shall be punished with imprisonment from six months to one year.
+(2) Any person who openly humiliates a section of the public on the basis of social class, race, religion, sect, gender or regional difference shall be punished with imprisonment from six months to one year.
 
-(3) A person who openly denigrates the religious values adopted by a segment of the population, if the act is conducive to disturbing public peace, shall be punished with imprisonment from six months to one year. Incitement not to comply with laws
+(3) Any person who openly humiliates the religious values adopted by a section of the public, in the event that the act is capable of disturbing public peace, shall be punished with imprisonment from six months to one year. Incitement not to comply with laws
 
-#### Article 217- (1) A person who openly incites the population not to comply with laws, if the incitement is conducive to disturbing public peace, shall be punished with imprisonment from six months to two years or a judicial fine.
+#### Article 217- (1) Any person who openly incites the public not to comply with laws, in the
 
-Publicly disseminating misleading information to the population
+event that the incitement is capable of disturbing public peace, shall be punished with imprisonment from six months to two years or a judicial fine.
 
-#### Article 217/A- (Supplement:13/10/2022-7418/29 art.)
+Publicly disseminating misleading information
 
-(1) A person who publicly disseminates false information regarding the internal and external security of the country, public order and public health, in a manner conducive to disturbing public peace, solely with the motive of creating anxiety, fear or panic among the population, shall be punished with imprisonment from one year to three years.
+#### Article 217/A- (Added: 13/10/2022-7418/29 art.)
 
-(2) If the perpetrator commits the crime by concealing his real identity or within the framework of an organization's activity, the penalty given according to the first paragraph shall be increased by half.
+(1) Any person who publicly disseminates false information concerning the internal and external security of the country, public order and general health, in a manner capable of disturbing public peace, solely with the motive of creating anxiety, fear or panic among the public, shall be punished with imprisonment from one year to three years.
+
+(2) In the event that the perpetrator commits the crime by concealing his real identity or within the framework of an organization's activities, the penalty given according to the first paragraph shall be increased by half.
 
 Common provision
 
 #### Article 218
 
-(1) (Amended: 29/6/2005 – 5377/25 art.) In case the crimes defined in the above articles are committed through press and media, the penalty to be given shall be increased up to half. However, expressions of opinion made for the purpose of criticism and not exceeding the limits of news reporting do not constitute a crime.
+(1) (Amended: 29/6/2005 – 5377/25 art.) In the event that the crimes defined in the above articles are committed through press and publication, the penalty to be given shall be increased up to half. However, expressions of opinion made for the purpose of criticism and not exceeding the limits of reporting do not constitute a crime.
 
-Abuse of religious services during duty
+Misuse of religious services during duty
 
 #### Article 219
 
-(1) If one of the religious leaders such as imams, preachers, clerics, priests, rabbis, while performing his duty, openly criticizes and disparages the government administration and State laws and government actions, he shall be punished with imprisonment from one month to one year and a judicial fine, or one of these may be adjudged.
+(1) If one of the religious leaders such as imam, khatib, preacher, priest, rabbi openly criticizes and vilifies the government administration and State laws and government actions while performing his duty, he shall be punished with imprisonment from one month to one year and a judicial fine or one of these may be sentenced.
 
-(2) If one of the persons indicated in the above paragraph, taking advantage of this capacity, criticizes and disparages the government's administration and laws and regulations and orders and the duties and authority belonging to one of the departments, or incites and encourages the population not to comply with laws or to execute government orders, or incites disobedience against an official in the performance of his official duties, he shall be sentenced to imprisonment from three months to two years and a judicial fine and to permanent or temporary prohibition from actually performing that duty and receiving its benefits and fees.
+(2) If one of the persons indicated in the above paragraph, taking advantage of this capacity, criticizes and vilifies the administration of the government and laws and regulations and orders and the duty and authority belonging to one of the departments or incites and encourages the public to disobey laws or government orders to be executed or the official against the requirements of the duty of his office, he shall be sentenced to imprisonment from three months to two years and a judicial fine and to prohibition from actually performing that duty and receiving its benefits and dues, permanently or temporarily.
 
-(3) The penalty written in the above paragraph shall also be imposed on religious leaders and officials who, taking advantage of their own capacities, force and persuade a person to engage in acts and words contrary to rights acquired according to law.
+(3) The penalty written in the above paragraph shall also be imposed on religious leaders and officials who, taking advantage of their own capacities, force and persuade someone to engage in acts and words contrary to rights acquired according to law.
 
-(4) If one of these, taking advantage of his religious capacity, commits a crime other than the acts written in the first paragraph, he shall be convicted with the penalty written in the law for that crime, on condition that the amount is increased by one-sixth.
+(4) If one of them, taking advantage of his religious capacity, commits a crime other than the acts written in the first paragraph, he shall be convicted with the penalty written in the law for that crime on the condition that one-sixth is increased.
 
-(5) However, if the law has already taken this capacity into consideration, there is no occasion to increase the penalty.
+(5) However, if the law has essentially taken this capacity into consideration, there is no place for increasing the penalty.
 
 Establishing an organization for the purpose of committing crimes
 
-#### Article 220- (1) Those who establish or manage an organization for the purpose of committing acts that the law considers crimes, if the organization is suitable for committing the intended crimes in terms of its structure, the number of members it has and its tools and equipment, shall be punished with imprisonment from four years to eight years. However, for the existence of the organization, the number of members must be at least three persons.80
+#### Article 220- (1) Those who establish or manage an organization for the purpose of committing
+
+acts that the law considers crimes, in the event that the organization is capable of committing the intended crimes in terms of its structure, the number of members it has and its tools and equipment, shall be punished with imprisonment from four years to eight years. However, for the existence of the organization, the number of members must be at least three persons.80
 
 (2) Those who become members of an organization established for the purpose of committing crimes shall be punished with imprisonment from two years to four years.(78)
 
-(3) In case the organization is armed, the penalty to be given according to the above paragraphs shall be increased from one-fourth to one-half.
+(3) In the event that the organization is armed, the penalty to be given according to the above paragraphs shall be increased from one-fourth to half.
 
-(4) In case a crime is committed within the framework of the organization's activity, a penalty shall also be adjudged for these crimes separately.
+(4) In the event that a crime is committed within the framework of the organization's activities, a penalty shall also be sentenced for these crimes.
 
-(5) Organization managers shall be punished separately as perpetrators for all crimes committed within the framework of the organization's activity.
+(5) Organization managers shall be separately punished as perpetrators for all crimes committed within the framework of the organization's activities.
 
-(6) (Amended: 2/7/2012 – 6352/85 art.) A person who, although not a member of the organization, commits a crime on behalf of the organization, shall also be punished for the crime of being a member of the organization. The penalty to be given for the crime of being a member of the organization may be reduced up to half.(Additional sentence: 11/4/2013-6459/11 art.) This paragraph provision shall be applied only to armed organizations.81
+(6) (Amended: 2/7/2012 – 6352/85 art.) A person who commits a crime on behalf of the organization without being a member of the organization shall also be punished for the crime of being a member of the organization. The penalty to be given for the crime of being a member of the organization may be reduced up to half.(Added sentence: 11/4/2013-6459/11 art.) This paragraph provision shall be applied only to armed organizations.81
 
-(7) (Amended: 2/7/2012 – 6352/85 art.) A person who, although not part of the hierarchical structure within the organization, knowingly and willingly assists the organization, shall be punished as an organization member. The penalty to be given for organization membership may be reduced up to one-third according to the nature of the assistance provided.
+(7) (Amended: 2/7/2012 – 6352/85 art.) A person who, without being part of the hierarchical structure within the organization, knowingly and willingly assists the organization shall be punished as an organization member. The penalty to be given for organization membership may be reduced up to one-third according to the nature of the assistance provided.
 
-(8) A person who makes propaganda for the organization in a manner that legitimizes or praises its methods involving coercion, violence or threat, or encourages resorting to these methods, shall be punished with imprisonment from one year to three years. In case this crime is committed through press and media, the penalty to be given shall be increased by half.82
+(8) Any person who makes propaganda of the organization in a manner that will legitimize or praise the methods of the organization involving force, violence or threat or will encourage resort to these methods shall be punished with imprisonment from one year to three years. In the event that this crime is committed through press and publication, the penalty to be given shall be increased by half.82
 
-80 By the 13th article of Law No. 7242 dated 14/4/2020, the phrase "from two years to six years" in the first paragraph has been amended as "from four years to eight years" and the phrase "from one year to three years" in the second paragraph has been amended as "from two years to four years".
+80 By Article 13 of Law No. 7242 dated 14/4/2020, the phrase "from two years to six years" in the first paragraph was changed to "from four years to eight years" and the phrase "from one year to three years" in the second paragraph was changed to "from two years to four years".
 
-81 The first, second and third sentences of this paragraph have been annulled by the Decision of the Constitutional Court dated 26/10/2023 and numbered E.: 2023/132; K.: 2023/183. It has been stipulated that it shall enter into force four months after the publication of the Decision in the Official Gazette (8/4/2024).
-
-82 By the 11th article of Law No. 6459 dated 11/4/2013, the phrase "or its purpose" in this paragraph has been amended as "in a manner that legitimizes or praises its methods involving coercion, violence or threat, or encourages resorting to these methods".
+81 By the Constitutional Court's Decision dated 26/10/2023 and numbered E.: 2023/132; K.: 2023/183, the first, second and third sentences of this paragraph were annulled. It was ruled that it would enter into force four months after (8/4/2024) the publication of the Decision in the Official Gazette. 82 By Article 11 of Law No. 6459 dated 11/4/2013, the phrase "or its purpose" in this paragraph was changed to "in a manner that will legitimize or praise the methods involving force, violence or threat or will encourage resort to these methods".
 
 Effective remorse
 
-#### Article 221- (1) Founders or managers who disband the organization or ensure the disbandment of the organization through the information they provide, before an investigation is initiated for the crime of establishing an organization for the purpose of committing crimes and before a crime is committed in line with the organization's purpose, shall not be sentenced to punishment.
+#### Article 221- (1) No penalty shall be sentenced for founders or managers who disband the
 
-(2) If an organization member, without participating in the commission of any crime within the framework of the organization's activity, voluntarily reports his withdrawal from the organization to the relevant authorities, he shall not be sentenced to punishment.
+organization or ensure the disbanding of the organization through the information they provide, before an investigation is initiated for the crime of establishing an organization for the purpose of committing crimes and before a crime is committed in line with the organization's purpose.
 
-(3) If an organization member who is captured without participating in the commission of any crime within the framework of the organization's activity, provides information conducive to ensuring the disbandment of the organization or the capture of its members with remorse, he shall not be sentenced to punishment.
+(2) In the event that an organization member voluntarily reports to the relevant authorities that he has left the organization, without participating in the commission of any crime within the framework of the organization's activities, no penalty shall be sentenced for him.
 
-(4) If a person who establishes, manages or is a member of an organization for the purpose of committing crimes, or who, although not a member, commits a crime on behalf of the organization or knowingly and willingly assists the organization, voluntarily surrenders and provides information regarding the crimes committed within the framework of the organization's structure and activity, he shall not be sentenced to punishment for the crime of establishing, managing or being a member of the organization. If the person provides this information after being captured, the penalty to be given for this crime shall be reduced from one-third to three-fourths.83
+(3) In the event that an organization member who is caught without participating in the commission of any crime within the framework of the organization's activities provides information capable of ensuring the disbanding of the organization or the capture of its members by showing remorse, no penalty shall be sentenced for him.
 
-(5) Persons benefiting from effective remorse shall be sentenced to probation measure for one year. The duration of the probation measure may be extended up to three years.
+(4) In the event that a person who establishes, manages or is a member of an organization for the purpose of committing crimes, or who commits a crime on behalf of the organization without being a member, or who knowingly and willingly assists the organization, voluntarily surrenders and provides information about the structure of the organization and the crimes committed within the framework of its activities, no penalty shall be sentenced for him for the crime of establishing, managing or being a member of the organization. In the event that the person provides this information after being caught, a reduction from one-third to three-fourths shall be made in the penalty to be given for him for this crime.83
 
-(6) (Supplement: 6/12/2006 – 5560/8 art.) The effective remorse provisions in this article shall not be applied more than once with respect to a person.
+(5) A supervised release measure shall be sentenced for one year for persons who benefit from effective remorse. The duration of the supervised release measure may be extended up to three years.
+
+(6) (Added: 6/12/2006 – 5560/8 art.) The effective remorse provisions in this article shall not be applied more than once for a person.
 
 Hat and Turkish letters
 
 #### Article 222- (Repealed: 2/3/2014-6529/16 art.)
 
-SIXTH PART
+SIXTH SECTION
 
-Crimes Against Transportation Vehicles or Fixed Platforms Hijacking or detention of transportation vehicles
+Crimes Against Means of Transport or Fixed Platforms Hijacking or detention of means of transport
 
-#### Article 223- (1) A person who prevents a land transport vehicle from moving, stops this vehicle while it is in motion, or takes it to a place other than where it is going, by using force or threat or through another unlawful conduct, shall be punished with imprisonment from one to three years.
+#### Madde 223- (1) Cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla
 
-(2) If the subject of the offense is a sea or railway transport vehicle, imprisonment from two to five years shall be imposed.
+kara ulaşım aracının hareket etmesini engelleyen, bu aracı hareket halinde iken durduran veya gitmekte olduğu yerden başka yere götüren kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
-(3) A person who prevents an air transport vehicle from moving or takes this vehicle to a place other than where it is going, by using force or threat or through another unlawful conduct, shall be punished with imprisonment from five to ten years.
+A person who, by using force or threat or any other unlawful act, prevents a land transport vehicle from moving, stops this vehicle while in motion, or takes it to a place other than where it is going, shall be punished with imprisonment from one year to three years.
 
-83 Following the phrase "being a member of the organization" in this paragraph, the phrase "or committing a crime on behalf of the organization without being a member or knowingly and willingly aiding the organization" was added by Article 26 of Law No. 5377 dated 29/6/2005.
+(2) Suçun konusunun deniz veya demiryolu ulaşım aracı olması halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
 
-(4) A separate punishment shall be imposed for the restriction of the liberty of persons during the commission of these offenses.
+(2) If the subject of the crime is a sea or railway transport vehicle, imprisonment from two years to five years shall be imposed.
 
-(5) If aggravated forms of the offense of intentional injury occur due to the result during the commission of these offenses, the provisions regarding the offense of intentional injury shall also be applied. Seizure of fixed platforms on the continental shelf or in the exclusive economic zone
+(3) Cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla hava ulaşım aracının hareket etmesini engelleyen veya bu aracı gitmekte olduğu yerden başka yere götüren kişi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır.
 
-#### Article 224- (1) A person who seizes, captures or takes control of a fixed platform established on the continental shelf or in the exclusive economic zone by using force or threat or through another unlawful conduct, shall be punished with imprisonment from five to fifteen years.
+(3) A person who, by using force or threat or any other unlawful act, prevents an air transport vehicle from moving or takes this vehicle to a place other than where it is going, shall be punished with imprisonment from five years to ten years.
 
-(2) A separate punishment shall be imposed for the restriction of the liberty of persons during the commission of this offense.
+83 Bu fıkrada geçen "örgüte üye olan" ibaresinden sonra gelmek üzere, 29/6/2005 tarihli ve 5377 sayılı Kanunun 26 ncı maddesiyle "ya da üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek ve isteyerek yardım eden" ibaresi eklenmiştir.
 
-(3) If aggravated forms of the offense of intentional injury occur due to the result during the commission of this offense, the provisions regarding the offense of intentional injury shall also be applied.
+83 Following the phrase "who is a member of the organization" in this paragraph, the phrase "or who, although not a member, commits a crime on behalf of the organization or knowingly and willingly aids the organization" has been added by Article 26 of Law No. 5377 dated 29/6/2005.
+
+(4) Bu suçların işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
+
+(4) A separate penalty shall be imposed for the restriction of liberty of persons during the commission of these crimes.
+
+(5) Bu suçların işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır. Kıt'a sahanlığında veya münhasır ekonomik bölgedeki sabit platformların işgali
+
+(5) If aggravated forms of the crime of intentional injury due to its consequence occur during the commission of these crimes, the provisions relating to the crime of intentional injury shall be applied separately. Occupation of fixed platforms on the continental shelf or in the exclusive economic zone
+
+#### Madde 224- (1) Kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit
+
+bir platformu cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla ele geçiren, zapteden veya kontrolü altına alan kişi, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+
+#### Madde 224- (1) A person who, by using force or threat or any other unlawful act,
+
+seizes, captures or takes control of a fixed platform established on the continental shelf or in the exclusive economic zone, shall be punished with imprisonment from five years to fifteen years.
+
+(2) Bu suçun işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
+
+(2) A separate penalty shall be imposed for the restriction of liberty of persons during the commission of this crime.
+
+(3) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+
+(3) If aggravated forms of the crime of intentional injury due to its consequence occur during the commission of this crime, the provisions relating to the crime of intentional injury shall be applied separately.
+
+YEDİNCİ BÖLÜM
 
 SEVENTH CHAPTER
 
-Offenses Against Public Morality
+Genel Ahlaka Karşı Suçlar
+
+Crimes Against Public Morality
+
+Hayasızca hareketler
 
 Obscene acts
 
-#### Article 225- (1) A person who engages in sexual intercourse publicly or commits exhibitionism shall be punished with imprisonment from six months to one year.
+#### Madde 225- (1) Alenen cinsel ilişkide bulunan veya teşhircilik yapan kişi, altı aydan
+
+bir yıla kadar hapis cezası ile cezalandırılır.
+
+#### Madde 225- (1) A person who engages in sexual intercourse publicly or commits
+
+exhibitionism shall be punished with imprisonment from six months to one year.
+
+Müstehcenlik
 
 Obscenity
 
-#### Article 226- (1) a) Giving products containing obscene images, writings or words to a child, or showing, reading, having read or having listened to their content,
+#### Madde 226- (1) a) Bir çocuğa müstehcen görüntü, yazı veya sözleri içeren ürünleri
 
-b) Showing their content in places where children can enter or see, or publicly, displaying them in a visible manner, reading, having read, saying, having said,
+veren ya da bunların içeriğini gösteren, okuyan, okutan veya dinleten,
 
-c) Offering these products for sale or rent in a manner that their content can be understood,
+#### Madde 226- (1) a) Who gives products containing obscene images, writings or words to
 
-d) Offering for sale, selling or renting these products outside shopping places designated for their sale,
+a child or shows, reads, has read or has listened to their content,
 
-e) Giving or distributing these products free of charge alongside or in connection with the sale of other goods or services,
+b) Bunların içeriklerini çocukların girebileceği veya görebileceği yerlerde ya da alenen gösteren, görülebilecek şekilde sergileyen, okuyan, okutan, söyleyen, söyleten,
 
-f) Advertising these products, The person shall be punished with imprisonment from six months to two years and judicial fine.
+b) Who shows their content in places where children can enter or see, or publicly, displays them in a visible manner, reads, has read, says, has said,
 
-(2) A person who publishes obscene images, writings or words through press and broadcasting or mediates their publication shall be punished with imprisonment from six months to three years and judicial fine up to five thousand days.
+c) Bu ürünleri, içeriğine vakıf olunabilecek şekilde satışa veya kiraya arz eden,
 
-(3) A person who uses children, representative child images or persons appearing as children in the production of products containing obscene images, writings or words shall be punished with imprisonment from five to ten years and judicial fine up to five thousand days. A person who brings these products into the country, reproduces, offers for sale, sells, transports, stores, exports, possesses or makes available for the use of others shall be punished with imprisonment from two to five years and judicial fine up to five thousand days.84
+c) Who offers these products for sale or rent in a manner that their content can be known,
 
-(4) A person who produces, brings into the country, offers for sale, sells, transports, stores, makes available for the use of others or possesses products containing writings, sounds or images relating to sexual conduct performed using violence, with animals, on a dead human body or in an unnatural manner shall be punished with imprisonment from one to four years and judicial fine up to five thousand days.
+d) Bu ürünleri, bunların satışına mahsus alışveriş yerleri dışında, satışa arz eden, satan veya kiraya veren,
 
-(5) A person who publishes or mediates the publication of the content of the products in the third and fourth paragraphs through press and broadcasting or enables children to see, hear or read them shall be punished with imprisonment from six to ten years and judicial fine up to five thousand days.
+d) Who offers these products for sale, sells or rents outside of shopping places designated for their sale,
 
-(6) For these offenses, security measures specific to them shall be imposed on legal entities.
+e) Bu ürünleri, sair mal veya hizmet satışları yanında veya dolayısıyla bedelsiz olarak veren veya dağıtan,
 
-(7) The provisions of this article shall not be applied to scientific works and, except for the third paragraph and provided that access by children is prevented, to works having artistic and literary value. Prostitution
+e) Who gives or distributes these products free of charge in connection with or alongside the sale of other goods or services,
 
-#### Article 227- (1) A person who incites a child to prostitution, facilitates this, procures or harbors for this purpose, or mediates the prostitution of a child shall be punished with imprisonment from four to ten years and judicial fine up to five thousand days. Preparatory acts directed to the commission of this offense shall also be punished as a completed offense.
+f) Bu ürünlerin reklamını yapan, Kişi, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.
 
-(2) A person who incites someone to prostitution, facilitates this, or mediates for prostitution or provides a place shall be punished with imprisonment from two to four years and judicial fine up to three thousand days. Providing livelihood partially or completely by benefiting from the earnings of a person driven to prostitution shall be deemed incitement to prostitution.
+f) Who advertises these products, Shall be punished with imprisonment from six months to two years and a judicial fine.
 
-(3) (Repealed: 6/12/2006 – 5560/45 art.; Reorganized: 24/11/2016-6763/18 art.) A person who gives, distributes or disseminates products containing images, writings and words prepared for the purpose of facilitating prostitution or mediating for prostitution shall be punished with imprisonment from one to three years and judicial fine from two hundred to two thousand days.
+(2) Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
-(4) The penalty to be imposed according to the above paragraphs shall be increased from one half to two times for a person who leads someone to prostitution or causes them to engage in prostitution by using force or threat, by fraud or by taking advantage of their helplessness.
+(2) A person who publishes obscene images, writings or words through press and publication or mediates their publication shall be punished with imprisonment from six months to three years and a judicial fine up to five thousand days.
 
-(5) If the offenses defined in the above paragraphs are committed by a spouse, ascendant, ascendant by affinity, sibling, adopter, guardian, educator, teacher, caregiver, or other persons having an obligation of protection and supervision, or by abusing the influence provided by public duty or service relationship,
+(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.84
+
+(3) A person who uses children, representative images of children or persons appearing as children in the production of products containing obscene images, writings or words shall be punished with imprisonment from five years to ten years and a judicial fine up to five thousand days. A person who brings these products into the country, reproduces, offers for sale, sells, transports, stores, exports, possesses or makes available for use by others shall be punished with imprisonment from two years to five years and a judicial fine up to five thousand days.84
+
+(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+
+(4) A person who produces, brings into the country, offers for sale, sells, transports, stores, makes available for use by others or possesses products containing writings, sounds or images relating to sexual acts committed by using force, with animals, on a dead human body or in an unnatural manner shall be punished with imprisonment from one year to four years and a judicial fine up to five thousand days.
+
+(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+
+(5) A person who publishes the content of the products in the third and fourth paragraphs through press and publication or mediates their publication or causes children to see, hear or read them shall be punished with imprisonment from six years to ten years and a judicial fine up to five thousand days.
+
+(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+
+(6) For these crimes, security measures specific to legal persons shall be imposed against legal persons.
+
+(7) Bu madde hükümleri, bilimsel eserlerle; üçüncü fıkra hariç olmak ve çocuklara ulaşması engellenmek koşuluyla, sanatsal ve edebi değeri olan eserler hakkında uygulanmaz. Fuhuş
+
+(7) The provisions of this article shall not apply to scientific works; except for the third paragraph and provided that access by children is prevented, to works having artistic and literary value. Prostitution
+
+#### Madde 227- (1) Çocuğu fuhşa teşvik eden, bunun yolunu kolaylaştıran, bu maksatla
+
+tedarik eden veya barındıran ya da çocuğun fuhşuna aracılık eden kişi, dört yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu suçun işlenişine yönelik hazırlık hareketleri de tamamlanmış suç gibi cezalandırılır.
+
+#### Madde 227- (1) A person who encourages a child to prostitution, facilitates it, procures
+
+or harbors for this purpose, or mediates the child's prostitution shall be punished with imprisonment from four years to ten years and a judicial fine up to five thousand days. Preparatory acts directed at the commission of this crime shall also be punished as a completed crime.
+
+(2) Bir kimseyi fuhşa teşvik eden, bunun yolunu kolaylaştıran ya da fuhuş için aracılık eden veya yer temin eden kişi, iki yıldan dört yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılır. Fuhşa sürüklenen kişinin kazancından yararlanılarak kısmen veya tamamen geçimin sağlanması, fuhşa teşvik sayılır.
+
+(2) A person who encourages someone to prostitution, facilitates it, or mediates for prostitution or provides a place shall be punished with imprisonment from two years to four years and a judicial fine up to three thousand days. Obtaining livelihood partially or completely by benefiting from the earnings of the person driven to prostitution shall be considered as encouragement to prostitution.
+
+(3) (Mülga: 6/12/2006 – 5560/45 md.; Yeniden düzenleme: 24/11/2016-6763/18 md.) Fuhşu kolaylaştırmak veya fuhşa aracılık etmek amacıyla hazırlanmış görüntü, yazı ve sözleri içeren ürünleri veren, dağıtan veya yayan kişi bir yıldan üç yıla kadar hapis ve iki yüz günden iki bin güne kadar adli para cezası ile cezalandırılır.
+
+(3) (Mülga: 6/12/2006 – 5560/45 md.; Yeniden düzenleme: 24/11/2016-6763/18 md.) A person who gives, distributes or disseminates products containing images, writings and words prepared for the purpose of facilitating prostitution or mediating prostitution shall be punished with imprisonment from one year to three years and a judicial fine from two hundred days to two thousand days.
+
+(4) Cebir veya tehdit kullanarak, hile ile ya da çaresizliğinden yararlanarak bir kimseyi fuhşa sevk eden veya fuhuş yapmasını sağlayan kişi hakkında yukarıdaki fıkralara göre verilecek ceza yarısından iki katına kadar artırılır.
+
+(4) The penalty to be imposed according to the above paragraphs shall be increased from one half to two times for a person who drives someone to prostitution or causes them to engage in prostitution by using force or threat, by fraud or by exploiting their helplessness.
+
+(5) Yukarıdaki fıkralarda tanımlanan suçların eş, üstsoy, kayın üstsoy, kardeş, evlat edinen, vasi, eğitici, öğretici, bakıcı, koruma ve gözetim yükümlülüğü bulunan diğer kişiler tarafından ya da kamu görevi veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak
+
+(5) If the crimes defined in the above paragraphs are committed by a spouse, ascendant, ascendant by marriage, sibling, adoptive parent, guardian, educator, teacher, caretaker, other persons having the obligation of protection and supervision, or by abusing the influence provided by public duty or service relationship,
+
+suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
 the penalty to be imposed shall be increased by one half.
 
-(6) If these offenses are committed within the framework of an organization established for the purpose of committing crimes, the penalty to be imposed according to the above paragraphs shall be increased by one half.
+(6) Bu suçların, suç işlemek amacıyla teşkil edilmiş örgüt faaliyeti çerçevesinde işlenmesi halinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
 
-(7) For these offenses, security measures specific to them shall be imposed on legal entities.
+(6) If these crimes are committed within the framework of an organization established for the purpose of committing crimes, the penalty to be imposed according to the above paragraphs shall be increased by one half.
+
+(7) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+
+(7) For these crimes, security measures specific to legal persons shall be imposed against legal persons.
+
+(8) Fuhşa sürüklenen kişi, tedaviye veya psikolojik terapiye tâbi tutulabilir.85
 
 (8) A person driven to prostitution may be subjected to treatment or psychological therapy.85
 
+Kumar oynanması için yer ve imkan sağlama
+
 Providing place and opportunity for gambling
 
-#### Article 228- (1) A person who provides place and opportunity for gambling shall be punished with imprisonment from one to three years and judicial fine of not less than two hundred days.86
+#### Madde 228- (1) Kumar oynanması için yer ve imkan sağlayan kişi, bir yıldan üç yıla
 
-(2) If place and opportunity are provided for children to gamble, the penalty to be imposed shall be increased by one time.
+kadar hapis ve iki yüz günden aşağı olmamak üzere adlî para cezası ile cezalandırılır.86
 
-(3) (Added: 15/8/2017-KHK-694/139 art.; Accepted as is: 1/2/2018-7078/134 art.)
+#### Madde 228- (1) A person who provides place and opportunity for gambling shall be
 
-If the offense is committed by using information systems, imprisonment from three to five years and judicial fine from one thousand to ten thousand days shall be imposed.
+punished with imprisonment from one year to three years and a judicial fine of not less than two hundred days.86
 
-(4) (Added: 15/8/2017-KHK-694/139 art.; Accepted as is: 1/2/2018-7078/134 art.) If the offense is committed within the framework of an organization's activity, the penalty to be imposed shall be increased by one half.
+(2) Çocukların kumar oynaması için yer ve imkan sağlanması halinde, verilecek ceza bir katı oranında artırılır.
 
-(5) For this offense, security measures specific to them shall be imposed on legal entities.87
+(2) If place and opportunity are provided for children to gamble, the penalty to be imposed shall be increased by one fold.
 
-(6) In the application of the Penal Code, gambling means games carried out for the purpose of gain and in which profit and loss depend on chance.(84)
+(3) (Ek: 15/8/2017-KHK-694/139 md.; Aynen kabul: 1/2/2018-7078/134 md.)
+
+(3) (Ek: 15/8/2017-KHK-694/139 md.; Aynen kabul: 1/2/2018-7078/134 md.)
+
+Suçun bilişim sistemlerinin kullanılması suretiyle işlenmesi halinde üç yıldan beş yıla kadar hapis ve bin günden onbin güne kadar adlî para cezasına hükmolunur.
+
+If the crime is committed through the use of information systems, imprisonment from three years to five years and a judicial fine from one thousand days to ten thousand days shall be imposed.
+
+(4) (Ek: 15/8/2017-KHK-694/139 md.; Aynen kabul: 1/2/2018-7078/134 md.) Suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+
+(4) (Ek: 15/8/2017-KHK-694/139 md.; Aynen kabul: 1/2/2018-7078/134 md.) If the crime is committed within the framework of an organization's activities, the penalty to be imposed shall be increased by one half.
+
+(5) Bu suçtan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.87
+
+(5) For this crime, security measures specific to legal persons shall be imposed against legal persons.87
+
+(6) Ceza Kanununun uygulanmasında kumar, kazanç amacıyla icra edilen ve kar ve zararın talihe bağlı olduğu oyunlardır.(84)
+
+(6) In the application of the Criminal Code, gambling is games conducted for the purpose of gain and in which profit and loss depend on chance.(84)
+
+Dilencilik
 
 Begging
 
-#### Article 229- (1) A person who uses children or persons unable to manage themselves physically or mentally as instruments in begging shall be punished with imprisonment from one to three years.
+#### Article 229- (1) A person who uses children or persons who are unable to manage themselves physically or mentally
 
-(2) If this crime is committed by blood or in-law relatives up to and including the third degree or by a spouse, the penalty to be imposed shall be increased by half.
+as instruments in begging shall be punished with imprisonment from one year to three years.
+
+(2) If this crime is committed by blood or in-law relatives up to and including the third degree or by the spouse, the penalty to be imposed shall be increased by half.
 
 (3) If this crime is committed within the framework of organizational activity, the penalty to be imposed shall be increased by one fold.
 
-85 The phrase "shall be subjected to treatment or therapy" in this paragraph has been amended to "may be subjected to treatment or psychological therapy" by Article 9 of Law No. 5560 dated 6/12/2006 and incorporated into the text.
+85 The phrase "shall be subjected to treatment or therapy" in this paragraph has been amended as "may be subjected to treatment or psychological therapy" by Article 9 of Law No. 5560 dated 6/12/2006 and incorporated into the text.
 
-86 By Article 19 of Law No. 6763 dated 24/11/2016, the phrase "imprisonment up to one year and" in this paragraph has been amended to "imprisonment from one to three years and not less than two hundred days".
+86 By Article 19 of Law No. 6763 dated 24/11/2016, the phrase "imprisonment for up to one year and" in this paragraph has been amended as "imprisonment from one year to three years and not less than two hundred days."
 
-87 By Article 139 of Decree Law No. 694 dated 15/8/2017, paragraphs numbered (3) and (4) were added to Article 228 to follow the second paragraph and other paragraphs were renumbered accordingly, later this provision was adopted as is by Article 134 of Law No. 7078 dated 1/2/2018 and became law.
+87 By Article 139 of Decree Law No. 694 dated 15/8/2017, paragraphs numbered (3) and (4) were added to Article 228 to follow the second paragraph and other paragraphs were renumbered accordingly, later this provision was adopted as is by Article 134 of Law No. 7078 dated 1/2/2018 and enacted into law.
 
 EIGHTH CHAPTER
 
@@ -2729,178 +2983,172 @@ Crimes Against Family Order
 
 Multiple marriage, fraudulent marriage, religious ceremony
 
-#### Article 230- (1) A person who, despite being married, performs a marriage procedure with another person shall be punished with imprisonment from six months to two years.
+#### Article 230- (1) A person who, despite being married, performs a marriage procedure with another
 
-(2) A person who, although not married himself/herself, performs a marriage procedure with a person whom he/she knows to be married shall also be punished in accordance with the above paragraph.
+shall be punished with imprisonment from six months to two years.
 
-(3) A person who performs a marriage procedure with another person by concealing his/her true identity shall be punished with imprisonment from three months to one year.
+(2) A person who, though not married themselves, performs a marriage procedure with a person they know to be married shall also be punished according to the provision of the above paragraph.
 
-(4) For the crimes defined in the above paragraphs, the statute of limitations shall begin to run from the date on which the decision annulling the marriage becomes final.
+(3) A person who performs a marriage procedure with another by concealing their true identity shall be punished with imprisonment from three months to one year.
 
-(5) (Repealed: By the Constitutional Court's Decision dated 27/5/2015 and numbered E.: 2014/36, K.: 2015/51.)
+(4) The statute of limitations for crimes defined in the above paragraphs begins to run from the date the decision to annul the marriage becomes final.
 
-(6) (Repealed: By the Constitutional Court's Decision dated 27/5/2015 and numbered E.: 2014/36, K.: 2015/51.)
+(5) (Annulled: By the Constitutional Court's Decision dated 27/5/2015 and numbered E.: 2014/36, K.: 2015/51.)
 
-Altering a child's lineage
+(6) (Annulled: By the Constitutional Court's Decision dated 27/5/2015 and numbered E.: 2014/36, K.: 2015/51.)
 
-#### Article 231- (1) A person who alters or conceals a child's lineage shall be punished with imprisonment from one to three years.
+Changing the lineage of a child
 
-(2) A person who, by acting contrary to the duty of care, causes a child in a health institution to be confused with another child shall be punished with imprisonment up to one year. Maltreatment
+#### Article 231- (1) A person who changes or conceals the lineage of a child
 
-#### Article 232- (1) A person who maltreats one of the persons living together in the same dwelling shall be punished with imprisonment from two months to one year.
+shall be punished with imprisonment from one year to three years.
 
-(2) A person who abuses the disciplinary authority arising from the right of discipline over a person under his/her administration or whom he/she is obliged to raise, educate, care for, protect or teach a profession or craft shall be punished with imprisonment up to one year. Violation of obligation arising from family law
+(2) A person who, by acting contrary to the duty of care, causes a child in a healthcare institution to be mixed up with another child shall be punished with imprisonment for up to one year. Ill-treatment
 
-#### Article 233- (1) A person who fails to fulfill the obligation of care, education or support arising from family law shall be punished, upon complaint, with imprisonment up to one year.
+#### Article 232- (1) A person who ill-treats one of the persons
 
-(2) A person who abandons his wife whom he knows to be pregnant, or an unmarried woman with whom he lives continuously and whom he knows to have become pregnant by him, in a helpless condition shall be punished with imprisonment from three months to one year.
+with whom they live together in the same dwelling shall be punished with imprisonment from two months to one year.
 
-(3) A mother or father who, even if parental rights have been removed, seriously endangers the morals, security and health of his/her children due to material and moral lack of care as a result of habitual drunkenness, use of narcotic or stimulant substances or degrading attitudes and behaviors, shall be punished with imprisonment from three months to one year.
+(2) A person who abuses the disciplinary authority arising from the right to discipline they possess over a person who is under their administration or whom they are obliged to raise, educate, care for, protect or teach a profession or art shall be punished with imprisonment for up to one year. Violation of obligation arising from family law
+
+#### Article 233- (1) A person who fails to fulfill the obligation of care, education or support
+
+arising from family law shall be punished, upon complaint, with imprisonment for up to one year.
+
+(2) A person who abandons in a helpless situation their spouse whom they know to be pregnant or an unmarried woman whom they know to be pregnant by them and with whom they permanently live together shall be punished with imprisonment from three months to one year.
+
+(3) A mother or father who, even if their parental rights have been removed, seriously endangers the morals, security and health of their children due to material and moral lack of care as a result of habitual drunkenness, use of narcotics or stimulants or dishonorable attitudes and behaviors shall be punished with imprisonment from three months to one year.
 
 Abduction and detention of a child
 
-#### Article 234- (1) If a mother or father whose parental authority has been removed or a blood relative up to and including the third degree abducts or detains a child who has not completed the age of sixteen from the side of the guardian, trustee or person under whose care and supervision he/she is, without using force or threat, imprisonment from three months to one year shall be imposed.
+#### Article 234- (1) If a mother or father whose parental authority has been removed or a blood relative
 
-(2) If the act is committed by using force or threat, or if the child has not yet completed the age of twelve, the penalty shall be increased by one fold.
+up to and including the third degree abducts or detains a child who has not yet reached the age of sixteen from the guardian, custodian or the person under whose care and supervision they are, without using force or threat, they shall be sentenced to imprisonment from three months to one year.
 
-(3) (Added: 6/12/2006 – 5560/10 art.) A person who keeps with him/her, even with his/her consent, a child who has left home without the knowledge or consent of his/her legal representative, without informing his/her family or the competent authorities of the situation, shall be punished, upon complaint, with imprisonment from three months to one year.
+(2) If the act is committed by using force or threat or if the child has not yet reached the age of twelve, the penalty shall be increased by one fold.
+
+(3) (Added: 6/12/2006 – 5560/10 art.) A person who keeps with them, even with their consent, a child who has left home without the knowledge or consent of their legal representative, without informing the family or competent authorities of the situation, shall be punished, upon complaint, with imprisonment from three months to one year.
 
 NINTH CHAPTER
 
 Crimes Related to Economy, Industry and Trade
 
-Rigging a tender
+Rigging of bids
 
 #### Article 235
 
-(1) (Amended: 11/4/2013-6459/12 art.) A person who rigs tenders related to the purchase or sale of goods or services or leases made on behalf of public institutions or organizations, or construction tenders, shall be punished with imprisonment from three to seven years.
+(1) (Amended: 11/4/2013-6459/12 art.) A person who rigs bids relating to the purchase or sale of goods or services or leases made on behalf of public institutions or organizations, as well as construction bids, shall be punished with imprisonment from three years to seven years.
 
-(2) A tender shall be deemed to have been rigged in the following cases:
+(2) In the following cases, a bid shall be deemed to have been rigged:
 
 - a) By fraudulent conduct;
-  - 1. Preventing persons who have the qualification or conditions to participate in the tender from participating in the tender or in the transactions in the tender process,
-  - 2. Ensuring the participation of persons who do not have the qualification or conditions to participate in the tender,
-  - 3. Excluding the goods offered from evaluation on the grounds that they do not possess the qualities specified in the specifications, although they do possess them,
-  - 4. Including the goods offered in the evaluation on the grounds that they possess the qualities specified in the specifications, although they do not possess them.
-- b) Enabling others to access information related to bids that is to be kept confidential according to tender legislation or specifications.
-- c) Preventing persons who have the qualification or conditions to participate in the tender from participating in the tender or in the transactions in the tender process by using force or threat or by other unlawful conduct.
-- d) Persons who wish to participate in the tender or who participate in it make open or covert agreements among themselves to influence the tender conditions and especially the price.
-  - (3) (Amended: 11/4/2013-6459/12 art.) If the crime of rigging a tender;
-- a) Is committed by using force or threat, the lower limit of the basic penalty cannot be less than five years. However, if the aggravated circumstances of the crime of intentional injury or threat requiring heavier punishment occur, a penalty shall also be imposed for these crimes.
-- b) Has been committed without any damage occurring to the relevant public institution or organization, except for the cases specified in subparagraph (a) of this paragraph, the offender shall be sentenced to imprisonment from one to three years.
-  - (4) Officials who obtain benefits from rigging a tender shall also be punished separately according to the relevant crime provision for this reason.
-  - (5) The provisions of the above paragraphs shall also apply in cases of rigging auctions or tenders made through public institutions or organizations, or rigging the purchase or sale of goods or services or leases made on behalf of professional organizations having the status of public institutions, companies established with the participation of public institutions or organizations or professional organizations having the status of public institutions, foundations operating within them, associations or cooperatives working for the public benefit.
+  - 1. Preventing persons who have the eligibility or meet the conditions for participation in the bid from participating in the bid or in the transactions during the bidding process,
+  - 2. Enabling persons who do not have the eligibility or meet the conditions for participation in the bid to participate in the bid,
+  - 3. Excluding the offered goods from evaluation on the grounds that they do not possess the qualities specified in the specifications, even though they do possess them,
+  - 4. Including in the evaluation the offered goods on the grounds that they possess the qualities specified in the specifications, even though they do not possess them.
+- b) Enabling others to access information related to bids that must be kept confidential according to tender legislation or specifications.
+- c) Preventing persons who have the eligibility or meet the conditions for participation in the bid from participating in the bid or in the transactions during the bidding process by using force or threat or other unlawful conduct.
+- d) Persons who wish to participate or participate in the bid making overt or covert agreements among themselves to influence the tender conditions and especially the price.
+  - (3) (Amended: 11/4/2013-6459/12 art.) For the crime of rigging of bids;
+- a) If committed by using force or threat, the lower limit of the basic penalty cannot be less than five years. However, in case the qualified forms of the crime of intentional injury or threat requiring a heavier penalty are realized, a penalty shall also be imposed separately for these crimes.
+- b) If its commission has not resulted in any damage to the relevant public institution or organization, except for the cases specified in subparagraph (a) of this paragraph, the perpetrator shall be sentenced to imprisonment from one year to three years.
+  - (4) Officials who obtain benefit by reason of rigging of bids shall also be punished accordingly under the relevant crime provision.
+  - (5) The provisions of the above paragraphs shall also apply in case of rigging of auctions or tenders conducted through public institutions or organizations, as well as the purchase or sale of goods or services or leases made on behalf of professional organizations having the nature of public institutions, companies established with the participation of public institutions or organizations or professional organizations having the nature of public institutions, foundations operating within them, associations working for the public benefit or cooperatives.
 
-Rigging the performance of an obligation
+Rigging of performance of obligation
 
-#### Article 236- (1) A person who sabotages the performance of an obligation undertaken towards public
+#### Article 236- (1) A person who disrupts the performance of an obligation undertaken towards public institutions or organizations, professional organizations having the status of public institutions, companies established with their participation, foundations operating within them, associations or cooperatives working for the public benefit shall be punished with imprisonment from three to seven years.
 
-institutions or organizations, professional organizations having the status of public institutions, companies established with their participation, foundations operating within them, associations or cooperatives working for public benefit shall be punished by imprisonment from three to seven years.
+(2) If the following acts are committed fraudulently, they shall be deemed to have disrupted the performance of the obligation:
 
-(2) In the event that the following acts are committed fraudulently, the performance of the obligation shall be deemed to have been sabotaged:
+- a) Delivery or acceptance of goods other than those whose specifications are stated in the tender decision or contract.
+- b) Delivery or acceptance of goods in an amount less than that specified in the tender decision or contract.
+- c) Acceptance of an obligation as if performed on time despite not being performed within the period specified in the tender decision or contract.
+- d) In construction tenders, acceptance of a work or material used despite not conforming to the conditions, quantity or qualities specified in the specifications or contract.
+- e) Acceptance of an obligation of service nature as if provided despite not being provided or being provided incompletely according to the conditions specified in the tender decision or contract.
+  - (3) Officials who obtain a benefit by disrupting the performance of an obligation shall also be punished according to the relevant criminal provision on this account.
 
-- a) Delivery or acceptance of goods other than the goods whose specifications are stated in the tender decision or contract.
-- b) Delivery or acceptance of goods in quantities less than those specified in the tender decision or contract.
-- c) Acceptance as if the obligation has been performed on time although it has not been performed within the period specified in the tender decision or contract.
-- d) Acceptance of the work or the materials used in construction tenders although they do not comply with the conditions, quantity or qualifications determined in the specifications or contract.
-- e) Acceptance as if the service obligation has been provided although it has not been provided or has been provided incompletely according to the conditions specified in the tender decision or contract.
-  - (3) Officials who obtain benefit from sabotaging the performance of the obligation shall also be punished for this reason according to the relevant criminal provision.
+Influencing prices88
 
-Affecting prices88
+#### Article 237- (1) A person who spreads false news or information or resorts to other fraudulent means in a manner and with the purpose of causing fluctuations in workers' wages or the values of food or goods shall be punished with imprisonment from one to three years and a judicial fine.
 
-#### Article 237- (1) A person who disseminates false news or rumors or resorts to other fraudulent
+(2) If the values of food or goods or workers' wages fluctuate as a result of the act, the penalty shall be increased by half.
 
-means in such a manner and with the intent to cause an increase or decrease in the wages of workers or the values of foodstuffs or goods shall be sentenced to imprisonment from one to three years and a judicial fine.
+(3) If the perpetrator is a licensed broker or stock exchange broker, the penalty shall additionally be increased by half. Causing the absence of things necessary for the public
 
-(2) If the values of foodstuffs or goods or the wages of workers increase or decrease as a result of the act, the penalty shall be increased by half.
+#### Article 238- (1) A person who, by failing to perform the work undertaken, causes the disappearance or significant reduction of goods or food necessary for public institutions and organizations or public service or the prevention of a general disaster shall be punished with imprisonment from one to three years and a judicial fine of up to one thousand days.
 
-(3) If the perpetrator is a licensed broker or stock exchange broker, the penalty shall additionally be increased by half. Causing scarcity of things necessary for the public
-
-#### Article 238- (1) A person who, by failing to fulfill the work he has undertaken, causes the disappearance
-
-or significant reduction of goods or foodstuffs necessary for public institutions and organizations or for public service or for the prevention of a general disaster shall be sentenced to imprisonment from one to three years and a judicial fine of up to one thousand days.
-
-88 By Article 19 of Law No. 7413 dated 23/6/2022, in the first paragraph of this article, the phrase "from three months to two years" was amended to "from one year to three years", in the second paragraph, the phrase "one third" was amended to "half" and in the third paragraph, the phrase "one eighth" was amended to "half". Disclosure of information or documents of the nature of commercial secret, banking secret or customer secret
+88 By Article 19 of Law No. 7413 dated 23/6/2022, the phrase "from three months to two years" in the first paragraph of this article was amended as "from one year to three years", the phrase "one third" in the second paragraph as "half" and the phrase "one eighth" in the third paragraph as "half". Disclosure of information or documents of a commercial secret, banking secret or customer secret nature
 
 #### Article 239
 
-(1) A person who gives or discloses information or documents of the nature of commercial secret, banking secret or customer secret, of which he has knowledge due to his capacity or duty, profession or art, to unauthorized persons shall be punished, upon complaint, by imprisonment from one to three years and a judicial fine of up to five thousand days. Giving or disclosing such information or documents to unauthorized persons by persons who have obtained them unlawfully shall also be punished according to this paragraph.
+(1) A person who gives or discloses to unauthorized persons information or documents of a commercial secret, banking secret or customer secret nature of which they are aware by virtue of their status or duty, profession or craft shall, upon complaint, be punished with imprisonment from one to three years and a judicial fine of up to five thousand days. If such information or documents are given or disclosed to unauthorized persons by persons who have obtained them by unlawful means, a penalty shall also be imposed according to this paragraph.
 
 (2) The provisions of the first paragraph shall also apply to information relating to scientific discoveries and inventions or industrial applications.
 
-(3) If these secrets are disclosed to a foreigner not residing in Turkey or to his officials, the penalty to be imposed on the perpetrator shall be increased by one third. In this case, the complaint requirement shall not be sought.
+(3) If these secrets are disclosed to a foreigner not residing in Turkey or to their officials, the penalty to be imposed on the perpetrator shall be increased by one third. In this case, the condition of complaint shall not be required.
 
-(4) A person who compels a person to disclose information or documents covered by this article by using force or threat shall be punished by imprisonment from three to seven years. Refusal to sell goods or services89
+(4) A person who compels someone to disclose information or documents falling within the scope of this article by using force or threat shall be punished with imprisonment from three to seven years. Avoidance of sale of goods or services89
 
-#### Article 240- (1) A person who causes an urgent need for the public to arise by refraining from selling a
-
-certain good or service shall be punished by imprisonment from one to three years.
+#### Article 240- (1) A person who causes an urgent need for the public to arise by avoiding the sale of a certain good or service shall be punished with imprisonment from one to three years.
 
 Usury
 
-#### Article 241- (1) A person who lends money to another person with the aim of obtaining profit shall be
+#### Article 241- (1) A person who lends money to another with the aim of obtaining profit shall be punished with imprisonment from two to six years and a judicial fine from five hundred to five thousand days.90
 
-punished by imprisonment from two to six years and a judicial fine from five hundred to five thousand days.90
-
-(2) (Added:14/4/2020-7242/14 art.) In the event that the offense is committed within the framework of an organization's activities, the penalty to be imposed shall be increased by one fold.
+(2) (Added:14/4/2020-7242/14 art.) If the crime is committed within the framework of an organization's activity, the penalty to be imposed shall be increased by one fold.
 
 Application of security measures regarding legal entities
 
-#### Article 242- (1) Security measures specific to legal entities in whose favor unlawful
-
-benefits are obtained through the commission of offenses contained in this chapter shall be imposed.
+#### Article 242- (1) Security measures specific to legal entities shall be imposed on legal entities in whose favor unlawful benefit is obtained through the commission of crimes contained in this chapter.
 
 TENTH CHAPTER
 
-Offenses in the Field of Information Technology
+Crimes in the Field of Information Technology
 
 Entering an information system
 
-#### Article 243- (1) A person who unlawfully enters all or part of an information system
+#### Article 243- (1) A person who unlawfully enters all or part of an information system or continues to remain there shall be punished with imprisonment of up to one year or a judicial fine.91
 
-or continues to remain there shall be sentenced to imprisonment of up to one year or a judicial fine.91
+89 By Article 20 of Law No. 7413 dated 23/6/2022, the phrase "from six months to two years" in this article was amended as "from one to three years".
 
-89 By Article 20 of Law No. 7413 dated 23/6/2022, the phrase "from six months to two years" in this article was amended to "from one to three years".
+90 By Article 14 of Law No. 7242 dated 14/4/2020, the phrase "imprisonment of up to five years and" in this paragraph was amended as "imprisonment of up to six years and from five hundred days".
 
-90 By Article 14 of Law No. 7242 dated 14/4/2020, the phrase "imprisonment of up to five years and" in this paragraph was amended to "imprisonment of up to six years and from five hundred days".
+91 By Article 30 of Law No. 6698 dated 24/3/2016, the phrase "and" in this paragraph was amended as "or".
 
-91 By Article 30 of Law No. 6698 dated 24/3/2016, the phrase "and" in this paragraph was amended to "or".
+(2) If the acts defined in the above paragraph are committed in respect of systems that can be used for a fee, the penalty to be imposed may be reduced by up to half.
 
-(2) If the acts defined in the above paragraph are committed in respect of systems that can be used against payment, the penalty to be imposed may be reduced by up to half.
+(3) If as a result of this act the data contained in the system is destroyed or altered, imprisonment from six months to two years shall be imposed.
 
-(3) If the data contained in the system is destroyed or altered as a result of this act, imprisonment from six months to two years shall be imposed.
+(4) (Added: 24/3/2016-6698/30 art.) A person who unlawfully monitors data transfers occurring within an information system or between information systems by technical means without entering the system shall be punished with imprisonment from one to three years. Obstructing, disrupting the system, destroying or altering data
 
-(4) (Added: 24/3/2016-6698/30 art.) A person who unlawfully monitors, by technical means without entering the system, data transfers taking place within an information system or between information systems shall be punished by imprisonment from one to three years. Obstructing, disrupting the system, destroying or altering data
+#### Article 244- (1) A person who obstructs or disrupts the operation of an information system shall be punished with imprisonment from one to five years.
 
-#### Article 244- (1) A person who obstructs or disrupts the operation of an information system shall be
+(2) A person who corrupts, destroys, alters or makes inaccessible data in an information system, inserts data into the system, sends existing data to another location shall be punished with imprisonment from six months to three years.
 
-punished by imprisonment from one to five years.
+(3) If these acts are committed on an information system belonging to a bank or credit institution or a public institution or organization, the penalty to be imposed shall be increased by half.
 
-(2) A person who damages, destroys, alters or renders inaccessible data in an information system, inserts data into the system, or transmits existing data to another place shall be punished by imprisonment from six months to three years.
-
-(3) If these acts are committed on an information system belonging to a bank or credit institution or to a public institution or organization, the penalty to be imposed shall be increased by half.
-
-(4) If the commission of the acts defined in the above paragraphs results in the person obtaining an unlawful advantage for himself or another person and does not constitute another offense, imprisonment from two to six years and a judicial fine of up to five thousand days shall be imposed. Misuse of bank or credit cards
+(4) If the commission of the acts defined in the above paragraphs results in the person obtaining an unlawful benefit for themselves or another and does not constitute another crime, imprisonment from two to six years and a judicial fine of up to five thousand days shall be imposed. Misuse of bank or credit cards
 
 #### Article 245
 
 (Amended: 29/6/2005 – 5377/27 art.)
 
-(1) A person who obtains or possesses a bank or credit card belonging to another person, in whatever manner, and obtains benefit for himself or another person by using it or having it used without the consent of the card holder or the person to whom the card is to be given, shall be punished by imprisonment from three to six years and a judicial fine of up to five thousand days.
+(1) A person who, by whatever means, obtains or possesses a bank or credit card belonging to another and uses it or has it used without the consent of the card holder or the person to whom the card is to be given, thereby obtaining a benefit for themselves or another, shall be punished with imprisonment from three to six years and a judicial fine of up to five thousand days.
 
-(2) A person who produces, sells, transfers, purchases or accepts counterfeit bank or credit cards by linking them to bank accounts belonging to others shall be punished by imprisonment from three to seven years and a judicial fine of up to ten thousand days.
+(2) A person who produces, sells, transfers, purchases or accepts counterfeit bank or credit cards by associating them with bank accounts belonging to others shall be punished with imprisonment from three to seven years and a judicial fine of up to ten thousand days.
 
-(3) A person who obtains benefit for himself or another person by using a counterfeit bank or credit card or a bank or credit card on which forgery has been committed shall be punished by imprisonment from four to eight years and a judicial fine of up to five thousand days, provided that the act does not constitute another offense requiring a more severe penalty.
+(3) A person who obtains a benefit for themselves or another by using a bank or credit card that has been counterfeited or on which counterfeiting has been carried out shall, unless the act constitutes another crime requiring a heavier penalty, be punished with imprisonment from four to eight years and a judicial fine of up to five thousand days.
 
-(4) If the offense set out in the first paragraph is committed to the detriment of;
+(4) If the crime referred to in the first paragraph is committed to the detriment of:
 
-a) One of the spouses against whom no separation decision has been made,
+a) One of the spouses against whom no decree of separation has been issued,
 
-b) One of the ascendants or descendants or relatives by marriage of that degree or the adopter or adoptee,
+b) One of the ascendants or descendants or relatives by marriage of that degree, or the adopter or adoptee,
 
-c) One of the siblings living together in the same dwelling, no penalty shall be imposed against the relevant relative.
+c) One of the siblings living together in the same dwelling, no penalty shall be imposed on the relevant relative.
 
-(5) (Added: 6/12/2006 – 5560/11 art.) Regarding the acts falling within the scope of the first paragraph, the provisions of this Code on effective remorse regarding offenses against property shall be applied.
+(5) (Added: 6/12/2006 – 5560/11 art.) With respect to acts falling within the scope of the first paragraph, the provisions on effective remorse regarding crimes against property in this Code shall apply.
 
 Prohibited devices or programs
 
@@ -2908,99 +3156,99 @@ Prohibited devices or programs
 
 /A- (Added: 24/3/2016-6698/30 art.)
 
-(1) In case a device, computer program, password or other security code is made or created exclusively for the purpose of committing the offenses included in this Section or other offenses that can be committed through the use of information systems as an instrument, a person who manufactures, imports, dispatches, transports, stores, receives, sells, offers for sale, purchases, gives to others or possesses them shall be punished with imprisonment from one year to three years and a judicial fine of up to five thousand days.
+(1) Where a device, computer program, password or other security code is made or created exclusively for the commission of the offenses contained in this Chapter or other offenses that can be committed through the use of information systems as an instrument, the person who manufactures, imports, dispatches, transports, stores, receives, sells, offers for sale, purchases, gives to others or possesses them shall be punished with imprisonment from one year to three years and a judicial fine of up to five thousand days.
 
 Application of security measures to legal entities
 
-#### Article 246- (1) Security measures specific to legal entities shall be imposed on legal entities in whose
+#### Article 246- (1) With respect to legal entities that have benefited unjustly
 
-favor an unlawful benefit is obtained through the commission of the offenses included in this section.
+from the commission of the offenses contained in this chapter, security measures specific to them shall be imposed.
 
 FOURTH PART
 
 Offenses Against the Nation and the State and Final Provisions
 
-FIRST SECTION
+FIRST CHAPTER
 
 Offenses Against the Reliability and Functioning of Public Administration
 
 Embezzlement
 
-#### Article 247- (1) A public official who embezzles property which has been transferred to his or her
+#### Article 247- (1) A public official who embezzles property whose possession has been
 
-possession by reason of duty or which he or she is obliged to protect and supervise, for himself or herself or for another, shall be punished with imprisonment from five years to twelve years.
+transferred to him by virtue of his duty or which he is obliged to protect and supervise, for himself or another, shall be punished with imprisonment from five years to twelve years.
 
-(2) In case the offense is committed through fraudulent conduct aimed at ensuring that the embezzlement is not revealed, the penalty to be imposed shall be increased by one half.
+(2) If the offense is committed with fraudulent conduct aimed at preventing the discovery of the embezzlement, the sentence to be imposed shall be increased by half.
 
-(3) In case the offense of embezzlement is committed with the intention of returning the property after using it temporarily, the penalty to be imposed may be reduced by up to one half.
+(3) If the offense of embezzlement is committed with the intention of returning the property after using it for a temporary period, the sentence to be imposed may be reduced by up to half.
 
 Effective remorse
 
-#### Article 248- (1) In case the embezzled property is returned as it is or the damage suffered is fully
+#### Article 248- (1) If the embezzled property is returned as is or the damage suffered
 
-compensated before the commencement of the investigation, two thirds of the penalty to be imposed shall be reduced.
+is fully compensated before the investigation begins, two-thirds of the sentence to be imposed shall be reduced.
 
-(2) In case the embezzled property is voluntarily returned as it is or the damage suffered is fully compensated before the commencement of the prosecution, half of the penalty to be imposed shall be reduced. In case effective remorse occurs before the judgment, one third of the penalty to be imposed shall be reduced.
+(2) If, voluntarily, before the prosecution begins, the embezzled property is returned as is or the damage suffered is fully compensated, half of the sentence to be imposed shall be reduced. If effective remorse occurs before the judgment, one-third of the sentence to be imposed shall be reduced.
 
-Circumstance requiring lesser penalty
+Circumstance requiring lesser punishment
 
-#### Article 249- (1) Due to the insignificance of the value of the property constituting the subject matter of
+#### Article 249- (1) Due to the insignificance of the value of the property that is the
 
-the offense of embezzlement, the penalty to be imposed shall be reduced from one third to one half.
+subject of the offense of embezzlement, the sentence to be imposed shall be reduced from one-third to half.
 
 Extortion
 
 #### Article 250
 
-(1) (Amended: 2/7/2012-6352/86 art.) A public official who coerces a person to provide or promise to provide a benefit to himself or herself or to another by abusing the influence provided by his or her duty shall be punished with imprisonment from five years to ten years. In case a person, in the face of unlawful attitudes and conduct of a public official, provides a benefit to the public official or to the person he or she directs, feeling compelled by the concern that his or her lawful matter will not be handled properly, will not be handled at all, or at least will not be handled in due time, the existence of coercion shall be accepted.
+(1) (Amended: 2/7/2012-6352/86 art.) A public official who coerces a person to provide or promise a benefit to himself or another by abusing the influence afforded by his duty shall be punished with imprisonment from five years to ten years. Where, in the face of the unjust attitude and conduct of the public official, a person feels compelled to provide a benefit to the public official or to a person he directs, with the concern that his legitimate business will not be handled properly, at all, or at least not on time, the existence of coercion shall be accepted.
 
-(2) A public official who persuades a person to provide or promise to provide a benefit to himself or herself or to another through fraudulent conduct realized by abusing the trust provided by his or her duty shall be punished with imprisonment from three years to five years.
+(2) A public official who persuades a person to provide or promise a benefit to himself or another through fraudulent conduct carried out by abusing the trust afforded by his duty shall be punished with imprisonment from three years to five years.
 
-(3) In case the offense defined in the second paragraph is committed by taking advantage of a person's mistake, imprisonment from one year to three years shall be imposed.
+(3) If the offense defined in the second paragraph is committed by exploiting a person's mistake, a sentence of imprisonment from one year to three years shall be imposed.
 
-(4) (Added: 2/7/2012-6352/86 art.) Taking into account the value of the extorted benefit and the economic situation of the victim, the penalty to be imposed according to the above paragraphs may be reduced by up to one half.
+(4) (Added: 2/7/2012-6352/86 art.) Taking into account the value of the extorted benefit and the economic situation of the victim, the sentence to be imposed under the above paragraphs may be reduced by up to half.
 
 Negligence of supervisory duty
 
-#### Article 251- (1) A public official obliged to supervise who deliberately turns a blind eye to the
+#### Article 251- (1) A public official with supervisory duty who intentionally turns a
 
-commission of the offense of embezzlement or extortion shall be held responsible as a joint principal of the offense committed.
+blind eye to the commission of the offense of embezzlement or extortion shall be held liable as a joint perpetrator of the offense committed.
 
-(2) A public official who, by neglecting his or her supervisory duty, enables the commission of the offense of embezzlement or extortion shall be punished with imprisonment from three months to three years. Bribery
+(2) A public official who, by neglecting his supervisory duty, enables the commission of the offense of embezzlement or extortion shall be punished with imprisonment from three months to three years. Bribery
 
 #### Article 252
 
 (Amended: 2/7/2012-6352/87 art.)
 
-(1) A person who, directly or through intermediaries, provides a benefit to a public official or to another person he or she indicates, for the performance or non-performance of an act related to the performance of his or her duty, shall be punished with imprisonment from four years to twelve years.
+(1) A person who provides a benefit, directly or through intermediaries, to a public official or to another person he designates, for doing or not doing an act related to the performance of his duty, shall be punished with imprisonment from four years to twelve years.
 
-(2) A public official who, directly or through intermediaries, provides a benefit to himself or herself or to another person he or she indicates, for the performance or non-performance of an act related to the performance of his or her duty, shall also be punished with the penalty specified in the first paragraph.
+(2) A public official who obtains a benefit for himself or for another person he designates, directly or through intermediaries, for doing or not doing an act related to the performance of his duty, shall also be punished with the sentence specified in the first paragraph.
 
-(3) In case an agreement is reached on bribery, a penalty shall be imposed as if the offense were completed.
+(3) If an agreement on bribery is reached, a sentence shall be imposed as if the offense were completed.
 
-(4) In cases where the public official makes a demand for bribery but this is not accepted by the person, or where the person makes an offer or promise to provide a benefit to the public official but this is not accepted by the public official, the penalty to be imposed on the perpetrator according to the provisions of the first and second paragraphs shall be reduced by one half.
+(4) In cases where the public official requests a bribe but it is not accepted by the person, or where the person makes an offer or promise to provide a benefit to the public official but it is not accepted by the public official, the sentence to be imposed on the perpetrator under the provisions of the first and second paragraphs shall be reduced by half.
 
-(5) A person who acts as an intermediary in conveying the bribery offer or demand, providing the bribery agreement, or providing the bribe shall be punished as a joint principal, regardless of whether he or she holds the status of a public official.
+(5) A person who intermediates in conveying the bribe offer or request to the other party, securing a bribery agreement, or providing the bribe, shall be punished as a joint perpetrator, regardless of whether he holds the status of a public official.
 
-(6) A third person for whom a benefit is indirectly provided in the bribery relationship or an authorized person of a legal entity who accepts the benefit shall be punished as a joint principal, regardless of whether he or she holds the status of a public official.
+(6) A third person who is indirectly provided a benefit in the bribery relationship or the authorized person of a legal entity who accepts the benefit, shall be punished as a joint perpetrator, regardless of whether he holds the status of a public official.
 
-(7) In case the person who receives or demands a bribe or reaches an agreement in this regard is a person performing judicial duties, an arbitrator, an expert witness, a notary or a certified public accountant, the penalty to be imposed shall be increased from one third to one half.
+(7) If the person who receives or requests a bribe or reaches an agreement on this matter is performing a judicial function, is an arbitrator, expert witness, notary or certified public accountant, the sentence to be imposed shall be increased from one-third to half.
 
-(8) The provisions of this article shall also apply in cases where:
+(8) The provisions of this article shall also apply;
 
-a) Public institutions with the status of professional organizations,
+a) Professional organizations having the nature of public institutions,
 
-b) Companies established with the participation of public institutions or organizations or public institutions with the status of professional organizations,
+b) Companies established with the participation of public institutions or organizations or professional organizations having the nature of public institutions,
 
-c) Foundations operating within the structure of public institutions or organizations or public institutions with the status of professional organizations,
+c) Foundations operating within public institutions or organizations or professional organizations having the nature of public institutions,
 
 d) Associations working for the public benefit,
 
 e) Cooperatives,
 
-f) Publicly held joint stock companies, a benefit is provided, offered or promised, directly or through intermediaries, to persons acting on behalf of these entities, regardless of whether they hold the status of a public official, for the purpose of performing or not performing an act related to the performance of their duties; or such benefit is demanded or accepted by these persons; or intermediation is provided for these; or a benefit is provided to another person due to this relationship.
+f) Publicly held joint-stock companies, in cases where benefits are provided, offered or promised, directly or through intermediaries, to persons acting on their behalf, regardless of whether they hold the status of public officials, for the purpose of doing or not doing an act related to the performance of their duties; where such benefits are requested or accepted by these persons; where intermediation is provided to them; where a benefit is provided to another person due to this relationship.
 
-(9) The provisions of this article shall also apply in cases where:
+(9) The provisions of this article shall also apply;
 
 a) Public officials elected or appointed in a foreign state,
 
@@ -3010,11 +3258,11 @@ c) Members of international or supranational parliaments,
 
 d) Persons carrying out a public activity for a foreign country, including public institutions or public enterprises,
 
-e) Citizen or foreign arbitrators appointed within the framework of arbitration procedure applied for the resolution of a legal dispute,
+e) National or foreign arbitrators appointed within the framework of arbitration procedure applied to for the resolution of a legal dispute,
 
-f) Officials or representatives of international or supranational organizations established on the basis of an international agreement, a benefit is provided, offered or promised, or demanded or accepted by them, directly or through intermediaries, for the purpose of performing or not performing an act related to the performance of their duties or for obtaining or maintaining a business or an unlawful advantage due to international commercial transactions.
+f) Officials or representatives of international or supranational organizations established based on an international agreement, in cases where benefits are provided, offered or promised, directly or through intermediaries, for the purpose of doing or not doing an act related to the performance of their duties or obtaining or maintaining a business or an unlawful advantage due to international commercial transactions, or where such benefits are requested or accepted by them.
 
-(10) Although the bribery offense falling within the scope of the ninth paragraph is committed abroad by a foreigner;
+(10) Although the bribery offense falling within the scope of the ninth paragraph is committed by a foreigner abroad;
 
 a) Turkey,
 
@@ -3022,25 +3270,25 @@ b) A public institution in Turkey,
 
 c) A private law legal entity established under Turkish laws,
 
-d) A Turkish citizen, if it is committed for the performance or non-performance of an act related to a dispute to which they are a party or a transaction concerning these institutions or persons, an investigation and prosecution shall be conducted ex officio in Turkey against the persons who give, offer or promise a bribe; who receive, demand, accept the offer or promise of a bribe; who act as intermediaries for these; for whom a benefit is provided due to the bribery relationship, if they are found in Turkey.
+d) A Turkish citizen, is a party to, or for doing or not doing a transaction related to these institutions or persons, those who give, offer or promise a bribe; those who receive, request, accept the offer or promise of a bribe; those who intermediate in these; persons for whom a benefit is obtained due to the bribery relationship, shall be investigated and prosecuted ex officio if they are in Turkey.
 
 Application of security measures to legal entities
 
-#### Article 253- (1) Legal entities for whose benefit unlawful advantage has been obtained
+#### Article 253- (1) With respect to legal entities that have obtained unlawful benefits through the commission of the crime of bribery,
 
-through the commission of the crime of bribery shall be subject to security measures specific to them.
+specific security measures shall be imposed on them.
 
 Effective remorse
 
 #### Article 254
 
-(1) (Amended: 2/7/2012-6352/88 art.) If the person who has received a bribe delivers the subject matter of the bribe as is to the authorities authorized to investigate before the situation is learned by official authorities, no penalty shall be imposed for the crime of bribery. If a public official who has reached an agreement with another person regarding receiving a bribe notifies the competent authorities of the situation before the situation is learned by official authorities, no penalty shall be imposed for this crime.
+(1) (Amended: 2/7/2012-6352/88 art.) If the person who received the bribe delivers the subject matter of the bribe as is to the authorities authorized to investigate before the situation is learned by official authorities, no penalty shall be imposed for the crime of bribery. If a public official who has reached an agreement with another person regarding receiving a bribe reports the situation to the authorized authorities before the situation is learned by official authorities, no penalty shall be imposed for this crime.
 
-(2) (Amended: 2/7/2012-6352/88 art.) If the person who has given a bribe or reached an agreement with a public official in this regard notifies the competent authorities of the situation with remorse before the situation is learned by official authorities, no penalty shall be imposed for the crime of bribery.
+(2) (Amended: 2/7/2012-6352/88 art.) If the person who gave the bribe or who reached an agreement with the public official in this regard notifies the authorized authorities of the situation by feeling remorse before the situation is learned by official authorities, no penalty shall be imposed for the crime of bribery.
 
-(3) (Amended: 2/7/2012-6352/88 art.) If other persons participating in the crime of bribery notify the competent authorities of the situation with remorse before the situation is learned by official authorities, no penalty shall be imposed for this crime.
+(3) (Amended: 2/7/2012-6352/88 art.) If other persons who participated in the crime of bribery notify the authorized authorities of the situation by feeling remorse before the situation is learned by official authorities, no penalty shall be imposed for this crime.
 
-(4) (Added: 26/6/2009 – 5918/4 art.) The provisions of this article shall not apply to persons who give bribes to foreign public officials.
+(4) (Added: 26/6/2009 – 5918/4 art.) The provisions of this article shall not apply to persons who bribe foreign public officials.
 
 Trading in influence92
 
@@ -3048,143 +3296,141 @@ Trading in influence92
 
 (Amended: 2/7/2012-6352/89 art.)
 
-(1) A person who, by claiming to have influence over a public official, procures advantage for himself or another, directly or through intermediaries, to undertake to have an unlawful act performed, shall be punished with imprisonment from two to five years and a judicial fine of up to five thousand days. If the person is a public official, the imprisonment sentence to be imposed shall be increased by one half. A person who procures advantage in return for having his business performed or in expectation that it will be performed shall be punished with imprisonment from one to three years.
+(1) A person who, by claiming to have influence over a public official, procures a benefit for himself or for another person, directly or through intermediaries, in order to undertake to have an unlawful act performed, shall be punished with imprisonment from two years to five years and a judicial fine of up to five thousand days. If the person is a public official, the imprisonment sentence to be imposed shall be increased by half. A person who provides a benefit in return for having his matter performed or in expectation of it being performed shall be punished with imprisonment from one year to three years.
 
-92 This article heading was "Procuring benefit for a matter for which one is not authorized" and was amended as incorporated into the text by Article 89 of Law No. 6352 dated 2/7/2012.
+92 This article heading was changed from "Procuring benefit for a matter for which one is not authorized" to its current form by Article 89 of Law No. 6352 dated 2/7/2012.
 
-(2) Even if an agreement is reached regarding the procurement of advantage, penalty shall be imposed as if the crime were completed.
+(2) Even if an agreement is reached regarding the procurement of benefit, a penalty shall be imposed as if the crime were completed.
 
-(3) In cases where a request for advantage is made in line with the purpose specified in the first paragraph but it is not accepted, or where an offer or promise of advantage is made but it is not accepted, the penalty to be imposed according to the provision of the first paragraph shall be reduced by one half.
+(3) In cases where a benefit is requested in line with the purpose specified in the first paragraph but it is not accepted, or where a benefit is offered or promised but it is not accepted, the penalty to be imposed according to the first paragraph provision shall be reduced by half.
 
-(4) A person who acts as intermediary to the crime of trading in influence shall be punished as a joint principal with the penalty specified in the first paragraph.
+(4) A person who acts as an intermediary in the crime of trading in influence shall be punished as a co-principal with the penalty specified in the first paragraph.
 
-(5) A third natural person for whom advantage is indirectly procured in the trading in influence relationship or the officials of a legal entity who accept the advantage shall be punished as joint principals with the penalty specified in the first paragraph.
+(5) The third natural person or the authorized persons of a legal entity who accept a benefit that is indirectly procured for them in a trading in influence relationship shall be punished as co-principals with the penalty specified in the first paragraph.
 
-(6) In cases where undertaking to have a business performed constitutes an independent crime, persons shall be additionally punished for this crime.
+(6) In cases where undertaking to have the matter performed constitutes an independent crime, the persons shall also be punished for this crime.
 
-(7) The provisions of this article shall also apply in the event of trading in influence over the persons enumerated in the ninth paragraph of Article 252. Regarding these persons, if they are in Turkey, investigation and prosecution shall be conducted ex officio regardless of whether they are citizens or foreigners.
+(7) The provisions of this article shall also apply in cases of trading in influence over the persons listed in the ninth paragraph of Article 252. If these persons are in Turkey, an investigation and prosecution shall be conducted ex officio, regardless of whether they are citizens or foreigners.
 
 Exceeding the limit regarding the authority to use force
 
-#### Article 256- (1) If a public official with the authority to use force uses force beyond the measure required by his duty against persons while performing his duty, the provisions relating to the crime of intentional injury shall apply.
+#### Article 256- (1) If a public official with the authority to use force, while performing his duty,
+
+uses force against persons beyond the extent required by his duty, the provisions regarding the crime of intentional injury shall apply.
 
 Misconduct in office93
 
-#### Article 257- (1) Except for cases separately defined as crimes in the law, a public official who, by acting contrary to the requirements of his duty, causes victimization of persons or damage to the public or procures unlawful advantage for persons, shall be punished with imprisonment from six months to two years.
+#### Article 257- (1) Except for cases separately defined as crimes in the law, a public official who,
 
-(2) Except for cases separately defined as crimes in the law, a public official who, by showing negligence or delay in performing the requirements of his duty, causes victimization of persons or damage to the public or procures unlawful advantage for persons, shall be punished with imprisonment from three months to one year.
+by acting contrary to the requirements of his duty, causes victimization of persons or damage to the public, or provides unlawful benefit to persons, shall be punished with imprisonment from six months to two years.
+
+(2) Except for cases separately defined as crimes in the law, a public official who, by showing negligence or delay in performing the requirements of his duty, causes victimization of persons or damage to the public, or provides unlawful benefit to persons, shall be punished with imprisonment from three months to one year.
 
 (3) (Repealed: 2/7/2012-6352/105 art.)
 
-93 By Article 1 of Law No. 6086 dated 8/12/2010, the expressions "kazanç" appearing in the first and second paragraphs of this article have been changed to "menfaat", the expression "bir yıldan üç yıla kadar" appearing in the first paragraph to "altı aydan iki yıla kadar", the expression "altı aydan iki yıla kadar" appearing in the second paragraph to "üç aydan bir yıla kadar", and the expression "birinci fıkra hükmüne göre" appearing in the third paragraph to "bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası ile" and incorporated into the text.
+93 By Article 1 of Law No. 6086 dated 8/12/2010, the terms "kazanç" in the first and second paragraphs of this article were changed to "menfaat", the term "bir yıldan üç yıla kadar" in the first paragraph was changed to "altı aydan iki yıla kadar", the term "altı aydan iki yıla kadar" in the second paragraph was changed to "üç aydan bir yıla kadar", and the term "birinci fıkra hükmüne göre" in the third paragraph was changed to "bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası ile" and incorporated into the text.
 
 Disclosure of official secrets
 
-#### Article 258- (1) A public official who discloses or publishes documents, decisions and orders and other notifications given to him by reason of his duty or of which he has acquired knowledge for the same reason and which must remain confidential, or who facilitates the acquisition of knowledge by others in any manner whatsoever, shall be sentenced to imprisonment from one to four years.
+#### Article 258- (1) A public official who discloses or publishes documents, decisions, orders and other notifications
 
-(2) The same penalty shall be imposed on a person who commits the acts specified in the first paragraph after his status as a public official has ended.
+that are given to him by reason of his duty or of which he has gained knowledge for the same reason and which must remain confidential, or who facilitates others to gain knowledge of them in any way whatsoever, shall be given an imprisonment sentence from one year to four years.
+
+(2) A person who commits the acts specified in the first paragraph after his public official status has ended shall also be given the same penalty.
 
 Trading by a public official
 
-#### Article 259- (1) A public official who, by taking advantage of the influence provided by the duty he performs, attempts to sell goods or services to another, shall be punished with imprisonment of up to six months or a judicial fine.
+#### Article 259- (1) A public official who attempts to sell goods or services to another person
+
+by taking advantage of the influence provided by the duty he performs shall be punished with imprisonment of up to six months or a judicial fine.
 
 Abandonment or non-performance of public duty
 
-#### Article 260- (1) Each of the public officials who unlawfully and collectively abandon their duties, do not come to their duties, do not perform their duties partially or completely even temporarily, or slow them down, shall be sentenced to imprisonment from three months to one year. If the number of public officials does not exceed three, no penalty shall be imposed.
+#### Article 260- (1) Each of the public officials who, unlawfully and collectively, abandon their duties,
 
-(2) In the event of temporary and short-term work stoppages or slowdowns by public officials in connection with their professional and social rights, in a manner that will not disrupt the service, a reduction may be made in the penalty to be imposed, and no penalty may be imposed.
+do not come to their duties, do not perform their duties partially or completely, even temporarily, or slow down their duties, shall be given an imprisonment sentence from three months to one year. If the number of public officials does not exceed three, no penalty shall be imposed.
 
-Unlawful disposition over property of persons
+(2) In cases where public officials temporarily and briefly suspend work or slow down work in a manner that will not disrupt the service, regarding their professional and social rights, the penalty to be imposed may be reduced or no penalty may be imposed.
 
-#### Article 261- (1) A public official who, knowing that it is contrary to the conditions determined in the relevant laws, forcibly disposes of the movable or immovable property of persons, even if consideration is paid, shall be punished with imprisonment from six months to two years, unless the act constitutes a crime requiring a more severe penalty.
+Irregular disposal of persons' property
+
+#### Article 261- (1) A public official who, knowing that it is contrary to the conditions determined in the relevant laws,
+
+forcibly disposes of persons' movable or immovable property, even if by paying compensation, shall be punished with imprisonment from six months to two years, unless the act constitutes a crime requiring a more severe penalty.
 
 Unlawful assumption of public duty
 
-#### Article 262- (1) A person who attempts to perform a public duty contrary to laws and regulations or who continues the duty despite having been notified of an order to leave it shall be sentenced to imprisonment from three months to two years.
+#### Article 262- (1) A person who attempts to perform a public duty contrary to laws and regulations,
+
+or who continues the duty despite having been notified of the order to leave, shall be given an imprisonment sentence from three months to two years.
 
 Educational institution contrary to law
 
 #### Article 263 – (Repealed – 17/4/2013-6460/13 art.)
 
-Unlawful use of special insignia and uniforms
+Irregular use of special insignia and uniforms
 
-#### Article 264- (1) A person who publicly wears the official uniform of a rank or public duty or profession without authority and in a manner to mislead others or who wears insignia or medals to which he is not entitled shall be sentenced to imprisonment from three months to one year.
+#### Article 264- (1) A person who, without authorization, openly and in a manner likely to mislead others,
 
-(2) If a crime is committed by taking advantage of the facilities and opportunities that the uniform will provide, only for this act, the penalties specified in the above paragraph shall be increased by one third and imposed.
+wears the official uniform of a rank or public duty or profession, or wears medals or decorations to which he is not entitled, shall be given an imprisonment sentence from three months to one year.
+
+(2) If a crime is committed by taking advantage of the facilities and opportunities that the uniform will provide, only for this act, the penalties specified in the above paragraph shall be imposed with an increase of one-third.
 
 Resisting to prevent performance of duty
-
-#### Madde 265- (1) Kamu görevlisine karşı görevini yapmasını engellemek amacıyla,
 
 #### Article 265- (1) A person who uses force or threat against a public official with the purpose of preventing them from performing their duty,
 
 shall be punished with imprisonment from six months to three years.
 
-(2) If the crime is committed against persons performing judicial duty, imprisonment from two years to four years shall be imposed.
+(2) If the offense is committed against persons performing judicial duties, imprisonment from two years to four years shall be imposed.
 
-(3) If the crime is committed by the person making themselves unrecognizable or by multiple persons together, the penalty to be imposed shall be increased by one third.
+(3) If the offense is committed by a person making themselves unrecognizable or by more than one person jointly, the penalty to be imposed shall be increased by one-third.
 
-(4) If the crime is committed with a weapon or by taking advantage of the intimidating power created by existing or presumed criminal organizations, the penalty to be imposed according to the above paragraphs shall be increased by half.
+(4) If the offense is committed with a weapon or by exploiting the intimidating power created by existing or presumed criminal organizations, the penalty to be imposed according to the above paragraphs shall be increased by half.
 
-(5) If aggravated cases of intentional injury due to the result occur during the commission of this crime, the provisions regarding intentional injury shall also be applied. Use of public office vehicles and equipment in crime
+(5) If during the commission of this offense the aggravated circumstances of the crime of intentional injury due to its result occur, the provisions regarding the crime of intentional injury shall also be applied. Using equipment and tools belonging to public duty in crime
 
-#### Madde 266- (1) Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun
+#### Article 266- (1) If a public official uses equipment and tools held by virtue of duty during the commission of a crime,
 
-#### Article 266- (1) Regarding a public official who uses the vehicles and equipment they hold by virtue of their duty during the commission of a crime,
-
-if the public official status is not essentially taken into account in the definition of the relevant crime, the penalty to be imposed shall be increased by one third.
-
-İKİNCİ BÖLÜM
+if the status of public official is not essentially taken into consideration in the definition of the relevant crime, the penalty to be imposed shall be increased by one-third.
 
 SECOND PART
 
-Adliyeye Karşı Suçlar
-
 Crimes Against the Judiciary
 
-İftira
+False accusation
 
-Slander
+#### Article 267- (1) A person who imputes an unlawful act to someone by making a report or complaint to competent authorities or through press and
 
-#### Madde 267- (1) Yetkili makamlara ihbar veya şikayette bulunarak ya da basın ve
+publication, in order to cause an investigation and prosecution to be initiated against them or to cause an administrative sanction to be applied, despite knowing that they did not commit it, shall be punished with imprisonment from one year to four years.
 
-#### Article 267- (1) A person who attributes an unlawful act to someone in order to have an investigation and prosecution initiated against them or to have an administrative sanction applied, by reporting or complaining to competent authorities or through press and
+(2) If the false accusation is made by fabricating the material traces and evidence of the act, the penalty shall be increased by half.
 
-media, knowing that they did not commit it, shall be punished with imprisonment from one year to four years.
+(3) If a protective measure other than detention and arrest has been applied due to this act against the victim who has been given an acquittal decision or a decision of no grounds for prosecution because they did not commit the imputed act, the penalty to be imposed according to the above paragraphs shall be increased by half.
 
-(2) If the slander is made by fabricating the material evidence and proof of the act, the penalty shall be increased by half.
+(4) If the victim who has been given an acquittal decision or a decision of no grounds for prosecution because they did not commit the imputed act has been detained or arrested due to this act; the false accuser shall also be held responsible as an indirect perpetrator according to the provisions regarding the crime of deprivation of personal liberty.
 
-(3) If a protective measure other than detention and arrest has been applied to the victim due to this act, provided that a decision of acquittal or a decision of no grounds for prosecution has been rendered because they did not commit the attributed act, the penalty to be imposed according to the above paragraphs shall be increased by half.
+(5) If the victim is convicted of aggravated life imprisonment or life imprisonment, imprisonment from twenty years to thirty years; (…)94 shall be imposed.(91)
 
-(4) If the victim, who has been acquitted or for whom a decision of no grounds for prosecution has been rendered because they did not commit the attributed act, has been detained or arrested due to this act; the slanderer shall also be held responsible as an indirect perpetrator according to the provisions regarding the crime of deprivation of liberty.
+(6) If the execution of the imprisonment penalty to which the victim was convicted has begun, the penalty to be imposed according to the fifth paragraph shall be increased by half.
 
-(5) If the victim is convicted to aggravated life imprisonment or life imprisonment, imprisonment from twenty years to thirty years; (…)94 shall be imposed.(91)
+(7) (Annulled: By the Constitutional Court's Decision dated 17/11/2011 numbered E.: 2010/115, K.: 2011/154.)95
 
-(6) If the execution of the imprisonment sentence to which the victim has been convicted has been initiated, the penalty to be imposed according to the fifth paragraph shall be increased by half.
+(8) The statute of limitations for the crime of false accusation begins from the date when it is established that the victim did not commit the act.
 
-(7) (Annulled: By the Constitutional Court's Decision dated 17/11/2011 and numbered E.: 2010/115, K.: 2011/154.)95
+(9) The conviction decision given for the crime of false accusation committed through press and publication shall be announced through the same or equivalent press and publication organ. The announcement cost shall be collected from the convict. Use of another person's identity or identity information
 
-(8) The statute of limitations for prosecution for the crime of slander begins from the date when it is established that the victim did not commit the act.
+#### Article 268- (1) A person who uses another person's identity or identity information in order to prevent an investigation and prosecution from being conducted against them
 
-(9) The conviction decision rendered for the crime of slander committed through press and media shall be announced through the same or equivalent press and media organ. The announcement costs shall be collected from the convict. Use of someone else's identity or identity information
-
-#### Madde 268- (1) İşlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma
-
-#### Article 268- (1) Whoever uses someone else's identity or identity information in order to prevent investigation and prosecution against themselves due to the crime they committed,
-
-shall be punished according to the provisions regarding the crime of slander.96
-
-Etkin pişmanlık
+due to the crime they committed shall be punished according to the provisions regarding the crime of false accusation.96
 
 Effective remorse
 
-#### Madde 269- (1) İftira edenin, mağdur hakkında adlî veya idari soruşturma başlamadan
+#### Article 269- (1) If the false accuser withdraws their false accusation before judicial or administrative investigation begins against the victim,
 
-#### Article 269- (1) If the slanderer withdraws from their slander before a judicial or administrative investigation begins regarding the victim,
+four-fifths of the penalty to be imposed for the crime of false accusation shall be reduced.
 
-four-fifths of the penalty to be imposed for the crime of slander shall be reduced.
-
-(2) In case of withdrawal from slander before prosecution begins regarding the victim, three-fourths of the penalty to be imposed for the crime of slander shall be reduced.
+(2) If the false accusation is withdrawn before prosecution begins against the victim, three-fourths of the penalty to be imposed for the crime of false accusation shall be reduced.
 
 (3) If effective remorse:
 
@@ -3192,519 +3438,269 @@ a) Occurs before the judgment regarding the victim, two-thirds of the penalty to
 
 b) Occurs after the victim's conviction, half of the penalty to be imposed,
 
-c) After the execution of the sentenced penalty has been initiated, one-third of the penalty to be imposed,
+c) The execution of the imposed penalty has begun, one-third of the penalty to be imposed,
 
 May be reduced.
 
-(4) Due to the act requiring the application of an exclusively administrative sanction that constitutes the subject of the slander:
+(4) Due to the act that constitutes the subject of the false accusation requiring exclusively the application of an administrative sanction;
 
-a) If effective remorse is shown before a decision on administrative sanction is rendered, half of the penalty to be imposed,
+a) If effective remorse is shown before an administrative sanction is decided, half of the penalty to be imposed,
 
 b) If effective remorse is shown after the administrative sanction is applied, one-third of the penalty to be imposed,
 
-May be reduced.
+may be reduced.
 
-94 The "…imprisonment for a term, imprisonment equal to two-thirds of the sentence imposed…" portion of this paragraph was annulled by the Constitutional Court's Decision dated 10/4/2013 and numbered E.: 2013/14, K.: 2013/56.
+94 The "…if convicted of imprisonment for a term, imprisonment for two-thirds of the penalty imposed…" portion of this paragraph has been annulled by the Constitutional Court's Decision dated 10/4/2013 numbered E.: 2013/14, K.: 2013/56.
 
 95 The said Decision entered into force one year after the date of 17/3/2012 when it was published in the Official Gazette.
 
-96 The phrase "this person" in this paragraph was amended as "someone else" by Article 30 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
+96 The phrase "bu kişiye" appearing in this paragraph has been amended to "başkasına" by Article 30 of Law numbered 5377 dated 29/6/2005 and incorporated into the text.
 
-(5) (Amended: 29/6/2005 – 5377/31 art.) In order to benefit from the provisions of effective remorse for slander committed through press and media, this must be published through the same method.
+(5) (Amended: 29/6/2005 – 5377/31 art.) In order to benefit from the provisions of effective remorse for false accusation made through press and publication, it must be published by the same method.
 
-Suç üstlenme
+Taking on a crime
 
-Assuming a crime
+#### Article 270- (1) A person who declares to competent authorities, contrary to the truth, that they committed the crime or participated in the crime,
 
-#### Madde 270- (1) Yetkili makamlara, gerçeğe aykırı olarak, suçu işlediğini veya suça
-
-#### Article 270- (1) A person who falsely informs competent authorities that they committed the crime or participated in the crime
-
-shall be given imprisonment up to two years. If this crime is committed with the purpose of saving an ascendant, descendant, spouse or sibling from punishment; three-fourths of the penalty to be imposed may be reduced or it may be completely removed.
-
-Suç uydurma
+shall be given imprisonment up to two years. If this crime is committed with the purpose of saving an ancestor, descendant, spouse or sibling from punishment; three-fourths of the penalty to be imposed may be reduced or it may be completely removed.
 
 Fabricating a crime
 
-#### Madde 271- (1) İşlenmediğini bildiği bir suçu, yetkili makamlara işlenmiş gibi ihbar
+#### Article 271- (1) A person who reports a crime that they know was not committed to competent authorities as if it was committed,
 
-#### Article 271- (1) A person who reports a crime they know has not been committed to competent authorities as if it was committed,
+or who fabricates the evidence or indications of a crime that was not committed in a manner that will cause an investigation to be conducted shall be given imprisonment up to three years.
 
-or who fabricates the evidence or indications of a crime that has not been committed in a manner that will cause an investigation to be conducted, shall be given imprisonment up to three years.
+Perjury
 
-Yalan tanıklık
-
-False testimony
-
-#### Madde 272- (1) Hukuka aykırı bir fiil nedeniyle başlatılan bir soruşturma kapsamında
-
-#### Article 272- (1) A person who testifies falsely before a person or board authorized to hear witnesses within the scope of an investigation initiated due to an unlawful act
+#### Article 272- (1) A person who testifies falsely before a person or body authorized to hear witnesses within the scope of an investigation initiated due to an unlawful act,
 
 shall be given imprisonment from four months to one year.
 
-(2) A person who testifies falsely in the presence of a court or before a person or board legally authorized to hear witnesses by administering an oath shall be given imprisonment from one year to three years.
+(2) A person who testifies falsely in the presence of a court or before a person or body legally authorized to hear witnesses by administering an oath shall be given imprisonment from one year to three years.
 
-(3) Regarding a person who gives false testimony within the scope of an investigation or prosecution of a crime requiring imprisonment of more than three years, imprisonment from two years to four years shall be imposed.
+(3) A person who commits perjury within the scope of an investigation or prosecution of a crime requiring more than three years of imprisonment shall be sentenced to imprisonment from two years to four years.
 
-(4) If a protective measure other than detention and arrest has been applied regarding the person against whom testimony was given, provided that a decision of acquittal or a decision of no grounds for prosecution has been rendered because they did not commit the attributed act, the penalty to be imposed according to the above paragraphs shall be increased by half.
+(4) If a protective measure other than detention and arrest has been applied regarding the person against whom testimony was given, provided that an acquittal decision or a decision of no grounds for prosecution has been given because they did not commit the imputed act, the penalty to be imposed according to the above paragraphs shall be increased by half.
 
-(5) If the person against whom testimony was given has been detained or arrested; provided that a decision of acquittal or a decision of no grounds for prosecution has been rendered because they did not commit the attributed act; the person who gave false testimony shall also be held responsible as an indirect perpetrator according to the provisions regarding the crime of deprivation of liberty.
+(5) If the person against whom testimony was given is detained or arrested; provided that an acquittal decision or a decision of no grounds for prosecution has been given because they did not commit the imputed act; the person who commits perjury shall also be held responsible as an indirect perpetrator according to the provisions regarding the crime of deprivation of personal liberty.
 
-(6) If the person against whom testimony was given is convicted to aggravated life imprisonment or life imprisonment, imprisonment from twenty years to thirty years;
+(6) If the person against whom testimony was given is convicted of aggravated life imprisonment or life imprisonment, imprisonment from twenty years to thirty years;
 
 (…)97 shall be imposed.(94)
 
-97 By the Constitutional Court's Decision dated 14/1/2015 and numbered E:2014/116, K:2015/4, the phrase "…imprisonment for a term, imprisonment equal to two-thirds of the sentence imposed…" in this subparagraph was annulled, and the said Decision entered into force six months after the date of 29/4/2015 when it was published in the Official Gazette.
+97 The phrase "…if convicted of imprisonment for a term, imprisonment for two-thirds of the penalty imposed…" in this subparagraph has been annulled by the Constitutional Court's Decision dated 14/1/2015 numbered E:2014/116, K:2015/4, and the said Decision entered into force six months after the date of 29/4/2015 when it was published in the Official Gazette.
 
-(7) If the execution of the imprisonment sentence to which the person against whom testimony was given has been convicted has been initiated, the penalty to be imposed according to the sixth paragraph shall be increased by half.
+(7) If the execution of the imprisonment penalty to which the person against whom testimony was given was convicted has begun, the penalty to be imposed according to the sixth paragraph shall be increased by half.
 
-(8) If a judicial or administrative sanction other than imprisonment has been applied regarding the person against whom testimony was given; the person who gave false testimony shall be punished with imprisonment from three years to seven years.
+(8) If a judicial or administrative sanction other than imprisonment has been applied regarding the person against whom testimony was given; the person who commits perjury shall be punished with imprisonment from three years to seven years.
 
-Şahsi cezasızlık veya cezanın azaltılmasını gerektiren sebepler
+Personal grounds for exemption from punishment or grounds requiring reduction of penalty
 
-Personal exemption from punishment or reasons requiring reduction of penalty
+#### Madde 273- (1) Kişinin;
 
-#### Article 273- (1) Where a person;
+a) Kendisinin, üstsoy, altsoy, eş veya kardeşinin soruşturma ve kovuşturmaya uğramasına neden olabilecek bir hususla ilgili olarak yalan tanıklıkta bulunması,
 
-a) Commits perjury regarding a matter that may cause themselves, their ascendants, descendants, spouse or siblings to be subjected to investigation and prosecution,
+b) Tanıklıktan çekinme hakkı olmasına rağmen, bu hakkı kendisine hatırlatılmadan gerçeğe aykırı olarak tanıklık yapması, Halinde, verilecek cezada indirim yapılabileceği gibi, ceza vermekten de vazgeçilebilir.
 
-b) Testifies falsely despite having the right to refuse to testify, without being reminded of this right, In such cases, a reduction may be made in the sentence to be imposed, or the imposition of a sentence may be waived.
+(2) Birinci fıkra hükmü, özel hukuk uyuşmazlıkları kapsamında yapılan yalan tanıklık hallerinde uygulanmaz.
 
-(2) The provision of the first paragraph does not apply to cases of perjury committed in the context of private law disputes.
+Etkin pişmanlık
 
-Effective remorse
+#### Madde 274- (1) Aleyhine tanıklık yapılan kişi hakkında bir hak kısıtlamasını veya
 
-#### Article 274- (1) If the truth is told before a decision resulting in a restriction or
+yoksunluğunu sonuçlayacak nitelikte karar verilmeden veya hükümden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
 
-deprivation of a right is rendered or before judgment concerning the person against whom testimony was given, no sentence shall be imposed.
+(2) Aleyhine tanıklık yapılan kişi hakkında bir hak kısıtlamasını veya yoksunluğunu sonuçlayacak nitelikte karar verildikten sonra ve fakat hükümden önce gerçeğin söylenmesi halinde, verilecek cezanın üçte ikisinden yarısına kadarı indirilebilir.
 
-(2) If the truth is told after a decision resulting in a restriction or deprivation of a right has been rendered concerning the person against whom testimony was given but before judgment, from two-thirds to one-half of the sentence to be imposed may be reduced.
+(3) Aleyhine tanıklık yapılan kişi hakkında verilen mahkûmiyet kararı kesinleşmeden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısından üçte birine kadarı indirilebilir. Yalan yere yemin
 
-(3) If the truth is told before the conviction decision rendered concerning the person against whom testimony was given becomes final, from one-half to one-third of the sentence to be imposed may be reduced. False oath
+#### Madde 275- (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir
 
-#### Article 275- (1) A plaintiff or defendant who takes a false oath in civil cases shall be
+yıldan beş yıla kadar hapis cezası verilir.
 
-sentenced to imprisonment from one year to five years.
+(2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
 
-(2) If the truth is told before judgment is rendered on the case, no sentence shall be imposed.
+(3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
 
-(3) If the truth is told before the judgment is executed or becomes final, one-half of the sentence to be imposed shall be reduced.
+Gerçeğe aykırı bilirkişilik veya tercümanlık98
 
-False expert opinion or interpretation98
+#### Madde 276- (1) Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya
 
-#### Article 276- (1) If an expert appointed by judicial authorities or by persons or bodies legally authorized to conduct investigations into crimes or to hear witnesses under oath provides a false opinion, imprisonment from three years to seven years shall be imposed.
+yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
 
-98 By Article 41 of Law No. 6754 dated 3/11/2016, the phrase "from one year to three years" in the first paragraph of this article was amended to read "from three years to seven years".
+98 3/11/2016 tarihli ve 6754 sayılı Kanunun 41 inci maddesiyle, bu maddenin birinci fıkrasında yer alan "bir yıldan üç yıla" ibaresi "üç yıldan yedi yıla" şeklinde değiştirilmiştir.
 
-(2) If an interpreter appointed by the persons or bodies specified in the first paragraph translates statements or documents falsely, the provision of the first paragraph shall apply. Attempting to influence a person performing judicial duties, an expert or a witness99
+(2) Birinci fıkrada belirtilen kişi veya kurullar tarafından görevlendirilen tercümanın ifade veya belgeleri gerçeğe aykırı olarak tercüme etmesi halinde, birinci fıkra hükmü uygulanır. Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs99
 
-#### Article 277
+#### Madde 277
 
-(Amended: 2/7/2012-6352/Art.90)
+(Değişik: 2/7/2012-6352/90md.)
 
-(1) A person who, in a pending case (…)100 for the purpose of preventing the emergence of the truth or creating an injustice, unlawfully attempts to influence a person performing judicial duties, an expert or a witness to render a decision, establish a procedure or make a statement that would produce a result in favor of or against one of the parties to the case, (…)(97) the accused, the intervener or the victim, shall be punished with imprisonment from two years to four years. (Additional sentence: 18/6/2014-6545/Art.69) If the attempt does not exceed the degree of favoritism, the sentence to be imposed shall be from six months to two years.(97)
+(1) Görülmekte olan bir davada (…)100 gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, (…)(97) sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. (Ek cümle: 18/6/2014-6545/69 md.) Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.(97)
 
-(2) If the act constituting the offense in the first paragraph also constitutes another offense, the sentence to be imposed according to the provisions of constructive joinder shall be increased by up to one-half.
+(2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
 
-Failure to report an offense
+Suçu bildirmeme
 
-#### Article 278
+#### Madde 278
 
-(Annulled: By Decision of the Constitutional Court dated 30/6/2011 and numbered E.:2010/52, K.:2011/113; Amended: 2/7/2012-6352/Art.91)
+(İptal: Anayasa Mahkemesinin 30/6/2011 tarihli ve E.:2010/52, K.:2011/113 sayılı Kararı ile.; Değişik: 2/7/2012-6352/91 md.)
 
-(1) A person who fails to report an offense being committed to the competent authorities shall be punished with imprisonment for up to one year.
+(1) İşlenmekte olan bir suçu yetkili makamlara bildirmeyen kişi, bir yıla kadar hapis cezası ile cezalandırılır.
 
-(2) A person who fails to report to the competent authorities an offense that has been committed but whose resulting consequences can still be limited shall be punished according to the provision of the above paragraph.
+(2) İşlenmiş olmakla birlikte, sebebiyet verdiği neticelerin sınırlandırılması halen mümkün bulunan bir suçu yetkili makamlara bildirmeyen kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
 
-(3) If the victim is a child who has not completed fifteen years of age, a person who is physically or mentally disabled, or a person who is unable to defend themselves due to pregnancy, the sentence to be imposed according to the above paragraphs shall be increased by one-half.101
+(3) Mağdurun onbeşyaşını bitirmemiş bir çocuk, bedensel veya ruhsal bakımdan engelli olan ya da hamileliği nedeniyle kendisini savunamayacak durumda bulunan kimse olması halinde, yukarıdaki fıkralara göre verilecek ceza, yarı oranında artırılır.101
 
-(4) No sentence shall be imposed on persons who may refuse to testify. However, provisions regarding criminal liability due to the existence of an obligation to prevent the offense are reserved. Failure of a public official to report an offense
+(4) Tanıklıktan çekinebilecek olan kişiler bakımından cezaya hükmolunmaz. Ancak, suçu önleme yükümlülüğünün varlığı dolayısıyla ceza sorumluluğuna ilişkin hükümler saklıdır. Kamu görevlisinin suçu bildirmemesi
 
-#### Article 279- (1) A public official who learns in connection with their duties that an offense requiring investigation and prosecution in the name of the public has been committed and neglects to report it to the competent authorities or shows delay in this matter shall be punished with imprisonment from six months to two years.
+#### Madde 279- (1) Kamu adına soruşturma ve kovuşturmayı gerektiren bir suçun
 
-99 While the heading of this article was "Influencing a person performing judicial duties", it was amended as incorporated into the text by Article 90 of Law No. 6352 dated 2/7/2012.
+işlendiğini göreviyle bağlantılı olarak öğrenip de yetkili makamlara bildirimde bulunmayı ihmal eden veya bu hususta gecikme gösteren kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-100 By Article 69 of Law No. 6545 dated 18/6/2014, the phrases "or in an ongoing investigation," and "suspect or" were removed from the text of this paragraph.
+99 Bu madde başlığı "Yargı görevi yapanı etkileme" iken, 2/7/2012 tarihli ve 6352 sayılı Kanunun 90 ıncı maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-101 By Article 1 of Law No. 6462 dated 25/4/2013, the word "özürlü" in this paragraph was amended to "engelli".
+100 18/6/2014 tarihli ve 6545 sayılı Kanunun 69 uncu maddesiyle bu fıkrada yer alan "veya yapılmakta olan bir soruşturmada," ve "şüpheli veya" ibareleri madde metninden çıkarılmıştır.
 
-(2) If the offense is committed by a person performing judicial law enforcement duties, the sentence to be imposed according to the above paragraph shall be increased by one-half.
+101 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle bu fıkrada yer alan "özürlü" ibaresi "engelli" olarak değiştirilmiştir.
 
-Failure of health professionals to report an offense
+(2) Suçun, adlî kolluk görevini yapan kişi tarafından işlenmesi halinde, yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır.
 
-#### Article 280- (1) A health professional who encounters an indication that an offense has been committed while performing their duties but fails to report the situation to the competent authorities or shows delay in this matter shall be punished with imprisonment for up to one year.
+Sağlık mesleği mensuplarının suçu bildirmemesi
 
-(2) The term health professional means physicians, dentists, pharmacists, midwives, nurses and other persons providing health services.
+#### Madde 280- (1) Görevini yaptığı sırada bir suçun işlendiği yönünde bir belirti ile
 
-Destroying, concealing or altering evidence of an offense
+karşılaşmasına rağmen, durumu yetkili makamlara bildirmeyen veya bu hususta gecikme gösteren sağlık mesleği mensubu, bir yıla kadar hapis cezası ile cezalandırılır.
 
-#### Article 281- (1) A person who, for the purpose of preventing the emergence of the truth, destroys, deletes, conceals, alters or corrupts the evidence of an offense shall be punished with imprisonment from six months to five years. No sentence shall be imposed on a person according to the provision of this paragraph in relation to an offense they committed or participated in committing.
+(2) Sağlık mesleği mensubu deyiminden tabip, diş tabibi, eczacı, ebe, hemşire ve sağlık hizmeti veren diğer kişiler anlaşılır.
 
-(2) If this offense is committed by a public official in connection with their duties, the sentence to be imposed shall be increased by one-half.
+Suç delillerini yok etme, gizleme veya değiştirme
 
-(3) Four-fifths of the sentence to be imposed for the offense defined in this article shall be reduced for a person who surrenders the concealed evidence to the court before judgment is rendered for the offense to which it relates.
+#### Madde 281- (1) Gerçeğin meydana çıkmasını engellemek amacıyla, bir suçun
 
-Laundering property values derived from an offense102
-
-#### Article 282
-
-(1) (Amended: 26/6/2009 – 5918/Art.5) A person who takes property values derived from an offense requiring imprisonment with a lower limit of six months or more out of the country, or subjects them to various transactions for the purpose of concealing their illegitimate source or creating the impression that they were obtained through legitimate means, shall be punished with imprisonment from three years to seven years and a judicial fine of up to twenty thousand days.
-
-(2) (Added: 26/6/2009 – 5918/Art.5) A person who, without participating in the commission of the offense in the first paragraph, knowingly purchases, accepts, possesses or uses the property value constituting the subject matter of this offense, knowing this characteristic, shall be punished with imprisonment from two years to five years.(99)
-
-(3) If this offense is committed by a public official or by a person with a certain profession during the practice of this profession, the imprisonment sentence to be imposed shall be increased by one-half.
-
-(4) If this offense is committed within the framework of the activities of an organization established for the purpose of committing crimes, the sentence to be imposed shall be increased by one fold.
-
-(5) Due to the commission of this offense, security measures specific to them shall be imposed on legal entities.
-
-102 By Article 5 of Law No. 5918 dated 26/6/2009, a second paragraph was added to follow the first paragraph, and the other paragraphs were renumbered accordingly.
-
-(6) No sentence shall be imposed for the offense defined in this article on a person who, before prosecution begins for this offense, ensures the seizure of the property values that are the subject matter of the offense or facilitates their seizure by informing the competent authorities of their location.
-
-Harboring an offender
-
-#### Madde 283- (1) Suç işleyen bir kişiye araştırma, yakalanma, tutuklanma veya hükmün
-
-infazından kurtulması için imkan sağlayan kimse, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
+delillerini yok eden, silen, gizleyen, değiştiren veya bozan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır. Kendi işlediği veya işlenişine iştirak ettiği suçla ilgili olarak kişiye bu fıkra hükmüne göre ceza verilmez.
 
 (2) Bu suçun kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
-(3) Bu suçun üstsoy, altsoy, eş, kardeş veya diğer suç ortağı tarafından işlenmesi halinde, cezaya hükmolunmaz.
+(3) İlişkin olduğu suç nedeniyle hüküm verilmeden önce gizlenen delilleri mahkemeye teslim eden kişi hakkında bu maddede tanımlanan suç nedeniyle verilecek cezanın beşte dördü indirilir.
 
-Tutuklu, hükümlü veya suç delillerini bildirmeme
+Suçtan kaynaklanan malvarlığı değerlerini aklama102
 
-#### Madde 284- (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin
+#### Madde 282
 
-bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
+(1) (Değişik: 26/6/2009 – 5918/5 md.) Alt sınırı altı ay veya daha fazla hapis cezasını gerektiren bir suçtan kaynaklanan malvarlığı değerlerini, yurt dışına çıkaran veya bunların gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi, üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.
 
-(2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
+(2) (Ek: 26/6/2009 – 5918/5 md.) Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.(99)
 
-(3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+(3) Bu suçun, kamu görevlisi tarafından veya belli bir meslek sahibi kişi tarafından bu mesleğin icrası sırasında işlenmesi halinde, verilecek hapis cezası yarı oranında artırılır.
 
-(4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
+(4) Bu suçun, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.
 
-Gizliliğin ihlali
+(5) Bu suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+
+102 26/6/2009 tarihli ve 5918 sayılı Kanunun 5 inci maddesiyle birinci fıkradan sonra gelmek üzere ikinci fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
+
+(6) Bu suç nedeniyle kovuşturma başlamadan önce suç konusu malvarlığı değerlerinin ele geçirilmesini sağlayan veya bulunduğu yeri yetkili makamlara haber vererek ele geçirilmesini kolaylaştıran kişi hakkında bu maddede tanımlanan suç nedeniyle cezaya hükmolunmaz.
+
+Suçluyu kayırma
+
+#### Madde 283- (1) A person who provides opportunity for a person who has committed a crime to escape from investigation, apprehension, arrest or execution of the sentence shall be punished with imprisonment from six months to five years.
+
+(2) If this crime is committed by a public official in connection with their duty, the penalty to be given shall be increased by half.
+
+(3) If this crime is committed by an ascendant, descendant, spouse, sibling or other accomplice, no sentence shall be imposed.
+
+Failure to report detainee, convict or crime evidence
+
+#### Madde 284- (1) A person who, despite knowing the location where a person against whom an arrest warrant has been issued or a convict is located, fails to report to the competent authorities shall be punished with imprisonment up to one year.
+
+(2) A person who, despite knowing the location where evidence and traces of a crime that has been committed are hidden by others, fails to report to the competent authorities shall be punished according to the provision of the above paragraph.
+
+(3) If these crimes are committed by a public official in connection with their duty, the penalty to be given shall be increased by half.
+
+(4) If these crimes are committed by an ascendant, descendant, spouse or sibling, no sentence shall be imposed.
+
+Violation of confidentiality
 
 #### Madde 285
 
 (1) (Değişik: 2/7/2012-6352/92 md.)
 
-(1) Soruşturmanın gizliliğini alenen ihlal eden kişi, bir yıldan üç yıla kadar hapis veya adli para cezası ile cezalandırılır. Bu suçun oluşabilmesi için;
+(1) A person who publicly violates the confidentiality of investigation shall be punished with imprisonment from one year to three years or judicial fine. For this crime to occur;
 
-a) Soruşturma evresinde yapılan işlemin içeriğinin açıklanması suretiyle, suçlu sayılmama karinesinden yararlanma hakkının veya haberleşmenin gizliliğinin ya da özel hayatın gizliliğinin ihlal edilmesi,
+a) The disclosure of the content of the act performed in the investigation phase violating the right to benefit from the presumption of innocence or the confidentiality of communication or the confidentiality of private life,
 
-b) Soruşturma evresinde yapılan işlemin içeriğine ilişkin olarak yapılan açıklamanın maddi gerçeğin ortaya çıkmasını engellemeye elverişli olması, gerekir.
+b) The disclosure regarding the content of the act performed in the investigation phase being capable of preventing the revelation of the material truth, is required.
 
-(2) Soruşturma evresinde alınan ve soruşturmanın tarafı olan kişilere karşı gizli tutulması gereken kararların ve bunların gereği olarak yapılan işlemlerin gizliliğini ihlal eden kişi, bir yıldan üç yıla kadar hapis veya adli para cezası ile cezalandırılır.
+(2) A person who violates the confidentiality of decisions taken in the investigation phase that must be kept secret from the parties to the investigation and the acts performed as a result thereof shall be punished with imprisonment from one year to three years or judicial fine.
 
-(3) Kanuna göre kapalı yapılması gereken veya kapalı yapılmasına karar verilen duruşmadaki açıklama veya görüntülerin gizliliğini alenen ihlal eden kişi, birinci fıkra hükmüne göre cezalandırılır. Ancak, bu suçun oluşması için, tanığın korunmasına ilişkin olarak alınan gizlilik kararına aykırılık açısından aleniyetin gerçekleşmesi aranmaz.
+(3) A person who publicly violates the confidentiality of disclosures or images in a hearing that is required to be held closed by law or decided to be held closed shall be punished according to the provision of the first paragraph. However, for this crime to occur, in terms of violation of the confidentiality decision taken regarding the protection of the witness, publicity is not required.
 
-(4) Yukarıdaki fıkralarda tanımlanan suçların kamu görevlisi tarafından görevinin sağladığı kolaylıktan yararlanılarak işlenmesi halinde, ceza yarısına kadar artırılır.
+(4) If the crimes defined in the above paragraphs are committed by a public official by taking advantage of the facilities provided by their duty, the penalty shall be increased up to half.
 
-(5) Soruşturma ve kovuşturma evresinde kişilerin suçlu olarak algılanmalarına yol açacak şekilde görüntülerinin yayınlanması halinde, altı aydan iki yıla kadar hapis cezasına hükmolunur.
+(5) In case of publication of images of persons in a manner that leads to their perception as guilty during the investigation and prosecution phase, imprisonment from six months to two years shall be imposed.
 
-(6) Soruşturma ve kovuşturma işlemlerinin haber verme sınırları aşılmaksızın haber konusu yapılması suç oluşturmaz.
+(6) The reporting of investigation and prosecution proceedings as news without exceeding the limits of news reporting does not constitute a crime.
 
-Ses veya görüntülerin kayda alınması
+Recording of sounds or images
 
-#### Madde 286- (1) Soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri
+#### Madde 286- (1) A person who records or transmits sounds or images during investigation and prosecution proceedings without authorization shall be punished with imprisonment up to six months.
 
-yetkisiz olarak kayda alan veya nakleden kişi, altı aya kadar hapis cezası ile cezalandırılır.
+Genital examination
 
-Genital muayene
+#### Madde 287- (1) With regard to the offender who refers a person to genital examination or performs this examination without the decision of the competent judge and prosecutor, imprisonment from three months to one year shall be imposed.
 
-#### Madde 287- (1) Yetkili hakim ve savcı kararı olmaksızın, kişiyi genital muayeneye
+(2) With regard to examinations performed in accordance with the provisions stipulated in laws and regulations for the purpose of protecting public health due to infectious diseases, the provision of the above paragraph shall not be applied.103
 
-gönderen veya bu muayeneyi yapan fail hakkında üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
-(2) Bulaşıcı hastalıklar dolayısıyla kamu sağlığını korumak amacıyla kanun ve yönetmeliklerde öngörülen hükümlere uygun olarak yapılan muayeneler açısından yukarıdaki fıkra hükmü uygulanmaz.103
-
-Adil yargılamayı etkilemeye teşebbüs
+Attempt to influence fair trial
 
 #### Madde 288
 
 (Değişik: 2/7/2012-6352/93 md.)
 
-(1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
-
-Muhafaza görevini kötüye kullanma
-
-#### Madde 289- (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya
-
-hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir. 103 2/7/2018 tarihli ve 700 sayılı KHK'nin 156 ncı maddesiyle, bu fıkrada yer alan "tüzüklerde" ibaresi "yönetmeliklerde" şeklinde değiştirilmiştir.
-
-(2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
-
-(3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
-
-(4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
-
-Resmen teslim olunan mala elkonulması ve bozulması
-
-#### Madde 290- (1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar
-
-elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-(2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir. Başkası yerine ceza infaz kurumuna veya tutukevine girme
-
-#### Madde 291- (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz
-
-kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
-
-Hükümlü veya tutuklunun kaçması
-
-#### Madde 292- (1) Tutukevinden, ceza infaz kurumundan veya gözetimi altında
-
-bulunduğu görevlilerin elinden kaçan tutuklu veya hükümlü hakkında altı aydan bir yıla kadar hapis cezasına hükmolunur.
-
-(2) Bu suçun, cebir veya tehdit kullanılarak işlenmesi halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
-
-(3) Bu suçun, silahlı olarak ya da birden çok tutuklu veya hükümlü tarafından birlikte işlenmesi halinde, yukarıdaki fıkralara göre verilecek ceza bir katına kadar artırılır.
-
-(4) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin veya kasten öldürme suçunun gerçekleşmesi ya da eşyaya zarar verilmesi durumunda, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
-(5) Bu maddede yazılı hükümler, ceza infaz kurumu dışında çalıştırılan hükümlüler ile hapis cezası adlî para cezasından çevrilmiş olanlar hakkında da uygulanır.
-
-(6) (Mülga: 29/6/2005 – 5377/33 md.)
-
-Etkin pişmanlık
-
-#### Madde 293- (1) (...)104 tutuklu veya hükümlünün, kaçtıktan sonra etkin pişmanlık
-
-göstererek kendiliğinden teslim olması halinde, kaçtığı günden itibaren teslimin gerçekleştiği güne kadar geçen süre dikkate alınarak, verilecek cezanın altıda beşinden altıda birine kadarı indirilir. Ancak, kaçma süresinin altı ayı geçmesi halinde cezada indirim yapılmaz.(101) Kaçmaya imkan sağlama
-
-#### Article 283- (1) A person who provides means to a person who has committed a crime to escape from
-
-investigation, apprehension, arrest or execution of the sentence shall be punished with imprisonment from six months to five years.
-
-(2) If this crime is committed by a public official in connection with his duty, the sentence to be imposed shall be increased by half.
-
-(3) If this crime is committed by an ancestor, descendant, spouse, sibling or another accomplice, no punishment shall be imposed.
-
-Failure to report detainee, convict or evidence of crime
-
-#### Article 284- (1) A person who, despite knowing the whereabouts of a person for whom an arrest
-
-warrant has been issued or who is a convict, fails to report to the competent authorities shall be punished with imprisonment up to one year.
-
-(2) A person who, despite knowing the place where evidence and traces relating to a committed crime are hidden by others, fails to report to the competent authorities shall be punished according to the provision of the above paragraph.
-
-(3) If these crimes are committed by a public official in connection with his duty, the sentence to be imposed shall be increased by half.
-
-(4) If these crimes are committed by an ancestor, descendant, spouse or sibling, no punishment shall be imposed.
-
-Violation of confidentiality
-
-#### Article 285
-
-(1) (Amended: 2/7/2012-6352/92 art.)
-
-(1) A person who publicly violates the confidentiality of the investigation shall be punished with imprisonment from one year to three years or a judicial fine. For this crime to be constituted;
-
-a) The violation of the right to benefit from the presumption of innocence or the confidentiality of communication or the confidentiality of private life by disclosing the content of the act performed during the investigation phase,
-
-b) That the statement made regarding the content of the act performed during the investigation phase is capable of preventing the revelation of the material truth, is required.
-
-(2) A person who violates the confidentiality of decisions taken during the investigation phase that must be kept secret from persons who are parties to the investigation and the acts performed as a requirement thereof shall be punished with imprisonment from one year to three years or a judicial fine.
-
-(3) A person who publicly violates the confidentiality of statements or images from a hearing that must be held in closed session according to law or that has been decided to be held in closed session shall be punished according to the provision of the first paragraph. However, for the constitution of this crime, publicity is not required for the violation of a confidentiality decision taken regarding the protection of a witness.
-
-(4) If the crimes defined in the above paragraphs are committed by a public official by taking advantage of the facilities provided by his duty, the penalty shall be increased up to half.
-
-(5) In case of publication of images of persons in a manner that will lead them to be perceived as guilty during the investigation and prosecution phase, imprisonment from six months to two years shall be imposed.
-
-(6) Making investigation and prosecution proceedings the subject of news without exceeding the limits of reporting does not constitute a crime.
-
-Recording of sounds or images
-
-#### Article 286- (1) A person who records or transmits sounds or images during investigation and
-
-prosecution proceedings without authorization shall be punished with imprisonment up to six months.
-
-Genital examination
-
-#### Article 287- (1) A perpetrator who refers a person to genital examination or performs such
-
-examination without a decision of the competent judge or prosecutor shall be sentenced to imprisonment from three months to one year.
-
-(2) The provision of the above paragraph does not apply to examinations conducted in accordance with the provisions stipulated in laws and regulations for the purpose of protecting public health due to contagious diseases.103
-
-Attempt to influence fair trial
-
-#### Article 288
-
-(Amended: 2/7/2012-6352/93 art.)
-
-(1) A person who makes a public oral or written statement with the purpose of unlawfully influencing a person performing judicial duties, an expert or a witness to render an unlawful decision or to perform an act or to make a false statement in a pending case or an ongoing investigation shall be punished with a judicial fine of not less than fifty days.
+(1) In a case being heard or an investigation being conducted, a person who makes a statement orally or in writing publicly for the purpose of unlawfully influencing the person performing judicial duty, the expert or the witness to render an unlawful decision or establish a proceeding or make a statement contrary to the truth shall be punished with judicial fine of not less than fifty days.
 
 Abuse of custody duty
 
-#### Article 289- (1) A person who disposes of pledged or seized property or property confiscated for any
+#### Madde 289- (1) A person who makes a disposition other than the purpose of delivery over property pledged or seized or seized for any reason that has been officially delivered to them for safekeeping shall be punished with imprisonment from three months to two years and judicial fine up to three thousand days. If the person is the owner of this property, the penalty to be given shall be reduced by half. 103 By Article 156 of Decree Law No. 700 dated 2/7/2018, the phrase "tüzüklerde" in this paragraph has been changed to "yönetmeliklerde".
 
-reason that has been officially delivered to him for custody, for purposes other than the purpose of delivery, shall be punished with imprisonment from three months to two years and a judicial fine up to three thousand days. If the person is the owner of this property, the sentence to be imposed shall be reduced by half. 103 By article 156 of Decree Law No. 700 dated 2/7/2018, the phrase "tüzüklerde" in this paragraph was amended as "yönetmeliklerde".
+(2) With regard to the person who returns the item that constitutes the subject of the crime defined in the first paragraph before the prosecution commences or, if this is not possible, pays its value, four-fifths of the penalties to be given shall be reduced.
 
-(2) Four-fifths of the sentences to be imposed shall be reduced for a person who returns the property that constitutes the subject of the crime defined in the first paragraph before prosecution commences or, if this is not possible, pays its value.
+(3) A person who causes the loss or deterioration of property pledged or seized or seized for any reason that has been officially delivered to them for safekeeping due to acting contrary to the obligation of care and diligence shall be punished with judicial fine.
 
-(3) A person who causes the loss or deterioration of pledged or seized property or property confiscated for any reason that has been officially delivered to him for custody due to acting contrary to the obligation of care and diligence shall be punished with a judicial fine.
-
-(4) A person who uses property confiscated within the scope of an investigation or prosecution regarding a crime for purposes other than its intended purpose shall be punished with imprisonment up to one year.
+(4) A person who uses the item seized within the scope of an investigation or prosecution regarding a crime for purposes other than its purpose shall be punished with imprisonment up to one year.
 
 Seizure and deterioration of officially delivered property
 
-#### Article 290- (1) A person who seizes again immovable property that has been delivered by judgment to
+#### Madde 290- (1) A person who again seizes immovable property that has been delivered by judgment to the rightful owners shall be given imprisonment from three months to one year.
 
-rightful owners shall be sentenced to imprisonment from three months to one year.
+(2) In case movable property pledged or seized or seized for any reason that has been officially delivered to another person for safekeeping is taken from this person's hand without their consent, the provisions regarding theft, if taken by force the provisions regarding robbery, if taken by deception the provisions regarding fraud, if destroyed the provisions regarding damage to property shall be applied. If the person is the owner of this property, from half to three-fourths of the penalty to be given shall be reduced.
 
-(2) If pledged or seized movable property or movable property confiscated for any reason that has been officially delivered to another person for custody is taken from this person without his consent, the provisions regarding the crime of theft shall apply; if taken by force, robbery; if taken by deception, fraud; if destroyed, damage to property. If the person is the owner of this property, one-half to three-quarters of the sentence to be imposed shall be reduced. Entering a penal institution or detention center in place of another
+Entering penal institution or detention center in place of another
 
-#### Article 291- (1) A person who enters a penal institution or detention center by putting himself in the
-
-place of a convict or detainee shall be sentenced to imprisonment from six months to two years.
+#### Madde 291- (1) A person who enters a penal institution or detention center by putting themselves in place of a convict or a detainee shall be given imprisonment from six months to two years.
 
 Escape of convict or detainee
 
-#### Article 292- (1) A detainee or convict who escapes from a detention center, a penal institution or from
-
-the hands of the officials under whose supervision he is shall be sentenced to imprisonment from six months to one year.
+#### Madde 292- (1) With regard to a detainee or convict who escapes from the detention center, penal institution or from the hands of the officials under whose supervision they are located, imprisonment from six months to one year shall be imposed.
 
 (2) If this crime is committed by using force or threat, imprisonment from one year to three years shall be imposed.
 
-(3) If this crime is committed while armed or jointly by more than one detainee or convict, the sentence to be imposed according to the above paragraphs shall be increased up to double.
+(3) If this crime is committed while armed or by more than one detainee or convict together, the penalty to be given according to the above paragraphs shall be increased up to one fold.
 
-(4) In case the aggravated forms of the crime of intentional injury due to the result or the crime of intentional killing occur or property is damaged during the commission of this crime, punishment shall be separately imposed according to the provisions regarding these crimes.
+(4) During the commission of this crime, in case the aggravated forms of the crime of intentional injury due to the result or the crime of intentional killing occur or damage to property is caused, a penalty shall also be imposed according to the provisions regarding these crimes.
 
-(5) The provisions written in this article shall also apply to convicts employed outside the penal institution and those whose imprisonment has been converted from a judicial fine.
+(5) The provisions written in this article shall also be applied with regard to convicts employed outside the penal institution and those whose imprisonment has been converted from judicial fine.
 
-(6) (Repealed: 29/6/2005 – 5377/33 art.)
+(6) (Mülga: 29/6/2005 – 5377/33 md.)
 
 Effective remorse
 
-#### Article 293- (1) (...)104 If a detainee or convict, after escaping, shows effective remorse and
+#### Madde 293- (1) (...)104 If a detainee or convict, after escaping, shows effective remorse and surrenders voluntarily, taking into account the period that has passed from the day of escape to the day the surrender occurred, from five-sixths to one-sixth of the penalty to be given shall be reduced. However, if the escape period exceeds six months, no reduction in penalty shall be made.(101)
 
-surrenders voluntarily, taking into account the period from the day of escape until the day of surrender, five-sixths to one-sixth of the sentence to be imposed shall be reduced. However, if the escape period exceeds six months, no reduction in the sentence shall be made.(101) Facilitating escape
+Providing opportunity for escape
 
-#### Madde 294- (1) Gözaltına alınanın veya tutuklunun kaçmasını sağlayan kişi, bir
-
-yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Hükümlünün kaçmasını sağlayan kişi, çekilecek olan hapis cezasının süresine göre iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Ancak, hükümlünün cezası;
-
-a) Müebbet hapis cezası ise, beş yıldan sekiz yıla,
-
-b) Ağırlaştırılmış müebbet hapis cezası ise, sekiz yıldan oniki yıla, Kadar hapis cezasına hükmolunur.
-
-(3) Bu suçların, cebir veya tehdit kullanılarak işlenmesi halinde, verilecek ceza üçte biri oranında artırılır.
-
-(4) Kaçması sağlanan kişi sayısının birden fazla olması halinde, bu sayı göz önünde bulundurularak, verilecek ceza üçte birden bir katına kadar artırılır.
-
-(5) Bu suçların gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile görevli kişiler tarafından işlenmesi halinde, verilecek ceza, üçte biri oranında artırılır.
-
-(6) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, verilecek ceza üçte biri oranında indirilir.
-
-(7) Bu suçların işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin veya kasten öldürme suçunun gerçekleşmesi ya da eşyaya zarar verilmesi durumunda, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
-(8) Gözaltına alınan, tutuklu veya hükümlünün, muhafaza veya nakli ile görevli kişinin dikkat ve özen yükümlülüğüne aykırı davranmasından yararlanarak kaçması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-Muhafızın görevini kötüye kullanması
-
-#### Madde 295- (1) Gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile
-
-görevli kişilerin, görevlerinin gereklerine aykırı hareket etmeleri halinde, görevi kötüye kullanma suçuna ilişkin hükümler uygulanır.
-
-(2) Muhafaza veya nakli ile görevli olan kimse, görevinin gereklerine aykırı olarak gözaltına alınan, tutuklu veya hükümlünün bulunduğu yerden geçici bir süreyle uzaklaşmasına izin verirse; altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Gözaltına alınan, tutuklu veya hükümlünün bu fırsattan yararlanarak kaçması halinde, kaçmaya kasten imkan sağlama suçuna ilişkin hükümler uygulanır.
-
-104 Bu arada yer alan "Gözaltına alınan," ibaresi, 29/6/2005 tarihli ve 5377 sayılı Kanunun 34 üncü maddesiyle madde metninden çıkarılmıştır.
-
-Hükümlü veya tutukluların ayaklanması
-
-#### Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri
-
-hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
-
-(2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
-İnfaz kurumuna veya tutukevine yasak eşya sokmak
-
-#### Madde 297- (1) İnfaz kurumuna veya tutukevine silah, uyuşturucu veya uyarıcı
-
-madde veya elektronik haberleşme aracı sokan veya bulunduran kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Bu suçun konusunu oluşturan eşyanın, temin edilmesi veya bulundurulması ayrı bir suç oluşturduğu takdirde; fikri içtima hükümlerine göre belirlenecek ceza yarı oranında artırılır.
-
-(2) (İptal: Anayasa Mahkemesinin 7/7/2011 tarihli ve E.:2010/69, K.:2011/116 sayılı Kararı ile.; Yeniden düzenleme: 24/11/2016-6763/20 md.) Birinci fıkra kapsamı dışında kalan;
-
-a) Firarı kolaylaştırıcı her türlü alet ve malzemeyi,
-
-b) Her türlü saldırı ve savunma araçları ile yangın çıkarmaya yarayan malzemeyi,
-
-c) Alkol içeren her türlü içeceği,
-
-d) Kumar oynanmasına olanak sağlayan eşya ve malzemeyi,
-
-e) 188 inci maddede tanımlanan suçlar saklı kalmak üzere, yeşil reçeteye tabi ilaçları,
-
-f) Kurum idaresince incelenmek üzere alınanlar hariç, mahkemelerce yasaklanmış veya suç örgütlerini temsil eden yayın, afiş, pankart, resim, sembol, işaret, doküman ve benzeri malzemeler ile örgütsel haberleşme araçlarını,
-
-g) Yetkili makamlarca izin verilenler hariç, ses ve görüntü almaya yarayan araçları, ceza infaz kurumuna veya tutukevine sokan, buralarda bulunduran veya kullanan kişi bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Bir ve ikinci fıkralarda tanımlanan suçların hükümlü veya tutukluların muhafazasıyla görevli kişiler tarafından işlenmesi halinde, verilecek ceza bir kat artırılır.
-
-(4) Bir ve ikinci fıkralarda tanımlanan suçların konusunu oluşturan eşyayı yanında bulunduran veya kullanan hükümlü veya tutuklu, bunu kimden ve ne suretle elde ettiği hususunda bilgi verirse, verilecek ceza yarı oranında indirilir.
-
-Hak kullanımını ve beslenmeyi engelleme
-
-#### Madde 298- (1) Ceza infaz kurumları ve tutukevlerinde bulunan hükümlü ve
-
-tutukluların haberleşmelerini, ziyaretçileriyle görüşmelerini, iyileştirme ve eğitim programları çerçevesinde eğitim ve spor, meslek kazandırma ve işyurdu çalışmaları ile diğer sosyal ve kültürel faaliyetlere katılmalarını, kurum tabibince muayene ve tedavi edilmelerini, müdafi veya avukat tayin etmelerini, bunlarla görüşmelerini, mahkemelere veya Cumhuriyet başsavcılıklarına gitmelerini, kurum görevlileri ile görüşmelerini, salıverilenlerin kurum dışına çıkmalarını her ne suretle olursa olsun engelleyenler, hükümlü ve tutukluları bu fiillere teşvik edenler, bu yolda talimat verenler, mevzuatın hükümlü ve tutuklulara tanıdığı sair her türlü görüşme ve temas olanağını engelleyenler, bir yıldan üç yıla kadar hapis cezasıyla cezalandırılırlar.
-
-(2) Hükümlü ve tutukluların beslenmesini engelleyenler hakkında iki yıldan dört yıla kadar hapis cezası verilir. Hükümlü ve tutukluların açlık grevine veya ölüm orucuna teşvik veya ikna edilmeleri ya da bu yolda kendilerine talimat verilmesi de beslenmenin engellenmesi sayılır.
-
-(3) Beslenmenin engellenmesi nedeniyle kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinden biri veya ölüm meydana gelmiş ise, ayrıca kasten yaralama veya kasten öldürme suçlarına ilişkin hükümlere göre cezaya hükmolunur.
-
-ÜÇÜNCÜ BÖLÜM
-
-Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar Cumhurbaşkanına hakaret
-
-#### Madde 299- (1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis
-
-cezası ile cezalandırılır.
-
-(2) (Değişik: 29/6/2005 – 5377/35 md.) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
-
-(3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır. Devletin egemenlik alametlerini aşağılama
-
-#### Madde 300- (1) Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen
-
-aşağılayan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Anayasada belirlenen beyaz ay yıldızlı al bayrak özelliklerini taşıyan ve Türkiye Cumhuriyeti Devletinin egemenlik alameti olarak kullanılan her türlü işaret hakkında uygulanır.
-
-(2) İstiklal Marşını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Bu maddede tanımlanan suçların yabancı bir ülkede bir Türk vatandaşı tarafından işlenmesi halinde, verilecek ceza üçte bir oranında artırılır.
-
-Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama105
-
-#### Madde 301
-
-(Değişik: 30/4/2008-5759/1 md.)
-
-(1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-105 30/4/2008 tarihli ve 5759 sayılı Kanunun 1 inci maddesiyle bu madde başlığı "Türklüğü, Cumhuriyeti, Devletin kurum ve organlarını aşağılama" iken metne işlendiği şekilde değiştirilmiştir.
-
-(2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
-
-(3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
-
-(4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
-DÖRDÜNCÜ BÖLÜM
-
-Devletin Güvenliğine Karşı Suçlar
-
-Devletin birliğini ve ülke bütünlüğünü bozmak
-
-#### Article 294- (1) A person who enables the escape of a detained person or arrested person shall be
+#### Article 294- (1) A person who enables the escape of a person in custody or a detainee shall be
 
 punished with imprisonment from one to three years.
 
@@ -3712,365 +3708,339 @@ punished with imprisonment from one to three years.
 
 a) Life imprisonment, from five to eight years,
 
-b) Aggravated life imprisonment, imprisonment from eight to twelve years shall be imposed.
+b) Aggravated life imprisonment, from eight to twelve years, Imprisonment shall be imposed.
 
-(3) If these crimes are committed by using force or threat, the penalty to be imposed shall be increased by one third.
+(3) If these offenses are committed by using force or threat, the penalty to be imposed shall be increased by one third.
 
-(4) If the number of persons whose escape is enabled is more than one, the penalty to be imposed shall be increased from one third to one fold, taking this number into consideration.
+(4) If the number of persons whose escape is enabled is more than one, the penalty to be imposed shall be increased from one third to one fold taking this number into consideration.
 
-(5) If these crimes are committed by persons assigned with the custody or transfer of the detained person, arrested person or convict, the penalty to be imposed shall be increased by one third.
+(5) If these offenses are committed by persons in charge of guarding or transferring the person in custody, detainee or convict, the penalty to be imposed shall be increased by one third.
 
-(6) If these crimes are committed by an ascendant, descendant, spouse or sibling, the penalty to be imposed shall be reduced by one third.
+(6) If these offenses are committed by an ascendant, descendant, spouse or sibling, the penalty to be imposed shall be reduced by one third.
 
-(7) In the event that the aggravated forms of the crime of intentional injury by reason of consequence or the crime of intentional killing occur, or property is damaged during the commission of these crimes, a penalty shall also be imposed according to the provisions related to these crimes.
+(7) If the aggravated forms of the offense of intentional injury by reason of consequence or the offense of intentional killing occurs during the commission of these offenses, or if damage is caused to property, a penalty shall also be imposed according to the provisions regarding these offenses.
 
-(8) If a detained person, arrested person or convict escapes by taking advantage of the conduct of the person assigned with custody or transfer that is contrary to the duty of care and diligence, imprisonment from six months to three years shall be imposed.
+(8) If the person in custody, detainee or convict escapes by taking advantage of the person in charge of guarding or transferring acting contrary to the duty of care and diligence, imprisonment from six months to three years shall be imposed.
 
-Abuse of duty by the guardian
+Abuse of office by the guard
 
-#### Article 295- (1) If persons assigned with the custody or transfer of a detained person, arrested person or
+#### Article 295- (1) If persons in charge of guarding or transferring the person in custody,
 
-convict act contrary to the requirements of their duties, the provisions related to the crime of abuse of office shall be applied.
+detainee or convict act contrary to the requirements of their duties, the provisions regarding the offense of abuse of office shall be applied.
 
-(2) If a person assigned with custody or transfer permits the detained person, arrested person or convict to temporarily leave the place where he is located, contrary to the requirements of his duty; he shall be punished with imprisonment from six months to two years.
+(2) If the person in charge of guarding or transferring permits the person in custody, detainee or convict to temporarily leave the place where they are located contrary to the requirements of their duty; they shall be punished with imprisonment from six months to two years.
 
-(3) If the detained person, arrested person or convict escapes by taking advantage of this opportunity, the provisions related to the crime of intentionally enabling escape shall be applied.
+(3) If the person in custody, detainee or convict escapes by taking advantage of this opportunity, the provisions regarding the offense of intentionally enabling escape shall be applied.
 
-104 The phrase "Detained person," which was included here, has been removed from the article text by Article 34 of Law No. 5377 dated 29/6/2005.
+104 The phrase "Person in custody," appearing herein was removed from the text of the article by Article 34 of Law No. 5377 dated 29/6/2005.
 
-Rebellion of convicts or arrested persons
+Revolt of convicts or detainees
 
-#### Article 296- (1) In case of collective rebellion of convicts or arrested persons, each of them shall be
+#### Article 296- (1) In case of collective revolt of convicts or detainees, imprisonment from six
 
-sentenced to imprisonment from six months to three years. If the number of convicts or arrested persons is not more than three, no penalty shall be imposed for this crime.
+months to three years shall be imposed for each of them. If the number of convicts or detainees does not exceed three, no penalty shall be imposed for this offense.
 
-(2) If other crimes are committed during the rebellion, a penalty shall also be imposed according to the provisions related to these crimes.
+(2) If other offenses are committed during the revolt, a penalty shall also be imposed according to the provisions regarding these offenses.
 
-Introducing prohibited items into a penal institution or detention house
+Bringing prohibited items into the penal institution or detention house
 
-#### Article 297- (1) A person who introduces into or possesses in a penal institution or detention house a
+#### Article 297- (1) A person who brings into or possesses in a penal institution or detention house
 
-weapon, narcotic or stimulant substance, or electronic communication device shall be punished with imprisonment from two to five years. If the procurement or possession of the item constituting the subject matter of this crime constitutes a separate crime; the penalty to be determined according to the provisions of ideal concurrence shall be increased by half.
+weapons, narcotics or stimulants or electronic communication devices shall be punished with imprisonment from two to five years. If the procurement or possession of the items constituting the subject of this offense constitutes a separate offense; the penalty to be determined according to the provisions of ideal concurrence shall be increased by half.
 
-(2) (Annulled: By the Decision of the Constitutional Court dated 7/7/2011 and numbered E.:2010/69, K.:2011/116; Re-regulation: 24/11/2016-6763/20 art.) Outside the scope of the first paragraph;
+(2) (Annulled: By the Constitutional Court's Decision dated 7/7/2011 and numbered E.:2010/69, K.:2011/116.; Reorganization: 24/11/2016-6763/20 art.) Remaining outside the scope of the first paragraph;
 
 a) All kinds of tools and materials facilitating escape,
 
-b) All kinds of attack and defense tools and materials suitable for starting fires,
+b) All kinds of assault and defense instruments and materials used for starting fires,
 
 c) All kinds of beverages containing alcohol,
 
 d) Items and materials enabling gambling,
 
-e) Without prejudice to the crimes defined in Article 188, medicines subject to green prescription,
+e) Without prejudice to the offenses defined in Article 188, medications subject to green prescription,
 
-f) Except those taken for examination by the institutional administration, publications, posters, banners, pictures, symbols, signs, documents and similar materials prohibited by courts or representing criminal organizations, and organizational communication tools,
+f) Except those taken for examination by the institution administration, publications, posters, banners, pictures, symbols, signs, documents and similar materials prohibited by courts or representing criminal organizations, and organizational communication devices,
 
-g) Except those permitted by competent authorities, audio and video recording devices, a person who introduces into, possesses in, or uses in a penal institution or detention house shall be punished with imprisonment from one to three years.
+g) Except those permitted by competent authorities, devices used for audio and video recording, a person who brings into, possesses or uses in a penal institution or detention house shall be punished with imprisonment from one to three years.
 
-(3) If the crimes defined in the first and second paragraphs are committed by persons assigned with the custody of convicts or arrested persons, the penalty to be imposed shall be increased by one fold.
+(3) If the offenses defined in the first and second paragraphs are committed by persons in charge of guarding convicts or detainees, the penalty to be imposed shall be increased one fold.
 
-(4) If a convict or arrested person who possesses or uses items constituting the subject matter of the crimes defined in the first and second paragraphs provides information about from whom and in what manner he obtained it, the penalty to be imposed shall be reduced by half.
+(4) If the convict or detainee who possesses or uses the items constituting the subject of the offenses defined in the first and second paragraphs provides information about from whom and in what manner they obtained them, the penalty to be imposed shall be reduced by half.
 
 Preventing the exercise of rights and nutrition
 
-#### Article 298- (1) Those who prevent in any manner the convicts and arrested persons in penal institutions and
+#### Article 298- (1) Those who prevent in any manner the communication of convicts and
 
-detention houses from communicating, meeting with their visitors, participating in education and sports, vocational training and workshop activities and other social and cultural activities within the framework of rehabilitation and education programs, being examined and treated by the institutional physician, appointing a defender or lawyer, meeting with them, going to courts or Chief Public Prosecutor's Offices, meeting with institutional officials, or those released from leaving the institution, those who encourage convicts and arrested persons to these acts, those who give instructions in this direction, those who prevent any other kind of meeting and contact opportunity granted to convicts and arrested persons by the legislation, shall be punished with imprisonment from one to three years.
+detainees in penal institutions and detention houses, their meetings with visitors, their participation in education and sports, vocational training and workhouse activities and other social and cultural activities within the framework of rehabilitation and education programs, their examination and treatment by the institution physician, their appointment of a legal counsel or lawyer, their meetings with them, their going to courts or Chief Public Prosecutor's Offices, their meetings with institution officials, the release of those released from the institution, those who incite convicts and detainees to these acts, those who give instructions in this direction, those who prevent any other meeting and contact opportunities granted to convicts and detainees by legislation, shall be punished with imprisonment from one to three years.
 
-(2) Those who prevent the nutrition of convicts and arrested persons shall be given imprisonment from two to four years. Encouraging or persuading convicts and arrested persons to go on hunger strike or death fast, or giving them instructions in this direction shall also be considered as preventing nutrition.
+(2) Those who prevent the nutrition of convicts and detainees shall be punished with imprisonment from two to four years. The incitement or persuasion of convicts and detainees to hunger strike or death fast or giving them instructions in this direction shall also be deemed as preventing nutrition.
 
-(3) If one of the aggravated forms of the crime of intentional injury by reason of consequence or death has occurred due to the prevention of nutrition, a penalty shall also be imposed according to the provisions related to the crimes of intentional injury or intentional killing.
+(3) If one of the aggravated forms of the offense of intentional injury by reason of consequence or death has occurred due to the prevention of nutrition, a penalty shall also be imposed according to the provisions regarding the offenses of intentional injury or intentional killing.
 
-THIRD CHAPTER
+THIRD PART
 
-Crimes Against the Sovereign Emblems of the State and the Dignity of Its Organs Insult to the President
+Offenses Against the State's Sovereignty Symbols and the Dignity of Its Organs Insult to the President
 
-#### Article 299- (1) A person who insults the President shall be punished with imprisonment from one to four
+#### Article 299- (1) A person who insults the President shall be punished with imprisonment from
 
-years.
+one to four years.
 
-(2) (Amended: 29/6/2005 – 5377/35 art.) If the crime is committed publicly, the penalty to be imposed shall be increased by one sixth.
+(2) (Amended: 29/6/2005 – 5377/35 art.) If the offense is committed publicly, the penalty to be imposed shall be increased by one sixth.
 
-(3) Prosecution for this crime is subject to the permission of the Minister of Justice. Degrading the sovereign emblems of the State
+(3) Prosecution for this offense is subject to the authorization of the Minister of Justice. Degrading the state's sovereignty symbols
 
-#### Article 300- (1) A person who degrades the Turkish Flag by tearing, burning or otherwise and publicly
+#### Article 300- (1) A person who degrades the Turkish Flag by tearing, burning or in any other
 
-shall be punished with imprisonment from one to three years. This provision shall apply to all kinds of signs that bear the characteristics of the red flag with white crescent and star as determined in the Constitution and used as the sovereign emblem of the Republic of Turkey.
+manner and publicly shall be punished with imprisonment from one to three years. This provision shall apply to all kinds of signs bearing the characteristics of the white crescent star on red flag determined in the Constitution and used as a symbol of sovereignty of the Republic of Turkey.
 
 (2) A person who publicly degrades the National Anthem shall be punished with imprisonment from six months to two years.
 
-(3) If the crimes defined in this article are committed by a Turkish citizen in a foreign country, the penalty to be imposed shall be increased by one third.
+(3) If the offenses defined in this article are committed by a Turkish citizen in a foreign country, the penalty to be imposed shall be increased by one third.
 
-Degrading the Turkish Nation, the State of the Republic of Turkey, the institutions and organs of the State105
+Degrading the Turkish Nation, the Republic of Turkey, the Institutions and Organs of the State105
 
 #### Article 301
 
 (Amended: 30/4/2008-5759/1 art.)
 
-(1) A person who publicly degrades the Turkish Nation, the State of the Republic of Turkey, the Grand National Assembly of Turkey, the Government of the Republic of Turkey and the judicial organs of the State shall be punished with imprisonment from six months to two years.
+(1) A person who publicly degrades the Turkish Nation, the Republic of Turkey, the Grand National Assembly of Turkey, the Government of the Republic of Turkey and the judicial organs of the State shall be punished with imprisonment from six months to two years.
 
-105 By Article 1 of Law No. 5759 dated 30/4/2008, this article title has been changed as incorporated in the text from "Degrading Turkishness, the Republic, the institutions and organs of the State."
+105 By Article 1 of Law No. 5759 dated 30/4/2008, this article heading was changed from "Degrading Turkishness, the Republic, the Institutions and Organs of the State" to as incorporated in the text.
 
 (2) A person who publicly degrades the military or security organization of the State shall be punished according to the provision of the first paragraph.
 
-(3) Expression of thought made for the purpose of criticism does not constitute a crime.
+(3) Expressions of thought made for the purpose of criticism do not constitute an offense.
 
-(4) Investigation for this crime is subject to the permission of the Minister of Justice.
+(4) Investigation for this offense is subject to the authorization of the Minister of Justice.
 
-FOURTH CHAPTER
+FOURTH PART
 
-Crimes Against the Security of the State
+Offenses Against State Security
 
-Disrupting the unity of the State and the integrity of the country
+Disrupting the unity of the state and territorial integrity
 
 #### Article 302
 
-(1) (Amended: 29/6/2005 – 5377/36 art.) Any person who commits an act aimed at placing all or part of the State territories under the sovereignty of a foreign state, or at weakening the independence of the State, or at disrupting its unity, or at separating a part of the territories under the sovereignty of the State from the State administration, shall be punished by aggravated life imprisonment.
+(1) (Amended: 29/6/2005 – 5377/36 art.) A person who commits an act aimed at placing all or part of the State territory under the sovereignty of a foreign state, or at weakening the independence of the State, or at disrupting its unity, or at separating a part of the territories under the sovereignty of the State from State administration, shall be punished by aggravated life imprisonment.
 
-(2) In case other crimes are committed during the commission of this crime, a sentence shall also be imposed for these crimes according to the relevant provisions.
+(2) If other crimes are committed during the commission of this crime, a penalty shall also be imposed for these crimes according to the relevant provisions.
 
-(3) Legal entities shall be subject to security measures specific to them due to the commission of the crimes defined in this article.
+(3) Legal persons shall be sentenced to security measures specific to them on account of the commission of the crimes defined in this article.
 
-Collaborating with the enemy
+Cooperation with the enemy
 
-#### Article 303- (1) A citizen who accepts service in the army of a state at war with
+#### Article 303- (1) A citizen who accepts service in the army of a state at war with the
 
-the Republic of Turkey, or who enters into armed struggle against the Republic of Turkey on the side of the enemy state, shall be punished by life imprisonment.
+Republic of Turkey, or who enters into armed struggle against the Republic of Turkey on the side of the enemy state, shall be punished by life imprisonment.
 
-(2) A citizen who assumes any command duty in the enemy state army shall be punished by aggravated life imprisonment.
+(2) A citizen who undertakes any command duty in the enemy state army shall be punished by aggravated life imprisonment.
 
-(3) In case other crimes are committed during the commission of the crimes defined in the first and second paragraphs, a sentence shall also be imposed for these crimes according to the relevant provisions.
+(3) If other crimes are committed during the commission of the crimes defined in paragraphs one and two, a penalty shall also be imposed for these crimes according to the relevant provisions.
 
-(4) A citizen who is present in the territory of the enemy state during wartime and is obliged to be taken into service in the army of that state shall not be sentenced to punishment for this reason. Inciting war against the State
+(4) A citizen who is in enemy state territory during wartime and is obliged to be taken into service in the army of that state shall not be sentenced to a penalty for this reason. Incitement to war against the State
 
-#### Article 304- (1) Any person who incites foreign state officials to declare war or
+#### Article 304- (1) A person who incites foreign state authorities to declare war
 
-engage in hostile acts against the Republic of Turkey, or who collaborates with foreign state officials for this purpose, shall be punished by imprisonment from ten years to twenty years. (Second sentence repealed: 29/6/2005 – 5377/37 art.)
+against or engage in hostile acts towards the Republic of Turkey, or who cooperates with foreign state authorities for this purpose, shall be punished by imprisonment from ten to twenty years. (Repealed second sentence: 29/6/2005 – 5377/37 art.)
 
 (2) In the application of this article, direct or indirect support of organizations established to commit crimes against the security of the Republic of Turkey shall be considered a hostile act.
 
-(3) Legal entities shall be subject to security measures specific to them due to the commission of the crime defined in this article.
+(3) Legal persons shall be sentenced to security measures specific to them on account of the commission of the crime defined in this article.
 
-Obtaining benefits for engaging in activities against fundamental national interests106
+Obtaining benefit for engaging in activities against fundamental national interests106
 
 #### Article 305
 
-(1) (Amended paragraph: 29/6/2005 – 5377/38 art.) A citizen or a foreigner residing in Turkey who obtains material benefits directly or indirectly from foreign persons or organizations for himself or for another, with the intent to commit acts against fundamental national interests or for this reason, shall be sentenced to imprisonment from three years to ten years and a judicial fine of up to ten thousand days. The person who provides or promises benefits shall also be sentenced to the same penalty.
+(1) (Amended paragraph: 29/6/2005 – 5377/38 art.) A citizen or a foreigner in Turkey who obtains material benefit directly or indirectly from foreign persons or organizations for himself or for another, with the intention of engaging in acts against fundamental national interests or for this reason, shall be sentenced to imprisonment from three to ten years and a judicial fine of up to ten thousand days. The same penalty shall also be imposed on the person who provides or promises the benefit.
 
-(2) (Amended paragraph: 29/6/2005 – 5377/38 art.) If the act is committed during wartime, the sentence to be imposed shall be increased by half.
+(2) (Amended paragraph: 29/6/2005 – 5377/38 art.) If the act is committed during war, the penalty to be imposed shall be increased by half.
 
 (3) If the crime is committed outside of a state of war, prosecution for this reason shall be subject to the permission of the Minister of Justice.
 
-(4) The expression fundamental national interests means independence, territorial integrity, national security and the fundamental characteristics of the Republic as specified in the Constitution.
+(4) The term fundamental national interests means independence, territorial integrity, national security and the fundamental characteristics of the Republic as specified in the Constitution.
 
 Recruiting soldiers against a foreign state
 
 #### Article 306
 
-(1) Any person who, without authorization, recruits soldiers against a foreign state or engages in other hostile acts in a manner that would place the Turkish State in danger of war, shall be sentenced to imprisonment from five years to twelve years.
+(1) A person who, without authorization, recruits soldiers against a foreign state or engages in other hostile acts in a manner that places the Turkish State in danger of war, shall be sentenced to imprisonment from five to twelve years.
 
 (2) If war occurs as a result of the act, the perpetrator shall be sentenced to life imprisonment.
 
-(3) If the act is only of a nature to disrupt political relations with the foreign state or to place the Turkish State or Turkish citizens in danger of retaliation, the perpetrator shall be sentenced to imprisonment from two years to eight years.
+(3) If the act is of a nature only to disrupt political relations with the foreign state or to place the Turkish State or Turkish citizens in danger of retaliation, the perpetrator shall be sentenced to imprisonment from two to eight years.
 
-(4) If political relations are severed or retaliation occurs, imprisonment from three years to ten years shall be imposed.
+(4) If political relations are severed or retaliation occurs, imprisonment from three to ten years shall be imposed.
 
-(5) Prosecution of the crime set forth in this article shall be subject to the permission of the Minister of Justice.
+(5) Prosecution of the crime specified in this article shall be subject to the permission of the Minister of Justice.
 
-(6) The provisions of this article shall not apply to legitimate defense resistance movements against foreign state forces occupying all or part of the country's territories in actual war.
+(6) The provisions of this article shall not apply to legitimate self-defense resistance movements against foreign state forces that occupy all or part of the country's territory in a state of actual war.
 
-Destruction of military facilities and agreement for the benefit of enemy military operations
+Destruction of military installations and agreement for the benefit of enemy military operations
 
-#### Article 307- (1) Any person who partially or completely destroys, or renders
+#### Article 307- (1) A person who partially or completely destroys, or renders
 
-unusable even temporarily, the land, sea and air transportation vehicles, roads, institutions, depots and other military facilities belonging to or placed at the service of the armed forces of the State, even if they have not yet been completed, shall be sentenced to imprisonment from six years to twelve years.
+temporarily or otherwise unusable, land, sea and air transportation vehicles, roads, facilities, depots and other military installations belonging to or placed in the service of the State's armed forces, even if they have not yet been completed, shall be sentenced to imprisonment from six to twelve years.
 
-(2) If the crime has been;
+(2) If the crime;
 
-a) Committed in the interest of a state at war with Turkey, 106 The title of this article was "Acting against fundamental national interests" and was changed to "Obtaining benefits for engaging in activities against fundamental national interests" by Article 38 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
+a) Was committed for the benefit of a state at war with Turkey, 106 The title of this article was "Acting against fundamental national interests" and was amended to "Obtaining benefit for engaging in activities against fundamental national interests" by Article 38 of Law No. 5377 dated 29/6/2005 and incorporated into the text.
 
-b) Endangered the State's war preparations or war power and capability or military operations, an aggravated life imprisonment sentence shall be imposed.
+b) Has endangered the State's war preparations or war power and capability or military operations, aggravated life imprisonment shall be imposed.
 
-(3) If the destruction or rendering unusable has occurred as a result of negligence of the person holding, or responsible for protecting and supervising, the building, facility or property specified in the first paragraph, or if the commission of the crime has been facilitated for this reason, that person shall be sentenced to imprisonment from one year to five years.
+(3) If the destruction or rendering unusable occurred as a result of the negligence of the person who holds or is obliged to protect and supervise the building, installation or property specified in the first paragraph, or if the commission of the crime was facilitated for this reason, that person shall be sentenced to imprisonment from one to five years.
 
-(4) Any person who, in wartime, to the detriment of the Turkish State, conspires with a foreigner with the intent to facilitate enemy military operations or to harm the military operations of the Turkish State, or who commits acts aimed at producing the same results even without conspiracy, shall be sentenced to imprisonment from ten years to fifteen years.
+(4) A person who, in wartime, makes an agreement with a foreigner with the aim of facilitating enemy military operations or damaging the military operations of the Turkish State to the detriment of the Turkish State, or who commits acts aimed at producing the same results even if there is no agreement, shall be sentenced to imprisonment from ten to fifteen years.
 
-(5) If, as a result of the act defined in the fourth paragraph, enemy military operations have actually been facilitated or the military operations of the Turkish State have been harmed, the perpetrator shall be sentenced to aggravated life imprisonment.
+(5) If, as a result of the act defined in the fourth paragraph, enemy military operations are actually facilitated or the military operations of the Turkish State are damaged, the perpetrator shall be sentenced to aggravated life imprisonment.
 
-(6) The foreigner who conspires with the person who commits the crimes set forth in the fourth and fifth paragraphs shall also be sentenced to the same penalty.
+(6) The foreigner who makes an agreement with the person who commits the crimes specified in paragraphs four and five shall also be given the same penalty.
 
-(7) The provisions of this article shall also apply if the acts set forth in the above paragraphs are committed in Turkey to the detriment of a state that has an alliance or partnership with the Turkish State for war.
+(7) The provisions of this article shall also apply if the acts specified in the above paragraphs are committed in Turkey to the detriment of a state that has an alliance or participation with the Turkish State for war.
 
-Material and financial assistance to enemy state
+Material and financial assistance to the enemy state
 
-#### Article 308- (1) A citizen who gives, reciprocally or unreciprocally, directly or
+#### Article 308- (1) A citizen who gives all kinds of property that can be used in war
 
-indirectly, all kinds of goods that can be used against the Republic of Turkey in war, to the state with which the Republic of Turkey is at war, shall be punished by imprisonment from five years to fifteen years. This provision shall also apply to foreigners residing in Turkey.
+against the Republic of Turkey to a state with which the Republic of Turkey is at war, reciprocally or unilaterally, directly or indirectly, shall be punished by imprisonment from five to fifteen years. This provision shall also apply to foreigners residing in Turkey.
 
-(2) The same penalty shall be imposed on a citizen or foreigner residing in Turkey who participates in borrowings made for the benefit of the enemy state during wartime or in payments for whatever reason, or who facilitates transactions related to them.
+(2) The same penalty shall be given to a citizen or foreigner residing in Turkey who participates in borrowings made for the benefit of the enemy state during wartime or in payments for whatever reason, or who facilitates transactions related to them.
 
-(3) Outside the cases set forth in the first paragraph, even if it had begun before the war, a citizen or foreigner residing in Turkey who trades directly or indirectly with citizens of the enemy state or other persons residing in the territory of the enemy state, wherever they may be, to the detriment of the Turkish State or in a manner that would have a positive effect on the war power of the enemy state, shall be sentenced to imprisonment from two years to five years and a judicial fine of up to ten thousand days.
+(3) Outside the cases specified in the first paragraph, even if it began before the war, a citizen or foreigner residing in Turkey who trades directly or indirectly with citizens of the enemy state or other persons residing in enemy state territory, wherever they may be, to the detriment of the Turkish State or in a manner that will have a positive effect on the war power of the enemy state, shall be sentenced to imprisonment from two to five years and a judicial fine of up to ten thousand days.
 
-(4) The provisions of this article shall also apply if the acts set forth in the above paragraphs are committed for the benefit of a state that has an alliance or partnership with the enemy state for war.
+(4) The provisions of this article shall also apply if the acts specified in the above paragraphs are committed for the benefit of a state that has an alliance or participation with the enemy state for war.
 
-FIFTH SECTION
+FIFTH CHAPTER
 
 Crimes Against the Constitutional Order and the Functioning of This Order
 
 Violation of the Constitution
 
-#### Article 309- (1) Those who attempt, by using force and violence, to abolish the order envisaged by the Constitution of the Republic of Turkey,
-
-or to introduce another order in place of this order, or to prevent the actual implementation of this order, shall be punished by aggravated life imprisonment.
+#### Article 309- (1) Those who attempt to abolish the order envisaged by the Constitution of the Republic of Turkey or to replace this order with another order or to prevent the actual implementation of this order by using force and violence shall be punished with aggravated life imprisonment.
 
 (2) If other crimes are committed during the commission of this crime, sentences shall also be imposed for these crimes according to the relevant provisions.
 
-(3) Legal persons shall be subject to security measures specific to them for the commission of the crimes defined in this article.
+(3) Legal persons shall be sentenced to security measures specific to them for the commission of the crimes defined in this article.
 
 Assassination and physical assault on the President
 
-#### Article 310- (1) A person who commits assassination against the President shall be punished by aggravated life
+#### Article 310- (1) A person who commits an assassination attempt on the President shall be punished with aggravated life imprisonment. In case of an attempt to commit this act, a sentence shall be imposed as if the crime had been completed.
 
-imprisonment. If this act is attempted, it shall be sentenced as if the crime was completed.
-
-(2) A person who commits other physical assaults against the President shall be sentenced by increasing the penalty for the relevant crime by half. However, the penalty to be imposed in this manner shall not be less than five years.
+(2) A person who commits other physical assaults against the President shall be sentenced to the punishment related to the relevant crime, increased by half. However, the sentence to be imposed in this manner cannot be less than five years.
 
 Crime against the legislative body
 
-#### Article 311- (1) Those who attempt, by using force and violence, to abolish the Grand National Assembly of Turkey
-
-or to prevent the Grand National Assembly of Turkey from performing its duties partially or completely, shall be punished by aggravated life imprisonment.
+#### Article 311- (1) Those who attempt to abolish the Grand National Assembly of Turkey or to prevent the Grand National Assembly of Turkey from performing its duties partially or completely by using force and violence shall be punished with aggravated life imprisonment.
 
 (2) If other crimes are committed during the commission of this crime, sentences shall also be imposed for these crimes according to the relevant provisions.
 
 Crime against the Government
 
-#### Article 312- (1) A person who attempts, by using force and violence, to abolish the Government of the Republic of Turkey
-
-or to prevent it from performing its duties partially or completely, shall be sentenced to aggravated life imprisonment.
+#### Article 312- (1) A person who attempts to abolish the Government of the Republic of Turkey or to prevent it from performing its duties partially or completely by using force and violence shall be sentenced to aggravated life imprisonment.
 
 (2) If other crimes are committed during the commission of this crime, sentences shall also be imposed for these crimes according to the relevant provisions.
 
-Armed insurrection against the Government of the Republic of Turkey
+Armed rebellion against the Government of the Republic of Turkey
 
-#### Article 313- (1) A person who incites the people to an armed insurrection against the Government of the Republic of Turkey
+#### Article 313- (1) A person who incites the people to armed rebellion against the Government of the Republic of Turkey shall be sentenced to imprisonment from fifteen years to twenty years. If the rebellion occurs, a sentence of imprisonment from twenty years to twenty-five years shall be imposed on the person who incited it.
 
-shall be sentenced to imprisonment from fifteen years to twenty years. If the insurrection is realized, the person who incited it shall be sentenced to imprisonment from twenty years to twenty-five years.
+(2) A person who leads an armed rebellion against the Government of the Republic of Turkey shall be punished with aggravated life imprisonment. Other persons participating in the rebellion shall be sentenced to imprisonment from six years to ten years.
 
-(2) A person who leads an armed insurrection against the Government of the Republic of Turkey shall be punished by aggravated life imprisonment. Other persons who participate in the insurrection shall be sentenced to imprisonment from six years to ten years.
-
-(3) If the crimes defined in the first and second paragraphs are committed by taking advantage of the convenience provided by the State being in a state of war, aggravated life imprisonment shall be imposed.
+(3) If the crimes defined in the first and second paragraphs are committed by taking advantage of the facilities provided by the State being at war, aggravated life imprisonment shall be imposed.
 
 (4) If other crimes are committed during the commission of the crimes defined in the first and second paragraphs, sentences shall also be imposed for these crimes according to the relevant provisions.
 
 Armed organization
 
-#### Article 314- (1) A person who establishes or directs an armed organization for the purpose of committing the crimes in the fourth and fifth sections of this part
+#### Article 314- (1) A person who establishes or manages an armed organization for the purpose of committing the crimes contained in the fourth and fifth chapters of this part shall be punished with imprisonment from ten years to fifteen years.
 
-shall be punished by imprisonment from ten years to fifteen years.
+(2) Those who are members of the organization defined in the first paragraph shall be sentenced to imprisonment from five years to ten years.
 
-(2) Members of the organization defined in the first paragraph shall be sentenced to imprisonment from five years to ten years.
+(3) Other provisions related to the crime of establishing an organization for the purpose of committing crimes shall be applied exactly for this crime.
 
-(3) Other provisions regarding the crime of establishing an organization for the purpose of committing crimes shall be applied as is with respect to this crime.
+Supplying weapons
 
-Providing weapons
+#### Article 315- (1) A person who, knowing their purposes, supplies, transports or stores weapons for these organizations to be used in the activities of the organizations defined in the above article, by producing, purchasing or bringing them into the country, shall be punished with imprisonment from ten years to fifteen years.
 
-#### Article 315- (1) A person who, knowing the purposes of the organizations defined in the above article, provides, transports or stores weapons to these organizations by producing, purchasing or importing them into the country for use in the activities of these organizations
+Agreement for crime
 
-shall be punished by imprisonment from ten years to fifteen years.
+#### Article 316- (1) If two or more persons agree in a manner determined by material facts to commit any of the crimes contained in the fourth and fifth chapters of this part with appropriate means, imprisonment from three years to twelve years shall be imposed according to the degree of severity of the crimes.
 
-Agreement to commit crime
+(2) Those who withdraw from this alliance before the intended crime is committed or before an investigation is initiated due to the agreement shall not be punished.
 
-#### Article 316- (1) If two or more persons agree in a manner determined by material facts to commit any of the crimes in the fourth and fifth sections of this part by suitable means
-
-, imprisonment from three years to twelve years shall be imposed according to the degree of severity of the crimes.
-
-(2) Those who withdraw from this association before the intended crime is committed or before an investigation is initiated due to the agreement shall not be punished.
-
-SIXTH SECTION
+SIXTH CHAPTER
 
 Crimes Against National Defense
 
 Usurpation of military commands
 
-#### Article 317- (1) Those who, although they are not legally authorized or appointed by the State, assume command of a military unit or navy or warship or war air fleet or a fortress or fortified position or a military base or facility, a port or city
+#### Article 317- (1) Those who assume command of a military unit or navy or warship or war air fleet or a fortress or fortified position or a military base or facility, a port or city, although they are not legally authorized or have not been commissioned by the State, shall be sentenced to life imprisonment.
 
-shall be sentenced to life imprisonment.
+(2) The same sentence shall be imposed on those who are commanders of the places indicated above by being legally authorized or commissioned by the State, but who do not comply with the orders given by the competent authorities to relinquish command.
 
-(2) Those who are commanders of the places indicated above by being legally authorized or appointed by the State, who do not comply with orders given by competent authorities to leave the command, shall also be sentenced to the same penalty.
-
-Discouraging the people from military service
+Discouraging people from military service
 
 #### Article 318
 
-(1) (Amended: 11/4/2013-6459/Art. 13) Those who encourage or suggest in a manner that will cause those performing military service to desert or those who will join military service to abandon performing this service shall be sentenced to imprisonment from six months to two years.
+(1) (Amended: 11/4/2013-6459/13 art.) Those who encourage or suggest in a manner that will incite those performing military service to desert or will dissuade those who will participate in military service from performing this service shall be sentenced to imprisonment from six months to two years.
 
-(2) If the act is committed through the press and media, the penalty shall be increased by half.
+(2) If the act is committed through press and publication, the sentence shall be increased by half.
 
 Inciting soldiers to disobedience
 
-#### Article 319- (1) Those who direct and incite soldiers or other persons performing duties under military administration to disobedience to the laws or to break their oaths or to violate military discipline or their duties related to military service, and those who praise or say they approve of actions contrary to the laws, oaths or discipline or other duties in front of soldiers
-
-shall be sentenced to imprisonment from one year to three years.
+#### Article 319- (1) Those who direct and incite soldiers or other persons serving under military administration to disobedience to laws or to break their oaths or to violate military discipline or their duties related to military service, and those who praise or state their approval of actions contrary to laws, oaths or discipline or other duties in front of soldiers, shall be sentenced to imprisonment from one year to three years.
 
 (2) If the act is committed publicly, imprisonment from two years to five years shall be imposed.
 
-(3) If the act is committed during wartime, the penalty shall be increased by one fold.
+(3) If the act is committed during wartime, the sentence shall be increased by one fold.
 
-Recruiting soldiers for foreign service, enlistment
+Recruiting for foreign service, enlisting
 
-#### Article 320- (1) A person who, without the permission of the Government, recruits soldiers from among citizens or arms citizens within the Country to work in the service of a foreigner or foreign State or in their favor
+#### Article 320- (1) A person who, without the permission of the Government, recruits soldiers from citizens or arms citizens within the Country to work in the service of a foreigner or foreign State or in their favor, shall be sentenced to imprisonment from three years to six years.
 
-shall be sentenced to imprisonment from three years to six years.
+(2) If there are soldiers or persons of military age among those recruited as soldiers or armed, the sentence shall be increased by one third.
 
-(2) If there are soldiers or those of military age among those recruited or armed, the penalty shall be increased by one-third.
-
-(3) A person who accepts the service in the first paragraph shall be sentenced to imprisonment from one year to three years.
+(3) A person who accepts the service mentioned in the first paragraph shall be sentenced to imprisonment from one year to three years.
 
 Failure to comply with orders during wartime
 
-#### Article 321- (1) A person who knowingly acts contrary to the orders or decisions of the competent authorities and bodies of the State during wartime
-
-shall be sentenced to imprisonment from one year to six years.
+#### Article 321- (1) A person who knowingly acts contrary to the orders or decisions of the competent authorities and bodies of the State during wartime shall be sentenced to imprisonment from one year to six years.
 
 Obligations during wartime
 
-#### Article 322- (1) During wartime, a person who does not fulfill, partially or completely, the obligations in the contract made with the State or a public institution or an institution performing public services or providing public needs to do business or provide goods for the needs of the State's armed forces or the people
+#### Article 322- (1) A person who, during wartime, does not fulfill partially or completely the obligations in the contract made by the State or a public institution or an organization providing public services or meeting public needs to do business or provide goods for the needs of the State's armed forces or the people, shall be sentenced to imprisonment from three years to ten years and judicial fine up to ten thousand days.
 
-shall be sentenced to imprisonment from three years to ten years and judicial fine up to ten thousand days.
+(2) If the failure to fulfill the obligations partially or completely arises from negligence, up to three-fourths of the sentence may be reduced.
 
-(2) If the failure to fulfill the obligations partially or completely arises from negligence, up to three-fourths of the penalty may be reduced.
+(3) If the partial or complete non-fulfillment of the obligation is caused by the principal obligors and intermediaries with whom they have contracts or their representatives, the same sentences shall be applied to them as well.
 
-(3) If the principal obligors and intermediaries who have contracts with them or their representatives have caused the obligation to be partially or completely unfulfilled, the same penalties shall also be applied to them.
+(4) Those persons mentioned in the above paragraphs who commit fraud in fulfilling obligations during wartime shall be sentenced to imprisonment from ten years to fifteen years and judicial fine up to ten thousand days.
 
-(4) Persons mentioned in the above paragraphs who commit fraud in the fulfillment of obligations during wartime shall be sentenced to imprisonment from ten years to fifteen years and judicial fine up to ten thousand days.
+Spreading false news in war
 
-Spreading false news during war
+#### Article 323- (1) During wartime, a person who disseminates or transmits baseless or exaggerated news or information based on special purposes in a manner that will cause public anxiety and excitement or will undermine public morale or will reduce the country's resistance against the enemy, or who engages in any activity that may harm fundamental national interests, shall be sentenced to imprisonment from five years to ten years.
 
-#### Article 323- (1) A person who, during war, disseminates or transmits unfounded or exaggerated news or information based on a special purpose in a manner that will cause the public to feel anxiety and excitement, or will undermine the morale of the people, or will reduce the country's resistance against the enemy, or who engages in any activity that may harm fundamental national interests, shall be sentenced to imprisonment from five years to ten years.
-
-(2) If the act is committed;
+(2) If the act;
 
 a) Through propaganda,
 
-b) Towards soldiers,
+b) Against soldiers,
 
-c) As a result of an agreement with a foreigner, the penalty to be imposed shall be imprisonment from ten years to twenty years.
+c) As a result of an agreement with a foreigner, Is committed, the penalty to be imposed shall be imprisonment from ten years to twenty years.
 
-(3) If the act is committed as a result of an agreement with the enemy, a sentence of life imprisonment shall be imposed.
+(3) If the act is committed as a result of an agreement with the enemy, life imprisonment shall be imposed.
 
-(4) A person who, in wartime, engages in actions aimed at reducing the value of foreign currencies or influencing the value of public credit instruments in a manner that will endanger the nation's resistance against the enemy shall be sentenced to imprisonment from five years to ten years and a judicial fine of up to three thousand days.
+(4) A person who, during wartime, engages in actions aimed at decreasing the value of foreign currencies or affecting the value of publicly trusted papers in a manner that will endanger the nation's resistance against the enemy shall be sentenced to imprisonment from five years to ten years and a judicial fine of up to three thousand days.
 
 (5) If the act specified in the fourth paragraph is committed as a result of an agreement with a foreigner, the penalty shall be increased by half; if committed as a result of an agreement with the enemy, it shall be increased by one fold.
 
-Neglect of duty related to mobilization
+Negligence of duty related to mobilization
 
 #### Article 324- (1) A public official who neglects or delays his duties related to mobilization in peacetime shall be sentenced to imprisonment from six months to three years.
 
 Acceptance of titles and similar ranks from the enemy
 
-#### Article 325- (1) A citizen who accepts an academic degree or honorary title, decoration and other honorary rank or salary or other benefits pertaining thereto from a state at war with Turkey shall be sentenced to imprisonment from one year to three years.
+#### Article 325- (1) A citizen who accepts an academic degree or honorary title, decoration, and other honorary rank or salary or other benefits attached thereto from a state at war with Turkey shall be sentenced to imprisonment from one year to three years.
 
 SEVENTH CHAPTER
 
@@ -4078,87 +4048,95 @@ Crimes Against State Secrets and Espionage
 
 Documents related to state security
 
-#### Article 326- (1) A person who partially or completely destroys, ruins or commits forgery on documents or instruments related to the security of the State or its internal or external political interests, or who uses them, even temporarily, in a place other than where they were allocated, or who obtains or steals them by fraud, shall be sentenced to imprisonment from eight years to twelve years.
+#### Article 326- (1) A person who partially or completely destroys, damages, or commits forgery on documents or papers related to the security of the State or its internal or external political interests, or who uses them, even temporarily, in a place other than where they were allocated, or who obtains or steals them through deceit shall be sentenced to imprisonment from eight years to twelve years.
 
-(2) If the aforementioned acts are committed during war or have endangered the State's war preparations or war effectiveness or military operations, a sentence of life imprisonment shall be imposed.
+(2) If the acts specified above are committed during wartime or endanger the State's war preparations or war effectiveness or military operations, life imprisonment shall be imposed.
 
 Obtaining information related to state security
 
-#### Article 327- (1) A person who obtains information that, by its nature, must remain secret in terms of the security of the State or its internal or external political interests, shall be sentenced to imprisonment from three years to eight years.
+#### Article 327- (1) A person who obtains information that must remain secret by its nature in terms of the security of the State or its internal or external political interests shall be sentenced to imprisonment from three years to eight years.
 
-(2) If the act is committed during war or has endangered the State's war preparations or war effectiveness or military operations, a sentence of life imprisonment shall be imposed. Political or military espionage
+(2) If the act is committed during wartime or endangers the State's war preparations or war effectiveness or military operations, life imprisonment shall be imposed.
 
-#### Article 328. - (1) A person who obtains information that, by its nature, must remain secret in terms of the security of the State or its internal or external political interests, for the purpose of political or military espionage, shall be sentenced to imprisonment from fifteen years to twenty years.
+Political or military espionage
+
+#### Article 328. - (1) A person who obtains information that must remain secret by its nature in terms of the security of the State or its internal or external political interests for the purpose of political or military espionage shall be sentenced to imprisonment from fifteen years to twenty years.
 
 (2) If the act;
 
 a) Is committed for the benefit of a state at war with Turkey,
 
-b) Is committed during war or has endangered the State's war preparations or war effectiveness or military operations, The perpetrator shall be punished with aggravated life imprisonment.
+b) Is committed during wartime or endangers the State's war preparations or war effectiveness or military operations, The perpetrator shall be punished with aggravated life imprisonment.
 
 Disclosure of information related to state security and political interests
 
-#### Article 329- (1) A person who discloses information that, by its nature, must remain secret in terms of the security of the State or its internal or external political interests, shall be sentenced to imprisonment from five years to ten years.
+#### Article 329- (1) A person who discloses information that must remain secret by its nature in terms of the security of the State or its internal or external political interests shall be sentenced to imprisonment from five years to ten years.
 
-(2) If the act is committed in wartime or has endangered the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from ten years to fifteen years.
+(2) If the act is committed during wartime or endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from ten years to fifteen years.
 
-(3) If the act has occurred as a result of the perpetrator's negligence, in the case specified in the first paragraph, the perpetrator shall be sentenced to imprisonment from six months to two years, and in the presence of one of the cases specified in the second paragraph, to imprisonment from three years to eight years.
+(3) If the act occurs as a result of the perpetrator's negligence, in the case specified in the first paragraph, the perpetrator shall be sentenced to imprisonment from six months to two years, and in the case of the existence of one of the situations specified in the second paragraph, to imprisonment from three years to eight years.
 
 Disclosure of information that must remain secret
 
-#### Article 330- (1) A person who discloses information that, by its nature, must remain secret in terms of the security of the State or its internal or external political interests, for the purpose of political or military espionage, shall be sentenced to life imprisonment.
+#### Article 330- (1) A person who discloses information that must remain secret by its nature in terms of the security of the State or its internal or external political interests for the purpose of political or military espionage shall be sentenced to life imprisonment.
 
-(2) If the act is committed in wartime or has endangered the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to aggravated life imprisonment.
+(2) If the act is committed during wartime or endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to aggravated life imprisonment.
 
 International espionage
 
-#### Article 331- (1) A citizen who obtains information that, by its nature, must remain secret in terms of the security or internal or external political interests of a foreign state, for the purpose of political or military espionage in favor of another foreign state, or a foreigner who has obtained this in Turkey, shall be sentenced to imprisonment from one year to four years.
+#### Article 331- (1) A citizen who obtains information that must remain secret by its nature in terms of the security or internal or external political interests of a foreign state for the purpose of political or military espionage on behalf of another foreign state, or a foreigner who has obtained this in Turkey, shall be sentenced to imprisonment from one year to four years.
 
-Entry into military prohibited zones
+Entering military restricted zones
 
-#### Article 332- (1) Those who enter places where entry has been prohibited for the military interests of the State, secretly or by fraud, shall be sentenced to imprisonment from two years to five years.
+#### Article 332- (1) Those who enter places that are prohibited from entry due to the military interests of the State, secretly or through deceit, shall be sentenced to imprisonment from two years to five years.
 
-(2) If the act is committed in wartime, the perpetrator shall be sentenced to imprisonment from three years to eight years. Taking advantage of state secrets, disloyalty in state services
+(2) If the act is committed during wartime, the perpetrator shall be sentenced to imprisonment from three years to eight years.
 
-#### Article 333- (1) A person who uses or causes to be used, for his own or another's benefit, scientific discoveries or new inventions or industrial innovations that he has learned of by reason of his duty and whose secrecy is required by the security of the State, shall be punished with imprisonment from five years to ten years and a judicial fine of up to three thousand days.
+Exploiting state secrets, disloyalty in state services
+
+#### Article 333- (1) A person who uses or causes to be used for his own or another's benefit scientific discoveries or new inventions or industrial innovations that he learned about due to his duty and whose secrecy the security of the State requires, shall be punished with imprisonment from five years to ten years and a judicial fine of up to three thousand days.
 
 (2) If the act is committed for the benefit of a state at war with Turkey or endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to life imprisonment.
 
-(3) A person assigned by the Turkish State to perform a specific task belonging to the State in a foreign country, if he does not perform this duty faithfully and damage has occurred due to this act, shall be sentenced to imprisonment from five years to ten years.
+(3) If a person assigned by the Turkish State in a foreign country to perform a specific task belonging to the State does not perform this duty loyally and damage occurs as a result of this act, the perpetrator shall be sentenced to imprisonment from five years to ten years.
 
-(4) Those who receive information that the crimes defined in this article will be committed but do not report them to the authorities in time, shall be sentenced to imprisonment from six months to two years, even if the crime has remained at the attempt stage.
+(4) Those who receive information that the crimes defined in this article will be committed but do not report them to the authorities in time shall be sentenced to imprisonment from six months to two years, even if the crime remains at the attempt stage.
 
 Obtaining prohibited information
 
-#### Article 334- (1) A person who obtains information that competent authorities have prohibited from disclosure according to laws and regulatory acts and that, by its nature, must remain secret, shall be sentenced to imprisonment from one year to three years.
+#### Article 334- (1) A person who obtains information that the competent authorities have prohibited disclosure of according to laws and regulatory acts and that must remain secret by its nature shall be sentenced to imprisonment from one year to three years.
 
-(2) If the act has endangered the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from five years to ten years. Obtaining prohibited information for espionage purposes
+(2) If the act endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from five years to ten years.
 
-#### Article 335- (1) A person who obtains information that competent authorities have prohibited from disclosure according to laws and regulatory acts and that, by its nature, must remain secret, for the purpose of political or military espionage, shall be sentenced to imprisonment from eight years to twelve years.
+Obtaining prohibited information for espionage purposes
 
-(2) If the act is committed for the benefit of a state at war with Turkey or has endangered the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to aggravated life imprisonment.
+#### Article 335- (1) A person who obtains information that the competent authorities have prohibited disclosure of according to laws and regulatory acts and that must remain secret by its nature for the purpose of political or military espionage shall be sentenced to imprisonment from eight years to twelve years.
+
+(2) If the act is committed for the benefit of a state at war with Turkey or endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to aggravated life imprisonment.
 
 Disclosure of prohibited information
 
-#### Article 336- (1) A person who discloses information that competent authorities have prohibited from disclosure according to laws and regulatory acts and that, by its nature, must remain secret, shall be sentenced to imprisonment from three years to five years.
+#### Article 336- (1) A person who discloses information that the competent authorities have prohibited disclosure of according to laws and regulatory acts and that must remain secret by its nature shall be sentenced to imprisonment from three years to five years.
 
-(2) If the act is committed in wartime or has endangered the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from ten years to fifteen years.
+(2) If the act is committed during wartime or endangers the State's war preparations or war effectiveness or military operations, the perpetrator shall be sentenced to imprisonment from ten years to fifteen years.
 
-(3) If the act has occurred as a result of the perpetrator's negligence, in the case specified in the first paragraph, the perpetrator shall be sentenced to imprisonment from six months to two years, and in the case specified in the second paragraph, to imprisonment from three years to eight years. Disclosure of prohibited information for political or military espionage purposes
+(3) If the act occurs as a result of the perpetrator's negligence, in the case specified in the first paragraph, the perpetrator shall be sentenced to imprisonment from six months to two years, and in the case specified in the second paragraph, to imprisonment from three years to eight years.
 
-#### Article 337- (1) A person who discloses information that competent authorities have prohibited from disclosure according to laws and regulatory acts and which must remain confidential due to its nature, for the purpose of political or military espionage, shall be sentenced to imprisonment from ten to fifteen years.
+Disclosure of prohibited information for political or military espionage purposes
 
-(2) If the act is committed during wartime or has endangered the State's war preparations or war activity or military operations, an aggravated life imprisonment sentence shall be imposed.
+#### Article 337- (1) A person who discloses information that competent authorities have prohibited from being disclosed according to laws and regulatory acts and that must remain confidential due to its nature, for the purpose of political or military espionage, shall be sentenced to imprisonment from ten to fifteen years.
 
-Commission of espionage acts by negligence
+(2) If the act was committed during wartime or endangered the State's war preparations or war activity or military operations, an aggravated life imprisonment shall be imposed.
 
-#### Article 338- (1) If the commission of the offenses defined in this chapter has become possible or facilitated as a result of the relevant persons acting in violation of their duty of care and attention, the perpetrator who acted negligently shall be sentenced to imprisonment from six months to three years.
+Commission of espionage acts through negligence
 
-(2) If the act is committed during war or has endangered the State's war preparations or war activity or military operations, the perpetrator who acted negligently shall be sentenced to imprisonment from three to eight years.
+#### Article 338- (1) If the commission of the offenses defined in this chapter was made possible or facilitated as a result of the relevant persons acting in violation of their duty of care and diligence, the perpetrator who acted negligently shall be sentenced to imprisonment from six months to three years.
+
+(2) If the act was committed during wartime or endangered the State's war preparations or war activity or military operations, the perpetrator who acted negligently shall be sentenced to imprisonment from three to eight years.
 
 Possession of documents related to State security
 
-#### Article 339- (1) A person who is apprehended with documents useful for obtaining information that must remain confidential with respect to the security of the State or its internal or external political interests or matters that competent authorities have prohibited from disclosure and which must remain confidential due to their nature, and for which no acceptable reason for possession can be demonstrated, or with anything of this nature, shall be sentenced to imprisonment from one to five years.
+#### Article 339- (1) A person who is caught with documents that serve to obtain information that must remain confidential in terms of the security of the State or its internal or external political interests, or matters that competent authorities have prohibited from being disclosed and that must remain confidential due to their nature, and for which no acceptable reason for possession can be shown, or with anything of this nature, shall be sentenced to imprisonment from one to five years.
 
 (2) If the act is committed during wartime, the perpetrator shall be sentenced to imprisonment from three to eight years.
 
@@ -4168,25 +4146,25 @@ Offenses Against Relations with Foreign States
 
 Offense against a foreign head of state
 
-#### Article 340- (1) The penalty to be imposed on a person who commits an offense against the head of one of the foreign states shall be increased by one-eighth. If the offense requires a life imprisonment sentence, an aggravated life imprisonment sentence shall be imposed.
+#### Article 340- (1) The penalty to be imposed on a person who commits an offense against the head of one of the foreign states shall be increased by one-eighth. If the offense requires a life imprisonment sentence, an aggravated life imprisonment shall be adjudged.
 
-(2) If the act is among the offenses whose investigation and prosecution are subject to complaint, the investigation and prosecution are subject to the complaint of the foreign state.
+(2) If the act is among the offenses whose investigation and prosecution are dependent on a complaint, the investigation and prosecution are dependent on the complaint of the foreign state.
 
-Insult to a foreign state flag
+Insult against a foreign state flag
 
-#### Article 341- (1) A person who publicly insults an officially displayed foreign state flag or other symbols of sovereignty shall be sentenced to imprisonment from three months to one year.
+#### Article 341- (1) A person who publicly insults a foreign state flag or other sovereignty emblems that have been officially displayed shall be sentenced to imprisonment from three months to one year.
 
-(2) Investigation and prosecution for this offense are subject to the complaint of the relevant state.
+(2) Investigation and prosecution for this offense are dependent on the complaint of the relevant state.
 
 Offense against foreign state representatives
 
-#### Article 342- (1) Foreign state representatives permanently or temporarily assigned in the Republic of Turkey and their diplomatic officers, or representatives of international organizations and their officers granted diplomatic privileges and immunities, shall be considered public officials with respect to offenses committed against them on account of their duties; and persons who commit offenses shall be sentenced according to the relevant provisions of this Code.
+#### Article 342- (1) Foreign state representatives assigned permanently or temporarily in the Republic of Turkey and their diplomatic officers, or representatives of international organizations and their officers who are granted diplomatic privileges and immunities, shall be considered public officials in respect of offenses committed against them due to their duties; and persons who commit offenses shall be sentenced according to the relevant provisions of this Code.
 
-(2) If the offense committed is insult, investigation and prosecution are subject to the complaint of the victim.
+(2) If the offense committed is insult, investigation and prosecution are dependent on the complaint of the victim.
 
-Reciprocity condition
+Condition of reciprocity
 
-#### Article 343- (1) The application of the provisions set forth in this chapter is subject to the condition of reciprocity.
+#### Article 343- (1) The application of the provisions written in this chapter is subject to the condition of reciprocity.
 
 CHAPTER NINE
 
@@ -4194,93 +4172,93 @@ Final Provisions
 
 Provisional Article 1 – (Added: 11/4/2013-6459/14 art.)
 
-(1) Decisions of lack of jurisdiction cannot be rendered in cases pending due to the amendment made to Article 235 of this Code by the law that enacted this article. Entry into force
+(1) In cases pending due to the amendment made to Article 235 of this Code by the Code that introduced this article, a decision of lack of jurisdiction cannot be rendered. Entry into force
 
 #### Article 344- (1) Of this Code;
 
-a) Article 184 titled "Causing zoning pollution" on the date of its publication,
+a) Article 184 titled "Causing zoning pollution" shall enter into force on its date of publication,
 
-b) The first paragraph of Article 181 titled "Intentional pollution of the environment" and the first paragraph of Article 182 titled "Pollution of the environment by negligence" two years after the date of publication,
+b) The first paragraph of Article 181 titled "Intentional pollution of the environment" and the first paragraph of Article 182 titled "Negligent pollution of the environment" shall enter into force two years after the date of publication,
 
-c) Other provisions on 1 June 2005,107 shall enter into force.
+c) Other provisions shall enter into force on June 1, 2005,107
 
 Execution
 
 #### Article 345- (1) The Council of Ministers shall execute the provisions of this Code.
 
-107 The phrase "1 April 2005" in this article was amended to "1 June 2005" by Provisional Article 1 of Law No. 5328 dated 31/3/2005 and has been incorporated into the text.
+107 The phrase "April 1, 2005" in this article was amended to "June 1, 2005" by Provisional Article 1 of Code No. 5328 dated 31/3/2005 and has been incorporated into the text.
 
-PROVISIONS THAT CANNOT BE INCORPORATED INTO LAW NO. 5237
+PROVISIONS THAT CANNOT BE INCORPORATED INTO CODE NO. 5237
 
-1- Provisional Article 1 of Law No. 5560 dated 6/12/2006:
+1- Provisional Article 1 of Code No. 5560 dated 6/12/2006:
 
-PROVISIONAL ARTICLE 1 – In cases that have been adjudicated but not yet finalized as of the date this Law enters into force, a reversal decision cannot be rendered on the grounds that the scope of reconciliation has been expanded.
+PROVISIONAL ARTICLE 1 – In files that have been adjudged as of the date this Code enters into force but have not yet become final, a reversal decision cannot be rendered on the grounds that the scope of reconciliation has been expanded.
 
-LIST SHOWING THE ENTRY INTO FORCE DATE OF LEGISLATION THAT ADDS
+LIST SHOWING THE ENTRY INTO FORCE DATE OF LEGISLATION MAKING
 
-TO OR AMENDS LAW NO. 5237 OR PROVISIONS ANNULLED BY THE
+ADDITIONS AND AMENDMENTS TO CODE NO. 5237 OR PROVISIONS
 
-CONSTITUTIONAL COURT
+ANNULLED BY THE CONSTITUTIONAL COURT
 
 Amending
 
-Law/ Annulling
+Code/ Annulling Amended or Annulled Articles of Code
 
-Amended or Annulled Articles of Law No. 5237
+Constitutional No. 5237 Date of Entry into Force
 
-Constitutional Entry into Force Date
+Court's Decision
 
-Court's
-
-Decision Number
+Number
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 23/11/2005 and numbered 104 25/2/2006
+dated 23/11/2005 and 104 25/2/2006
 
-E.: 2005/103, K.:
+numbered E.:
+
+2005/103, K.:
 
 2005/89 and Provision That Cannot Be Incorporated
 
 Amending
 
-Law/ Annulling
+Code/ Annulling Amended or Annulled Articles of Code
 
-Amended or Annulled Articles of Law No. 5237
+Constitutional No. 5237 Date of Entry into Force
 
-Constitutional Entry into Force Date
+Court's Decision
 
-Court's
-
-Decision Number
+Number
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 7/7/2011 and
+dated 7/7/2011 and
 
 numbered E.:2010/69, K.:2011/116
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 30/6/2011 and
+dated 30/6/2011 and
 
 numbered E.:2010/52, K.:2011/113
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 17/11/2011 and
+dated 17/11/2011 and
 
 Seventh paragraph of Article 267 17/3/2013
 
-numbered E.: 2010/115, K.:
+numbered E.:
+
+2010/115, K.:
 
 2011/154
 
@@ -4288,59 +4266,65 @@ numbered E.: 2010/115, K.:
 
 Constitutional
 
-E.: 2013/14, K.: (10/6/2014)
+Court's decision (10/6/2014)
+
+numbered E.: 2013/14, K.:
 
 2013/56
 
 Amending
 
-Law/ Annulling
+Code/ Annulling Amended or Annulled Articles of Code
 
-Amended or Annulled Articles of Law No. 5237
+Constitutional No. 5237 Date of Entry into Force
 
-Constitutional Entry into Force Date
+Court's Decision
 
-Court's
-
-Decision Number
+Number
 
 Constitutional
 
-E.: 2014/116, K.: (29/10/2015)
+Court's decision (29/10/2015)
+
+numbered E.: 2014/116, K.:
 
 2015/4
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 27/5/2015 and numbered 230 10/6/2015
+dated 27/5/2015 and 230 10/6/2015
 
-E.: 2014/36, K.:
+numbered E.:
+
+2014/36, K.:
 
 2015/51
 
 Constitutional
 
-Court's
+Court's decision
 
-Decision dated 8/10/2015 and numbered 53 24/11/2015
+dated 8/10/2015 and 53 24/11/2015
 
-E.: 2014/140, K.:
+numbered E.:
+
+2014/140, K.:
 
 2015/85
 
 Constitutional
 
-Court's
+Court's decision One year from
 
-One year from 11/12/2015
+dated 12/11/2015 and 11/12/2015
 
-Decision dated 12/11/2015 and
+103
 
-103 onwards
+numbered E.:
 
-numbered E.: 2015/26, K.:
+2015/26, K.:
 
 2015/100
 
@@ -4348,39 +4332,47 @@ numbered E.: 2015/26, K.:
 
 Constitutional
 
-Six months from 13/7/2016
+Court's decision Six months from
 
-Court's
+dated 26/5/2016 and 13/7/2016
 
-103 onwards
+103
 
-Decision dated 26/5/2016 and
+numbered E.:
 
-numbered E.: 2015/108, K.:
+2015/108, K.:
 
 Amending
 
-Law/ Annulling
+Code/ Annulling Amended or Annulled Articles of Code
 
-Amended or Annulled Articles of Law No. 5237
+Constitutional No. 5237 Date of Entry into Force
 
-Constitutional Entry into Force Date
+Court's Decision
 
-Court's
-
-Decision Number
+Number
 
 2016/46
 
 KHK/694 188, 190, 228 25/8/2017
 
-On the date the President takes office by taking the oath as a result of
+On the date the
 
-the Grand National
+President takes oath
 
-Assembly of Turkey and
+and assumes office as a
 
-KHK/700 6,47,287 Presidential elections held together on 24/6/2018
+result of the Grand
+
+National Assembly of
+
+Turkey and
+
+KHK/700 6,47,287 Presidential elections
+
+held together on
+
+24/6/2018
 
 7406 62, 82, 86, 94, 96, 106, 113, 123/A 27/5/2022
 

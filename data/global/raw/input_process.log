@@ -1806,3 +1806,635 @@
 2026-11-12 00:29:37,909 WARNING MARKDOWN SKIPPED VNM_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
 2026-11-12 00:29:37,909 WARNING MARKDOWN SKIPPED ZWE_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
 2026-11-12 00:29:37,909 INFO    MARKDOWN CONVERSION finished: 207 converted, 180 already there, 97 skipped
+2026-11-24 17:15:25,373 WARNING NEEDS_OCR AGO_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR AGO_1.pdf and replace cleaned_txt/AGO_1.txt with the text
+2026-11-24 17:15:25,373 WARNING ELIMINATED ALB_1 (pdf): C6_glued_words=3.405 (limit 1.0) - fix cleaned_txt/ALB_1.txt and run the quality check again
+2026-11-24 17:15:25,374 WARNING ELIMINATED ALB_2 (pdf): C6_glued_words=25.198 (limit 1.0) - fix cleaned_txt/ALB_2.txt and run the quality check again
+2026-11-24 17:15:25,374 INFO    PASS ARE_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS ARG_1 (html)
+2026-11-24 17:15:25,374 INFO    PASS ARG_2 (html)
+2026-11-24 17:15:25,374 INFO    PASS ARG_3 (pdf)
+2026-11-24 17:15:25,374 WARNING NEEDS_OCR ARM_1_a: C1_wrong_script=0.0 (limit 0.3) - OCR ARM_1_a.pdf and replace cleaned_txt/ARM_1_a.txt with the text
+2026-11-24 17:15:25,374 INFO    PASS ARM_1_b (pdf)
+2026-11-24 17:15:25,374 INFO    PASS ARM_2 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS ATG_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS AUS_1 (pdf)
+2026-11-24 17:15:25,374 WARNING NEEDS_OCR AUS_2_a: C3_noisy_tokens=0.0062 (limit 0.006) - OCR AUS_2_a.pdf and replace cleaned_txt/AUS_2_a.txt with the text
+2026-11-24 17:15:25,374 WARNING NEEDS_OCR AUS_2_b: C3_noisy_tokens=0.0065 (limit 0.006) - OCR AUS_2_b.pdf and replace cleaned_txt/AUS_2_b.txt with the text
+2026-11-24 17:15:25,374 INFO    PASS BDI_1 (pdf)
+2026-11-24 17:15:25,374 WARNING NEEDS_OCR BEL_1: C3_noisy_tokens=0.0729 (limit 0.006) - OCR BEL_1.pdf and replace cleaned_txt/BEL_1.txt with the text
+2026-11-24 17:15:25,374 INFO    PASS BEL_2 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BEN_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BFA_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BGD_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BGR_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BHR_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BHS_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BIH_1 (html)
+2026-11-24 17:15:25,374 INFO    PASS BIH_2 (pdf)
+2026-11-24 17:15:25,374 WARNING ELIMINATED BLR_1 (html): C1_wrong_script=0.0001 (limit 0.3) - fix cleaned_txt/BLR_1.txt and run the quality check again
+2026-11-24 17:15:25,374 INFO    PASS BLZ_1 (pdf)
+2026-11-24 17:15:25,374 INFO    PASS BOL_1 (html)
+2026-11-24 17:15:25,374 INFO    PASS BOL_2 (html) [R6_numbering_disorder=0.14(n=51)]
+2026-11-24 17:15:25,374 INFO    PASS BOL_3 (html)
+2026-11-24 17:15:25,374 INFO    PASS BRA_1 (html)
+2026-11-24 17:15:25,374 WARNING ELIMINATED BRA_2 (pdf): R2_prose_letters=1028 (limit 1500) - fix cleaned_txt/BRA_2.txt and run the quality check again
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR BRB_1: C3_noisy_tokens=0.0083 (limit 0.006) - OCR BRB_1.pdf and replace cleaned_txt/BRB_1.txt with the text
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR BRB_2: C3_noisy_tokens=0.0078 (limit 0.006) - OCR BRB_2.pdf and replace cleaned_txt/BRB_2.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS BRN_1 (pdf)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR BTN_1: C2_garbage_chars=0.0033 (limit 0.003), C3_noisy_tokens=0.2164 (limit 0.006) - OCR BTN_1.pdf and replace cleaned_txt/BTN_1.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS BWA_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CAF_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CAN_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CAN_2 (html)
+2026-11-24 17:15:25,375 INFO    PASS CHE_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CHL_1 (pdf) [R6_numbering_disorder=0.1364(n=45)]
+2026-11-24 17:15:25,375 INFO    PASS CHL_2 (pdf)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR CHN_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR CHN_1.pdf and replace cleaned_txt/CHN_1.txt with the text
+2026-11-24 17:15:25,375 WARNING ELIMINATED CHN_2 (html): C1_wrong_script=0.0 (limit 0.3), C3_noisy_tokens=0.4453 (limit 0.006) - fix cleaned_txt/CHN_2.txt and run the quality check again
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR CHN_3: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR CHN_3.pdf and replace cleaned_txt/CHN_3.txt with the text
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR CIV_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR CIV_1.pdf and replace cleaned_txt/CIV_1.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS CIV_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS COG_1 (pdf) [R6_numbering_disorder=0.1681(n=114)]
+2026-11-24 17:15:25,375 INFO    PASS COL_1 (pdf) [R6_numbering_disorder=0.1429(n=15)]
+2026-11-24 17:15:25,375 INFO    PASS COL_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS COL_3 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CPV_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CPV_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS CRI_1 (html)
+2026-11-24 17:15:25,375 INFO    PASS CRI_2 (html)
+2026-11-24 17:15:25,375 INFO    PASS CUB_1 (pdf)
+2026-11-24 17:15:25,375 WARNING ELIMINATED CYP_1 (html): C1_wrong_script=0.0012 (limit 0.3) - fix cleaned_txt/CYP_1.txt and run the quality check again
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR CYP_2: C1_wrong_script=0.0041 (limit 0.3) - OCR CYP_2.pdf and replace cleaned_txt/CYP_2.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS CZE_1 (html)
+2026-11-24 17:15:25,375 INFO    PASS CZE_2 (html)
+2026-11-24 17:15:25,375 INFO    PASS CZE_3 (html)
+2026-11-24 17:15:25,375 INFO    PASS CZE_4 (html)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR DEU_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR DEU_1.pdf and replace cleaned_txt/DEU_1.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS DJI_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS DJI_2 (pdf)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR DMA_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR DMA_1.pdf and replace cleaned_txt/DMA_1.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS DMA_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS DNK_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS DNK_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS DOM_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS DOM_2 (pdf)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR DZA_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR DZA_1.pdf and replace cleaned_txt/DZA_1.txt with the text
+2026-11-24 17:15:25,375 INFO    PASS ECU_1 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS ECU_2 (pdf)
+2026-11-24 17:15:25,375 INFO    PASS ECU_3 (pdf)
+2026-11-24 17:15:25,375 WARNING NEEDS_OCR EGY_1: C3_noisy_tokens=0.1515 (limit 0.006) - OCR EGY_1.pdf and replace cleaned_txt/EGY_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS ESP_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS ESP_2 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR EST_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR EST_1.pdf and replace cleaned_txt/EST_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS ETH_1 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR FIN_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR FIN_1.pdf and replace cleaned_txt/FIN_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS FJI_1 (html)
+2026-11-24 17:15:25,376 INFO    PASS FRA_1 (html)
+2026-11-24 17:15:25,376 INFO    PASS FRA_2 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR FSM_1: C3_noisy_tokens=0.0313 (limit 0.006) - OCR FSM_1.pdf and replace cleaned_txt/FSM_1.txt with the text
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GAB_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR GAB_1.pdf and replace cleaned_txt/GAB_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS GBR_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS GBR_2 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS GBR_3 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GEO_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR GEO_1.pdf and replace cleaned_txt/GEO_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS GEO_2 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS GEO_3 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GHA_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR GHA_1.pdf and replace cleaned_txt/GHA_1.txt with the text
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GMB_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR GMB_1.pdf and replace cleaned_txt/GMB_1.txt with the text
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GRC_1: C1_wrong_script=0.0 (limit 0.3) - OCR GRC_1.pdf and replace cleaned_txt/GRC_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS GRD_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS GTM_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS GTM_2 (pdf)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR GUY_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=52.3 (limit 300) - OCR GUY_1.pdf and replace cleaned_txt/GUY_1.txt with the text
+2026-11-24 17:15:25,376 WARNING ELIMINATED HKG_1 (html): R2_prose_letters=1433 (limit 1500) - fix cleaned_txt/HKG_1.txt and run the quality check again
+2026-11-24 17:15:25,376 INFO    PASS HND_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS HND_2 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS HND_3 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS HRV_1 (html)
+2026-11-24 17:15:25,376 INFO    PASS HRV_2 (html)
+2026-11-24 17:15:25,376 WARNING NEEDS_OCR HUN_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR HUN_1.pdf and replace cleaned_txt/HUN_1.txt with the text
+2026-11-24 17:15:25,376 INFO    PASS HUN_2 (html)
+2026-11-24 17:15:25,376 INFO    PASS IDN_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS IND_1 (pdf)
+2026-11-24 17:15:25,376 INFO    PASS IRL_1 (pdf)
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR ISL_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR ISL_1.pdf and replace cleaned_txt/ISL_1.txt with the text
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR ISL_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR ISL_2.pdf and replace cleaned_txt/ISL_2.txt with the text
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR ISR_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR ISR_1.pdf and replace cleaned_txt/ISR_1.txt with the text
+2026-11-24 17:15:25,377 WARNING ELIMINATED ITA_1 (pdf): R2_prose_letters=1440 (limit 1500) - fix cleaned_txt/ITA_1.txt and run the quality check again
+2026-11-24 17:15:25,377 WARNING ELIMINATED ITA_2 (html): R1_letters=224 (limit 1000), R2_prose_letters=96 (limit 1500), C2_garbage_chars=0.0039 (limit 0.003) - fix cleaned_txt/ITA_2.txt and run the quality check again
+2026-11-24 17:15:25,377 INFO    PASS ITA_3 (html)
+2026-11-24 17:15:25,377 WARNING ELIMINATED ITA_4 (html): R1_letters=339 (limit 1000), R2_prose_letters=250 (limit 1500) - fix cleaned_txt/ITA_4.txt and run the quality check again
+2026-11-24 17:15:25,377 INFO    PASS ITA_5 (html)
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR JAM_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR JAM_1.pdf and replace cleaned_txt/JAM_1.txt with the text
+2026-11-24 17:15:25,377 INFO    PASS JAM_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS JOR_1 (pdf)
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR JPN_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR JPN_1.pdf and replace cleaned_txt/JPN_1.txt with the text
+2026-11-24 17:15:25,377 WARNING ELIMINATED KAZ_1 (html): C1_wrong_script=0.0022 (limit 0.3) - fix cleaned_txt/KAZ_1.txt and run the quality check again
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR KEN_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR KEN_1.pdf and replace cleaned_txt/KEN_1.txt with the text
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR KGZ_1: C1_wrong_script=0.0073 (limit 0.3) - OCR KGZ_1.pdf and replace cleaned_txt/KGZ_1.txt with the text
+2026-11-24 17:15:25,377 INFO    PASS KHM_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS KHM_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS KIR_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS KNA_1 (pdf)
+2026-11-24 17:15:25,377 WARNING ELIMINATED KOR_1 (html): R2_prose_letters=111 (limit 1500), C1_wrong_script=0.1551 (limit 0.3), C3_noisy_tokens=0.1498 (limit 0.006) - fix cleaned_txt/KOR_1.txt and run the quality check again
+2026-11-24 17:15:25,377 INFO    PASS KOR_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS KSV_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LAO_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LAO_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LAO_3 (pdf)
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR LBN_1: C3_noisy_tokens=0.0352 (limit 0.006) - OCR LBN_1.pdf and replace cleaned_txt/LBN_1.txt with the text
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR LBN_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=10.4 (limit 300) - OCR LBN_2.pdf and replace cleaned_txt/LBN_2.txt with the text
+2026-11-24 17:15:25,377 INFO    PASS LBR_1 (pdf) [R6_numbering_disorder=0.4(n=11)]
+2026-11-24 17:15:25,377 INFO    PASS LCA_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LKA_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LSO_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LTU_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LTU_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LUX_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LUX_2 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LVA_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS LVA_2 (pdf)
+2026-11-24 17:15:25,377 WARNING NEEDS_OCR MAR_1: C1_wrong_script=0.0 (limit 0.3) - OCR MAR_1.pdf and replace cleaned_txt/MAR_1.txt with the text
+2026-11-24 17:15:25,377 INFO    PASS MDA_1 (pdf)
+2026-11-24 17:15:25,377 INFO    PASS MDA_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MDG_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MDV_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MEX_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MEX_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MEX_3 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MEX_4 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MHL_1 (pdf)
+2026-11-24 17:15:25,378 WARNING NEEDS_OCR MKD_1: C1_wrong_script=0.001 (limit 0.3) - OCR MKD_1.pdf and replace cleaned_txt/MKD_1.txt with the text
+2026-11-24 17:15:25,378 INFO    PASS MKD_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MLI_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MLT_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MLT_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MNE_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MNE_2 (html)
+2026-11-24 17:15:25,378 INFO    PASS MNG_1 (pdf)
+2026-11-24 17:15:25,378 WARNING NEEDS_OCR MOZ_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=110.0 (limit 300), C4_unique_words=0.1667 (limit 0.11) - OCR MOZ_1.pdf and replace cleaned_txt/MOZ_1.txt with the text
+2026-11-24 17:15:25,378 INFO    PASS MOZ_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MUS_1 (pdf)
+2026-11-24 17:15:25,378 WARNING ELIMINATED MUS_2 (pdf): R2_prose_letters=1325 (limit 1500) - fix cleaned_txt/MUS_2.txt and run the quality check again
+2026-11-24 17:15:25,378 INFO    PASS MWI_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS MYS_1 (html)
+2026-11-24 17:15:25,378 INFO    PASS MYS_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NAM_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NGA_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NIC_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NIC_2 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NLD_1 (html)
+2026-11-24 17:15:25,378 INFO    PASS NLD_2 (html)
+2026-11-24 17:15:25,378 INFO    PASS NOR_1 (html)
+2026-11-24 17:15:25,378 INFO    PASS NPL_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS NPL_2 (html)
+2026-11-24 17:15:25,378 INFO    PASS NZL_1 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS PAK_1 (pdf)
+2026-11-24 17:15:25,378 WARNING NEEDS_OCR PAN_1: C3_noisy_tokens=0.0083 (limit 0.006) - OCR PAN_1.pdf and replace cleaned_txt/PAN_1.txt with the text
+2026-11-24 17:15:25,378 INFO    PASS PAN_2 (html)
+2026-11-24 17:15:25,378 INFO    PASS PAN_3 (pdf)
+2026-11-24 17:15:25,378 INFO    PASS PER_1 (pdf)
+2026-11-24 17:15:25,378 WARNING ELIMINATED PER_2 (pdf): C6_glued_words=3.193 (limit 1.0) - fix cleaned_txt/PER_2.txt and run the quality check again
+2026-11-24 17:15:25,379 INFO    PASS PHL_1 (html)
+2026-11-24 17:15:25,379 WARNING NEEDS_OCR PLW_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR PLW_1.pdf and replace cleaned_txt/PLW_1.txt with the text
+2026-11-24 17:15:25,379 INFO    PASS PNG_1 (pdf)
+2026-11-24 17:15:25,379 WARNING NEEDS_OCR PNG_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR PNG_2.pdf and replace cleaned_txt/PNG_2.txt with the text
+2026-11-24 17:15:25,379 INFO    PASS POL_1 (pdf) [R6_numbering_disorder=0.1169(n=155)]
+2026-11-24 17:15:25,379 INFO    PASS POL_2 (pdf) [R6_numbering_disorder=0.1818(n=12)]
+2026-11-24 17:15:25,379 INFO    PASS PRI_1 (pdf)
+2026-11-24 17:15:25,379 WARNING NEEDS_OCR PRI_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR PRI_2.pdf and replace cleaned_txt/PRI_2.txt with the text
+2026-11-24 17:15:25,379 INFO    PASS PRT_1 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS PRT_2 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS PRY_1 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS PRY_2 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS PRY_3 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS ROU_1 (html)
+2026-11-24 17:15:25,379 INFO    PASS RWA_1 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS SAU_1 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS SEN_1 (pdf) [R6_numbering_disorder=0.12(n=201)]
+2026-11-24 17:15:25,379 INFO    PASS SGP_1 (html)
+2026-11-24 17:15:25,379 INFO    PASS SLB_1 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS SLE_1 (pdf)
+2026-11-24 17:15:25,379 WARNING NEEDS_OCR SLV_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR SLV_1.pdf and replace cleaned_txt/SLV_1.txt with the text
+2026-11-24 17:15:25,379 INFO    PASS SLV_2 (pdf)
+2026-11-24 17:15:25,379 INFO    PASS SMR_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS SMR_2 (pdf)
+2026-11-24 17:15:25,380 WARNING ELIMINATED SRB_1 (html): R2_prose_letters=970 (limit 1500) - fix cleaned_txt/SRB_1.txt and run the quality check again
+2026-11-24 17:15:25,380 INFO    PASS SRB_2 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS SVK_1 (html)
+2026-11-24 17:15:25,380 INFO    PASS SVN_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS SVN_2 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS SVN_3 (html)
+2026-11-24 17:15:25,380 INFO    PASS SWZ_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS SYC_1 (pdf)
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR TCD_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR TCD_1.pdf and replace cleaned_txt/TCD_1.txt with the text
+2026-11-24 17:15:25,380 INFO    PASS TCD_2 (pdf)
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR TGO_1: C3_noisy_tokens=0.0472 (limit 0.006) - OCR TGO_1.pdf and replace cleaned_txt/TGO_1.txt with the text
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR THA_1: C1_wrong_script=0.0 (limit 0.3) - OCR THA_1.pdf and replace cleaned_txt/THA_1.txt with the text
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR TJK_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR TJK_1.pdf and replace cleaned_txt/TJK_1.txt with the text
+2026-11-24 17:15:25,380 INFO    PASS TLS_1 (html)
+2026-11-24 17:15:25,380 INFO    PASS TLS_2 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TON_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TTO_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TUN_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TUR_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TUR_2 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS TWN_1 (html)
+2026-11-24 17:15:25,380 INFO    PASS UGA_1 (pdf)
+2026-11-24 17:15:25,380 WARNING ELIMINATED UKR_1 (html): C1_wrong_script=0.0006 (limit 0.3) - fix cleaned_txt/UKR_1.txt and run the quality check again
+2026-11-24 17:15:25,380 WARNING ELIMINATED UKR_2 (html): C1_wrong_script=0.0082 (limit 0.3) - fix cleaned_txt/UKR_2.txt and run the quality check again
+2026-11-24 17:15:25,380 INFO    PASS URY_1 (html)
+2026-11-24 17:15:25,380 INFO    PASS URY_2 (html)
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR URY_3: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR URY_3.pdf and replace cleaned_txt/URY_3.txt with the text
+2026-11-24 17:15:25,380 INFO    PASS USA_1 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS USA_2 (pdf)
+2026-11-24 17:15:25,380 INFO    PASS USA_3 (pdf)
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR UZB_1: C3_noisy_tokens=0.0078 (limit 0.006) - OCR UZB_1.pdf and replace cleaned_txt/UZB_1.txt with the text
+2026-11-24 17:15:25,380 WARNING NEEDS_OCR UZB_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR UZB_2.pdf and replace cleaned_txt/UZB_2.txt with the text
+2026-11-24 17:15:25,381 WARNING NEEDS_OCR VCT_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR VCT_1.pdf and replace cleaned_txt/VCT_1.txt with the text
+2026-11-24 17:15:25,381 INFO    PASS VEN_1 (pdf)
+2026-11-24 17:15:25,381 INFO    PASS VEN_2 (pdf) [R6_numbering_disorder=0.1034(n=262)]
+2026-11-24 17:15:25,381 INFO    PASS VNM_1 (pdf)
+2026-11-24 17:15:25,381 WARNING NEEDS_OCR VNM_2: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR VNM_2.pdf and replace cleaned_txt/VNM_2.txt with the text
+2026-11-24 17:15:25,381 INFO    PASS VUT_1 (pdf)
+2026-11-24 17:15:25,381 INFO    PASS WSM_1 (pdf) [R6_numbering_disorder=0.1429(n=50)]
+2026-11-24 17:15:25,381 WARNING NEEDS_OCR ZAF_1: C3_noisy_tokens=0.0526 (limit 0.006) - OCR ZAF_1.pdf and replace cleaned_txt/ZAF_1.txt with the text
+2026-11-24 17:15:25,381 INFO    PASS ZAF_2 (pdf)
+2026-11-24 17:15:25,381 INFO    PASS ZMB_1 (pdf)
+2026-11-24 17:15:25,381 WARNING NEEDS_OCR ZWE_1: S1_scanned_pdf=1.0 (limit 0.5), S2_missing_pages=0.0 (limit 300), C1_wrong_script=0.0 (limit 0.3) - OCR ZWE_1.pdf and replace cleaned_txt/ZWE_1.txt with the text
+2026-11-24 17:15:25,381 INFO    QUALITY CHECK: 256 policies, 185 passed, 54 need OCR, 17 eliminated
+2026-11-24 23:29:05,905 INFO    MARKDOWN CONVERSION started (C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_txt -> C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED AGO_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED CHN_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED CHN_3 (BOOK > PART > CHAPTER > SECTION > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED CIV_1 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED DEU_1 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED DMA_1 (PART > SECTION)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED DZA_1 (TITLE > CHAPTER > SECTION > SUBSECTION > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED EST_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED FIN_1 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED FSM_1 (CHAPTER > SECTION > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED GAB_1 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED GEO_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED GHA_1 (BARE-numbered)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED GMB_1 (PART)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED GUY_1 (PART)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED HUN_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED ISL_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED ISL_2 (PART > CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED JAM_1 (PART)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED JPN_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED KEN_1 (PART > SECTION)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED LBN_1 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED LBN_2 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED MOZ_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED PLW_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED PNG_2 (PART)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED PRI_2 (SECTION)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED SLV_1 (CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED TCD_1 (PART > TITLE > CHAPTER > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED URY_3 (ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED UZB_2 (CHAPTER > SECTION > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED VCT_1 (PART > SECTION)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED VNM_2 (CHAPTER > SECTION > ARTICLE)
+2026-11-24 23:29:05,907 INFO    MARKDOWN CONVERTED ZWE_1 (PART > CHAPTER)
+2026-11-24 23:29:05,907 WARNING MARKDOWN SKIPPED BIH_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,907 WARNING MARKDOWN SKIPPED CZE_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED EGY_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED ISR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED ITA_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED ITA_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED ITA_4: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED JOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED KOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED MAR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED MUS_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED PAN_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED PRT_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED SVN_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 WARNING MARKDOWN SKIPPED TJK_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-24 23:29:05,908 INFO    MARKDOWN CONVERSION finished: 34 converted, 207 already there, 15 skipped
+2026-11-25 23:43:43,377 INFO    MARKDOWN CONVERSION started (C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_txt -> C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown)
+2026-11-25 23:43:43,377 WARNING MARKDOWN SKIPPED BIH_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,377 WARNING MARKDOWN SKIPPED CZE_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED EGY_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED ISR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED ITA_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED ITA_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED ITA_4: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED JOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED KOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED MAR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED MUS_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED PAN_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED PRT_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED SVN_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 WARNING MARKDOWN SKIPPED TJK_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:43:43,378 INFO    MARKDOWN CONVERSION finished: 0 converted, 241 already there, 15 skipped
+2026-11-25 23:47:37,966 INFO    PASS AGO_1 (ocr)
+2026-11-25 23:47:37,966 WARNING ELIMINATED ALB_1 (pdf): C6_glued_words=3.405 (limit 1.0) - fix cleaned_txt/ALB_1.txt and run the quality check again
+2026-11-25 23:47:37,966 WARNING ELIMINATED ALB_2 (pdf): C6_glued_words=25.198 (limit 1.0) - fix cleaned_txt/ALB_2.txt and run the quality check again
+2026-11-25 23:47:37,966 INFO    PASS ARE_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS ARG_1 (html)
+2026-11-25 23:47:37,966 INFO    PASS ARG_2 (html)
+2026-11-25 23:47:37,966 INFO    PASS ARG_3 (pdf)
+2026-11-25 23:47:37,966 WARNING ELIMINATED ARM_1_a (ocr): C1_wrong_script=0.0009 (limit 0.3), C4_unique_words=0.8 (limit 0.11) - fix cleaned_txt/ARM_1_a.txt and run the quality check again
+2026-11-25 23:47:37,966 INFO    PASS ARM_1_b (pdf)
+2026-11-25 23:47:37,966 INFO    PASS ARM_2 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS ATG_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS AUS_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS AUS_2_a (ocr)
+2026-11-25 23:47:37,966 INFO    PASS AUS_2_b (ocr)
+2026-11-25 23:47:37,966 INFO    PASS BDI_1 (pdf)
+2026-11-25 23:47:37,966 WARNING ELIMINATED BEL_1 (ocr): C4_unique_words=0.3273 (limit 0.11) - fix cleaned_txt/BEL_1.txt and run the quality check again
+2026-11-25 23:47:37,966 INFO    PASS BEL_2 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BEN_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BFA_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BGD_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BGR_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BHR_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BHS_1 (pdf)
+2026-11-25 23:47:37,966 INFO    PASS BIH_1 (html)
+2026-11-25 23:47:37,967 INFO    PASS BIH_2 (pdf)
+2026-11-25 23:47:37,967 WARNING ELIMINATED BLR_1 (html): C1_wrong_script=0.0001 (limit 0.3) - fix cleaned_txt/BLR_1.txt and run the quality check again
+2026-11-25 23:47:37,967 INFO    PASS BLZ_1 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS BOL_1 (html)
+2026-11-25 23:47:37,967 INFO    PASS BOL_2 (html) [R6_numbering_disorder=0.14(n=51)]
+2026-11-25 23:47:37,967 INFO    PASS BOL_3 (html)
+2026-11-25 23:47:37,967 INFO    PASS BRA_1 (html)
+2026-11-25 23:47:37,967 WARNING ELIMINATED BRA_2 (pdf): R2_prose_letters=1028 (limit 1500) - fix cleaned_txt/BRA_2.txt and run the quality check again
+2026-11-25 23:47:37,967 INFO    PASS BRB_1 (ocr)
+2026-11-25 23:47:37,967 INFO    PASS BRB_2 (ocr)
+2026-11-25 23:47:37,967 INFO    PASS BRN_1 (pdf)
+2026-11-25 23:47:37,967 WARNING ELIMINATED BTN_1 (ocr): C3_noisy_tokens=0.2279 (limit 0.006) - fix cleaned_txt/BTN_1.txt and run the quality check again
+2026-11-25 23:47:37,967 INFO    PASS BWA_1 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS CAF_1 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS CAN_1 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS CAN_2 (html)
+2026-11-25 23:47:37,967 INFO    PASS CHE_1 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS CHL_1 (pdf) [R6_numbering_disorder=0.1364(n=45)]
+2026-11-25 23:47:37,967 INFO    PASS CHL_2 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS CHN_1 (ocr)
+2026-11-25 23:47:37,967 WARNING ELIMINATED CHN_2 (html): C1_wrong_script=0.0 (limit 0.3), C3_noisy_tokens=0.4453 (limit 0.006) - fix cleaned_txt/CHN_2.txt and run the quality check again
+2026-11-25 23:47:37,967 INFO    PASS CHN_3 (ocr)
+2026-11-25 23:47:37,967 INFO    PASS CIV_1 (ocr)
+2026-11-25 23:47:37,967 INFO    PASS CIV_2 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS COG_1 (pdf) [R6_numbering_disorder=0.1681(n=114)]
+2026-11-25 23:47:37,967 INFO    PASS COL_1 (pdf) [R6_numbering_disorder=0.1429(n=15)]
+2026-11-25 23:47:37,967 INFO    PASS COL_2 (pdf)
+2026-11-25 23:47:37,967 INFO    PASS COL_3 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS CPV_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS CPV_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS CRI_1 (html)
+2026-11-25 23:47:37,968 INFO    PASS CRI_2 (html)
+2026-11-25 23:47:37,968 INFO    PASS CUB_1 (pdf)
+2026-11-25 23:47:37,968 WARNING ELIMINATED CYP_1 (html): C1_wrong_script=0.0012 (limit 0.3) - fix cleaned_txt/CYP_1.txt and run the quality check again
+2026-11-25 23:47:37,968 WARNING ELIMINATED CYP_2 (ocr): C1_wrong_script=0.0024 (limit 0.3) - fix cleaned_txt/CYP_2.txt and run the quality check again
+2026-11-25 23:47:37,968 INFO    PASS CZE_1 (html)
+2026-11-25 23:47:37,968 INFO    PASS CZE_2 (html)
+2026-11-25 23:47:37,968 INFO    PASS CZE_3 (html)
+2026-11-25 23:47:37,968 INFO    PASS CZE_4 (html)
+2026-11-25 23:47:37,968 WARNING ELIMINATED DEU_1 (ocr): C4_unique_words=0.8112 (limit 0.11) - fix cleaned_txt/DEU_1.txt and run the quality check again
+2026-11-25 23:47:37,968 INFO    PASS DJI_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DJI_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DMA_1 (ocr)
+2026-11-25 23:47:37,968 INFO    PASS DMA_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DNK_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DNK_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DOM_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DOM_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS DZA_1 (ocr)
+2026-11-25 23:47:37,968 INFO    PASS ECU_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS ECU_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS ECU_3 (pdf)
+2026-11-25 23:47:37,968 WARNING ELIMINATED EGY_1 (ocr): C1_wrong_script=0.0 (limit 0.3) - fix cleaned_txt/EGY_1.txt and run the quality check again
+2026-11-25 23:47:37,968 INFO    PASS ESP_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS ESP_2 (pdf)
+2026-11-25 23:47:37,968 WARNING ELIMINATED EST_1 (ocr): C4_unique_words=0.9708 (limit 0.11) - fix cleaned_txt/EST_1.txt and run the quality check again
+2026-11-25 23:47:37,968 INFO    PASS ETH_1 (pdf)
+2026-11-25 23:47:37,968 WARNING ELIMINATED FIN_1 (ocr): C4_unique_words=0.8086 (limit 0.11) - fix cleaned_txt/FIN_1.txt and run the quality check again
+2026-11-25 23:47:37,968 INFO    PASS FJI_1 (html)
+2026-11-25 23:47:37,968 INFO    PASS FRA_1 (html)
+2026-11-25 23:47:37,968 INFO    PASS FRA_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS FSM_1 (ocr)
+2026-11-25 23:47:37,968 INFO    PASS GAB_1 (ocr)
+2026-11-25 23:47:37,968 INFO    PASS GBR_1 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS GBR_2 (pdf)
+2026-11-25 23:47:37,968 INFO    PASS GBR_3 (pdf)
+2026-11-25 23:47:37,968 WARNING ELIMINATED GEO_1 (ocr): C1_wrong_script=0.0068 (limit 0.3), C4_unique_words=0.2097 (limit 0.11) - fix cleaned_txt/GEO_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS GEO_2 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS GEO_3 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS GHA_1 (ocr)
+2026-11-25 23:47:37,969 INFO    PASS GMB_1 (ocr)
+2026-11-25 23:47:37,969 WARNING ELIMINATED GRC_1 (ocr): C1_wrong_script=0.0 (limit 0.3) - fix cleaned_txt/GRC_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS GRD_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS GTM_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS GTM_2 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS GUY_1 (ocr)
+2026-11-25 23:47:37,969 WARNING ELIMINATED HKG_1 (html): R2_prose_letters=1433 (limit 1500) - fix cleaned_txt/HKG_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS HND_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS HND_2 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS HND_3 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS HRV_1 (html)
+2026-11-25 23:47:37,969 INFO    PASS HRV_2 (html)
+2026-11-25 23:47:37,969 WARNING ELIMINATED HUN_1 (ocr): C4_unique_words=0.3405 (limit 0.11) - fix cleaned_txt/HUN_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS HUN_2 (html)
+2026-11-25 23:47:37,969 INFO    PASS IDN_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS IND_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS IRL_1 (pdf)
+2026-11-25 23:47:37,969 WARNING ELIMINATED ISL_1 (ocr): C4_unique_words=0.1371 (limit 0.11) - fix cleaned_txt/ISL_1.txt and run the quality check again
+2026-11-25 23:47:37,969 WARNING ELIMINATED ISL_2 (ocr): C4_unique_words=0.519 (limit 0.11) - fix cleaned_txt/ISL_2.txt and run the quality check again
+2026-11-25 23:47:37,969 WARNING ELIMINATED ISR_1 (ocr): R1_letters=210 (limit 1000), R2_prose_letters=210 (limit 1500), C3_noisy_tokens=0.0833 (limit 0.006) - fix cleaned_txt/ISR_1.txt and run the quality check again
+2026-11-25 23:47:37,969 WARNING ELIMINATED ITA_1 (pdf): R2_prose_letters=1440 (limit 1500) - fix cleaned_txt/ITA_1.txt and run the quality check again
+2026-11-25 23:47:37,969 WARNING ELIMINATED ITA_2 (html): R1_letters=224 (limit 1000), R2_prose_letters=96 (limit 1500), C2_garbage_chars=0.0039 (limit 0.003) - fix cleaned_txt/ITA_2.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS ITA_3 (html)
+2026-11-25 23:47:37,969 WARNING ELIMINATED ITA_4 (html): R1_letters=339 (limit 1000), R2_prose_letters=250 (limit 1500) - fix cleaned_txt/ITA_4.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS ITA_5 (html)
+2026-11-25 23:47:37,969 INFO    PASS JAM_1 (ocr)
+2026-11-25 23:47:37,969 INFO    PASS JAM_2 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS JOR_1 (pdf)
+2026-11-25 23:47:37,969 WARNING ELIMINATED JPN_1 (ocr): C1_wrong_script=0.0082 (limit 0.3), C3_noisy_tokens=0.734 (limit 0.006), C6_glued_words=54.252 (limit 1.0) - fix cleaned_txt/JPN_1.txt and run the quality check again
+2026-11-25 23:47:37,969 WARNING ELIMINATED KAZ_1 (html): C1_wrong_script=0.0022 (limit 0.3) - fix cleaned_txt/KAZ_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS KEN_1 (ocr)
+2026-11-25 23:47:37,969 WARNING ELIMINATED KGZ_1 (ocr): C1_wrong_script=0.0003 (limit 0.3) - fix cleaned_txt/KGZ_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS KHM_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS KHM_2 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS KIR_1 (pdf)
+2026-11-25 23:47:37,969 INFO    PASS KNA_1 (pdf)
+2026-11-25 23:47:37,969 WARNING ELIMINATED KOR_1 (html): R2_prose_letters=111 (limit 1500), C1_wrong_script=0.1551 (limit 0.3), C3_noisy_tokens=0.1498 (limit 0.006) - fix cleaned_txt/KOR_1.txt and run the quality check again
+2026-11-25 23:47:37,969 INFO    PASS KOR_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS KSV_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LAO_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LAO_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LAO_3 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LBN_1 (ocr)
+2026-11-25 23:47:37,970 WARNING ELIMINATED LBN_2 (ocr): C1_wrong_script=0.0 (limit 0.3) - fix cleaned_txt/LBN_2.txt and run the quality check again
+2026-11-25 23:47:37,970 INFO    PASS LBR_1 (pdf) [R6_numbering_disorder=0.4(n=11)]
+2026-11-25 23:47:37,970 INFO    PASS LCA_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LKA_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LSO_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LTU_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LTU_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LUX_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LUX_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LVA_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS LVA_2 (pdf)
+2026-11-25 23:47:37,970 WARNING ELIMINATED MAR_1 (ocr): C1_wrong_script=0.0 (limit 0.3) - fix cleaned_txt/MAR_1.txt and run the quality check again
+2026-11-25 23:47:37,970 INFO    PASS MDA_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MDA_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MDG_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MDV_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MEX_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MEX_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MEX_3 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MEX_4 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MHL_1 (pdf)
+2026-11-25 23:47:37,970 WARNING ELIMINATED MKD_1 (ocr): C1_wrong_script=0.0012 (limit 0.3), C4_unique_words=0.1429 (limit 0.11) - fix cleaned_txt/MKD_1.txt and run the quality check again
+2026-11-25 23:47:37,970 INFO    PASS MKD_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MLI_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MLT_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MLT_2 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MNE_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MNE_2 (html)
+2026-11-25 23:47:37,970 INFO    PASS MNG_1 (pdf)
+2026-11-25 23:47:37,970 INFO    PASS MOZ_1 (ocr) [R6_numbering_disorder=0.1395(n=44)]
+2026-11-25 23:47:37,970 INFO    PASS MOZ_2 (pdf)
+2026-11-25 23:47:37,971 INFO    PASS MUS_1 (pdf)
+2026-11-25 23:47:37,971 WARNING ELIMINATED MUS_2 (pdf): R2_prose_letters=1325 (limit 1500) - fix cleaned_txt/MUS_2.txt and run the quality check again
+2026-11-25 23:47:37,972 INFO    PASS MWI_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS MYS_1 (html)
+2026-11-25 23:47:37,972 INFO    PASS MYS_2 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NAM_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NGA_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NIC_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NIC_2 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NLD_1 (html)
+2026-11-25 23:47:37,972 INFO    PASS NLD_2 (html)
+2026-11-25 23:47:37,972 INFO    PASS NOR_1 (html)
+2026-11-25 23:47:37,972 INFO    PASS NPL_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS NPL_2 (html)
+2026-11-25 23:47:37,972 INFO    PASS NZL_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS PAK_1 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS PAN_1 (ocr)
+2026-11-25 23:47:37,972 INFO    PASS PAN_2 (html)
+2026-11-25 23:47:37,972 INFO    PASS PAN_3 (pdf)
+2026-11-25 23:47:37,972 INFO    PASS PER_1 (pdf)
+2026-11-25 23:47:37,972 WARNING ELIMINATED PER_2 (pdf): C6_glued_words=3.193 (limit 1.0) - fix cleaned_txt/PER_2.txt and run the quality check again
+2026-11-25 23:47:37,972 INFO    PASS PHL_1 (html)
+2026-11-25 23:47:37,973 INFO    PASS PLW_1 (ocr)
+2026-11-25 23:47:37,973 INFO    PASS PNG_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PNG_2 (ocr)
+2026-11-25 23:47:37,973 INFO    PASS POL_1 (pdf) [R6_numbering_disorder=0.1169(n=155)]
+2026-11-25 23:47:37,973 INFO    PASS POL_2 (pdf) [R6_numbering_disorder=0.1818(n=12)]
+2026-11-25 23:47:37,973 INFO    PASS PRI_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PRI_2 (ocr)
+2026-11-25 23:47:37,973 INFO    PASS PRT_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PRT_2 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PRY_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PRY_2 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS PRY_3 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS ROU_1 (html)
+2026-11-25 23:47:37,973 INFO    PASS RWA_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SAU_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SEN_1 (pdf) [R6_numbering_disorder=0.12(n=201)]
+2026-11-25 23:47:37,973 INFO    PASS SGP_1 (html)
+2026-11-25 23:47:37,973 INFO    PASS SLB_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SLE_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SLV_1 (ocr)
+2026-11-25 23:47:37,973 INFO    PASS SLV_2 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SMR_1 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SMR_2 (pdf)
+2026-11-25 23:47:37,973 WARNING ELIMINATED SRB_1 (html): R2_prose_letters=970 (limit 1500) - fix cleaned_txt/SRB_1.txt and run the quality check again
+2026-11-25 23:47:37,973 INFO    PASS SRB_2 (pdf)
+2026-11-25 23:47:37,973 INFO    PASS SVK_1 (html)
+2026-11-25 23:47:37,973 INFO    PASS SVN_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS SVN_2 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS SVN_3 (html)
+2026-11-25 23:47:37,974 INFO    PASS SWZ_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS SYC_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TCD_1 (ocr)
+2026-11-25 23:47:37,974 INFO    PASS TCD_2 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TGO_1 (ocr)
+2026-11-25 23:47:37,974 WARNING ELIMINATED THA_1 (ocr): C1_wrong_script=0.0 (limit 0.3), C2_garbage_chars=0.0093 (limit 0.003), C3_noisy_tokens=0.0671 (limit 0.006) - fix cleaned_txt/THA_1.txt and run the quality check again
+2026-11-25 23:47:37,974 WARNING ELIMINATED TJK_1 (ocr): R3_paywall_markers=2 (limit 0), C3_noisy_tokens=0.0064 (limit 0.006) - fix cleaned_txt/TJK_1.txt and run the quality check again
+2026-11-25 23:47:37,974 INFO    PASS TLS_1 (html)
+2026-11-25 23:47:37,974 INFO    PASS TLS_2 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TON_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TTO_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TUN_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TUR_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TUR_2 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS TWN_1 (html)
+2026-11-25 23:47:37,974 INFO    PASS UGA_1 (pdf)
+2026-11-25 23:47:37,974 WARNING ELIMINATED UKR_1 (html): C1_wrong_script=0.0006 (limit 0.3) - fix cleaned_txt/UKR_1.txt and run the quality check again
+2026-11-25 23:47:37,974 WARNING ELIMINATED UKR_2 (html): C1_wrong_script=0.0082 (limit 0.3) - fix cleaned_txt/UKR_2.txt and run the quality check again
+2026-11-25 23:47:37,974 INFO    PASS URY_1 (html)
+2026-11-25 23:47:37,974 INFO    PASS URY_2 (html)
+2026-11-25 23:47:37,974 INFO    PASS URY_3 (ocr)
+2026-11-25 23:47:37,974 INFO    PASS USA_1 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS USA_2 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS USA_3 (pdf)
+2026-11-25 23:47:37,974 INFO    PASS UZB_1 (ocr)
+2026-11-25 23:47:37,974 WARNING ELIMINATED UZB_2 (ocr): C1_wrong_script=0.0015 (limit 0.3) - fix cleaned_txt/UZB_2.txt and run the quality check again
+2026-11-25 23:47:37,975 INFO    PASS VCT_1 (ocr)
+2026-11-25 23:47:37,975 INFO    PASS VEN_1 (pdf)
+2026-11-25 23:47:37,975 INFO    PASS VEN_2 (pdf) [R6_numbering_disorder=0.1034(n=262)]
+2026-11-25 23:47:37,975 INFO    PASS VNM_1 (pdf)
+2026-11-25 23:47:37,975 INFO    PASS VNM_2 (ocr) [fixed: strip_boilerplate]
+2026-11-25 23:47:37,975 INFO    PASS VUT_1 (pdf)
+2026-11-25 23:47:37,975 INFO    PASS WSM_1 (pdf) [R6_numbering_disorder=0.1429(n=50)]
+2026-11-25 23:47:37,975 INFO    PASS ZAF_1 (ocr)
+2026-11-25 23:47:37,975 INFO    PASS ZAF_2 (pdf)
+2026-11-25 23:47:37,975 INFO    PASS ZMB_1 (pdf)
+2026-11-25 23:47:37,975 INFO    PASS ZWE_1 (ocr)
+2026-11-25 23:47:37,975 INFO    QUALITY CHECK: 256 policies, 217 passed, 0 need OCR, 39 eliminated
+2026-11-25 23:48:56,285 INFO    MARKDOWN CONVERSION started (C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_txt -> C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown)
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED BIH_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED CZE_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED EGY_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED ISR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED ITA_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED ITA_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED ITA_4: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED JOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED KOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED MAR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED MUS_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED PAN_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED PRT_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED SVN_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 WARNING MARKDOWN SKIPPED TJK_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:48:56,285 INFO    MARKDOWN CONVERSION finished: 0 converted, 241 already there, 15 skipped
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERSION started (C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_txt -> C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED ARM_1_a (ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED AUS_2_a (PART > SECTION > SUBSECTION > PARAGRAPH)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED AUS_2_b (PART > TITLE > CHAPTER > SECTION > SUBSECTION > ARTICLE > PARAGRAPH)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED BEL_1 (CHAPTER > SECTION > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED BRB_1 (CHAPTER > SECTION)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED BRB_2 (SECTION)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED BTN_1 (CHAPTER)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED CYP_2 (PART)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED GRC_1 (CHAPTER > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED KGZ_1 (CHAPTER > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED MKD_1 (ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED PAN_1 (CHAPTER > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED TGO_1 (PART > TITLE > CHAPTER > SECTION > SUBSECTION > ARTICLE > PARAGRAPH)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED THA_1 (CHAPTER > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED UZB_1 (CHAPTER > SECTION > ARTICLE)
+2026-11-25 23:52:38,239 INFO    MARKDOWN CONVERTED ZAF_1 (SECTION)
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED BIH_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED CZE_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED EGY_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED ISR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED ITA_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED ITA_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED ITA_4: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED JOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED KOR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED MAR_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED MUS_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED PAN_2: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED PRT_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED SVN_3: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 WARNING MARKDOWN SKIPPED TJK_1: no heading structure detected - write its Markdown by hand into C:\myProject\qualityoflaw\data\global\preprocessed\cleaned_markdown to include it
+2026-11-25 23:52:38,240 INFO    MARKDOWN CONVERSION finished: 16 converted, 225 already there, 15 skipped

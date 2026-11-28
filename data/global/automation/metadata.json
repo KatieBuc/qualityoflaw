@@ -1,9 +1,9 @@
 {
   "experiment_name": "first-full-run",
-  "status": "completed_with_errors",
+  "status": "running",
   "timestamps": {
     "created_at": "2026-10-27T05:24:05.771857+00:00",
-    "updated_at": "2026-11-13T19:46:40.356637+00:00"
+    "updated_at": "2026-11-28T00:04:51.245416+00:00"
   },
   "config": {
     "translation_model": "claude-sonnet-4-5",
@@ -76,39 +76,39 @@
       "unsupported": 0
     },
     "txt_to_md": {
-      "total": 484,
-      "succeeded": 207,
-      "skipped": 180,
+      "total": 256,
+      "succeeded": 16,
+      "skipped": 225,
       "failed": 0,
-      "no_structure": 97
+      "no_structure": 15
     },
     "translation_md": {
-      "total": 387,
-      "succeeded": 68,
-      "skipped": 318,
-      "failed": 1
+      "total": 241,
+      "succeeded": 0,
+      "skipped": 239,
+      "failed": 2
     },
     "md_to_text": {
-      "total": 386,
-      "succeeded": 181,
-      "skipped": 146,
-      "failed": 59,
+      "total": 196,
+      "succeeded": 0,
+      "skipped": 196,
+      "failed": 0,
       "clauses_lost": 0,
-      "repaired": 30,
-      "source_unaligned": 4
+      "repaired": 0,
+      "source_unaligned": 0
     },
     "storage": {
-      "total": 327,
-      "succeeded": 181,
-      "skipped": 146,
+      "total": 201,
+      "succeeded": 40,
+      "skipped": 161,
       "failed": 0
     },
     "evaluation": {
-      "total": 327,
-      "succeeded": 181,
+      "total": 201,
+      "succeeded": 40,
       "failed": 0,
-      "skipped": 146,
-      "saved_reports": 181
+      "skipped": 161,
+      "saved_reports": 40
     },
     "quality_check": {
       "total": 228,
@@ -123,14 +123,14 @@
       "skipped": 1
     },
     "validate": {
-      "total": 773,
-      "succeeded": 327,
-      "skipped": 386,
-      "failed": 60
+      "total": 437,
+      "succeeded": 214,
+      "skipped": 196,
+      "failed": 27
     }
   },
   "failures": {
-    "translation": 69,
+    "translation": 42,
     "translation_qa": 0,
     "storage": 0,
     "evaluation": 0,
@@ -139,26 +139,26 @@
   },
   "token_usage": {
     "translation_md": {
-      "prompt_tokens": 5257326,
-      "completion_tokens": 7266283,
-      "total_tokens": 12523609
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
     },
     "evaluation": {
-      "prompt_tokens": 98608203,
-      "completion_tokens": 916352,
-      "total_tokens": 99524555
+      "prompt_tokens": 23904250,
+      "completion_tokens": 203141,
+      "total_tokens": 24107391
     }
   },
   "timing_seconds": {
-    "total": 26235.53,
+    "total": 0.06,
     "extract": 10475.59,
-    "txt_to_md": 188.19,
-    "translation_md": 16042.11,
-    "md_to_text": 17.28,
-    "storage": 182.08,
-    "evaluation": 25998.08,
+    "txt_to_md": 20.28,
+    "translation_md": 3864.93,
+    "md_to_text": 0.03,
+    "storage": 83.37,
+    "evaluation": 12957.53,
     "quality_check": 57.56,
     "human_review": 0.01,
-    "validate": 15.51
+    "validate": 7.87
   }
 }

@@ -835,6 +835,9 @@ Added by:
 
 XXIX.1990.3. shall not take effect unless, during a period specified in the order, Amended by: being not less than one year or more than four years from the date III.2002.10. of the order, the offender commits another offence punishable with imprisonment and thereafter a court competent to do so orders under article 28B that the original sentence shall take effect; and in this article and whenever it occurs in articles 28B to 28G and in
 
+
+This excerpt sits under: Part II of Book First up to a maximum limit of ten thousand euro
+
 #### article 28I "operational period", in relation to a suspended
 
 sentence, means the period so specified.
@@ -1997,6 +2000,9 @@ corporate may be liable under any other provision of this Code or of any other l
 - (e) the temporary or permanent closure of any establishment which may have been used for the commission of the offence:
 
 Provided that the provisions of this article shall not apply where the punishment mentioned in this article is already provided for under this Code or any other law.
+
+
+This excerpt sits under: TITLE II
 
 # TITLE III
 
@@ -3691,7 +3697,7 @@ XX.2005.14.
 
 249. (1) Whosoever by means of any writing, whether Threats by anonymous or signed in his own or in a fictitious name, shall means of writings. threaten the commission of any crime whatsoever, shall, on
 
-Amended by: conviction, be liable to imprisonment for a term from six to twelve IX.1859.17; months or to a fine (multa) not exceeding five thousand euro (€5,000), XIV.1983.5; or to both such imprisonment and fine: III.2002.51; XIII.2018.24.
+Amended by: conviction, be liable to imprisonment for a term from six to twelve IX.1859.17; months or to a fine (multa) not exceeding five thousand euro (€5,000), XIV.1983.5; III.2002.51; or to both such imprisonment and fine: XIII.2018.24.
 
 Provided that where the threat concerns the use of nuclear material to cause death or serious injury to any person or substantial damage to property or the commission of an offence of theft of nuclear material in order to compel a natural or legal person, international organization or State to do or to refrain from doing any act the punishment for the offence shall be increased by three degrees; the expression "nuclear material" shall have the same meaning assigned to it by article 314B(4).
 
@@ -5022,6 +5028,9 @@ VII.2010.22. to the environment, shall be liable to the punishment laid down in 
 - (a) any nuclear reactor, including reactors installed on vessels, vehicles, aircraft or space objects for use as an energy source in order to propel such vessels, vehicles, aircraft or space objects or for any other purpose;
 - (b) any plant or conveyance being used for the production, storage, processing or transport of radioactive material; "nuclear material" shall have the same meaning assigned to it by
 
+
+This excerpt sits under: Title IX
+
 #### article 314B(4);
 
 "radioactive material" means nuclear material and other radioactive substances which contain nuclides which undergo spontaneous disintegration (a process accompanied by emission of one or more types of ionizing radiation, such as alpha-, beta-, neutron particles and gamma rays) and which may, owing to their radiological or fissile properties, cause death, serious bodily injury or substantial damage to property or to the environment; "public transportation system" "state or government facility", and "infrastructure facility" shall have the same meaning assigned to them respectively by article 314A(4).
@@ -5421,6 +5430,8 @@ European Union, directly or by transiting through one or several Member States o
 
 This excerpt sits under: Title IX
 
+# Title I of Book Second, of Sub-title VII of Title I of Book Second, of
+
 #### article 23 and of article 337G of this Code shall, mutatis mutandis,
 
 apply.
@@ -5732,7 +5743,7 @@ Decrease of 337. (1) In cases of fraud, the prescribed punishment shall be punis
 
 shall not be considered as special or exceptional reasons for the purpose of article 21.
 
-337A. (1) Any person who with the intent to make any gain Traffic in whatsoever aids, assists, counsels or procures any other person to persons to enter or leave Malta enter or to attempt to enter or to leave or attempt to leave or to illegally. transit across or to attempt to transit across, Malta in contravention Added by: of the laws thereof or who, in Malta or outside Malta, conspires to III.2002.72. Amended by: that effect with any other person shall, without prejudice to any VI.2005.3; other punishment under this Code or under any other law, be liable L.N. 407 of to the punishment of imprisonment from six months to five years or
+337A. (1) Any person who with the intent to make any gain Traffic in whatsoever aids, assists, counsels or procures any other person to persons to enter or leave Malta enter or to attempt to enter or to leave or attempt to leave or to illegally. transit across or to attempt to transit across, Malta in contravention Added by: of the laws thereof or who, in Malta or outside Malta, conspires to III.2002.72. that effect with any other person shall, without prejudice to any VI.2005.3; other punishment under this Code or under any other law, be liable L.N. 407 of to the punishment of imprisonment from six months to five years or
 
 VIII.2015.22.
 
@@ -6192,7 +6203,7 @@ III.2002.74. (a) in relation to a person who has attained the age of Amended by:
 
 L.N. 274 of eighteen years, the consent of that person; L.N. 246 of
 
-(b) in relation to a person who has not attained the age of eighteen years but has attained the age of fourteen Amended by: years, the consent of that person and the consent of his IV.2014.18; parent or guardian; XXVIII.2021.5. (c) in relation to a person who has not attained the age of fourteen years, the consent of his parent or guardian; "Attorney General" shall have the same meaning as assigned to it in article 2 of the Attorney General Ordinance and includes the Cap. 90. Deputy Attorney General and other officers of the Attorney
+(b) in relation to a person who has not attained the age of eighteen years but has attained the age of fourteen Amended by: years, the consent of that person and the consent of his IV.2014.18; XXVIII.2021.5. parent or guardian; (c) in relation to a person who has not attained the age of fourteen years, the consent of his parent or guardian; "Attorney General" shall have the same meaning as assigned to it in article 2 of the Attorney General Ordinance and includes the Cap. 90. Deputy Attorney General and other officers of the Attorney
 
 General. "designated police station" means a police station designated by the Minister responsible for the Police by a notice published in the Gazette; "excluded material" means:
 
@@ -6573,11 +6584,11 @@ Amended by:
 
 Provided that where the request falls under paragraph (a), the provisions of article 355AW shall apply and, if the request falls under paragraph (b), the provisions of article 355AP shall mutatis mutandis apply.
 
-355AW. Subject to the provisions of articles 355AV and 355AX, Intimate samples an intimate sample may be taken from a person arrested only if his by consent. appropriate consent is given. Added by:
+355AW. Subject to the provisions of articles 355AV and 355AX, Intimate samples an intimate sample may be taken from a person arrested only if appropriate consent is given. Added by:
 
 III.2002.74.
 
-355AX. (1) Upon a request under article 355AV(a), the When consent Magistrate shall obtain all such information from the investigating for intimate officer to enable him to decide on whether the request is justified or sample is not. refused. Added by:
+355AX. (1) Upon a request under article 355AV(a), the When consent Magistrate shall obtain all such information from the investigating for intimate sample is officer to enable him to decide on whether the request is justified or refused. not. Added by:
 
 III.2002.74.
 
@@ -6841,6 +6852,9 @@ XXXII.2018.6.
 (3) The exercise by suspects or accused persons of the right to remain silent or of the right not to incriminate oneself shall not be used against them and shall not be considered to constitute evidence that they have committed the criminal offence concerned.
 
 366F. Saving the provisions of any law which may provide for Right to be trials in the absence of the persons charged or accused, subject to the present at the trial. safeguards provided in Directive (EU) 2016/343 of the European Added by: Parliament and the Council of the 9 March 2016 on the strengthening XXXII.2018.6. of certain aspects of the presumption of innocence and of the right to be present at the trial in criminal proceedings, persons charged or accused shall have the right to be present at their trial.
+
+
+This excerpt sits under: Title I
 
 # Title II
 
@@ -7798,9 +7812,6 @@ Provided that where any person is convicted with an offence, a treatment order b
 (2) The treatment may be of any of the kinds specified in
 
 Cap.
-
-
-This excerpt sits under: Title II
 
 #### 446. article 7(5) of the Probation Act.
 
@@ -8826,7 +8837,7 @@ Provided that in no case shall the punishment be more severe than that demanded 
 
 IX.1857.9; L.N. 46 of 1965; registrar signed and read out in open court, respecting the matters XXV.1967.12; upon which, in the various cases referred to in articles 467, 475,
 
-LVIII.1974.68. 477 and 488, the jury are empowered or bound to enter a verdict. (2) It shall be lawful for the court to make, where necessary, the said questions, either orally or in writing, even after the jury, in answer to the question whether the accused is guilty of the offence as stated in the indictment, have found the accused not guilty of such offence or have found him guilty but not in terms of the indictment. (3) If any doubt arises on any question of law upon the Power of jury to determination of which might depend the finding of the jury as to refer to court the decision on whether the accused is guilty of the offence stated in the points of law. indictment, or of any other offence as provided in article 467, or whether the facts adduced in the defence constitute an excuse according to law, it shall be in the power of the jury, if they so desire, instead of finding the accused guilty or not guilty, or that an excuse has or has not been proved, to find only, upon written questions given to them by the court for the purpose, that the facts or some of the facts adduced either against or in favour of the accused have or have not been proved, and to leave to the court to determine whether the facts found by the jury constitute the offence stated in the indictment or any other offence under the provisions of the said article 467 or an excuse according to law. (4) The court shall pronounce judgment on any question so referred to it by the jury on the same day or on any other day after hearing the Attorney General and the accused or his advocate in the manner provided in article 490. 481. If more offences are charged in the same indictment or if Separate verdict the accused on trial are more than one, the jury shall give a separate in respect of each offence and verdict in respect of each offence and of each accused. of each accused. 482. Every verdict of the jury shall state the number of votes Number of votes which concurred in such verdict. to be stated in every verdict. 483. Where, on the reading out in court of any verdict, the Further absence of the concurrence of at least six votes in support of such deliberation in default of legal verdict is made to appear to the court by a number of jurors number of votes. sufficient to show such defect, the court shall require the jury to retire for further deliberation under the direction of the foreman of the jury or of any other juror whom the court shall appoint for that purpose in order that a true verdict may be returned; and no verdict shall be recorded so long as there is not the number of votes required by law for a true verdict. 484. Any juror may recommend to the mercy of the court the Recommendatio accused person found guilty, stating the reason for so doing; and n of accused to mercy of court. the court may take into consideration any such recommendation, Amended by: either in applying the law, or by communicating the same to the L.N. 46 of 1965; President of Malta in a report made for the purpose, or in any of the LVIII.1974.68. reports referred to in articles 493 and 494. 485. Once the jury has been impanelled, the trial of the cause Trial to go on shall be continued without interruption up to the recording of the without interruption. verdict of the jury inclusively; and it shall not be adjourned, except
+LVIII.1974.68. 477 and 488, the jury are empowered or bound to enter a verdict. (2) It shall be lawful for the court to make, where necessary, the said questions, either orally or in writing, even after the jury, in answer to the question whether the accused is guilty of the offence as stated in the indictment, have found the accused not guilty of such offence or have found him guilty but not in terms of the indictment. (3) If any doubt arises on any question of law upon the Power of jury to determination of which might depend the finding of the jury as to refer to court the decision on whether the accused is guilty of the offence stated in points of law. the indictment, or of any other offence as provided in article 467, or whether the facts adduced in the defence constitute an excuse according to law, it shall be in the power of the jury, if they so desire, instead of finding the accused guilty or not guilty, or that an excuse has or has not been proved, to find only, upon written questions given to them by the court for the purpose, that the facts or some of the facts adduced either against or in favour of the accused have or have not been proved, and to leave to the court to determine whether the facts found by the jury constitute the offence stated in the indictment or any other offence under the provisions of the said article 467 or an excuse according to law. (4) The court shall pronounce judgment on any question so referred to it by the jury on the same day or on any other day after hearing the Attorney General and the accused or his advocate in the manner provided in article 490. 481. If more offences are charged in the same indictment or if Separate verdict the accused on trial are more than one, the jury shall give a separate in respect of each offence and verdict in respect of each offence and of each accused. of each accused. 482. Every verdict of the jury shall state the number of votes Number of votes which concurred in such verdict. to be stated in every verdict. 483. Where, on the reading out in court of any verdict, the Further absence of the concurrence of at least six votes in support of such deliberation in default of legal verdict is made to appear to the court by a number of jurors number of votes. sufficient to show such defect, the court shall require the jury to retire for further deliberation under the direction of the foreman of the jury or of any other juror whom the court shall appoint for that purpose in order that a true verdict may be returned; and no verdict shall be recorded so long as there is not the number of votes required by law for a true verdict. 484. Any juror may recommend to the mercy of the court the Recommendatio accused person found guilty, stating the reason for so doing; and n of accused to mercy of court. the court may take into consideration any such recommendation, Amended by: either in applying the law, or by communicating the same to the L.N. 46 of 1965; President of Malta in a report made for the purpose, or in any of the LVIII.1974.68. reports referred to in articles 493 and 494. 485. Once the jury has been impanelled, the trial of the cause Trial to go on shall be continued without interruption up to the recording of the without interruption. verdict of the jury inclusively; and it shall not be adjourned, except
 
 Amended by: for such intervals as the court may think necessary for the rest of XXX.1934.11; the court itself, of the jurors, witnesses, or parties accused, or if a III.1976.4. Saturday, a Sunday or other public holiday intervenes:
 
@@ -9529,7 +9540,7 @@ Payment of costs 533A. (1) Without prejudice to the provisions of article 380, i
 
 XXXI.2019.4.
 
-examination of the procès -verbal of the inquiry, within such period and in such amount as shall be determined in the judgment or order.
+examination of the procès-verbal of the inquiry, within such period and in such amount as shall be determined in the judgment or order.
 
 (2) In default of payment of the costs as determined by the court, it shall be lawful for the registrar to recover the costs aforesaid as a civil debt, by making a declaration to that effect in the record of the case at any time after the declaration of extinction of proceedings is made.
 
@@ -9548,9 +9559,6 @@ Provided that where the person convicted is not the owner XXIX.1990.23. of the v
 (2) Where the owner of the vehicle was not a party to the Procedure. proceedings, the court shall, on the application of the registrar, order the owner to appear and to show cause why he should not be condemned to pay the said costs; and the court shall order that the costs be paid by the owner unless the latter shall prove, to the Exemption of owner from satisfaction of the court, that the vehicle was, at the time of the liability. offence, driven by or in the custody of the person guilty of the offence, without his knowledge or consent, whether express or implied.
 
 (3) For the purposes of this article - Definition of "vehicle" and the expression "vehicle" has the same meaning as in article 2 of "owner". the Code of Police Laws; Cap. 10. the expression "owner" means the person in whose name the licence in respect of the vehicle has been issued.
-
-
-This excerpt sits under: Title V of Part I of Book Second of this Code shall mutatis
 
 # Title VI Added by:
 
@@ -10316,7 +10324,7 @@ Employment of 560. For the purpose of any "repertus" relating to any weapon or e
 
 Opinion of 561. The experts shall, in connection with any thing forming the experts. subject-matter of the "repertus", make all such observations and experiments as their art or trade may suggest. They shall state the facts on which their observations are based and shall give their opinion as provided in the last two preceding articles.
 
-562. If the expert is unable to give his opinion on the spot, or if Time allowed to the matter requires some chemical experiment or other scientific experts to process, he shall be allowed a short time for preparing his statement prepare opinion. or report, care being always taken to secure the proof of the identity Amended by: of the things. I.1903.31.
+562. If the expert is unable to give his opinion on the spot, or if Time allowed to the matter requires some chemical experiment or other scientific experts to prepare opinion. process, he shall be allowed a short time for preparing his statement Amended by: or report, care being always taken to secure the proof of the identity I.1903.31. of the things.
 
 563. In the case of any permanent fact, every circumstance Ascertainment constituting the "in genere" shall be ascertained by one or more of circumstances relating to experts. Any such circumstance may, however, be ascertained by permanent fact. other witnesses, if their examination be sufficient to discover and Amended by: establish the permanent fact the proof whereof it is necessary to VI.1871.35. secure.
 
@@ -10535,6 +10543,9 @@ crime is punishable with more than one year's imprisonment;
 (a) filed the indictment, or
 
 (b) sent the accused to be tried by the Court of Magistrates as provided in paragraph of article 370(3)(a) or in
+
+
+This excerpt sits under: Title IV
 
 #### article 433(5) or in similar provisions in any other law
 
@@ -11091,7 +11102,7 @@ are drawn to perform the duties of foreman of the jury. XIV.1976.7.
 
 (1) and (2), it shall be lawful for the court, for the purpose of to allow withdrawal of completing the jury and with a view to avoiding the adjournment of peremptory the trial, to permit the parties to withdraw one or more of the challenges. peremptory challenges made by them.
 
-614. The absence in any person of the necessary qualifications Objection to to serve as a juror, must be raised by the Attorney General or by the juror for want of qualifications. accused. It may also be submitted by the person himself or, if it is
+614. The absence in any person of the necessary qualifications Objection to to serve as a juror, must be raised by the Attorney General or by the juror for want of accused. It may also be submitted by the person himself or, if it is qualifications.
 
 Amended by: notorious, declared by the court. If, however, the absence of such L.N. 46 of 1965;
 

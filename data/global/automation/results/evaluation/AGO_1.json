@@ -1,0 +1,959 @@
+{
+  "policy_file": "AGO_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T13:47:31.926954+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "This law establishes the legal regime for the prevention of domestic violence, protection and assistance to victims and has as its purpose:\n1. For the purposes of this law, domestic violence is understood as any action or omission that causes injury or physical deformation and temporary or permanent psychological harm that violates the human person within the scope of the relationships provided for in the previous article.\nWhoever commits any act that constitutes domestic violence, provided for in Article 3, is punished under the provisions of this law and criminal legislation in general.",
+      "rationale": "The text is an operative domestic-violence law that explicitly establishes a legal regime for prevention/protection/assistance, defines domestic violence, and provides for punishment/criminal liability for acts constituting domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "A presente lei estabelece o regime jurídico de prevenção da violência doméstica, de protecção e de assistência às vítimas e tem por fim:\n\n1. Para efeitos da presente lei, entende-se por violência doméstica, toda a acção ou omissão que cause lesão ou deformação física e dano psicológico temporário ou permanente que atente contra a pessoa humana no âmbito das relações previstas no artigo anterior.\n\nQuem praticar qualquer acto que configure violência doméstica, previsto no artigo 3.º, é punido nos termos das disposições da presente lei e da legislação penal em geral.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "o a)- sexual violence — any conduct that compels to witness, maintain or participate in sexual relations by means of violence, coercion, threat or placing the person in a situation of unconsciousness or impossibility to resist;",
+      "rationale": "Sexual violence is explicitly included as a classified type of domestic violence in an operative definition/classification provision, indicating it is covered by the law’s legal consequences for domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "o a)- violência sexual — qualquer conduta que obrigue a presenciar, a manter ou participar de relação sexual por meio de violência, coacção, ameaça ou colocação da pessoa em situação de inconsciência ou de impossibilidade de resistir;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "o e)- physical violence — any conduct that offends the integrity or bodily health of the person;",
+      "rationale": "Physical violence is explicitly listed and defined as a category of domestic violence in an operative classification provision, indicating it is covered by the framework’s legal regime for domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "o e)- violência física — toda a conduta que ofenda a integridade ou a saúde corporal da pessoa;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "o c)- psychological violence — any conduct that causes emotional harm, diminution of self-esteem or that prejudices and disturbs full psycho-social development;",
+      "rationale": "Psychological violence is explicitly included and described as a category of domestic violence in an operative classification provision, bringing it within the law’s domestic-violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "o c)- violência psicológica — qualquer conduta que cause dano emocional, diminuição de auto-estima ou que prejudique e perturbe o pleno desenvolvimento pisco - social;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "o b)- patrimonial violence — any action that constitutes the retention, subtraction, partial or total destruction of objects, documents, work instruments, movable or immovable property, assets and rights of the victim;\n• f)- family abandonment — any conduct that disrespects, in a serious and repeated manner, the provision of assistance under the terms of the law.",
+      "rationale": "The operative classification of domestic violence includes patrimonial violence (property/asset-related abuse) and family abandonment (failure to provide assistance), which are forms of economic/property abuse/neglect within the domestic-violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "o b)- violência patrimonial — toda a acção que configure a retenção, a subtracção, a destruição parcial ou total dos objectos, documentos, instrumentos de trabalho, bens móveis ou imóveis, valores e direitos da vítima;\n\n• f)- abandono familiar — qualquer conduta que desrespeite, de forma grave e reiterada, a prestação de assistência nos termos da lei.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "AGENDE SUA CONSULTA AGORA s patrimoniais da família, tendo em o f)- the practice of traditional or non-traditional marriage with persons under fourteen years of age or incapacitated persons.",
+      "rationale": "The operative provision on non-withdrawable public crimes in domestic-violence matters includes traditional or non-traditional marriage with persons under fourteen years of age (a child/early marriage-related harmful practice).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "AGENDE SUA CONSULTA AGORA s patrimoniais da família, tendo em o f)- a prática de casamento tradicional ou não com menores de catorze anos de idade ou incapazes.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention femicide/feminicide, gender-motivated killing of women, or an equivalent term, nor do they establish femicide-specific aggravation, classification, or monitoring/prevention mechanisms.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention human trafficking/trafficking in persons or trafficking victims, and do not define, prohibit, criminalise, or provide trafficking-specific protection measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address sexual violence and sexual abuse in the domestic-violence context but do not mention sexual exploitation, sexual slavery, forced prostitution, or a sexual-exploitation nexus as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only technology-related references concern procedural means for testimony/communication (e.g., videoconference/teleconference and electronic submission of complaints), not recognition or criminalisation of technology-facilitated violence such as cyber harassment or online sexual exploitation.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "2. Whoever commits one of the acts provided for in subparagraphs a) and c) of the previous number is sentenced to imprisonment from two to eight years, if another more serious penalty does not apply under the terms of legislation in force.",
+      "rationale": "The candidate sentences specify that certain domestic-violence-related acts are criminally punishable with a defined imprisonment range, demonstrating criminal penalties attached to acts of violence covered by the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Quem praticar um dos factos previstos nas alíneas a) e c) do número anterior é condenado na pena de prisão de dois a oito anos, se outra pena mais grave não lhe couber nos termos da legislação em vigor.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text lists protection measures a prosecutor or judge may apply within 72 hours, it does not specify the full protection/restraining order mechanism required by the coding rules—particularly the order duration (beyond one measure’s psychosocial support period) and a defined consequence for breach.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "2. For the purposes provided for in the previous number, specialized services must be created for handling domestic violence crimes with the investigation and criminal instruction organs and the Public Prosecutor.",
+      "rationale": "The framework mandates creation of specialized services for handling domestic violence crimes within the investigation/criminal instruction organs (which include police investigative functions) and the Public Prosecutor, indicating a designated specialized service structure for such cases.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Para os efeitos previstos no número anterior, devem ser criados serviços especializados para tratamento dos crimes de violência doméstica junto dos órgãos de investigação e instrução criminal e do Ministério Público.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not designate any specialised court, chamber, judicial officer, or specialised/expedited judicial procedure for VAW cases; they reference general criminal procedure and protection measures but not a specialised judicial mechanism.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines sexual violence as a form of domestic violence and references criminal punishment generally, but it does not expressly state that rape/sexual offences apply within marriage/intimate partnerships or remove any spousal exemption, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe objectives of the law and various state responsibilities (e.g., creating specialized services, promoting/coordining shelter spaces), but they do not establish a formal inter-agency/sector coordination mechanism (e.g., committee, task force, referral network) nor do they explicitly require agencies to coordinate with each other as an implementation mechanism.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. In cases of domestic violence, the investigating agent must register the occurrence and, without prejudice to the provisions of the Code of Criminal Procedure, immediately adopt the\n1. The complainant or denouncer is attended to, as a priority, by the competent authorities who must prepare the occurrence report, containing:",
+      "rationale": "The framework assigns a duty to register an occurrence and requires competent authorities to prepare an occurrence report with specified elements, which constitutes mandated recording/documentation of domestic violence cases/information.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Nos casos de violência doméstica, deve o agente de instrução registar a ocorrência e, sem prejuízo do previsto no Código do Processo Penal, adoptar imediatamente os\n\n1. O queixoso ou denunciante é atendido, prioritariamente, pelas autoridades competentes que devem elaborar o auto de ocorrência, contendo:",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention gender (e.g., considering gender in creating shelter spaces) and gender equality awareness, but they do not establish or require gender mainstreaming as an institutional mechanism (no mainstreaming requirement, focal point, working group, or integration into planning/budgeting as a mechanism).",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "Training on gender issues and domestic violence is ensured for professionals who intervene in proceedings on domestic violence.",
+      "rationale": "The framework explicitly provides for training on gender issues and domestic violence for professionals who intervene in domestic violence proceedings, which is a direct mandate/provision for capacity building of implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "É assegurada a formação sobre as questões de género e violência doméstica a profissionais que intervenham no processo sobre a violência doméstica.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish or reference monitoring and evaluation of implementation or service delivery, nor do they designate a body or process for M&E.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include obligations to promote services and guarantee free assistance, but they do not mention allocating budget/funding, creating a fund, or otherwise requiring financial resources to be allocated for implementation.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "k)- to respond quickly, effectively and in an integrated manner to emergency social services supporting the victim.",
+      "rationale": "The law states an objective to respond “quickly, effectively and in an integrated manner” to emergency social services supporting the victim, which indicates an integrated/coordination approach to victim-support services in an operative provision. However, it does not clearly establish a specific one-stop/integrated service unit or designated coordinating mechanism; it is framed as a purpose/objective.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "k)- responder de forma rápida, eficaz e integrada aos serviços sociais de emergência de apoio à vítima.",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "4. The complaint or denunciation may be presented verbally, in writing, by telephone, electronically or by other sufficient means, before the police authority or to the Public Prosecutor.",
+      "rationale": "The framework provides an operative mechanism for reporting domestic violence by allowing complaints/denunciations to be submitted through multiple channels (including telephone and electronic means) to specified authorities (police authority or Public Prosecutor). This constitutes a reporting/help-seeking mechanism even though it is not a dedicated hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. A queixa ou a denúncia pode ser apresentada, verbalmente, por escrito, por telefone, por via electrónica ou por outra via bastante, perante a autoridade policial ou ao Ministério Público.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. It is the State's responsibility to promote and coordinate the creation of shelter spaces for victims and perpetrators of domestic violence, to be defined in specific regulations.\no a)- refer the victim of domestic violence provisionally to a temporary shelter space;",
+      "rationale": "The law assigns the State responsibility to promote and coordinate creation of shelter/protection spaces and also provides for provisional referral of victims to a temporary shelter space as a protection measure. These are operative provisions establishing accommodation-based protection for victims of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Cabe ao Estado promover e coordenar o surgimento de espaços de abrigo para as vítimas e agentes de violência doméstica, a definir em regulamentação própria.\n\no a)- encaminhar a vítima de violência doméstica provisoriamente para um espaço de abrigo temporário;",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "Medical, psychological, social and legal support to victims of domestic violence is guaranteed free of charge, until victim status ceases, by specialized public services and other civil society organizations dedicated to this purpose.",
+      "rationale": "The law guarantees “legal support” to victims of domestic violence free of charge through specialized public services and relevant civil society organizations, which is an operative entitlement to legal assistance for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "O apoio médico, psicológico, social e jurídico às vítimas de violência doméstica é garantido gratuitamente, até que cesse o estatuto de vítima, pelos serviços públicos especializados e outras organizações da sociedade civil vocacionadas para o efeito.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "Medical, psychological, social and legal support to victims of domestic violence is guaranteed free of charge, until victim status ceases, by specialized public services and other civil society organizations dedicated to this purpose.\no d)- determine that an examination of the victim be carried out and arrange, when necessary, other expert examinations;",
+      "rationale": "The framework guarantees medical support to victims of domestic violence and also requires the investigating agent to ensure an examination of the victim and arrange other expert examinations when necessary, linking medical/forensic-type services to domestic violence cases in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "O apoio médico, psicológico, social e jurídico às vítimas de violência doméstica é garantido gratuitamente, até que cesse o estatuto de vítima, pelos serviços públicos especializados e outras organizações da sociedade civil vocacionadas para o efeito.\n\no d)- determinar que se proceda ao exame da vítima e diligenciar, quando seja necessário, outros exames periciais;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Medical, psychological, social and legal support to victims of domestic violence is guaranteed free of charge, until victim status ceases, by specialized public services and other civil society organizations dedicated to this purpose.\no c)- determine psychosocial support for a period not exceeding six months, unless exceptional circumstances require its extension;",
+      "rationale": "The law guarantees psychological support to victims and explicitly provides for psychosocial support as a protection measure for a defined period, which directly establishes psychosocial/psychological services for victims in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "O apoio médico, psicológico, social e jurídico às vítimas de violência doméstica é garantido gratuitamente, até que cesse o estatuto de vítima, pelos serviços públicos especializados e outras organizações da sociedade civil vocacionadas para o efeito.\n\no c)- determinar o apoio psicossocial por período não superior a seis meses, salvo se circunstâncias excepcionais impuserem a sua prorrogação;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious leaders/institutions in providing victim support.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide for immediate assistance (medical/psychological/social/legal), shelter, and protection measures, but do not establish longer-term recovery/rehabilitation/reintegration measures (e.g., vocational training, economic support, reintegration services) for victims. The only “recovery programs” referenced are for perpetrators, not victims.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "1. The State must promote the creation of necessary conditions for the psychological and psychiatric support of the perpetrator of the crime of domestic violence.\n2. Recovery programs for perpetrators of the crime of domestic violence must be developed and implemented.",
+      "rationale": "The law provides for psychological/psychiatric support for perpetrators and mandates that recovery programs for perpetrators of domestic violence be developed and implemented, which constitutes perpetrator-focused intervention/rehabilitation programming in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.92,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.92
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. O Estado deve promover a criação de condições necessárias para o apoio psicológico e psiquiátrico do agente do crime de violência doméstica.\n\n2. Devem ser elaborados e implementados programas de recuperação dos agentes do crime de violência doméstica.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on preventing and addressing domestic violence generally (including through school curricula and awareness policies), but none of the candidate sentences explicitly direct information/education activities specifically to violence against women (VAW) as required by the criterion. References to protecting society from violence against women appear in the preambular text, but there is no operative provision shown that specifically frames information/education as being about VAW (as distinct from domestic violence broadly).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "The State ensures the promotion of policies for the prevention of domestic violence, through:\nb)- awareness and information on education for gender equality among communities;",
+      "rationale": "The policy includes an operative prevention measure under policies for the prevention of domestic violence that explicitly provides for “awareness and information” on “education for gender equality” among communities, which is an educational/awareness activity about gender equality linked to prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "O Estado assegura a promoçao de politicas de prevenção de violência doméstica, através da:\n\nb)- sensibilização e informação sobre a educação para a igualdade do género junto das comunidades;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions informing victims about their rights and includes education/awareness measures related to domestic violence prevention, none of the candidate sentences specify dissemination or public education about laws, regulations, policies, or legal protections concerning violence against women (or domestic violence laws/policies). The references to rights are framed as informing victims, not as public legal-awareness about VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "It is incumbent upon the State to integrate, in the curricular teaching programs, subjects aimed at preventing crimes of domestic violence, providing children and young people with basic concepts, especially:",
+      "rationale": "The framework explicitly assigns the State responsibility to integrate subjects into curricular teaching programs aimed at preventing crimes of domestic violence, directly identifying curriculum-based education as a prevention measure (even though it is framed around domestic violence rather than explicitly VAW).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "Incumbe ao Estado integrar, nos programas curriculares de ensino, matérias que visem prevenir crimes de violência doméstica, proporcionando às crianças e aos jovens, conceitos básicos, especialmente:",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general prevention education for children and young people and other prevention/support measures, but they do not establish prevention activities specifically engaging men or boys (e.g., targeting men/boys for norm change, positive masculinity, or similar) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Medical, psychological, social and legal support to victims of domestic violence is guaranteed free of charge, until victim status ceases, by specialized public services and other civil society organizations dedicated to this purpose.",
+      "rationale": "The law provides that free medical, psychological, social and legal support to victims is guaranteed by specialized public services and other civil society organizations dedicated to this purpose, which substantively establishes a role for civil society organisations in service delivery for domestic violence victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "O apoio médico, psicológico, social e jurídico às vítimas de violência doméstica é garantido gratuitamente, até que cesse o estatuto de vítima, pelos serviços públicos especializados e outras organizações da sociedade civil vocacionadas para o efeito.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to discouraging acts based on customs and traditions and promoting traditional values, but they do not establish or require engagement/collaboration with religious or traditional/cultural organisations or leaders in preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text assigns the State responsibility to integrate domestic-violence-prevention subjects into curricular teaching programs, but it does not identify schools, universities, or other education institutions as partners nor establish a collaboration mechanism with them.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The preambular reference to international human rights instruments does not establish cooperation with international organisations, and no operative provision in the provided sentences creates a collaboration mechanism with international organisations on domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the law mentions awareness/information policies, the provided sentences do not identify media organisations or actors as partners or establish any media-specific engagement mechanism related to domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention communities in the context of promoting gender equality awareness among communities and promoting traditional values recognized by the community, but they do not establish community participation/collaboration mechanisms or identify community organisations/members of the public as partners in prevention or response.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish or require engagement with businesses, employers, or other private-sector actors in preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the policy assigns responsibilities to “the State” and discusses services (shelters, free assistance, protection measures), but it does not mention any funding source tied to local/municipal government budgets or local government financing mechanisms.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences repeatedly refer to actions and responsibilities of “the State” and other national institutions (e.g., National Assembly), but none explicitly identify a national government budget as a funding/budget source or allocate/commit budgetary resources.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international references are to international legal instruments (e.g., Universal Declaration of Human Rights, African Charter, other instruments of international law), which the coding rules explicitly exclude when they do not indicate international support/assistance. No donor, UN agency, international organization support, foreign aid, or international funding/partnership for implementation is mentioned.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences describe free assistance and compensation from the perpetrator, and list subsidiary laws (Criminal Code, Civil Code, etc.), but they do not specify any funding/budget source categorized as “other legal sources” (e.g., earmarked funds, levies, dedicated financing mechanisms). Compensation is a victim remedy, not a stated policy funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided text contains no mention of provincial governments or provincial budget allocations as a funding source. Responsibilities are framed generally as those of “the State,” without specifying provincial financing.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 20,
+    "resolved": 20,
+    "rate": 1.0
+  }
+}

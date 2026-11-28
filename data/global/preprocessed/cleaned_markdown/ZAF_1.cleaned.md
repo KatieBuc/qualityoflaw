@@ -1,1146 +1,1323 @@
-# GENERALEXPLANATORYNOTE:
+# GENERAL EXPLANATORY NOTE:
 
-GENERALEXPLANATORYNOTE:
+GENERAL EXPLANATORY NOTE:
 
-[ ] Wordsinboldtypeinsquarebracketsindicateomissionsfrom existingenactments.
+[ ] Words in bold type in square brackets indicate omissions from existing enactments. Words underlined with a solid line indicate insertions in existing enactments.
 
-Words underlined with a solid line indicate insertions in existingenactments.
-
-(English text signed by the President)
-
-(Assented to 25 January 2022)
+(English text signed by the President) (Assented to 25 January 2022)
 
 ACT
 
-ToamendtheDomesticViolenceAct,1998,soasto—
+To amend the Domestic Violence Act, 1998, so as to
 
-• amendandinsertcertainde(cid:383)nitions;
+- amend and insert certain definitions;- further provide for the manner in which acts of domestic violence and matters related thereto, must be dealt with;- further regulate protection orders in response to acts of domestic violence;- amend provisions of certain laws; and- provide for matters connected therewith.
 
-• furtherprovideforthemannerinwhichactsofdomesticviolenceandmatters relatedthereto,mustbedealtwith;
+PARLIAMENT of the Republic of South Africa enacts, as follows:
 
-• furtherregulateprotectionordersinresponsetoactsofdomesticviolence;
+Insertion of Arrangement of Sections in Act 116 of 1998
 
-• amendprovisionsofcertainlaws;and
+1. The following Arrangement of Sections is hereby inserted in the Domestic Violence Act, 1998 (Act No. 116 of 1998) (hereafter referred to as the "principal Act"):
 
-• provideformattersconnectedtherewith. PARLIAMENToftheRepublicofSouthAfricaenacts,asfollows:— InsertionofArrangementofSectionsinAct116of1998
-
-1. The following Arrangement of Sections is hereby inserted in the Domestic ViolenceAct,1998(ActNo.116of1998)(hereafterreferredtoasthe‘‘principalAct’’): 5
-
-‘‘ARRANGEMENTOFSECTIONS
+"ARRANGEMENT OF SECTIONS
 
 Sections
 
-1. De(cid:383)nitionsandinterpretation
+1. Definitions and interpretation
 
-2. Dutytoassistandinformcomplainantofrights
+2. Duty to assist and inform complainant of rights
 
-2A. Obligationsoffunctionariesrelatingtodomesticviolence 10
+2A. Obligations of functionaries relating to domestic violence
 
-2B. Obligationtoreportdomesticviolenceandtoprovideinformation
+2B. Obligation to report domestic violence and to provide information
 
-3. Arrestbypeaceofficerwithoutwarrantandassistancetocomplainant
+3. Arrest by peace officer without warrant and assistance to complainant 3A. Entering of private dwelling for purposes of obtaining evidence
 
-3A. Enteringofprivatedwellingforpurposesofobtainingevidence
+4. Application for protection order
 
-4. Applicationforprotectionorder
+4A. Domestic violence safety monitoring notice
 
-4A. Domesticviolencesafetymonitoringnotice 15
+5. Consideration of application and issuing of interim protection order 5A. Attendance of witnesses
 
-5. Considerationofapplicationandissuingofinterimprotectionorder
+5B. Electronic communications service provider to furnish particulars to court 5C. Existing and reciprocal orders or applications
 
-5A. Attendanceofwitnesses
+6. Issuing of final protection order
 
-5B. Electroniccommunicationsserviceprovidertofurnishparticularstocourt 5C. Existingandreciprocalordersorapplications
+6A. Integrated electronic repository for domestic violence protection orders
 
-6. Issuingof(cid:383)nalprotectionorder 20
+7. Court's powers in respect of protection order
 
-6A. Integratedelectronicrepositoryfordomesticviolenceprotectionorders
+8. Warrant of arrest upon issuing of protection order
 
-7. Court’spowersinrespectofprotectionorder
+9. Seizure of weapons
 
-This gazette is also available free online at www.gpwonline.co.za
+10. Variation or setting aside of protection order
 
-8. Warrantofarrestuponissuingofprotectionorder
+11. Attendance of proceedings and prohibition of publication of certain information
 
-9. Seizureofweapons
+12. Jurisdiction
 
-10. Variationorsettingasideofprotectionorder
+13. Service of documents
 
-11. Attendanceofproceedingsandprohibitionofpublicationofcertaininformation
+14. Legal representation
 
-12. Jurisdiction 5
+15. Orders as to costs of service and directions
 
-13. Serviceofdocuments
+16. Appeal and review
 
-14. Legalrepresentation
+17. Offences
 
-15. Ordersastocostsofserviceanddirections
+18. Application of Act by prosecuting authority and members of South African Police Service
 
-16. Appealandreview
+18A.Directives for clerks of court
 
-17. Offences 10
+18B.Directives by Departments of Health, Social Development, Basic Education, Higher Education and Training and Communications and Digital Technologies
 
-18. ApplicationofActbyprosecutingauthorityandmembersofSouthAfricanPolice Service
+19. Regulations
 
-18A.Directivesforclerksofcourt
+19A.Period within which directives and regulations must be submitted to Parliament
 
-18B.Directives by Departments of Health, Social Development, Basic Education, HigherEducationandTrainingandCommunicationsandDigitalTechnologies 15
+20. Amendment of laws
 
-19. Regulations 19A.PeriodwithinwhichdirectivesandregulationsmustbesubmittedtoParliament
+21. Repeal of laws and savings
 
-20. Amendmentoflaws
+22. Short title and commencement".
 
-21. Repealoflawsandsavings
+2. The following section is hereby substituted for section 1 of the principal Act:
 
-22. Shorttitleandcommencement’’. 20 Substitutionofsection1ofAct116of1998,asamendedbysection10ofAct31of 2.Thefollowingsectionisherebysubstitutedforsection1oftheprincipalAct: ‘‘De(cid:383)nitionsandinterpretation 1.(1)InthisAct,unlessthecontextindicatesotherwise— 25 [‘arm’meansanyarmasde(cid:383)nedinsection1(1)oranyarmament asde(cid:383)nedinsection32(1)oftheArmsandAmmunitionAct,1969
+"Definitions and interpretation
 
-(Act75of1969);]
+1. (1) In this Act, unless the context indicates otherwise
 
-‘capture’meanstostoredocumentsinthe—
+['arm' means any arm as defined in section 1 (1) or any armament as defined in section 32 (1) of the Arms and Ammunition Act, 1969 (Act 75 of 1969);]
 
-(a) manner;and 30
+'capture' means to store documents in the
 
-(b) format, in the integrated electronic repository, as may be provided for in the directivescontemplatedinsection6A(3)(i); ‘caregiver’meansanypersonolderthan18yearswho,inrelationto achild,apersonwithadisabilityoranolderperson,takesresponsibility 35 for meeting the daily needs of, or is in substantial contact with, such person; ‘child’meansapersonundertheageof18years; ‘clerkofthecourt’meansaclerkofthecourtappointedintermsof section13oftheMagistrates’CourtsAct,1944(ActNo.32of1944),and 40 includesanassistantclerkofthecourtsoappointed; ‘close relationship’ means a relationship between the complainant and any other person, which the court, with regard to the following criteria:
+(a) manner; and
 
-- (a) Thedegreeoftrustbetweenthepersons; 45
-- (b) thelevelofeachperson’sdependenceon,andcommitmentto,the otherperson;
-- (c) lengthoftimetherelationshiphasexisted;
-- (d) frequencyofcontactbetweenthepersons;or
-- (e) thedegreeofintimacybetweenthepersons, 50 mayconsiderasacloserelationshipofapersonwiththecomplainant; ‘coercive behaviour’ means to compel or force a complainant to abstainfromdoinganythingthattheyhavealawfulrighttodo,ortodo anythingthattheyhavealawfulrighttoabstainfromdoing;
+(b) format, in the integrated electronic repository, as may be provided for in the directives contemplated in section 6A(3)(i);
 
-This gazette is also available free online at www.gpwonline.co.za ‘communication’,referredtointhede(cid:383)nitionof‘harassment’,means anythingthatisusedtoimpartinformationorideas,andincludesaletter, text, photo, video recording and audio recordings, but excludes an electroniccommunication; ‘complainant’ means any person who is or has been in a domestic 5 relationship with a respondent and who is or has been subjected or allegedlysubjectedtoanactofdomesticviolence,includinganychildin thecareofthecomplainant; ‘controllingbehaviour’meansbehaviourtowardsacomplainantthat hastheeffectofmakingthecomplainantdependenton,orsubservientto, 10 therespondentandincludes—
+'care giver' means any person older than 18 years who, in relation to a child, a person with a disability or an older person, takes responsibility for meeting the daily needs of, or is in substantial contact with, such person;
 
-(a) isolatingthemfromsourcesofsupport;
+'child' means a person under the age of 18 years;
 
-(b) exploitingtheirresourcesorcapacitiesforpersonalgain;
+'clerk of the court' means a clerk of the court appointed in terms of section 13 of the Magistrates' Courts Act, 1944 (Act No. 32 of 1944), and includes an assistant clerk of the court so appointed;
 
-(c) deprivingthemofthemeansneededforindependence,resistanceor escape;or 15
+'close relationship' means a relationship between the complainant and any other person, which the court, with regard to the following criteria:
 
-(d) regulatingtheireverydaybehaviour; ‘court’meansanymagistrate’scourtforadistrictcontemplatedinthe Magistrates’CourtsAct,1944[(Act32of1944)]; ‘damagetoproperty’means—
+- (a) The degree of trust between the persons;
+- (b) the level of each person's dependence on, and commitment to, the other person;
+- (c) length of time the relationship has existed;
+- (d) frequency of contact between the persons; or
+- (e) the degree of intimacy between the persons, may consider as a close relationship of a person with the complainant; 'coercive behaviour' means to compel or force a complainant to abstain from doing anything that they have a lawful right to do, or to do anything that they have a lawful right to abstain from doing;
 
-(a) thewilfuldamagingordestructionofproperty;or 20
+‘communication’, referred to in the definition of ‘harassment’, means anything that is used to impart information or ideas, and includes a letter, text, photo, video recording and audio recordings, but excludes an electronic communication;
 
-(b) threatstodamageordestroyproperty, belongingto,orwhichisinthepossessionorunderthecontrolof,the complainant,orinwhichthecomplainanthasavestedinterest; [‘dangerousweapon’meansanyweaponasde(cid:383)nedinsection1of theDangerousWeaponsAct,1968(Act71of1968);] 25 ‘disclosebymeansofanelectroniccommunicationsservice’means to—
+‘complainant’ means any person who is or has been in a domestic relationship with a respondent and who is or has been subjected or allegedly subjected to an act of domestic violence, including any child in the care of the complainant;
 
-(a) sendanelectroniccommunicationtoapersonwhoistheintended recipientoftheelectroniccommunicationoranyotherperson;
+‘controlling behaviour’ means behaviour towards a complainant that has the effect of making the complainant dependent on, or subservient to, the respondent and includes—
 
-(b) store an electronic communication on an electronic communica- 30 tionsnetwork,wheretheelectroniccommunicationcanbeviewed, copiedordownloaded;or
+(a) isolating them from sources of support;
 
-(c) sendorotherwisemakeavailabletoaperson,alinktoanelectronic communicationthathasbeenstoredonanelectroniccommunicationsnetwork,wheretheelectroniccommunicationcanbeviewed, 35 copiedordownloaded; ‘Director-General’meanstheDirector-General:JusticeandConstitutionalDevelopment; ‘disability’meansamoderatetoseverelimitationofaperson’sability tofunctionorperformdailyactivitiesasaresultofaphysical,sensory, 40 communication,intellectual,mentalorpsychologicalimpairment; ‘domesticrelationship’meansarelationshipbetweenacomplainant andarespondentinanyofthefollowingways:
+(b) exploiting their resources or capacities for personal gain;
 
-- (a) They are or were married to each other, including marriage accordingtoanylaw,customorreligion; 45
-- (b) they(whethertheyareofthesameoroftheoppositesex)liveor livedtogetherinarelationshipinthenatureofmarriage,although theyarenot,orwerenot,marriedtoeachother,orarenotabletobe marriedtoeachother;
-- (c) they are the parents of a child or are persons who have or had 50 parental responsibility for that child (whether or not at the same time);
+(c) depriving them of the means needed for independence, resistance or escape; or
+
+(d) regulating their everyday behaviour;
+
+‘court’ means any magistrate’s court for a district contemplated in the Magistrates’ Courts Act, 1944 [(Act 32 of 1944)];
+
+‘damage to property’ means—
+
+(a) the wilful damaging or destruction of property; or
+
+(b) threats to damage or destroy property, belonging to, or which is in the possession or under the control of, the complainant, or in which the complainant has a vested interest;
+
+[‘dangerous weapon’ means any weapon as defined in section 1 of the Dangerous Weapons Act, 1968 (Act 71 of 1968);]
+
+‘disclose by means of an electronic communications service’ means to—
+
+(a) send an electronic communication to a person who is the intended recipient of the electronic communication or any other person;
+
+(b) store an electronic communication on an electronic communications network, where the electronic communication can be viewed, copied or downloaded; or
+
+(c) send or otherwise make available to a person, a link to an electronic communication that has been stored on an electronic communications network, where the electronic communication can be viewed, copied or downloaded;
+
+‘Director-General’ means the Director- General: Justice and Constitutional Development;
+
+‘disability’ means a moderate to severe limitation of a person’s ability to function or perform daily activities as a result of a physical, sensory, communication, intellectual, mental or psychological impairment;
+
+‘domestic relationship’ means a relationship between a complainant and a respondent in any of the following ways:
+
+- (a) They are or were married to each other, including marriage according to any law, custom or religion;
+- (b) they (whether they are of the same or of the opposite sex) live or lived together in a relationship in the nature of marriage, although they are not, or were not, married to each other, or are not able to be married to each other;
+- (c) they are the parents of a child or are persons who have or had parental responsibility for that child (whether or not at the same time);
 - (d) they are family members related by consanguinity, affinity or adoption;
-- (e) theyareorwereinanengagement,datingorcustomaryrelation- 55 ship,includinganactualorperceivedromantic,intimateorsexual relationshipofanyduration;or
-- (f) they are persons in a close relationship that share or [recently] sharedthesameresidence; ‘domesticviolence’means— 60
-- (a) physicalabuse;
-- (b) sexualabuse;
-- (c) emotional,verbal[and]orpsychologicalabuse;
+- (e) they are or were in an engagement, dating or customary relationship, including an actual or perceived romantic, intimate or sexual relationship of any duration; or
+- (f) they are persons in a close relationship that share or [recently] shared the same residence;
 
-This gazette is also available free online at www.gpwonline.co.za
+‘domestic violence’ means—
 
-(d) economicabuse;
+(a) physical abuse;
+
+(b) sexual abuse;
+
+(c) emotional, verbal [and] or psychological abuse;
+
+(d) economic abuse;
 
 (e) intimidation;
 
-(f) harassment; (fA)sexualharassment;
+(f) harassment;
 
-(fB) relatedpersonabuse; 5
+(fA) sexual harassment;
 
-(g) [stalking]spiritualabuse;
+(fB) related person abuse;
 
-(h) damagetoproperty; (hA)elderabuse; (hB)coercivebehaviour; (hC)controllingbehaviour; 10 (hD)toexposeachildtodomesticviolence;
+(g) [stalking] spiritual abuse;
 
-(i) entryintothecomplainant’s—
+(h) damage to property;
 
-(i) permanent or temporary residence without [his or her] their consent,wherethepartiesdonotsharethesameresidence;or
+(hA) elder abuse;
 
-(ii) workplaceorplaceofstudy,withouttheirconsent,wherethe 15 partiesdonotsharethesameworkplaceorplaceofstudy;or
+(hB) coercive behaviour;
 
-(j) any other [controlling or abusive] behaviour of an intimidating, threatening, abusive, degrading, offensive or humiliating nature towardsacomplainant, where such conduct harms, or [may cause imminent harm to, the 20 safety,healthorwellbeingof]inspiresthereasonablebeliefthatharm maybecausedtothecomplainant; ‘economicabuse’includes—
+(hC) controlling behaviour;
 
-(a) the[unreasonable]deprivationofeconomicor(cid:383)nancialresources to which a complainant is entitled under law or which the 25 complainant requires out of necessity, including education expenses, household necessities for the complainant, and mortgage bond repayments or payment of rent in respect of the shared residenceoraccommodation;
+(hD) to expose a child to domestic violence;
 
-(b) the[unreasonable]disposalofhouseholdeffectsorotherproperty 30 inwhichthecomplainanthasaninterestwithoutthecomplainant’s permission;
+(i) entry into the complainant's
 
-(c) the use of (cid:383)nancial resources of a complainant, without the complainant’spermission;or
+(i) permanent or temporary residence without [his or her] their consent, where the parties do not share the same residence; or
 
-(d) thecoercingofthecomplainantto— 35
+(ii) workplace or place of study, without their consent, where the parties do not share the same workplace or place of study; or
 
-(i) relinquishcontroloverassetsorincome;or
+(j) any other [controlling or abusive] behaviour of an intimidating, threatening, abusive, degrading, offensive or humiliating nature towards a complainant, where such conduct harms, or [may cause imminent harm to, the safety, health or wellbeing of] inspires the reasonable belief that harm may be caused to the complainant;
 
-(ii) sign a legal document that would enable the complainant’s (cid:383)nancestobemanagedbyanotherperson; ‘educator’meansanyperson,includingapersonwhoisappointedto exclusively perform extracurricular duties, who teaches, educates or 40 trainsotherpersonsorwhoprovidesprofessionaleducationalservices, includingprofessionaltherapyandeducationpsychologicalservices,at all public and independent schools as de(cid:383)ned in the South African SchoolsAct,1996(ActNo.84of1996),allpublicandprivatecolleges and all public and private further education and training institutions 45 established,declaredorregisteredintermsoftheFurtherEducationand Training CollegesAct, 2006 (Act No. 16 of 2006), and all public and privatehighereducationinstitutionsde(cid:383)nedintheHigherEducationAct, 1997(ActNo.101of1997); ‘elder abuse’ means abuse of an older person as contemplated in 50
+economic abuse' includes
 
-## section 30
+(a) the [unreasonable] deprivation of economic or financial resources to which a complainant is entitled under law or which the complainant requires out of necessity, including education expenses, household necessities for the complainant, and mortgage bond repayments or payment of rent in respect of the shared residence or accommodation;
 
-(2) of the Older Persons Act, 2006 (Act No. 13 of 2006), occurringwithinadomesticrelationship; ‘electronic communication’ means electronic representations of informationinanyform,andincludeswithoutlimitationvoice,sound, data,text,video,animation,visualimages,movingimagesandpictures 55 thatarereal,simulatedormanipulated,oracombinationorpartthereof, thataredisclosedbymeansofanelectroniccommunicationsservice; ‘electronic communications identity number’ means a technical identi(cid:383)cation label which represents the origin or destination of electroniccommunication; 60 ‘electroniccommunicationsnetwork’meansan‘electroniccommunicationsnetwork’asde(cid:383)nedinsection1oftheElectronicCommunicationsAct,2005(ActNo.36of2005),andincludesacomputersystem;
+(b) the [unreasonable] disposal of household effects or other property in which the complainant has an interest without the complainant's permission;
 
-This gazette is also available free online at www.gpwonline.co.za ‘electronic communications service’ means any service which consistswhollyormainlyoftheconveyancebyanymeansofelectronic communicationoveranelectroniccommunicationnetwork,butexcludes broadcasting services, as de(cid:383)ned in section 1 of the Electronic CommunicationsAct,2005; 5 ‘electroniccommunicationsserviceprovider’meansanentityora person who is licensed or exempted from being licensed in terms of Chapter 3 of the Electronic CommunicationsAct, 2005, to provide an electroniccommunicationsservice; ‘emergencymonetaryrelief’means— 10
+(c) the use of financial resources of a complainant, without the complainant's permission; or
 
-(a) compensationformonetarylossessufferedbyacomplainantbefore or at the time of the issue of a protection order as a result of the domesticviolence,including— [(a)](i) lossofearnings;
+(d) the coercing of the complainant to
 
-[(b)](ii) medical,optical,[and]dentalandrelatedexpenses; 15
+(i) relinquish control over assets or income; or
 
-[(c)](iii) relocationandaccommodationexpenses;[or]
+(ii) sign a legal document that would enable the complainant's finances to be managed by another person;
 
-[(d)](iv) expensesforacquiringhouseholdnecessities;
+'educator' means any person, including a person who is appointed to exclusively perform extracurricular duties, who teaches, educates or trains other persons or who provides professional educational services, including professional therapy and education psychological services, at all public and independent schools as defined in the South African Schools Act, 1996 (Act No. 84 of 1996), all public and private colleges and all public and private further education and training institutions established, declared or registered in terms of the Further Education and Training Colleges Act, 2006 (Act No. 16 of 2006), and all public and private higher education institutions defined in the Higher Education Act, 1997 (Act No. 101 of 1997);
 
-(v) educationexpenses;
+'elder abuse' means abuse of an older person as contemplated in section 30(2) of the Older Persons Act, 2006 (Act No. 13 of 2006), occurring within a domestic relationship;
 
-(vi) transportationcosts;or
+'electronic communication' means electronic representations of information in any form, and includes without limitation voice, sound, data, text, video, animation, visual images, moving images and pictures that are real, simulated or manipulated, or a combination or part thereof, that are disclosed by means of an electronic communications service;
 
-(vii) expensesinrespectofpsychosocialservicesandcounselling; 20 and
+'electronic communications identity number' means a technical identification label which represents the origin or destination of electronic communication;
 
-(b) maintenanceofanychild,personwithadisabilityorolderpersonin thecareofthecomplainant,towhomtherespondenthasadutyof care,pending(cid:383)nalisationofmaintenanceproceedingsintermsof theMaintenanceAct,1998(ActNo.99of1998); 25 ‘emotional,verbal[and]orpsychologicalabuse’means[apattern of] degrading, manipulating, threatening, offensive, intimidating or humiliating conduct towards a complainant that causes mental or psychologicalharmtoacomplainant,including—
+'electronic communications network' means an 'electronic communications network' as defined in section 1 of the Electronic Communications Act, 2005 (Act No. 36 of 2005), and includes a computer system;
 
-(a) [repeated]insults,ridiculeornamecalling; 30
+‘electronic communications service’ means any service which consists wholly or mainly of the conveyance by any means of electronic communication over an electronic communication network, but excludes broadcasting services, as defined in section 1 of the Electronic Communications Act, 2005;
 
-(b) [repeated]threatstocauseemotionalpain;[or]
+‘electronic communications service provider’ means an entity or a person who is licensed or exempted from being licensed in terms of Chapter 3 of the Electronic Communications Act, 2005, to provide an electronic communications service;
 
-(c) the[repeated]exhibitionofobsessivepossessivenessorjealousy, which[issuchastoconstitute]constitutesaseriousinvasionofthe complainant’sprivacy,liberty,integrityorsecurity;
+‘emergency monetary relief’ means— 10 (a) compensation for monetary losses suffered by a complainant before or at the time of the issue of a protection order as a result of the domestic violence, including—
 
-(d) thewilfuldamagingordestructionofanypropertyinclosevicinity 35 ofacomplainant;
+[(a)(i) loss of earnings; [(b)(ii) medical, optical, [and] dental and related expenses; 15
 
-(e) toharmorthreatentoharmahouseholdpetorotheranimal,whose welfareaffectsacomplainant’swell-being;
+[(c)(iii) relocation and accommodation expenses; [or] [(d)(iv) expenses for acquiring household necessities;
 
-(f) todiscloseorthreatentodiscloseacomplainant’ssexualorientation or other private information concerning a complainant, to others 40 withoutthecomplainant’sconsent;
+[(d)(iv) expenses for acquiring household necessities;
 
-(g) to threaten the complainant with the death or injury of another personordamageofanotherperson’sproperty;or
+(v) education expenses; (vi) transportation costs; or (vii) expenses in respect of psychosocial services and counselling; 20 and
 
-(h) threatstocommitsuicideorself-harm; ‘exposeachildtodomesticviolence’meanstointentionallycausea 45 childto—
+(b) maintenance of any child, person with a disability or older person in the care of the complainant, to whom the respondent has a duty of care, pending finalisation of maintenance proceedings in terms of the Maintenance Act, 1998 (Act No. 99 of 1998); 25 ‘emotional, verbal [and] or psychological abuse’ means [a pattern of] degrading, manipulating, threatening, offensive, intimidating or humiliating conduct towards a complainant that causes mental or psychological harm to a complainant, including—
 
-(a) seeorheardomesticviolence;or
+(a) [repeated] insults, ridicule or name calling; 30
 
-(b) experiencetheeffectsofdomesticviolence; ‘functionary’means—
+(b) [repeated] threats to cause emotional pain; [or] (c) the [repeated] exhibition of obsessive possessiveness or jealousy, which [is such as to constitute] constitutes a serious invasion of the complainant’s privacy, liberty, integrity or security;
 
-(a) a medical practitioner, health care personnel, a social worker, an 50 officialintheemployofapublichealthestablishment,aneducator oracaregiver;and
+(d) the wilful damaging or destruction of any property in close vicinity 35 of a complainant;
 
-(b) anyotherpersondesignatedintermsofsection2A(1); ‘harassment’means[engaginginapatternofconductthatinduces thefearofharmtoacomplainantincluding]— 55
+(e) to harm or threaten to harm a household pet or other animal, whose welfare affects a complainant’s well-being;
 
-(a) [repeatedly]theunreasonable—
+(f) to disclose or threaten to disclose a complainant’s sexual orientation or other private information concerning a complainant, to others without the complainant’s consent;
 
-(i) following, watching, stalking, pursuing or accosting of the complainantorarelatedperson;or
+(g) to threaten the complainant with the death or injury of another person or damage of another person’s property; or
 
-(ii) loitering outside of or near the building or place where the complainant or a related person resides, works, carries on 60 business,studiesorhappenstobe, This gazette is also available free online at www.gpwonline.co.za whichinspiresthebeliefinthecomplainantthattheyorarelated personmaybeharmedortheirpropertymaybedamaged;
+(h) threats to commit suicide or self-harm;
 
-(b) [repeatedlymakingtelephonecallsorinducinganotherperson to make telephone calls to the complainant, whether or not conversation ensues] to repeatedly contact the complainant by 5 means of an electronic communications service, irrespective whetherornot—
+‘expose a child to domestic violence’ means to intentionally cause a child to—
 
-(i) aconversationensues;or
+(a) see or hear domestic violence; or (b) experience the effects of domestic violence;
 
-(ii) anyinformationisconveyedtothecomplainant;
+‘functionary’ means—
 
-(c) [repeatedly]therepeatedsending[,]ordelivering[orcausingthe 10 delivery of letters, telegrams,] of packages, [facsimiles, electronicmail]communicationsorotherobjectstothecomplainant, or leaving them where they may be found by, given to, or broughttotheattentionof,thecomplainant;
+(a) a medical practitioner, health care personnel, a social worker, an official in the employ of a public health establishment, an educator or a care giver; and
 
-(d) the unauthorised access to a complainant’s communication or 15 electroniccommunication;
+(b) any other person designated in terms of section 2A(1);
 
-(e) the monitoring or tracking of the complainant’s movements, activities or interpersonal associations without the complainant’s consent,including,forexample,byusingtechnology;
+‘harassment’ means [engaging in a pattern of conduct that induces the fear of harm to a complainant including]— 55
 
-(f) toenteranypartofthejointresidencethatisexclusivelyusedbythe 20 complainant or other property of the complainant, without the complainant’spermission;
+(a) [repeatedly] the unreasonable—
 
-(g) tounreasonablyinterferewithanypropertythatisexclusivelyused byorisinthepossessionofthecomplainant;
+(i) following, watching, stalking, pursuing or accosting of the complainant or a related person; or (ii) loitering outside of or near the building or place where the complainant or a related person resides, works, carries on business, studies or happens to be, which inspires the belief in the complainant that they or a related person may be harmed or their property may be damaged;
 
-(h) to disclose an electronic communication to the complainant, or 25 causethecomplainanttoreceiveacommunication,which—
+(b) [repeatedly making telephone calls or inducing another person to make telephone calls to the complainant, whether or not conversation ensues] to repeatedly contact the complainant by means of an electronic communications service, irrespective whether or not—
 
-(i) isabusive,degrading,offensiveorhumiliating;
+(i) a conversation ensues; or (ii) any information is conveyed to the complainant;
 
-(ii) violates or offends the sexual integrity or dignity of a complainant;or
+(c) [repeatedly] the repeated sending[,] or delivering [or causing the delivery of letters, telegrams,] of packages, [facsimiles, electronic mail] communications or other objects to the complainant, or leaving them where they may be found by, given to, or brought to the attention of, the complainant;
 
-(iii) inspires the belief in the complainant that they or a related 30 personmaybeharmedortheirpropertymaybedamaged;or
+(d) the unauthorised access to a complainant's communication or electronic communication;
 
-(i) todiscloseanelectroniccommunication,ortomakeacommunication available, to another person concerning a complainant, which—
+(e) the monitoring or tracking of the complainant's movements, activities or interpersonal associations without the complainant's consent, including, for example, by using technology;
 
-(i) containsinformationofaprivatenature; 35
+(f) to enter any part of the joint residence that is exclusively used by the complainant or other property of the complainant, without the complainant's permission;
 
-(ii) violates or offends the sexual integrity or dignity of a complainant;
+(g) to unreasonably interfere with any property that is exclusively used by or is in the possession of the complainant;
 
-(iii) isabusive,degrading,offensiveorhumiliating;or
+(h) to disclose an electronic communication to the complainant, or cause the complainant to receive a communication, which—
 
-(iv) inspires the belief in the complainant that they or a related personmaybeharmedortheirpropertymaybedamaged; 40 ‘health care personnel’ means health care personnel as de(cid:383)ned in section1oftheNationalHealthAct,2003(ActNo.61of2003),andwho belongstoanycategoryorclassofhealthcarepersonneldesignated,as afunctionaryintermsofadirectivecontemplatedinsection18B; ‘integrated electronic repository’ means the integrated electronic 45 repositoryfordomesticviolenceprotectionorders,establishedinterms ofsection6A; ‘intimidation’means[utteringorconveyingathreatto,orcausing acomplainanttoreceiveathreat,whichinducesfear]—
+(i) is abusive, degrading, offensive or humiliating; (ii) violates or offends the sexual integrity or dignity of a complainant; or (iii) inspires the belief in the complainant that they or a related person may be harmed or their property may be damaged; or
 
-(a) physicalviolence,ordamagetopropertybelonging,toacomplain- 50 antoranyotherperson;
+(i) to disclose an electronic communication, or to make a communication available, to another person concerning a complainant, which—
 
-(b) threatsofphysicalviolence,ordamagetopropertybelonging,toa complainantoranyotherperson;
+(i) contains information of a private nature; (ii) violates or offends the sexual integrity or dignity of a complainant; (iii) is abusive, degrading, offensive or humiliating; or (iv) inspires the belief in the complainant that they or a related person may be harmed or their property may be damaged;
 
-(c) to deprive the complainant or any other person of their liberty or threateningtodoso;or 55
+'health care personnel' means health care personnel as defined in section 1 of the National Health Act, 2003 (Act No. 61 of 2003), and who belongs to any category or class of health care personnel designated, as a functionary in terms of a directive contemplated in section 18B;
 
-(d) conveying a threat, or causing a complainant to receive a threat, which induces fear of physical violence, or damage to property belongingtoacomplainantoranyotherpersonthroughelectronic communication, wheresuchconductisintendedtocompelacomplainanttoabstainfrom 60 doinganythingthattheyhavealawfulrighttodo,ortodoanythingthat theyhavealawfulrighttoabstainfromdoing;
+'integrated electronic repository' means the integrated electronic repository for domestic violence protection orders, established in terms of section 6A;
 
-This gazette is also available free online at www.gpwonline.co.za ‘medical practitioner’ means a person registered as a medical practitionerintermsoftheHealthProfessionsAct,1974(ActNo.56of ‘memberoftheSouthAfricanPoliceService’meansanymemberas de(cid:383)nedinsection1oftheSouthAfricanPoliceServiceAct,1995(Act 5 No.68of1995); ‘Minister’meanstheCabinetmemberresponsiblefortheadministrationofjustice; ‘official in the employ of a public health establishment’ means a personwho— 10
+'intimidation' means [uttering or conveying a threat to, or causing a complainant to receive a threat, which induces fear]—
 
-(a) is in the employ of a public health establishment as de(cid:383)ned in section1oftheNationalHealthAct,2003(ActNo.61of2003);and
+(a) physical violence, or damage to property belonging, to a complainant or any other person;
 
-(b) belongs to any category or class of persons designated by the Director-General: Health in terms of a directive contemplated in
+(b) threats of physical violence, or damage to property belonging, to a complainant or any other person;
 
-## section18B,asafunctionary; 15
+(c) to deprive the complainant or any other person of their liberty or threatening to do so; or
 
-‘peace officer’ means a peace officer as de(cid:383)ned in section 1 of the CriminalProcedureAct,1977(ActNo.51of1977); ‘physicalabuse’[meansanyactorthreatenedactof]includes—
+(d) conveying a threat, or causing a complainant to receive a threat, which induces fear of physical violence, or damage to property belonging to a complainant or any other person through electronic communication, where such conduct is intended to compel a complainant to abstain from doing anything that they have a lawful right to do, or to do anything that they have a lawful right to abstain from doing;
 
-(a) physical violence or threats of physical violence towards a complainant; 20
+‘medical practitioner’ means a person registered as a medical practitioner in terms of the Health Professions Act, 1974 (Act No. 56 of 1974);
+
+‘member of the South African Police Service’ means any member as defined in section 1 of the South African Police Service Act, 1995 (Act No. 68 of 1995);
+
+‘Minister’ means the Cabinet member responsible for the administration of justice;
+
+‘official in the employ of a public health establishment’ means a person who—
+
+(a) is in the employ of a public health establishment as defined in section 1 of the National Health Act, 2003 (Act No. 61 of 2003); and
+
+(b) belongs to any category or class of persons designated by the Director-General: Health in terms of a directive contemplated in section 18B, as a functionary;
+
+‘peace officer’ means a peace officer as defined in section 1 of the Criminal Procedure Act, 1977 (Act No. 51 of 1977);
+
+‘physical abuse’ [means any act or threatened act of] includes—
+
+(a) physical violence or threats of physical violence towards a complainant;
 
 (b) to deprive the complainant of their liberty or threatening to do so;
 
-(c) toadminister,attempttoadministerorthreatentoadminister—
+(c) to administer, attempt to administer or threaten to administer—
 
-(i) any drug as de(cid:383)ned in section 1(1) of the Drugs and Drug TraffickingAct,1992(ActNo.140of1992); 25
+(i) any drug as defined in section 1(1) of the Drugs and Drug
 
-(ii) any Scheduled substance as de(cid:383)ned in section 1(1) of the MedicinesandRelatedSubstancesAct,1965(ActNo.101of 1965),thataffectsormayaffectacomplainant’sjudgementor decision-making abilities or is harmful to the health or wellbeingofthecomplainant;or 30
+Trafficking Act, 1992 (Act No. 140 of 1992);
 
-(iii) anychemicalorothersubstancethatisharmfultothehealth orwellbeingofthecomplainant, toacomplainantwithoutthecomplainant’sconsent;or
+(ii) any Scheduled substance as defined in section 1(1) of the Medicines and Related Substances Act, 1965 (Act No. 101 of 1965), that affects or may affect a complainant’s judgement or decision-making abilities or is harmful to the health or wellbeing of the complainant; or
 
-(d) withholdingorthreateningtowithholdacomplainant’smedication; ‘prescribed’ means prescribed in terms of a regulation made under 35
+(iii) any chemical or other substance that is harmful to the health or wellbeing of the complainant, to a complainant without the complainant’s consent; or
 
-## section19;
+(d) withholding or threatening to withhold a complainant’s medication; ‘prescribed’ means prescribed in terms of a regulation made under section 19;
 
-‘protectionorder’meansanorderissuedintermsofsection5or6 but,insection6,excludesaninterimprotectionorder; ‘relatedperson’meansanymemberofthefamilyorhouseholdofa complainant,orapersoninacloserelationshipwiththecomplainant; 40 ‘relatedpersonabuse’meansto—
+‘protection order’ means an order issued in terms of section 5 or 6 but, in section 6, excludes an interim protection order;
 
-(a) threatenthecomplainantwithcausingofphysicalviolenceto,orthe damageofpropertyof,arelatedperson;
+‘related person’ means any member of the family or household of a complainant, or a person in a close relationship with the complainant;
 
-(b) threatenarelatedpersonwithphysicalviolenceorcausingdamage tothepropertyof,suchaperson; 45
+‘related person abuse’ means to—
 
-(c) threatenarelatedpersonwithcausingofphysicalviolenceto,orthe damageofpropertyof,acomplainant;or
+(a) threaten the complainant with causing of physical violence to, or the damage of property of, a related person;
 
-(d) commit an act of physical violence against or cause damage to propertyofarelatedperson, wheresuchactionscaninthecircumstancesberegardedtocauseharmto 50 thecomplainant; ‘residence’ means any part of any structure, including a building, house,room,shed,hut,tent,mobilehome,caravan,boatorotherplace, that is used as a place of residence by a natural person, irrespective whetherornototherpersonsalsooccupythatstructure; 55
+(b) threaten a related person with physical violence or causing damage to the property of, such a person;
 
-This gazette is also available free online at www.gpwonline.co.za ‘respondent’ means any person who is or has been in a domestic relationshipwithacomplainantandwho—
+(c) threaten a related person with causing of physical violence to, or the damage of property of, a complainant; or
 
-(a) hascommittedorallegedlycommitted;or
+(d) commit an act of physical violence against or cause damage to property of a related person, where such actions can in the circumstances be regarded to cause harm to the complainant;
 
-(b) hasusedorallegedlyusedathirdpartyactortocommitorallegedly tocommit, 5 anactofdomesticviolenceagainstthecomplainant; ‘sexualabuse’meansanyconductthatabuses,humiliates,degrades orotherwiseviolatesthesexualintegrityofthecomplainant,irrespective of whether or not such conduct constitutes a sexual offence as contemplated in the Criminal Law (Sexual Offences and Related 10 Matters)AmendmentAct,2007(ActNo.32of2007); ‘sexualharassment’meansany—
+‘residence’ means any part of any structure, including a building, house, room, shed, hut, tent, mobile home, caravan, boat or other place, that is used as a place of residence by a natural person, irrespective whether or not other persons also occupy that structure;
 
-(a) unwelcomesexualattentionfromarespondentwhoknowsorought reasonablytoknowthatsuchattentionisunwelcome;
+‘respondent’ means any person who is or has been in a domestic relationship with a complainant and who—
 
-(b) unwelcome explicit or implicit behaviour, suggestions, gestures, 15 remarks made, communications sent or delivered, or electronic communicationsdisclosed,tothecomplainant—
+(a) has committed or allegedly committed; or
 
-(i) ofasexualnature;or
+(b) has used or allegedly used a third party actor to commit or allegedly to commit, an act of domestic violence against the complainant; ‘sexual abuse’ means any conduct that abuses, humiliates, degrades or otherwise violates the sexual integrity of the complainant, irrespective of whether or not such conduct constitutes a sexual offence as contemplated in the Criminal Law (Sexual Offences and Related Matters) Amendment Act, 2007 (Act No. 32 of 2007);
 
-(ii) regarding the complainant’s or related person’s sexual orientation,genderorgenderexpression, 20 by a respondent, that has the effect of offending, intimidating or humiliatingthecomplainant;
+‘sexual harassment’ means any— (a) unwelcome sexual attention from a respondent who knows or ought reasonably to know that such attention is unwelcome;
 
-(c) impliedorexpressedpromiseofrewardmadetothecomplainantif theycomplywithasexuallyorientedrequest;or
+(b) unwelcome explicit or implicit behaviour, suggestions, gestures, remarks made, communications sent or delivered, or electronic communications disclosed, to the complainant—
 
-(d) implied or expressed threat of reprisal made to, or actual reprisal 25 against, the complainant for refusal to comply with a sexually orientedrequest; ‘sheriff’ means a sheriff appointed in terms of section 2(1) of the SheriffsAct,1986(ActNo.90of1986),oranactingsheriffappointedin termsofsection5(1)ofthesaidAct; 30 ‘socialworker’meansapersonregisteredasasocialworkerinterms ofsection17oftheSocialServiceProfessionsAct,1978(ActNo.110of ‘spiritualabuse’means—
+(i) of a sexual nature; or (ii) regarding the complainant’s or related person’s sexual orientation, gender or gender expression, by a respondent, that has the effect of offending, intimidating or humiliating the complainant;
 
-(a) advocatinghatredagainstthecomplainantbecauseoftheirreligious 35 orspiritualbeliefs,thatconstitutesincitementtocauseharmtothe complainant;
+(c) implied or expressed promise of reward made to the complainant if they comply with a sexually oriented request; or
 
-(b) preventing the complainant from exercising their constitutional right to freedom of conscience, religion, thought, belief and opinion,includingtogiveexternalmanifestationtotheirreligious 40 orspiritualconvictionsandbeliefs;or
+(d) implied or expressed threat of reprisal made to, or actual reprisal against, the complainant for refusal to comply with a sexually oriented request;
 
-(c) manipulating the complainant’s religious or spiritual convictions andbeliefstojustifyorrationaliseabusingthecomplainant; [‘stalking’meansrepeatedlyfollowing,pursuing,oraccostingthe complainant;] 45 ‘thirdpartyactor’meansanyperson—
+‘sheriff’ means a sheriff appointed in terms of section 2(1) of the Sheriffs Act, 1986 (Act No. 90 of 1986), or an acting sheriff appointed in terms of section 5(1) of the said Act;
 
-(a) who is not or has not been in a domestic relationship with a complainant;
+‘social worker’ means a person registered as a social worker in terms of section 17 of the Social Service Professions Act, 1978 (Act No. 110 of 1978);
 
-(b) whoconspiredwith,wasprocuredby,orusedby,therespondentto commitanactofdomesticviolenceagainstthecomplainant;and 50
+‘spiritual abuse’ means— (a) advocating hatred against the complainant because of their religious or spiritual beliefs, that constitutes incitement to cause harm to the complainant;
 
-(c) who—
+(b) preventing the complainant from exercising their constitutional right to freedom of conscience, religion, thought, belief and opinion, including to give external manifestation to their religious or spiritual convictions and beliefs; or
 
-(i) committed or allegedly committed an act of domestic violenceagainstthecomplainant;or
+(c) manipulating the complainant’s religious or spiritual convictions and beliefs to justify or rationalise abusing the complainant;
 
-(ii) aidedorallegedlyaidedtherespondentinthecommissionof anactofdomesticviolenceagainstthecomplainant; 55 ‘thisAct’includestheregulations[.];and ‘weapon’means—
+[‘stalking’ means repeatedly following, pursuing, or accosting the complainant;]
 
-(a) anyairgun,ammunition,imitation(cid:383)rearm,muzzleloading(cid:383)rearm, (cid:383)rearmorhandgunasde(cid:383)nedinsection1oftheFirearmsControl Act,2000(ActNo.60of2000);or 60
+‘third party actor’ means any person— (a) who is not or has not been in a domestic relationship with a complainant;
 
-This gazette is also available free online at www.gpwonline.co.za
+(b) who conspired with, was procured by, or used by, the respondent to commit an act of domestic violence against the complainant; and (c) who—
 
-(b) any object, other than that which is referred to in paragraph (a), which is likely to in(cid:384)ict grievous bodily harm or a dangerous wound,ifitwereusedtocommitanassault.
+(i) committed or allegedly committed an act of domestic violence against the complainant; or (ii) aided or allegedly aided the respondent in the commission of an act of domestic violence against the complainant;
 
-(2) (a) ThisAct does not prevent a complainant from applying for reliefintermsoftheProtectionfromHarassmentAct,2011(ActNo.17 5 of2011),whereathirdpartyactorcommittedanactwhich,ifcommitted by a respondent would amount to domestic violence against the complainant,andwhichconstitutesharassmentintermsofthatAct.
+‘this Act’ includes the regulations[,]; and ‘weapon’ means—
 
-(b) A complainant may simultaneously with an application for a protectionorderintermsofsection4,alsoapplyforthereliefreferredto 10 inparagraph(a)againstathirdpartyactor.
+(a) any airgun, ammunition, imitation firearm, muzzle loading firearm, firearm or handgun as defined in section 1 of the Firearms Control Act, 2000 (Act No. 60 of 2000); or
 
-(c) Arespondent who uses a third party actor to commit an act of domestic violence against a complainant, is for purposes of this Act regarded as having committed such act of domestic violence, personally.’’. 15
+(b) any object, other than that which is referred to in paragraph ((a)) which is likely to inflict grievous bodily harm or a dangerous wound, if it were used to commit an assault.
 
-Amendmentofsection2ofAct116of1998
+(2) (a) This Act does not prevent a complainant from applying for relief in terms of the Protection from Harassment Act, 2011 (Act No. 17 of 2011), where a third party actor committed an act which, if committed by a respondent would amount to domestic violence against the complainant, and which constitutes harassment in terms of that Act.
 
-## 3. Section 2 of the principal Act is hereby amended by the substitution for
+(b) A complainant may simultaneously with an application for a protection order in terms of section 4, also apply for the relief referred to in paragraph (a) against a third party actor.
 
-paragraph(c)ofthefollowingparagraph: ‘‘(c) ifitisreasonablypossibletodoso,explaintothecomplainantthecontentof suchnoticeintheprescribedmanner,includingtheremediesat[hisorher] 20 theirdisposalintermsofthisActandtherighttolodgeacriminalcomplaint, ifapplicable.’’.
+(c) A respondent who uses a third party actor to commit an act of domestic violence against a complainant, is for purposes of this Act regarded as having committed such act of domestic violence, personally.".
 
-Insertionofsections2Aand2BinAct116of1998 4.ThefollowingsectionsareherebyinsertedintheprincipalActaftersection2: ‘‘Obligationsoffunctionariesrelatingtodomesticviolence 25
+Amendment of section 2 of Act 116 of 1998
 
-2A. (1) The Minister may, by notice in the Gazette, designate any otherperson—
+## 3. Section 2
 
-(a) belongingtoaclassorcategoryofpersons;or
+of the principal Act is hereby amended by the substitution for paragraph (c) of the following paragraph:
 
-(b) whoisintheemployofanyclassorcategoryofentities, asafunctionary. 30 (2)Afunctionary,whointhecourseoftheperformanceoftheirduties or the exercise of their functions obtains information which, after evaluation by them, causes them to believe or suspect on reasonable grounds,thatachild,apersonwithadisabilityoranolderperson,may beacomplainantascontemplatedinsection1— 35
+"(c) if it is reasonably possible to do so, explain to the complainant the content of such notice in the prescribed manner, including the remedies at [his or her] 20 their disposal in terms of this Act and the right to lodge a criminal complaint, if applicable.".
 
-(a) mustwithoutdelay—
+Insertion of sections 2A and 2B in Act 116 of 1998
 
-(i) complete a report in the prescribed form setting out the reasonsforsuchbelieforsuspicion;and
+4. The following sections are hereby inserted in the principal Act after section 2:
 
-(ii) intheprescribedmannersubmitthereportto— (aa)asocialworker;or 40 (bb)amemberoftheSouthAfricanPoliceService;
+"Obligations of functionaries relating to domestic violence
 
-(b) mustconductariskassessmentascontemplatedinsection18B;and
+2A. (1) The Minister may, by notice in the Gazette, designate any other person
 
-(c) may, after the evaluation of the risk assessment referred to in paragraph(b),provideorreferthecomplainantforfurtherservices ascontemplatedinsection18B. 45 (3)Afunctionaryreferredtoinsubsection(2)—
+(a) belonging to a class or category of persons; or
 
-(a) whomakesthereport,referredtoinsubsection(2)(a),ingoodfaith, isnotliabletocivil,criminalordisciplinaryactiononthebasisof thereport,despiteanylaw,policyorcodeofconductprohibitingthe disclosureofpersonalinformation;and 50
+(b) who is in the employ of any class or category of entities, as a functionary.
 
-(b) is entitled to have their identity kept con(cid:383)dential, unless the interestsofjusticerequireotherwise.
+(2) A functionary, who in the course of the performance of their duties or the exercise of their functions obtains information which, after evaluation by them, causes them to believe or suspect on reasonable grounds, that a child, a person with a disability or an older person, may be a complainant as contemplated in section 1—
 
-This gazette is also available free online at www.gpwonline.co.za Obligationtoreportdomesticviolenceandtoprovideinformation
+(a) must without delay
 
-2B. (1) In circumstances, other than those contemplated in section 2A(2),anadultpersonwhoknows,orbelievesorsuspectsonreasonable grounds,thatanactofdomesticviolencehasbeencommittedagainsta child, a person with a disability or an older person, must report such 5 knowledge,belieforsuspicionassoonaspossible,toasocialworkeror theSouthAfricanPoliceService. (2)Thereportreferredtoinsubsection(1)must—
+(i) complete a report in the prescribed form setting out the reasons for such belief or suspicion; and (ii) in the prescribed manner submit the report to—
 
-(a) bemadeintheprescribedform;
+(aa) a social worker; or (bb) a member of the South African Police Service;
 
-(b) setoutthereasonsforsuchknowledge,belieforsuspicion;and 10
+(b) must conduct a risk assessment as contemplated in section 18B; and
 
-(c) in the prescribed manner be submitted to a social worker or a memberoftheSouthAfricanPoliceService. (3)Apersonreferredtoinsubsection(1)—
+(c) may, after the evaluation of the risk assessment referred to in paragraph (b), provide or refer the complainant for further services as contemplated in section 18B.
 
-(a) whomakesthereportingoodfaith,isnotliabletocivil,criminalor disciplinaryactiononthebasisofthereport,despiteanylaw,policy 15 orcodeofconductprohibitingthedisclosureofpersonalinformation;and
+(3) A functionary referred to in subsection (2)— (a) who makes the report, referred to in subsection (2)(a), in good faith, is not liable to civil, criminal or disciplinary action on the basis of the report, despite any law, policy or code of conduct prohibiting the disclosure of personal information; and
 
-(b) is entitled to have their identity kept con(cid:383)dential, unless the interestsofjusticerequireotherwise. (4)Apersonwhofailstocomplywithsubsection(1),isguiltyofan 20 offence.’’.
+(b) is entitled to have their identity kept confidential, unless the interests of justice require otherwise.
 
-Substitutionofsection3ofAct116of1998 5.Thefollowingsectionisherebysubstitutedforsection3oftheprincipalAct: ‘‘Arrest by peace officer without warrant and assistance to complainant 25
+Obligation to report domestic violence and to provide information
 
-3.(1)Apeaceofficerwhoattendsthesceneofanincidentofdomestic violence,maywithoutawarrant,arrestanyrespondent[atthesceneof an incident of domestic violence whom he or she] who such peace officerreasonablysuspectsofhavingcommitted[anoffencecontaining an element of violence against a complainant] an act of domestic 30 violencewhichconstitutesanoffenceintermsofanylaw. (2)Apeaceofficermust,withoutawarrant,arrestanyrespondentat the scene of an incident of domestic violence who they on reasonable groundsbelieveofhavingcommittedanactofdomesticviolencewhich constitutes an offence containing an element of violence against a 35 complainant. (3)Apeaceofficercontemplatedinsubsection(1)or(2),whoisnota memberoftheSouthAfricanPoliceService,whorespondstoanincident ofdomesticviolence,must—
+2B. (1) In circumstances, other than those contemplated in section 2A(2), an adult person who knows, or believes or suspects on reasonable grounds, that an act of domestic violence has been committed against a child, a person with a disability or an older person, must report such knowledge, belief or suspicion as soon as possible, to a social worker or the South African Police Service.
 
-(a) wherenecessary,makearrangementsforthecomplainanttoobtain 40 medicalattention;
+(2) The report referred to in subsection (1) must
 
-(b) whereaprotectionorderhasnotbeenissuedagainsttherespondent, or where there is no pending application for a protection order againstthatrespondent—
+(a) be made in the prescribed form;
 
-(i) providethecomplainantwithaprescribedlistcontainingthe 45 names and contact particulars of accessible shelters and publichealthestablishments;
+(b) set out the reasons for such knowledge, belief or suspicion; and
 
-(ii) ifitisreasonablypossibletodoso,handanoticecontaining information as prescribed to the complainant in the official languageofthecomplainant’schoice; 50
+(c) in the prescribed manner be submitted to a social worker or a member of the South African Police Service.
 
-(iii) if it is reasonably possible to do so, explain to the complainant the content of such notice, including the remedies at the complainant’s disposal in terms of thisAct andtherighttolodgeacriminalcomplaint,ifapplicable;and
+(3) A person referred to in subsection (1)
 
-(c) providesuchfurtherassistanceascontemplatedinsection18B.’’. 55
+(a) who makes the report in good faith, is not liable to civil, criminal or disciplinary action on the basis of the report, despite any law, policy or code of conduct prohibiting the disclosure of personal information; and
 
-This gazette is also available free online at www.gpwonline.co.za Insertionofsection3AinAct116of1998 6.ThefollowingsectionisherebyinsertedintheprincipalActaftersection3: ‘‘Enteringofprivateresidenceforpurposesofobtainingevidence 3A.(1)IfamemberoftheSouthAfricanPoliceService—
+(b) is entitled to have their identity kept confidential, unless the interests of justice require otherwise.
 
-(a) receivesareportthatanoffencecontaininganelementofphysical 5 violence has allegedly been committed during an incident of domesticviolence;and
+(4) A person who fails to comply with subsection (1), is guilty of an offence."
 
-(b) reasonably suspects that a person who may furnish information regardingthatallegedoffenceisinanyprivateresidence, that member may, notwithstanding the proviso to section 26 of the 10 CriminalProcedureAct,1977,withoutawarrant,enterthatresidencefor thepurposesofinterrogatingthatpersonandobtainingastatementfrom them.
+Substitution of section 3 of Act 116 of 1998
 
-(2)Anymemberreferredtoinsubsection(1)—
+5. The following section is hereby substituted for section 3 of the principal Act:
 
-(a) mustaudiblydemandadmissiontotheresidenceandnotifyofthe 15 purposeforwhichthememberseekstoenterthatresidence;and
+"Arrest by peace officer without warrant and assistance to complainant
 
-(b) may,ifanoccupieroftheresidencedoesnotprovideadmissionto the residence, use such force as may be reasonably necessary to overcome any resistance against entry to the residence, including thebreakingofanydoororwindowofthatresidence.’’. 20 Substitutionofsection4ofAct116of1998 7.Thefollowingsectionisherebysubstitutedforsection4oftheprincipalAct: ‘‘Applicationforprotectionorder 4.(1)(a)Anycomplainantmay,onanexpartebasis,intheprescribed formandmanner,applytothecourtforaprotectionorder. 25 (b)(i) Subject to subparagraph (ii), the application referred to in paragraph(a)mustbelodged— (aa)withtheclerkofthecourt;or (bb)electronically, by submitting the application to an electronic address, 30 ofthecourthavingjurisdiction. (ii)Inthecaseofanurgentapplicationoutsideordinarycourthoursor onadaywhichisnotanordinarycourtday,theapplicationmay,subject toanydirectionofthecourt,besubmitteddirectlytothecourt. (2)Ifthecomplainantorapersonreferredtoinsubsection(3)isnot 35 representedbyalegalrepresentative,theclerkofthecourtmustinform thecomplainantorperson,intheprescribedmannerof—
+3. (1) A peace officer who attends the scene of an incident of domestic violence, may without a warrant, arrest any respondent [at the scene of an incident of domestic violence whom he or she] who such peace officer reasonably suspects of having committed [an offence containing an element of violence against a complainant] an act of domestic violence which constitutes an offence in terms of any law.
 
-(a) [of]thereliefavailableintermsofthisAct;and
+(2) A peace officer must, without a warrant, arrest any respondent at the scene of an incident of domestic violence who they on reasonable grounds believe of having committed an act of domestic violence which constitutes an offence containing an element of violence against a complainant.
 
-(b) [of] the right to also lodge a criminal complaint against the respondent, if a criminal offence has been committed by the 40 respondent.
+(3) A peace officer contemplated in subsection (1) or (2), who is not a member of the South African Police Service, who responds to an incident of domestic violence, must
 
-(3) (a) Notwithstanding the provisions of any other law, the application for a protection order may, subject to paragraph (b), be brought on behalf of the complainant by [any other] a functionary or another person[, including a counsellor, health service provider, 45 member of the South African Police Service, social worker or teacher,]whohasamaterialinterestinthewellbeingofthecomplainant
+(a) where necessary, make arrangements for the complainant to obtain medical attention;
 
-[: Provided that the application must be brought with the written consent of the complainant, except in circumstances where the complainantis— 50
+(b) where a protection order has not been issued against the respondent, or where there is no pending application for a protection order against that respondent
 
-(a) aminor;
+(i) provide the complainant with a prescribed list containing the names and contact particulars of accessible shelters and public health establishments;
 
-(b) mentallyretarded;
+(ii) if it is reasonably possible to do so, hand a notice containing information as prescribed to the complainant in the official language of the complainant's choice;
 
-(c) unconscious;or
+(iii) if it is reasonably possible to do so, explain to the complainant the content of such notice, including the remedies at the complainant's disposal in terms of this Act and the right to lodge a criminal complaint, if applicable; and
 
-(d) a person whom the court is satis(cid:383)ed is unable to provide the requiredconsent]. 55
+(c) provide such further assistance as contemplated in section 18B."
 
-This gazette is also available free online at www.gpwonline.co.za (b)Anapplicationreferredtoinparagraph(a)mustbebroughtwith thewrittenconsentofthecomplainant,exceptincircumstanceswhere thecomplainantis—
+Insertion of section 3A in Act 116 of 1998
 
-(i) a child and the court considers the application to be in the best interestsofthatchild;or 5
+6. The following section is hereby inserted in the principal Act after section 3:
 
-(ii) apersonwho,intheopinionofthecourt,isunabletoprovidethe requiredconsent.
+"Entering of private residence for purposes of obtaining evidence
 
-(4) Notwithstanding the provisions of any other law, any [minor]
+3A. (1) If a member of the South African Police Service
 
-child,oranypersononbehalfofa[minor]child,mayapplytothecourt for a protection order without the consent or assistance of a parent, 10 guardianoranyotherperson.
+(a) receives a report that an offence containing an element of physical violence has allegedly been committed during an incident of domestic violence; and
 
-(5) The application referred to in subsection (1) may be [brought]
+(b) reasonably suspects that a person who may furnish information regarding that alleged offence is in any private residence, that member may, notwithstanding the proviso to section 26 of the Criminal Procedure Act, 1977, without a warrant, enter that residence for the purposes of interrogating that person and obtaining a statement from them.
 
-consideredbythecourt,outsideordinarycourthoursoronadaywhich isnot an ordinary court day, if the court issatis(cid:383)ed, from information provided in the application, that a reasonable belief exists, that the 15 complainant is suffering or may suffer [undue hardship] harm, if the applicationisnotdealtwithimmediately.
+(2) Any member referred to in subsection
 
-(6) Supporting affidavits by persons who have knowledge of the matterconcernedmayaccompanytheapplication. (7)(a)Theclerkofthecourtmustcaptureallapplicationsreferredto 20 insubsection(1)(b),anysupportingaffidavitandsuchotherinformation asmaybeprescribedintheintegratedelectronicrepository. (b)The[applicationandaffidavitsmustbelodgedwiththe]clerkof the court [who shall forthwith] must immediately submit [the] an applicationreferredtoinsubsection(1)(b)(i)andsupportingaffidavitsto 25 thecourt.’’.
+(1) must audibly demand admission to the residence and notify of the purpose for which the member seeks to enter that residence; and
 
-Insertionofsection4AinAct116of1998 8.ThefollowingsectionisherebyinsertedintheprincipalActaftersection4: ‘‘Domesticviolencesafetymonitoringnotice
+(b) may, if an occupier of the residence does not provide admission to the residence, use such force as may be reasonably necessary to overcome any resistance against entry to the residence, including the breaking of any door or window of that residence.".
 
-4A. (1) A complainant, who shares a joint residence with the 30 respondent,may—
+Substitution of section 4 of Act 116 of 1998
 
-(a) simultaneouslywiththeapplicationforaprotectionorderinterms of section 4(1), or where the court has not issued an interim protection order, at any stage before the court issues a (cid:383)nal protectionorderordischargesthematterintermsofsection6;or 35
+7. The following section is hereby substituted for section 4 of the principal Act:
 
-(b) whereaninterimprotectionordercontemplatedinsection5(2),ora (cid:383)nalprotectionordercontemplatedinsection6,isinforce, intheprescribedformandmannerapplytothecourtfortheissuingofa domesticviolencesafetymonitoringnotice. (2)Theapplicationreferredtoinsubsection(1)mustbelodged— 40
+"Application for protection order
 
-(a) withtheclerkofthecourt;or
+4. (1) (a) Any complainant may, on an ex parte basis, in the prescribed form and manner, apply to the court for a protection order.
 
-(b) electronically, by submitting the application to an electronic address, ofthecourthavingjurisdiction.
+(b)(i) Subject to subparagraph (ii), the application referred to in paragraph (a) must be lodged
 
-(3) Supporting affidavits by persons who have knowledge of the 45 matterconcernedmayaccompanytheapplication. (4)Theclerkofthecourtmustassoonasisreasonablypossiblesubmit anapplicationreferredtoinsubsection(2)tothecourt.
+(aa) with the clerk of the court; or
 
-(5) The court must as soon as is reasonably possible consider an applicationsubmittedtoitintermsofsubsection(4)andmay,forthat 50 purpose,considersuchadditionalevidenceasitdeems(cid:383)t,includingoral evidenceorevidencebyaffidavit,whichmustformpartoftherecordof theproceedings. (6)Ifthecourtissatis(cid:383)edfrominformationonoathoraffirmationas setoutintheapplicationandsuchadditionalevidencecontemplatedin 55 subsection(5),that— This gazette is also available free online at www.gpwonline.co.za
+(bb) electronically, by submitting the application to an electronic address, of the court having jurisdiction.
 
-(a) therearereasonablegroundsforbelievingthatthecomplainantand therespondentshareajointresidence;and
+(ii) In the case of an urgent application outside ordinary court hours or on a day which is not an ordinary court day, the application may, subject to any direction of the court, be submitted directly to the court.
 
-(b) therearereasonablegroundstosuspectthattherespondentposesa threattothecomplainant’spersonalsafety, thecourtmayissueadomesticviolencesafetymonitoringnoticeinthe 5 prescribedform.
+(2) If the complainant or a person referred to in subsection (3) is not represented by a legal representative, the clerk of the court must inform the complainant or person, in the prescribed manner of
 
-(7)Acourt may in terms of a domestic violence safety monitoring notice,orderthestationcommanderofapolicestationservicingthearea wherethecomplainantresidestodirectamemberoftheSouthAfrican
+(a) [of] the relief available in terms of this Act; and
 
-Police Service under their command, for the period speci(cid:383)ed in the 10 notice,andsubjecttoanyconditionsspeci(cid:383)edinthenotice,todoanyor allofthefollowing:
+(b) [of] the right to also lodge a criminal complaint against the respondent, if a criminal offence has been committed by the respondent.
 
-- (a) To contact the complainant at regular intervals by means of an electronic service at an electronic address as speci(cid:383)ed in an Annexure to the notice and to enquire about the complainant’s 15 wellbeing;
-- (b) at regular intervals, to visit the joint residence and to see and to communicateinprivatewiththecomplainant;and
-- (c) whereamemberispreventedfromseeingthecomplainant,to—
-- (i) enterthejointresidencetoseeandtocommunicateinprivate 20 withthecomplainant;and
-  - (ii) overcome resistance against such entry by using as much forceasisreasonablyrequiredbythecircumstances,includingbreakingadoororwindowoftheresidence.
-    - (8) The notice must be served on the station commander and the 25 respondent, in the prescribed manner: Provided that the Annexure referredtoinsubsection(7)(a),maynotbedisclosedtotherespondent.
+(3) (a) Notwithstanding the provisions of any other law, the application for a protection order may, subject to paragraph (b), be brought on behalf of the complainant by [any other] a functionary or another person, including a counsellor, health service provider, member of the South African Police Service, social worker or teacher,] who has a material interest in the wellbeing of the complainant: Provided that the application must be brought with the written consent of the complainant, except in circumstances where the complainant is
 
-(9)Theclerkofthecourtmust—
+(a) a minor;
 
-(a) intheprescribedformandmanner—
+(b) mentally retarded;
 
-(i) notifythecomplainantoftheoutcomeofanapplication; 30
+(c) unconscious; or
 
-(ii) where the court has issued a domestic violence safety monitoringnotice,uponserviceoruponreceiptofareturnof serviceofthenoticeontherespondent,notifythecomplainantthereof;and
+(d) a person whom the court is satisfied is unable to provide the required consent].
 
-(iii) forwardacerti(cid:383)edcopyofthenoticetothecomplainant;and 35
+(b) An application referred to in paragraph (a) must be brought with the written consent of the complainant, except in circumstances where the complainant is—
 
-(b) capturetheapplicationreferredtoinsubsection(2),thedomestic violencesafetymonitoringnoticeissuedintermsofsubsection(6), thereturnofserviceofthenoticeontherespondentandthestation commanderintermsofsubsection(8),andsuchotherinformation asmaybeprescribedforpurposesofthissection,ontheintegrated 40 electronicrepository. (10)Forpurposesofsubsection(7)(b)and(c),amembermustexecute thenoticeintheprescribedmanner.
+(i) a child and the court considers the application to be in the best interests of that child; or
 
-(11) At the expiry of the period for which the notice was issued, a reportcontainingtheprescribedinformationmustbe(cid:383)ledwiththeclerk 45 ofthecourtintheprescribedmannerbythestationcommanderreferred toinsubsection(7)ortheirdelegate. (12)TheNationalCommissioneroftheSouthAfricanPoliceService inconsultationwiththeDirector-Generalmust,intermsofsection18(3), issuenationalinstructionsasmaybenecessaryforthepurposeofgiving 50 effect to the provisions of this section by the South African Police Service.’’.
+(ii) a person who, in the opinion of the court, is unable to provide the required consent.
 
-This gazette is also available free online at www.gpwonline.co.za Substitutionofsection5ofAct116of1998,asamendedbysection19ofAct55of 9.Thefollowingsectionisherebysubstitutedforsection5oftheprincipalAct: ‘‘Considerationofapplicationandissuingofinterimprotectionorder
+(4) Notwithstanding the provisions of any other law, any [minor] child, or any person on behalf of a [minor] child, may apply to the court for a protection order without the consent or assistance of a parent, guardian or any other person.
 
-5. (1)The court must as soon as is reasonably possible consider an 5 applicationsubmittedtoitintermsofsection4[(7)](1)(b)andmay,for thatpurpose,considersuchadditionalevidenceasitdeems(cid:383)t,including oralevidenceorevidencebyaffidavit,which[shall]mustformpartof therecordoftheproceedings. (1A)Wherecircumstancespermit,acourtthatconsidersanapplica- 10 tionreferredtoinsubsection(1),maycauseaninvestigationtobecarried out—
+(5) The application referred to in subsection (1) may be [brought] considered by the court, outside ordinary court hours or on a day which is not an ordinary court day, if the court is satisfied, from information provided in the application, that a reasonable belief exists, that the complainant is suffering or may suffer [undue hardship] harm, if the application is not dealt with immediately.
 
-(a) [andwhereaFamilyAdvocateisavailable,acourtmay,inthe circumstancesasmaybeprescribedintheMediationinCertain DivorceMattersAct,1987(ActNo.24of1987),whenconsider- 15 ing an application contemplated in subsection (1), cause an investigation to be carried out] by a FamilyAdvocate contemplatedintheMediationinCertainDivorceMattersAct,1987(Act
+(6) Supporting affidavits by persons who have knowledge of the matter concerned may accompany the application.
 
-No. 24 of 1987), in whose area of jurisdiction that court is, with regardtothewelfareofany[minorordependent]childaffectedby 20 theproceedingsinquestion,whereupontheprovisionsofthatAct applywiththechangesrequiredbythecontext;or
+(7) (a) The clerk of the court must capture all applications referred to in subsection (1)(b), any supporting affidavit and such other information as may be prescribed in the integrated electronic repository.
 
-(b) byadesignatedsocialworkerascontemplatedinsection47ofthe Children’sAct,2005(ActNo.38of2005),ifitappearstothatcourt thatachildinvolvedinoraffectedbyproceedingsinquestionisin 25 needofcareandprotection,whereupontheprovisionsofthatAct applywiththechangesrequiredbythecontext. (2)Ifthecourtissatis(cid:383)edthat—
+(b) The [application and affidavits must be lodged with the] clerk of the court [who shall forthwith] must immediately submit [the] an application referred to in subsection (1)(b)(i) and supporting affidavits to the court.".
 
-(a) thereisprimafacieevidencethatthe— [(a)](i) [the]respondentiscommitting,orhascommittedanactof 30 domesticviolence;[and]
+Insertion of section 4A in Act 116 of 1998
 
-[(b)](ii) [undue hardship may be suffered by the] complainant is suffering or may suffer harm as a result of such domestic violence[ifaprotectionorderisnotissuedimmediately,]; and 35
+8. The following section is hereby inserted in the principal Act after section 4:
 
-(b) theissuingofaprotectionorderisimmediatelynecessarytoprotect thecomplainantagainsttheharmcontemplatedinparagraph(a)(ii), thecourtmust,notwithstandingthefactthattherespondenthasnotbeen givennoticeoftheproceedingscontemplatedinsubsection(1),issuean interimprotectionorderintheprescribedformagainsttherespondent[, 40 intheprescribedmanner].
+"Domestic violence safety monitoring notice
 
-(3)(a)[An]Upontheissuingofaninterimprotectionorder,[must]
+4A. (1) A complainant, who shares a joint residence with the respondent, may—
 
-thecourtmustdirectthat—
+(a) simultaneously with the application for a protection order in terms of section 4(1), or where the court has not issued an interim protection order, at any stage before the court issues a final protection order or discharges the matter in terms of section 6; or
 
-(i) certi(cid:383)edcopiesoftheapplicationreferredtoinsection4(1)(b),and anysupportingaffidavitthataccompaniedtheapplication; 45
+(b) where an interim protection order contemplated in section 5(2), or a final protection order contemplated in section 6, is in force, in the prescribed form and manner apply to the court for the issuing of a domestic violence safety monitoring notice.
 
-(ii) therecordofanyevidencenotedintermsofsubsection(1);and
+(2) The application referred to in subsection (1) must be lodged— (a) with the clerk of the court; or
 
-(iii) the original interim protection order issued in terms of subsection(2), be served on the respondent in the prescribed manner[ and must call upontherespondenttoshowcauseonthereturndatespeci(cid:383)edinthe 50 orderwhyaprotectionordershouldnotbeissued]bytheclerkofthe court,sherifforpeaceofficeridenti(cid:383)edbythecourt. (b)[Acopyoftheapplicationreferredtoinsection4(1)andthe record of any evidence noted in terms of subsection (1) must be
+(b) electronically, by submitting the application to an electronic address, of the court having jurisdiction.
 
-This gazette is also available free online at www.gpwonline.co.za servedontherespondenttogetherwiththeinterimprotectionorder] Aninterimprotectionordermustcallontherespondenttoshowcauseon the return date speci(cid:383)ed in the order why the interim protection order shouldnotbemade(cid:383)nal. (c)Theclerkofthecourtmustimmediately,upontheissuingofan 5 interimprotectionorder—
+(3) Supporting affidavits by persons who have knowledge of the matter concerned may accompany the application.
 
-(i) intheprescribedformandmannernotifythecomplainantthereof; and
+(4) The clerk of the court must as soon as is reasonably possible submit an application referred to in subsection (2) to the court.
 
-(ii) capture a copy of the interim protection order on the integrated electronicrepository. 10 (4)(a)Ifthecourtdoesnotissueaninterimprotectionorderinterms ofsubsection(2),thecourtmustdirecttheclerkofthecourt,tocause certi(cid:383)ed copies of the application concerned and any supporting affidavits to be served on the respondent in the prescribed manner, togetherwithaprescribednoticecallingontherespondenttoshowcause 15 onthereturndatespeci(cid:383)edinthenoticewhyaprotectionordershould notbeissued. (b)The clerk of the court must in the prescribed form and manner, notifythecomplainantthatthecourthasnotissuedaninterimprotection orderandofthereturndate. 20
+(5) The court must as soon as is reasonably possible consider an application submitted to it in terms of subsection (4) and may, for that purpose, consider such additional evidence as it deems fit, including oral evidence or evidence by affidavit, which must form part of the record of the proceedings.
 
-(c) Upon service or upon receipt of a return of service of the documentsreferredtoinparagraph(a),ontherespondent,theclerkof thecourtmustcapturethereturnofserviceintheintegratedelectronic repository. (5)(a)Thereturndatesreferredtoinsubsections(3)[(a)](b)and(4)(a) 25 may not be less than 10 days after service has been effected upon the respondent: Provided that the return date referred to in subsection (3)[(a)](b)and(4)(a)maybeanticipatedbytherespondentuponnotless than24hours’writtennoticetothecomplainantandthecourt.
+(6) If the court is satisfied from information on oath or affirmation as set out in the application and such additional evidence contemplated in subsection (5), that—
 
-(b) The clerk of the court must capture the written notice in the 30 integratedelectronicrepository. (6)Aninterimprotectionorder[shallhaveno]isofforceandeffect [untilithasbeenservedon]fromthetimethattheexistenceandcontent oftheorderhavebeenservedontherespondent. (7)Uponserviceoruponreceiptofareturnofserviceof[aninterim 35 protectionorder]thedocumentsreferredtoinsubsection(3)(a),onthe respondent,theclerkofthecourtmust[forthwith]—
+(a) there are reasonable grounds for believing that the complainant and the respondent share a joint residence; and
 
-(a) capturethereturnofserviceintheintegratedelectronicrepository;
+(b) there are reasonable grounds to suspect that the respondent poses a threat to the complainant's personal safety, the court may issue a domestic violence safety monitoring notice in the prescribed form.
 
-(b) intheprescribedformandmannernotifythecomplainantthereof; and 40 (c)cause— [(a)](i) acerti(cid:383)edcopyoftheinterimprotectionorder;and
+(7) A court may in terms of a domestic violence safety monitoring notice, order the station commander of a police station servicing the area where the complainant resides to direct a member of the South African Police Service under their command, for the period specified in the notice, and subject to any conditions specified in the notice, to do any or all of the following:
 
-[(b)](ii) theoriginalwarrantofarrestcontemplatedinsection8(1)(a), tobeservedonthecomplainantintheprescribedmanner.
+- (a) To contact the complainant at regular intervals by means of an electronic service at an electronic address as specified in an Annexure to the notice and to enquire about the complainant's wellbeing;
+- (b) at regular intervals, to visit the joint residence and to see and to communicate in private with the complainant; and
+- (c) where a member is prevented from seeing the complainant, to
+- (i) enter the joint residence to see and to communicate in private with the complainant; and
+  - (ii) overcome resistance against such entry by using as much force as is reasonably required by the circumstances, including in breaking a door or window of the residence.
+    - (8) The notice must be served on the station commander and the respondent, in the prescribed manner: Provided that the Annexure referred to in subsection (7)(a), may not be disclosed to the respondent.
+    - (9) The clerk of the court must
+- (a) in the prescribed form and manner
+- (i) notify the complainant of the outcome of an application; (ii) where the court has issued a domestic violence safety monitoring notice, upon service or upon receipt of a return of service of the notice on the respondent, notify the complainant thereof; and
+  - (iii) forward a certified copy of the notice to the complainant; and
+- (b) capture the application referred to in subsection (2), the domestic violence safety monitoring notice issued in terms of subsection (6), the return of service of the notice on the respondent and the station commander in terms of subsection (8), and such other information as may be prescribed for purposes of this section, on the integrated electronic repository.
+  - (10) For purposes of subsection (7)(b) and (c), a member must execute the notice in the prescribed manner.
+  - (11) At the expiry of the period for which the notice was issued, a report containing the prescribed information must be filed with the clerk of the court in the prescribed manner by the station commander referred to in subsection (7) or their delegate.
+  - (12) The National Commissioner of the South African Police Service in consultation with the Director-General must, in terms of section 18(3), issue national instructions as may be necessary for the purpose of giving effect to the provisions of this section by the South African Police Service.".
 
-(8) Upon service or upon receipt of a return of service of the 45 documentsreferredtoinsubsection(7)(c),onthecomplainant,theclerk ofthecourtmust—
+Act No. 14 of 2021
 
-(a) capturethereturnofserviceintheintegratedelectronicrepository; and
+9. The following section is hereby substituted for section 5 of the principal Act:
 
-(b) in the prescribed manner, forward certi(cid:383)ed copies of the interim 50 protectionorderandofthewarrantofarrestcontemplatedinsection 8(1)(a)tothepolicestationofthecomplainant’schoice. (9)Aninterimprotectionorderissuedintermsofthissectionremains inforceuntilitissetasidebyacompetentcourt.’’.
+"Consideration of application and issuing of interim protection order
 
-This gazette is also available free online at www.gpwonline.co.za Insertionofsections5A,5Band5CinAct116of1998 10.ThefollowingsectionsareherebyinsertedintheprincipalActaftersection5: ‘‘Attendanceofwitnesses 5A.(1)Thecourtmay,intheprescribedmannerandatanystageof proceedings under this Act, cause to be subpoenaed any person as a 5 witnessatthoseproceedingsortoprovideanybook,documentorobject, iftheevidenceofthatpersonorbook,documentorobjectappearstothe courtessentialtothejustdecisionofthecase.
+5. (1) The court must as soon as is reasonably possible consider an application submitted to it in terms of section 4(7)(b) and may, for that purpose, consider such additional evidence as it deems fit, including oral evidence or evidence by affidavit, which [shall] must form part of the record of the proceedings.
 
-(2)(a)Apersonwhoissubpoenaedasprovidedforinsubsection(1)
+(1A) Where circumstances permit, a court that considers an application referred to in subsection (1), may cause an investigation to be carried out—
 
-mustattendtheproceedingsandremaininattendanceattheproceedings 10 untilexcusedbythecourt. (b)Apersonwho—
+(a) [and where a Family Advocate is available, a court may, in the circumstances as may be prescribed in the Mediation in Certain Divorce Matters Act, 1987 (Act No. 24 of 1987), when considering an application contemplated in subsection (1), cause an investigation to be carried out] by a Family Advocate contemplated in the Mediation in Certain Divorce Matters Act, 1987 (Act No. 24 of 1987), in whose area of jurisdiction that court is, with regard to the welfare of any [minor or dependent] child affected by the proceedings in question, whereupon the provisions of that Act apply with the changes required by the context; or
 
-(i) is in attendance at any proceedings under this Act, though not subpoenaedasawitness;and
+(b) by a designated social worker as contemplated in section 47 of the Children's Act, 2005 (Act No. 38 of 2005), if it appears to that court that a child involved in or affected by proceedings in question is in need of care and protection, whereupon the provisions of that Act apply with the changes required by the context.
 
-(ii) iswarnedbythecourttoremaininattendanceattheproceedings, 15 mustremaininattendanceuntilexcusedbythecourt.
+(2) If the court is satisfied that—
 
-(3) Any person who is subpoenaed in terms of subsection (1) or warnedintermsofsubsection(2)toattendproceedingsandwhofails to—
+(a) there is prima facie evidence that the—[(a)(i) [the] respondent is committing, or has committed an act of domestic violence; [and]
 
-(a) attendortoremaininattendance; 20
+[(b)(ii) [undue hardship may be suffered by the] complainant is suffering or may suffer harm as a result of such domestic violence [if a protection order is not issued immediately]; and
 
-(b) appear at the place and on the date and at the time to which the proceedingsinquestionmaybeadjourned;
+(b) the issuing of a protection order is immediately necessary to protect the complainant against the harm contemplated in paragraph (a)(ii), the court must, notwithstanding the fact that the respondent has not been given notice of the proceedings contemplated in subsection (1), issue an interim protection order in the prescribed form against the respondent, in the prescribed manner].
 
-(c) remaininattendanceatthoseproceedingsassoadjourned;or
+(3) (a) [An] Upon the issuing of an interim protection order, [must] the court must direct that—
 
-(d) produce any book, document, object or thing speci(cid:383)ed in the subpoena, 25 isguiltyofanoffence.
+(i) certified copies of the application referred to in section 4(1)(b), and any supporting affidavit that accompanied the application; (ii) the record of any evidence noted in terms of subsection (1); and (iii) the original interim protection order issued in terms of subsection (2), be served on the respondent in the prescribed manner [and must call upon the respondent to show cause on the return date specified in the order why a protection order should not be issued] by the clerk of the court, sheriff or peace officer identified by the court.
 
-Electronic communications service providerto furnish particulars tocourt
+(b) [A copy of the application referred to in section 4 (1) and the record of any evidence noted in terms of subsection (1) must be served on the respondent together with the interim protection order] An interim protection order must call on the respondent to show cause on the return date specified in the order why the interim protection order should not be made final.
 
-5B. (1) If an application for a protection order is made in terms of
+(c) The clerk of the court must immediately, upon the issuing of an interim protection order—
 
-## section 4 and it is necessary to determine whether an electronic 30
+(i) in the prescribed form and manner notify the complainant thereof; and
 
-communication,whichwasusedtocommitanactofdomesticviolence, wasdisclosedbytherespondent,thecourtmay—
+(ii) capture a copy of the interim protection order on the integrated electronic repository.
 
-(a) adjourn the proceedings to any time and date on the terms and conditionswhichthecourtdeemsappropriate;and
+(4) (a) If the court does not issue an interim protection order in terms of subsection (2), the court must direct the clerk of the court, to cause certified copies of the application concerned and any supporting affidavits to be served on the respondent in the prescribed manner, together with a prescribed notice calling on the respondent to show cause on the return date specified in the notice why a protection order should not be issued.
 
-(b) issue a direction in the prescribed form, directing an electronic 35 communications service provider, that is believed to be able to furnish such particulars, to furnish the court in the prescribed mannerbymeansofanaffidavitintheprescribedformwith—
+(b) The clerk of the court must in the prescribed form and manner, notify the complainant that the court has not issued an interim protection order and of the return date.
 
-(i) theelectroniccommunicationsidentitynumberfromwhere theelectroniccommunicationoriginated; 40
+(c) Upon service or upon receipt of a return of service of the documents referred to in paragraph (a), on the respondent, the clerk of the court must capture the return of service in the integrated electronic repository.
 
-(ii) thename,surname,identitynumberandaddressoftheperson towhomtheelectroniccommunicationsidentitynumberhas beenassigned;
+(5) (a) The return dates referred to in subsections (3)(a)(b) and (4)(a) may not be less than 10 days after service has been effected upon the respondent: Provided that the return date referred to in subsection (3)(a)(b) and (4)(a) may be anticipated by the respondent upon not less than 24 hours' written notice to the complainant and the court.
 
-(iii) anyinformationwhichindicatesthattheelectroniccommunicationwasorwasnotsentfromtheelectroniccommunica- 45 tions identity number of the person to the electronic communicationsidentitynumberofthecomplainant;
+(b) The clerk of the court must capture the written notice in the integrated electronic repository.
 
-(iv) anyinformationthatisavailabletoanelectroniccommunicationsserviceproviderthatmaybeofassistancetothecourt toidentifythepersonwhodisclosedtheelectroniccommu- 50 nicationortheelectroniccommunicationsserviceprovider, thatprovidesaservicetothatperson;
+(6) An interim protection order [shall have no] is of force and effect [until it has been served on] from the time that the existence and content of the order have been served on the respondent.
 
-(v) anyinformationthatisavailabletoanelectroniccommunications service provider which may be of assistance to the
+(7) Upon service or upon receipt of a return of service of [an interim protection order] the documents referred to in subsection (3)(a), on the respondent, the clerk of the court must [forthwith]—
 
-This gazette is also available free online at www.gpwonline.co.za court to identify the electronic communications service providerwhoseserviceisusedtohostorwasorisusedto disclosetheelectroniccommunicationinquestion;or
+(a) capture the return of service in the integrated electronic repository;
 
-(vi) anassessmentwhetherornottheelectroniccommunications serviceproviderisinaposition— 5 (aa)toremovetheelectroniccommunicationoralinktothe electroniccommunication;or (bb)todisableaccesstosuchelectroniccommunicationora linktosuchelectroniccommunication. (2)Ifthecourtissuesadirectionintermsofsubsection(1)(b)thecourt 10 mustdirectthatthedirectionbeservedontheelectroniccommunications serviceproviderintheprescribedmanner:Provided,thatifthecourtis satis(cid:383)edthatthedirectioncannotbeservedintheprescribedmanner,the courtmaymakeanorderallowingservicetobeeffectedintheformand mannerspeci(cid:383)edinthatorder. 15
+(b) in the prescribed form and manner notify the complainant thereof; and and
 
-(3) (a) The information referred to in subsection (1)(b) must be providedtothecourtwithin(cid:383)veordinarycourtdaysfromthetimethat thedirectionisservedonanelectroniccommunicationsserviceprovider.
+[(a)(i) a certified copy of the interim protection order; and [(b)(ii) the original warrant of arrest contemplated in section 8(1)(a), to be served on the complainant in the prescribed manner.
 
-(b) An electronic communications service provider on which a direction is served, may in the prescribed manner by means of an 20 affidavitintheprescribedformapplytothecourtfor—
+(8) Upon service or upon receipt of a return of service of the documents referred to in subsection (7)(c), on the complainant, the clerk of the court must—
 
-(i) anextensionoftheperiodof(cid:383)veordinarycourtdaysreferredtoin paragraph(a)forafurtherperiodof(cid:383)veordinarycourtdaysonthe groundsthattheinformationcannotbeprovidedtimeously;or
+(a) capture the return of service in the integrated electronic repository; and
 
-(ii) thecancellationofthedirectiononthegroundsthat— 25 (aa)itdoesnotprovideanelectroniccommunicationsserviceto thecomplainantortherespondent; (bb)therequestedinformationisnotavailableintherecordsofthe electroniccommunicationsserviceprovider;or
+(b) in the prescribed manner, forward certified copies of the interim protection order and of the warrant of arrest contemplated in section 8(1)(a) to the police station of the complainant's choice.
 
-(cc) itsserviceisnotusedtohostorwasorisnotusedtodisclose 30 theelectroniccommunicationinquestion.
+(9) An interim protection order issued in terms of this section remains in force until it is set aside by a competent court.".
 
-(4)After receipt of an application in terms of subsection (3)(b), the court—
+Insertion of sections 5A, 5B and 5C in Act 116 of 1998
 
-(a) mustconsidertheapplication;
+10. The following sections are hereby inserted in the principal Act after section 5:
 
-(b) may,intheprescribedmanner,requestsuchadditionalevidenceby 35 way of an affidavit from the electronic communications service providerasitdeems(cid:383)t;
+"Attendance of witnesses
 
-(c) mustgiveadecisioninrespectthereof;and
+5A. (1) The court may, in the prescribed manner and at any stage of proceedings under this Act, cause to be subpoenaed any person as a witness at those proceedings or to provide any book, document or object, if the evidence of that person or book, document or object appears to the court essential to the just decision of the case.
 
-(d) mustinformtheelectroniccommunicationsserviceproviderinthe prescribedformandintheprescribedmanneroftheoutcomeofthe 40 application.
+(2) (a) A person who is subpoenaed as provided for in subsection (1) must attend the proceedings and remain in attendance at the proceedings until excused by the court.
 
-(5) (a) The court may, on receipt of an affidavit from an electronic communications service provider which contains the information referred to in subsection (1)(b), consider the issuing of an interim protectionorderintermsofsection5(2)againsttherespondentonthe 45 datetowhichtheproceedingshavebeenadjourned.
+(b) A person who— (i) is in attendance at any proceedings under this Act, though not subpoenaed as a witness; and (ii) is warned by the court to remain in attendance at the proceedings, must remain in attendance until excused by the court.
 
-(b) Any information furnished to the court in terms of subsection (1)(b)formspartoftheevidencethatacourtmayconsiderintermsof
+(3) Any person who is subpoenaed in terms of subsection (1) or warned in terms of subsection (2) to attend proceedings and who fails to—
 
-## section5(1).
+(a) attend or to remain in attendance;
 
-(6)(a)Ifthecourtissuesaprotectionorder,thecourtmustatthesame 50 time,intheprescribedformandmanner,issueanordertotheelectronic communications service provider whose electronic communications serviceisusedtohostordisclosetheelectroniccommunicationwhich wasusedtocommitanactofdomesticviolence,toimmediatelyremove ordisableaccesstotheelectroniccommunication. 55
+(b) appear at the place and on the date and at the time to which the proceedings in question may be adjourned;
 
-This gazette is also available free online at www.gpwonline.co.za (b)Anelectroniccommunicationsserviceproviderwhoisorderedto remove or disable access to an electronic communication in terms of paragraph(a),may,within14daysaftertheorderhasbeenservedonit in terms of paragraph (a), in the prescribed manner by means of an affidavitintheprescribedform,applytothecourtforthesettingasideor 5 amendmentoftheorderreferredtoinparagraph(a).
+(c) remain in attendance at those proceedings as so adjourned; or
 
-(c) The court must as soon as is reasonably possible consider an application submitted to it in terms of paragraph (b) and may for that purpose, in the prescribed manner by means of an affidavit in the prescribedformrequestsuchadditionalevidencebywayofanaffidavit 10 from the electronic communications service provider as it deems (cid:383)t, whichmustformpartoftherecordoftheproceedings. (d)Thecourtmayifgoodcausehasbeenshownforthevariationor setting aside of the order, issue an order to this effect and in the prescribed form and manner inform the electronic communications 15 serviceprovideroftheoutcomeoftheapplication.
+(d) produce any book, document, object or thing specified in the subpoena, is guilty of an offence.
 
-(7)An electronic communications service provider must, within 48 hoursafterprovidingtheinformationreferredtoinsubsection(1)(b)to the court, by means of an electronic communication, inform the respondentofthe— 20
+Electronic communications service provider to furnish particulars to court
 
-(a) informationthatwasprovidedtothecourt;
+5B. (1) If an application for a protection order is made in terms of section 4 and it is necessary to determine whether an electronic communication, which was used to commit an act of domestic violence, was disclosed by the respondent, the court may—
 
-(b) referencenumberofthedirection;and
+(a) adjourn the proceedings to any time and date on the terms and conditions which the court deems appropriate; and
 
-(c) addressofthecourtwhoissuedthedirection. (8)(a)TheDirector-General:CommunicationsandDigitalTechnologies, must compile and maintain a list of electronic communications 25 service providers that can provide the courts with the information referredtoinsubsection(1)(b).
+(b) issue a direction in the prescribed form, directing an electronic communications service provider, that is believed to be able to furnish such particulars, to furnish the court in the prescribed manner by means of an affidavit in the prescribed form with—
 
-(b) The list referred to in paragraph (a) must contain the following particularsofeachsuchelectroniccommunicationsserviceprovider:
+(i) the electronic communications identity number from where the electronic communication originated; (ii) the name, surname, identity number and address of the person to whom the electronic communications identity number has been assigned;
 
-- (i) Thenameandphysicalandpostaladdresses; 30
-- (ii) anelectronicmailaddress;
-- (iii) atelephoneandfacsimilenumber;and
-- (iv) the names of persons who are responsible for providing the informationreferredtoinsubsection(1)(b).
-- (c) An electronic communications service provider must, in the 35 prescribedmannerandwithoutunduedelay,bringanychangeofanyof the particulars referred to in paragraph (b) to the attention of the Director-General:CommunicationsandDigitalTechnologies. (d)TheDirector-General:CommunicationsandDigitalTechnologies must,intheprescribedmannerandwithoutunduedelay,makethelist 40 referred to in paragraph (a) and any subsequent amendments thereto availabletoallcourts.
+(iii) any information which indicates that the electronic communication was or was not sent from the electronic communications identity number of the person to the electronic communications identity number of the complainant;
 
-(9)TheMinistermust,bynoticeintheGazette,prescribereasonable tariffs of compensation payable to electronic communications service providersfor— 45
+(iv) any information that is available to an electronic communications service provider that may be of assistance to the court to identify the person who disclosed the electronic communication or the electronic communications service provider, that provides a service to that person;
 
-(a) providingtheinformationreferredtoinsubsection(1)(b);
+(v) any information that is available to an electronic communications service provider which may be of assistance to the court to identify the electronic communications service provider whose service is used to host or was or is used to disclose the electronic communication in question; or (vi) an assessment whether or not the electronic communications service provider is in a position— (aa) to remove the electronic communication or a link to the electronic communication; or (bb) to disable access to such electronic communication or a link to such electronic communication.
 
-(b) providing the information contemplated in subsection (7) to the respondent;and
+(2) If the court issues a direction in terms of subsection (1)(b) the court must direct that the direction be served on the electronic communications service provider in the prescribed manner: Provided, that if the court is satisfied that the direction cannot be served in the prescribed manner, the court may make an order allowing service to be effected in the form and manner specified in that order.
 
-(c) removing or disabling access to the electronic communications which was used to commit an act of domestic violence, as 50 contemplatedinsubsection(6)(a).
+(3) (a) The information referred to in subsection (1)(b) must be provided to the court within five ordinary court days from the time that the direction is served on an electronic communications service provider.
 
-(10) (a) The complainant is liable for the costs, referred to in subsection(9),inrespectofthefurnishingoftheinformationreferredto insubsection(1)(b),providingtheinformationcontemplatedinsubsection(7)totherespondent,andtheremovingordisablingaccesstothe 55 electroniccommunication,referredtoinsubsection(6)(a). (b)Thecourtmay,atanytimeholdaninquiryinto—
+(b) An electronic communications service provider on which a direction is served, may in the prescribed manner by means of an affidavit in the prescribed form apply to the court for—
 
-(i) themeansofthecomplainant;and
+(i) an extension of the period of five ordinary court days referred to in paragraph (a) for a further period of five ordinary court days on the grounds that the information cannot be provided timeously; or
 
-(ii) anyothercircumstanceswhich,intheopinionofthecourt,should betakenintoconsideration, 60
+(ii) the cancellation of the direction on the grounds that—
 
-This gazette is also available free online at www.gpwonline.co.za todeterminetheabilityofthecomplainanttopaythecostsreferredtoin paragraph(a). (c)Attheconclusionoftheinquiryreferredtoinparagraph(b),the courtmaymakesuchorderasthecourtdeems(cid:383)trelatingtothepayment ofthecostsreferredtoinparagraph(a),includinganorderdirectingthe 5 State,subjecttosection15,topaysuchcostswithinavailableresources. (d)Thecourtmay,ifithasorderedtheStatetopaythecostsreferred toinparagraph(c),directwhomustrefundthecostssopaidbytheState. (11)Anyelectroniccommunicationsserviceprovideroremployeeof anelectroniccommunicationsserviceproviderwho— 10
+(aa) it does not provide an electronic communications service to the complainant or the respondent;
 
-(a) failstofurnishtherequiredinformationwithin(cid:383)veordinarycourt daysfromthetimethatthedirectionisservedonsuchelectronic communicationsserviceprovidertoacourtintermsofsubsection
+(bb) the requested information is not available in the records of the electronic communications service provider; or
 
-(3)(a) or such extended period allowed by the court in terms of subsection(3)(b); 15
+(cc) its service is not used to host or was or is not used to disclose the electronic communication in question.
 
-(b) makes a false statement in an affidavit referred to in subsection (1)(b),(3)(b),(6)(b)or(c),inamaterialrespect;
+(4) After receipt of an application in terms of subsection (3)(b), the court—
 
-(c) fails to comply with an order to remove or disable access to the electronic communications in terms of subsection (6)(a) or any variationintermsofsubsection(6)(d)thereof;or 20
+(a) must consider the application; (b) may, in the prescribed manner, request such additional evidence by way of an affidavit from the electronic communications service provider as it deems fit;
 
-(d) failstocomplywithsubsection(7), isguiltyofanoffence. (12)Forpurposesofthissection‘host’meanstostoreanelectronic communicationonanelectroniccommunicationsnetworkthatisusedto provideanelectroniccommunicationsservice,whereitcanbeviewed, 25 copiedordownloaded.
+(c) must give a decision in respect thereof; and
 
-Existingandreciprocalordersorapplications
+(d) must inform the electronic communications service provider in the prescribed form and in the prescribed manner of the outcome of the application.
 
-5C. (1)The court must, before it issues an interim protection order referredtoinsection5(2)ora(cid:383)nalprotectionorderreferredtoinsection 6,establishwhetherthereisanyotherorderagainstthecomplainantor 30 respondent, which was previously issued by a court that may have a bearingontheapplicationbeforethecourt. (2)Whereitisestablishedbythecourt,thatconsidersanapplicationin termsofsection5(1),thatthereisanotherapplicationintermsofsection 5(1)pendingbetweenthesameparties,thecourtmust— 35
+(5) (a) The court may, on receipt of an affidavit from an electronic communications service provider which contains the information referred to in subsection (1)(b), consider the issuing of an interim protection order in terms of section 5(2) against the respondent on the date to which the proceedings have been adjourned.
 
-(a) orderthatbothapplicationsbedealtwithtogether;
+(5) (a) The court may, on receipt of an affidavit from an electronic communications service provider which contains the information referred to in subsection (1)(b), consider the issuing of an interim protection order in terms of section 5(2) against the respondent on the date to which the proceedings have been adjourned.
 
-(b) adjournthematterforahearingascontemplatedinsection6;and
+(b) Any information furnished to the court in terms of subsection (1)(b) forms part of the evidence that a court may consider in terms of section 5(1).
 
-(c) givedirectionsregardingthenoti(cid:383)cationofpartiesandserviceof documents.
+(6) (a) If the court issues a protection order, the court must at the same time, in the prescribed form and manner, issue an order to the electronic communications service provider whose electronic communications service is used to host or disclose the electronic communication which was used to commit an act of domestic violence, to immediately remove or disable access to the electronic communication.
 
-(3)Whereexistingordersareinplace,thecourt— 40
+(b) An electronic communications service provider who is ordered to remove or disable access to an electronic communication in terms of paragraph (a), may, within 14 days after the order has been served on it in terms of paragraph (a), in the prescribed manner by means of an affidavit in the prescribed form, apply to the court for the setting aside or amendment of the order referred to in paragraph (a).
 
-(a) mustrecordthoseordersonthecourt(cid:383)le;
+(c) The court must as soon as is reasonably possible consider an application submitted to it in terms of paragraph (b) and may for that purpose, in the prescribed manner by means of an affidavit in the prescribed form request such additional evidence by way of an affidavit from the electronic communications service provider as it deems fit, which must form part of the record of the proceedings.
 
-(b) must,whereitissuesaprotectionorder,orimposesanyconditionor makes any order which it is competent to impose or make under
+(d) The court may if good cause has been shown for the variation or setting aside of the order, issue an order to this effect and in the prescribed form and manner inform the electronic communications service provider of the outcome of the application.
 
-## section7,ensurethattheprotectionorderdoesnotcontradictany
+(7) An electronic communications service provider must, within 48 hours after providing the information referred to in subsection (1)(b) to the court, by means of an electronic communication, inform the respondent of the—
 
-suchexistingorders;and 45
+(a) information that was provided to the court;
 
-(c) may,whereitissatis(cid:383)edthaturgentreliefagainstanactofdomestic violence is necessary, notwithstanding any other order, issue a protectionorderorimposeanyconditionormakeanyorderwhich itiscompetenttoimposeormakeundersection7,andorderthat theyremaininforceforalimitedperiodasdeterminedinorderto 50 affordthecomplainantanopportunitytoapplyfortheamendment, variationorsettingasideofsuchorder.’’.
+(b) reference number of the direction; and
 
-This gazette is also available free online at www.gpwonline.co.za Substitutionofsection6ofAct116of1998 11.Thefollowingsectionisherebysubstitutedforsection6oftheprincipalAct: ‘‘Issuingof(cid:383)nalprotectionorder 6.(1)Iftherespondentdoesnotappearonareturndatecontemplated insection5(3)[or(4)],andifthecourtissatis(cid:383)edthat— 5
+(c) address of the court who issued the direction.
 
-(a) properservicehasbeeneffectedontherespondent;and
+(8) (a) The Director-General: Communications and Digital Technologies, must compile and maintain a list of electronic communications service providers that can provide the courts with the information referred to in subsection (1)(b).
 
-(b) the application contains prima facie evidence that the respondent hascommittedoriscommittinganactofdomesticviolence, thecourtmustissuea(cid:383)nalprotectionorderintheprescribedform. (1A)Iftherespondentdoesnotappearonareturndatecontemplated 10 insection5(4),andifthecourtissatis(cid:383)edthatproperservicehasbeen effectedontherespondent,thecourtmustproceedtohearthematterand ifthecourtafterconsidering—
+(b) The list referred to in paragraph (a) must contain the following particulars of each such electronic communications service provider:
 
-(a) anyevidencepreviouslyreceivedintermsofsection5(1);and
+- (i) The name and physical and postal addresses; (ii) an electronic mail address; (iii) a telephone and facsimile number; and (iv) the names of persons who are responsible for providing the information referred to in subsection (1)(b).
+- (c) An electronic communications service provider must, in the prescribed manner and without undue delay, bring any change of any of the particulars referred to in paragraph (b) to the attention of the Director-General: Communications and Digital Technologies.
+  - (d) The Director-General: Communications and Digital Technologies must, in the prescribed manner and without undue delay, make the list referred to in paragraph (a) and any subsequent amendments thereto available to all courts.
+    - (9) The Minister must, by notice in the Gazette, prescribe reasonable tariffs of compensation payable to electronic communications service providers for—
+  - (a) providing the information referred to in subsection (1)(b);
+  - (b) providing the information contemplated in subsection (7) to the respondent; and
+- (c) removing or disabling access to the electronic communications which was used to commit an act of domestic violence, as contemplated in subsection (6)(a).
+  - (10) (a) The complainant is liable for the costs, referred to in subsection (9), in respect of the furnishing of the information referred to in subsection (1)(b), providing the information contemplated in subsection (7) to the respondent, and the removing or disabling access to the electronic communication, referred to in subsection (6)(a).
+    - (b) The court may, at any time hold an inquiry into— (i) the means of the complainant; and (ii) any other circumstances which, in the opinion of the court, should be taken into consideration.
 
-(b) such further affidavits or oral evidence as it may direct, that was 15 adducedduringthehearing,whichmustformpartoftherecordof theproceedings, (cid:383)nds,onabalanceofprobabilities,thattherespondenthascommittedor iscommittinganactofdomesticviolence,thecourtmustissuea(cid:383)nal protectionorderintheprescribedform. 20
+to determine the ability of the complainant to pay the costs referred to in paragraph ((a)) .
 
-(2) If the respondent appears on the return date contemplated in
+((c)) At the conclusion of the inquiry referred to in paragraph ((b)) , the court may make such order as the court deems fit relating to the payment of the costs referred to in paragraph ((a)) , including an order directing the State, subject to section 15, to pay such costs within available resources.
 
-## section5(3)or(4),inordertoopposetheissuingofaprotectionorder,
+((d)) The court may, if it has ordered the State to pay the costs referred to in paragraph ((c)) , direct who must refund the costs so paid by the State.
 
-thecourtmustproceedtohearthematterand—
+(11) Any electronic communications service provider or employee of an electronic communications service provider who— ((a)) fails to furnish the required information within five ordinary court days from the time that the direction is served on such electronic communications service provider to a court in terms of subsection ((3)(a)) or such extended period allowed by the court in terms of subsection ((3)(b)) ;
 
-(a) consideranyevidencepreviouslyreceivedintermsofsection5(1);
+((b)) makes a false statement in an affidavit referred to in subsection ((1)(b)) , ((3)(b)) , ((6)(b)) or ((c)) , in a material respect;
 
-[and] 25
+((c)) fails to comply with an order to remove or disable access to the electronic communications in terms of subsection ((6)(a)) or any variation in terms of subsection ((6)(d)) thereof; or
 
-(b) consider such further affidavits or oral evidence as it may direct, which[shall]mustformpartoftherecordoftheproceedings;and
+((d)) fails to comply with subsection ((7))
 
-(c) ifthereisadisputeoffact,thecourt—
+is guilty of an offence.
 
-(i) may on application of the complainant or the respondent adjourntheproceedingstoanytimeanddateonthetermsand 30 conditions which the court deems appropriate in order to affordthepartyconcernedtheopportunitytoadducefurther evidence;and
+(12) For purposes of this section 'host' means to store an electronic communication on an electronic communications network that is used to provide an electronic communications service, where it can be viewed, copied or downloaded.
 
-(ii) mustextendtheinterimprotectionorder.
+Existing and reciprocal orders or applications
 
-(2A) (a) If the respondent appears but the complainant does not 35 appear,orwhereboththerespondentandthecomplainantdonotappear, onthereturndatereferredtoinsection5(3),thecourtmustextendthe interimprotectionorderandthereturndate,andtheclerkofthecourt mustnotify—
+5C. (1) The court must, before it issues an interim protection order referred to in section 5(2) or a final protection order referred to in section 6, establish whether there is any other order against the complainant or respondent, which was previously issued by a court that may have a bearing on the application before the court.
 
-(i) thecomplainant;or 40
+(2) Where it is established by the court, that considers an application in terms of section 5(1), that there is another application in terms of section 5(1) pending between the same parties, the court must— ((a)) order that both applications be dealt with together;
 
-(ii) thecomplainantandtherespondent,wherebothdidnotappear, intheprescribedformandmanneroftheextendeddate.
+((b)) adjourn the matter for a hearing as contemplated in section 6; and ((c)) give directions regarding the notification of parties and service of documents.
 
-(b) The court may discharge the interim protection order if the complainantdoesnotappearontheextendeddate.
+(3) Where existing orders are in place, the court— ((a)) must record those orders on the court file;
 
-(2B) (a) If the respondent appears but the complainant does not 45 appear,orwhereboththerespondentandthecomplainantdonotappear, on the return date referred to in section 5(4), the court may, after due consideration of any evidence previously received in terms of section
+((b)) must, where it issues a protection order, or imposes any condition or makes any order which it is competent to impose or make under section 7, ensure that the protection order does not contradict any such existing orders; and ((c)) may, where it is satisfied that urgent relief against an act of domestic violence is necessary, notwithstanding any other order, issue a protection order or impose any condition or make any order which it is competent to impose or make under section 7, and order that they remain in force for a limited period as determined in order to afford the complainant an opportunity to apply for the amendment, variation or setting aside of such order.".
 
-(i) setanewreturndateforthehearingoforalevidence;or 50
+Substitution of section 6 of Act 116 of 1998
 
-(ii) dischargethematter. (b)Theclerkofthecourtmust,intheprescribedformandmanner, notifythepartiesoftheextendeddateintermsofparagraph(a)(i).
+11. The following section is hereby substituted for section 6 of the principal Act:
 
-(3) (a) Sections 51Aand 51C of the Magistrates’CourtsAct, 1944, applytoahearingcontemplatedinsubsection(2). 55
+"Issuing of final protection order
 
-This gazette is also available free online at www.gpwonline.co.za (b)Ininstanceswhereparagraph(a)doesnotapply,[The]thecourt may,[on]ofitsownaccordor[on]attherequestofthecomplainantor awitnesswhoisinadomesticrelationshipwiththerespondent[,ifitis oftheopinionthatitisjustordesirabletodoso],andifitisinthe interestsofjusticetodoso,orderthatintheexaminationof[witnesses, 5 including] the complainant or a witness, a respondent who is not representedbyalegalrepresentative—
+6. (1) If the respondent does not appear on a return date contemplated in section 5(3) [or (4)], and if the court is satisfied that— 5 (a) proper service has been effected on the respondent; and (b) the application contains prima facie evidence that the respondent has committed or is committing an act of domestic violence, the court must issue a final protection order in the prescribed form.
 
-(a) is not entitled to cross-examine directly [a person who is in a domestic relationship with the respondent] the complainant or suchawitness;and 10
+(1A) If the respondent does not appear on a return date contemplated in section 5(4), and if the court is satisfied that proper service has been effected on the respondent, the court must proceed to hear the matter and if the court after considering—
 
-(b) [shall]mustputanyquestiontothecomplainantorsuchawitness bystatingthequestiontothecourt,andthecourtistorepeatthe questionaccuratelytothe[respondent]complainantorwitness. (4)Thecourtmust,afterahearingascontemplatedinsubsection(2), issue a (cid:383)nal protection order in the prescribed form if it (cid:383)nds, on a 15 balance of probabilities, that the respondent has committed or is committinganactofdomesticviolence.
+(a) any evidence previously received in terms of section 5(1); and
 
-(5)[Upon]Ontheissuingofa(cid:383)nalprotectionorderthe[clerkofthe]
+(b) such further affidavits or oral evidence as it may direct, that was adduced during the hearing, which must form part of the record of the proceedings, finds, on a balance of probabilities, that the respondent has committed or is committing an act of domestic violence, the court must issue a final protection order in the prescribed form.
 
-courtmust[forthwithintheprescribedmannercause]directthat—
+(2) If the respondent appears on the return date contemplated in section 5(3) or (4), in order to oppose the issuing of a protection order, the court must proceed to hear the matter and—
 
-(a) the original of such order [to] must be served on the respondent 20 within48hoursorassoonasreasonablypossible;and
+(a) consider any evidence previously received in terms of section 5(1); [and]
 
-(b) a certi(cid:383)ed copy of such order, and the original warrant of arrest contemplated in section 8(1)(a), [to] must be served on the complainant, intheprescribedmannerbytheclerkofthecourt,sherifforpeaceofficer 25 identi(cid:383)edbythecourt.
+(b) consider such further affidavits or oral evidence as it may direct, which [shall] must form part of the record of the proceedings; and
 
-(6) (a) The clerk of the court must [forthwith] immediately, in the prescribedmanner,forwardcerti(cid:383)edcopiesofanyprotectionorderand of the warrant of arrest contemplated in section 8(1)(a) to the police stationofthecomplainant’schoice. 30 (b)Theclerkofthecourtmustcapture—
+(c) if there is a dispute of fact, the court—
 
-(i) the(cid:383)nalprotectionorder;
+(i) may on application of the complainant or the respondent adjourn the proceedings to any time and date on the terms and conditions which the court deems appropriate in order to afford the party concerned the opportunity to adduce further evidence; and
 
-(ii) thewarrantofarrestcontemplatedinsection8(1)(a);and
+(ii) must extend the interim protection order.
 
-(iii) thereturnofserviceof— (aa)theoriginal(cid:383)nalprotectionorderontherespondent;and 35 (bb)acopyofthe(cid:383)nalprotectionorderandwarrantofarreston thecomplainant, ontheintegratedelectronicrepository.
+(2A) (a) If the respondent appears but the complainant does not appear, or where both the respondent and the complainant do not appear, on the return date referred to in section 5(3), the court must extend the interim protection order and the return date, and the clerk of the court must notify—
 
-(7) Subject to the provisions of [section] sections 5C(3)(c) and 7(7)(b),a(cid:383)nalprotectionorderissuedintermsofthissection— 40
+(i) the complainant; or (ii) the complainant and the respondent, where both did not appear, in the prescribed form and manner of the extended date.
 
-(a) isofforceandeffectfromthetimethattheexistenceandcontentof theorderhavebeenservedontherespondent;and
+(b) The court may discharge the interim protection order if the complainant does not appear on the extended date.
 
-(b) remainsinforceuntilitissetaside,andtheexecutionofsuchorder [shall]isnot[be]automaticallysuspendeduponthenotingofan appeal.’’. 45
+(2B) (a) If the respondent appears but the complainant does not appear, or where both the respondent and the complainant do not appear, on the return date referred to in section 5(4), the court may, after due consideration of any evidence previously received in terms of section 5(1)—
 
-Insertionofsection6AinAct116of1998 12.ThefollowingsectionisherebyinsertedintheprincipalActaftersection6: ‘‘Integrated electronic repository for domestic violence protection orders
+(i) set a new return date for the hearing of oral evidence; or (ii) discharge the matter.
 
-6A.(1)TheDirector-Generalmustdevelop,establishandmaintainthe 50 integratedelectronicrepositoryfordomesticviolenceprotectionorders.
+(b) The clerk of the court must, in the prescribed form and manner, notify the parties of the extended date in terms of paragraph (a)(i).
 
-(2) (a) The Director-General must appoint or designate a (cid:383)t and proper person, with due regard to their relevant expertise, experience, This gazette is also available free online at www.gpwonline.co.za conscientiousness and integrity, as administrator of the integrated electronicrepository. (b)Theadministratoroftheintegratedelectronicrepository—
+(3) (a) Sections 51A and 51C of the Magistrates' Courts Act, 1944, apply to a hearing contemplated in subsection (2).
 
-(i) mustcarryouttheadministrativedutiesrelatingtothefunctioning oftheintegratedelectronicrepository; 5
+(b) In instances where paragraph (a) does not apply, [The] the court may, [on] of its own accord or [on] at the request of the complainant or a witness who is in a domestic relationship with the respondent [, if it is of the opinion that it is just or desirable to do so], and if it is in the interests of justice to do so, order that in the examination of [witnesses, including] the complainant or a witness, a respondent who is not represented by a legal representative—
 
-(ii) must manage, and exercise administrative control over the integratedelectronicrepository;
+(a) is not entitled to cross-examine directly [a person who is in a domestic relationship with the respondent] the complainant or such a witness; and
 
-(iii) must ensure compliance with any directive issued in terms of subsection(3);and
+(b) [shall] must put any question to the complainant or such a witness by stating the question to the court, and the court is to repeat the question accurately to the [respondent] complainant or witness.
 
-(iv) is,forpurposesoftheexerciseofthepowers,performanceofthe 10 functionsandcarryingoutofthedutiesconferredupon,assigned to or imposed upon them under this Act, accountable to the
+(4) The court must, after a hearing as contemplated in subsection (2), issue a final protection order in the prescribed form if it finds, on a balance of probabilities, that the respondent has committed or is committing an act of domestic violence.
 
-Director-General.
+(5) [Upon] On the issuing of a final protection order the [clerk of the] court must [forthwith in the prescribed manner cause] direct that—
 
-(3) In achieving the objectives contemplated in subsection (1), the Director-General must, in consultation with the administrator of the 15 integrated electronic repository and the Information Regulator establishedintermsofsection39oftheProtectionofPersonalInformation Act,2013(ActNo.4of2013),issuedirectivestoprovidefor—
+(a) the original of such order [to] must be served on the respondent within 48 hours or as soon as reasonably possible; and
 
-(a) thefunctionalrequirementsoftheintegratedelectronicrepository;
+(b) a certified copy of such order, and the original warrant of arrest contemplated in section 8(1)(a), [to] must be served on the complainant, in the prescribed manner by the clerk of the court, sheriff or peace officer identified by the court.
 
-(b) thetechnicalspeci(cid:383)cationsfortheintegratedelectronicrepository; 20
+(6) (a) The clerk of the court must [forthwith] immediately, in the prescribed manner, forward certified copies of any protection order and of the warrant of arrest contemplated in section 8(1)(a) to the police station of the complainant's choice.
 
-(c) thespeci(cid:383)cationsfortheinterfacebetweentheintegratedelectronic repositoryandanyauthorisedpartyinterfacingwiththeintegrated electronicrepository;
+(b) The clerk of the court must capture—
 
-(d) thepersonsorcategoriesorclassofpersonswhowillbeauthorised toaccessdocumentsoranyotherelectronicrecordscontainedinthe 25 integratedelectronicrepository;
+(i) the final protection order; (ii) the warrant of arrest contemplated in section 8(1)(a); and (iii) the return of service of— (aa) the original final protection order on the respondent; and (bb) a copy of the final protection order and warrant of arrest on the complainant, on the integrated electronic repository.
 
-(e) thestandardsgoverningtheinformationsecurityoftheintegrated electronicrepository;
+(7) Subject to the provisions of [section] sections 5C(3)(c) and 7(7)(b), a final protection order issued in terms of this section—
 
-(f) theoperationoftheintegratedelectronicrepository;
+(a) is of force and effect from the time that the existence and content of the order have been served on the respondent; and
 
-(g) the processing of information using the integrated electronic 30 repository;
+(b) remains in force until it is set aside, and the execution of such order [shall] is not [be] automatically suspended upon the noting of an appeal.”.
 
-(h) thesecureretentionandsubsequentproductionofdocumentsorany otherelectronicrecords,whichmayberequiredforpurposesofthis Act,andwhichmustbecompliedwithbypersonsinteractingwith theintegratedelectronicrepository; 35
+Insertion of section 6A in Act 116 of 1998
 
-(i) thecapturingofdocumentsintheintegratedelectronicrepository; and
+12. The following section is hereby inserted in the principal Act after section 6:
 
-(j) anyothermatterwhichmaybenecessaryorexpedienttoprescribe in order to achieve or promote the objects of the integrated electronicrepository.’’. 40
+"Integrated electronic repository for domestic violence protection orders
 
-Amendmentofsection7ofAct116of1998
+6A. (1) The Director-General must develop, establish and maintain the integrated electronic repository for domestic violence protection orders. (2) (a) The Director-General must appoint or designate a fit and proper person, with due regard to their relevant expertise, experience, conscientiousness and integrity, as administrator of the integrated electronic repository.
 
-13.Section7oftheprincipalActisherebyamended—
+(b) The administrator of the integrated electronic repository
 
-(a) bythesubstitutionforsubsections(1)and(2)ofthefollowingsubsections:
+(i) must carry out the administrative duties relating to the functioning of the integrated electronic repository;
 
-‘‘(1) The court may, by means of a protection order referred to in section5or6,prohibittherespondentfrom— 45
+(ii) must manage, and exercise administrative control over the integrated electronic repository;
 
-(a) committingorattemptingtocommitanyactofdomesticviolence;
+(iii) must ensure compliance with any directive issued in terms of subsection (3); and
 
-(b) enlistingthehelpofanotherpersontocommitanysuchact;
+(iv) is, for purposes of the exercise of the powers, performance of the functions and carrying out of the duties conferred upon, assigned to or imposed upon them under this Act, accountable to the Director-General.
 
-(c) enteringaresidencesharedbythecomplainantandtherespondent:
+(3) In achieving the objectives contemplated in subsection (1), the Director-General must, in consultation with the administrator of the integrated electronic repository and the Information Regulator established in terms of section 39 of the Protection of Personal Information Act, 2013 (Act No. 4 of 2013), issue directives to provide for
 
-Provided that the court may impose this prohibition only if it appearstobeinthebestinterestsofthecomplainant; 50
+(a) the functional requirements of the integrated electronic repository;
 
-(d) enteringaspeci(cid:383)edpartofsuchasharedresidence;
+(b) the technical specifications for the integrated electronic repository;
 
-(e) enteringthecomplainant’sresidence;
+(c) the specifications for the interface between the integrated electronic repository and any authorised party interfacing with the integrated electronic repository;
 
-(f) entering the complainant’s [place of employment] workplace or placeofstudies;
+(d) the persons or categories or class of persons who will be authorised to access documents or any other electronic records contained in the integrated electronic repository;
 
-(g) preventingthecomplainantwhoordinarilylivesorlivedinashared 55 residenceascontemplatedin[subparagraph]paragraph(c)from enteringorremaininginthesharedresidenceoraspeci(cid:383)edpartof thesharedresidence;[or]
+(e) the standards governing the information security of the integrated electronic repository;
 
-This gazette is also available free online at www.gpwonline.co.za (gA)disclosinganyelectroniccommunicationormakingavailableany communication,asmaybespeci(cid:383)edintheprotectionorder;or
+(f) the operation of the integrated electronic repository;
 
-(h) committinganyotheractasspeci(cid:383)edintheprotectionorder. (2)Thecourtmayimposeanyadditionalconditionswhichitdeems reasonably necessary to protect and provide for the safety, health or 5 wellbeingofthecomplainant,including—
+(g) the processing of information using the integrated electronic repository;
 
-(a) anorder—
+(h) the secure retention and subsequent production of documents or any other electronic records, which may be required for purposes of this Act, and which must be complied with by persons interacting with the integrated electronic repository;
 
-(i) toseizeany[armordangerous]weaponinthepossessionor under the control of the respondent, as contemplated in
+(i) the capturing of documents in the integrated electronic repository; and
 
-## section9;and 10
+(j) any other matter which may be necessary or expedient to prescribe in order to achieve or promote the objects of the integrated electronic repository.".
 
-[(b)](ii) that a peace officer must accompany the complainant to a speci(cid:383)ed place to assist with arrangements regarding the collectionofpersonalproperty;or
+Amendment of section 7 of Act 116 of 1998
 
-(b) the making of a recommendation that the complainant should approachtherelevantpolicestationtoinvestigatethematterwith 15 the view to institute a criminal prosecution against the respondent.’’;
+## 13. Section 7 of the principal Act is hereby amended
 
-(b) bytheinsertionofthefollowingsubsectionaftersubsection(4): ‘‘(4A)(a)Ifthecourtissatis(cid:383)ed,fromevidenceadducedatahearing in terms of section 6, that the respondent is probably a person 20 contemplated in section 33(1) of the Prevention of and Treatment for SubstanceAbuseAct,2008(ActNo.70of2008),thecourtmayorderthe respondent to appear before a speci(cid:383)ed magistrate’s court having jurisdictiononaspeci(cid:383)eddateandtimeinconnectionwithanenquiryin terms of section 35 of the Prevention of and Treatment for Substance 25 AbuseAct,2008. (b)Wheretherespondentconcernedfailstoappearattheplaceandon thedateandatthetimereferredtoinparagraph(a),amagistrateofthe relevantcourtmay,attherequestofaprosecutorattachedtothecourt, issue a warrant referred to in section 33(3) of the Prevention of and 30 TreatmentforSubstanceAbuseAct,2008,directingthattherespondent concernedmustbeapprehendedandbebroughtbeforethemagistrate. (c)Aprosecutor attached to the relevant court must obtain a report referred to in section 33(4) of the Prevention of and Treatment for SubstanceAbuseAct,2008. 35 (d)Section35ofthePreventionofandTreatmentforSubstanceAbuse Act,2008,applies,withthenecessarychangesrequiredbythecontext,in respectofarespondentwhoappearsbeforeamagistrate,inpursuanceof an order made under paragraph (a), as if they were a person brought beforethesaidmagistrateintermsofsection33ofthatActandasifthe 40 reportobtainedintermsofparagraph(c)wereareportobtainedinterms ofsection33(4)ofthatAct. (e)Acopyoftherecordofthehearingintermsofsection6,certi(cid:383)ed orpurportingtobecerti(cid:383)edbytheclerkofthecourtor,inthecasewhere theproceedingswererecordedbyelectronicmeans,bythepersonwho 45 transcribedtheproceedings,asatruecopyofsuchrecordmay,subjectto subsection(5)andanydirectionofthecourtreferredtoinparagraph(a), beproducedatthesaidenquiryasevidence.’’;
+(a) by the substitution for subsections (1) and (2) of the following subsections:
 
-(c) bythesubstitutionforsubsection(5)ofthefollowingsubsection:
+"(1) The court may, by means of a protection order referred to in section 5 or 6, prohibit the respondent from
 
-‘‘(5) (a) The physical, home, study and work address and contact 50 detailsofthecomplainantorrelatedpersontowhomtheprotectionorder relatesmustbeomittedfromtheprotectionorder,unlessthenatureofthe terms of the order necessitates the inclusion of such [address] particulars. (b)Thecourtmayissueanydirectionstoensurethatthecomplainant’s 55 orrelatedperson’sphysical,home,studyandworkaddressandcontact
+(a) committing or attempting to commit any act of domestic violence;
 
-This gazette is also available free online at www.gpwonline.co.za details [is] are not disclosed in any manner which may endanger the safety,healthorwellbeingofthecomplainantorrelatedperson. (c)Wherethecomplainantorrelatedpersonisachild,thephysical, homeandworkaddressesofthecomplainantorrelatedpersonshallnot be disclosed until a children’s court inquiry into the matter has been 5 held.’’;and
+(b) enlisting the help of another person to commit any such act;
 
-(d) bythesubstitutionforsubsection(7)ofthefollowingsubsection: ‘‘(7)(a)Thecourtmaynotrefuse—
+(c) entering a residence shared by the complainant and the respondent: Provided that the court may impose this prohibition only if it appears to be in the best interests of the complainant;
 
-(i) toissueaprotectionorder;or
+(d) entering a specified part of such a shared residence;
 
-(ii) toimposeanyconditionormakeanyorderwhichitiscompetentto 10 imposeormakeunderthissection, merely on the grounds that other legal remedies are available to the complainant.
+(e) entering the complainant's residence;
 
-(b) Ifthecourtisoftheopinionthatanyprovisionofaprotectionorder dealswithamatterthatshould,intheinterestsofjustice,bedealt 15 with further in terms of any other relevant law, including the MaintenanceAct,1998,thecourtmustorderthatsuchaprovision
+(f) entering the complainant's [place of employment] workplace or place of studies;
 
-[shall] must be in force for such limited period as the court determines,inordertoaffordthepartyconcernedtheopportunityto seekappropriatereliefintermsofsuchlaw.’’. 20 Amendmentofsection8ofAct116of1998 14.Section8oftheprincipalActisherebyamended—
+(g) preventing the complainant who ordinarily lives or lived in a shared residence as contemplated in [subparagraph] paragraph (c) from entering or remaining in the shared residence or a specified part of the shared residence; [or]
 
-(a) bythesubstitutionforsubsection(1)ofthefollowingsubsection: ‘‘(1)Whenever a court issues a protection order in terms of section 5(2)or6,thecourtmustmakeanorder— 25
+((gA)) disclosing any electronic communication or making available any communication, as may be specified in the protection order; or ((h)) committing any other act as specified in the protection order.
 
-(a) authorisingtheissueofawarrantforthearrestoftherespondent,in theprescribedform;and
+(2) The court may impose any additional conditions which it deems reasonably necessary to protect and provide for the safety, health or wellbeing of the complainant, including ((a)) an order
 
-(b) suspending the execution of such warrant subject to compliance with any prohibition, condition, obligation or order imposed in termsofsection7.’’; 30
+(i) to seize any [arm or dangerous] weapon in the possession or under the control of the respondent, as contemplated in section 9; and
 
-(b) bythesubstitutionforsubsections(4)and(5)ofthefollowingsubsections: ‘‘(4)(a)Acomplainantmayhandthewarrantofarresttogetherwith anaffidavitintheprescribedform,whereinitisstatedthattherespondent hascontravenedanyprohibition,condition,obligationorordercontained inaprotectionorder,toanymemberoftheSouthAfricanPoliceService. 35 (b)Ifitappearstothememberconcernedthat,subjecttosubsection
+([(b)]) (ii) that a peace officer must accompany the complainant to a specified place to assist with arrangements regarding the collection of personal property; or ((b)) the making of a recommendation that the complainant should approach the relevant police station to investigate the matter with the view to institute a criminal prosecution against the respondent.";
 
-(5), there are reasonable grounds to suspect that the complainant is sufferingormaysuffer[imminent]harmasaresultoftheallegedbreach oftheprotectionorderbytherespondent,themembermust[forthwith] immediatelyarresttherespondentforallegedlycommittingtheoffence 40 referredtoinsection17(1)(a). (c)Ifthememberconcernedisoftheopinionthatthereareinsufficient grounds for arresting the respondent in terms of paragraph (b), [he or she]themembermust[forthwith]immediatelyhandawrittennotice,in theprescribedform,totherespondentwhich— 45
+((b)) by the insertion of the following subsection after subsection (4):
 
-(i) speci(cid:383)es the name, the residential and work address and the occupationorstatusoftherespondent;
+"(4A) (a) If the court is satisfied, from evidence adduced at a hearing in terms of section 6, that the respondent is probably a person contemplated in section 33(1) of the Prevention of and Treatment for Substance Abuse Act, 2008 (Act No. 70 of 2008), the court may order the respondent to appear before a specified magistrate's court having jurisdiction on a specified date and time in connection with an enquiry in terms of section 35 of the Prevention of and Treatment for Substance Abuse Act, 2008.
 
-(ii) callsupontherespondenttoappearbeforeacourt,andonthedate andatthetime,speci(cid:383)edinthenotice,onachargeofcommitting theoffencereferredtoinsection17(1)(a);and 50
+((b)) Where the respondent concerned fails to appear at the place and on the date and at the time referred to in paragraph ((a)) , a magistrate of the relevant court may, at the request of a prosecutor attached to the court, issue a warrant referred to in section 33(3) of the Prevention of and Treatment for Substance Abuse Act, 2008, directing that the respondent concerned must be apprehended and be brought before the magistrate.
 
-(iii) containsacerti(cid:383)catesignedbythememberconcernedtotheeffect that [he or she] the member handed the original notice to the respondentandthat[heorshe]thememberexplainedtheimport thereoftotherespondent.
+((c)) A prosecutor attached to the relevant court must obtain a report referred to in section 33(4) of the Prevention of and Treatment for Substance Abuse Act, 2008.
 
-(d) The member must [forthwith] immediately forward a duplicate 55 originalofanoticereferredtoinparagraph(c)totheclerkofthecourt concerned, and the mere production in the court of such a duplicate original [shall be] is prima facie proof that the original thereof was handedtotherespondentspeci(cid:383)edtherein.
+((d))
 
-This gazette is also available free online at www.gpwonline.co.za (5)Inconsideringwhetherornotthecomplainantissufferingormay suffer [imminent] harm, as contemplated in subsection (4)(b), the memberoftheSouthAfricanPoliceServicemusttakeintoaccount—
+## Section 35
 
-(a) the risk to the safety, health or wellbeing of the complainant or relatedpersonordamageoftheirproperty; 5
+of the Prevention of and Treatment for Substance Abuse Act, 2008, applies, with the necessary changes required by the context, in respect of a respondent who appears before a magistrate, in pursuance of an order made under paragraph ((a)) , as if they were a person brought before the said magistrate in terms of section 33 of that Act and as if the report obtained in terms of paragraph ((c)) were a report obtained in terms of section 33(4) of that Act.
 
-(b) theseriousnessoftheconductcomprisinganallegedbreachofthe protectionorder;[and]
+((e)) A copy of the record of the hearing in terms of section 6, certified or purporting to be certified by the clerk of the court or, in the case where the proceedings were recorded by electronic means, by the person who transcribed the proceedings, as a true copy of such record may, subject to subsection (5) and any direction of the court referred to in paragraph ((a)) , be produced at the said enquiry as evidence.";
 
-(c) thelengthoftimesincetheallegedbreachoccurred;and
+((c)) by the substitution for subsection (5) of the following subsection:
 
-(d) the nature and extent of the harm previously suffered in the domesticrelationshipbythecomplainantorarelatedperson.’’;and 10
+"(5) ((a)) The physical, home, study and work address and contact details of the complainant or related person to whom the protection order relates must be omitted from the protection order, unless the nature of the terms of the order necessitates the inclusion of such [address] particulars.
 
-(c) bythesubstitutionforsubsection(6)ofthefollowingsubsection: ‘‘(6)WheneverawarrantofarrestishandedtoamemberoftheSouth AfricanPoliceServiceintermsofsubsection(4)(a),themembermust informthecomplainantof[hisorher]theirrighttosimultaneouslylay a charge against the respondent, if applicable, and explain to the 15 complainanthowtolaysuchacharge.’’. Substitutionofsection9ofAct116of1998 15.Thefollowingsectionisherebysubstitutedforsection9oftheprincipalAct: ‘‘Seizureof[armsanddangerous]weapons
+((b)) The court may issue any directions to ensure that the complainant's or related person's physical, home, study and work address and contact details [is] are not disclosed in any manner which may endanger the safety, health or wellbeing of the complainant or related person.
 
-9. (1) The court must order a member of the SouthAfrican Police 20 Servicetoseizeany[armordangerous]weaponinthepossessionor underthecontrolofarespondentasspeci(cid:383)edinthatorder,regardlessof the requirements of the respondent’s employment to possess such weapon, if the court is satis(cid:383)ed on the evidence placed before it, includinganyaffidavitssupportinganapplicationreferredtoinsection 25 4(1),that—
+(c) Where the complainant or related person is a child, the physical, home and work addresses of the complainant or related person shall not be disclosed until a children's court inquiry into the matter has been held."; and
 
-(a) therespondenthasthreatenedorexpressedtheintentiontokillor injure [himself or herself or] themselves, any person in [a] the domestic relationship [or], a related person, or any other person, whetherornotbymeansofsuch[armordangerous]weapon;or 30
+(d) by the substitution for subsection (7) of the following subsection:
 
-(b) the possession of such [arm ordangerous] weapon is not in the bestinterestsoftherespondentoranyotherpersoninadomestic relationshiporarelatedperson,asaresultoftherespondent’s—
+"(7) (a) The court may not refuse
 
-(i) stateofmindormentalcondition;
+(i) to issue a protection order; or
 
-(ii) inclinationtoviolence;or 35
+(ii) to impose any condition or make any order which it is competent to impose or make under this section, merely on the grounds that other legal remedies are available to the complainant.
 
-(iii) useofordependenceonintoxicatingliquorordrugs. (2)Any[arm]weaponcontemplatedinparagraph(a)ofthede(cid:383)nition of‘weapon’seizedintermsofsubsection(1)mustbe[handedoverto theholderofanofficeinthe]keptbytheSouthAfricanPoliceService
+(b) If the court is of the opinion that any provision of a protection order deals with a matter that should, in the interests of justice, be dealt with further in terms of any other relevant law, including the Maintenance Act, 1998, the court must order that such a provision [shall] must be in force for such limited period as the court determines, in order to afford the party concerned the opportunity to seek appropriate relief in terms of such law.".
 
-[as contemplated in section 11(2)(b) of theArms andAmmunition 40 Act,1969(Act75of1969),]andthecourtmustdirecttheclerkofthe court to refer a copy of the record of the evidence concerned to the [NationalCommissioneroftheSouthAfricanPoliceService]relevant stationcommanderforconsiderationintermsofsection[11]102ofthe [ArmsandAmmunitionAct,1969]FirearmsControlAct,2000,anda 45 copyoftherecordmustbesubmittedtotheNationalCommissionerof theSouthAfricanPoliceService.
+Amendment of section 8 of Act 116 of 1998
 
-(3)Any [dangerous] weapon contemplated in paragraph (b) of the de(cid:383)nitionof‘weapon’seizedintermsofsubsection(1)—
+## 14. Section 8 of the principal Act is hereby amended
 
-(a) must be given a distinctive identi(cid:383)cation mark and retained in 50 policecustodyforsuchperiodoftimeasthecourtmaydetermine; and
+(a) by the substitution for subsection (1) of the following subsection:
 
-(b) [shall]mayonlybereturnedtotherespondentor,iftherespondent isnottheownerofthe[dangerous]weapon,totheownerthereof, by order of the court and on such conditions as the court may 55 determine:
+"(1) Whenever a court issues a protection order in terms of section 5(2) or 6, the court must make an order
 
-This gazette is also available free online at www.gpwonline.co.za Providedthat—
+(a) authorising the issue of a warrant for the arrest of the respondent, in the prescribed form; and
 
-(i) if,intheopinionofthecourt,thevalueofthe[dangerous]weapon soseizedisbelow[R200]theamountdeterminedbytheMinister intheGazettefromtimetotime;[or]
+(b) suspending the execution of such warrant subject to compliance with any prohibition, condition, obligation or order imposed in terms of section 7.";
 
-(ii) if the return of the [dangerous] weapon has not been ordered 5 within12monthsafterithadbeensoseized;or
+(b) by the substitution for subsections (4) and (5) of the following subsections: "(4) (a) A complainant may hand the warrant of arrest together with an affidavit in the prescribed form, wherein it is stated that the respondent has contravened any prohibition, condition, obligation or order contained in a protection order, to any member of the South African Police Service.
 
-(iii) ifthecourtissatis(cid:383)edthatitisintheinterestofthesafetyofany personconcerned, the court may order that the [dangerous] weapon be forfeited to the State. 10
+(b) If it appears to the member concerned that, subject to subsection (5), there are reasonable grounds to suspect that the complainant is suffering or may suffer [imminent] harm as a result of the alleged breach of the protection order by the respondent, the member must [forthwith] immediately arrest the respondent for allegedly committing the offence referred to in section 17(1)(a).
 
-(4) (a) When a (cid:383)nal protection order has been issued against the respondentintermsofsection6,theclerkofthecourtmustassoonas reasonablypossible,intheprescribedmanner,informtherelevantstation commander and National Commissioner of the South African Police Servicethereof. 15 (b)Therelevantstationcommandermust,onreceiptoftheinformationcontemplatedinparagraph(a)—
+(c) If the member concerned is of the opinion that there are insufficient grounds for arresting the respondent in terms of paragraph (b), [he or she] the member must [forthwith] immediately hand a written notice, in the prescribed form, to the respondent which
 
-(i) determinewhethertherespondentholdsalicence,permit,competency certi(cid:383)cate or other authorisation in terms of the Firearms ControlAct,2000,forany(cid:383)rearm; 20
+(i) specifies the name, the residential and work address and the occupation or status of the respondent;
 
-(ii) in terms of section 102 of the Firearms Control Act, 2000, determinewhetherthepersonisun(cid:383)ttopossessa(cid:383)rearm;and
+(ii) calls upon the respondent to appear before a court, and on the date and at the time, specified in the notice, on a charge of committing the offence referred to in section 17(1)(a); and
 
-(iii) inform the National Commissioner of the South African Police Service of their decision regarding the (cid:383)tness of the person to possessa(cid:383)rearm.’’. 25
+(iii) contains a certificate signed by the member concerned to the effect that [he or she] the member handed the original notice to the respondent and that [he or she] the member explained the import thereof to the respondent.
 
-Amendmentofsection10ofAct116of1998
+(d) The member must [forthwith] immediately forward a duplicate original of a notice referred to in paragraph (c) to the clerk of the court concerned, and the mere production in the court of such a duplicate original [shall be] is prima facie proof that the original thereof was handed to the respondent specified therein.
 
-## 16. Section 10 of the principal Act is hereby amended by the substitution for
+(5) In considering whether or not the complainant is suffering or may suffer [imminent] harm, as contemplated in subsection (4)(b), the member of the South African Police Service must take into account—
 
-subsections(1)and(2)ofthefollowingsubsections: ‘‘(1)(a)Acomplainantorarespondentmay,uponwrittennoticetotheother party and the court concerned, apply for the variation or setting aside of a 30 protectionorderreferredtoinsection6intheprescribedmanner.
+(a) the risk to the safety, health or wellbeing of the complainant or related person or damage of their property;
 
-(b) The other party must, if they oppose the application, within 10 days of thenoticereferredtoinparagraph(a)beingserved,givewrittennoticetotheother party and the court setting out grounds and facts on which the application is opposed. 35
+(b) the seriousness of the conduct comprising an alleged breach of the protection order; [and]
 
-(2)Ifthecourtissatis(cid:383)edthat—
+(c) the length of time since the alleged breach occurred; and
 
-(a) circumstances have changed materially since the granting of the original protectionorder;
+(d) the nature and extent of the harm previously suffered in the domestic relationship by the complainant or a related person.”; and
 
-(b) goodcausehasbeenshownforthevariationorsettingasideoftheprotection order;and 40
+(c) by the substitution for subsection (6) of the following subsection: “(6) Whenever a warrant of arrest is handed to a member of the South African Police Service in terms of subsection (4)(a), the member must inform the complainant of [his or her] their right to simultaneously lay a charge against the respondent, if applicable, and explain to the complainant how to lay such a charge.”.
 
-(c) properservicehasbeeneffectedontherespondent, itmayissueanordertothiseffect:Providedthatthecourt[shall]maynotgrant suchanapplicationtothecomplainantunlessitissatis(cid:383)edthattheapplicationis madefreelyandvoluntarily.’’.
+Substitution of section 9 of Act 116 of 1998
 
-Amendmentofsection11ofAct116of1998 45
+15. The following section is hereby substituted for section 9 of the principal Act:
 
-## 17. Section 11 of the principal Act is hereby amended by the substitution for
+“Seizure of [arms and dangerous] weapons
 
-subsection(2)ofthefollowingsubsection: ‘‘(2)(a)Noperson[shall]maypublishinanymanneranyinformationwhich might,directlyorindirectly,revealtheidentityofanypartytotheproceedings. (b)Thecourt,ifitissatis(cid:383)edthatitisintheinterestsofjustice,maydirectthat 50 any[further]informationrelatingtoproceedingsheldintermsofthisAct[shall] maynotbepublished:Providedthatnodirectionintermsofthissubsectionapplies inrespectofthepublicationofabona�delawreportwhichdoesnotmentionthe namesorrevealtheidentitiesofthepartiestotheproceedingsorofanywitnessat suchproceedings.’’. 55
+9. (1) The court must order a member of the South African Police Service to seize any [arm or dangerous] weapon in the possession or under the control of a respondent as specified in that order, regardless of the requirements of the respondent’s employment to possess such weapon, if the court is satisfied on the evidence placed before it, including any affidavits supporting an application referred to in section 4(1), that—
 
-This gazette is also available free online at www.gpwonline.co.za Amendmentofsection12ofAct116of1998
+(a) the respondent has threatened or expressed the intention to kill or injure [himself or herself or] themselves, any person in [a] the domestic relationship [or], a related person, or any other person, whether or not by means of such [arm or dangerous] weapon; or
 
-## 18. Section 12 of the principal Act is hereby amended by the substitution for
+(b) the possession of such [arm or dangerous] weapon is not in the best interests of the respondent or any other person in a domestic relationship or a related person, as a result of the respondent’s—
 
-subsections(1)and(2)ofthefollowingsubsections: ‘‘(1)Anycourtwithintheareainwhich—
+(i) state of mind or mental condition; (ii) inclination to violence; or (iii) use of or dependence on intoxicating liquor or drugs.
 
-(a) the complainant permanently or temporarily resides, studies, carries on 5 businessorisemployed;
+(2) Any [arm] weapon contemplated in paragraph (a) of the definition of ‘weapon’ seized in terms of subsection (1) must be [handed over to the holder of an office in the] kept by the South African Police Service [as contemplated in section 11(2)(b) of the Arms and Ammunition Act, 1969 (Act 75 of 1969)], and the court must direct the clerk of the court to refer a copy of the record of the evidence concerned to the [National Commissioner of the South African Police Service] relevant station commander for consideration in terms of section [11] 102 of the [Arms and Ammunition Act, 1969] Firearms Control Act, 2000, and a copy of the record must be submitted to the National Commissioner of the South African Police Service.
 
-(b) the respondent permanently or temporarily resides, studies, carries on businessorisemployed;or
+(3) Any [dangerous] weapon contemplated in paragraph (b) of the definition of ‘weapon’ seized in terms of subsection (1)—
 
-(c) thecauseofactionarose, hasjurisdictiontograntaprotectionorderascontemplatedinthisAct. 10 (2)Nospeci(cid:383)cminimumperiodisrequiredinrelationtosubsection(1)(a)or (b).’’.
+(a) must be given a distinctive identification mark and retained in police custody for such period of time as the court may determine; and
 
-Amendmentofsection13ofAct116of1998
+(b) [shall] may only be returned to the respondent or, if the respondent is not the owner of the [dangerous] weapon, to the owner thereof, by order of the court and on such conditions as the court may determine:
 
-## 19. Section 13 of the principal Act is hereby amended by the substitution for
+Provided that
 
-subsection(1)ofthefollowingsubsection: 15
+(i) if, in the opinion of the court, the value of the [dangerous] weapon so seized is below [R200] the amount determined by the Minister in the Gazette from time to time; [or] (ii) if the return of the [dangerous] weapon has not been ordered within 12 months after it had been so seized; or (iii) if the court is satisfied that it is in the interest of the safety of any person concerned, the court may order that the [dangerous] weapon be forfeited to the State.
 
-‘‘(1) (a) Service of any document in terms of this Act must [forthwith] be effected immediately on the person affected by it at their residence or place of business,employmentorstudyintheprescribedmannerbytheclerkofthecourt, thesherifforapeaceofficer[,orasthecourtmaydirect]. (b)Wherethecomplainantandrespondentsharethesameresidence,theservice 20 ofdocuments—
+(4) (a) When a final protection order has been issued against the respondent in terms of section 6, the clerk of the court must as soon as reasonably possible, in the prescribed manner, inform the relevant station commander and National Commissioner of the South African Police Service thereof.
 
-(i) referredtoinsections5(3)(a)or(4)and6(5)(a),mustbeeffectedbyhand ontherespondentpersonally;and
+(b) The relevant station commander must, on receipt of the information contemplated in paragraph (a)
 
-(ii) referredtoinsections5(7)(c)and6(5)(b),mustbeeffectedbyhandonthe complainantpersonally. 25 (c)Ifthecourtissatis(cid:383)edthatserviceofanydocumentcannotbeeffectedinthe prescribedmanner,thecourtmaymakeanorderallowingservicetobeeffectedin theformormannerspeci(cid:383)edinthatorder.’’. Substitutionofsection15ofAct116of1998 20.Thefollowingsectionisherebysubstitutedforsection15oftheprincipalAct: 30 ‘‘[Costs]Ordersastocostsofserviceanddirections
+(i) determine whether the respondent holds a licence, permit, competency certificate or other authorisation in terms of the Firearms Control Act, 2000, for any firearm;
 
-15. (1) The court may [only], having regard to the conduct of the partiesasfarasitmayberelevant,makeanorderastocostsagainstany partyifitissatis(cid:383)edthatsuchpartyhasactedfrivolously,vexatiouslyor unreasonably. 35
+(ii) in terms of section 102 of the Firearms Control Act, 2000, determine whether the person is unfit to possess a firearm; and
 
-(2) Notwithstanding subsection (1), the court must where a (cid:383)nal protectionorderisissuedintermsofsection6,makeanorderastocosts againsttherespondentinrespectofthe—
+(iii) inform the National Commissioner of the South African Police Service of their decision regarding the fitness of the person to possess a firearm."
 
-(a) serviceofanyprocessordocuments;
+Service of their decision regarding the fitness of the person to possess a firearm."
 
-(b) obtainingofinformationascontemplatedinsection5B(1)(b); 40
+Amendment of section 10 of Act 116 of 1998
 
-(c) providingoftheinformationreferredtoinsection5B(6);or
+## 16. Section 10
 
-(d) removal of, or disabling of access to, electronic communication contemplatedinsection5B(7).’’.
+of the principal Act is hereby amended by the substitution for subsections (1) and (2) of the following subsections:
 
-Substitutionofsection16ofAct116of1998 21.Thefollowingsectionisherebysubstitutedforsection16oftheprincipalAct: 45 ‘‘Appealandreview 16.Theprovisionsinrespectofappealandreviewcontemplatedinthe Magistrates’CourtsAct, 1944 [(Act 32 of 1944)], and the [Supreme CourtAct,1959(Act59of1959)]SuperiorCourtsAct,2013(ActNo. 10of2013),applytoanyproceedingsintermsofthisAct.’’. 50
+"(1) (a) A complainant or a respondent may, upon written notice to the other party and the court concerned, apply for the variation or setting aside of a protection order referred to in section 6 in the prescribed manner.
 
-This gazette is also available free online at www.gpwonline.co.za Amendmentofsection17ofAct116of1998 22.Thefollowingsectionisherebysubstitutedforsection17oftheprincipalAct: ‘‘Offences
+(b) The other party must, if they oppose the application, within 10 days of the notice referred to in paragraph (a) being served, give written notice to the other party and the court setting out grounds and facts on which the application is opposed.
 
-17.(1)Notwithstandingtheprovisionsofanyotherlaw,anyperson who— 5
+(2) If the court is satisfied that (a) circumstances have changed materially since the granting of the original protection order;
 
-(a) contravenesanyprohibition,condition,obligationororderimposed intermsofsection7;
+(b) good cause has been shown for the variation or setting aside of the protection order; and
 
-(b) contravenestheprovisionsofsection11(2)(a);
+(c) proper service has been effected on the respondent, it may issue an order to this effect: Provided that the court [shall] may not grant such an application to the complainant unless it is satisfied that the application is made freely and voluntarily."
 
-(c) fails to comply with any direction in terms of the provisions of
+it may issue an order to this effect: Provided that the court [shall] may not grant such an application to the complainant unless it is satisfied that the application is made freely and voluntarily."
 
-## section11(2)(b);or 10
+Amendment of section 11 of Act 116 of 1998
 
-(d) inanaffidavitreferredtoinsection8(4)(a),wilfullymakesafalse statementinamaterialrespect, isguiltyofanoffenceandliableonconviction—
+## 17. Section 11
 
-(i) inthecaseofanoffencereferredtoinparagraph(a)— (aa)ifitisa(cid:383)rstconviction,toa(cid:383)neorimprisonmentforaperiod 15 not exceeding (cid:383)ve years or to both such (cid:383)ne and such imprisonment[,];or (bb)if it is a second or subsequent conviction, to a (cid:383)ne or imprisonmentforaperiodnotexceeding10years;and
+of the principal Act is hereby amended by the substitution for subsection (2) of the following subsection:
 
-(ii) in the case of an offence contemplated in paragraph (b), (c), or 20 (d)— (aa)ifitisa(cid:383)rstconviction,toa(cid:383)neorimprisonmentforaperiod not exceeding two years or to both such (cid:383)ne and such imprisonment[.];or (bb)if it is a second or subsequent conviction, to a (cid:383)ne or 25 imprisonmentforaperiodnotexceedingfouryearsortoboth such(cid:383)neandsuchimprisonment. (2)Anypersonwhoisconvictedofanoffencereferredtoinsection 5A(3),isliableonconvictiontoa(cid:383)neorimprisonmentforaperiodnot exceedingsixmonthsortobothsuch(cid:383)neandsuchimprisonment. 30 (3)Anyelectroniccommunicationsserviceprovideroremployeeof anelectroniccommunicationsserviceprovider,whoisconvictedofan offence referred to in section 5B(11)(a), (b), (c) or (d), is liable on conviction,inthecaseof—
+"(2) (a) No person [shall] may publish in any manner any information which might, directly or indirectly, reveal the identity of any party to the proceedings.
 
-(a) an electronic communications service provider, to a (cid:383)ne not 35 exceedingR10000;or
+(b) The court, if it is satisfied that it is in the interests of justice, may direct that any [further] information relating to proceedings held in terms of this Act [shall]
 
-(b) anemployeeofanelectroniccommunicationsserviceprovider,toa (cid:383)neorimprisonmentforaperiodnotexceedingsixmonthsorto botha(cid:383)neandsuchimprisonment.
+may not be published: Provided that no direction in terms of this subsection applies in respect of the publication of a bona fide law report which does not mention the names or reveal the identities of the parties to the proceedings or of any witness at such proceedings."
 
-(4) A person who is convicted of an offence referred to in section 40 2B(4),isliableonconvictiontoa(cid:383)neortoimprisonmentforaperiodnot exceedingthreemonthsortobotha(cid:383)neandsuchimprisonment.’’. Amendmentofsection18ofAct116of1998,asamendedbysection36ofAct1of 23.Section18oftheprincipalActisherebyamended— 45
+in respect of the publication of a bona fide law report which does not mention the names or reveal the identities of the parties to the proceedings or of any witness at such proceedings."
 
-(a) bythesubstitutionforsubsections(1)and(2)ofthefollowingsubsections: ‘‘(1)Noprosecutor[shall]may—
+Amendment of section 12 of Act 116 of 1998
 
-(a) refusetoinstituteaprosecution;or
+## 18. Section 12
 
-(b) withdrawacharge, in respect of a contravention of section 17(1)(a) or in respect of any 50 offenceagainstapersoninadomesticrelationship—
+of the principal Act is hereby amended by the substitution for subsections (1) and (2) of the following subsections:
 
-(i) involving the in(cid:384)iction of grievous bodily harm or a dangerous woundagainstthecomplainantorarelatedperson;or
+"(1) Any court within the area in which(a) the complainant permanently or temporarily resides, studies, carries on business or is employed;(b) the respondent permanently or temporarily resides, studies, carries on business or is employed; or(c) the cause of action arose, has jurisdiction to grant a protection order as contemplated in this Act.(2) No specific minimum period is required in relation to subsection (1)(a) or(b)."
 
-This gazette is also available free online at www.gpwonline.co.za
+Amendment of section 13 of Act 116 of 1998
 
-(ii) where the complainant or a related person is threatened with a weapon, unless[heorshehasbeen]authorisedthereto,whetheringeneralorin anyspeci(cid:383)ccase,byaDirectorofPublicProsecutionsascontemplated insection13(1)(a)oftheNationalProsecutingAuthorityAct,1998(Act 5
+## 19. Section 13
 
-No. 32 of 1998), or a senior member of the prosecuting authority designatedtheretoinwritingbysuchaDirector. (2)TheNationalDirectorofPublicProsecutionsreferredtoinsection 10oftheNationalProsecutingAuthorityAct,1998,inconsultationwith the Minister [of Justice] and after consultation with the Directors of 10 PublicProsecutions,mustdetermineprosecutionpolicyandissuepolicy directives regarding any offence arising from an incident of domestic violence.’’;and
+of the principal Act is hereby amended by the substitution for subsection (1) of the following subsection:
 
-(b) by the substitution for paragraph (a) of subsection (4) of the following paragraph: 15 ‘‘(a) Failure by a member of the South African Police Service to complywithanobligationimposedintermsofthisActorthenational instructions referred to in subsection (3), constitutes misconduct as contemplated in the South African Police Service Act, 1995, and the Secretariat,establishedintermsofsection4(1)oftheCivilianSecretariat 20 for Police Service Act, [2010] 2011 (Act No. 2 of 2011), must [forthwith]beinformedimmediatelyofanysuchfailurereportedtothe SouthAfricanPoliceService.’’.
+"(1) (a) Service of any document in terms of this Act must [forthwith] be effected immediately on the person affected by it at their residence or place of business, employment or study in the prescribed manner by the clerk of the court, the sheriff or a peace officer, or as the court may direct].
 
-Insertionofsections18Aand18BinAct116of1998 24.ThefollowingsectionsareherebyinsertedintheprincipalActaftersection18: 25 ‘‘Directivesforclerksofcourt 18A.(1)TheDirector-Generalmustissuedirectiveswithwhichclerks ofthecourtmustcomplyintheexecutionoftheirfunctionsintermsof thisAct,andanydirectivessoissuedmustbepublishedintheGazette.
+(b) Where the complainant and respondent share the same residence, the service of documents
 
-(2) The Minister must submit any directives issued in terms of 30 subsection(1)toParliamentbeforethosedirectivestakeeffect. (3)Thedirectivesreferredtointhissectionmustensurethatadequate disciplinarystepswillbetakenagainstaclerkofthecourtwhofailsto complywithanydirective.
+(i) referred to in sections 5(3)(a) or (4) and 6(5)(a), must be effected by hand on the respondent personally; and
 
-(4) Any directive issued under this section may be amended or 35 withdrawninlikemanner.
+(ii) referred to in sections 5(7)(c) and 6(5)(b), must be effected by hand on the complainant personally.
 
-Directives by Departments of Health, Social Development, Basic
+(c) If the court is satisfied that service of any document cannot be effected in the prescribed manner, the court may make an order allowing service to be effected in the form or manner specified in that order.".
 
-Education, Higher Education and Training and Communications andDigitalTechnologies
+Substitution of section 15 of Act 116 of 1998
 
-18B. (1)The Directors-General: Health, Social Development, Basic 40 Education, Higher Education and Training and Communications and DigitalTechnologiesmust—
+20. The following section is hereby substituted for section 15 of the principal Act:
 
-(a) in consultation with the Cabinet members responsible for health, socialdevelopment,basiceducation,highereducation,scienceand innovation, police and communications and digital technologies; 45 and
+"[Costs] Orders as to costs of service and directions
 
-(b) after consultation with the Director-General, National Director of Public Prosecutions and National Commissioner of the South AfricanPoliceService, publishintheGazettedirectivesregardingmatterswhicharereasonably 50 necessaryorexpedienttobeprovidedforandwhicharetobefollowed byfunctionariesandotherrelevantpersonswhendealingwithincidents ofdomesticviolence,inordertoachievetheobjectsofthisAct.
+15. (1) The court may [only], having regard to the conduct of the parties as far as it may be relevant, make an order as to costs against any party if it is satisfied that such party has acted frivolously, vexatiously or unreasonably.
 
-This gazette is also available free online at www.gpwonline.co.za
+(2) Notwithstanding subsection (1), the court must where a final protection order is issued in terms of section 6, make an order as to costs against the respondent in respect of the
 
-(2) Without limiting the scope of the directives contemplated in subsection(1),thedirectivesmustprovidefor—
+(a) service of any process or documents;
 
-(a) servicestobeprovidedtoacomplainantwhoisachild,aperson withadisabilityoranolderperson;
+(b) obtaining of information as contemplated in section 5B(1)(b);
 
-(b) the manner in which a functionary must deal with a complainant 5 whoisachild,apersonwithadisabilityoranolderperson,inorder toprotectthemagainstfurtheractsofdomesticviolence;
+(c) providing of the information referred to in section 5B(6); or
 
-(c) servicestobeprovidedtoacomplainantwhoisanadultperson;
+(d) removal of, or disabling of access to, electronic communication contemplated in section 5B(7).".
 
-(d) theassistancethatamemberoftheSouthAfricanPoliceServiceor a peace officer who attends a scene of an incident of domestic 10 violencemustprovidetoacomplainantandaffectedchildren;
+Substitution of section 16 of Act 116 of 1998
 
-(e) a public education and communication initiative to educate the publicontheprovisionsofthisAct,theobligationsoftherelevant functionaries, including the South African Police Services, in respect of domestic violence incidents and institutions where 15 complaintsmaybelodgedagainstafunctionaryoramemberofthe SouthAfricanPoliceServiceorapeaceofficer;
+21. The following section is hereby substituted for section 16 of the principal Act:
 
-(f) thedesignationofaccreditedshelters;
+"Appeal and review
 
-(g) standardsandminimumconditionsfortheprovisionofservicesin accreditedshelters;and 20
+16. The provisions in respect of appeal and review contemplated in the Magistrates' Courts Act, 1944 [(Act 32 of 1944)], and the [Supreme Court Act, 1959 (Act 59 of 1959)] Superior Courts Act, 2013 (Act No. 10 of 2013), apply to any proceedings in terms of this Act.".
 
-(h) themannerinwhichariskassessmentmustbeconductedinrespect of a complainant to provide or refer the complainant for further services.
+Amendment of section 17 of Act 116 of 1998
 
-(3)Thedirectivesreferredtointhissectionmustensurethatadequate disciplinarystepsaretakenagainstafunctionaryorpersonwhofailsto 25 complywithanydirective. (4)Anydirectivesissuedintermsofsubsection(1)mustbesubmitted toParliamentbeforethosedirectivestakeeffect.’’. Substitutionofsection19ofAct116of1998 25.Thefollowingsectionisherebysubstitutedforsection19oftheprincipalAct: 30 ‘‘Regulations
+22. The following section is hereby substituted for section 17 of the principal Act:
 
-19.(1)TheMinister[ofJustice]maymakeregulationsregarding—
+"Offences
 
-(a) anyformrequiredtobeprescribedintermsofthisAct;
+17. (1) Notwithstanding the provisions of any other law, any person who— (a) contravenes any prohibition, condition, obligation or order imposed in terms of section 7;
 
-[(b) anymatterrequiredtobeprescribedintermsofthisAct;and
+(b) contravenes the provisions of section 11(2)(a);
 
-(c) any other matter which the Minister deems necessary or 35 expedienttobeprescribedinordertoachievetheobjectsofthis
+(c) fails to comply with any direction in terms of the provisions of section 11(2)(b); or
 
-Act.
+(d) in an affidavit referred to in section 8(4)(a), wilfully makes a false statement in a material respect, is guilty of an offence and liable on conviction
 
-(2)Anyregulationmadeundersubsection(1)—
+(i) in the case of an offence referred to in paragraph (a) (aa) if it is a first conviction, to a fine or imprisonment for a period not exceeding five years or to both such fine and such imprisonment.[]; or (bb) if it is a second or subsequent conviction, to a fine or imprisonment for a period not exceeding 10 years; and
 
-(a) mustbesubmittedtoParliamentpriortopublicationthereofin theGazette; 40
+(ii) in the case of an offence contemplated in paragraph (b), (c), or
 
-(b) whichmayresultinexpenditurefortheState,mustbemadein consultationwiththeMinisterofFinance;and
+(d) (aa) if it is a first conviction, to a fine or imprisonment for a period not exceeding two years or to both such fine and such imprisonment.[]; or
 
-(c) may provide that any person who contravenes a provision thereoforfailstocomplytherewithshallbeguiltyofanoffence andonconvictionbeliabletoa(cid:383)neortoimprisonmentfora 45 periodnotexceedingoneyear.]
+(bb) if it is a second or subsequent conviction, to a fine or imprisonment for a period not exceeding four years or to both such fine and such imprisonment.
 
-(b) (cid:383)nancialassistancetobeprovidedbytheState—
+(2) Any person who is convicted of an offence referred to in section 5A(3), is liable on conviction to a fine or imprisonment for a period not exceeding six months or to both such fine and such imprisonment.
 
-(i) toacomplainantorrespondentwhodoesnothavethemeans topayforfeesofanyserviceintermsofthisAct;and
+(3) Any electronic communications service provider or employee of an electronic communications service provider, who is convicted of an offence referred to in section 5B(11)(a), (b), (c) or (d), is liable on conviction, in the case of—
 
-(ii) toawitnesswhoattendsanyproceedingsintermsofthisAct; 50
+(a) an electronic communications service provider, to a fine not exceeding R10 000; or
 
-(c) the granting of legal aid at State expense in appropriate cases in consultation with Legal Aid South Africa to the complainant, respondent,apersonwithadisability,anolderpersonorachildto
+(b) an employee of an electronic communications service provider, to a fine or imprisonment for a period not exceeding six months or to both a fine and such imprisonment.
 
-This gazette is also available free online at www.gpwonline.co.za assistthemwithanapplicationforaprotectionorderintermsofthis
+(4) A person who is convicted of an offence referred to in section 2B(4), is liable on conviction to a fine or imprisonment for a period not exceeding three months or to both a fine and such imprisonment.".
 
-Act;
+Amendment of section 18 of Act 116 of 1998, as amended by section 36 of Act 1 of 2011
 
-(d) anymatterrequiredtobeprescribedintermsofthisAct;and
+## 23. Section 18 of the principal Act is hereby amended— 45
 
-(e) anyothermatterwhichtheMinisterdeemsnecessaryorexpedient toprescribeinordertoachievetheobjectsofthisAct. 5 (2)Anyregulationmadeundersubsection(1)—
+(a) by the substitution for subsections (1) and (2) of the following subsections:
 
-(a) mustbesubmittedtoParliamentpriortopublicationthereofinthe
+"(1) No prosecutor [shall] may— (a) refuse to institute a prosecution; or (b) withdraw a charge, in respect of a contravention of section 17(1)(a) or in respect of any offence against a person in a domestic relationship— (i) involving the infliction of grievous bodily harm or a dangerous wound against the complainant or a related person; or
 
-Gazette;
+(ii) where the complainant or a related person is threatened with a weapon, unless [he or she has been] authorised thereto, whether in general or in any specific case, by a Director of Public Prosecutions as contemplated in section 13(1)(a) of the National Prosecuting Authority Act, 1998 (Act No. 32 of 1998), or a senior member of the prosecuting authority designated thereto in writing by such a Director.
 
-(b) which may result in expenditure for the State, must be made in consultationwiththeCabinetmemberresponsiblefor(cid:383)nance;and 10
+(2) The National Director of Public Prosecutions referred to in section 10 of the National Prosecuting Authority Act, 1998, in consultation with the Minister [of Justice] and after consultation with the Directors of Public Prosecutions, must determine prosecution policy and issue policy directives regarding any offence arising from an incident of domestic violence."; and
 
-(c) mayprovidethatanypersonwhocontravenesaprovisionthereofor failstocomplytherewithisguiltyofanoffenceandonconvictionis liabletoa(cid:383)neortoimprisonmentforaperiodnotexceedingone year.’’.
+(b) by the substitution for paragraph (a) of subsection (4) of the following paragraph: 15 "(a) Failure by a member of the South African Police Service to comply with an obligation imposed in terms of this Act or the national instructions referred to in subsection (3), constitutes misconduct as contemplated in the South African Police Service Act, 1995, and the Secretariat, established in terms of section 4(1) of the Civilian Secretariat for Police Service Act, [2010] 2011 (Act No. 2 of 2011), must [forthwith] be informed immediately of any such failure reported to the South African Police Service.".
 
-Insertionofsection19AinAct116of1998 15 26.ThefollowingsectionisherebyinsertedintheprincipalActaftersection19: ‘‘Periodwithinwhichdirectivesandregulationsmustbesubmitted toParliament
+Insertion of sections 18A and 18B in Act 116 of 1998
 
-19A.(1)(a)Thedirectivesreferredtoinsections18Aand18Bmustbe submittedtoParliamentwithin12monthsfromthedateofassentofthe 20 DomesticViolenceAmendmentAct,2021.
+24. The following sections are hereby inserted in the principal Act after section 18: 25
 
-(b) A Director-General who is in terms of section 18A or 18B, responsiblefortheissuingofdirectivesmust,intheeventofafailureto submitthedirectivestoParliament,within12monthsfromthedateof assent of the Domestic Violence Amendment Act, 2021, report such 25 failureandthereasonsforsuchfailuretoParliamentbeforetheendofthe month following upon the month during which the 12-month period expiresandthereafteratsuchintervalsasParliamentmaydetermine. (c)Thefailuretosubmitthedirectivesreferredtoinparagraph(a)to
+"Directives for clerks of court
 
-Parliament within 12 months from the date of assent of the Domestic 30 ViolenceAmendmentAct,2021,doesnotaffectthevalidityofanysuch directivesthataresubmittedtoParliamentaftertheexpirationofthesaid periodandthereafterissued. (2)(a)TheMinistermust,intermsofsection19(2)submitregulations thatarenecessaryorrequiredtobemadefortheproperimplementation 35 andadministrationofthisActtoParliamentwithin12monthsfromthe dateofassentoftheDomesticViolenceAmendmentAct,2021.
+18A. (1) The Director-General must issue directives with which clerks of the court must comply in the execution of their functions in terms of this Act, and any directives so issued must be published in the Gazette. (2) The Minister must submit any directives issued in terms of subsection (1) to Parliament before those directives take effect. (3) The directives referred to in this section must ensure that adequate disciplinary steps will be taken against a clerk of the court who fails to comply with any directive. (4) Any directive issued under this section may be amended or withdrawn in like manner.
 
-(b) The Minister must, in the event of a failure to submit the regulationsreferredtoinparagraph(a)toParliament,within12months fromthedateofassentoftheDomesticViolenceAmendmentAct,2021, 40 reportsuchfailureandthereasonsforsuchfailuretoParliamentbefore the end of the month following upon the month during which the 12-monthperiodexpiresandthereafteratsuchintervalsasParliament maydetermine. (c)Thefailuretosubmittheregulationsreferredtoinparagraph(a)to 45 Parliament within 12 months from the date of assent of the Domestic ViolenceAmendmentAct,2021,doesnotaffectthevalidityofanysuch regulations that are submitted to Parliament after the expiration of the saidperiodandmadethereafter.’’.
+Directives by Departments of Health, Social Development, Basic Education, Higher Education and Training and Communications and Digital Technologies
 
-This gazette is also available free online at www.gpwonline.co.za Substitutionofsection20ofAct116of1998 27.Thefollowingsectionisherebysubstitutedforsection20oftheprincipalAct: ‘‘Amendmentoflaws
+18B. (1) The Directors-General: Health, Social Development, Basic Education, Higher Education and Training and Communications and Digital Technologies must
 
-20. The laws mentioned in the Schedule are amended to the extent indicatedinthethirdcolumnoftheSchedule.’’. 5
+(a) in consultation with the Cabinet members responsible for health, social development, basic education, higher education, science and innovation, police and communications and digital technologies; and
 
-Shorttitleandcommencement 28.(1)ThisActiscalledtheDomesticViolenceAmendmentAct,2021,andcomes, subjecttosubsection(2),intooperationonadate(cid:383)xedbythePresidentbyproclamation intheGazette. (2)Section19AcomesintooperationonthedateofpublicationofthisAct. 10
+(b) after consultation with the Director-General, National Director of Public Prosecutions and National Commissioner of the South African Police Service, publish in the Gazette directives regarding matters which are reasonably necessary or expedient to be provided for and which are to be followed by functionaries and other relevant persons when dealing with incidents of domestic violence, in order to achieve the objects of this Act.
 
-This gazette is also available free online at www.gpwonline.co.za
+(2) Without limiting the scope of the directives contemplated in subsection (1), the directives must provide for—
+
+(a) services to be provided to a complainant who is a child, a person with a disability or an older person;
+
+(b) the manner in which a functionary must deal with a complainant who is a child, a person with a disability or an older person, in order to protect them against further acts of domestic violence;
+
+(c) services to be provided to a complainant who is an adult person;
+
+(d) the assistance that a member of the South African Police Service or a peace officer who attends a scene of an incident of domestic violence must provide to a complainant and affected children;
+
+(e) a public education and communication initiative to educate the public on the provisions of this Act, the obligations of the relevant functionaries, including the South African Police Services, in respect of domestic violence incidents and institutions where complaints may be lodged against a functionary or a member of the South African Police Service or a peace officer;
+
+(f) the designation of accredited shelters;
+
+(g) standards and minimum conditions for the provision of services in accredited shelters; and
+
+(h) the manner in which a risk assessment must be conducted in respect of a complainant to provide or refer the complainant for further services.
+
+(i) the designation of accredited shelters;
+
+(g) standards and minimum conditions for the provision of services in accredited shelters; and
+
+(h) the manner in which a risk assessment must be conducted in respect of a complainant to provide or refer the complainant for further services.
+
+(3) The directives referred to in this section must ensure that adequate disciplinary steps are taken against a functionary or person who fails to comply with any directive.
+
+(4) Any directives issued in terms of subsection (1) must be submitted to Parliament before those directives take effect.".
+
+Substitution of section 19 of Act 116 of 1998
+
+25. The following section is hereby substituted for section 19 of the principal Act:
+
+"Regulations
+
+19. (1) The Minister [of Justice] may make regulations regarding—
+
+(a) any form required to be prescribed in terms of this Act;
+
+[(b) any matter required to be prescribed in terms of this Act; and
+
+(c) any other matter which the Minister deems necessary or expedient to be prescribed in order to achieve the objects of this Act.
+
+(2) Any regulation made under subsection (1)—
+
+(a) must be submitted to Parliament prior to publication thereof in the Gazette;
+
+(b) which may result in expenditure for the State, must be made in consultation with the Minister of Finance; and
+
+(c) may provide that any person who contravenes a provision thereof or fails to comply therewith shall be guilty of an offence and on conviction be liable to a fine or to imprisonment for a period not exceeding one year.]
+
+(b) financial assistance to be provided by the State—
+
+(i) to a complainant or respondent who does not have the means to pay for fees of any service in terms of this Act; and (ii) to a witness who attends any proceedings in terms of this Act;
+
+(c) the granting of legal aid at State expense in appropriate cases in consultation with Legal Aid South Africa to the complainant, respondent, a person with a disability, an older person or a child to assist them with an application for a protection order in terms of this Act;
+
+(d) any matter required to be prescribed in terms of this Act; and
+
+(e) any other matter which the Minister deems necessary or expedient to prescribe in order to achieve the objects of this Act.
+
+(2) Any regulation made under subsection
+
+(1)
+
+(a) must be submitted to Parliament prior to publication thereof in the Gazette;
+
+(b) which may result in expenditure for the State, must be made in consultation with the Cabinet member responsible for finance; and
+
+(c) may provide that any person who contravenes a provision thereof or fails to comply therewith is guilty of an offence and on conviction is liable to a fine or to imprisonment for a period not exceeding one year."
+
+year."
+
+Insertion of section 19A in Act 116 of 1998
+
+26. The following section is hereby inserted in the principal Act after section 19:
+
+"Period within which directives and regulations must be submitted to Parliament
+
+19A. (1) (a) The directives referred to in sections 18A and 18B must be submitted to Parliament within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021.
+
+(b) A Director-General who is in terms of section 18A or 18B, responsible for the issuing of directives must, in the event of a failure to submit the directives to Parliament, within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021, report such failure and the reasons for such failure to Parliament before the end of the month following upon the month during which the 12-month period expires and thereafter at such intervals as Parliament may determine.
+
+(c) The failure to submit the directives referred to in paragraph (a) to Parliament within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021, does not affect the validity of any such directives that are submitted to Parliament after the expiration of the said period and thereafter issued.
+
+(2) (a) The Minister must, in terms of section 19(2) submit regulations that are necessary or required to be made for the proper implementation and administration of this Act to Parliament within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021.
+
+(b) The Minister must, in the event of a failure to submit the regulations referred to in paragraph (a) to Parliament, within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021, report such failure and the reasons for such failure to Parliament before the end of the month following upon the month during which the 12-month period expires and thereafter at such intervals as Parliament may determine.
+
+(c) The failure to submit the regulations referred to in paragraph (a) to Parliament within 12 months from the date of assent of the Domestic Violence Amendment Act, 2021, does not affect the validity of any such regulations that are submitted to Parliament after the expiration of the said period and made thereafter."
+
+Substitution of section 20 of Act 116 of 1998
+
+27. The following section is hereby substituted for section 20 of the principal Act:
+
+"Amendment of laws
+
+20. The laws mentioned in the Schedule are amended to the extent indicated in the third column of the Schedule.".
+
+Short title and commencement
+
+28. (1) This Act is called the Domestic Violence Amendment Act, 2021, and comes, subject to subsection (2), into operation on a date fixed by the President by proclamation in the Gazette.
+
+## (2) Section 19A comes into operation on the date of publication of this Act.
 
 SCHEDULE
 
-LAWSAMENDED
+LAWS AMENDED
 
-(Section20)
+(Section 20)
 
-No.andyearof Shorttitle Extentofrepealoramendment law
+No. and year of law Short title Extent of repeal or amendment
 
-ActNo.51of Criminal Section40oftheCriminalProcedureAct,1977,ishereby
+Act No. 51 of
 
-1977 ProcedureAct, amendedbythesubstitutioninsubsection(1)forparagraph(q) 1977 ofthefollowingparagraph: ‘‘(q) whoisreasonablysuspectedofhavingcommittedan actofdomesticviolence,ascontemplatedinsection1 oftheDomesticViolenceAct,1998andwhichconstitutesanoffencein[respectofwhichviolenceisan element]termsofanylaw.’’.
+1977 Criminal
 
-ActNo.60of FirearmsControl Schedule2totheFirearmsControlAct,2000,isherebyamended 2000 Act,2000 bythesubstitutionforparagraph(e)ofItem7ofthefollowing paragraph: ‘‘(e)intermsof[section18(1)(a)of]theDomesticViolence Act,1998(ActNo.116of1998)ortheProtectionfrom HarassmentAct,2011(ActNo.17of2011).’’.
+Procedure Act,
 
-ActNo.17of Protectionfrom TheProtectionfromHarassmentAct,2011,isherebyamended— 2011 HarassmentAct, (a) bythesubstitutionforsubsection(2)ofsection1ofthefol- 2011 lowingsubsection:
+## Section 40 of the Criminal Procedure Act, 1977, is hereby
 
-‘‘(2)ThisActdoesnotpreventapersonwhomayapply forreliefagainstharassment[orstalking]intermsofthe DomesticViolenceAct,1998(ActNo.116of1998),from applyingforreliefintermsofthisAct.’’;and
+amended by the substitution in subsection (1) for paragraph (q) of the following paragraph: “(q) who is reasonably suspected of having committed an act of domestic violence, as contemplated in section 1 of the Domestic Violence Act, 1998 and which consti-tutes an offence in [respect of which 'violence is an element'] terms of any law.".
 
-(b) bythesubstitutioninsubsection(5)ofsection10forparagraph(a)ofthefollowingparagraph: ‘‘(a)Providedthatthecomplainantisnotinpossessionof ornotintheprocessofapplyingforaprotectionorder againstharassment[orstalking]asprovidedforintheDomesticViolenceAct,1998(ActNo.116of1998),thecourt maynotrefuse—
+Act No. 60 of
 
-(i) toissueaprotectionorder;or
+2000 Firearms Control
 
-(ii) toimposeanyconditionormakeanyorder, whichitiscompetenttoimposeormakeunderthissection, merelyonthegroundsthatotherlegalremediesareavailabletothecomplainant.’’.
+Act, 2000 Schedule 2 to the Firearms Control Act, 2000, is hereby amended by the substitution for paragraph (e) of Item 7 of the following paragraph: “(e) in terms of [section 18(1)(a) of] the Domestic Violence Act, 1998 (Act No. 116 of 1998) or the Protection from Harassment Act, 2011 (Act No. 17 of 2011).".
 
-ActNo.10of SuperiorCourts TheSuperiorCourtsAct,2013,isherebyamendedbythesubsti- 2013 Act,2013 tutionforsubsection(1)ofsection47ofthefollowingsubsection:
+Act No. 17 of
 
-‘‘(1)[Notwithstandinganyotherlaw]Exceptforan applicationmadeintermsoftheDomesticViolenceAct, 1998(ActNo.116of1998),nocivilproceedingsbywayof summonsornoticeofmotionmaybeinstitutedagainstany judgeofaSuperiorCourt,andnosubpoenainrespectof civilproceedingsmaybeservedonanyjudgeofaSuperior Court,exceptwiththeconsentoftheheadofthatcourtor, inthecaseofaheadofcourtortheChiefJustice,withthe consentoftheChiefJusticeorthePresidentoftheSupreme CourtofAppeal,asthecasemaybe.’’.
+2011 Protection from
 
-This gazette is also available free online at www.gpwonline.co.za
+Harassment Act, 2011 The Protection from Harassment Act, 2011, is hereby amended-
+
+(a) by the substitution for subsection (2) of section 1 of the fol-lowing subsection:
+
+“(2) This Act does not prevent a person who may apply for relief against harassment [or stalking] in terms of the
+
+Domestic Violence Act, 1998 (Act No. 116 of 1998), from applying for relief in terms of this Act.;" and
+
+(b) by the substitution in subsection (5) of section 10 for para-graph (a) of the following paragraph: “(a) Provided that the complainant is not in possession of or not in the process of applying for a protection order against harassment [or stalking] as provided for in the Do-mestic Violence Act, 1998 (Act No. 116 of 1998), the court may not refuse-
+
+(i) to issue a protection order; or
+
+(ii) to impose any condition or make any order, which it is competent to impose or make under this section, merely on the grounds that other legal remedies are avail-able to the complainant.".
+
+Act No. 10 of
+
+2013 Superior Courts
+
+Act, 2013 The Superior Courts Act, 2013, is hereby amended by the substi-tution for subsection (1) of section 47 of the following subsec-tion:
+
+“(1) [Notwithstanding any other law] Except for an application made in terms of the Domestic Violence Act, 1998 (Act No. 116 of 1998), no civil proceedings by way of summons or notice of motion may be instituted against any judge of a Superior Court, and no subpoena in respect of civil proceedings may be served on any judge of a Superior
+
+Court, except with the consent of the head of that court or, in the case of a head of court or the Chief Justice, with the consent of the Chief Justice or the President of the Supreme
+
+Court of Appeal, as the case may be.".

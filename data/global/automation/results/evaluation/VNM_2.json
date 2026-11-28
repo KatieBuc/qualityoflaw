@@ -1,0 +1,987 @@
+{
+  "policy_file": "VNM_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T15:18:36.130823+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "The National Assembly of Vietnam hereby promulgates the Law on Prevention and Combat against Domestic Violence.\n1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\nProhibited acts in preventing and combating domestic violence",
+      "rationale": "The text is an operative domestic violence law, explicitly promulgated as such, defines “domestic violence,” and sets out prohibited acts and a broader prevention/response framework, satisfying substantive coverage requirements.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "The National Assembly of Vietnam hereby promulgates the Law on Prevention and Combat against Domestic Violence.\n\n1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\n\nProhibited acts in preventing and combating domestic violence",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "i) Forcing sexual intercourse against the will of the wife or husband;",
+      "rationale": "The framework’s operative list of domestic violence acts includes forced sexual intercourse, which is a form of sexual violence and is treated as covered conduct under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "i) Forcing sexual intercourse against the will of the wife or husband;",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\na) Torturing, ill-treating, beating, and threatening or acts of intentionally violating the health and lives of others;",
+      "rationale": "The operative definition of domestic violence includes physical harm, and the operative list of domestic violence acts includes beating/torturing/ill-treating and threats to health/life, which substantively covers physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\n\na) Torturing, ill-treating, beating, and threatening or acts of intentionally violating the health and lives of others;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\nb) Insulting, nagging, or other acts of intentionally insulting the honor and dignity of others;\ne) Preventing family members from meeting their family members, having legal, healthy social relationships, or committing acts of isolating and putting constant psychological pressure;",
+      "rationale": "The operative definition includes mental harm, and the operative list of domestic violence acts includes insulting/nagging and acts creating psychological pressure/isolation, which are forms of psychological violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\n\nb) Insulting, nagging, or other acts of intentionally insulting the honor and dignity of others;\n\ne) Preventing family members from meeting their family members, having legal, healthy social relationships, or committing acts of isolating and putting constant psychological pressure;",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\no) Forcing family members to overwork, over-study, or make financial contributions more than they can afford; controlling property and income of family members to create a state of physical, mental dependence, or other aspects;",
+      "rationale": "The operative definition of domestic violence includes economic harm, and the operative list includes controlling property/income and forcing financial contributions beyond capacity, which are classic forms of economic abuse with legal consequences under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence means an intentional act of a family member causing or potentially causing physical, mental, sexual, or economic harm to other family members.\n\no) Forcing family members to overwork, over-study, or make financial contributions more than they can afford; controlling property and income of family members to create a state of physical, mental dependence, or other aspects;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "l) Imposing forced child marriage, marriage, and divorce or preventing marriage or divorce illegally;",
+      "rationale": "The operative list of domestic violence acts includes “imposing forced child marriage,” which is a harmful practice; under the coding rules, an operative reference to child marriage is sufficient for substantive inclusion.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "l) Imposing forced child marriage, marriage, and divorce or preventing marriage or divorce illegally;",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific aggravation, classification, or monitoring mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address domestic violence generally (including various acts), but do not mention human trafficking/trafficking in persons or trafficking victims, nor do they define or prohibit trafficking.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes forced sexual intercourse and forced erotic acts as domestic violence acts, none of the provided sentences refer to sexual exploitation, sexual slavery, coercive prostitution, or a sexual-exploitation-for-gain nexus required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "b) Take charge and cooperate with relevant agencies in detecting and preventing information, images, and data in cyberspace, the press, electronic video games, and publications that incite domestic violence.",
+      "rationale": "An operative responsibility provision addresses detecting and preventing inciting domestic violence content in cyberspace (and related media), which constitutes recognition and regulation of a technology-facilitated dimension of violence (online/cyberspace content incitement).",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.65,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.65
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Take charge and cooperate with relevant agencies in detecting and preventing information, images, and data in cyberspace, the press, electronic video games, and publications that incite domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "1. Organizations and individuals that violate laws on domestic violence prevention and combat shall receive disciplinary actions, fines, or criminal liability prosecution according to the nature and severity of the violation.",
+      "rationale": "The framework provides that violations of domestic violence prevention and combat laws may result in disciplinary actions, fines, or criminal liability prosecution, which establishes the availability of criminal penalties for domestic violence-related acts.",
+      "coverage": "Referenced only",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Organizations and individuals that violate laws on domestic violence prevention and combat shall receive disciplinary actions, fines, or criminal liability prosecution according to the nature and severity of the violation.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "1. Chairmen of the People's Committees of communes where domestic violence acts occur shall decide the application of protective order measures, with the validity of each order does not exceed 3 days in the following cases:\na) There are requests from domestic violence victims, guardians, or legal representatives of domestic violence victims or competent agencies, organizations, or individuals regarding domestic violence acts that damage or potentially damage the health or threaten the life of domestic violence victims.\n1. People's Courts that are accepting or handling civil cases between domestic violence victims and perpetrators shall decide the application of protective order measures, with the validity of each order does not exceed 4 months when the following conditions are satisfied:\n6. In case perpetrators violate decisions on protective orders, it is allowed to apply custodial measures according to administrative procedures for preventing domestic violence according to regulations of the Government of",
+      "rationale": "The framework establishes protective orders, specifying issuing authorities (commune-level People’s Committee chairpersons and courts), who may request them (victims/guardians/legal representatives and certain agencies/individuals), maximum duration (up to 3 days for commune decisions; up to 4 months for courts), and a consequence for breach (custodial measures under administrative procedures).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Chairmen of the People's Committees of communes where domestic violence acts occur shall decide the application of protective order measures, with the validity of each order does not exceed 3 days in the following cases:\n\na) There are requests from domestic violence victims, guardians, or legal representatives of domestic violence victims or competent agencies, organizations, or individuals regarding domestic violence acts that damage or potentially damage the health or threaten the life of domestic violence victims.\n\n1. People's Courts that are accepting or handling civil cases between domestic violence victims and perpetrators shall decide the application of protective order measures, with the validity of each order does not exceed 4 months when the following conditions are satisfied:\n\n6. In case perpetrators violate decisions on protective orders, it is allowed to apply custodial measures according to administrative procedures for preventing domestic violence according to regulations of the Government of",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe roles of public security agencies and commune-level police in handling domestic violence notifications and supervising protective orders, but do not designate or mandate any specialised unit/desk/division within police services for VAW victims.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences assign general responsibilities to courts/procuracies (including training) and describe courts’ role in issuing protective orders, but do not establish a specialised court/chamber or a specialised/expedited judicial procedure specifically for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text identifies “forcing sexual intercourse against the will of the wife or husband” as a domestic violence act, but it does not expressly criminalise marital rape, remove a spousal exemption from criminal liability for rape/sexual assault, or state that rape/sexual-offence provisions apply regardless of marital status.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "3. Activities of inter-sectoral cooperation in domestic violence prevention and combat at the central and local levels shall be performed according to regulations on inter-sectoral cooperation and operational regulations of the Steering Committee for Domestic Work at all levels stipulated by the Prime Minister of Vietnam.\n2. The Ministry of Culture, Sports and Tourism of Vietnam shall take responsibility before the Government of Vietnam for implementing state management of domestic violence prevention and combat and inter-sectoral coordination in domestic violence prevention and combat.",
+      "rationale": "The text explicitly provides for inter-sectoral cooperation and specifies that such cooperation activities at central and local levels follow regulations and the operational regulations of a Steering Committee, indicating a formal coordination mechanism. It also assigns the Ministry of Culture, Sports and Tourism responsibility for inter-sectoral coordination, reinforcing an institutional coordination function across agencies.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Activities of inter-sectoral cooperation in domestic violence prevention and combat at the central and local levels shall be performed according to regulations on inter-sectoral cooperation and operational regulations of the Steering Committee for Domestic Work at all levels stipulated by the Prime Minister of Vietnam.\n\n2. The Ministry of Culture, Sports and Tourism of Vietnam shall take responsibility before the Government of Vietnam for implementing state management of domestic violence prevention and combat and inter-sectoral coordination in domestic violence prevention and combat.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "1. The database on domestic violence prevention and combat means a collection of information on contents prescribed in Article 46 of this Law.\n5. Take charge and cooperate in performing statistical work and managing the database on domestic violence prevention and combat.",
+      "rationale": "The framework defines a dedicated database on domestic violence prevention and combat and assigns responsibility for managing the database and performing statistical work, which constitutes an established information system and an explicit duty to manage and collect relevant data.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. The database on domestic violence prevention and combat means a collection of information on contents prescribed in Article 46 of this Law.\n\n5. Take charge and cooperate in performing statistical work and managing the database on domestic violence prevention and combat.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference gender equality and integration of domestic violence content into gender equality programs, but they do not explicitly establish or require gender mainstreaming as an institutional mechanism (e.g., a gender mainstreaming requirement, focal point, or working group) for implementing women's protection/VAW policies.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "4. Provide training and advanced training for persons performing domestic violence prevention and combat.\n3. Provide advanced training in the knowledge and skills in preventing and combating domestic violence for Judges, Jurors, Court Clerks, and Procurators.",
+      "rationale": "The framework explicitly provides for training/advanced training for persons performing domestic violence prevention and combat, and specifically mandates advanced training for judicial personnel (judges, jurors, court clerks, procurators) in knowledge and skills for preventing and combating domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Provide training and advanced training for persons performing domestic violence prevention and combat.\n\n3. Provide advanced training in the knowledge and skills in preventing and combating domestic violence for Judges, Jurors, Court Clerks, and Procurators.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "1. Heads of agencies and organizations shall cooperate with heads of state management agencies of domestic violence prevention and control at the same level in implementing and assessing the implementation results of domestic violence prevention and combat tasks.\n1. The Government of Vietnam shall unify the state management of domestic violence prevention and combat; submit reports on domestic violence prevention and combat every 2 years or irregularly to the National Assembly of Vietnam.",
+      "rationale": "The framework includes a requirement for agencies to cooperate in implementing and assessing implementation results of domestic violence prevention and combat tasks, and it also requires periodic reporting by the Government to the National Assembly. Together these constitute operative monitoring/assessment and reporting mechanisms for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Heads of agencies and organizations shall cooperate with heads of state management agencies of domestic violence prevention and control at the same level in implementing and assessing the implementation results of domestic violence prevention and combat tasks.\n\n1. The Government of Vietnam shall unify the state management of domestic violence prevention and combat; submit reports on domestic violence prevention and combat every 2 years or irregularly to the National Assembly of Vietnam.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.\n2. The state budget for domestic violence prevention and combat shall be allocated in the annual budget estimate of agencies and socio-political organizations with assigned tasks related to domestic violence prevention and combat.",
+      "rationale": "The framework contains binding language that the State shall allocate budget for effective implementation of domestic violence prevention and combat, and further specifies that state budget for these activities shall be allocated in annual budget estimates of assigned agencies and socio-political organizations.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.\n\n2. The state budget for domestic violence prevention and combat shall be allocated in the annual budget estimate of agencies and socio-political organizations with assigned tasks related to domestic violence prevention and combat.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe multiple separate services (shelter, medical services, psychological counseling, legal aid, social support) and list various agencies’ responsibilities, plus general inter-sectoral cooperation. However, none of the candidate sentences explicitly establishes, mandates, or recognizes a specific integrated/one-stop/multidisciplinary service mechanism or designated integrated unit to coordinate multiple services for women victims/survivors of violence; the text remains a set of service entitlements and institutional roles rather than an integrated service mechanism as defined in the coding rules.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "e) National hotline for domestic violence prevention and combat.\n3. The Government of Vietnam shall stipulate regulations on the national hotline for domestic violence prevention and combat to receive and handle notifications or denunciations of domestic violence acts.",
+      "rationale": "The framework provides an operative reporting/help-seeking mechanism by listing a national hotline for domestic violence prevention and combat as an address for notifications/denunciations and requiring the Government to regulate the hotline to receive and handle reports, which satisfies the criterion for a reporting/hotline service.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "e) National hotline for domestic violence prevention and combat.\n\n3. The Government of Vietnam shall stipulate regulations on the national hotline for domestic violence prevention and combat to receive and handle notifications or denunciations of domestic violence acts.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "1. Domestic violence victims may receive the arrangement of shelters decided by Chairmen of the People's Committees of communes or supported by voluntary agencies, organizations, or individuals.",
+      "rationale": "The framework substantively provides for shelter by stating that domestic violence victims may receive arrangement of shelters decided by commune-level People’s Committee chairpersons or supported by voluntary entities, which constitutes accommodation-based protection for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence victims may receive the arrangement of shelters decided by Chairmen of the People's Committees of communes or supported by voluntary agencies, organizations, or individuals.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "1. Domestic violence victims may receive legal aid services from state legal aid centers or organizations participating in legal aid according to laws on legal aid.",
+      "rationale": "The framework includes an operative entitlement for domestic violence victims to receive legal aid services from state legal aid centers or participating organizations, which meets the criterion for legal assistance/legal aid for victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Domestic violence victims may receive legal aid services from state legal aid centers or organizations participating in legal aid according to laws on legal aid.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "Care and treatment of domestic violence victims\na) Promulgate and organize the implementation of regulations on care and treatment for patients who are domestic violence victims at medical service facilities;",
+      "rationale": "The framework substantively provides health/medical services for domestic violence victims by setting out obligations for medical service facilities regarding care and treatment of domestic violence victims and assigning the Ministry of Health responsibility to promulgate and implement regulations on care and treatment for such patients at medical facilities.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Care and treatment of domestic violence victims\n\na) Promulgate and organize the implementation of regulations on care and treatment for patients who are domestic violence victims at medical service facilities;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2. Domestic violence victims may receive psychological counseling services and training in skills in responding to domestic violence as prescribed by the Government of Vietnam.",
+      "rationale": "The framework provides an operative basis for psychosocial/psychological support by stating that domestic violence victims may receive psychological counseling services (and related skills training) as prescribed by the Government, which directly satisfies the criterion.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Domestic violence victims may receive psychological counseling services and training in skills in responding to domestic violence as prescribed by the Government of Vietnam.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant candidate sentence mentions that religious dignitaries may be invited to participate in mediation of family conflicts/disputes. This is not an operative provision establishing religious or spiritual counselling/guidance or faith-based support services for women victims/survivors of violence, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "3. Organize activities of livelihood support, job creation, or other support for domestic violence victims.",
+      "rationale": "The framework includes longer-term recovery/reintegration support by assigning the Vietnam Women’s Union responsibility to organize livelihood support, job creation, or other support for domestic violence victims, which is a recovery/economic reintegration measure linked specifically to victims.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Organize activities of livelihood support, job creation, or other support for domestic violence victims.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "3. Chairmen of the People's Committees of communes shall decide on and organize the implementation of domestic violence education and control regarding perpetrators that are not subject to criminal prosecution.",
+      "rationale": "The framework establishes a perpetrator-focused intervention programme by providing that commune-level People’s Committee chairpersons shall decide on and organize implementation of “domestic violence education and control” regarding perpetrators not subject to criminal prosecution, which is a behaviour-change/intervention programme for perpetrators.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Chairmen of the People's Committees of communes shall decide on and organize the implementation of domestic violence education and control regarding perpetrators that are not subject to criminal prosecution.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "1. Information, communication, and education on domestic violence prevention and combat are to improve awareness and orient behaviors, contributing to the elimination of domestic violence.\nInformation, communication, and education on domestic violence prevention and combat are performed under the following forms:",
+      "rationale": "The candidate sentences explicitly provide for information/communication/education activities aimed at preventing and combating domestic violence, including improving awareness and contributing to elimination of domestic violence, and specify forms for carrying out such activities. This constitutes an operative prevention-oriented information/education measure (even though framed as domestic violence rather than explicitly violence against women).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. Information, communication, and education on domestic violence prevention and combat are to improve awareness and orient behaviors, contributing to the elimination of domestic violence.\n\nInformation, communication, and education on domestic violence prevention and combat are performed under the following forms:",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions gender equality in connection with domestic violence information/counseling content and as a requirement to ensure gender equality, it does not clearly require information/education/awareness activities specifically about gender equality or women's rights as a primary prevention measure for violence against women; the education activities described are framed as domestic violence prevention/combating rather than gender-equality education linked to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "2. Inform, disseminate, universalize, and educate laws on domestic violence prevention and combat.",
+      "rationale": "The framework includes an operative provision assigning state management responsibility to inform/disseminate/universalize/educate laws on domestic violence prevention and combat, which is an explicit legal-awareness/dissemination activity concerning the relevant laws/policies.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Inform, disseminate, universalize, and educate laws on domestic violence prevention and combat.",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "a) Direct the integration of knowledge of domestic violence prevention and combat into programs on education and training in accordance with the requirements of each learning major and level;",
+      "rationale": "The framework assigns responsibility to the Ministry of Education and Training to integrate knowledge of domestic violence prevention and combat into education and training programs, explicitly linking educational programming to domestic violence prevention/combating (a prevention function implemented through education institutions/curricula).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.77,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.77
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Direct the integration of knowledge of domestic violence prevention and combat into programs on education and training in accordance with the requirements of each learning major and level;",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to perpetrators and to changing behaviors of perpetrators or people who incite violence/stigma, but they do not explicitly establish primary prevention programmes that engage men and boys (as men/boys) to prevent violence against women, nor do they clearly describe masculinity/gender-norm change programmes targeted at men/boys.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "4. Participate in counseling and mediation in domestic violence prevention and combat, provide support for domestic violence victims, and educate perpetrators.",
+      "rationale": "The cited operative provision assigns social organizations roles in counseling/mediation, victim support, and perpetrator education in domestic violence prevention and combat, which constitutes formal participation of civil society organisations in response/prevention activities.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. Participate in counseling and mediation in domestic violence prevention and combat, provide support for domestic violence victims, and educate perpetrators.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "Yes",
+      "evidence": "In necessary cases, it is possible to invite religious dignitaries, village elders, village chiefs, reputable people in the residential community, relatives, people in agencies or organizations of people who have conflicts and disputes, people who are trained or experienced in social work, psychology, and people who are experienced in domestic violence prevention and combat to participate in the mediation.",
+      "rationale": "The provision explicitly allows inviting religious dignitaries and village elders/chiefs and other reputable community figures to participate in mediation for domestic violence prevention and combat, establishing their involvement in response/prevention processes.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "In necessary cases, it is possible to invite religious dignitaries, village elders, village chiefs, reputable people in the residential community, relatives, people in agencies or organizations of people who have conflicts and disputes, people who are trained or experienced in social work, psychology, and people who are experienced in domestic violence prevention and combat to participate in the mediation.",
+      "evidence_original_aligned": true
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "b) Provide guidelines for educational institutions on receiving, discovering, and supporting learners who are domestic violence victims.\nc) Educational institutions where domestic violence victims are learners;",
+      "rationale": "The framework gives the Ministry of Education and Training responsibility to provide guidance to educational institutions on receiving, discovering, and supporting learners who are domestic violence victims, and it designates educational institutions as an address for notifications/denunciations when victims are learners—both linking education institutions to domestic-violence response mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Provide guidelines for educational institutions on receiving, discovering, and supporting learners who are domestic violence victims.\n\nc) Educational institutions where domestic violence victims are learners;",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "Yes",
+      "evidence": "a) Participating in international organizations; concluding and performing international treaties and agreements on domestic violence prevention and combat;",
+      "rationale": "The international cooperation provision includes participation in international organizations and concluding/performing international treaties and agreements on domestic violence prevention and combat, which is an operative authorization for engagement with international organisations in this area.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Participating in international organizations; concluding and performing international treaties and agreements on domestic violence prevention and combat;",
+      "evidence_original_aligned": true
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention use/publication of domestic-violence audio/images on mass media/internet and list mass media as a communication channel, but they do not establish or require cooperation/partnership with media organisations or media actors as participants in prevention/response.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "2. Encourage agencies, organizations, and individuals to provide aid, sponsorship, gifts, contributions, support, and investment in funds, personnel, physical facilities, and necessities for the prevention and combat against domestic violence; perform international cooperation in preventing and combating domestic violence; develop counseling models to build a happy family, prevent domestic violence, and support domestic violence victims; develop a network of population collaborators engaging in the prevention and combat against domestic violence in the community.",
+      "rationale": "The policy explicitly provides for developing a network of population collaborators engaging in domestic violence prevention and combat in the community, which establishes a community-based participation mechanism beyond mere compliance/reporting.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Encourage agencies, organizations, and individuals to provide aid, sponsorship, gifts, contributions, support, and investment in funds, personnel, physical facilities, and necessities for the prevention and combat against domestic violence; perform international cooperation in preventing and combating domestic violence; develop counseling models to build a happy family, prevent domestic violence, and support domestic violence victims; develop a network of population collaborators engaging in the prevention and combat against domestic violence in the community.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "2. Encourage agencies, organizations, and individuals to provide aid, sponsorship, gifts, contributions, support, and investment in funds, personnel, physical facilities, and necessities for the prevention and combat against domestic violence; perform international cooperation in preventing and combating domestic violence; develop counseling models to build a happy family, prevent domestic violence, and support domestic violence victims; develop a network of population collaborators engaging in the prevention and combat against domestic violence in the community.",
+      "rationale": "The framework encourages organizations and individuals to provide aid/sponsorship/contributions and investment in funds, personnel, facilities, and necessities for domestic violence prevention and combat, which authorises/encourages private-sector participation in supporting implementation and response resources.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Encourage agencies, organizations, and individuals to provide aid, sponsorship, gifts, contributions, support, and investment in funds, personnel, physical facilities, and necessities for the prevention and combat against domestic violence; perform international cooperation in preventing and combating domestic violence; develop counseling models to build a happy family, prevent domestic violence, and support domestic violence victims; develop a network of population collaborators engaging in the prevention and combat against domestic violence in the community.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "2. Allocate the budget and personnel satisfying the requirements for performing tasks of domestic violence prevention and combat in their areas following this Law.",
+      "rationale": "The policy assigns responsibility to local authorities to allocate budget and personnel for domestic violence prevention and combat in their areas, which constitutes an explicit local-government budget source/commitment.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Allocate the budget and personnel satisfying the requirements for performing tasks of domestic violence prevention and combat in their areas following this Law.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "a) State budget;\n1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.",
+      "rationale": "The policy explicitly lists the state budget as a financial source and states that the State shall allocate budget for implementation, which corresponds to national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) State budget;\n\n1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "b) Aid, sponsorship, gifts, contributions, support, and donations of domestic and foreign organizations and individuals following the law;",
+      "rationale": "The policy explicitly includes aid/donations from domestic and foreign organizations and individuals as a financial source for domestic violence prevention and combat, which meets the criterion for international/foreign support.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Aid, sponsorship, gifts, contributions, support, and donations of domestic and foreign organizations and individuals following the law;",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "c) Other legal financial sources.",
+      "rationale": "The policy explicitly lists “other legal financial sources” as a funding source for domestic violence prevention and combat.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) Other legal financial sources.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions local authorities and provincial People’s Committees in relation to responsibilities/statistics, it does not explicitly identify a provincial government budget as a distinct funding source (only general local allocation and state budget are specified).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 34,
+    "resolved": 34,
+    "rate": 1.0
+  }
+}

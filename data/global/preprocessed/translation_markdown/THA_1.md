@@ -1,485 +1,423 @@
-# Act
+# Act on Promotion of Family Development and Protection, B.E. 2562
 
-Act
+Act on Promotion of Family Development and Protection, B.E. 2562
 
-on Promotion of Development and Protection of the Family Institution
+His Majesty King Maha Vajiralongkorn Phra Vajiraklaochaoyuhua
 
-B.E. 2562
+Given on the 19th Day of May B.E. 2562, Being the 4th Year of the Present Reign
 
-Bhumibol Adulyadej Rex
+His Majesty King Maha Vajiralongkorn Phra Vajiraklaochaoyuhua is graciously pleased to proclaim that
 
-Given on the 19th Day of May B.E. 2562
+Whereas it is expedient to revise the law on protection of persons subjected to domestic violence; This Act contains certain provisions relating to the restriction of rights and liberties of persons, in respect of which Section 26 in conjunction with Section 28, Section 32, Section 33, Section 37 and Section 38 of the Constitution of the Kingdom of Thailand so permits by virtue of the provisions of law;
 
-Being the 4th Year of the Present Reign
+The grounds of necessity for restricting the rights and liberties of persons under this Act are to carry out matters relating to the promotion and development of families and the protection of welfare, which will be beneficial to strengthening families and developing the family institution, and the enactment of this Act is in accordance with the conditions prescribed in Section 26 of the Constitution of the Kingdom of Thailand;
 
-His Majesty King Maha Vajiralongkorn Phra Vajiraklaochaoyuhua has been graciously pleased to proclaim that, whereas it is expedient to revise the law on protection of persons subjected to domestic violence, this Act contains certain provisions relating to the restriction of rights and liberties of persons, in respect of which Section 26 in conjunction with Section 28, Section 32, Section 33, Section 37 and Section 38
+By and with the advice and consent of the National Legislative Assembly acting as the Parliament, His Majesty is graciously pleased to enact this Act as follows:
 
-of the Constitution of the Kingdom of Thailand so permit by virtue of the provisions of law. The reasons and necessity for the restriction of rights and liberties of persons under this Act
+#### Section ๑
 
-are to carry out operations relating to the promotion and development of families, and the protection of welfare, which will be beneficial to strengthening families and developing the family institution, and the enactment of this Act is in compliance with the conditions prescribed in Section 26 of the Constitution of the Kingdom of Thailand. By and with the advice and consent of the National Legislative Assembly acting as the Parliament, as follows:
+This Act shall be called the "Act on Promotion of Family Development and Protection, B.E. 2562."
 
-#### Section 1 This Act shall be called the "Act on Promotion of Development and Protection of
+#### Section ๒ This Act shall come into force after ninety days from the date of its publication in the Government Gazette onwards.
 
-the Family Institution, B.E. 2562".
+#### Section ๓
 
-#### Section 2 This Act shall come into force upon the expiration of ninety days from the date of
+The Act on Protection of Persons Subjected to Domestic Violence, B.E. 2550 is hereby repealed.
 
-its publication in the Government Gazette onwards.
-
-#### Section 3 The Act on Protection of Persons Subjected to Domestic Violence,
-
-B.E. 2550, is hereby repealed.
-
-# Chapter 1
+# Chapter ๑
 
 General Provisions
 
-#### Section 4 In this Act,
+#### Section ๔
 
-"domestic violence" means any act committed by a family member against another with intent to cause, or in a manner likely to cause, danger to the life, body, mind, health, liberty, or reputation of a family member, or to force or exercise unlawful dominance over a family member to make such family member do, not do, or accept any act unlawfully;
+In this Act, "domestic violence" means any act committed by a family member against another family member with intent to cause or in a manner likely to cause danger to life, body, mind, health, liberty or reputation of a family member, or to coercively or unlawfully exercise power of domination to compel a family member to do, not to do, or submit to any act unlawfully.
 
-"family member" means ancestor, descendant, spouse, former spouse, person living or having lived together as husband and wife without marriage registration, adopted child, as well as any person who is dependent and lives in the same household;
+"Family member" means ascendants, descendants, spouse, former spouse, persons who are living together or have lived together as husband and wife without marriage registration, adopted children, as well as any person who is dependent and residing in the same household.
 
-"government agency" means ministry, sub-ministry, department, or government division under any other name with the status of a department, regional administration, local administration, and other government agencies;
+"Government agency" means a ministry, bureau, department, or any other government subdivision having the status of a department, regional government agency, local government agency, and other government agencies.
 
-"state enterprise" means a state enterprise established by an Act or Royal Decree;
+"State enterprise" means a state enterprise established by an Act or Royal Decree.
 
-"Court" means the Juvenile and Family Court under the law on the Juvenile and Family Court and Juvenile and Family Case Procedure;
+"Court" means the Juvenile and Family Court under the law on juvenile and family court and juvenile and family case procedure.
 
-"Committee" means the Committee on Promotion of Development and Protection of the Family Institution;
+"Committee" means the Committee on Promotion of Family Development and Protection.
 
-"member" means a member of the Committee on Promotion of Development and Protection of the Family Institution;
+"Committee member" means a member of the Committee on Promotion of Family Development and Protection.
 
-"competent official" means a person appointed by the Minister of Social Development and Human Security to perform duties under this Act, and shall include administrative officials or police under the Criminal Procedure Code;
+"Competent official" means a person appointed by the Minister of Social Development and Human Security to perform duties under this Act, and shall include administrative officials or police under the Criminal Procedure Code.
 
-"Center Director" means the Director of a Family Promotion and Protection Center;
+"Center Director" means the Director of the Family Promotion and Protection Center.
 
-"Director-General" means the Director-General of the Department of Women's Affairs and Family Development;
+"Director-General" means the Director-General of the Department of Women's Affairs and Family Development.
 
-"Minister" means the Minister having charge and control of this Act.
+"Minister" means the Minister having charge and control of the execution of this Act.
 
-#### Section 5 The Minister of Social Development and Human Security,
+#### Section ๕
 
-the Minister of Interior, and the Minister of Public Health shall have charge and control of this Act, and shall have the power to issue regulations and notifications for the implementation of this Act, in the part relating to the affairs of that Ministry.
+The Minister of Social Development and Human Security, the Minister of Interior, and the Minister of Public Health shall have charge and control of the execution of this Act and shall have the power to issue regulations and notifications for the implementation of this Act, in the part concerning the affairs of that Ministry.
 
 The Minister of Social Development and Human Security shall have the power to appoint competent officials to perform duties under this Act.
 
 Such regulations and notifications, when published in the Government Gazette, shall come into force.
 
-# Chapter 2
+# Chapter ๒
 
 The Committee
 
-#### Section 6 There shall be a committee called the "Committee on Promotion of Development and
+#### Section ๖ There shall be a Committee called the "Committee on Promotion of Family Development and Protection" consisting of:
 
-Protection of the Family Institution", consisting of:
+(๑) The Prime Minister or a Deputy Prime Minister assigned by the Prime Minister, as Chairperson; (๒) The Minister of Social Development and Human Security, as Vice Chairperson; (๓) Ex officio members, namely the Permanent Secretary of the Ministry of Social Development and Human Security, the Permanent Secretary of the Ministry of Interior, the Permanent Secretary of the Ministry of Justice, the Permanent Secretary of the Ministry of Education, the Permanent Secretary of the Ministry of Public Health, the Attorney-General, and the Commissioner-General of the Royal Thai Police;
 
-(1) the Prime Minister or a Deputy Prime Minister assigned by the Prime Minister, as Chairperson;
+(๔) Fifteen qualified committee members appointed by the Prime Minister through selection from persons with knowledge, capability and demonstrated experience in family promotion and development, child and youth promotion and development, promotion and development of quality of life for persons with disabilities, promotion and development of quality of life for the elderly, women's promotion and development, law, culture and religion, vocational development, educational development, public health, protection of persons subjected to domestic violence, or other fields beneficial to the promotion and development, protection, prevention, or remedial rehabilitation of family members, with at least one person from each field.
 
-(2) the Minister of Social Development and Human Security, as Vice Chairperson;
+The selection of qualified committee members under (๔) shall be in accordance with the criteria, procedures, and conditions prescribed by the Minister of Social Development and Human Security in a regulation.
 
-(3) ex officio members, namely the Permanent Secretary of the Ministry of Social Development and Human Security, the Permanent Secretary of the Ministry of Interior, the Permanent Secretary of the Ministry of Justice, the Permanent Secretary of the Ministry of Education, the Permanent Secretary of the Ministry of Public Health, the Attorney General, and the Commissioner-General of the Royal Thai Police;
+The Director-General shall serve as a committee member and secretary, and shall have the power to appoint not more than two officials in the Department of Women's Affairs and Family Development as assistant secretaries.
 
-(4) fifteen qualified members appointed by the Prime Minister through recruitment from persons with manifest knowledge, competence and experience in the fields of family promotion and development, child and youth promotion and development, promotion and development of quality of life of persons with disabilities, promotion and development of quality of life of the elderly, women's promotion and development, law, culture and religion, career development, education development, public health, protection of persons subjected to domestic violence, or other fields beneficial to the promotion and development, protection, prevention, or remedial rehabilitation of family members, at least one person per field.
+#### Section ๗ Qualified committee members must possess the qualifications and must not have the following prohibited characteristics:
 
-The recruitment of qualified members under (4) shall be in accordance with the criteria, procedures and conditions prescribed by the Minister of Social Development and Human Security in the regulations.
+(๑) ມີສັດູຫຼັດໃຫຍ່
 
-The Director-General shall be a member and secretary, and shall have the power to appoint not more than two government officials in the Department of Women's Affairs and Family Development as assistant secretaries.
+(๒) Having attitude and conduct appropriate for performing duties to protect persons subjected to domestic violence or promote and develop the family institution;
 
-#### Section 7 A qualified member must possess the qualifications and not have the prohibited characteristics as follows:
+(๓) Having never been found by the National Human Rights Commission to have committed an act constituting a human rights violation, and having never been found by the Committee for the Protection of Children of Bangkok or the Provincial Committee for the Protection of Children to have committed an act constituting improper treatment of children;
 
-(1) holding Thai nationality;
+(๔) Not being an incompetent or quasi-incompetent person;
 
-(2) having appropriate attitudes and conduct to perform duties in protecting persons subjected to domestic violence or promoting and developing the family institution;
+(๕) Not being a bankrupt or having been a fraudulent bankrupt;
 
-(3) never having been investigated by the National Human Rights Commission and found to have committed an act constituting a violation of human rights, and never having been investigated by the Child Protection Committee of Bangkok or a Provincial Child Protection Committee and found to have committed an act constituting improper treatment of a child;
+(๖) Having never been punished by dismissal, discharge, or removal from a government agency;
 
-(4) not being an incompetent or quasi-incompetent person;
+(๗) Having never been subject to welfare protection measures as a result of committing domestic violence under this Act;
 
-(5) not being a bankrupt or having been a dishonest bankrupt;
+(๘) Having never been punished for an offense under the law on protection of persons subjected to domestic violence, the law on child protection, the law on juvenile and family court and juvenile and family case procedure, or the law on prevention and suppression of human trafficking;
 
-(6) never having been punished by dismissal, removal, or discharge from a government agency;
+(๙) Having never been imprisoned by final judgment, except for an offense committed through negligence or a petty offense.
 
-(7) never having been subject to welfare protection measures as a result of committing domestic violence under this Act;
+#### Section ๘ Qualified committee members shall hold office for a term of three years and may be reappointed, but shall not hold office for more than two consecutive terms.
 
-(8) never having been punished for an offense under the law on protection of persons subjected to domestic violence, the law on child protection, the law on the Juvenile and Family Court and Juvenile and Family Case Procedure, or the law on prevention and suppression of human trafficking;
+In the event that a qualified committee member vacates office before the expiration of the term, the person appointed as a replacement shall hold office for the remaining term of the person whom he or she replaces. If the remaining term of a qualified committee member who vacates office before the expiration of the term is less than ninety days, the selection of a qualified committee member to fill such vacancy may be omitted. During the period when a replacement qualified committee member has not been appointed, the Committee shall consist of the remaining members.
 
-(9) never having been sentenced to imprisonment by a final judgment, except for an offense committed through negligence or a petty offense.
+Upon the expiration of the term under paragraph one, if qualified committee members have not yet been appointed, the qualified committee members who have vacated office shall remain in office to perform duties in the interim until the newly appointed qualified committee members assume their duties, provided that this shall be within ninety days from the date of expiration of the term. If such period has elapsed and the qualified committee members who have vacated office may not continue to perform their duties.
 
-#### Section 8 A qualified member shall hold office for a term of three years and may be
+#### Section ๙ In addition to vacating office upon expiration of the term, qualified committee members shall vacate office upon:
 
-reappointed, but shall not hold office for more than two consecutive terms.
+(๑) Death;
 
-In the event that a qualified member vacates office before the expiration of the term, the person appointed as a replacement shall hold office for the remaining term of the person replaced. If the remaining term of a qualified member who vacates office before the expiration of the term is less than ninety days, the recruitment of a qualified member to replace the vacant position may be omitted.
+(๒) Resignation;
 
-During the period when a replacement qualified member has not yet been appointed, the Committee shall consist of the remaining members.
+(๓) Absence from meetings for more than three consecutive times without reasonable cause;
 
-Upon the expiration of the term under paragraph one, if qualified members have not yet been appointed, the qualified members who have vacated office shall remain in office to perform their duties for the time being until the newly appointed qualified members assume their duties, provided that this shall be within ninety days from the date of expiration of the term. If such period has elapsed and the qualified members who have vacated office may not continue to perform their duties.
+(๔) The Committee passing a resolution for removal due to disgraceful conduct, dereliction or dishonesty in duties, or incompetence;
 
-#### Section 9 In addition to vacating office upon expiration of the term, a qualified member shall vacate office
+(๕) Lacking qualifications or having prohibited characteristics under Section ๗.
 
-upon:
+#### Section ๑๐ A meeting of the Committee shall require the attendance of not less than one-half of the total number of committee members to constitute a quorum.
 
-(1) death;
+At a meeting of the Committee, if the Chairperson is not present at the meeting or is unable to perform duties, the Vice Chairperson shall act in place of the Chairperson. If both the Chairperson and Vice Chairperson are not present at the meeting or are unable to perform duties, the committee members present shall elect one committee member to be the chair of the meeting.
 
-(2) resignation;
+The decision of the meeting shall be by majority vote. Each committee member shall have one vote. In case of a tie vote, the chair of the meeting shall have an additional casting vote.
 
-(3) absence from more than three consecutive meetings without reasonable cause;
+The Committee shall meet at least three times per year.
 
-(4) the Committee passing a resolution for removal due to disgraceful conduct, malfeasance or dishonesty in the performance of duties, or incapacity;
+#### มาตรา ๑๑ The Committee shall have the following duties and powers:
 
-(5) lacking the qualifications or having the prohibited characteristics under Section 7.
+(๑) To determine policies, strategies, and master plans for the promotion and development of families and the protection of welfare with the approval of the Council of Ministers, including the determination of programs, measures, and guidelines for the promotion and development of families and the protection of welfare.
 
-#### Section 10 A meeting of the Committee shall require the presence of not less than one-half of
+(๒) To monitor and evaluate the implementation of policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and the protection of welfare, including the reporting of results concerning the promotion and development of families and the protection of welfare to the Council of Ministers and the Parliament for acknowledgment at least once a year.
 
-the total number of members to constitute a quorum.
+(๓) To submit opinions and observations to the Council of Ministers concerning the enactment or amendment of laws relating to the promotion and development of families and the protection of welfare, including the submission of opinions and observations concerning the role of Thailand at the national and international levels in the promotion and development of families and the protection of welfare.
 
-In a meeting of the Committee, if the Chairperson is not present at the meeting or is unable to perform duties, the Vice Chairperson shall act in place of the Chairperson. If the Chairperson and the Vice Chairperson are not present at the meeting or are unable to perform duties, the members present at the meeting shall elect one member to be the chairperson of the meeting.
+(๔) To promote the provision of support, coordination, monitoring, and assistance to government agencies, the private sector, and civil society that carry out the promotion and development of families and the protection of welfare.
 
-The decision of the meeting shall be by majority vote. Each member shall have one vote. In case of a tie, the chairperson of the meeting shall have an additional casting vote.
+(๕) To issue regulations or notifications for the implementation of this Act.
 
-There shall be a meeting of the Committee at least three times per year.
+(๖) To perform any other acts as provided by law to be the duties and powers of the Committee or as assigned by the Council of Ministers.
 
-#### Section 11 The Committee shall have the following duties and powers:
+#### มาตรา ๑๒ The Committee shall have the power to appoint sub-committees to perform any act as assigned by the Committee.
 
-(1) To determine policies, strategies, and master plans for the promotion and development of families and welfare protection with the approval of the Council of Ministers, as well as to determine programs, measures, and guidelines for the promotion and development of families and welfare protection
+The provisions of Section 10 shall apply mutatis mutandis to meetings of sub-committees.
 
-(2) To monitor and evaluate the implementation of policies, strategies, master plans, programs,
+# หมวด ๓ Family Promotion and Protection Centers
 
-measures, and guidelines for the promotion and development of families and welfare protection, as well as to report results regarding the promotion and development of families and welfare protection to the Council of Ministers and Parliament for acknowledgment at least once a year
+#### มาตรา ๑๓
 
-(3) To propose opinions and observations to the Council of Ministers regarding the enactment or amendment of laws concerning the promotion and development of families and welfare protection, as well as to propose opinions and observations regarding Thailand's role at the national and international levels in the promotion and development of families and welfare protection
+For the implementation of this Act, the Provincial Office of Social Development and Human Security shall be the Family Promotion and Protection Center in the provincial area, and the Department of Women's Affairs and Family Development shall be the Family Promotion and Protection Center in the Bangkok Metropolitan Area, and shall have the following duties and powers:
 
-(4) To promote support, coordination, monitoring, and assistance to government agencies, private entities, and civil society sectors that carry out the promotion and development of families and welfare protection
+(๑) To implement policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and the protection of welfare.
 
-(5) To issue regulations or notifications for compliance with this Act
+(๒) To provide knowledge and understanding, advice and guidance, and mediation and conciliation in matters of family problems, including receiving notifications, collecting, and compiling facts concerning acts of domestic violence for the benefit of filing petitions or statements to the court and the protection of welfare.
 
-(6) To perform any other acts as prescribed by law to be the duties and powers of the Committee or as assigned by the Council of Ministers
+(๓) To serve as a learning center for the promotion and development of families and the protection of welfare, and to serve as a coordination center with government agencies and the private sector in carrying out operations to promote and develop families and protect welfare.
 
-#### Section 12 The Committee shall have the power to appoint subcommittees to carry out any task
+(๔) To carry out the protection of welfare or file petitions or statements to the court to carry out the protection of welfare, including the implementation of court orders or orders of the Center Director in the protection of welfare.
 
-as assigned by the Committee.
+(๕) To implement programs and guidelines for the capacity development of officials and personnel involved in the promotion and development of families and the protection of welfare, including the evaluation of the performance of officials and personnel in Family Promotion and Protection Centers.
 
-The provisions of Section 10 shall apply mutatis mutandis to the meetings of the subcommittees.
+(๖) To monitor and report the results of operations under this Act to the Director-General and the Minister.
 
-# Chapter 3
+(๗) To provide assistance or relief to families in difficult circumstances in accordance with regulations prescribed by the Minister.
 
-Centres for Promotion and Protection of Families
+(๘) To promote and support the mobilization of opinions and constructive exchange of learning by families or family representatives to lead to the determination of policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and the protection of welfare by the Committee in the future.
 
-#### Section 13 In performing duties under this Act, the Provincial Office of Social Development and Human Security
+(๙) To perform any other acts concerning the promotion and development of families and the protection of welfare as prescribed in this Act and under other laws, or as assigned by the Committee or the Department of Women's Affairs and Family Development.
 
-shall be the Centre for Promotion and Protection of Families in the provincial area, and the Department of Women's Affairs and Family Development shall be the Centre for Promotion and Protection of Families in the Bangkok Metropolitan area, and shall have the following duties and powers:
+#### มาตรา ๑๔
 
-(1) To carry out operations in accordance with the policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and welfare protection
+The Provincial Social Development and Human Security Officer or a person assigned by the Provincial Social Development and Human Security Officer shall be the Center Director in that provincial area. For the Bangkok Metropolitan Area,
 
-(2) To provide knowledge and understanding, consultation and advice, and mediation and conciliation on matters concerning family problems, as well as to receive notifications, collect, and compile facts regarding acts of domestic violence for the purpose of filing petitions or statements to the court and welfare protection
+the Director-General or a person assigned by the Director-General shall be the Center Director, in order to carry out operations concerning the promotion and development of families, the protection of welfare, or any other operations under this Act.
 
-(3) To serve as a learning center for the promotion and development of families and welfare protection, and as a coordination center with government agencies and private entities in carrying out operations to promote and develop families and protect welfare
+In the performance of duties under this Act, the Center Director or a person assigned by the Center Director shall be an official under the Criminal Code.
 
-(4) To carry out welfare protection, or file petitions or statements to the court for the purpose of carrying out welfare protection, as well as to carry out operations in accordance with court orders or orders of the Centre Director in welfare protection
+# หมวด ๔ Community Family Development Centers
 
-(5) To carry out operations according to the programs and guidelines for developing the capacity of officials and personnel involved in the promotion and development of families and welfare protection, as well as to evaluate the performance of officials and personnel in the Centre for Promotion and Protection of Families
+#### มาตรา ๑๕
 
-(6) To monitor and report the results of operations under this Act to the Director-General and the Minister
+Any private organization that has objectives or activities related to the promotion and development of families or the protection of welfare may apply for registration as a Community Family Development Center, abbreviated as "CFDC."
 
-(7) To provide assistance or relief to families in difficult circumstances in accordance with the regulations prescribed by the Minister
+The qualifications of applicants for registration, the application for registration, and the registration as a CFDC shall be in accordance with the criteria, procedures, and conditions prescribed by the Minister of Social Development and Human Security in regulations.
 
-(8) To promote and support the gathering of opinions and constructive exchange of learning among families or family representatives, to lead to the determination of policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and welfare protection by the Committee
+#### มาตรา ๑๖
 
-subsequently
+A CFDC may submit an application for government agencies to consider providing assistance or support in terms of finance, resources, academics, personnel development, or any other aspect in carrying out operations to promote and develop families or protect welfare.
 
-(9) To carry out any other operations concerning the promotion and development of families and welfare protection
+The submission of applications for such assistance or support shall be in accordance with the criteria, procedures, and conditions prescribed by the Minister in regulations.
 
-as prescribed in this Act and other laws, or as assigned by the Committee or the Department of Women's Affairs and Family Development
+# หมวด ๕ Promotion and Development of Families
 
-#### Section 14 The Provincial Social Development and Human Security Officer, or a person assigned by the Provincial Social Development
+#### มาตรา ๑๗
 
-and Human Security Officer, shall be the Centre Director in that provincial area. In the Bangkok Metropolitan area, the Director-General or a person assigned by the Director-General shall be the Centre Director, to carry out operations concerning the promotion and development of families, welfare protection, or any other operations under this Act. In performing duties under this Act, the Centre Director or a person assigned by the Centre Director shall be a competent official under the Penal Code.
+For the benefit of the promotion and development of families, the Department of Women's Affairs and Family Development shall coordinate with the Ministry of Interior to arrange for registrars under the law on family registration, government officials who perform duties related to the promotion and development of families, CFDCs, or private organizations with the objective of promoting and developing families to have knowledge and understanding in the promotion and development of families.
 
-# Chapter 4
+In carrying out the operations under paragraph one to provide knowledge and understanding in the promotion and development of families, it shall consist of the following knowledge:
 
-Community Family Development Centres
+(๑) Knowledge concerning the relationship between husband and wife, property between husband and wife, the validity of marriage, the termination of marriage, being parents of a child, the rights and duties of parents and children, adopted children, maintenance expenses, including matters of inheritance and wills.
 
-#### Section 15 Any private organization having objectives or activities related to the promotion and
+(๒) Knowledge concerning the protection of welfare or other knowledge relating to families and the institution of family.
 
-development of families or welfare protection may apply for registration as a Community Family Development Centre, abbreviated as "CFDC".
+(๓) Knowledge and skills in selecting a spouse, married life, emotional changes and emotional control.
 
-The qualifications of applicants for registration, the application for registration, and registration as a CFDC shall be in accordance with the criteria, procedures, and conditions prescribed by the Minister of Social Development and Human Security in the regulations.
+(๔) Knowledge in preparing before and after pregnancy, knowledge and skills in raising children.
 
-#### Section 16
+(๕) Knowledge in occupations, job creation and income generation, savings, asset management, and access to capital sources for occupations to support families.
 
-A CFDC may submit a request for government agencies to consider providing assistance or support in finance, resources, academics, personnel development, or any other aspect in carrying out operations to promote and develop families or welfare protection. The submission of a request for such assistance or support shall be in accordance with the criteria, procedures, and conditions prescribed by the Minister in the regulations.
+(๖) Knowledge in the rights and duties of citizenship, rights and welfare, and guidelines for requesting assistance from government agencies or private organizations.
 
-# Chapter 5
+(๗) Any other knowledge concerning the promotion and development of families.
 
-Promotion and Development of Families
+In carrying out the operations under paragraph one and paragraph two, the Department of Women's Affairs and Family Development shall arrange for cooperation and coordination among various agencies to achieve integration of the promotion and development of the institution of family.
 
-#### Section 17 For the benefit of promoting and developing families, the Department of Women's Affairs and
+#### มาตรา ๑๘
 
-Family Development shall coordinate with the Ministry of Interior to ensure that registrars under the law on family registration, government officials performing duties related to the promotion and development of families, CFDCs, or private organizations having objectives in the promotion and development of families have knowledge and understanding in the promotion and development of families.
+In the case where any man and woman wish to register a marriage, if there is a request for advice or guidance on matters relating to families, the registrar under the law on family registration may provide advice or guidance on matters relating to families as requested, or coordinate with the Family Promotion and Protection Center, CFDC, or private organizations with the objective of promoting and developing families to carry out the operations on their behalf.
 
-In carrying out operations under paragraph one to provide knowledge and understanding in the promotion and development of families, it shall consist of the following knowledge:
+In the case where spouses wish to register a divorce, the registrar under the law on family registration may provide advice or guidance to the spouses who wish to register the divorce, or coordinate with
 
-(1) Knowledge concerning the relationship between husband and wife, property between husband and wife, validity of marriage, termination of marriage, parentage with children, rights and duties of parents and children, adopted children, maintenance costs, as well as matters concerning inheritance and wills
+the Family Promotion and Protection Center, CFDC, or private organizations with the objective of promoting and developing families to carry out the operations on their behalf, taking into account the voluntariness of such spouses, and in providing advice or guidance to the spouses who wish to register a divorce, consideration shall be given primarily to the welfare and future of the children, the care and education of minor children. If such spouses still wish to register the divorce, the registrar shall proceed in accordance with the law on family registration.
 
-(2) Knowledge concerning welfare protection, or other knowledge related to families and the institution of the family
+#### มาตรา ๑๙
 
-(3) Knowledge and skills in selecting a spouse, married life, emotional changes and emotional control
+In the case where there are problems or a need for knowledge and understanding concerning family matters, persons in the family may request advice or guidance concerning family matters from the Family Promotion and Protection Center, CFDC, or government agencies or private organizations with the objective of promoting and developing families as appropriate. In this regard, the person who receives such a request shall provide advice or guidance appropriately for the benefit of the promotion and development of families.
 
-(4) Knowledge in preparing before and after pregnancy, knowledge and skills in raising children
+#### Section 20
 
-(5) Knowledge in pursuing an occupation, creating jobs and generating income, saving, asset management, and accessing capital sources for pursuing an occupation to support the family
+In promoting and developing families, the Department of Women's Affairs and Family Development shall coordinate with government agencies, state enterprises, or the private sector to provide rights, benefits, or special privileges to family members and announce such rights, benefits, or special privileges to the general public.
 
-(6) Knowledge in rights and duties of citizenship, rights and welfare, and procedures for requesting assistance from government agencies or private organizations
+In the case where any family experiences hardship to the extent that it cannot provide care and support to family members, it may request assistance at a Family Promotion and Protection Center. The provision of assistance to families experiencing such hardship shall be in accordance with the criteria, methods, and conditions prescribed by the Minister in regulations with the approval of the Cabinet.
 
-(7) Any other knowledge concerning the promotion and development of families
+#### Section 21
 
-In carrying out operations under paragraphs one and two, the Department of Women's Affairs and Family Development shall carry out operations to establish cooperation and coordination among various agencies to achieve integration of the promotion and development of the institution of the family.
+Government agencies and state enterprises shall implement the policies, strategies, and master plan for the promotion and development of families approved by the Cabinet under Section 11 (1) in order to promote and develop families for personnel under their jurisdiction.
 
-#### Section 18 In the event that any man and woman wish to register a marriage, if there is a request for consultation
+In the case where any employer or owner of an establishment wishes to implement such policies, strategies, and master plan for the promotion and development of families in order to promote and develop families for personnel under their jurisdiction, they may request government agencies to consider providing assistance or support in terms of resources, academic support, personnel development, or any other assistance or support. This shall be in accordance with the criteria, methods, and conditions prescribed by the Minister in regulations upon the advice of the Committee.
 
-or advice on matters concerning the family, the registrar under the law on family registration may provide consultation or advice on matters concerning the family as requested, or coordinate with the Centre for Promotion and Protection of Families, CFDCs, or private organizations having objectives in the promotion and development of families to carry out such operations on their behalf.
+# Chapter 6 Protection of Welfare
 
-In the event that spouses wish to register a divorce, the registrar under the law on family registration may provide consultation or advice to the spouses who wish to register a divorce, or coordinate with the Centre for Promotion and Protection of Families, CFDCs, or private organizations having objectives in the promotion and development of families to carry out such operations on their behalf, taking into account the voluntariness of such spouses. In providing consultation or advice to spouses who wish to register a divorce, the welfare and future of the children, the protection, care and education of children who are minors shall be of primary consideration. If such spouses still wish to register a divorce, the registrar shall proceed in accordance with the law on family registration.
+#### Section 22
 
-#### Section 19 In the event of having problems or requiring knowledge and understanding concerning family matters,
+Protection of welfare means actions to ensure that family members receive safety, have good relationships, and prevent repeated offenses, and shall include the following actions:
 
-persons in the family may request consultation or advice concerning family matters from the Centre for Promotion and Protection of Families, CFDCs, or government agencies or private organizations having objectives in the promotion and development of families as appropriate. In this regard, the person who receives such request shall provide consultation or advice appropriately for the benefit of promoting and developing families subsequently.
+(1) Protection or prevention of family members from being subjected to domestic violence and prevention of criminal offenses characterized as domestic violence.
 
-#### มาตรา ๒๐ In the promotion and development of families, the Department of Women's Affairs and Family Development shall
+(2) Promotion or support to prevent domestic violence.
 
-coordinate with state agencies, state enterprises, or the private sector to grant benefits or special rights to persons in families and announce the granting of such benefits or special rights to the general public. In the case where any family experiences such difficulties that it is unable to provide care and support for persons in the family, it may request assistance at a Family Promotion and Protection Center. The provision of assistance to families experiencing such difficulties shall be in accordance with the criteria, methods, and conditions prescribed by the Minister in regulations with the approval of the Council of Ministers.
+(3) Mediation or actions to bring about compromise when domestic violence occurs.
 
-#### มาตรา ๒๑ State agencies and state enterprises shall implement the policies, strategies, and
+(4) Remedy or relief for persons subjected to domestic violence.
 
-master plan for the promotion and development of families approved by the Council of Ministers under Section 11 (1) in order to promote and develop families for their personnel. In the case where any employer or owner of an establishment wishes to implement such policies, strategies, and master plan for the promotion and development of families in order to promote and develop families for their personnel, they may request that state agencies consider providing assistance or support in terms of resources, academic aspects, personnel development, or any other assistance or support. This shall be in accordance with the criteria, methods, and conditions prescribed by the Minister in regulations upon the recommendation of the Committee.
+(5) Treatment and rehabilitation of persons involved in domestic violence.
 
-# หมวด ๖
+(6) Follow-up care of family members when domestic violence occurs.
 
-Welfare Protection
+#### Section 23
 
-#### มาตรา ๒๒ Welfare protection means actions to ensure that persons in families receive
+Any person who witnesses or becomes aware of domestic violence shall report such information or news to an official, the Social Assistance Center of the Ministry of Social Development and Human Security, or directly to a Family Promotion and Protection Center for welfare protection.
 
-safety, have good relationships, and prevent repeated offenses, and includes the following actions:
+The report under paragraph one may be made verbally, in writing, by telephone, by electronic means, or by any other method. Such report, when made in good faith, shall be protected and shall not be subject to civil, criminal, or administrative liability.
 
-(๑) Protecting or preventing persons in families from being subjected to domestic violence and preventing the commission of criminal offenses that constitute domestic violence
+#### Section 24
 
-(๒) Promoting or supporting the prevention of domestic violence
+Upon receiving a report under Section 23, paragraph one, the Family Promotion and Protection Center shall verify the facts regarding the domestic violence as reported without delay in order to proceed with welfare protection.
 
-(๓) Mediating or taking action to achieve reconciliation when domestic violence occurs
+#### Section 25
 
-(๔) Providing remedies or alleviating the suffering of persons subjected to domestic violence
+In the case where there is a complaint or accusation of a criminal offense which the inquiry official considers to be characterized as domestic violence, the inquiry official shall send a copy of the record of the complaint or accusation to the Family Promotion and Protection Center located in that area without delay. The Family Promotion and Protection Center receiving such copy of the record of the complaint or accusation shall proceed to provide welfare protection.
 
-(๕) Rehabilitating persons involved in domestic violence
+In the case where the inquiry official has not proceeded under paragraph one, if the public prosecutor responsible for the case considers it to be a criminal case characterized as domestic violence, that public prosecutor shall also notify the Family Promotion and Protection Center.
 
-(๖) Following up and caring for persons in families when domestic violence occurs
+Upon receiving notification under paragraph one or two, or when it appears to the Family Promotion and Protection Center that there are criminal proceedings characterized as domestic violence, where appropriate, the head of the center may submit a request to the court trying the criminal case during the trial proceedings to postpone the judgment of that case until receiving a report on compliance with the welfare protection order of the court under Section 29 or of the Family Promotion and Protection Center under Section 37.
 
-#### มาตรา ๒๓ Any person who witnesses or becomes aware of domestic violence shall report information
+In the case where the court trying the criminal case receives a request under paragraph three and upon consideration finds that the circumstances of the act constitute a serious threat and are not beneficial to behavioral modification of the perpetrator of domestic violence, the court may render judgment without postponing the judgment of that case.
 
-or news of such case to a competent official, the Social Assistance Center of the Ministry of Social Development and
+#### Section 26
 
-Human Security, or directly to a Family Promotion and Protection Center, in order to provide welfare
+In the case where the court trying the criminal case orders postponement of the judgment of the case, the Family Promotion and Protection Center shall submit the welfare protection order and the results of compliance with the welfare protection order to the court trying the criminal case without delay.
 
-protection.
+#### Section 27
 
-Reporting under paragraph one may be made orally, in writing, by telephone, by electronic means,
+In the case where a child under eighteen years of age is a perpetrator of domestic violence or is subjected to domestic violence, welfare protection shall be provided with primary consideration for the best interests of the child.
 
-or by any other method. Such reporting, when made in good faith, shall be protected and shall not incur
+#### Section 28
 
-civil, criminal, or administrative liability.
+In the case where the Family Promotion and Protection Center deems it appropriate to provide welfare protection, it shall have the power to file a petition for the court to issue a welfare protection order. The provisions under Chapter 15, Consideration of Welfare Protection Cases, of the Juvenile and Family Court and Juvenile and Family Case Procedure Act, B.E. 2553 (2010), shall apply mutatis mutandis to the consideration and issuance of welfare protection orders, and the Family Promotion and Protection Center shall be deemed an organization with the duty to protect family welfare under that Act.
 
-#### มาตรา ๒๔ Upon receipt of a report under Section 23, paragraph one, the Family Promotion and Protection Center
+#### Section 29
 
-shall verify the facts concerning the domestic violence as reported without delay, in order to take action
+The Family Promotion and Protection Center filing a petition for the court to issue a welfare protection order may propose welfare protection measures to resolve domestic violence problems or to prevent repeated domestic violence for the court's consideration.
 
-to protect welfare.
+Welfare protection measures may be any of the following actions:
 
-#### มาตรา ๒๕ In the case where a complaint or accusation is made that a criminal offense has been committed which an inquiry
+(1) Requiring the perpetrator of domestic violence to meet with officials at scheduled times.
 
-official considers to constitute domestic violence, the inquiry official shall send a copy of the record of the complaint or accusation to the Family Promotion and Protection Center located in that area without delay. The Family Promotion and Protection Center that receives a copy of the record of such complaint or accusation shall take action to provide welfare protection.
+(2) Prohibiting the perpetrator of domestic violence from causing incidents or provoking in any manner, whether directly or indirectly, that would cause domestic violence.
 
-In the case where the inquiry official does not take action under paragraph one, if the public prosecutor responsible for the case considers it to be a criminal case constituting domestic violence, such public prosecutor shall notify the Family Promotion and Protection Center as well.
+(3) Prohibiting the perpetrator of domestic violence from consuming alcohol or any addictive substance for a specified period.
 
-Upon receipt of notification under paragraph one or two, or when it appears to the Family Promotion and Protection
+(4) Prohibiting the perpetrator of domestic violence from approaching or entering the residence of the victim of domestic violence, or requiring them to leave the residence of the victim of domestic violence.
 
-Center that criminal proceedings involving domestic violence are being conducted, where deemed appropriate, the head of the Center may file a motion with the court adjudicating the criminal case during the course of case proceedings to postpone judgment of such case until a report on compliance with the court's welfare protection order under Section 29 or the Family Promotion and Protection Center's order under Section 37 is received.
+(5) Prohibiting the perpetrator of domestic violence from causing distress or annoyance to the victim of domestic violence, including threats, stalking, shadowing, photographing, telephoning, sending annoying messages by electronic media, or by any other means causing distress or annoyance, whether directly or indirectly.
 
-In the case where the court adjudicating the criminal case receives a motion under paragraph three and upon consideration finds that
+(6) Requiring the perpetrator of domestic violence to receive psychosocial counseling or corrective treatment and rehabilitation at a medical facility or specialized facility.
 
-the circumstances of the act constitute a serious threat and are not beneficial to modifying the behavior of the person committing domestic violence, it may render judgment without postponing judgment of such case.
+(7) Requiring the perpetrator of domestic violence to receive corrective treatment and rehabilitation for alcohol addiction, gambling, any addictive substance, or any other behavior which is the cause of the violence at a medical facility or treatment facility.
 
-#### มาตรา ๒๖ In the case where the court adjudicating the criminal case orders postponement of judgment,
+(8) Requiring the perpetrator of domestic violence to post a bond when there is reasonable cause to believe that they may cause distress or annoyance under (5) or cause harm or danger to the victim of domestic violence or family members again, by having that person post a bond in an amount as the court deems appropriate that they will not cause harm again throughout the specified period, with or without bail.
 
-the Family Promotion and Protection Center shall send the welfare protection order and the results of compliance with the welfare protection
+(9) Requiring the perpetrator of domestic violence to surrender any weapon of which they are the owner to the Family Promotion and Protection Center to hold instead until the behavior of the perpetrator of domestic violence changes, or if the perpetrator of domestic violence is merely a possessor of such weapon, to surrender it to the Family Promotion and Protection Center, and for the Family Promotion and Protection Center to notify the owner to retrieve that weapon.
 
-order to the court adjudicating the criminal case without delay.
+(10) Requiring the perpetrator of domestic violence to pay compensation for relief to the victim of domestic violence or family members affected by domestic violence.
 
-#### มาตรา ๒๗ In the case where a child under eighteen years of age commits domestic violence or
+(11) Requiring the perpetrator of domestic violence to receive corrective treatment and rehabilitation or other treatment in addition to (6) and (7) according to announcements of the Ministry of Public Health.
 
-is subjected to domestic violence, welfare protection shall be provided with the best interests
+(12) Requesting the court to order revocation of parental authority of the perpetrator of domestic violence in whole or in part, or prohibiting the perpetrator of domestic violence from contacting that child, whether directly or indirectly, for such period as the court deems appropriate, in the case where the perpetrator of domestic violence has committed acts against a child whom they have a duty to support and care for.
 
-of the child as the primary consideration.
+(13) Requesting the court to order revocation of guardianship or curatorship in the case where that person has committed domestic violence against a person under guardianship or curatorship.
 
-#### มาตรา ๒๘ In the case where the Family Promotion and Protection Center deems it appropriate to provide welfare protection,
+#### Section 30
 
-it shall have the power to file a petition for the court to issue a welfare protection order. The provisions of Chapter 15, Consideration of Welfare Protection Cases, of the Juvenile and Family Court and Juvenile and Family Case Procedure Act, B.E. 2553 (2010), shall apply mutatis mutandis to the consideration and issuance of welfare protection orders, and the Family Promotion and Protection Center shall be deemed an organization with the duty to protect family welfare under such Act.
+In the case where there is a request to the court for a welfare protection order under the law on juvenile and family court and juvenile and family case procedure by any person other than the Family Protection and Promotion Center, for the benefit of welfare protection, the head of the center may file a petition to the court requesting the court to order the appointment of an official of the Family Protection and Promotion Center to provide an opinion regarding welfare protection to the court before the court issues a welfare protection order.
 
-#### มาตรา ๒๙ The Family Promotion and Protection Center filing a petition for the court to issue a welfare protection order
+In the case where the head of the center has not filed a petition to the court but the court considers it beneficial for welfare protection, the court may order the Family Protection and Promotion Center to appoint an official of the Family Protection and Promotion Center to provide an opinion regarding welfare protection to the court before the court issues a welfare protection order.
 
-may propose welfare protection measures to resolve domestic violence problems or to prevent repeated domestic violence for the court's consideration. Welfare protection measures may consist of any of the following actions:
+#### Section 31
 
-(๑) Requiring the person committing domestic violence to meet with a competent official at specified intervals
+In the case where there is a request to the court for welfare protection, if the court considers that there is a necessity to provide protection or assistance to a person subjected to domestic violence or a family member, the court may order the Family Protection and Promotion Center to provide protection or assistance to such person.
 
-(๒) Prohibiting the person committing domestic violence from causing incidents or provoking in any manner, whether directly or indirectly, that would cause domestic violence
+#### Section 32
 
-(๓) Prohibiting the person committing domestic violence from consuming alcohol or any addictive substances for a specified period
+In the case where the court issues a welfare protection order requiring a domestic violence perpetrator to comply, the court may specify the starting and ending period, provided that it shall not exceed one year, except for rehabilitation treatment or physical or mental health treatment of the domestic violence perpetrator in the case where medical information has been submitted for the court's consideration, the court may specify a period exceeding one year.
 
-(๔) Prohibiting the person committing domestic violence from approaching or entering the residence of the person subjected to domestic violence, or requiring them to leave the residence of the person subjected to domestic violence
+In the case where the court orders a domestic violence perpetrator to give a bond and there is a violation of the bond, the provisions of Section 47 of the Criminal Code shall apply mutatis mutandis.
 
-(๕) Prohibiting the person committing domestic violence from causing distress or annoyance to the person subjected to domestic violence, including threatening, stalking, following, photographing, telephoning, sending annoying messages by electronic media, or by any other means causing distress or annoyance, whether directly or indirectly
+#### Section 33
 
-(๖) Requiring the person committing domestic violence to receive psychosocial counseling or
+In the case where the court issues a welfare protection order under Section 29, the court may order the Family Protection and Promotion Center and officials to monitor and supervise the domestic violence perpetrator's compliance with the order and report to the court at appropriate intervals, and may order the domestic violence perpetrator, the person subjected to domestic violence, family members, or other relevant persons to come to the court for inquiry regarding the situation or compliance with the court order.
 
-rehabilitative treatment at a medical facility or specialized facility
+#### Section 34
 
-(๗) Requiring the person committing domestic violence to receive rehabilitative treatment for alcohol addiction, gambling, any addictive substances, or any other behavior that is the cause of the violence, at a medical facility or treatment facility
+Any person subject to a court's welfare protection order who intentionally violates or fails to comply with the welfare protection order without reasonable grounds, the court has the power to issue an arrest warrant to detain such person until compliance with the order, but not exceeding one month. If such person is temporarily released, the court may impose conditions to be observed during the temporary release.
 
-(๘) Requiring the person committing domestic violence to post a bond, when there is reasonable cause to believe that they may cause distress or annoyance under (๕) or cause incidents creating danger to the person subjected to violence or persons in the family, by having such person post a bond in the amount the court deems appropriate that they will not cause such incidents again throughout the specified period, with or without requiring security deposit
+#### Section 35
 
-(๙) Requiring the person committing domestic violence to surrender any weapons of which they are the owner to the Family Promotion and Protection Center for safekeeping until the behavior of the person committing domestic violence changes, or if the person committing domestic violence merely possesses such weapons, to surrender them to the Family Promotion and Protection Center, and for the Family Promotion and Protection Center to notify the owner to retrieve such weapons
+In the case where it appears to the court itself, or from a report of the Family Protection and Promotion Center, officials, social workers, psychologists, or from a petition or statement of the person subjected to domestic violence, the domestic violence perpetrator, or a family member that the circumstances concerning the domestic violence perpetrator or the family relationship of such person have changed, the court may order the termination of welfare protection before the expiration of the specified period or may order a modification of the welfare protection order by adding or reducing conditions or increasing or decreasing the period of welfare protection.
 
-(๑๐) Requiring the person committing domestic violence to pay compensation to alleviate the suffering of the person subjected to domestic violence or persons in the family where domestic violence has occurred
+In the case where the court issues an order modifying a welfare protection order which will result in greater impact on the domestic violence perpetrator, the court shall inquire into the facts or opinions of the domestic violence perpetrator, or may allow the domestic violence perpetrator to submit a written statement to the court for the court's consideration before issuing an order modifying the welfare protection order.
 
-(๑๑) Requiring the person committing domestic violence to receive rehabilitative treatment or other treatment besides (๖) and (๗) according to announcements of the Ministry of Public Health
+#### Section 36
 
-(๑๒) Requesting the court to order revocation of the parental authority of the person committing domestic violence in whole or in part, or prohibiting the person committing domestic violence from contacting such child whether directly or indirectly for the period the court deems appropriate, in the case where the person committing domestic violence has acted against a child for whom they have a duty to care and support
+In the case where domestic violence has occurred and the court has issued a welfare protection order, and the domestic violence perpetrator is prosecuted in a criminal case arising from the domestic violence, if the domestic violence perpetrator has fully complied with the welfare protection order, the criminal offense shall have the following effects:
 
-(๑๓) Requesting the court to order removal as guardian or curator, in the case where such person has committed domestic violence against a person under guardianship or curatorship
+(1) If the domestic violence constitutes an offense under Section 295, Section 379, Section 391, Section 392, Section 393, Section 397, and Section 398 of the Criminal Code, such offense shall be a compoundable offense.
 
-#### Article 30 In the case where a petition is made to the court for a protection order under the law on
+(2) In a criminal case, the court trying the criminal case shall take into account the results of compliance with the welfare protection order and consider it as grounds for leniency in suspending the punishment or suspending the determination of punishment under Section 56 or as grounds for mitigating the punishment under Section 78 of the Criminal Code.
 
-the Juvenile and Family Court and Juvenile and Family Case Procedure by any person other than the Family Protection and Promotion Center, for the benefit of protection, the head of the Center may file a petition to the court requesting the court to order the appointment of an official of the Family Protection and Promotion Center to provide opinions on protection to the court before the court issues a protection order. In the case where the head of the Center has not filed a petition to the court but the court considers it beneficial for protection, the court may order the Family Protection and Promotion Center to appoint an official of the Family Protection and Promotion Center to provide opinions on protection to the court before the court issues a protection order.
+(3) Domestic violence that constitutes a criminal case in which the offender has committed the offense because they themselves were subjected to violence or wrongfully treated repeatedly and continuously to the extent of causing severe physical or mental trauma, and a statement has been submitted for the consideration of the court trying the criminal case, the court may impose a punishment less than that prescribed by law for such offense to any extent.
 
-#### Article 31 In the case where a petition is made to the court for protection, if the court considers
+#### Section 37
 
-that it is necessary to provide protection or assistance to a victim of domestic violence or a family member, the court may order the Family Protection and Promotion Center to take action to provide protection or assistance to such person.
+In an urgent case where delay would cause danger to the life, body, or mind of a family member, and it is not possible to request from the court under Section 29 in time, the head of the center shall have the power to issue a temporary welfare protection order under Section 29 (3) (5) (6) and (9) to the extent necessary.
 
-#### Article 32 In the case where the court issues a protection order requiring a domestic violence perpetrator
+#### Section 38
 
-to comply, the court may specify the starting and ending period, provided that it shall not exceed one year, except for the correction, treatment, rehabilitation or medical or mental health treatment of the domestic violence perpetrator. In the case where medical information has been submitted for the court's consideration, the court may specify a period exceeding one year.
+After a welfare protection order has been issued under Section 37, the head of the center shall file a petition together with submitting such order to the court within forty-eight hours from the issuance of such order. If the court considers and approves, the welfare protection order shall continue to be in effect. In the case where the court does not approve of such welfare protection order in whole or in part, or the facts or circumstances have changed, the court shall conduct an inquiry and issue an order without delay, provided that the court may amend, modify, revoke such welfare protection order, or order otherwise as appropriate.
 
-In the case where the court orders a domestic violence perpetrator to take an oath and there is a violation of the oath,
+#### Section 39
 
-the provisions of Section 47 of the Penal Code shall apply mutatis mutandis.
+When a notification is made under Section 23 or a complaint or accusation is made under the Code of Criminal Procedure, or the injured person files a criminal case having the nature of domestic violence, no person shall print, advertise or disseminate to the public by any means any picture, story, or information that would cause damage to the person subjected to domestic violence, the domestic violence perpetrator, or family members.
 
-#### Article 33 In the case where the court issues a protection order under Article 29, the court may order
+The disclosure of information concerning the person subjected to domestic violence, the domestic violence perpetrator, or family members, in the case where it is for educational purposes, or for the benefit of the government or public benefit, if it is personal data, written consent must be obtained from such person, and the disclosure must not specify the name or particulars that would reveal whose data it is if such disclosure would unreasonably infringe upon personal rights or would cause danger to the life, health, or safety of any person. In any case, the disclosure of such information must be conducted in accordance with the law on information.
 
-the Family Protection and Promotion Center officials to monitor and supervise the domestic violence perpetrator's compliance with the order and report to the court at intervals deemed appropriate, and may order the domestic violence perpetrator, the victim of domestic violence, family members, or other related persons to appear before the court for inquiry into the progress or compliance with the court order.
+#### Section 40 In performing duties under this Act, officials shall have the following duties and powers:
 
-#### Article 34 Any person subject to a court protection order who intentionally violates or fails to comply
+(๑) To enter residences or places where incidents occur upon witnessing domestic violence or upon receiving notification under Section 23
 
-with the protection order without reasonable cause, the court has the power to issue a warrant for the arrest and detention of such person until compliance with the order, but not exceeding one month. If such person is temporarily released, the court may impose conditions to be complied with during the temporary release.
+(๒) To issue written summons to perpetrators of domestic violence, victims of domestic violence, or any related persons to provide statements or facts, as well as to submit documents or other evidence for consideration in proceeding with welfare protection
 
-#### Article 35 In the case where it appears to the court itself, or from reports of the Family Protection and Promotion
+(๓) To inspect, assess the conditions of problems that occur, compile facts and causes relating to domestic violence, report opinions or examination results of relevant professionals, and compile summaries for the head of the center to consider issuing a welfare protection order, or to propose to the court for consideration of issuing a welfare protection order, or to take any other action under this Act
 
-Center, officials, social workers, psychologists, or from petitions or statements of the victim of domestic violence, the domestic violence perpetrator, or family members, that the circumstances concerning the domestic violence perpetrator or the family relationships of such person have changed, the court may order the termination of protection before the expiration of the specified period or may order changes to the protection order by adding or reducing conditions or increasing or decreasing the period of protection.
+(๔) To ensure that victims of domestic violence receive assistance and protection on a preliminary temporary basis, receive medical examination and treatment according to medical standards, receive counseling and guidance from psychiatrists, psychologists, social workers, as well as receive remedies, rehabilitation, or other appropriate assistance
 
-In the case where the court orders changes to the protection order which will result in greater impact on the domestic violence perpetrator, the court shall inquire into the facts or opinions of the domestic violence perpetrator, or may have the domestic violence perpetrator submit a written statement to the court for use in the court's consideration before ordering changes to the protection order.
+(๕) To coordinate with administrative officials or police, hospital officials, or officials under other laws related to welfare protection to proceed under (๔)
 
-#### Article 36 In the case where domestic violence occurs and the court issues a protection order
+(๖) To search residences or places where incidents occur in order to find and assist victims of domestic violence
 
-together with the domestic violence perpetrator being prosecuted criminally as a result of domestic violence, if the domestic violence perpetrator has fully complied with the protection order, the criminal offense shall have the following effects:
+(๗) To prepare reports on performance of duties and submit them to the head of the center upon completion of any matter
 
-(1) If the domestic violence constitutes an offense under Section 295, Section 379,
+(๘) To perform other duties relating to the promotion and development of the family institution or welfare protection as ordered by the court or assigned by the head of the center
 
-#### Section 391, Section 392, Section 393, Section 397, and Section 398 of the Penal Code,
+A search under (๖) must have a search warrant, except where there are reasonable grounds to believe that if delayed until a search warrant can be obtained, the victim of domestic violence may be harmed causing danger to life or body, the search may be conducted without a search warrant, but must comply with the Criminal Procedure Code regarding searches
 
-such offense shall be a compoundable offense.
+In performing duties under (๑), (๔) and (๖), related persons shall provide reasonable facilities
 
-(2) In the criminal case, the court trying the criminal case shall hear the results of compliance with the protection order and take it into consideration as grounds for suspension of punishment or suspension of sentencing under Section 56 or as grounds for mitigation of punishment under Section 78 of the Penal Code.
+Section 41 In performing duties under this Act, officials must display their identification cards to related persons
 
-(3) Domestic violence that is a criminal case in which the offender committed the offense because the offender was subjected to violence or was wrongfully treated repeatedly and continuously, causing severe physical or mental trauma, and a statement has been submitted for the consideration of the court trying the criminal case, the court may impose punishment on such person less than that prescribed by law for such offense to any extent.
+The official identification card shall be in the form prescribed by announcement of the Minister of Social Development and Human Security
 
-#### Article 37 In urgent cases where delay would cause danger to the life, body, or mind
+#### Section 42 In performing duties under this Act, officials shall be competent officials under the Criminal Code
 
-of family members, which cannot be petitioned to the court under Article 29 in time, the head of the Center shall have the power to issue a temporary protection order under Article 29 (3), (5), (6), and (9) to the extent necessary.
+# Chapter 7 Penalties
 
-#### Article 38 Once a protection order has been issued under Article 37, the head of the Center shall
+#### Section 43 Any person who obstructs the performance of duties under Section 40 (๑), (๔) or (๖) shall be subject to imprisonment for a term not exceeding one year, or a fine not exceeding two hundred thousand baht, or both
 
-file a petition together with submitting such order to the court within forty-eight hours from the issuance of such order. If the court considers and approves, the protection order shall continue to be in effect. In the case where the court does not approve such protection order in whole or in part, or the facts or circumstances have changed, the court shall conduct an inquiry and issue an order without delay. In this regard, the court may amend, modify, revoke such protection order, or order otherwise as deemed appropriate.
+#### Section 44 Any person who fails to provide reasonable facilities under Section 40, paragraph three, shall be subject to a fine not exceeding ten thousand baht
 
-#### Article 39 When a notification has been made under Article 23 or a complaint or accusation has been made under the
+#### Section 45 Any person who violates Section 39 shall be subject to imprisonment for a term not exceeding six months, or a fine not exceeding sixty thousand baht, or both
 
-Code of Criminal Procedure, or the injured person has filed a criminal case characterized as domestic violence, no person shall print, advertise, or disseminate to the public by any means any image, story, or information which would cause damage to the victim of domestic violence, the domestic violence perpetrator, or family members.
+Transitional Provisions
 
-The disclosure of information concerning victims of domestic violence, domestic violence perpetrators, or family members, in cases where it is for educational benefit, or for official or public benefit, if it is personal information, written consent must be obtained from such person, and in making the disclosure, names or personal information that would reveal whose information it is must not be specified if such disclosure would unreasonably invade personal privacy or would cause danger to the life, health, or safety of any person. Disclosure may not be made. In this regard, such disclosure of information must be carried out in accordance with laws concerning information.
+#### Section 46
 
-#### Section 40 In performing duties under this Act, officials shall have the duties and powers
+Any person who has been sentenced to imprisonment and whose case has become final before the date this Act comes into force, who is subject to punishment under circumstances prescribed in Section 36 (๓), if such person has not yet been punished or is in the process of serving the sentence under the judgment, such person, a family member of such person, or a person assigned by such person may file a petition with the court that issued the final judgment to request that the court conduct an inquiry and determine the punishment for such person anew
 
-as follows
+#### Section 47
 
-(๑) To enter into a residence or place where an incident occurs when witnessing an act of domestic violence or receiving notification under Section 23
+All ministerial regulations, rules, or orders issued under the Protection of Victims of Domestic Violence Act, B.E. 2550 that are in force on the day before the date this Act comes into force shall remain in force to the extent that they are not inconsistent or contrary to this Act until regulations or announcements issued under this Act come into force
 
-(๒) To issue a written summons for the perpetrator of domestic violence, the victim of domestic violence, or any related person to provide testimony or facts, including to submit documents or other evidence for consideration in welfare protection proceedings
-
-(๓) To inspect, assess the problem situation that has occurred, gather facts and causes regarding domestic violence, report opinions or examination results of relevant professionals, and summarize results for the head of the center to consider issuing a welfare protection order, or submit to the court for consideration of issuing a welfare protection order, or take any other action under this Act
-
-(๔) To take action to ensure that victims of domestic violence receive preliminary temporary assistance and protection, receive medical examination and treatment according to medical standards, receive counseling from psychiatrists, psychologists, social workers, as well as receive remediation, rehabilitation, or other appropriate assistance
-
-(๕) To coordinate with administrative or police officials, hospital staff, or officials under other laws related to welfare protection to take action under (๔)
-
-(๖) To search a residence or place where an incident occurs to find and assist victims of domestic violence
-
-(๗) To prepare a report on the performance of duties to submit to the head of the center when any matter has been completed
-
-(๘) To perform other duties related to the promotion and development of the family institution or welfare protection as ordered by the court or assigned by the head of the center
-
-Searches under (๖) must have a search warrant, unless there is reasonable cause to believe that if delayed in obtaining a search warrant, the victim of domestic violence may be harmed in a manner causing danger to life or body, searches may be conducted without a search warrant, but must comply with the Code of Criminal Procedure regarding searches
-
-In performing duties under (๑), (๔) and (๖), relevant persons shall provide reasonable facilitation
-
-#### Section 41 In performing duties under this Act, officials must present
-
-their identification card to relevant persons
-
-Identification cards for officials shall be in accordance with the form prescribed by announcement of the Minister of Social Development
-
-and Human Security
-
-#### Section 42 In performing duties under this Act, officials shall be official persons
-
-under the Criminal Code
-
-# Chapter 7
-
-Penalties
-
-#### Section 43 Whoever obstructs the performance of duties under Section 40 (๑), (๔) or (๖) shall be liable to
-
-imprisonment for a term not exceeding one year, or a fine not exceeding two hundred thousand baht, or both
-
-#### Section 44 Whoever fails to provide reasonable facilitation under Section 40, paragraph three, shall be liable to
-
-a fine not exceeding ten thousand baht
-
-#### Section 45 Whoever violates Section 39 shall be liable to imprisonment for a term not exceeding six months, or a fine not exceeding
-
-sixty thousand baht, or both
-
-Transitory Provisions
-
-#### Section 46 Any person who has been sentenced to imprisonment and the case has become final before the date this Act comes into force
-
-and is subject to punishment with grounds as prescribed in Section 36 (๓), if that person has not yet served the sentence or is serving the sentence under the judgment, that person, a family member of that person, or a person authorized by such person may file a petition with the court that issued the final judgment to request the court to conduct an inquiry and determine the punishment for that person anew
-
-#### Section 47 All ministerial regulations, rules, or orders issued under the Protection of Domestic Violence Victims Act,
-
-B.E. 2550 that are in force on the day before the date this Act comes into force shall continue to be in force to the extent that they are not inconsistent or contrary to this Act until regulations or announcements issued under this Act come into force
-
-Person Giving Effect to the Royal Command
+Countersigning the Royal Command
 
 General Prayut Chan-o-cha
 
 Prime Minister
 
-Remark :- The reason for promulgation of this Act is that since the Protection of Domestic Violence Victims Act, B.E. 2550 prescribes criminal offenses that do not accord with the spirit of reducing domestic violence which intends to provide perpetrators of domestic violence with an opportunity to reform and deter repeat offenses, and the duties and powers of officials do not correspond to the current state of domestic violence problems. In addition, there is no provision for integration of cooperation among all sectors in solving problems, there is duplication with offenses under the Criminal Code. It is appropriate to abolish the criminal offense of domestic violence, improve measures for the protection of the welfare of persons in the family to be more appropriate, which will enhance good relations among persons in the family, and prescribe measures for the promotion, development, and protection of the family institution, so that the prevention and resolution of domestic violence problems will be effective. In addition, the Constitution of the Kingdom of Thailand provides that the State shall strengthen the family as an important fundamental component of society, including protecting and preventing persons in the family from domestic violence or unfair treatment, and providing for the treatment, rehabilitation, and remediation of victims of such acts. It is therefore necessary to enact this Act
+Remark :- The reason for promulgating this Act is that the Protection of Victims of Domestic Violence Act, B.E. 2550 prescribes criminal offenses that do not align with the intention to reduce domestic violence by providing perpetrators of domestic violence the opportunity to rehabilitate and deter repeat offenses, and the duties and powers of officials are inconsistent with the current state of domestic violence problems. In addition, there are no provisions for integrating cooperation among all sectors in solving problems, there is redundancy with offenses under the Criminal Code. It is appropriate to abolish criminal offenses for domestic violence, improve measures for the protection of welfare of family members to be more appropriate, which will strengthen good relationships among family members, and establish measures for the promotion, development and protection of the family institution in order for the prevention and resolution of domestic violence problems to be effective. Moreover, the Constitution of the Kingdom of Thailand requires the State to strengthen families as an important basic component of society, as well as protect and prevent family members from violence or unfair treatment and provide for the treatment, rehabilitation and remedies for such victims. It is therefore necessary to enact this Act

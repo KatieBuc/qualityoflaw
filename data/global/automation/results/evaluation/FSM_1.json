@@ -1,0 +1,949 @@
+{
+  "policy_file": "FSM_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T14:21:41.151530+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "(7) \"Domestic violence\" means any offense listed in Chapter 5 of Title 61 of this Code, captioned \"Offenses Against the Person\" or Chapter 7 of Title 61 of this Code, captioned \"Offenses Against the Family\", committed by a person against a family or household member as defined by this section, or the occurrence of an offense of one or more of the following acts by a person against a family or household member as defined by this section, but does not include discipline as described by Subsection (3) of this section or acts of self-defense or defense of others:\n(1) Any offense listed in Chapter 5 of Title 61 of this Code, captioned \"Offenses Against the Person\" and any offense listed in Chapter 7 of Title 61 of the Code, captioned \"Offenses Against the Family\" committed by a person against a family or household member as defined by (\\S 1 - 102) of this chapter of the Code shall be deemed to be an act of domestic violence and shall be subject to:",
+      "rationale": "The text contains operative provisions that define “Domestic violence” and establish that specified offenses against family/household members are deemed acts of domestic violence and subject to special legal provisions, satisfying substantive legal framework coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "(7) \"Domestic violence\" means any offense listed in Chapter 5 of Title 61 of this Code, captioned \"Offenses Against the Person\" or Chapter 7 of Title 61 of this Code, captioned \"Offenses Against the Family\", committed by a person against a family or household member as defined by this section, or the occurrence of an offense of one or more of the following acts by a person against a family or household member as defined by this section, but does not include discipline as described by Subsection (3) of this section or acts of self-defense or defense of others:\n\n(1) Any offense listed in Chapter 5 of Title 61 of this Code, captioned \"Offenses Against the Person\" and any offense listed in Chapter 7 of Title 61 of the Code, captioned \"Offenses Against the Family\" committed by a person against a family or household member as defined by (\\S 1 - 102) of this chapter of the Code shall be deemed to be an act of domestic violence and shall be subject to:",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(d) A defendant whose current charge involves serious bodily injury, or sexual assault, unless the court finds that due to unusual circumstances diversion of the criminal proceedings is manifestly in the interest of justice.",
+      "rationale": "The framework explicitly references “sexual assault” within an operative provision on diversion ineligibility, indicating sexual assault is treated as a legally relevant category within the domestic-violence legal process (i.e., it has attached legal consequences).",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) A defendant whose current charge involves serious bodily injury, or sexual assault, unless the court finds that due to unusual circumstances diversion of the criminal proceedings is manifestly in the interest of justice.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(2) \"Bodily injury\" has the same meaning as that utilized by the courts under Title 61 of the Code, as amended; PROVIDED that for purposes of this chapter the term \"bodily injury\" shall include \"bodily harm\" as that term is utilized by the courts under Title 61 of the Code, as amended.\n(f) The use or threatened use of physical force.",
+      "rationale": "The text includes operative references to bodily injury/bodily harm and to the use or threatened use of physical force in domestic-violence policing considerations, demonstrating substantive coverage of physical violence concepts with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) \"Bodily injury\" has the same meaning as that utilized by the courts under Title 61 of the Code, as amended; PROVIDED that for purposes of this chapter the term \"bodily injury\" shall include \"bodily harm\" as that term is utilized by the courts under Title 61 of the Code, as amended.\n\n(f) The use or threatened use of physical force.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(a) Psychological abuse of a family or household member;\n(12) \"Psychological abuse\" means, for purposes of this chapter, a course of conduct on the part of one member of the family or household toward another member of the family or household that can endanger the mental and physical health and efficiency of the other person to such an extent as to render continuance of the family or household relation intolerable.",
+      "rationale": "The framework expressly includes “psychological abuse” in the operative definition of domestic violence and provides an operative definition of psychological abuse, meeting the criterion for substantive coverage of psychological violence/abuse.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "(a) Psychological abuse of a family or household member;\n\n(12) \"Psychological abuse\" means, for purposes of this chapter, a course of conduct on the part of one member of the family or household toward another member of the family or household that can endanger the mental and physical health and efficiency of the other person to such an extent as to render continuance of the family or household relation intolerable.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(f) Deprivation of economic benefits of a spouse.",
+      "rationale": "The operative definition of domestic violence includes “deprivation of economic benefits of a spouse,” which is an explicit economic-abuse form with legal consequences under the domestic-violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(f) Deprivation of economic benefits of a spouse.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor do they establish related minimum-age or protective rules.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor do they establish femicide-specific aggravation, classification, or monitoring measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention trafficking in persons/human trafficking or trafficking-related exploitation, nor do they identify trafficking victims as a protected group or provide trafficking-specific measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention sexual exploitation or sexual slavery (or equivalent terms), and the single reference to “sexual assault” does not establish exploitation/slavery or a sexual-exploitation nexus as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences reference communication methods (e.g., telephoning, emailing, texting) only as channels for prohibited contact in protective orders, without recognising cyber/digital abuse as a distinct technology-facilitated form of violence or defining/criminalising such conduct.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(2) In addition to the domestic violence offenses referred to in Subsection (1) of this section, any person who intentionally, knowingly, or recklessly commits an act of domestic violence, specifically listed in Paragraphs (a) through (f) of §1-102(8) of this chapter of the Code, is guilty of a misdemeanor offense of domestic violence and upon conviction thereof shall be imprisoned for not more than one year, or fined not more than $1000, or both such fine and imprisonment.",
+      "rationale": "The framework explicitly makes specified acts of domestic violence a misdemeanor and attaches concrete criminal sanctions (imprisonment up to one year and/or a fine up to $1000) upon conviction, satisfying the requirement for a defined criminal offence with an attached penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(e) Who would be believed by any reasonable person to be an individual described in Paragraphs (a) through (d), above, inclusive. (\\S 1 - 103) . Domestic violence offenses. (1) Any offense listed in Chapter 5 of Title 61 of this Code, captioned \"Offenses Against the Person\" and any offense listed in Chapter 7 of Title 61 of the Code, captioned \"Offenses Against the Family\" committed by a person against a family or household member as defined by (\\S 1 - 102) of this chapter of the Code shall be deemed to be an act of domestic violence and shall be subject to:",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(1) A person who is or has been a victim of a crime involving domestic violence may file a petition in the court for a protective order against a family or household member.\nThe provisions of a protective order issued under this section are effective for one year unless earlier dissolved by court order.\n(1) Any knowing violation of a protective court order issued under the authority of §1-109 or §1-110 of this chapter of the Code shall be a misdemeanor punishable by imprisonment for not more than one year or by a fine of not more than $1,000, or both such fine and imprisonment.",
+      "rationale": "The framework provides an operative protective-order mechanism: it specifies who may apply (a victim may file a petition in court), sets the order’s duration (effective for one year), and defines a consequence for breach (knowing violation is a misdemeanor punishable by imprisonment/fine).",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) A person who is or has been a victim of a crime involving domestic violence may file a petition in the court for a protective order against a family or household member.\n\nThe provisions of a protective order issued under this section are effective for one year unless earlier dissolved by court order.\n\n(1) Any knowing violation of a protective court order issued under the authority of §1-109 or §1-110 of this chapter of the Code shall be a misdemeanor punishable by imprisonment for not more than one year or by a fine of not more than $1,000, or both such fine and imprisonment.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police powers/duties (e.g., arrest, primary aggressor assessment) and training courses for police handling domestic violence complaints, but they do not designate or mandate a specific specialised unit/desk/division within police services for VAW victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general court procedures for protective orders and diversion hearings, but they do not establish or mandate a specialised court/chamber/judicial officer or a dedicated specialised/fast-track judicial procedure specifically for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address spousal evidentiary privileges and domestic-violence procedures, but they do not expressly criminalise rape within marriage, state that spousal status is not a defence to sexual violence, or otherwise remove a marital/spousal exemption for sexual offences. A reference to “sexual assault” appears only in the context of diversion ineligibility and does not establish marital-rape criminal liability or remove an exemption.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "This act shall take effect upon its approval by the Governor, or upon its becoming law without such approval; PROVIDED that Section 1- 109 through Section 1- 117 of Chapter 1 of Title 53 of the Pohnpei Code, as added to the Code by this act, shall not take effect until these sections of the Code are amended to provide for an effective date for said sections; PROVIDED FURTHER that not later than 30 days following the effective date of this act the Governor shall establish a task force to review and study the concept of utilizing protective orders in the context of domestic violence situations in this state; PROVIDED FURTHER that the task force shall submit its recommendations to the Governor and the Legislature no later than six months following the effective date of this act.",
+      "rationale": "The framework requires the Governor to establish a task force to review and study protective orders in domestic violence situations and report recommendations to the Governor and Legislature, which constitutes a formal coordination mechanism (a task force) across institutions for implementation-related review.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "This act shall take effect upon its approval by the Governor, or upon its becoming law without such approval; PROVIDED that Section 1- 109 through Section 1- 117 of Chapter 1 of Title 53 of the Pohnpei Code, as added to the Code by this act, shall not take effect until these sections of the Code are amended to provide for an effective date for said sections; PROVIDED FURTHER that not later than 30 days following the effective date of this act the Governor shall establish a task force to review and study the concept of utilizing protective orders in the context of domestic violence situations in this state; PROVIDED FURTHER that the task force shall submit its recommendations to the Governor and the Legislature no later than six months following the effective date of this act.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(1) The Department of Public Safety shall maintain a complete and systematic record of all protective orders with respect to domestic violence incidents, including orders which have not yet been served and proofs of service in effect.\nThis shall be used to inform police officers responding to domestic violence calls of the existence, terms, and effective dates of protective orders in effect.",
+      "rationale": "The framework assigns the Department of Public Safety responsibility to maintain a complete and systematic record of protective orders related to domestic violence incidents, and specifies that this record is used to inform responding police officers—meeting the requirement to establish/assign responsibility for recording and managing case-related information.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) The Department of Public Safety shall maintain a complete and systematic record of all protective orders with respect to domestic violence incidents, including orders which have not yet been served and proofs of service in effect.\n\nThis shall be used to inform police officers responding to domestic violence calls of the existence, terms, and effective dates of protective orders in effect.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention gender mainstreaming, gender mainstreaming mechanisms (focal points/working groups), or integrating gender mainstreaming into planning/budgeting/institutional responsibilities for violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.\nThe course or courses of instruction and the guidelines shall stress enforcement of criminal laws in domestic violence situations, availability of civil remedies and community resources, and protection of the victim.",
+      "rationale": "The framework provides that the Department of Public Safety shall implement training courses for police officers on handling domestic violence complaints and develop response guidelines, which is an explicit training/capacity-building provision for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.\n\nThe course or courses of instruction and the guidelines shall stress enforcement of criminal laws in domestic violence situations, availability of civil remedies and community resources, and protection of the victim.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences include recordkeeping, reporting in specific cases, and a time-limited task force to study protective orders, but do not establish a monitoring and evaluation mechanism/process for implementation or service delivery of the domestic violence framework.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "(3) The fee shall be paid into a revolving fund of the Pohnpei Treasury hereby established and maintained apart from other funds of the Pohnpei Supreme Court.\nThe revolving fund shall be expended by the Pohnpei Supreme Court without necessity of appropriation to hire, as independent contractors, licensed individual and family counselors who shall conduct either group sessions or individual sessions for the perpetrators of domestic violence, victims of domestic violence or children who have witnessed domestic violence.",
+      "rationale": "The framework establishes a revolving fund in the Pohnpei Treasury and provides that it shall be expended by the Pohnpei Supreme Court (without necessity of appropriation) to hire licensed counselors for perpetrators, victims, or children who witnessed domestic violence—creating a dedicated funding mechanism supporting response services.",
+      "coverage": "Substantive",
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) The fee shall be paid into a revolving fund of the Pohnpei Treasury hereby established and maintained apart from other funds of the Pohnpei Supreme Court.\n\nThe revolving fund shall be expended by the Pohnpei Supreme Court without necessity of appropriation to hire, as independent contractors, licensed individual and family counselors who shall conduct either group sessions or individual sessions for the perpetrators of domestic violence, victims of domestic violence or children who have witnessed domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address counselling/education programs and police training/response, but do not establish or recognise an integrated/one-stop/multidisciplinary service mechanism coordinating multiple victim services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) A person who is or has been a victim of a crime involving domestic violence may file a petition in the court for a protective order against a family or household member.\n(3) A police officer, on behalf of and with the consent of a victim of a crime involving domestic violence, may request an emergency protective order from a judicial officer.",
+      "rationale": "The framework provides operative mechanisms for victims to seek assistance/protection by filing petitions for protective orders in court and by allowing police officers (with victim consent) to request emergency protective orders, which function as formal help-seeking/reporting channels for domestic violence situations.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) A person who is or has been a victim of a crime involving domestic violence may file a petition in the court for a protective order against a family or household member.\n\n(3) A police officer, on behalf of and with the consent of a victim of a crime involving domestic violence, may request an emergency protective order from a judicial officer.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only shelter-related reference is reimbursement of expenses (including shelter) in protective-order relief, which does not establish, mandate, or recognise provision of shelter/safe accommodation or require an authority to provide accommodation-based protection.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text allows appointment of a guardian ad litem or attorney for a minor in protective-order proceedings, but does not provide legal aid/assistance to women victims/survivors of violence generally, nor establish an entitlement or service mechanism for victim legal assistance.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Medical expenses are mentioned only as reimbursable costs in protective-order relief, without any operative requirement to provide medical examination/treatment or assign health services responsibilities for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "The revolving fund shall be expended by the Pohnpei Supreme Court without necessity of appropriation to hire, as independent contractors, licensed individual and family counselors who shall conduct either group sessions or individual sessions for the perpetrators of domestic violence, victims of domestic violence or children who have witnessed domestic violence.",
+      "rationale": "The framework establishes funding to hire licensed individual and family counselors to conduct sessions that include victims of domestic violence, which constitutes an operative provision for counselling/psychosocial support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "The revolving fund shall be expended by the Pohnpei Supreme Court without necessity of appropriation to hire, as independent contractors, licensed individual and family counselors who shall conduct either group sessions or individual sessions for the perpetrators of domestic violence, victims of domestic violence or children who have witnessed domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No cited sentence mentions religious or spiritual counselling, pastoral care, faith-based support, or involvement of religious leaders/institutions in victim support services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on protective orders, enforcement, diversion, and counselling sessions; they do not establish longer-term recovery/rehabilitation/reintegration supports (e.g., livelihood, housing support, vocational training) for victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(1) In any case in which a person is convicted of violating this chapter and probation is granted, the court shall require participation in an education and treatment program if one should be available.\n(o) Order the respondent, at the respondent's expense, to participate in a program for the rehabilitation of perpetrators of domestic violence under this chapter; and",
+      "rationale": "The framework requires participation in education and treatment programs as a probation condition and authorises protective orders to require respondents to participate in perpetrator rehabilitation programs, establishing perpetrator-focused intervention/behaviour-change programming.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) In any case in which a person is convicted of violating this chapter and probation is granted, the court shall require participation in an education and treatment program if one should be available.\n\n(o) Order the respondent, at the respondent's expense, to participate in a program for the rehabilitation of perpetrators of domestic violence under this chapter; and",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern counseling/education and treatment programs for perpetrators (and services for victims/children) and training courses for police handling domestic violence complaints. These are response/rehabilitation and professional training measures, not public information/awareness/education activities directed at violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences require or provide information/education/awareness activities about gender equality or women’s rights, nor do they link such activities to preventing violence against women. The text focuses on domestic-violence offenses, police powers, protective orders, and perpetrator programs/training.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references enforcement of criminal laws in domestic violence situations in the context of police training, it does not provide for dissemination or public education/awareness about laws/policies/legal protections related to violence against women for communities or the public. It mainly establishes legal provisions and professional training/response mechanisms.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences mention education/treatment programs for offenders and training courses for police, but do not identify schools, curricula, educational institutions, or education-quality improvements as measures to prevent violence against women. No education authority or institution is tasked with VAW-prevention education.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially related content concerns perpetrator counseling/education and treatment programs, which are post-incident rehabilitation measures and not primary prevention activities engaging men and boys (e.g., norm-change/positive masculinity programmes) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic violence procedures (protective orders, police duties, diversion, counseling/treatment programs, training) and allow hiring licensed counselors as independent contractors, but they do not mention civil society organisations or NGOs, nor establish any consultation/partnership/coordination mechanism with them for prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially related language references “customs and traditions” in defining acceptable discipline and a general public policy statement about traditions, but there is no operative provision establishing or requiring engagement/collaboration with religious or traditional leaders/organisations in domestic violence prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions “education and treatment programs” and police “training courses,” but it does not identify schools, universities, or other education institutions as partners or assign them roles in preventing/responding to domestic violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences concern domestic violence legal procedures and funding/training arrangements; they do not mention international organisations or establish any cooperation mechanism with them related to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include training, counseling, protective orders, and general policy statements, but do not mention media organisations/actors or establish any media engagement mechanism for prevention/awareness/response.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the training provision references “community resources” and the public policy section references “communities,” the text does not establish or require community/public participation or collaboration mechanisms in domestic violence prevention or response (no community mobilisation, community partner roles, or public engagement framework).",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provisions do not mention businesses, employers, or private-sector actors as partners in prevention/response. Hiring licensed counselors as independent contractors is a procurement/service-delivery arrangement, not an explicit private-sector engagement framework for VAW prevention/response under the criterion’s terms.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe user fees paid by offenders into a revolving fund of the Pohnpei Treasury and mention that training may occur if monies are budgeted or available via grants/donations, but they do not explicitly identify a local government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference a revolving fund in the Pohnpei Treasury funded by fees and mention possible special grants/donations, but do not explicitly mention a national government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only potentially relevant language refers generally to “special grants or donations” and to internal state mechanisms (fees and a Pohnpei Treasury revolving fund). There is no explicit mention of international assistance, donors, UN agencies, foreign governments, or other international partners.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.",
+      "rationale": "The policy explicitly notes that implementation may depend on funds being available through “special grants or donations,” which constitutes a non-budget, non-governmental funding source category (i.e., other legal sources).",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text discusses fees paid into a Pohnpei Treasury revolving fund and mentions possible grants/donations, but does not explicitly identify a provincial government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 15,
+    "resolved": 15,
+    "rate": 1.0
+  }
+}

@@ -10,13 +10,13 @@ Official Gazette of the Republic of Rwanda
 
 Summary
 
-A. Law
+A. Laws
 
 Law determining the organization and functioning of the National Unity and Reconciliation Commission…………………………………………………………………………………….2
 
-No45/2008 of 09/09/2008
-
 Law on counter terrorism ……………………………………………………………………20
+
+No45/2008 of 09/09/2008
 
 Law on prevention and punishment of gender- based violence………………………………81
 
@@ -24,11 +24,11 @@ B. Trading Companies
 
 SDV RWANDA S.A.R.L
 
-Extract from the Minutes of the Extraordinary General Meeting of Associates, of 03 December 2003………………………………………………………………………………106
+Extract from the Minutes of the Extraordinary General Meeting of associates, of December 03, 2003………………………………………………………………………………106
 
 SDV TRANSAMI RWANDA S.A.R.L
 
-Extract from the Minutes of the Extraordinary General Meeting of Associates of 1st June
+Extract from the Minutes of the Extraordinary General Meeting of associates of June 1st
 
 OG N°14 OF 06 04 2009
 
@@ -42,7 +42,7 @@ Article One: Purpose of the Law
 
 Article 2: Definitions of terms
 
-CHAPTER II: PREVENTION AND PROTECTION AGAINST GENDER-BASED VIOLENCE
+CHAPTER II: PREVENTION AND PROTECTION AGAINST GENDER- BASED VIOLENCE
 
 Article 3: Threatening by way of deprivation of certain rights
 
@@ -113,51 +113,58 @@ OG N°14 OF 06 04 2009
 #### Article 30: Violence stirred up by the use narcotic drugs, pictures, signs, language or writing
 
 #### Article 31: Penalty for committing sexually
+
 indecent acts
 
 #### Article 32: Penalty for violence against an
+
 eldery person
 
 #### Article 33: Penalty for violence against a
+
 handicapped person
 
 #### Article 34: Penalty for defaming a person
+
 or his/her job
 
 #### Article 35: Penalty for violence on the
-grounds of depriving someone of his/her
-rights
+
+grounds of depriving someone of his/her rights
 
 #### Article 36: Penalty for a person refusing to
-assist the victim of violence or to testify
-over the violence
+
+assist the victim of violence or to testify over the violence
 
 #### Article 37: Penalty for lying against
 
 OG N°14 OF 06 04 2009
 
-somebody of having committed gender
-based violence
+somebody of having committed gender based violence
 
 # CHAPTER IV: MISCELLANEOUS AND
+
 FINAL PROVISIONS
 
-#### Article 38:
-Damages
+#### Article 38
+
+Article 38: Damages
 
 #### Article 39: Legalizing unlawful marriages
+
 and commun assets distribution
 
 #### Article 40: Abrogating provisions
 
 #### Article 41: Commencement
 
+gukurikizwa
+
 OG N°14 OF 06 04 2009
 
 LAW N°59/2008 OF 10/09/2008 ON PREVENTION AND PUNISHMENT OF GENDER- BASED VIOLENCE
 
-We, KAGAME Paul,
-President of the Republic;
+We, KAGAME Paul, President of the Republic;
 
 THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
 
@@ -207,21 +214,25 @@ CHAPTER ONE: GENERAL PROVISIONS
 
 Article One: Purpose of the Law
 
-This Law is aimed at preventing and suppressing the gender- based violence.
+This Law is aimed at preventing and suppressing the gender- based violence
 
 #### Article 2: Definitions of terms
 
-Under this Law, the following terms shall have the following definitions :
+Under this Law, the following terms shall have the following definitions:
 
 1° gender based violence: any act that results in a bodily, psychological, sexual and economic harm to somebody just because they are female or male. Such act results in the deprivation of freedoom and negative consequences. This violence may be exercised within or outside households them.
 
-2° marriage : contract entered between a man and a woman in accordance with the law;
+2° marriage: contract entered between a man and a woman in accordance with the law;
 
-3° polygamy: the fact that one person marries a second spouse while the marriage with the first one is still valid.
+3° polygamy: the fact that one person
 
-4° concubinage: the fact that two people live permanently as if they were spouses though they are not married while one of them is legally married.
+marries a second spouse while the marriage with the first one is still valid.
+
+4° concubinage: the fact that two people live permanently as if they were spouses though they are not married while one of
 
 OG N°14 OF 06 04 2009
+
+them is legally married.
 
 5° adultery: the fact of having sex with a person who is maried to someone else;
 
@@ -237,7 +248,7 @@ OG N°14 OF 06 04 2009
 
 10° indicency: acts or behaviour different from good morals and politeness, degrading human being;
 
-11° elderly : any person above sixty five (65) years of age;
+11° elderly: any person above sixty five (65) years of age;
 
 12° harassment: putting someone in unrest condition by persecuting, nagging, scorning or insulting him/her and others;
 
@@ -249,21 +260,17 @@ It is forbidden to use threat of depriving someone of certain rights for the pur
 
 #### Article 4: Distorting tranquility of one's spouse
 
+It is forbidden to distort tranquility of one‟s spouse due to polygamy, concubinage or adultery.
 
+It is forbidden to distort tranquility of one‟s spouse because of dowary, reproduction and his/her natural phisionomy.
 
-It is forbidden to distort tranquility of one's spouse due to polygamy, concubinage or adultery.
-
-It is forbidden to distort tranquility of one's spouse because of dowary, reproduction and his/her natural phisionomy.
-
-OG N°14 OF 06 04 2009
-
-It is forbidden to harass to deprive one's spouse of the right to property and to employment.
+It is forbidden to harass to deprive one‟s spouse of the right to property and to employment.
 
 #### Article 5: Conjugal rape
 
 Both spouses have equal rights as to sexual intercourse, reproductive health and family planning.
 
-It is forbidden to make sex with one's spouse without one's consent.
+It is forbidden to make sex with one‟s spouse without one‟s consent.
 
 #### Article 6: Violence as the cause of divorce
 
@@ -275,11 +282,7 @@ At the time divorce is being decided, the rights of children from the spouses sh
 
 The parent, trustee or any other person responsible for a child shall protect the latter against any gender based violence.
 
-It shall be forbbiden not to cater for child
-
-OG N°14 OF 06 04 2009
-
-under one's trusteeship just because of whether the child is male or female.
+It shall be forbbiden not to cater for child under one‟s trusteeship just because of whether the child is male or female.
 
 #### Article 8: Maternity leave
 
@@ -297,14 +300,11 @@ Pregnancy and delivery shall not constitute cause for depriving a student of her
 
 It is forbidden to use drugs, films, signs, language, and other means with the intention of exercising gender based violence.
 
-OG N°14 OF 06 04 2009
-
 Any person must prevent gender based violence, rescue and call for rescue the victims of this violence.
 
-A Prime Minister's Order shall determine modalities in which government institutions prevent gender based violence and for receiving, relieving, defending, medicating and assisting the victim for the purpose of rehabilitating his/her health.
+A Prime Minister‟s Order shall determine modalities in which government institutions prevent gender based violence and for receiving, relieving, defending, medicating and assisting the victim for the purpose of rehabilitating his/her health.
 
 #### Article 11: Prevention of indecent acts
-
 
 It is forbidden for any person to have any indecent conduct and behaviour.
 
@@ -314,13 +314,11 @@ Section One: Cases relating to gender based violence
 
 #### Article 12: Place of hearing
 
-
 Where it is convenient for the victim, gender based violence related cases shall be heard and pronounced at the scene of the crime if possible.
 
 OG N°14 OF 06 04 2009
 
 #### Article 13: Production of evidences and testimonies
-
 
 Notwithstanding other legal provisions, evidences or testimonies related to gender based violence shall be produced in the courts by any person holding them.
 
@@ -330,17 +328,15 @@ Section 2: Penalties for gender based violence offences
 
 #### Article 14: Penalty for adultery
 
-
 Any person convicted with adultery shall be liable to imprisonment sentence of between six (6) months and two (2) years.
 
 Penalties provided for in the preceding paragraph shall apply to the co-offender envolved in adultery.
 
 #### Article 15: Prosecution for adultery
 
+Prosecution for adultery shall not be started unless the offender‟s spouse so claims.
 
-Prosecution for adultery shall not be started unless the offender's spouse so claims.
-
-The offender's spouse may, at any step of procedings, decide to withdraw the case.
+The offender‟s spouse may, at any step of procedings, decide to withdraw the case.
 
 OG N°14 OF 06 04 2009
 
@@ -350,7 +346,6 @@ Such withdrawal or suspension shall apply to both persons envolved in adultery.
 
 #### Article 16: Penalty for rape
 
-
 Any person who is guilty with rape shall be liable to imprisonment of ten (10) years to fifteen (15) years.
 
 Where rape has resulted in a bodily or a mental illness, the person guilty with rape shall be liable to imprisonment of fifteen (15) years to twenty (20) years and medical care fees for the person raped shall be bone by him/her.
@@ -358,7 +353,6 @@ Where rape has resulted in a bodily or a mental illness, the person guilty with 
 Where rape has resulted in a terminal illness or death, the guilty person shall be liable to life imprisonment.
 
 #### Article 17: Penalty for abduction
-
 
 Abduction shall be liable to imprisonment of five (5) years to eight (8) years and a fine between one hundred thousand Rwandan francs (100. 000 Rwf) and two hundred thousand Rwandan francs (200,000 Rwf).
 
@@ -408,75 +402,51 @@ Any person guilty of sexual slavery shall be liable to imprisonment of ten (10) 
 
 Any employer or any other person guilty of exercising sexual harassment by way of orders, intimidation and terror over a person he/she leads shall be liable to imprisonment of two (2) years to five (5) years and a fine between one hundred thousand (100,000 Rwf) Rwandan francs and two hundred thousand (200,000 Rwf) Rwandan francs.
 
-#### Ingingo ya 25: Igihano cy'uwishe uwo Article 25: Penalty for someone who kills Article 25 : Peine pour meurtre du conjoint
+#### Article 25: Penalty for someone who kills his/her spouse
 
-bashyingiranywe his/her spouse
-
-Bitabangamiye ibiteganywa n‟Igitabo Subject to the provisions of the Penal Code, Sous réserve des dispositions du Code Pénal, est cy‟Amategeko Ahana ibyaha, ahanishwa any person guilty of killing his/her spouse punie d‟une peine d‟emprisonnement à perpétuité, igifungo cya burundu, umuntu wese wishe uwo shall be liable to life imprisonment. toute personne reconnue coupable du meurtre de bashyingiranywe. son conjoint.
+Subject to the provisions of the Penal Code, any person guilty of killing his/her spouse shall be liable to life imprisonment.
 
 OG N°14 OF 06 04 2009
 
-#### Ingingo ya 26: Igihano cy'ubuza Article 26: Penalty for distorting Article 26: Peine pour atteinte à la tranquillité
+#### Article 26: Penalty for distorting tranquility of one's spouse on sexual grounds
 
-umudendezo uwo bashyingiranywe ashingiye tranquility of one's spouse on sexual de son conjoint pour des raisons sexuelles ku gitsina grounds
+Any person guilty of the offence referred to in paragraph 2 and 3 of Article 4 of this Law shall be liable to imprisonment of six (6) months to two (2) years and a fine between fifty thousand (50,000 Rwf) Rwandan francs and two hundred thousand (200,000 Rwf) Rwandan francs.
 
-Umuntu wese uhamwe n‟icyaha cy‟ihohoterwa Any person guilty of the offence referred to in Toute personne reconnue coupable de l‟infraction kivugwa mu gika cya 2 n‟icya 3 cy‟ingingo ya 4 paragraph 2 and 3 of Article 4 of this Law visée aux alinéas 2 et 3 de l‟article 4 de la y‟iri tegeko ahanishwa igifungo kuva ku mezi shall be liable to imprisonment of six (6) présente loi, est punie d‟une peine atandatu (6) kugeza ku myaka ibiri (2) months to two (2) years and a fine between d‟emprisonnement de six (6) mois à deux (2) ans n‟ihazabu y‟amafaranga kuva ku bihumbi fifty thousand (50,000 Rwf) Rwandan francs et d‟une amende de cinquante mille (50.000 Frw) mirongo itanu (50.000 Frw) kugeza ku bihumbi and two hundred thousand (200,000 Rwf) à deux cent mille (200.000 Frw) francs rwandais. magana abiri (200.000 Frw). Rwandan francs.
+#### Article 27: Penalty for sexual torture
 
-#### Ingingo ya 27: Igihano cy'uwangiza imyanya Article 27: Penalty for sexual torture Article 27 : Peine pour torture sexuelle
+Any person guilty of violence by exercising sexual torture or intending to commit sexual torture shall be liable to the life imprisonment with special provisions.
 
-ndangagitsina
+#### Article 28: Penalty for gender based human trafficking
 
-Uwakoze ihohoterwa, yangiza cyangwa agamije Any person guilty of violence by exercising Toute personne coupable de torture ou de kwangiza imyanya ndangagitsina ahanishwa sexual torture or intending to commit sexual tentative de torture sexuelle est passible d‟une igifungo cya burundu cy‟umwihariko. torture shall be liable to the life imprisonment peine de réclusion criminelle à perpetuité. with special provisions.
-
-#### Ingingo ya 28: Igihano cy'ucuruza abantu Article 28: Penalty for gender based Article 28: Peine pour trafic sexuel de
-
-bishingiye ku gitsina human trafficking personnes
-
-Umuntu wese uhamwe n‟igikorwa cyo gucuruza Any person guilty of gender based human Toute personne reconnue coupable du trafic abantu bishingiye ku gitsina, ahanishwa trafficking shall be liable to imprisonment of sexuel de personnes est punie d‟une peine igifungo kuva ku myaka cumi n‟itanu (15) fifteen (15) years to twenty (20) years and a d‟emprisonnement de quinze (15) à vingt (20) ans kugeza kuri makumyabiri (20) n‟ihazabu yo fine between five hundred thousand (500,000 et d‟une amende de cinq cent mille (500.000 Frw) kuva ku mafaranga ibihumbi magana atanu Rwf) Rwandan francs and two million à deux millions (2.000.000 Frw) de francs (500.000 Frw) kugeza kuri miliyoni ebyiri (2,000,000 Rwf) Rwandan francs. rwandais.
-
-(2.000.000 Frw).
+Any person guilty of gender based human trafficking shall be liable to imprisonment of fifteen (15) years to twenty (20) years and a fine between five hundred thousand (500,000 Rwf) Rwandan francs and two million (2,000,000 Rwf) Rwandan francs.
 
 OG N°14 OF 06 04 2009
 
-#### Ingingo ya 29: Igihano cy'uwanduza umuntu Article 29: Penalty for intentionally Article 29: Peine pour contamination
+#### Article 29: Penalty for intentionally transmitting a terminal disease
 
-indwara idakira yabigambiriye transmitting a terminal disease volontaire d'une maladie incurable
+Any person guilty of intentionally transmitting a terminal disease by sexual way to someone else shall be liable to life imprisonment.
 
-Umuntu wese ukoresheje undi imibonano Any person guilty of intentionally Toute personne coupable de la contamination mpuzabitsina agambiriye kumwanduza indwara transmitting a terminal disease by sexual way volontaire d‟une maladie incurable par voie idakira ahanishwa igifungo cya burundu. to someone else shall be liable to life sexuelle est punie d‟une peine d‟emprisonnement imprisonment. à perpetuité.
+#### Article 30: Violence stirred up by the use narcotic drugs, pictures, signs, language or writing
 
-#### Ingingo ya 30: Igihano cy'ihohoterwa Article 30: Violence stirred up by the use Article 30: Peine pour violence causée par
+Any person guilty of using drugs, narcotics, pictures, signs, language or writing to stir up sexual violence shall be liable to imprisonment sentence of between five (5) years and eighty ( 8) years and a fine between one hundred thousand (100,000 Rwf) and two hundred thousand (200,000 Rwf) Rwandan francs.
 
-rikoresheje imiti, ibiyobyabwenge, narcotic drugs, pictures, signs, language or l'usage des médicaments, des stupéfiants, des amashusho, ibimenyetso, imvugo cyangwa writing images, des gestes, de langages ou écrits inyandiko
+#### Article 31: Penalty for committing sexually indecent acts
 
-Umuntu wese ukoresheje imiti, Any person guilty of using drugs, narcotics, Toute personne utilisant les stupéfiants, les ibiyobyabwenge, amashusho, ibimenyetso, pictures, signs, language or writing to stir up médicaments, les images, les gestes, les langages imvugo cyangwa inyandiko, agamije ko sexual violence shall be liable to ou les écrits, dans le but de commettre la violence hakorwa ihohoterwa rishingiye ku gitsina, imprisonment sentence of between five (5) basée sur le genre est passible d‟une peine ahanishwa igifungo kuva ku myaka itanu (5) years and eighty ( 8) years and a fine between d‟emprisonnement de cinq (5) à huit (8) ans et kugeza ku myaka umunani (8) n‟ihazabu one hundred thousand (100,000 Rwf) and d‟une amende de cent mille (100.000 Frw) à deux y‟amafaranga kuva ku bihumbi ijana (100.000 two hundred thousand (200,000 Rwf) cent mille (200.000 Frw) francs rwandais. Frw) kugeza ku bihumbi magana abiri (200.000 Rwandan francs.
-
-Frw).
-
-#### Ingingo ya 31: Igihano cy'ibikorwa Article 31: Penalty for committing sexually Article 31: Peine pour outrage aux bonnes
-
-by'urukozasoni bishingiye ku gitsina indecent acts moeurs basées sur le genre
-
-Umuntu wese wakoreye undi ibikorwa Any person guilty of committing sexually Toute personne qui exerce sur autrui les actes by‟urukozasoni bishingiye ku gitsina, indecent acts against someone shall be liable attentatoires aux bonnes moeurs basées sur le ahanishwa igifungo kuva ku myaka ibiri (2) to imprisonment sentence of between two (2) genre, est punie d‟une peine d‟emprisonnement de kugeza ku myaka itanu (5) n‟ihazabu kuva ku years and five (5) years and a fine between deux (2) à cinq (5) ans et d‟une amende de cent mafaranga ibihumbi ijana (100.000 Frw) kugeza one hundred thousand (100,000 Rwf) and mille (100.000 Frw) à deux cent mille (200.000 ku bihumbi magana abiri (200.000 Frw). two hundred thousand (200,000 Rwf) Frw) francs rwandais.
-
-Rwandan francs.
+Any person guilty of committing sexually indecent acts against someone shall be liable to imprisonment sentence of between two (2) years and five (5) years and a fine between one hundred thousand (100,000 Rwf) and two hundred thousand (200,000 Rwf) Rwandan francs.
 
 OG N°14 OF 06 04 2009
 
-#### Ingingo ya 32: Igihano cy'ihohoterwa Article 32: Penalty for violence against an Article 32: Peine pour violence contre les
+#### Article 32: Penalty for violence against an elderly person
 
-rikorewe ugeze mu za bukuru eldery person personnes âgées
-
-Ahanishwa igifungo kuva ku myaka icumi (10) Any person guilty of sexual violence against Est punie d‟une peine d‟emprisonnement de dix kugeza ku myaka cumi n‟itanu (15) n‟ihazabu an eldery person shall be liable to (10) à quinze (15) ans et d‟une amende de cinq y‟amafaranga kuva ku bihumbi magana atanu imprisonment of ten (10) years to fifteen (15) cent mille (500.000 Frw) à un million (1.000.000
-
-(500.000 Frw) kugeza kuri miliyoni imwe years and a fine between five hundred Frw) de francs rwandais, toute personne ayant (1.000.000 Frw), umuntu wese ukoreye thousand (500,000 Rwf) and one million commis la violence basée sur le genre contre une ihohoterwa rishingiye ku gitsina ugeze mu (1.000,000 Rwf) Rwandan francs. personne âgée. zabukuru.
+Any person guilty of sexual violence against an elderly person shall be liable to imprisonment of ten (10) years to fifteen (15) years and a fine between five hundred thousand (500,000 Rwf) and one million (1,000,000 Rwf) Rwandan francs.
 
 #### Article 33: Penalty for violence against a handicapped person
 
-Any person guilty of sexual violence against a handicapped person shall be liable to imprisonment of ten (10) years to fifteen (15) years and a fine between five hundred thousand (500,000 Rwf) and one million (1.000.000 Rwf) Rwandan francs.
+Any person guilty of sexual violence against a handicapped person shall be liable to imprisonment of ten (10) years to fifteen (15) years and a fine between five hundred thousand (500,000 Rwf) and one million (1,000,000 Rwf) Rwandan francs.
 
 #### Article 34: Penalty for defaming a person or his/her job
 
-Shall be liable to imprisonment of two (2) years to five (5) years and a fine between one hundred thousand (100,000 Frw) and three hundred thousand (300,000 Frw) Rwandan francs, any person guilty of defaming or pressurising someone just on the grounds of being woman or a man aiming at disparaging his/her personality or his/her work.
+Shall be liable to imprisonment of two (2) years to five (5) years and a fine between one hundred thousand (100,000 Rwf) and three hundred thousand (300,000 Rwf) Rwandan francs, any person guilty of defaming or pressurising someone just on the grounds of being woman or a man aiming at disparaging his/her personality or his/her work.
 
 OG N°14 OF 06 04 2009
 
@@ -506,7 +476,7 @@ Those people entertaining unlawful marriages shall be married in accordance with
 
 If a person concerned with the provision of previous paragraph of this Article was living with many husbands/wives, he shall first of all share the commonly owned belongings with those husbands/wives equally.
 
-The property distribution referred to in paragraph 2 of this Article shall not entrench on the children‟s legally recognized rights.
+The property distribution referred to in paragraph 2 of this Article shall not entrench on the children's legally recognized rights.
 
 OG N°14 OF 06 04 2009
 

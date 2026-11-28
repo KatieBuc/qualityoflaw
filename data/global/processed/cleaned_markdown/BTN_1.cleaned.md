@@ -1,114 +1,77 @@
-# འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་
+# འབྲུག་གི་ནང་འཁོད་རྩུབ་སྤྱོད་བཀག་སྡོམ་བཅའ་ཁྲིམས་ ཅན་མ།
 
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་
-
-༢༠༡༣ ཅན་མ།
-
-Domestic Violence Prevention
-
-Act of Bhutan 2013
-
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+འབྲུག་གི་ནང་འཁོད་རྩུབ་སྤྱོད་བཀག་སྡོམ་བཅའ་ཁྲིམས་ ཅན་མ།
 
 Domestic Violence Prevention Act of Bhutan 2013
 
-མཆ#ད་བ'ོད།
+རྣམ་དག་སྐུ་མཆོག་གསེར་གྱི་ལྷུན་པོའི་དབང་། ། མཚན་དཔེའི་ལེགས་བྱས་འོད་ཀྱིས་རབ་མཚེས་ཤིང་། ། མཛད་པ་རྨད་བྱུང་བྱང་ཆུབ་མཆོག་སྟོན་པའི། ། མཉམ་མེད་ཤཱཀྱ་སེངྒོས་བདག་སྐྱོང་ཤིག། །
 
-!མ་དག་&་མཆ(ག་གས*ར་,ི་.ན་པ(འི་དབང་། །
+ཚོགས་གཉིས་མཁའ་ལ་སྒྲིབ་གཉིས་ཆུ་འཛིན་བྲལ། ། མཁྱེན་པའི་ཉི་གཞོན་འོད་ལྟར་འཆར་བའི་དཔྱིད། ། བརྩེ་བས་གདུག་བྱའི་པད་ཚལ་རབ་བཞད་པ། ། རིས་མེད་སྐྱེས་ཆེན་ཡོངས་ལ་དད་ཕྱག་བརྩེགས། །
 
-མཚན་དཔ'འི་ལ'གས་-ས་འོད་/ིས་རབ་མཚ2ས་ཤ4ང་། །
+གཞན་ཕན་བྱང་ཆུབ་སེམས་ཀྱིས་ཐུགས་རྒྱུད་བཟླན། ། ལུགས་གཉིས་ཁྲིམས་ཀྱི་མཛད་པ་ལྟར་ལེན་ཅིང་། ། རྣམ་མཁྱེན་བགྲོད་པའི་ཚུལ་བཟང་ཐབས་ལ་མཁས། ། མི་དབང་ཆོས་རྒྱལ་རིམ་བྱོན་ཚོགས་ལ་འདུད། །
 
-མཛད་པ་&ད་'ང་)ང་*བ་མཆ-ག་/ོན་པའི། །
+མད་ཟུང་ཟབ་དང་རྒྱ་ཆེའི་དགོངས་པའི་བཅུད། ། གནད་བསྡུས་ལག་ལེན་འཐབ་ཁྱེར་བདེ་བའི་ཕྱིར། ། རྒྱུད་སྡེ་སོགས་དང་རྒྱལ་སྤྱིའི་འགྲོ་ལུགས་ལྟར། ། ནང་འཁོད་རྩུབ་སྤྱོད་བཀག་སྡོམ་བཅའ་ཁྲིམས་གླེང་བར་བྱ། །
 
-མཉམ་མེད་&'་ས)*ེས་བདག་-ོང་ཤ1ག །
+ཨེན་ཨེ་བི་/ཨེས་བི-༡༡/༢༠༡༣/༢༨༥༠
 
-ཚ"གས་གཉ'ས་མཁའ་ལ་,ིབ་གཉ'ས་/་འཛ1ན་3ལ། །
+སྤྱི་ཚེས་ ༢༡.༠༣.༢༠༡༣ ལྔ།
 
-མ"ེན་པའི་ཉ*་གཞོན་འོད་/ར་འཆར་བའི་ད3ིད། །
+༢ མི་རྗེ་ཤེས་རིག་བློན་པོ་མཆོག་ཡུ། དོན་འབྲས་ དེ་ནི་ འབྲུག་གི་སྤྱི་ཚོགས་དང་པའི་ཆོགས་ཐེངས་ ༡༠ པའི་ནང་ལས་ ཆ་འཇོག་གྲུབ་པའི་ འབྲུག་གི་ནང་འཁོད་རྩལ་རྒྱོད་བཀག་སྟོབ་བཅའ་ཁྲིམས་ ༢༠༡༣ ཅན་མ་འདི་ རང་ལུགས་གནམ་ལོ་རྒྱུ་ མོ་སྦྲུལ་ལོ་ཟླ་ ༢ པའི་ཚེས་ ༡ ལུའམ་ སྤྱི་ལོ་ ༢༠༡༣ ཟླ་ ༣ པའི་ཚེས་ ༡༨ ལུ་ བསྟར་སྤྱོད་ཀྱི་བཀའ་གྲོལ་གནང་ ཡོད་མི་དང་འཁྲིལ་ དེར་ལྷན་ཁག་གི་ཧོངས་ལས་ དང་བླངས་ཚུལ་མཐུན་མཛད་དགོང་བཅས། རང་ལུགས་གནམ་ལོ་རྒྱུ་མོ་ སྦྲུལ་ལོ་ཟླ་ ༢ པའི་ཚེས་ ༩ ལུ།
 
-བ"ེ་བས་ག'ག་(འི་པད་ཚལ་རབ་བཞད་པ། །
+བཅ ༡. གདུང་སྐྱོང་དབུ་ཞིབ་པ་མི་རྗེ་བློན་ཆེན་མཆོག་ལུ། སྙན་སྒྲོན།
 
-རིས་མེད་(ེས་ཆ*ན་ཡ-ངས་ལ་དད་0ག་བ3ེགས། །
+#### ༢. འབྲུག་གི་མི་རྗེ་ཁྲིམས་སྤྱི་བློན་པོ་མཆོག་ལུ། སྙན་སྒྲོན།
 
-གཞན་ཕན་&ང་(བ་ས+མས་-ིས་/གས་0ད་བ2ན། །
+#### ༣. རྒྱལ་ཡོངས་ཚོགས་སྡེའི་མི་རྗེ་ཁྲི་འཛིན་མཆོག་ལུ། སྙན་སྒྲོན།
 
-!གས་གཉ&ས་'ིམས་*ི་མཛད་པ་.ར་ལ1ན་ཅ&ང་། །
+#### ༤. མངའ་བདག་དྲུང་ཆེན་ལུ། སྙན་ཞུའི་ཆེད།
 
-!མ་མ$ེན་བ(ོད་པའི་.ལ་བཟང་ཐབས་ལ་མཁས། །
-
-མི་དབང་ཆ(ས་*ལ་རིམ་-ོན་ཚ1གས་ལ་འ4ད། །
-
-!ད་$ང་ཟབ་དང་(་ཆ*འི་དག.ངས་པའི་བ1ད། །
-
-གནད་བ&ས་ལག་ལ)ན་འཐབ་,ེར་བད)་བའི་0ིར། །
-
-!ད་$ེ་ས'གས་དང་*ལ་,ིའི་འ/ོ་1གས་2ར། །
-
-ནང་འཁ&ད་(བ་*ོད་བཀག་.ོམ་བཅའ་1ིམས་4ེང་བར་7། །
-
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-Domestic Violence Prevention Act of Bhutan 2013
-
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### ༥. རྒྱལ་ཡོངས་ཚོགས་འདུའི་ཡོངས་ཁྱབ་དྲུང་ཆེན་ལུ།
 
 TABLE OF CONTENTS
 
 Title Page
 
-Preamble 1
-
-Chapter I: Preliminary 2
-
-Chapter II: Domestic Violence 3
-
-Chapter III: Implementing Authority 6
-
-Chapter IV: Complaint 8
-
-Chapter V: Protection Officer and Service Provider 13
-
-Chapter VI: Conduct af Trial 20
-
-Chapter VII: Interim Protection and Protection Order 24
-
-Chapter VIII: Offence and Penalty 32
-
-Chapter Ix: Miscellaneous 37
-
-Domestic Violence Prevention Act of Bhutan 2013
+- Preamble — 1
+- Chapter I: Preliminary — 2
+- Chapter II: Domestic Violence — 3
+- Chapter III: Implementing Authority — 6
+- Chapter IV: Complaint — 8
+- Chapter V: Protection Officer and Service Provider — 13
+- Chapter VI: Conduct af Trial — 20
+- Chapter VII: Interim Protection and Protection Order — 24
+- Chapter VIII: Offence and Penalty — 32
+- Chapter IX: Miscellaneous — 37
 
 དཀར་ཆག
 
-དོན་ཚན། ཤོག་�ངས།
+དོན་ཚན།
 
-ངོ་�ོད། ༡
+ཤོག་གྲངས།
 
-ལེ�་དང་པ། སྔོན་བ�ོད། ༢
+ངོ་སྤྲོད།
 
-ལེ�་གཉིས་པ། ནང་འཁོད་�བ་�ོད། ༣
+ལེའུ་དང་པ། སྔོན་བརྗོད།
 
-ལེ�་ག�མ་པ། ཚད་ལྡན་དབང་འཛིན། ༦
+ལེའུ་གཉིས་པ། ནང་འཁོད་རྩུབ་སྤྲོད།
 
-ལེ�་བཞི་པ། ཉོག་བཤད། ༨
+ལེའུ་གསུམ་པ། ཚད་ལྡན་དབང་འཛིན།
 
-ལེ�་ལྔ་པ། ཉེན་�ང་འགོ་དཔོན་དང་ཞབས་ཏོག་བྱིན་མི། ༡༣
+ལེའུ་བཞི་པ། ཉོག་བཤད།
 
-ལེ�་�ག་པ། �ོད་བཤེར་�ི་མཛད་རིམ། ༢༠
+ལེའུ་ལྔ་པ། ཉེན་སྲུང་འགོ་དཔོན་དང་ཞབས་ཏོག་བྱིན་མི།
 
-ལེ�་བ�ན་པ། གནས་སྐབས་�ི་ཉེན་�ང་དང་ཉེན་�ང་བཀའ་�། ༢༤
+ལེའུ་དྲུག་པ། རྩོད་བཤེར་གྱི་མཛད་རིམ།
 
-ལེ�་བ�ད་པ། གནོད་འགེལ་དང་ཉེས་�ིམས། ༣༢
+ལེའུ་བདུན་པ། གནས་སྐབས་ཀྱི་ཉེན་སྲུང་དང་ཉེན་སྲུང་བཀའ་རྒྱ།
 
-ལེ�་ད�་པ། སྣ་ཚོགས། ༣༧
+ལེའུ་བརྒྱད་པ། གནོད་འགེལ་དང་ཉེས་ཁྲིམས།
 
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+ལེའུ་དགུ་པ། སྣ་ཚོགས།
 
 PREAMBLE
 
-WHEREAS in consonance with the Constitution of the Kingdom of
-
-Bhutan towards the right to equality and to freedom and security of a person with the ultimate desire to realize happiness for all its citizens;
+WHEREAS in consonance with the Constitution of the Kingdom of Bhutan towards the right to equality and to freedom and security of a person with the ultimate desire to realize happiness for all its citizens;
 
 WHEREAS traditional means prevail to foster and promote family integrity and institution in the pursuit of Gross National Happiness;
 
@@ -118,145 +81,101 @@ RECOGNIZING the need to prevent domestic violence and promote harmony, coexisten
 
 IT IS THE PURPOSE of this Act to ensure a prompt and just legal remedy for the victims of domestic violence; facilitate access to remedies for immediate and effective assistance, shelter homes and protection to the victims of domestic violence and to introduce measures which seek to ensure that the relevant organs of the State give full effect to the provisions of this Act.
 
-DDoommesteics Vtiiocl eVncieo Plreevnencteio nP Arcet vofe Bnhtuitoann 2 0A13ct of Bhutan 2013 1 1
+ཁོ་ཁོ།
 
-ང"་$ོད།
+དེ་ཡང་ མི་སེར་ཚུའི་མཐར་ཐུག་གི་རེ་འདོད་དགའ་སྐྱིད་འགྲུབ་ནིའི་དོན་ལུ་ འདྲ་མཉམ་དང་ དལ་དབང་ དེ་ལས་ རང་སོའི་བདེ་སྲུང་གི་ཐོབ་དབང་དེ་ འབྲུག་གི་རྩ་ཁྲིམས་ཆེན་མོའི་ དགོངས་དོན་དང་མཚུངས་པར།
 
-ད"་ཡང་ མི་ས"ར་!འི་མཐར་(ག་ག*་རེ་འད-ད་དགའ་.ིད་འ/བ་ན*འི་ད-ན་2་ འ"་མཉམ་དང་
+དེ་ཡང་ རྒྱལ་ཡོངས་དགའ་སྐྱིད་དཔལ་འཛོམས་ཀྱི་རྗེས་སུ་འཇུག་ཐབས་ལུ་ བཟའ་ཚང་ གཅིག་སྒྲིལ་བཙན་ཐབས་དང་ གཙུག་སྡེ་དེ་ སྔར་སྲོལ་ལམ་ལུགས་ཐོག ཁྱབ་ཆེཝ་བཟོ་ནི་ ལུ་ འདུ་ཤེས་བསྐྱེད་དེ་ ཡར་སྤེལ་གཏང་དགོ།
 
-དལ་དབང་ ད"་ལས་ རང་ས%འི་བད*་+ང་ག-་ཐ%བ་དབང་ད"་ འ"ག་ག%་&་'ིམས་ཆ,ན་མོའི་
+དེ་ཡང་ རང་སོའི་གཅིག་སྒྲིལ་དང་ནང་གཙང་འདི་ གུས་ཞབས་དང་མོས་མཐུན་གི་སྒོ་ལས་ བརྩི་མཐོང་མཐོ་ཤོས་བཀོད་ནི།
 
-དག#ངས་ད#ན་དང་མ)ངས་པར།
+ནང་འཁོད་རྩུབ་སྤྱོད་དེ་ བཀག་སྡོམ་འབད་ནི་དང་ བཟའ་ཚང་དང་ ནང་འཁོད་མཐུན་ འབྲེལ་ཚུ་ མཐུན་བསྒྲིག་དང་ མཉམ་གནས་ གུས་ཞབས་ཚུ་ཡར་འཕེལ་གཏང་དགོཔ་ངོས་ འཛིན་གྱི་ཐོག་ལས།
 
-ད"་ཡང་ !ལ་ཡ$ངས་དགའ་*ིད་དཔལ་འཛ.མས་#ི་%ེས་'་འ)ག་ཐབས་-་ བཟའ་ཚང་
+ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉམས་རྒྱུད་པ་ཚུ་ལུ་ གང་མགྱོགས་ཀྱི་ཁྲིམས་མཐུན་བདེ་ཐབས་ ངེས་ བརྟན་བཟོ་ནི་དང་བདེ་ཐབས་འདི་ དེ་འཕྲལ་ དོན་སྨིན་གྱི་གྲོགས་རམ་གྱི་སྒོ་ལས་ ཕན་ འདེབས་འབད་ནི་ དེ་ལས་ སྡོད་གནས་དང་ཉེན་སྲུང་གི་འཛུལ་ཞུགས་འབད་ནི་དང་ ཐབས་ ལམ་བཏོན་ཐོག་ལས་ རྒྱལ་ཁམས་ཀྱི་ལས་ཚོགས་ཚུ་གིས་ བཅའ་ཁྲིམས་དེའི་དགོངས་དོན་ ཚུ་ ཅིལ་པོ་གནད་དུ་སྨིན་དགོཔ་འདི་ བཅའ་ཁྲིམས་དེའི་དགོས་དོན་ཨིན།
 
-གཅ#ག་%ིལ་བཙན་ཐབས་དང་ ག"ག་$ེ་ད'་ !ར་$ོལ་ལམ་(གས་ཐ"ག་ !བ་ཆ%ཝ་བཟོ་ན*་
+Parliament of the Kingdom of Bhutan do hereby enact the Domestic Violence Prevention Bill of Bhutan 2013 on (19^{\mathrm{th}}) Day of the (1^{\mathrm{st}}) Month of Water Female Snake Year of the Bhutanese Calendar corresponding to (1^{\mathrm{st}}) Day of March 2013 at its (10^{\mathrm{th}}) Session of the First Parliament as follows:
 
-!་ འ"་ཤ#ས་བ&ེད་ད#་ ཡར་"ེལ་གཏང་དག)
-
-ད"་ཡང་ རང་ས"འི་གཅ(ག་)ིལ་དང་ནང་གཙང་འད#་ !ས་ཞབས་དང་མོས་མ*ན་ག-་!ོ་ལས་
-
-བ"ི་མཐ'ང་མཐ'་ཤ'ས་བཀ'ད་ན.།
-
-ནང་འཁ&ད་(བ་*ོད་ད,་ བཀག་%ོམ་འབད་ན+་དང་ བཟའ་ཚང་དང་ ནང་འཁ&ད་མ)ན་
-
-འ"ེལ་&་ མ"ན་བ&ིག་དང་ མཉམ་གནས་ !ས་ཞབས་&་ཡར་འཕ$ལ་གཏང་དག&པ་ང&ས་
-
-འཛ#ན་!ི་ཐ%ག་ལས།
-
-ནང་འཁ&ད་(བ་*ོད་,ི་ཉམས་1ད་པ་3་4་ གང་མ%ོགས་(ི་*ིམས་མ+ན་བད/་ཐབས་ ང"ས་
-
-བ"ན་བཟོ་ན&་དང་བད#་ཐབས་འད#་ ད"་འ%ལ་ ད"ན་%ིན་'ི་(ོགས་རམ་"ི་!ོ་ལས་ ཕན་
-
-འད#བས་འབད་ན(་ ད"་ལས་ !ོད་གནས་དང་ཉ*ན་+ང་ག"་འ%ལ་'གས་འབད་ན"་དང་ ཐབས་
-
-ལམ་བཏ#ན་ཐ"ག་ལས་ !ལ་ཁམས་'ི་ལས་ཚ*གས་,་ག-ས་ བཅའ་%ིམས་ད*འི་དག#ངས་ད#ན་
-
-!་ !ིལ་པ&་གནད་!་!ིན་དག#པ་འད#་ བཅའ་%ིམས་ད*འི་དག#ས་ད#ན་ཨ"ན།
-
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ།
-
-འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-Parliament of the Kingdom of Bhutan do hereby enact the Domestic
-
-Violence Prevention Bill of Bhutan 2013 on 19th Day of the 1st
-
-Month of Water Female Snake Year of the Bhutanese Calendar corresponding to 1st Day of March 2013 at its 10th Session of the
-
-First Parliament as follows:
-
-# CHAPTER I
-
-PRELIMINARY
+# CHAPTER I PRELIMINARY
 
 Short title, commencement and extent
 
 #### 1. This Bill shall:
 
-(1) Be called as the DOMESTIC VIOLENCE
+(1) Be called as the DOMESTIC VIOLENCE PREVENTION ACT OF BHUTAN 2013;
 
-PREVENTION ACT OF BHUTAN 2013;
-
-(2) Come into force on the 7th Day of the 2nd Month of the Water Female Snake Year of the Bhutanese Calendar, corresponding to 18th Day of March 2013; and
+(2) Come into force on the (7^{\mathrm{th}}) Day of the (2^{\mathrm{nd}}) Month of the Water Female Snake Year of the Bhutanese Calendar, corresponding to (18^{\mathrm{th}}) Day of March 2013; and
 
 (3) Extend to whole of Bhutan.
 
 Application
 
-#### 2. This act shall apply only to violence as described in section 4 of
+#### 2.
 
-this Act occurring within domestic relationship and shall not extend to other types of violence in the society. Domestic Violence Prevention Act of Bhutan 2013 2 Domestic Violence Prevention Act of Bhutan 2013 2 འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་%ོམ་ད#ད་ཡ%ག་ ༢༠༡༣ ཅན་མ་འད'་ གནམ་ལ&་'་ མོ་$ལ་ལ&་'་ ༡ པའི་ཚ&ས་ ༡༩ !འམ་ !ི་ལ%་ ༢༠༡༣ !་ ༣ པའི་ཚ&ས་ ༡ !་ འ"ག་%ལ་བ(ད་%ལ་ཁབ་+ི་ !ི་ཚ%གས་དང་པའི་ཚ%གས་ཐ-ངས་ ༡༠ པའི་ནང་ གཤམ་ གསལ་%ར་ཆ་འཇ*ག་+བ།
+This act shall apply only to violence as described in section 4 of this Act occurring within domestic relationship and shall not extend to other types of violence in the society.
 
-ལ"#་དང་པ།
+འབྲུག་གི་ནང་འཁོད་རྩུབ་སྤྱོད་བཀག་སྡོམ་དཔྱད་ཡིག་ ༢༠༡༣ ཅན་མ་འདི་ གནམ་ལོ་ཆུ་ མོ་སྦྲུལ་ལོ་ཟླ་ ༡ པའི་ཚེས་ ༡༩ ལུའམ་ སྤྱི་ལོ་ ༢༠༡༣ ཟླ་ ༣ པའི་ཚེས་ ༡ ལུ་ འབྲུག་རྒྱལ་བརྒྱུད་རྒྱལ་ཁབ་ཀྱི་ སྤྱི་ཚོགས་དང་པའི་ཚོགས་ཐེངས་ ༡༠ པའི་ནང་ གཤམ་ གསལ་ལྟར་ཆ་འཇོག་གྲུབ།
 
-!ོན་བ&ོད།
+ལེའུ་དང་ཕ།
 
-མཚན་གནས་ འག#་འ%གས་'་ཚ)ས་དང་ !བ་ཚད།
+སྔོན་བརྗོད།
 
-1.
+མཚན་གནས་ འགོའཛུགས་ཟླ་ཚེས་དང་ ཁྱབ་ཚད།
 
-བཅའ་"ིམས་འད#་
+#### ༡. བཅའ་ཁྲིམས་འདི་
 
-༡) འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་%ིམས་ ༢༠༡༣ ཅན་མ་ ཟེར་བ&ོད་དག*
+༡) འབྲུག་གི་ནང་འཁོད་རྩུབ་སྤྱོད་བཀག་སྡོམ་བཅའ་ཁྲིམས་ ༢༠༡༣ ཅན་མ་ ཟེར་བརྗོད་དགོ།
 
-༢) རང་$གས་གནམ་ལ*་ !་མོ་%ལ་ལ'་ !་ ༢ པའི་ཚ&ས་ ༧ !འམ་ !ི་ ལ"་ ༢༠༡༣ !་ ༣ པའི་ཚ&ས་ ༡༨ ལས་འག&་བ(ང་བ*ར་,ོད་འབད་
+༢) རང་ལུགས་གནམ་ལོ་ ཆུ་མོ་སྦྲུལ་ལོ་ ཟླ་ ༢ པའི་ཚེས་ ༧ ལུའམ་ སྤྱི་ ལོ་ ༢༠༡༣ ཟླ་ ༣ པའི་ཚེས་ ༡༨ ལས་འགོ་བཟུང་བསྟར་སྤྱོད་འབད་ དགོ།
 
-དག#
+༣) འབྲུག་རྒྱལ་ཁབ་ཀྱི་ས་ཁྱོན་ཡོངས་ལུ་ཁྱབ་དགོ།
 
-༣) འ"ག་%ལ་ཁབ་)ི་ས་,ོན་ཡ0ངས་2་,བ་དག0
+སྤྱོད་འཇུག
 
-!ོར་འ$ག
+#### ༢.
 
-2.
+བཅའ་ཁྲིམས་འདི་བཅའ་ཁྲིམས་འདི་གི་དོན་ཚན་ ༤ པའི་ནང་ལུ་བཀོད་དེ་ཡོད་ པའི་ ནང་འཁོད་མཐུན་འབྲེལ་གྱི་རྩུབ་སྤྱོད་རྐྱང་མ་ཅིག་ལུ་མ་གཏོགས་ མི་སྡེ་ནང་ གི་རྩུབ་སྤྱོད་གཞན་ཚུ་ལུ་མི་འཇུག
 
-བཅའ་%ིམས་འད*་བཅའ་%ིམས་འད*་ག*་ད,ན་ཚན་ ༤ པའི་ནང་'་བཀ*ད་ད,་ཡ*ད་ པའི་ ནང་འཁ(ད་མ+ན་འ,ེལ་/ི་0བ་2ོད་4ངམ་ཅ6ག་8་མ་གཏ(གས་ མི་;ེ་ནང་ ག"་$བ་&ོད་གཞན་+་,་མི་འ0ག འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-# CHAPTER II
-
-DOMESTIC VIOLENCE
+# CHAPTER II DOMESTIC VIOLENCE
 
 Domestic violence
 
-#### 3. For the purpose of this Act, domestic violence means violence
+#### 3.
 
-against a person by another person with whom that person is, or has been in a domestic relationship.
+For the purpose of this Act, domestic violence means violence against a person by another person with whom that person is, or has been in a domestic relationship.
 
-#### 4. For the purpose of this Act, violence means any act, omission
+#### 4.
 
-or behavior towards a person which results in physical, sexual, emotional or economic abuse.
+For the purpose of this Act, violence means any act, omission or behavior towards a person which results in physical, sexual, emotional or economic abuse.
 
-(1) “Physical abuse” includes any act or conduct of the defendant which:
+(1) "Physical abuse" includes any act or conduct of the defendant which:
 
 - (a) Causes bodily injury, pain, harm, or danger to life;
 - (b) Impairs the health or development of the victim; or
 - (c) Otherwise violates the dignity of the victim.
 
-Domestic Violence Prevention Act of Bhutan 2013 3
+ལེའི་གཉིས་པ།
 
-Domestic Violence Prevention Act of Bhutan 2013 3 ལ"#ི་གཉ$ས་པ།
+ནང་འཁོད་རྩུབ་སྤྱོད།
 
-ནང་འཁ&ད་(བ་*ོད།
+ནང་འཁོད་རྩུབ་སྤྱོད།
 
-ནང་འཁ&ད་(བ་*ོད།
+#### ༣.
 
-3.
+བཅའ་ཁྲིམས་འདི་གི་དགོས་དོན་གི་དོན་ལུ་ ནང་འཁོད་རྩུབ་སྤྱོད་ཟེར་མི་འདི་ ནང་ འཁོད་མཐུན་འབྲེལ་ཡོད་པའི་མི་གཅིག་གིས་གཞན་མི་གཅིག་ལུ་རྩུབ་སྤྱོད་འབད་མི་ ལུ་གོཝ་ཨིན།
 
-བཅའ་%ིམས་འད*་ག*་དག,ས་ད,ན་ག*་ད#ན་%་ ནང་འཁ#ད་)བ་+ོད་ཟེར་མི་འད2་ ནང་ འཁ#ད་མ'ན་འ)ེལ་ཡ#ད་པའི་མི་གཅ1ག་ག1ས་གཞན་མི་གཅ1ག་4་5བ་7ོད་འབད་མི་ !་ག$ཝ་ཨ'ན།
+#### ༤.
 
-4.
+བཅའ་ཁྲིམས་འདི་གི་དགོས་དོན་གི་དོན་ལུ་ རྩུབ་སྤྱོད་ཟེར་མི་འདི་ བྱ་བ ཕྱིར་ བཤོལ་ ཡང་ན་ བྱ་སྤྱོད་གཅིར་འབད་རུང་ མི་གཅིག་ལུ་ གཟུགས་ཁམས་ འཁྲིག་ཆགས་ དྲན་ཤེས་སམ་ཚོར་སྣང་ ཡང་ན་ དཔལ་འབྱོར་གྱི་སྡུག་སྦྱོང་འབད་ མི་ལུ་གོ
 
-བཅའ་%ིམས་འད*་ག*་དག,ས་ད,ན་ག*་ད,ན་.་ /བ་0ོད་ཟེར་མི་འད*་ 5་བ་ 6ིར་ བཤ#ལ་ ཡང་ན་ )་*ོད་ག་ཅ/་ར་འབད་2ང་ མི་གཅ/ག་5་ ག6གས་ཁམས་ འ"ིག་ཆགས་ (ན་ཤ+ས་སམ་ཚ.ར་0ང་ ཡང་ན་ དཔལ་འ6ོར་8ི་9ག་:ོང་འབད་ མི་$་ག&
+(༡) གཟུགས་ཁམས་སྡུག་སྦྱོང་འདི་རྩོད་ཟླ་གིས་ལཱ་ ཡང་ན་ བྱ་སྤྱོད་ལས་བརྟེན། ཀ) ཉམས་རྒུད་པའི་ལུས་རྟེན་ལུ་གནོད་འཚེ་ན་ཟུག་ གནོད་སྐྱོན་ ཡང་
 
-(༡) ག"གས་ཁམས་'ག་(ོང་འད-་.ོད་/་ག-ས་0་ ཡང་ན་ !་#ོད་ལས་བ)ེན། ཀ) ཉམས་%ད་པའི་*ས་+ེན་*་གན/ད་འཚ1་ན་2ག་ གན#ད་&ོན་ ཡང་
+ན་ སྲོག་ལུ་ཉེན་ཁ་བ་ཀལ་བ།
 
-ན་ !ོག་%་ཉ'ན་ཁ་བཀལ་བ།
-
-ཁ) ཉམས་%ད་པའི་འ*ོད་བ-ེན་ ཡང་ན་ ཡར་འཕར་ཉམས་པ་
+ཁ) ཉམས་རྒུད་པའི་འཕྲོད་བསྟེན་ ཡང་ན་ ཡར་འཕར་ཉམས་པ་
 
 ཡང་ན།
 
-ག) ད"་མེན་ ཉམས་%ད་པའི་ཆ+་མཐ-ང་ག0་ཆ་1ེན་ལས་འདའ་བ། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+ག) དེ་མེན་ ཉམས་རྒུད་པའི་ཆེ་མཐོང་གི་ཆ་རྐྱེན་ལས་འདའ་བ།
 
 (2) “Sexual abuse” includes any conduct of sexual nature that humiliates, degrades or otherwise violates the dignity of the victim.
 
@@ -270,28 +189,24 @@ Domestic Violence Prevention Act of Bhutan 2013 3 ལ"#ི་གཉ$ས་པ།
 - (f) Any other conduct that violates the dignity of the victim.
   - (4) “Economic abuse” includes:
 - (a) Unreasonable deprivation of economic or financial resources and facilities which the victim is entitled to use or enjoy, which results in emotional distress or hardship;
+  - (༢) འཁྲིག་ཆགས་ཀྱི་སྡུག་སྦྱོང་གྲངས་སུ་འཁྲིག་ཆགས་ཀྱི་གནས་ལུགས་ཀྱི་སྒོ་ལས་ ཉམས་རྒྱུད་པ་ལུ་ དམའ་འབེབས་རྐྱབ་པ་ ཉམས་ཆག་བཀལ་བ་ ཡང་ན་ དེ་མེན་ཆེ་མཐོང་གི་ཆ་རྐྱེན་ལས་འདའ་བ།
+  - (༣) དྲན་ཤེས་སམ་ཚོར་སྣང་གི་སྡུག་སྦྱོང་དེ་དྲག་པོའི་སྡུག་བསྔལ་ལས་བརྟེན་པའི་ རྒྱུ་རྐྱེན་གྲངས་སུ་ཚུད་དགོཔ་དེ་ཡང།
 
-Domestic Violence Prevention Act of Bhutan 2013 4 Domestic Violence Prevention Act of Bhutan 2013 4
+ཀ) ཞིད་སྣང་།
 
-(༢) འ"ིག་ཆགས་(ི་)ག་*ོང་-ངས་.་འ"ིག་ཆགས་(ི་གནས་0གས་(ི་1ོ་ལས་ ཉམས་%ད་པ་(་ དམའ་འབ&བས་(བ་པ་ ཉམས་ཆག་བཀལ་བ་ ཡང་ན་ ད"་མེན་ཆ"་མཐ)ང་ག,་ཆ་-ེན་ལས་འདའ་བ།
+ཁ) བརྡ་བས་གསིགས།
 
-(༣) !ན་ཤ%ས་སམ་ཚ#ར་%ང་ག(་)ག་*ོང་ད-་.ག་པ0འི་)ག་བ4ལ་ལས་བ7ེན་པའི་ !་#ེན་&ངས་)་*ད་དག-པ་ད/་ཡང་།
+ག) རྒྱུ་ནོར་ལུ་གནོད་སྐྱོན།
 
-ཀ) ཞེད་%ང་།
+ང) གཟུགས་ལམས་སྡུག་སྦྱོང་ ཡང་ན་ འཁྲིག་ཆགས་ཀྱི་སྡུག་སྦྱོང་གི་ འཇིགས་སྣང་།
 
-ཁ) བ"བས་གས&གས།
+ཅ) ངག་ཐོག་གི་ཉམས་ཆགས་ ཡང་ན་ དམའ་འབེབས་ ཡང་ན།
 
-ག) !་ན$ར་&་གན$ད་)ོན།
+ཆ) ཉམས་རྒྱུད་པའི་ཆེ་མཐོང་གི་ཆ་རྐྱེན་ལས་འདའ་བའི་བྱ་བ་གང་རུང་ ཅིག་
 
-ང) ག"གས་ཁམས་'ག་(ོང་ ཡང་ན་ འ"ིག་ཆགས་(ི་)ག་*ོང་ག-་ འཇ#གས་'ང་།
+(༤) དཔལ་འབྱོར་གྱི་སྡུག་སྦྱོང་གྲངས་སུ་ཚུད་དགོཔ་དེ་ཡང།
 
-ཅ) ངག་ཐ%ག་ག&་ཉམས་ཆགས་ ཡང་ན་ དམའ་འབ&བས་ ཡང་ན།
-
-ཆ) ཉམས་%ད་པའི་ཆ+་མཐ-ང་ག0་ཆ་1ེན་ལས་འདའ་བའི་6་བ་གང་7ང་ ཅ"ག
-
-(༤) དཔལ་འ&ོར་)ི་+ག་-ོང་/ངས་1་2ད་དག3པ་ད4་ཡང་།
-
-ཀ) ཉམས་%ད་པའི་ལག་ལ$ན་ ཡང་ན་ ལ"ངས་&ོད་ན*་ག*་ཐ"བ་ལམ་ཡ"ད་ པའི་དཔལ་འ'ོར་ ཡང་ན་ ད"ལ་འ#ེལ་&ི་ཐ)ན་+ེད་དང་མ/ན་ !ེན་%་ད'ན་མེད་!ི་ཐ%ག་ལས་བ"་ན%འི་ཆ)ད་#་"ན་ཤ%ས་སམ་ཚ)ར་+ང་ !ག་པ%འི་(ག་བ*ལ་ ཡང་ན་ དཀའ་%ད་འ&ང་བ། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+ཀ) ཉམས་རྒྱུད་པའི་ལག་ལེན་ ཡང་ན་ ལོངས་སྤྱོད་ནི་གི་ཐོབ་ལམ་ཡོད་ པའི་དཔལ་འབྱོར་ ཡང་ན་ དངུལ་འབྲེལ་གྱི་ཐོན་སྐྱེད་དང་མཐུན་ རྐྱེན་ཚུ་དོན་མེད་ཀྱི་ཐོག་ལས་བརྟུ་ནིའི་ཆེད་དུ་དྲན་ཤེས་སམ་ཚོར་སྣང་ དྲག་པོའི་སྡུག་བསྔལ་ ཡང་ན་ དཀའ་སྤྱད་འབྱུང་བ།
 
 (b) Disposal of household effects, any alienation of assets whether movable or immovable, valuable shares securities, bonds and the like or other property in which the victim has share or is entitled to use by virtue of the domestic relationship or which may be reasonable required by the victim or children or any other property jointly or separately held by the victim; or
 
@@ -305,37 +220,29 @@ Domestic Violence Prevention Act of Bhutan 2013 4 Domestic Violence Prevention A
 
 (3) An intimate personal relationship; or
 
-(4) Ordinarily shares a household with a defendant. Domestic Violence Prevention Act of Bhutan 2013 5 Domestic Violence Prevention Act of Bhutan 2013 5 ཁ) ཉམས་%ད་པའི་ནང་འཁ-ད་མ.ན་འ/ེལ་ལས་བ3ེན་པའི་4་དང-ས་5ོད་ ད"ན་%ི་ཐ"བ་དབང་*་ བ"ལ་ཅན་དང་བ"ལ་མེད་+ི་-་དང.ས་ གནས་ག%ང་ཅན་ བག#་བཤའ་ གས#ག་འཇ#ག་ ཡང་ན་ !་ན"ར་
+(4) Ordinarily shares a household with a defendant.
 
-གཞན་ ཡང་ན་ ཉམས་%ད་པ་ ཡང་ན་ !་གཞི་&་ !་མཚན་&ན་ པའི་དག'ས་མཁ'་ ཡང་ན་ ཉམས་%ད་པའི་ལ+གས་-་ ཡང་ན་ མཉམ་$བ་&་དབང་བའི་+་དང,ས་གཞན་1་མེདཔ་གཏང་བ་ ཡང་ན་ འ"ེལ་གཏ(གས་གཏང་བ་ ཡང་ན།
+ཁ) ཉམས་རྒྱུད་པའི་ནང་འཁོད་མཐུན་འབྲེལ་ལས་བརྟེན་པའི་རྒྱུད་དངོས་སྤྱོད་ དོན་གྱི་ཐོབ་དབང་ལུ་ བསྒྲུལ་ཅན་དང་བསྒྲུལ་མེད་ཀྱི་རྒྱུ་དངོས་ གནས་གོང་ཅན་ བགོ་བཤའ་ གསོག་འཇོག་ ཡང་ན་ རྒྱུ་ནོར་ གཞན་ ཡང་ན་ ཉམས་རྒྱུད་པ་ ཡང་ན་ བུ་གཞི་ལུ་ རྒྱུ་མཚན་ལྡན་ པའི་དགོས་མཁོ་ ཡང་ན་ ཉམས་རྒྱུད་པའི་ལོགས་སུ་ ཡང་ན་ མཉམ་རུབ་ཏུ་དབང་བའི་རྒྱུད་དངོས་གཞན་ཚུ་མེད་པ་གཏང་བ་ ཡང་ན་ འབྲེལ་གཏོགས་གཏང་བ་ ཡང་ན།
 
-ག) ནང་འཁ&ད་མ)ན་འ*ེལ་ལས་བ/ེན་ ཉམས་%ད་པའི་ལག་ལ,ན་ ཡང་ ན་ ལ"ངས་&ོད་ན*་ག#་ཐ%བ་དབང་ཡ%ད་པའི་ཐ%ན་.ེད་ !ིས་%་ ཡང་ན་ མ"ན་%ེན་'་ འ"ོ་མ#ད་ན&་ལས་བཀག་དམ་ ཡང་ན་ ཚད་འཛ&ན་ འབད་བ།
+ག) ནང་འཁོད་མཐུན་འབྲེལ་ལས་བརྟེན་ ཉམས་རྒྱུད་པའི་ལག་ལེན་ ཡང་ ན་ ལོངས་སྤྱོད་ནི་གི་ཐོབ་དབང་ཡོད་པའི་ཐོན་སྐྱེད་ རྩིས་ཁྲ་ ཡང་ན་ མཐུན་རྐྱེན་ཚུ་ འཕྲོ་མཐུད་ནི་ལས་བཀག་དམ་ ཡང་ན་ ཚད་འཛིན་ འབད་བ།
 
-5.
+#### ༥.
 
-བཅའ་%ིམས་འད*་ག*་ད,ན་.་ ནང་འཁ&ད་མ)ན་འ*ེལ་ཟེར་མི་འད)་
+བཅའ་ཁྲིམས་འདི་གི་དོན་ལུ་ ནང་འཁོད་མཐུན་འབྲེལ་ཟེར་མི་འདི་ ༡) བཟའ་ཟླའི་མཐུན་འབྲེལ། ཡང་ན། ༢) བཟའ་ཚང་གི་མཐུན་འབྲེལ། ཡང་ན། ༣) རང་སོའི་དགའ་མཐུན་གྱི་འབྲེལ་བ། ཡང་ན། ༤) ཉེས་ལས་འཐབ་མི་དང་མཉམ་ སྤྱིར་བཏང་ ཁྱིམ་གུང་གཅིག་ལར་བསྡོམས་ སྡོད་མི་ཨིན་པ།
 
-༡) བཟའ་%འི་མ%ན་འ'ེལ། ཡང་ན།
-
-༢) བཟའ་ཚང་ག(་མ*ན་འ,ེལ།་ ཡང་ན།
-
-༣) རང་ས#འི་དགའ་མ)ན་+ི་འ,ེལ་བ། ཡང་ན།
-
-༤) ཉ"ས་ལས་འཐབ་མི་དང་མཉམ་ !ིར་བཏང་ !ིམ་%ང་གཅ#ག་ཁར་བ(ོམས་ !ོད་མི་ཨ"ན་པ། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-# CHAPTER III
-
-IMPLEMENTING AUTHORITY
+# CHAPTER III IMPLEMENTING AUTHORITY
 
 Competent authority
 
-#### 6. The government shall establish a competent authority
+#### 6.
 
-responsible for the effective implementation of this Act.
+The government shall establish a competent authority responsible for the effective implementation of this Act.
 
-#### 7. Until the competent authority is established under section 6 of
+#### 7.
 
-this Act, the National Commission for Women and Children (NCWC) shall function as the competent authority. Function of the competent authority
+Until the competent authority is established under section 6 of this Act, the National Commission for Women and Children (NCWC) shall function as the competent authority.
+
+Function of the competent authority
 
 #### 8. The competent authority shall:
 
@@ -343,61 +250,57 @@ this Act, the National Commission for Women and Children (NCWC) shall function a
 
 (2) Develop reintegration programs and activities to facilitate livelihood of the victims;
 
-Domestic Violence Prevention Act of Bhutan 2013 6 Domestic Violence Prevention Act of Bhutan 2013 6 ལ"#་ག&མ་པ།
+ལེའུགསུམ་པ།
 
-བ"ར་%ོད་དབང་འཛ+ན།
+བསྟར་སྤྱོད་དབང་འཛིན།
 
-ཚད་$ན་དབང་འཛ*ན།
+ཚད་ལྡན་དབང་འཛིན།
 
-6.
+#### ༦. གཞུང་གིས་བཅའ་ཁྲིམས་འདི་ལེགས་ཤོམ་སྦེ་བསྟར་སྤྱོད་འབད་ནི་གི་དོན་ལུ་
 
-ག"ང་གས% ་བཅའ་&ིམས་འད*་ལ,གས་ཤ/མ་0ེ་བ2ར་#ོད་འབད་ན)་ག)་ད+ན་,་ འགན་%ར་ཅན་(ི་ཚད་,ན་དབང་འཛ0ན་ཅ1ག་གཞི་བ3གས་འབད་དག5
+འགན་ཁུར་ཅན་གྱི་ཚད་ལྡན་དབང་འཛིན་ཅིག་གཞི་བཙུགས་འབད་དགོ་
 
-7.
+#### ༧. བཅའ་ཁྲིམས་འདི་གི་དོན་ཚན་ ༦ པ་དང་འཁྲིལ་ཏེ་ ཚད་ལྡན་དབང་འཛིན་ཅིག་
 
-བཅའ་%ིམས་འད$་ག$་ད&ན་ཚན་ ༦ པ་དང་འ&ིལ་ཏ*་ ཚད་,ན་དབང་འཛ0ན་ཅ2ག་ གཞི་བ&གས་མ་འབད་+ན་ཚ.ད་ /ལ་ཡ2ངས་ཨམ་5་དང་ཨ་ལ2འི་6ན་ཚ.གས་ !ིས་ ཚད་'ན་དབང་འཛ-ན་.ི་འགན་འ0ི་འབག་དག1 ཚད་$ན་དབང་འཛ*ན་+ི་འགན་འ.ི།
+གཞི་བཙུགས་མ་འབད་ཚུན་ཚོད་ རྒྱལ་ཡོངས་ཨམ་སྲུ་དང་ཨ་ལོའི་ལྷན་ཚོགས་
 
-8.
+ཀྱིས་ ཚད་ལྡན་དབང་འཛིན་གྱི་འགན་འཁྲི་འབག་དགོ་
 
-ཚད་$ན་དབང་འཛ*ན་!ིས།
+ཚད་ལྡན་དབང་འཛིན་གྱི་འགན་འཁྲི།
 
-༡) བཅའ་%ིམས་འད*་ འ"ེལ་བ་ཡ(ད་པའི་ལས་-ེ་"་ག$ས་ད'ན་)ིན་ཅན་,ེ་ ལག་ལ$ན་འཐབ་)གས་ན+་ག+་ད-ན་.་ ལས་རིམ་དང་ ལས་ད%ན་'་བཟོ་ན"་ དང་ འ"ེལ་མ'ན་ !་#ོག་&་འབད་དག#
+#### ༨. ཚད་ལྡན་དབང་འཛིན་གྱིས།
 
-༢) ཉམས་%ད་པ་(འི་འཚ,་བའི་མ&ན་(ེན་*ན་ཐབས་-ི་ད/ན་0་ གཅ#ག་ བ"ིལ་བ&ར་གས*འི་ལས་རིམ་དང་ ལས་ད%ན་'་བཟོ་དག% འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡) བཅའ་ཁྲིམས་འདི་ འབྲེལ་བ་ཡོད་པའི་ལས་སྡེ་ཚུ་གིས་དོན་སྨིན་ཅན་སྦེ་ ལག་ལེན་འཐབ་ཚུགས་ནི་གི་དོན་ལུ་ ལས་རིམ་དང་ ལས་དོན་ཚུ་བཟོ་ནི་ དང་ འབྲེལ་མཐུན་ ལྟ་རྟོག་ཚུ་འབད་དགོ་
 
-(3) Conduct periodic study to monitor the situation of domestic violence;
+༢) ཉམས་རྒྱུད་པ་ཚུའི་འཚོ་བའི་མཐུན་རྐྱེན་ལྷན་ཐབས་ཀྱི་དོན་ལུ་ གཅིག་
 
-(4) Develop programs and activities to advocate against domestic violence;
+བསྒྲིལ་བསྐྱར་གསོའི་ལས་རིམ་དང་ ལས་དོན་ཚུ་བཟོ་དགོ་
 
-(5) Take all measures to ensure that the provisions of this Act are given wide publicity through public media including the television, radio and the print media at regular intervals;
-
-(6) Conduct periodic sensitization and awareness training on the issues addressed by this Act; and
-
-(7) Establish central database management system in order to maintain upto date record of all the domestic violence cases in the country.
+(3) Conduct periodic study to monitor the situation of domestic violence;(4) Develop programs and activities to advocate against domestic violence;(5) Take all measures to ensure that the provisions of this Act are given wide publicity through public media including the television, radio and the print media at regular intervals;(6) Conduct periodic sensitization and awareness training on the issues addressed by this Act; and(7) Establish central database management system in order to maintain upto date record of all the domestic violence cases in the country.
 
 Finance
 
-#### 9. The government shall provide adequate budget for the effective
+#### 9.
 
-implementation of this Act.
+The government shall provide adequate budget for the effective implementation of this Act.
 
-Domestic Violence Prevention Act of Bhutan 2013 7 Domestic Violence Prevention Act of Bhutan 2013 7
+3) རྒྱལ་ཁབ་ནང་གི་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་གནས་སྟངས་ལྟ་རྟོག་འབད་ནི་ དོན་ལུ་ དུས་དང་དུས་སུ་ཞིབ་འཇུག་འབད་དགོ།
 
-༣) !ལ་ཁབ་ནང་ག)་ ནང་འཁ&ད་#བ་%ོད་'ི་གནས་,ངས་.་/ོག་འབད་ན1་ ད"ན་%་ !ས་དང་!ས་&་ཞིབ་འ+ག་འབད་དག-
+༤) ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་གདོང་ལེན་ལུ་ སྐུལ་ཁྱབ་བར་སྤྲོད་འབད་ནིའི་ལས་ རིམ་དང་ ལས་དོན་ཚུ་བཟོ་དགོ།
 
-༤) ནང་འཁ&ད་(བ་*ོད་!ི་གད&ང་ལ)ན་+་ !ལ་$བ་བ&་'ོད་འབད་ན,འི་ལས་ རིམ་དང་ ལས་ད%ན་'་བཟོ་དག%
+༥) བཅའ་ཁྲིམས་འདི་གི་དགོངས་དོན་ཚུ་ དགོ་བབར་སྤྲོད་འབད་ཐབས་ལུ་ རྒྱང་མཐོང་ རྒྱང་བསྒྲགས་དང་གསར་ཤོག་རྩིས་ཡིའི་བར་བརྒྱུད་ཚུ་གི་ཐོག་ ལས་ དུས་དང་དུས་སུ་ རྒྱུན་མ་ཆད་པར་མི་མང་གསལ་བསྒྲགས་བྱིན་ནི་ གི་ཐབས་ལམ་གང་ཡོད་སྟོན་དགོ།
 
-༥) བཅའ་%ིམས་འད*་ག*་དག,ངས་ད,ན་/་ དག#་བ་བ&་'ོད་འབད་ཐབས་,་ !ང་མཐ&ང་ !ང་བ#གས་དང་གསར་ཤ*ག་+ིས་པ.འི་བ#་བ$ད་&་ག(་ཐ*ག་ ལས་ !ས་དང་$ས་&་ !ན་མ་ཆད་པར་མི་མང་གསལ་བ)གས་*ིན་ན,་ ག"་ཐབས་ལམ་གང་ཡ%ད་!ོན་དག'
+༦) བཅའ་ཁྲིམས་འདི་གིས་གནད་དོན་གསལ་སྟོན་འབད་དེ་ཡོད་མི་ཚུ་དུས་ མཚམས་ཀྱི་གོ་བ་བར་སྤྲོད་ཀྱི་སྦྱོང་བརྡར་ཚུ་འགོ་འདྲེན་འཐབ་དགོ།
 
-༦) བཅའ་%ིམས་འད*་ག*ས་གནད་ད-ན་གསལ་/ོན་འབད་ད1་ཡ-ད་མི་3་4ས་ མཚམས་%ི་ག(་བ་བ*་+ོད་%ི་.ོང་བ*ར་1་འག(་འ3ེན་འཐབ་དག(
+༧) རྒྱལ་ཁབ་ནང་གི་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་འབྲེལ་གནད་ག་རའི་ཐོ་བཀོད་ཚུ་ དུས་མཐུན་སྦེ་འཛིན་སྐྱོང་འབད་ནིའི་དོན་ལུ་ གནས་སྡུད་གཞི་མཛོད་ལྟེ་ བའི་འཛིན་སྐྱོང་རིམ་ལུགས་གཞི་བཙུགས་འབད་དགོ།
 
-༧) !ལ་ཁབ་ནང་ག)་ ནང་འཁ&ད་(བ་*ོད་,ི་འ.ེལ་གནད་ག་རའི་ཐ&་བཀ&ད་5་ !ས་མ%ན་'ེ་འཛ+ན་,ོང་འབད་ན1འི་ད3ན་4་ གནས་%ད་གཞི་མཛ+ད་,ེ་ བའི་འཛ&ན་(ོང་རིམ་-གས་གཞི་བ1གས་འབད་དག3།
+མ་དངུལ།
 
-མ་ད"ལ།
+#### ༩.
 
-9.
+བཅའ་ཁྲིམས་འདི་དོན་སྨིན་ཅན་ཟླེ་ བསྟར་སྤྱོད་འབད་ནིའི་དོན་ལུ་ གཞུང་གིས་ ལྡང་ངེས་ཀྱི་མ་དངུལ་བྱིན་དགོ།
 
-བཅའ་%ིམས་འད*་ད+ན་-ིན་ཅན་.ེ་ བ0ར་2ོད་འབད་ན*འི་ད+ན་4་ ག6ང་ག*ས་ !ང་ང"ས་%ི་མ་ད)ལ་+ིན་དག.། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། Functions of the Government
+Functions of the Government
 
 #### 10. The Government shall:
 
@@ -405,9 +308,7 @@ Domestic Violence Prevention Act of Bhutan 2013 7 Domestic Violence Prevention A
 
 (2) Through concerned agencies or institutions provide community based services responding to special needs, problems, interests and protection of victims of domestic violence.
 
-# CHAPTER IV
-
-COMPLAINT
+# CHAPTER IV COMPLAINT
 
 Reporting
 
@@ -423,45 +324,33 @@ Reporting
 
 (5) Members of the Local Government.
 
-Domestic Violence Prevention Act of Bhutan 2013 8 Domestic Violence Prevention Act of Bhutan 2013 8 ག"ང༌ག%༌འགན་འ#།ི
+གཞུང་གིའགན་འཇི།
 
-10.
+#### ༡༠. གཞུང་གིས་
 
-ག"ང༌ག%ས༌
+༡) བཅའ་ཁྲིམས་འདི་ དོན་སྨིན་བསྟར་སྤྱོད་འབད་ཐབས་ལུ་ འབྲེལ་ཡོད་ལས་ སྡེ་/འབྲེལ་ཡོད་མི་ངོ་ག་ར་གིས་ ཚད་ལྡན་དབང་འཛིན་དང་གཅིག་ཁར་ མཉམ་འབྲེལ་འཐབ་ནི་ཡོདཔ་ ངེས་བརྟན་བཟོ་དགོཔ་དང་།
 
-༡) བཅའ་%ིམས་འད*་ ད"ན་%ིན་བ(ར་*ོད་འབད་ཐབས་/་ འ"ེལ་ཡ'ད་ལས་ !ེ་/འ"ེལ་ཡ'ད་མི་ང'་ག་ར་ག.ས་ ཚད་$ན་དབང་འཛ*ན་དང་གཅ#ག་ཁར་ མཉམ་འ%ེལ་འཐབ་ན+་ཡ"དཔ་ ང"ས་བ&ན་བཟོ་དག#པ་དང་།
+༢) འབྲེལ་བཡོད་པའི་ལས་སྡེ་དང་ གཙུག་སྡེ་བརྒྱུད་དེ་ ནང་འཁོད་རྩུབ་སྤྱོད་ ཀྱི་ཉམས་རྒུད་པ་ཚུ་ལུ་ དམིགས་བསལ་གྱི་དགོས་མཁོ་ དཀའ་ངལ་ མཐའ་དོན་དང་སྲུང་སྐྱོབ་ཀྱི་ གདོང་ལེན་འབད་ནི་གི་དོན་ལུ་ མི་སྡེ་རྒྱབ་ རྟེན་ཞབས་ཏོག་ཚུ་བྲིན་དགོ་
 
-༢) འ"ེལ་བ་ཡ(ད་པའི་ལས་-ེ་དང་ ག"ག་!ེ་བ%ད་ད'་ ནང་འཁ&ད་(བ་*ོད་ !ི་ཉམས་%ད་པ་(་)་ དམིགས་བསལ་)ི་དག*ས་མཁ*་ དཀའ་ངལ་ མཐའ་ད&ན་དང་)ང་*ོབ་-ི་ གད#ང་ལ'ན་འབད་ན+་ག+་ད#ན་,་ མི་$ེ་!བ་ !ེན་ཞབས་ཏ&ག་!་!ིན་དག'
+ལེའུ་བཞི་ཤ།
 
-ལ"#་བཞི་པ།
+ཉོགས་བཤད།
 
-ཉ"གས་བཤད།
+སྙན་ཞུ།
 
-!ན་$།
+#### ༡༡.
 
-11.
+ཉོགས་བཤད་བཀལ་མི་གིས་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་སྙན་ཞུ་ཚུ་ ༡) རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེ། ༢) ཉེན་སྲུང་འགོ་དཔོན། ༣) ཞབས་ཏོག་བྲིན་མི་/མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན། ༤) ཚད་ལྡན་དབང་འཛིན་ ཡང་ན་ ༥) ས་གནས་གཞུང་སྐྱོང་གི་འཐུས་མི་ཚུ་ལུ་ འབད་དགོ།
 
-ཉ"གས་བཤད་བཀལ་མི་ག"ས་ ནང་འཁ)ད་+བ་-ོད་/ི་1ན་"་#་
+#### 12.
 
-༡) !ལ་ག%ང་འ(ག་ག)་འགག་*ེ།
-
-༢) ཉ"ན་%ང་འག)་དཔ)ན།
-
-༣) ཞབས་ཏ&ག་(ིན་མི་/མི་$ེའི་ཕན་བད+་འག-་དཔ-ན།
-
-༤) ཚད་$ན་དབང་འཛ*ན་ ཡང་ན་
-
-༥) ས་གནས་ག%ང་'ོང་ག)་འ"ས་མི་'་!་ འབད་དག&། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-#### 12. The authorities mentioned under section 11(2, 3, 4 & 5) shall
-
-upon reciept of the compliant conduct physical verifications and report immediately to the nearest police station, if the victim so desires.
+The authorities mentioned under section 11(2, 3, 4 & 5) shall upon receipt of the compliant conduct physical verifications and report immediately to the nearest police station, if the victim so desires.
 
 Registration of complaint
 
-#### 13. A complaint of domestic violence may be registered in the
+#### 13.
 
-police station by:
+A complaint of domestic violence may be registered in the police station by:
 
 - (1) The victim;
 - (2) Any person acting in the best interest of the victim;
@@ -470,31 +359,31 @@ police station by:
 - (5) Educational Institutions; or
 - (6) The police personnel may suo moto register the complaint.
 
-Domestic Violence Prevention Act of Bhutan 2013 9 Domestic Violence Prevention Act of Bhutan 2013 9
+#### 12.
 
-12.
+ཉོགས་བཤད་ཐོབ་ད་ གོང་གི་དོན་ཚན་ ༡༡(༢, ༣, ༤ པ་དང་ ༥ པ་) པའི་ནང་འཁོད་ཚུད་ཡོད་པའི་ དབང་འཛིན་ཚུ་གིས་ ཉམས་རྒྱུད་པའི་རེ་འདོད་ དང་འཁྲིལ་ དངོས་འབྲེལ་ཐོག་ བདེན་དཔྱད་འབད་དགོཔ་དང་ ཉེ་འདབས་ཀྱི་ འགག་སྡེའི་སྡེ་ཚན་ལུ་འཕྲལ་མགྱོགས་སྙན་ཞུ་འབད་དགོ།
 
-ཉ"གས་བཤད་ཐ"བ་ད་ ག"ང་ག%་ད"ན་ཚན་ ༡༡(༢, ༣, ༤ པ་དང་ ༥ པ་) པའི་ནང་འཁ(ད་*ད་ཡ(ད་པའི་ དབང་འཛ'ན་)་ག+ས་ ཉམས་%ད་པའི་རེ་འད,ད་ དང་འ%ིལ་ དང#ས་འ"ེལ་ཐ"ག་ བད#ན་ད&ད་འབད་དག)པ་དང་ ཉ"་འདབས་(ི་ འགག་$ེའི་$ེ་ཚན་)་འ*ལ་མ-ོགས་0ན་1་འབད་དག4། ཉ"ག་བཤད་ཐ"་བཀ"ད།
+ཉོག་བཤད་ཐོ་བཀོད།
 
-13.
+#### 13.
 
-ནང་འཁ&ད་(བ་*ོད་,ི་ཉ&ག་བཤད་1་ འགག་2ེའི་2ེ་ཚན་ནང་ཐ&་བཀ&ད་འབད་མི་ འད#་ཡང་
+ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉོག་བཤད་ཚུ་ འགག་སྡེའི་སྡེ་ཚན་ནང་ཐོ་བཀོད་འབད་མི་ འདི་ཡང་
 
-༡) ཉམས་#ད་པ།
+༡) ཉམས་རྒྱུད་པ།
 
-༢) ཉམས་%ད་པའི་མཐའ་ད+ན་-་ང+་ཚབ་འབད་མི་ མི་ང%མ་ག་འབད་*ང་།
+2) ཉམས་རྒྱུད་པའི་མཐའ་དོན་ལུ་ངོ་ཚབ་འབད་མི་ མིངོམ་ག་འབད་རུང་།
 
-༣) ལ"་ན་མ་&ིན་པའི་ཉམས་,ད་པ་ག/་འཐའ་!ོང་འཐབ་མི་ ཡང་ན་ གས#་ !ོང་འབད་མི་མི་ང*མ་ག་འབད་,ང་།
+3) ལོ་ནམ་སྨིན་པའི་ཉམས་རྒྱུད་པ་གི་འཐའ་སྐྱོང་འཐབ་མི་ ཡང་ན་ གསོ་ སྐྱོང་འབད་མི་མིངོམ་ག་འབད་རུང་།
 
-༤) ཉམས་%ད་པའི་འཐབ་!ོང་འཐབ་མི་ཉ%ན་'ང་འག+་དཔ+ན་ ཡང་ན་ ཞབས་ ཏ"ག་%ིན་མི་ག%་མི་&ེའི་ཕན་བད-་འག$་དཔ$ན།
+4) ཉམས་རྒྱུད་པའི་འཐབ་སྐྱོང་འཐབ་མི་ཉེན་སྲུང་འགོ་དཔོན་ ཡང་ན་ ཞབས་ ཏོག་བྱིན་མི་གི་མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན།
 
-༥) ཤ"ས་རིག་ག(ག་)ེ་+་ ཡང་ན།
+5) ཤེས་རིག་གཙུག་སྡེ་ཚུ་ ཡང་ན།
 
-༦) འགག་$ེའི་ལས་གཡ*གཔ་ག,ས་ བཞེད་ད&ན་(ི་བ*ར་,ོད་ཐ&ག་ ཉ"གས་ བཤད་ཐ&་བཀ&ད་འབད་ཆ&ག འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+6) འགག་སྡེའི་ལས་གཡོགཔ་གིས་ བཞེད་དོན་གྱི་བསྟར་སྤྱོད་ཐོག་ ཉོགས་ བཤད་ཐོ་བཀོད་འབད་ཆོག་
 
-#### 14. The police personnel, social welfare officer and protection
+#### 14.
 
-officer shall maintain a record of all complaints and reports under this Act and shall contain:
+The police personnel, social welfare officer and protection officer shall maintain a record of all complaints and reports under this Act and shall contain:
 
 - (1) The names, sex and relationship of the parties;
 - (2) The domestic violence alleged, whether it involved any weapon or resulted in personal injuries and whether the injuries inflicted required medical treatment;
@@ -503,132 +392,109 @@ officer shall maintain a record of all complaints and reports under this Act and
 
 Procedure and content of complaint
 
-#### 15. A complaint may be made orally or in writing or through other
+#### 15.
 
-means of communication and if made orally, it shall be reduced to writing and read over to the complainant.
+A complaint may be made orally or in writing or through other means of communication and if made orally, it shall be reduced to writing and read over to the complainant.
 
-#### 16. A complaint in writing or reduced to writing shall be signed by
+#### 16.
 
-the complainant.
+A complaint in writing or reduced to writing shall be signed by the complainant.
 
-#### 17. Every complaint shall be kept confidential and shall not be
+#### 17.
 
-disclosed except to the investigation officer, Court and prosecuting agency if required.
+Every complaint shall be kept confidential and shall not be disclosed except to the investigation officer, Court and prosecuting agency if required.
 
-Domestic Violence Prevention Act of Bhutan 2013 10 Domestic Violence Prevention Act of Bhutan 2013 10
+#### ༡༤.
 
-14.
+འགག་སྡེའི་ལས་གཡོགས་ མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན་དང་ ཉེན་སྲུང་འགོ་དཔོན་ གྱིས་བཅའ་ཁྲིམས་དང་འབྲེལ་གནད་ཀྱི་ཉོགས་བཤད་དང་སྙན་ཞུ་གི་བརྗེད་ཐོ་ཚུ་ བཞག་དགོ་པའི་ཁར་ དེ་ནང་ལུ།
 
-འགག་$ེའི་ལས་གཡ&གཔ་ མི་*ེའི་ཕན་བད1་འག&་དཔ&ན་དང་ ཉ"ན་%ང་འག$་དཔ$ན་ !ིས་བཅའ་(ིམས་དང་འ"ེལ་གནད་&ི་ཉ"གས་བཤད་དང་&ན་(་ག*་བ"ེད་ཐ"་$་ བཞག་དག&་པའི་ཁར་ ད,་ནང་/།
+༡) སྡེ་ཚན་ཚུ་གི་མིང་ ཕོ་མོའི་དབྱེ་བ་དང་མཐུན་འབྲེལ།
 
-༡) !ེ་ཚན་&་ག(་མིང་ ཕ"་མོའི་ད)ེ་བ་དང་མ%ན་འ(ེལ།
+༢) ཉེས་བརྗོད་ཅན་གྱི་ནང་འཁོད་རྩུབ་སྤྱོད་སྐབས་ མཚོན་ཆ་འབྲེལ་བ་ཡོད་ མེད་ ཡང་ན་ བྱེད་ལས་ལུ་བརྟེན་ མ་བཏོན་ཁྲག་བཏོན་བྱུང་ཚེ་ སྨན་ བཅོས་འབད་དགོ་དང་མི་དགོ།
 
-༢) ཉ"ས་བ&ོད་ཅན་+ི་ནང་འཁ&ད་!བ་$ོད་!བས་ མཚ#ན་ཆ་འ"ེལ་བ་ཡ"ད་ མེད་ ཡང་ན་ !ེད་ལས་'་བ)ེན་ !་བཏ%ན་'ག་བཏ%ན་)ང་ཚ,་ !ན་ བཅ#ས་འབད་དག#་དང་མི་དག'།
+༣) ཉེས་ལས་བསྐྱར་ཟློས་ཅན་ཡིན་མེནམ། ༤) དགོས་མཁོ་ཡོད་པ་ཅིན་ གནས་ཚུལ་གང་རུང་གཞན།
 
-༣) ཉ"ས་ལས་བ%ར་'ོས་ཅན་ཡ"ན་མེནམ།
+ཉོགས་བཤད་ཀྱི་གནད་སྤྱོད་དང་གནད་དོན།
 
-༤) དག#ས་མཁ#་ཡ#ད་པ་ཅ+ན་ གནས་%ལ་གང་(ང་གཞན། ཉ"གས་བཤད་%ི་གནད་)ོད་དང་གནད་ད,ན།
+#### ༡༥.
 
-15.
+ཉོགས་བཤད་ཚུ་ ངག་ཐོག་ ཡང་ན་ ཡིག་ཐོག ཡང་ན་ བརྡ་སྤྲོད་ཐབས་ལམ་ གཞན་གྱི་ཐོག་ལས་བཀོད་ནི་དང་ གལ་སྲིད་ ངག་ཐོག་ཨིན་པ་ཅིན་ ཡིག་ཐོག་ལུ་ ཕབ་སྟེ་ ཉོགས་བཤད་བཀལ་མི་ལུ་ལྷག་བྱིན་དགོ།
 
-ཉ"གས་བཤད་%་ ངག་ཐ)ག་ ཡང་ན་ ཡ,ག་ཐ)ག་ ཡང་ན་ བ-་.ོད་ཐབས་ལམ་ གཞན་%ི་ཐ(ག་ལས་བཀ(ད་ན.་དང་ གལ་0ིད་ ངག་ཐ(ག་ཨ.ན་པ་ཅ.ན་ ཡ.ག་ཐ(ག་5་ ཕབ་$ེ་ ཉ"གས་བཤད་བཀལ་མི་!་#ག་%ིན་དག)
+#### ༡༦.
 
-16.
+ཡིག་ཐོག ཡང་ན་ ཡིག་ཐོག་ལུ་ཕ་བ་ཡོད་པའི་ཉོག་བཤད་ཚུ་ ཉོགས་བཤད་ བཀལ་མི་གིས་མི་རྟགས་རྒྱབ་དགོ།
 
-ཡ"ག་ཐ"ག་ ཡང་ན་ ཡ(ག་ཐ"ག་)་ཕབ་ཡ"ད་པའི་ཉ"ག་བཤད་2་ ཉ"གས་བཤད་ བཀལ་མི་ག"ས་མི་'གས་(བ་དག+
+#### ༡༧.
 
-17.
+ཞིབ་དཔྱད་འགོ་དཔོན་ ཁྲིམས་ཀྱི་འདུན་ས་དང་ཁྲིམས་བཤེར་ལས་སྡེ་ཚུ་གིས་ དགོས་མཁོ་དང་འཁྲིལ་ཏེ་མ་གཏོགས་ ཉོགས་བཤད་ཚུ་གསང་བའི་ཐོག་ལུ་བཞག་ དགོ།
 
-ཞིབ་ད&ད་འག)་དཔ)ན་ ,ིམས་/ི་འ0ན་ས་དང་,ིམས་བཤ3ར་ལས་6ེ་8་ག9ས་ དག#ས་མཁ#་དང་འ*ིལ་ཏ.་མ་གཏ#གས་ ཉ"གས་བཤད་)་གསང་བའི་ཐ)ག་*་བཞག་ དག#
+#### 18.
 
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-#### 18. The identity of the complainant shall be protected and shall not
-
-be disclosed except by the order of the Court.
+The identity of the complainant shall be protected and shall not be disclosed except by the order of the Court.
 
 Petition before Court
 
-#### 19. A petition on domestic violence may be filed before the Court
+#### 19. A petition on domestic violence may be filed before the Court by:
 
-by:
+(1) Royal Bhutan Police;
 
-- (1) Royal Bhutan Police;
-- (2) The Victim;
-- (3) The Complainant;
-- (4) Protection Officer;
-- (5) Competent Authority; or
-- (6) Service Providers.
+(2) The Victim;
+
+(3) The Complainant;
+
+(4) Protection Officer;
+
+(5) Competent Authority; or
+
+(6) Service Providers.
 
 Establishment of Protection Unit or desk
 
-#### 20. There shall be Women and Child Protection Unit or desk at
+#### 20.
 
-every police station which shall be adequately staffed with at least one female police personnel with relevant expertise in domestic violence.
+There shall be Women and Child Protection Unit or desk at every police station which shall be adequately staffed with at least one female police personnel with relevant expertise in domestic violence.
 
-Domestic Violence Prevention Act of Bhutan 2013 11 Domestic Violence Prevention Act of Bhutan 2013 11
+#### ༡༨.
 
-18.
+ཉོགས་བཤད་བཀལ་མི་ཀྱི་ངོ་འཛིན་དེ་ ཁྲིམས་ཀྱི་བཀའ་རྒྱ་དང་འཁྲིལ་ཏེ་མ་ གཏོགས་ སྲུང་སྐྱོབ་འབད་དེ་ཕྱིར་བཤད་འབད་ནི་མེད།
 
-ཉ"གས་བཤད་བཀལ་མི་!ི་ང%་འཛ#ན་ད'་ !ིམས་&ི་བཀའ་"་དང་འ&ིལ་ཏ*་མ་ གཏ#གས་ &ང་(ོབ་འབད་ད-་.ིར་བཤད་འབད་ན"་མེད། !ིམས་འ'ན་)་བཤ,ར་ཡ/ག
+ཁྲིམས་འདུན་ལུ་བཤེར་ཡིག
 
-19.
+#### ༡༩.
 
-ནང་འཁ&ད་(བ་*ོད་,ི་བཤ/ར་ཡ2ག་ 4ིམས་,ི་འ7ན་ས་8་མི་ད%་ཡང་།
+ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་བཤེར་ཡིག ཁྲིམས་ཀྱི་འདུན་ས་ལུ་མི་དེ་ཡང། ༡) རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེ། ༢) ཉམས་རྒྱུད་པ། ༣) ཉོགས་བཤད་བཀོད་མི། ༤) ཉེན་སྲུང་འགོ་དཔོན། ༥) ཚད་ལྡན་དབང་འཛིན་གྱིས་ཕྲུལ་ཆོག ཡང་ན། ༦) ཞབས་ཏོག་བྱིན་མི་ཚུ།
 
-༡) !ལ་ག%ང་འ(ག་ག)་འགག་*ེ།
+ཉིན་སྲུང་སྡེ་ཕྲན་ ཡང་ན་ ལས་ཚན་གཞི་བཙུགས། ༢༠. འགག་སྡིའི་སྡེ་ཚན་རེ་རེ་ནང་ལུ་ ཨམ་སྲུང་ཨ་ལོ་ཉིན་སྲུང་སྡེ་ཕྲན་ ཡང་ན་ ལས་ཚན་རེ་གཞི་བཙུགས་འབད་དགོ་པའི་ཁར་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་མཁས་ མཆོག་ཡོད་པའི་འགག་སྡེ་ཨམ་སྲུལས་གཡོགཔ་ཉུང་ཤོས་གཅིག་དང་ཅིག་ཁར་ ལས་གཡོགཔ་ལངམ་སྡེ་དགོ
 
-༢) ཉམས་%ད་པ།
+Duties of police personnel
 
-༣) ཉ"གས་བཤད་བཀ"ད་མི།
+#### 21. In addition to Royal Bhutan Police Act, a police personnel shall:
 
-༤) ཉ"ན་%ང་འག)་དཔ)ན།
+(1) Protect the victim and ensure that further violence is not perpetrated;(2) Investigate the domestic violence and refer for the prosecution as per the existing laws;(3) Aid or assist in obtaining shelter, medical treatment or any other services or measures deemed appropriate for the victim;(4) Advice the victim of his or her right under this Act; and(5) Take statement of the victim by the police personnel of preferably the same sex.
 
-༥) ཚད་$ན་དབང་འཛ'ན་)ིས་,ལ་ཆ/ག་ ཡང་ན།
+#### 22.
 
-༦) ཞབས་ཏ&ག་(ིན་མི་,།
+If the offence is of misdemeanor and below, and the defendant is not a recidivist, a police personnel may release the defendant
 
-ཉ"ན་!ང་$ེ་&ན་ ཡང་ན་ ལས་ཚན་གཞི་བ*གས།
+འགག་སྡེའི་ལས་གཡོག་པའི་འགན་འཆི།
 
-20.
+#### ༢༡.
 
-འགག་$ེའི་$ེ་ཚན་རེ་རེ་ནང་&་ ཨམ་)་དང་ཨ་ལ,་ཉ"ན་!ང་$ེ་&ན་ ཡང་ན་ ལས་ཚན་རེ་གཞི་བ&གས་འབད་དག*་པའི་ཁར་ ནང་འཁ*ད་0བ་1ོད་3ི་མཁས་ མཆ#ག་ཡ#ད་པའི་འགག་$ེ་ཨམ་$་ལས་གཡ%གཔ་!ང་ཤ%ས་གཅ)ག་དང་ཅ%ག་ཁར་ ལས་གཡ&གཔ་ལངམ་*ེ་དག# འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། Duties of police personnel
+རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེའི་བཅའ་ཁྲིམས་ཀྱི་ཁ་སྐོང་ལུ་ འགག་སྡེའི་ལས་ གཡོགཔ་གིས།
 
-#### 21. In addition to Royal Bhutan Police Act, a police personnel
+༡) ཉམས་རྒྱུད་པ་ལུ་ཉེན་སྲུང་འབད་ནི་དང་ ད་རུང་རྩུབ་སྤྱོད་མ་འབྱུང་ནི་ངེས་ བརྟན་བཟོ་ནི།
 
-shall:
+༢) ནང་འཁོད་རྩུབ་སྤྱོད་ཞིབ་དཔྱད་འབད་ནི་དང་ ད་ལྟོ་ཡོད་པའི་ཁྲིམས་དང་ འཁྲིལ་ཏེ་ ཁྲིམས་བཤེར་གྱི་དོན་ལུ་གཏང་ནི།
 
-- (1) Protect the victim and ensure that further violence is not perpetrated;
-- (2) Investigate the domestic violence and refer for the prosecution as per the existing laws;
-- (3) Aid or assist in obtaining shelter, medical treatment or any other services or measures deemed appropriate for the victim;
-- (4) Advice the victim of his or her right under this Act; and
-- (5) Take statement of the victim by the police personnel of preferably the same sex.
+༣) ཉམས་རྒྱུད་པ་ལུ་སྡོད་གནས་ གསོ་བའི་སྨན་བཅོས་ ཡང་ན་ ཞབས་ཏོག གཞན་ ཡང་ན་ ཐབས་ལམ་འོས་ལྡན་ཚུ་གི་ནང་ལུ་གྲོགས་རམ་ ཡང་ན་ རྒྱབ་སྐྱོར་འབད་ནི།
 
-#### 22. If the offence is of misdemeanor and below, and the defendant
+༤) ཉམས་རྒྱུད་པ་ལུ་བཅའ་ཁྲིམས་འདི་ནང་ཡོད་པའི་ཐོབ་དབང་གི་སྐོར་ལས་ སླབ་སྟོན་འབད་ནི་དང་།
 
-is not a recidivist, a police personnel may release the defendant Domestic Violence Prevention Act of Bhutan 2013 12
+༥) གདམ་ཁ་ཡོད་ཚེ་ ཉམས་རྒྱུད་པ་དང་ མཚན་རྟགས་གཅིག་པའི་འགག་ སྡེའི་ལས་གཡོགཔ་གིས་ངག་བརྗོད་ལེན་དགོ།
 
-Domestic Violence Prevention Act of Bhutan 2013 12 འགག་$ེའི་ལས་གཡ&ག་པའི་འགན་འ"ི།
+#### ༢༢.
 
-21.
-
-!ལ་ག%ང་འ(ག་ག)་འགག་*ེའི་བཅའ་/ིམས་!ི་ཁ་%ོང་(་ འགག་$ེའི་ལས་ གཡ#གཔ་ག&ས།
-
-༡) ཉམས་%ད་པ་(་ཉ"ན་!ང་འབད་ན(་དང་ ད་#ང་%བ་'ོད་མ་འ+ང་ན-་ང.ས་ བ"ན་བཟོ་ན"།
-
-༢) ནང་འཁ&ད་(བ་#ོད་ཞིབ་ད(ད་འབད་ན+་དང་ ད་#ོ་ཡ&ད་པའི་*ིམས་དང་ འ"ིལ་ཏ'་ !ིམས་བཤ$ར་!ི་ད#ན་%་གཏང་ན"།
-
-༣) ཉམས་%ད་པ་"་!ོད་གནས་ གས#་བའི་(ན་བཅ#ས་ ཡང་ན་ ཞབས་ཏ&ག་
-
-གཞན་ ཡང་ན་ ཐབས་ལམ་འོས་)ན་+་ག-་ནང་/་0ོགས་རམ་ ཡང་ན་ !བ་$ོར་འབད་ན"།
-
-༤) ཉམས་%ད་པ་(་བཅའ་%ིམས་འད#་ནང་ཡ%ད་པའི་ཐ"བ་དབང་ག"་$ོར་ལས་ !བ་!ོན་འབད་ན"་དང་།
-
-༥) གདམ་ཁ་ཡ'ད་ཚ)་ ཉམས་%ད་པ་དང་ མཚན་%གས་གཅ)ག་པའི་འགག་ !ེའི་ལས་གཡ*གཔ་ག"ས་ངག་བ'ོད་ལ"ན་དག'
-
-22.
-
-ཉ"ས་%ོད་ད"་ཉ"ས་(་དང་ ད"་ག+་འོག་-་ཡ+ན་ན ད"་ལས་1ོད་2་ད"་ཡང་ བ"ར་%ོས་ ཅན་མེན་ཚ'་ འགག་*ེའི་ལས་གཡ/གཔ་ག1ས་ 2ོད་#་ད$་ ད%་དམ་འོག་*་བཞག་ !ེ་ཡ%ད་ན་ (བ་མི་བ,གས་ཏ0་གཏང་ན2་ ཡང་ན་ ཉམས་4ད་པ་ག2་རེ་འད%ད་དང་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། on surety if detained or may allow the matter to be settled mutually if the victim so desires, considering:
+ཉེས་སྤྱོད་དེ་ཉེས་ཕྲ་དང་ དེ་གི་འོག་ལུ་ཡིན་ན དེ་ལས་རྩོད་ཟླ་དེ་ཡང་ བསྐྱར་ཟློས་ ཅན་མེན་ཚེ་ འགག་སྡེའི་ལས་གཡོགཔ་གིས་ རྩོད་ཟླ་དེ་ དོ་དམ་འོག་ལུ་བཞག་ སྟེ་ཡོད་ན་ རྒྱབ་མི་བཙུགས་ཏེ་གཏང་ནི་ ཡང་ན་ ཉམས་རྒྱུད་པ་གི་རེ་འདོད་དང་ on surety if detained or may allow the matter to be settled mutually if the victim so desires, considering:
 
 - (1) The nature and circumstance of the offence;
 - (2) The frequency and severity of the abuse;
@@ -637,55 +503,41 @@ Domestic Violence Prevention Act of Bhutan 2013 12 འགག་$ེའི་ལ�
 - (5) The safety of the family; or/and
 - (6) The best interest of the victim.
 
-# CHAPTER V
-
-PROTECTION OFFICER AND SERVICE PROVIDER
+# CHAPTER V PROTECTION OFFICER AND SERVICE PROVIDER
 
 Appointment of a Protection Officer
 
-#### 23. The government in consultation with the Competent Authority
+#### 23.
 
-shall designate Child Welfare Officer as Protection Officer to exercise the powers and perform the duties conferred under this Act.
+The government in consultation with the Competent Authority shall designate Child Welfare Officer as Protection Officer to exercise the powers and perform the duties conferred under this Act.
 
-#### 24. The Protection Officer, appointed under this Act shall possess
+#### 24.
 
-such qualification and experience as may be prescribed by the Competent Authority.
+The Protection Officer, appointed under this Act shall possess such qualification and experience as may be prescribed by the Competent Authority.
 
-Domestic Violence Prevention Act of Bhutan 2013 13
+འཁྲིལ་ཏེ་ གནད་དོན་དེ་ཕྱོགས་མཐུན་གྱི་སྒོ་ལས་མཐུན་འགྲིག་འབད་བའི་སྐབས་ བརྩི་འཇོག་འབད་དགོཔ་དེ་ཡང་། ༡) ཉེས་སྤྱོད་ཀྱི་གནས་ལུགས་དང་གནས་སྟངས། ༢) བརྙས་བཅོས་ཀྱི་བསྐྱར་འབྱུང་དང་ཚབས་ཆེ། ༣) ཉམས་རྒྱུད་པ་གི་ལོ་ཚད་ ན་ལུག་དང་སེམས་ཀྱི་གནས་སྟངས། ༤) ཉམས་རྒྱུད་པ་ལུ་ གནོད་པ་གི་ཚད་གཞི་དང་རྒྱུད་འཐུས། ༥) བཟའ་ཚང་གི་ཉེན་སྲུང་ དང་/ཡང་ན། ༦) ཉམས་རྒྱུད་པ་གི་ཡང་དག་པའི་མཐའ་དོན།
 
-Domestic Violence Prevention Act of Bhutan 2013 13
+ཡེ་ཤུ་ཝ་པ།
 
-འ"ིལ་ཏ'་ གནད་ད+ན་ད'་,ོགས་མ0ན་1ི་2ོ་ལས་མ0ན་འ3ིག་འབད་བའི་5བས་ བ"ི་འཇ'ག་འབད་དག'པ་ད+་ཡང་།
+ཉེན་སྲུང་འགོ་དཔོན་དང་ཞབས་ཏོག་བྱིན་མི།
 
-༡) ཉ"ས་%ོད་(ི་གནས་%གས་དང་གནས་'ངས།
+ཉེན་སྲུང་འགོ་དཔོན་གྱི་བསྐོ་བཞག
 
-༢) བ"ས་བཅ&ས་!ི་བ%ར་འ(ང་དང་ཚབས་ཆ(།
+#### ༢༣.
 
-༣) ཉམས་%ད་པ་ག"་ལ%་ཚད་ ན་#ག་དང་ས(མས་*ི་གནས་,ངས།
+གཞུང་གིས་ ཚད་ལྡན་དབང་འཛིན་དང་གཅིག་ཁར་ གྲོས་སྟོན་གྱི་ཐོག་ལས་ བཅའ་ཁྲིམས་འདི་ནང་ལུ་འཁོད་དེ་ཡོད་པའི་དབང་ཚད་དང་འགན་འཁྲི་ཚུ་བསྟར་ སྤྱོད་འབད་ནི་གི་དོན་ལུ་ ཨ་ལུའི་ཕན་བདེ་འགོ་དཔོན་འདི་ ཉེན་སྲུང་འགོ་དཔོན་སྦེ་ ངོས་འཛིན་ འབད་དགོ།
 
-༤) ཉམས་%ད་པ་!་ གན#ད་པ་ག'་ཚད་གཞི་དང་,ད་འ.ས།
+#### ༢༤.
 
-༥) བཟའ་ཚང་ག(་ཉ*ན་,ང་ དང་/ཡང་ན།
+བཅའ་ཁྲིམས་འདི་དང་འཁྲིལ་ཏེ་བསྐོ་བཞག་འབད་མི་ཉེན་སྲུང་འགོ་དཔོན་ལུ་ ཚད་ ལྡན་དབང་འཛིན་གྱིས་ཆེད་དུ་བཀོད་དེ་ཡོད་པའི་ཤེས་ཚད་དང་ཉམས་མྱོང་ཚུ་དགོ།
 
-༦) ཉམས་%ད་པ་ག)་ཡང་དག་པའི་མཐའ་ད%ན།
+#### 25.
 
-ལ"#་%་པ།
+The terms and conditions of Protection Officer shall be in accordance with the relevant laws.
 
-ཉ"ན་%ང་འག)་དཔ)ན་དང་ཞབས་ཏ)ག་0ིན་མི། ཉ"ན་%ང་འག)་དཔ)ན་,་ིབ#ོ་བཞག
+#### 26.
 
-23.
-
-ག"ང་ག%ས་ ཚད་)ན་དབང་འཛ.ན་དང་གཅ%ག་ཁར་ 2ོས་4ོན་5ི་ཐ8ག་ལས་ བཅའ་%ིམས་འད*་ནང་-་འཁ/ད་ད0་ཡ/ད་པའི་དབང་ཚད་དང་འགན་འ%ི་5་བ6ར་ !ོད་འབད་ན(་ག(་ད*ན་!་ ཨ་#འི་ཕན་བད*་འག,་དཔ,ན་འད.་ ཉ*ན་0ང་འག,་དཔ,ན་2ེ་ ང"ས་འཛ'ན་ འབད་དག&
-
-24. བཅའ་%ིམས་འད*་དང་འ%ིལ་ཏ.་བ/ོ་བཞག་འབད་མི་ཉ*ན་,ང་འག.་དཔ.ན་0་ ཚད་ !ན་དབང་འཛ)ན་*ིས་ཆ.ད་/་བཀ1ད་ད.་ཡ1ད་པའི་ཤ.ས་ཚད་དང་ཉམས་8ོང་:་དག1 འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-#### 25. The terms and conditions of Protection Officer shall be in
-
-accordance with the relevant laws.
-
-#### 26. The Protection Officer shall be under the supervision and
-
-guidance of the Competent Authority for discharge of duties under this Act.
+The Protection Officer shall be under the supervision and guidance of the Competent Authority for discharge of duties under this Act.
 
 Duties of Protection Officer
 
@@ -697,25 +549,19 @@ Duties of Protection Officer
 
 (3) Make an application to the Court or police station, if the victim so desires, for issuance of a interim protection/protection order or registration of crime information report;
 
-Domestic Violence Prevention Act of Bhutan 2013 14 Domestic Violence Prevention Act of Bhutan 2013 14
+#### 28.
 
-25.
+ཉེན་སྲུང་འགོ་དཔོན་གི་འབྲེལ་གནད་དང་ཆ་རྐྱེན་ཚུ་ འབྲེལ་ཡོད་ཁྲིམས་ཚུ་དང་ འཁྲིལ་དགོ 29. ཉེན་སྲུང་འགོ་དཔོན་གྱིས་ བཅའ་ཁྲིམས་འདི་ནང་ལུ་འཁོད་དེ་ཡོད་པའི་འགན་འགྲི་ ཚུ་བསྟར་སྤྱོད་འབད་ནི་གི་དོན་ལུ་ ཚད་ལྡན་དབང་འཛིན་གྱི་ལྟ་རྟོག་དང་ ལམ་ སྟོན་བྱིན་དགོ།
 
-ཉ"ན་%ང་འག)་དཔ)ན་ག,་འ"ེལ་གནད་དང་ཆ་%ེན་"་ འ$ེལ་ཡ(ད་*ིམས་"་དང་ འ"ིལ་དག( 26.
+ཉེན་སྲུང་འགོ་དཔོན་གྱི་འགན་འཇི།
 
-ཉ"ན་%ང་འག)་དཔ)ན་,ིས་ བཅའ་1ིམས་འད3་ནང་4་འཁ)ད་ད"་ཡ)ད་པའི་འགན་འ1ི་ !་བ"ར་%ོད་འབད་ན*་ག*་ད,ན་-་ ཚད་/ན་དབང་འཛ2ན་3ི་5་6ོག་དང་ ལམ་ !ོན་%ིན་དག)།
+#### ༢༧. ཉེན་སྲུང་འགོ་དཔོན་གྱིས༔
 
-ཉ"ན་%ང་འག)་དཔ)ན་,ི་འགན་འ.།ི
+༡) བཅའ་ཁྲིམས་འདི་ནང་ལུ་འཁོད་དེ་ཡོད་པའི་འགན་འཁྲི་ཚུ་ཁྲིམས་སྐྱོང་ལས་ སྡེ་ཚུ་གིས་བསྟར་སྤྱོད་འབད་ནི་གི་དོན་ལུ་རྒྱབ་སྐྱོར་འབད་དགོ།
 
-27.
+2) ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་འབྱུང་རྐྱེན་དེ་ཚུ་ འགག་སྡེའི་སྡེ་ཚན་དང་ ཞབས་ ཏོག་བྱིན་མི་ལུ་ ཆེད་དུ་བཀོད་དེ་ཡོད་པའི་ལམ་ལུགས་དང་འཁྲིལ་ཏེ་སྙན་ཞུ་ འབད་ནི་དང་ དེ་གི་འདྲ་ ཚད་ལྡན་དབང་འཛིན་ལུ་གཏང་ནི་ངེས་བརྟན་ བཟོ་དགོ།
 
-ཉ"ན་%ང་འག)་དཔ)ན་,ིས༔
-
-༡) བཅའ་%ིམས་འད*་ནང་-་འཁ/ད་ད0་ཡ/ད་པའི་འགན་འ%ི་4་%ིམས་5ོང་ལས་ !ེ་$་ག&ས་བ)ར་+ོད་འབད་ན&་ག&་ད0ན་1་2བ་3ོར་འབད་དག"
-
-༢) ནང་འཁ&ད་(བ་*ོད་,ི་འ.ང་/ེན་ད1་2་ འགག་$ེའི་$ེ་ཚན་དང་ ཞབས་ ཏ"ག་%ིན་མི་!་ ཆ"ད་%་བཀ(ད་ད"་ཡ(ད་པའི་ལམ་/གས་དང་འ3ིལ་ཏ"་5ན་7་ འབད་ན&་དང་ ད"་ག%་འ'་ ཚད་$ན་དབང་འཛ*ན་!་གཏང་ན&་ང'ས་བ*ན་ བཟོ་དག'
-
-༣) ཉམས་%ད་པའི་རེ་འད,ད་དང་འ.ིལ་ གནས་%བས་'ི་ཉ*ན་+ང་/ཉ"ན་%ང་ བཀའ་%་གནང་ན)་ ཡང་ན་ ཉ"ས་ལས་&ན་(་ཐ*་བཀ*ད་འབད་ན/་ག/་ད*ན་1་ !ིམས་&ི་འ(ན་ས་ ཡང་ན་ འགག་$ེའི་$ེ་ཚན་ནང་*་+་ཡ-ག་.ལ་དག1 འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+3) ཉམས་རྒྱུད་པའི་རེ་འདོད་དང་འཁྲིལ་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་/ཉེན་སྲུང་ བཀའ་རྒྱ་གནང་ནི་ ཡང་ན་ ཉེས་ལས་སྙན་ཞུ་ཐོ་བཀོད་འབད་ནི་གི་དོན་ལུ་ ཁྲིམས་ཀྱི་འདུན་ས་ ཡང་ན་ འགག་སྡེའི་སྡེ་ཚན་ནང་ལུ་ཞུ་ཡིག་ཕུལ་དགོ
 
 (4) Assist the victim to avail free legal aid and relief provided under the relevant law;
 
@@ -727,25 +573,23 @@ Domestic Violence Prevention Act of Bhutan 2013 14 Domestic Violence Prevention 
 
 (8) Facilitate compliance of Court order;
 
-(9) Ensure non-disclosure of the informer and victim’s identity, and any information obtained from the victim except to the lawful authority;
+(9) Ensure non-disclosure of the informer and victim's identity, and any information obtained from the victim except to the lawful authority;
 
 (10) Monitor the situation of domestic violence in his or her area of jurisdiction;
 
-Domestic Violence Prevention Act of Bhutan 2013 15 Domestic Violence Prevention Act of Bhutan 2013 15
+༤) འབྲེལ་ཡོད་ཁྲིམས་ཀྱི་དགོངས་དོན་ཚུ་ནང་ལུ་འཁོད་དེ་ཡོད་མི་དང་འཁྲིལ་ཏེ་ ཉམས་རྒྱུད་པ་ལུ་ རིན་མེད་སྟོང་པའི་ཁྲིམས་ཀྱི་སྟེགས་གསོ་དང་རྒྱུད་སྐྱོབ་ ཐོབ་ནིའི་རྒྱབ་སྐྱོར་འབད་དགོ།
 
-༤) འ"ེལ་ཡ"ད་%ིམས་)ི་དག"ངས་ད"ན་-་ནང་.་འཁ"ད་ད1་ཡ"ད་མི་དང་འ%ིལ་ཏ1་ ཉམས་%ད་པ་(་ རིན་མེད་(ོང་པའི་-ིམས་/ི་(ེགས་གས#་དང་'ད་(ོབ་ ཐ"བ་ན&འི་)བ་*ོར་འབད་དག"
+༥) ཁྲིམས་འདུན་གྱི་ས་ཁྱོན་དབང་ཁྱབ་ནང་ལུ་ཚུད་པའི་ ཁྲིམས་ཀྱི་སྟེགས་གསོ་ བསླབ་སྟོན་ སྡོད་གནས་དང་གསོ་བའི་མཐུན་རྐྱེན་ཞབས་ཏོག་བྱིན་མི་ཚུ་གི་ ཐོ་བཞག་དགོ།
 
-༥) !ིམས་འ'ན་)ི་ས་*ོན་དབང་*བ་ནང་/་0ད་པའི་ !ིམས་&ི་'ེགས་གས*་ བ"བ་$ོན་ !ོད་གནས་དང་གས)་བའི་མ.ན་/ེན་ཞབས་ཏ)ག་3ིན་མི་4་ག5་ ཐ"་བཞག་དག"
+༦) ཉམས་རྒྱུད་པའི་རེ་འདོད་དང་འཁྲིལ་ཏེ་ ཉམས་རྒྱུད་པ་ལུ་སྡོད་གནས་བྱིན་ནི་ དང་ ས་ཁོངས་དེའི་དབང་ཁྱབ་ཡོད་པའི་འགག་སྡེའི་སྡེ་ཚན་དང་ཁྲིམས་ འདུན་ལུ་སྙན་ཞུ་འབད་དགོ།
 
-༦) ཉམས་%ད་པའི་རེ་འད,ད་དང་འ.ིལ་ཏ1་ ཉམས་%ད་པ་(་)ོད་གནས་-ིན་ན"་ དང་ ས་ཁ$ངས་ད'འི་དབང་+བ་ཡ$ད་པའི་འགག་/ེའི་/ེ་ཚན་དང་3ིམས་ འ"ན་%་&ན་'་འབད་དག+
+༧) དགོས་མཁོ་དང་འཁྲིལ་ཏེ་ ཉམས་རྒྱུད་པ་དེ་གསོ་བའི་བརྟག་དཔྱད་འབད་ ཞིནམ་ལས་གསོ་བའི་སྙན་ཞུ་གི་འདྲ་ས་ཁོངས་དེ་གི་དབང་ཁྱབ་ཡོད་པའི་ འགག་སྡེའི་སྡེ་ཚན་དང་ ཁྲིམས་འདུན་ལུ་ཕུལ་དགོ།
 
-༧) དག#ས་མཁ#་དང་འ*ིལ་ཏ.་ ཉམས་%ད་པ་ད(་གས*་བའི་བ.ག་ད/ད་འབད་ ཞིནམ་ལས་གས#་བའི་(ན་*་ག+་འ,་ས་ཁ$ངས་ད'་ག)་དབང་+བ་ཡ$ད་པའི་ འགག་$ེའི་$ེ་ཚན་དང་ +ིམས་འ.ན་/་0ལ་དག2།
+༨) ཁྲིམས་ཀྱི་བཀའ་རྒྱུ་ བསྟར་སྤྱོད་ཀྱི་ཕན་གྲོགས་འབད་དགོ།
 
-༨) !ིམས་"ི་བཀའ་'་ བ"ར་%ོད་(ི་ཕན་,ོགས་འབད་དག0
+༩) གནས་ཚུལ་བྱིན་མི་དང་ ཉམས་རྒྱུད་པའི་ངོ་རྟགས་དང་ ཉམས་རྒྱུད་པ་ལས་ ཐོབ་སྟེ་ཡོད་པའི་བརྡ་དོན་ཚུ་ ཁྲིམས་མཐུན་གྱི་དབང་འཛིན་ལུ་མ་གཏོགས་ གསང་བ་ཕྱིར་མ་བཏོན་པར་བཞག་ནི་ངེས་བརྟན་བཟོ་དགོ།
 
-༩) གནས་%ལ་'ིན་མི་དང་ ཉམས་%ད་པའི་ང+་,གས་དང་ ཉམས་%ད་པ་ལས་ ཐ"བ་%ེ་ཡ"ད་པའི་བ,་ད"ན་.་ !ིམས་མ&ན་(ི་དབང་འཛ.ན་/་མ་གཏ2གས་ གསང་བ་&ིར་མ་བཏ+ན་པར་བཞག་ན/་ང0ས་བ1ན་བཟོ་དག+
-
-༡༠) ཁ"་ ཡང་ན་ མོ་རའི་ས་(ོན་དབང་(བ་ནང་ག"་ ནང་འཁ&ད་(བ་*ོད་,ི་ གནས་%ངས་'་(ོག་འབད་དག- འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡༠) ཁོ་ ཡང་ན་ མོར་འི་ས་ཁྱོན་དབང་ཁྱབ་ནང་གི་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ གནས་སྟངས་ལྟ་རྟོག་འབད་དགོ།
 
 (11) Carry out advocacy programs and activities against domestic violence in his or her area of jurisdiction; and
 
@@ -753,45 +597,45 @@ Domestic Violence Prevention Act of Bhutan 2013 15 Domestic Violence Prevention 
 
 Conflict of interest
 
-#### 28. The Protection Officer shall declare any conflict of interest that
+#### 28.
 
-may arise or appear to arise between his or her duty and private interest, pecuniary or otherwise. In the event of conflict of interest, the case may be referred to the Women and Child Protection Unit /Desk with Royal Bhutan Police.
+The Protection Officer shall declare any conflict of interest that may arise or appear to arise between his or her duty and private interest, pecuniary or otherwise. In the event of conflict of interest, the case may be referred to the Women and Child Protection Unit /Desk with Royal Bhutan Police.
 
-#### 29. If a Protection Officer fails or refuses to discharge the duties as
+#### 29.
 
-required under this Act without sufficient cause, he or she shall be liable for administrative action under the relevant laws. Service Provider
+If a Protection Officer fails or refuses to discharge the duties as required under this Act without sufficient cause, he or she shall be liable for administrative action under the relevant laws.
 
-#### 30. Any registered Civil Society Organization with the objective of
+Service Provider
 
-protecting the rights of victims shall be accredited by the Competent Authority as a service provider for the purpose of this Act.
+#### 30.
 
-Domestic Violence Prevention Act of Bhutan 2013 16 Domestic Violence Prevention Act of Bhutan 2013 16
+Any registered Civil Society Organization with the objective of protecting the rights of victims shall be accredited by the Competent Authority as a service provider for the purpose of this Act.
 
-༡༡) ཁ"་ ཡང་ན་ མོ་རའི་ས་(ོན་དབང་(བ་ནང་ ནང་འཁ&ད་(བ་*ོད་!ི་གད&ང་ ལ"ན་%་ !ལ་$བ་བ&་'ོད་འབད་ན,འི་ལས་རིམ་དང་ ལས་ད%ན་'་བ"ར་ !ོད་འབད་དག(པ་དང་།
+༡༡) ཁོ་ ཡང་ན་ མོ་རའི་ས་ཁྱོན་དབང་ཁྱབ་ནང་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་གདོང་ ལེན་ལུ་ སྐུལ་ཁྱབ་བརྡ་སྤྲོད་འབད་ནིའི་ལས་རིམ་དང་ ལས་དོན་ཚུ་བསྟར་ སྤྱོད་འབད་དགོཔ་དང་།
 
-༡༢) ཆ"ད་%་བཀ(ད་ཡ(ད་པའི་འགན་འ/ི་གཞན་ཡང་འབད་དག( ཁ"་ཕན་!ག་$ོད།
+༡༢) ཆེད་དུ་བཀོད་ཡོད་པའི་འགན་འཁྲི་གཞན་ཡང་འབད་དགོ
 
-28.
+ཁེ་ཕན་ལྷག་སྤྲོད།
 
-ཉ"ན་%ང་འག)་དཔ)ན་,ིས་ཁ)་ ཡང་ན་ མོ་ག%་འགན་འ(ི་དང་,ེར་ད/ན་ ད"ལ་ འ"ེལ་ ཡང་ན་ ད"་མེན་'ི་ཁ"་ཕན་+ག་-ོད་རེ་འ1ང་ན3་ ཡང་ན་ འ"ང་%ིད་པ་ ཅ"ན་གསལ་(ོན་འབད་དག-པ་དང་ ཁ"་ཕན་&ག་(ོད་+ང་བའི་0བས་2ོད་གཞི་འད4་ !ལ་ག%ང་འ(ག་ག)་འགག་*ེའི་ཨམ་$་དང་ཨ་ལ%་ཉ'ན་)ང་*ེ་,ན་/ལས་ཚན་&་ གཏང་དག &
+#### ༢༨.
 
-29.
+ཉེན་སྲུང་འགོདཔོན་གྱིས་ཁོ་ ཡང་ན་ མོ་གི་འགན་འཁྲི་དང་སྒེར་དོན་ དངུལ་ འབྲེལ་ ཡང་ན་ དེ་མེན་གྱི་ཁེ་ཕན་ལྷག་སྤྲོད་རེ་འབྱུང་ནི་ ཡང་ན་ འབྱུང་སྲིད་པ་ ཅིན་གསལ་སྟོན་འབད་དགོཔ་དང་ ཁེ་ཕན་ལྷག་སྤྲོད་བྱུང་བའི་སྐབས་རྩོད་གཞི་འདི་ རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེའི་ཨམ་སྲུ་དང་ཨ་ལོ་ཉེན་སྲུང་སྡེ་ཕྲན་/ལས་ཚན་ལུ་ གཏང་དགོ།
 
-ཉ"ན་%ང་འག)་དཔ)ན་,ིས་ !ངས་%ན་'ི་!་མཚན་མེད་པར་ བཅའ་-ིམས་འད0་ ག"་འོག་&་བཀ)ད་ད+་ཡ)ད་པའི་འགན་འ0ི་འབག་ན"་ནང་&་ འ2ས་ཤ)ར་ན"་ ཡང་ན་ ང"ས་ལ&ན་མ་འབད་བ་ཅ-ན་ འ.ེལ་བ་ཡ"ད་པའི་3ིམས་དང་འ3ིལ་ཏ&་ བདག་%ོང་ ག"་ཉ%ས་!་ཕ$ག།
+#### ༢༩.
 
-ཞབས་ཏ&ག་(ིན་མི།
+ཉེན་སྲུང་འགོདཔོན་གྱིས་ ཁུངས་ལྡན་གྱི་རྒྱུ་མཚན་མེད་པར་ བཅའ་ཁྲིམས་འདི་ གི་འོག་ལུ་བཀོད་དེ་ཡོད་པའི་འགན་འཁྲི་འབག་ནི་ནང་ལུ་ འཐུས་ཤོར་ནི་ ཡང་ན་ ངོས་ལེན་མ་འབད་བ་ཅིན་ འབྲེལ་བ་ཡོད་པའི་ཁྲིམས་དང་འཁྲིལ་ཏེ་ བདག་སྐྱོང་ གི་ཉེས་བྱ་ཕོག།
 
-30.
+ཞབས་ཏོག་ཁྱིན་མི།
 
-བཅའ་%ིམས་འད*་ག*་ད,ན་.་ ཉམས་%ད་པའི་དབང་ཆ་ཉ-ན་/ང་འབད་ན0་ག0་ དམིགས་'ལ་བ*ེད་ད,་ཡ.ད་པའི་ ཐ"་བཀ"ད་'བ་པའི་ཞི་བའི་མི་(ེ་ལས་ཚ-གས་/་ ཞབས་ཏ&ག་(ིན་མི་,ེ་ ཚད་$ན་དབང་འཛ*ན་ག"ས་ ང"ས་འཛ'ན་འབད་དག& འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### ༣༠.
 
-#### 31. The Competent Authority shall submit a list of the accredited
+བཅའ་ཁྲིམས་འདི་གི་དོན་ལུ་ ཉམས་རྒུད་པའི་དབང་ཆ་ཉེན་སྲུང་འབད་ནི་གི་ དམིགས་ཡུལ་བསྐྱེད་དེ་ཡོད་པའི་ ཐོ་བཀོད་གྲུབ་པའི་ཞི་བའི་མི་སྡེ་ལས་ཚོགས་ཚུ་ ཞབས་ཏོག་བྱིན་མི་སྦེ་ ཚད་ལྡན་དབང་འཛིན་གིས་ ངོས་འཛིན་འབད་དགོ།
 
-service provider and services available to the Court and police.
+#### 31.
 
-#### 32. Every service provider shall have a certified Social Welfare
+The Competent Authority shall submit a list of the accredited service provider and services available to the Court and police.
 
-Officer.
+#### 32. Every service provider shall have a certified Social Welfare Officer.
 
 Function of Social Welfare Officer
 
@@ -809,45 +653,31 @@ Function of Social Welfare Officer
 
 (6) Ensure that the victim is accommodated in the shelter home if the victim so desires; and
 
-Domestic Violence Prevention Act of Bhutan 2013 17
+#### ༣༡.
 
-Domestic Violence Prevention Act of Bhutan 2013 17
+ཚད་ལྡན་དབང་འཛིན་གྱིས་ ངོས་འཛིན་འབད་དེ་ཡོད་པའི་ཞབས་ཏོག་བྱིན་མི་ཚུ་ གི་ཐོ་དང་ཞབས་ཏོག་གི་ཁ་གསལ་ཚུ་ ཁྲིམས་འདུན་དང་འགག་སྡེ་ལུ་ཕུལ་དགོ ༣༢. ཞབས་ཏོག་བྱིན་མི་ག་ར་ལུ་ ངོ་སྦྱོར་འབད་དེ་ཡོད་པའི་མི་སྡེ་ཕན་བདེ་འགོ་དཔོན་རེ་ དགོ་
 
-31.
+མི་སྡེ་ཕན་བདེ་འགོ་དཔོན་གྱི་འགན་འཁྲི།
 
-ཚད་$ན་དབང་འཛ*ན་+ིས་ ང"ས་འཛ'ན་འབད་ད%་ཡ'ད་པའི་ཞབས་ཏ*ག་,ིན་མི་/་ ག"་ཐ%་དང་ཞབས་ཏ%ག་ག"་ཁ་གསལ་.་ !ིམས་འ'ན་དང་འགག་,ེ་.་/ལ་དག1
+#### ༣༣. མི་སྡེ་ཕན་བདེ་འགོ་དཔོན་གྱིས།
 
-32.
+༡) ཞབས་ཏོག་བྱིན་མི་གིས་ ངོ་བོ་འབད་དེ་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉམས་ རྒྱུད་པ་དང་གཅིག་ཁར་འབྲེལ་བ་འཐབ་དགོ།
 
-ཞབས་ཏ&ག་(ིན་མི་ག་ར་-་ ང"་$ོར་འབད་ད*་ཡ"ད་པའི་མི་/ེ་ཕན་བད*་འག"་དཔ"ན་རེ་ དག#
+༢) ནང་འཁོད་རྩུབ་སྤྱོད་བྱུང་རྐྱེན་གྱི་སྙན་ཞུ་ཚུ་བརྗེད་ཐོ་བཞག་དགོ།
 
-མི་$ེ་ཕན་བད*་འག-་དཔ-ན་/ི་འགན་འ0ི།
+༣) ཉམས་རྒྱུད་པ་དེ་གསོ་བའི་བརྟག་དཔྱད་འབད་ཞིནམ་ལས་ གསོ་བའི་སྙན་ ཞུ་ འགག་སྡེའི་སྡེ་ཚན་ལུ་སྤྲོད་དགོ།
 
-33.
+༤) ཉམས་རྒྱུད་པའི་དང་འདོད་དང་འཁྲིལ་ ཉེས་སྲུང་འགོ་དཔོན་བསྒྱུད་དེ་ ཁྲིམས་འདུན་ལུ་བཤེར་ཡིག་ཕུལ་དགོ།
 
-མི་$ེ་ཕན་བད*་འག-་དཔ-ན་/ིས།
+༥) ཉམས་རྒྱུད་པའི་དང་འདོད་དང་འཁྲིལ་ ས་ཁོངས་དེ་གི་ཁྱབ་དབང་ཡོད་པའི་ འགག་སྡེའི་སྡེ་ཚན་ནང་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉོགས་བཤད་བཙུགས་དགོ།
 
-༡) ཞབས་ཏ&ག་(ིན་མི་ག,ས་ ང"་བ"་འབད་ད%་ ནང་འཁ&ད་(བ་*ོད་,ི་ཉམས་ !ད་པ་དང་གཅ(ག་ཁར་འ,ེལ་བ་འཐབ་དག1
-
-༢) ནང་འཁ&ད་(བ་*ོད་,ང་-ེན་/ི་1ན་2་3་བ4ེད་ཐ&་བཞག་དག&
-
-༣) ཉམས་%ད་པ་ད(་གས*་བའི་བ.ག་ད/ད་འབད་ཞིནམ་ལས་ གས#་བའི་(ན་
-
-!་ འགག་$ེའི་$ེ་ཚན་)་*ོད་དག-
-
-༤) ཉམས་%ད་པའི་དང་འད#ད་དང་འ&ིལ་ ཉ"ས་%ང་འག)་དཔ)ན་བ.ད་ད"་ !ིམས་འ'ན་)་བཤ,ར་ཡ/ག་1ལ་དག4
-
-༥) ཉམས་%ད་པའི་དང་འད#ད་དང་འ&ིལ་ ས་ཁ$ངས་ད'་ག)་*བ་དབང་ཡ$ད་པའི་ འགག་$ེའི་$ེ་ཚན་ནང་ ནང་འཁ&ད་(བ་*ོད་,ི་ཉ&གས་བཤད་བ%གས་དག(
-
-༦) ཉམས་%ད་པའི་དང་འད#ད་དང་འ&ིལ་ ཉམས་%ད་པ་(་)ོད་གནས་&ིན་ན(་ ང"ས་བ&ན་བཟོ་དག,པ་དང་།
-
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༦) ཉམས་རྒྱུད་པའི་དང་འདོད་དང་འཁྲིལ་ ཉམས་རྒྱུད་པ་ལུ་སྡོད་གནས་བྱིན་ནི་ ངེས་བརྟན་བཟོ་དགོཔ་དང་།
 
 (7) Assist victim with livelihood until such time the victim can sustain himself or herself.
 
-#### 34. If any social service provider fails or refuses to discharge the
+#### 34.
 
-duties as required under this Act without sufficient cause, he or she shall be liable under the relevant laws.
+If any social service provider fails or refuses to discharge the duties as required under this Act without sufficient cause, he or she shall be liable under the relevant laws.
 
 Health services
 
@@ -857,23 +687,15 @@ Health services
 
 (2) Establish a One Stop Crises Centre which shall facilitate the victims in receiving the medical treatment and maintain records of treatment of victim.
 
-Domestic Violence Prevention Act of Bhutan 2013 18 Domestic Violence Prevention Act of Bhutan 2013 18
+༧) ཉམས་རྒུད་པ་འདི་ རང་གི་འཚོ་བ་མཐོབ་ཚུན་ཚོད་ ཉམས་རྒུད་པ་གི་འཚོ་ ཐབས་ཀྱི་རྒྱབ་སྐྱོར་འབད་དགོ ༣༤. ཞབས་ཏོག་བྱིན་མི་གང་རུང་ཅིག་གིས་ རྒྱུ་མཚན་ལྡན་པའི་ར་ཁུངས་མེད་པར་ བཅའ་ཁྲིམས་འདི་གི་འོག་ལུ་བཀོད་དེ་ཡོད་པའི་འགན་འཁྲི་འབག་ནི་ནང་ལུ་ འཐུས་ཤོར་ནི་ ཡང་ན་ ངོས་ལེན་མ་འབད་བ་ཅིན་ འབྲེལ་བཡོད་པའི་ཁྲིམས་ དང་འཁྲིལ་ཏེ་ ཉེས་པ་འཁྲི་དགོ།
 
-༧) ཉམས་%ད་པ་འད)་ རང་ག%་འཚ(་བ་མ་ཐ,བ་-ན་ཚ(ད་ ཉམས་2ད་པ་ག%་འཚ(་ ཐབས་%ི་'བ་(ོར་འབད་དག.
+གསོ་བའི་ཞབས་ཏོག
 
-34.
+#### ༣༥. གསོ་བའི་ལྷན་ཁག་གིས༔
 
-ཞབས་ཏ&ག་(ིན་མི་གང་-ང་ཅ/ག་ག/ས་ !་མཚན་!ན་པའི་ར་(ངས་མེད་པར་ བཅའ་%ིམས་འད*་ག*་འོག་-་བཀ/ད་ད0་ཡ/ད་པའི་འགན་འ%ི་འབག་ན*་ནང་-་ འ"ས་ཤ&ར་ན)་ ཡང་ན་ ང"ས་ལ&ན་མ་འབད་བ་ཅ-ན་ འ"ེལ་བ་ཡ(ད་པའི་,ིམས་ དང་འ%ིལ་ཏ)་ ཉ"ས་པ་འ'ི་དག+།
+༡) ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉམས་རྒུད་པ་ཚུ་ལུ་ གསོ་བའི་ཞབས་ཏོག་བྱིན་ནི་གི་ དོན་ལས་ འོས་འབབ་ཅན་གྱི་མཐུན་རྐྱེན་གཞི་བཙུགས་འབད་དགོ་པའི་ ཁར་ སྦྱོང་བརྡར་བྱིན་ཏེ་ཡོད་པའི་གསོ་བའི་ལས་གཡོགས་ཚུ་ ལངམ་སྦེ་ བཙུགས་དགོཔ་དང་།
 
-གས#་བའི་ཞབས་ཏ#ག
-
-35.
-
-གས#་བའི་(ན་ཁག་ག+ས༔
-
-༡) ནང་འཁ&ད་(བ་*ོད་,ི་ཉམས་1ད་པ་3་4་ གས#་བའི་ཞབས་ཏ#ག་*ིན་ན,་ག,་ ད"ན་ལས་ འོས་འབབ་ཅན་(ི་མ+ན་,ེན་གཞི་བ0གས་འབད་དག2་པའི་ ཁར་ $ོང་བ(ར་)ིན་ཏ-་ཡ/ད་པའི་གས/་བའི་ལས་གཡ/གཔ་6་ ལངམ་%ེ་ བ"གས་དག'པ་དང་།
-
-༢) ཉམས་%ད་པ་(་)་ གས#་བའི་(ན་བཅ#ས་ཐ#བ་ན,་དང་ !ན་བཅ&ས་འབད་ ཡ"ད་པའི་བ)ེད་ཐ#་བཞག་ན(་ག(་ད#ན་*་ ཚབས་ཆ&ན་ཡ)ངས་འ,ེལ་/ེ་བ་ གཞི་བ&གས་འབད་དག* འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༢) ཉམས་རྒུད་པ་ཚུ་ལུ་ གསོ་བའི་སྨན་བཅོས་ཐོབ་ནི་དང་ སྨན་བཅོས་འབད་ ཡོད་པའི་བརྗེད་ཐོ་བཞག་ནི་གི་དོན་ལུ་ ཚབས་ཆེན་ཡོངས་འབྲེལ་ལྟེ་བ་ གཞི་བཙུགས་འབད་དགོ
 
 #### 36. The Medical and Health Personnel shall:
 
@@ -883,57 +705,47 @@ Domestic Violence Prevention Act of Bhutan 2013 18 Domestic Violence Prevention 
 
 Community Services
 
-#### 37. The community may provide or strengthen a wide range of
+#### 37.
 
-community based support measures for the victim, including community centre and services to respond to the problems of victim who is at risk.
+The community may provide or strengthen a wide range of community based support measures for the victim, including community centre and services to respond to the problems of victim who is at risk.
 
-#### 38. The community may with assistance from Competent Authority
+#### 38.
 
-provide such services and measures to the victim to facilitate livelihood and to re-integrate into the society.
+The community may with assistance from Competent Authority provide such services and measures to the victim to facilitate livelihood and to re-integrate into the society.
 
-#### 39. The government shall endeavor to provide assistance to the
+#### 39.
 
-community to establish facilities to provide adequate shelter for victim who has no home to live in or is not able to live at home. Domestic Violence Prevention Act of Bhutan 2013 19 Domestic Violence Prevention Act of Bhutan 2013 19
+The government shall endeavor to provide assistance to the community to establish facilities to provide adequate shelter for victim who has no home to live in or is not able to live at home.
 
-36.
+#### ༣༦.
 
-གས#་བ་དང་འ%ོད་བ(ེན་ལས་གཡ&གཔ་!་ག"ས༔
+གསོ་བ་དང་འཕྲོད་བསྟེན་ལས་གཡོགཔ་ཚུ་གིས༔ ༡) ཉམས་རྒྱུད་པ་ཚུ་ལུ་ དགོས་མཁོ་ཡོད་པའི་ གསོ་བའི་སྨན་བཅོས་འབྱིན་ནི་ དང་ ཉམས་རྒྱུད་པའི་རེ་འདོད་དང་འཁྲིལ་གསོ་བའི་སྙན་ཞུ་དང་གཅིག་ ཁར་ འགག་སྡེ་ལུ་ སྙན་ཞུ་འབད་དགོཔ་དང་། ༢) ཉམས་རྒྱུད་པའི་རང་གསང་གི་ཐོབ་དབང་ལུ་བརྩི་མཐོང་བསྐྱེད་དེ་ གསོ་ བའི་བརྟག་ཞིབ་འགོ་འདྲེན་འཐབ་དགོ།
 
-༡) ཉམས་%ད་པ་(་)་ དག#ས་མཁ#་ཡ#ད་པའི་ གས#་བའི་(ན་བཅ#ས་འ!ིན་ན%་ དང་ ཉམས་%ད་པའི་རེ་འད,ད་དང་འ.ིལ་གས#་བའི་(ན་*་དང་གཅ.ག་
+མི་སྡེའི་ཞབས་ཏོག།
 
-ཁར་ འགག་$ེ་&་ !ན་$་འབད་དག)པ་དང་།
+#### ༣༧.
 
-༢) ཉམས་%ད་པའི་རང་གསང་ག%་ཐ"བ་དབང་%་བ"ི་མཐ"ང་བ!ེད་ད"་ གས#་ བའི་བ%ག་ཞིབ་འག(་འ)ེན་འཐབ་དག( མི་$ེའི་ཞབས་ཏ+ག།
+མི་སྡེ་གིས་ ཉེན་འཚུབས་ནང་ཡོད་པའི་ཉམས་རྒྱུད་པའི་དཀའ་ངལ་ཚུ་ལུ་གདོང་ ལེན་འབད་ནི་གི་དོན་ལུ་ མི་སྡེའི་ལྟེ་བ་དང་ཞབས་ཏོག་རྩིས་པའི་ཉམས་རྒྱུད་པ་ལུ་ མི་སྡེ་རྒྱབ་རྟེན་ཞབས་ཏོག་གི་ཐབས་ལམ་འབྱིན་ནི་ ཡང་ན་ བརྟན་ཐབས་བཟོ་ཆོག ༣༨. ཚད་ལྡན་དབང་འཛིན་གྱི་རྒྱབ་སྐྱོར་ཐོག་ མི་སྡེ་གིས་ཉམས་རྒྱུད་པ་ཚུ་འཚོ་ཐབས་ཀྱི་ སྟབས་བདེ་དྲགས་བཟོ་ནི་དང་ མི་སྡེ་དང་གཅིག་སྒྲིལ་བསྐྱར་གསོ་འབད་ནིའི་ ཞབས་ཏོག་དང་ཐབས་ལམ་ཚུ་བྱིན་ཆོག
 
-37.
+#### ༣༩.
 
-མི་$ེ་ག#ས་ ཉ#ན་འ"བས་ནང་ཡ%ད་པའི་ཉམས་-ད་པའི་དཀའ་ངལ་!་!་གད#ང་ ལ"ན་འབད་ན(་ག(་ད*ན་+་ མི་.ེའི་0ེ་བ་དང་ཞབས་ཏ*ག་5ིས་པའི་ཉམས་8ད་པ་+་ མི་$ེ་!བ་$ེན་ཞབས་ཏ*ག་ག"་ཐབས་ལམ་འ!ིན་ན%་ ཡང་ན་ བ)ན་ཐབས་བཟོ་ཆ&ག 38.
+ཉམས་རྒྱུད་པ་སྡོད་ཁྱིམ་མེད་མི་དང་ སྡོད་ཁྱིམ་ནང་སྡོད་མ་ཚུགས་མི་ཚུ་ལུ་ སྡོད་ གནས་སྡང་ཙམ་སྦེ་འབྱིན་ནི་གི་ཐབས་ལམ་ལུ་ གཞུང་གིས་མི་སྡེ་ལུ་མཐུན་རྐྱེན་ གཞི་བཙུགས་འབད་ནི་གི་རྒྱབ་སྐྱོར་བྱིན་ནི་གི་ནང་ལུ་བཙོན་ཤུགས་བསྐྱེད་དགོ
 
-ཚད་$ན་དབང་འཛ*ན་+ི་-བ་.ོར་ཐ2ག་ མི་$ེ་ག'ས་ཉམས་*ད་པ་-་འཚ0་ཐབས་3ི་ !བས་བད&་'གས་བཟོ་ན'་དང་ མི་,ེ་དང་གཅ'ག་0ིལ་བ$ར་གས(་འབད་ན,འི་ ཞབས་ཏ&ག་དང་ཐབས་ལམ་-་.ིན་ཆ&ག
+#### 40.
 
-39.
+A volunteer, voluntary organization, social institution and other community resources may contribute effectively to address the issues related to domestic violence in the community.
 
-ཉམས་%ད་པ་(ོད་!ིམ་མེད་མི་དང་ !ོད་!ིམ་ནང་$ོད་མ་(གས་མི་(་,་ !ོད་ གནས་!ང་ཙམ་!ེ་འ!ིན་ན%་ག%་ཐབས་ལམ་"་ ག"ང་ག%ས་མི་"ེ་$་མ&ན་(ེན་ གཞི་བ&གས་འབད་ན+་ག+་,བ་-ོར་0ིན་ན+་ག+་ནང་2་བ3ོན་4གས་བ-ེད་དག6 འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
-
-#### 40. A volunteer, voluntary organization, social institution and other
-
-community resources may contribute effectively to address the issues related to domestic violence in the community.
-
-# CHAPTER VI
-
-CONDUCT OF TRIAL
+# CHAPTER VI CONDUCT OF TRIAL
 
 Conduct of trial proceeding
 
-#### 41. The Court shall hear the cases of domestic violence under this
+#### 41.
 
-Act expeditiously in accordance with Civil and Criminal
+The Court shall hear the cases of domestic violence under this Act expeditiously in accordance with Civil and Criminal Procedure Code.
 
-Procedure Code.
+#### 42.
 
-#### 42. Notwithstanding anything contained in the Civil and Criminal
-
-Procedure Code, no person may be present during the hearings except:
+Notwithstanding anything contained in the Civil and Criminal Procedure Code, no person may be present during the hearings except:
 
 - (1) Court officials;
 - (2) The parties to the case;
@@ -941,35 +753,31 @@ Procedure Code, no person may be present during the hearings except:
 - (4) Jabmi or legal representative of the party to the case;
 - (5) Witnesses if any;
 
-Domestic Violence Prevention Act of Bhutan 2013 20
+#### ༤༠.
 
-Domestic Violence Prevention Act of Bhutan 2013 20
+ཁས་བླངས་པ་ ཁས་བླངས་ལས་སྡེ་ མི་སྡེའི་གཙུག་སྡེ་དང་གཞན་མི་སྡེའི་ཐོན་སྐྱེད་ ཚུ་གིས་ མི་སྡེ་ནང་ལུ་ནང་འཁོད་རྩུབ་སྤྱོད་དང་འབྲེལ་བའི་གནད་དོན་ཚུ་སེལ་ནི་ ནང་ལུ་ཕན་གྲོགས་འབད་ཆོག།
 
-40.
+ལེའུ་གཤེར་གྱི་མཛད་རིམ།
 
-ཁས་$ངས་པ་ ཁས་$ངས་ལས་(ེ་ མི་(ེའི་ག.ག་(ེ་དང་གཞན་མི་'ེའི་ཐ+ན་,ེད་ !་ག$ས་ མི་(ེ་ནང་,་ནང་འཁ/ད་1བ་3ོད་དང་འ5ེལ་བའི་གནད་ད/ན་!་ས7ལ་ན$་ ནང་$་ཕན་!ོགས་འབད་ཆ"ག།
+རྩོད་བཤེར་མཛད་རིམ།
 
-ལ"#་%ག་པ།
+#### ༤༡.
 
-!ོད་བཤ'ར་"ི་མཛད་རིམ།
+ཁྲིམས་འདུན་གྱིས་ བཅའ་ཁྲིམས་འདི་ནང་བཀོད་དེ་ཡོད་པའི་ནང་འཁོད་རྩུབ་སྤྱོད་ ཀྱི་རྩོད་བཤེར་རིགས་ འབྲུག་གི་ཞི་རྩོད་དང་ཉེས་རྩོད་བྱ་བའི་གནད་སྤྱོད་ཀྱི་ཁྲིམས་ དེབ་དང་འཁྲིལ་ཏེ་ སྙན་གསན་དེ་གང་མགྱོགས་ཀྱི་ཐོག་ལས་མཛད་དགོ་
 
-!ོད་བཤ'ར་མཛད་རིམ།
+#### ༤༢.
 
-41.
+འབྲུག་གི་ཞི་རྩོད་དང་ཉེས་རྩོད་བྱ་བའི་གནད་སྤྱོད་ཀྱི་ཁྲིམས་དེབ་ནང་འཁོད་དེ་ཡོད་ མི་མ་རྩི་བར་ སྙན་གསན་གྱི་སྐབས་ གཤམ་འཁོད་ཀྱི་མི་ངོམ་ཚུ་མ་གཏོགས་ གཞན་གཡང་ གྲལ་གཏོགས་འབད་མི་ཆོག
 
-!ིམས་འ"ན་"ི$ས་ བཅའ་%ིམས་འད*་ནང་བཀ.ད་ད/་ཡ.ད་པའི་ནང་འཁ&ད་(བ་*ོད་ !ི་$ོད་བཤ)ར་རིགས་ འ"ག་ག%་ཞི་(ོད་དང་ཉ-ས་(ོད་/་བའི་གནད་(ོད་*ི་+ིམས་ ད"བ་དང་འ%ིལ་ཏ)་ *ན་གསན་ད)་གང་མ"ོགས་!ི་ཐ%ག་ལས་མཛད་དག#
+༡) ཁྲིམས་འདུན་གྱི་ལས་གཡོགཔ་ཚུ།
 
-42. འ"ག་ག%་ཞི་(ོད་དང་ཉ-ས་(ོད་/་བའི་གནད་(ོད་*ི་+ིམས་ད.བ་ནང་འཁ#ད་ད&་ཡ#ད་ མི་མ་!ི་བར་ !ན་གསན་&ི་(བས་ གཤམ་འཁ.ད་0ི་མི་ང.མ་2་མ་གཏ.གས་ གཞན་ག་ཡང་ !ལ་གཏ&གས་འབད་མི་ཆ&ག
+༢) རྩོད་གཞི་རྩ་ཕན།
 
-༡) !ིམས་འ"ན་%ི་ལས་གཡ&གཔ་!།
+༣) ཉམས་རྒྱུད་པ་ ཡང་ན་ ཉོགས་བཤད་བཀོད་མིའི་ཁོངས་ལས་ བཤེར་ གཏུགས་འབད་མི་ མི་ངོམ།
 
-༢) !ོད་གཞི་!་ཕན།
+༤) རྩོད་བཤེར་རྩ་ཕན་གྱི་རྒྱབ་མི་ཡང་ན་ཁྲིམས་མཐུན་ངོ་ཚབ།
 
-༣) ཉམས་%ད་པ་ ཡང་ན་ ཉ"གས་བཤད་བཀ"ད་མིའི་ཁ%ངས་ལས་ བཤ#ར་ ག"གས་འབད་མི་ མི་ང%མ།
-
-༤) !ོད་བཤ'ར་!་ཕན་%ི་!བ་མི་ཡང་ན་)ིམས་མ+ན་ང,་ཚབ།
-
-༥) འ"ེལ་ཡ'ད་ དཔང་པ%། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༥) འབྲེལ་ཡོད་ དཔང་པོ།
 
 (6) One or two person supporting the victim;
 
@@ -977,212 +785,165 @@ Domestic Violence Prevention Act of Bhutan 2013 20
 
 (8) Any person the Court may permit.
 
-#### 43. The Court may, if satisfied, in the interest of justice exclude
+#### 43.
 
-any person from attending the hearing.
+The Court may, if satisfied, in the interest of justice exclude any person from attending the hearing.
 
-#### 44. Notwithstanding anything contained in this Act, the Court may
+#### 44.
 
-hear the case in camera.
+Notwithstanding anything contained in this Act, the Court may hear the case in camera.
 
 No publicity
 
-#### 45. Unless the Court authorizes, the proceeding shall not be
+#### 45.
 
-published in any newspaper, magazine or transmitted through audio-visual electronic medium in any form which may reveal details of the case or disclose the identity of the parties to the case.
+Unless the Court authorizes, the proceeding shall not be published in any newspaper, magazine or transmitted through audio-visual electronic medium in any form which may reveal details of the case or disclose the identity of the parties to the case.
 
-#### 46. The media shall maintain professional standards including
+#### 46.
 
-privacy in reporting and covering cases of domestic violence.
+The media shall maintain professional standards including privacy in reporting and covering cases of domestic violence.
 
-#### 47. The media shall assist the prevention and creation of awareness
+#### 47.
 
-on domestic violence through positive publication. Domestic Violence Prevention Act of Bhutan 2013 21 Domestic Violence Prevention Act of Bhutan 2013 21
+The media shall assist the prevention and creation of awareness on domestic violence through positive publication.
 
-༦) ཉམས་%ད་པ་(་ !བ་$ོར་འབད་མི་ མི་ང%མ་གཅ(ག་ཡང་ན་གཉ(ས།
+༦) ཉམས་རྒུད་པ་ལུ་ རྒྱབ་སྐྱོར་འབད་མི་ མིངོམ་གཅིག་ཡང་ན་གཉིས། ༧) རྩོད་ཟླ་ལུ་ རྒྱབ་སྐྱོར་འབད་མི་ མིངོམ་གཅིག་ཡང་ན་གཉིས། ཡང་ན། ༨) ཁྲིམས་འདུན་གྱིས་ གནང་བསྡོད་པའི་མིངོམ་གང་རུང་ཅིག། ༤༣. ཁྲིམས་འདུན་གྱིས་ དྲངས་ཁྲིམས་ཀྱི་མཐའ་དོན་ལུ་ མི་གང་རུང་གཅིག་ སྙན་ གསན་ནང་གྲལ་གཏོགས་འབད་ནི་ལས་བཀག་ཆ་འབད་ཆོག ༤༤. བཅའ་ཁྲིམས་འདི་ནང་འཁོད་དེ་ཡོད་མི་ལུ་མ་ལྟོས་པར་ ཁྲིམས་འདུན་གྱིས་ རྩོད་ བཤེར་སྙན་གསན་ ངོ་རྐྱང་ཀྱི་ཐོག་ལས་འབད་ཆོག ཁྱབ་སྤེལ་འབད་ནི་མེད། ༤༥. ཁྲིམས་འདུན་གྱིས་ དབང་ཁྱབ་སྡོད་ན་མ་གཏོགས་ དེ་མིན་ རྩོད་བཤེར་གྱི་སྐོར་ གསར་ཤོག་དང་ དུས་དེབ་ མཐོང་ཐོས་བརྙན་འཁོར་གློག་འགྲེམས་ཚུ་གི་ཐོག་ ལས་ རྩོད་བཤེར་གྱི་སྐོར་ལས་ཁྱབ་སྤེལ་འབད་དེ་ རྩོད་བཤེར་གྱི་རྩ་ཕན་ཚུའི་ངོ་ རྟགས་ཕྱིར་བཤད་འབད་ནི་མེད། ༤༦. ནང་འཁོད་རྩུབ་སྡོད་ཀྱི་ རྩོད་བཤེར་སྐོར་ གནས་ཚུལ་སྙན་ཞུ་འབད་བའི་སྐབས་ བརྡ་བརྒྱུདཔ་ཚུ་གིས་ མཁས་རིག་གནས་ཚད་ཀྱི་ཐོག་ལུ་ རང་གསང་ཚུ་ རྒྱུན་ འཁྱོངས་འཐབ་དགོ། ༤༧. ནང་འཁོད་རྩུབ་སྡོད་འདི་བཀག་ཆ་དང་ གོ་བ་བརྡ་སྡོད་གསར་སྤེལ་འབད་ཐབས་ ལུ་ བརྡ་བརྒྱུད་ཀྱིས་ ངེས་བདེན་གྱི་ཐོག་ལས་ དཔེ་སྐུན་འབད་དེ་གྲོགས་རམ་ འབད་དགོ
 
-༧) !ོད་%་&་ !བ་$ོར་འབད་མི་ མི་ང%མ་གཅ(ག་ཡང་ན་གཉ$ས། ཡང་ན།
+Duty of the Court
 
-༨) !ིམས་འ"ན་!ི#ས་ གནང་བ་&ོད་པའི་མི་ང-མ་གང་.ང་ཅ"ག།
+#### 48.
 
-43.
-
-!ིམས་འ"ན་"ི$ས་ #ངས་%ིམས་(ི་མཐའ་ད,ན་.་ མི་གང་0ང་གཅ#ག་ !ན་ གསན་ནང་&ལ་གཏ)གས་འབད་ན-་ལས་བཀག་ཆ་འབད་ཆ)ག
-
-44.
-
-བཅའ་%ིམས་འད*་ནང་འཁ.ད་ད/་ཡ.ད་མི་1་མ་2ོས་པར་ %ིམས་འ"ན་!ི#ས་ #ོད་ བཤ#ར་&ན་གསན་ ང"་$ང་%ི་ཐ"ག་ལས་འབད་ཆ%ག
-
-!བ་$ེལ་འབད་ན"་མེད།
-
-45.
-
-!ིམས་འ"ན་"ི$ས་ དབང་&བ་'ོད་ན་མ་གཏ-གས་ ད.་མིན་ 0ོད་བཤ.ར་3ི་4ོར་ གསར་ཤ&ག་དང་ )ས་ད*བ་ མཐ&ང་ཐ&ས་བ.ན་འཁ&ར་!ོག་འ&ེམས་!་ག$་ཐ&ག་ ལས་ $ོད་བཤ)ར་+ི་-ོར་ལས་!བ་$ེལ་འབད་ད)་ !ོད་བཤ'ར་)ི་!་ཕན་-འི་ང0་ !གས་!ིར་བཤད་འབད་ན"་མེད།
-
-46.
-
-ནང་འཁ&ད་(བ་*ོད་,ི་ .ོད་བཤ0ར་2ོར་ གནས་5ལ་7ན་8་འབད་བའི་2བས་ བ"་བ$དཔ་'་ག)ས་ མཁས་རིག་གནས་ཚད་1ི་ཐ3ག་4་ རང་གསང་%་ !ན་ འ"ོངས་འཐབ་དག+།
-
-47.
-
-ནང་འཁ&ད་(བ་*ོད་འད,་བཀག་ཆ་དང་ ག&་བ་བ0་1ོད་གསར་!ེལ་འབད་ཐབས་ !་ བ$་བ%ད་'ིས་ ང"ས་བད#ན་&ི་ཐ"ག་ལས་ དཔ#་%ན་འབད་ད#་!ོགས་རམ་ འབད་དག&
-
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། Duty of the Court
-
-#### 48. The Court shall inform the victim or his or her Jabmi or legal
-
-representative of:
+The Court shall inform the victim or his or her Jabmi or legal representative of:
 
 - (1) The relief available under this Act;
 - (2) The effect of any order which may be granted by the Court;
 - (3) The right to file a separate criminal complaint against the defendant if a separate criminal offence has been committed by the defendant; and
 - (4) The right to claim compensation for any loss suffered or injury caused by domestic violence.
 
-#### 49. The Court shall maintain a record of petition filed, interim
+#### 49.
 
-protection order and protection order issued by the Court under this Act.
+The Court shall maintain a record of petition filed, interim protection order and protection order issued by the Court under this Act.
 
 Counseling
 
-#### 50. The Court at any stage of the proceeding under this Act may
+#### 50.
 
-direct the defendant or victim, either singly or jointly to undergo counseling with any service provider who possesses such qualification and experience in counseling or institution Domestic Violence Prevention Act of Bhutan 2013 22 Domestic Violence Prevention Act of Bhutan 2013 22 !ིམས་འ"ན་%་ི འགན་འ!ི།
+The Court at any stage of the proceeding under this Act may direct the defendant or victim, either singly or jointly to undergo counseling with any service provider who possesses such qualification and experience in counseling or institution
 
-48.
+ཁྲིམས་འདུན་གྱི་ འ་གན་ འ་ཁྲི།
 
-!ིམས་འ"ན་"ི$ས་ ཉམས་%ད་པ་ ཡང་ན་ ཁ"/མོ་ག'་(བ་མི་ ཡང་ན་ !ིམས་ མ"ན་ང&་ཚབ་)་ བ*་བ+ལ་གནང་ན.་ད0་ཡང་
+#### ༤༨.
 
-༡) བཅའ་%ིམས་འད*འི་ནང་-་ !ད་གས#འི་ཐ"བ་དབང་།
+ཁྲིམས་འདུན་གྱིས་ ཉམས་རྒུད་པ་ ཡང་ན་ ཁོ་/མོ་གི་རྒྱབ་མི་ ཡང་ན་ ཁྲིམས་ མཐུན་ངོ་ཚབ་ལུ་ བར་བསྐུལ་གནང་ནི་དེ་ཡང་
 
-༢) !ིམས་འ"ན་%ི་གནང་བ་དང་འ(ིལ་གནང་བའི་ བཀའ་%་གང་(ང་ག)་ གནད་%ིན
+༡) བཅའ་ཁྲིམས་འདིའི་ནང་ལུ་ རྒུད་གསོའི་ཐོབ་དབང་།
 
-༣) !ོད་%་ཞིག་ག)ས་ ཉ"ས་ལས་ས&་ས&ར་འབད་ད"་ཡ#ད་ན་ ཉ"ས་ལས་ཉ&གས་ བཤད་%་ !ོད་%་&་ལ"གས་&་འབད་བཀ"ད་ན"་ག"་ ཐ"བ་དབང་ཡ&དཔ་དང་།
+༢) ཁྲིམས་འདུན་གྱི་གནང་བ་དང་འཁྲིལ་གནང་བའི་ བཀའ་རྒྱ་གང་རུང་གི་ གནད་སྨིན་
 
-༤) ནང་འཁ&ད་(བ་*ོད་ད,་-་བ.ེན་ ཉམས་ཆག་འ(ང་བ་དང་ གན#ད་འཚ(་ འ"ང་མི་'་(་ !ད་འ%ས་ལ(ན་ན*་ག"་ཐ%བ་དབང་ཡ%ད།
+༣) རྩོད་ཟླ་ཞིག་གིས་ ཉེས་ལས་སོ་སོར་འབད་དེ་ཡོད་ན་ ཉེས་ལས་ཉོགས་ བཤད་ཚུ་ རྩོད་ཟླ་ལུ་ལོགས་སུ་འབད་བཀོད་ནི་གི་ ཐོབ་དབང་ཡོདཔ་དང་།
 
-49.
+༤) ནང་འཁོད་རྩུབ་སྤྱོད་དེ་ལུ་བརྟེན་ ཉམས་ཆག་འབྱུང་བ་དང་ གནོད་འཚེ་ འབྱུང་མི་ཚུ་ལུ་ རྒུད་འཐུས་ལེན་ནི་གི་ཐོབ་དབང་ཡོད།
 
-!ིམས་འ'ན་)ིས་ བཤ,ར་ཡ"ག་!ལ་བ་དང་ གནས་"བས་ཉ&ན་(ང་བཀའ་%་ ད"་ལས་ ཉ"ན་!ང་བཀའ་%་གནང་ཡ*ད་མི་.་ བཅའ་0ིམས་འད2་དང་འ"ིལ ཐ"་ ད"བ་བཞག་དག'
+#### ༤༩.
 
-བ!བ་!ོན།
+ཁྲིམས་འདུན་གྱིས་ བཤེར་ཡིག་ཕུལ་བ་དང་ གནས་སྐབས་ཉེན་སྲུང་བཀའ་རྒྱ་ དེ་ལས་ ཉེན་སྲུང་བཀའ་རྒྱུ་གནང་ཡོད་མི་ཚུ་ བཅའ་ཁྲིམས་འདི་དང་འཁྲིལ་ ཐོ་ དེབ་བཞག་དགོ་
 
-50.
+བསླབ་སྟོན།
 
-!ིམས་འ'ན་)ིས་!ོད་རིམ་ནམ་རང་ཡ%ན་"ང་ བཅའ་%ིམས་འད*་དང་འ%ིལ་ !ོད་%་ ཡང་ན་ ཉམས་,ད་པ་གང་/ང་ཞིག་ ང&་'ང་ ཡང་ན་ མཉམ་$ེབས་ ཐ"ག་ བ!བ་"ོན་ལ"ན་ན"འི་ད%ན་!་ ནང་འཁ&ད་(བ་*ོད་,ི་ཤ"ས་ཚད་དང་ ཉམས་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། identified by Competent Authority which renders counseling to the victims of the domestic violence.
+#### ༥༠.
 
-#### 51. The Court at any stage of the proceeding under this Act may
+ཁྲིམས་འདུན་གྱིས་རྩོད་རིམ་ནམ་རང་ཡིན་རུང་ བཅའ་ཁྲིམས་འདི་དང་འཁྲིལ་ རྩོད་ཟླ་ ཡང་ན་ ཉམས་རྒུད་པ་གང་རུང་ཞིག་ ངོ་རྐྱང་ ཡང་ན་ མཉམ་སྡེབས་ ཐོག་ བསླབ་སྟོན་ལེན་ནིའི་དོན་ལུ་ ནང་འཁོད་རྩུབ་སྤྱོད་གྱི་ཤེས་ཚད་དང་ ཉམས་ identified by Competent Authority which renders counseling to the victims of the domestic violence.
 
-direct the defendant and/or victim to undergo mandatory rehabilitation, if deemed necessary.
+#### 51.
+
+The Court at any stage of the proceeding under this Act may direct the defendant and/or victim to undergo mandatory rehabilitation, if deemed necessary.
 
 Bail and Bond
 
-#### 52. Where the Court is required to determine whether to grant bail
+#### 52.
 
-to the defendant, the Court may consider, inter alia:
+Where the Court is required to determine whether to grant bail to the defendant, the Court may consider, inter alia:
 
 - (1) The need to secure the health, safety and well-being of the victim, and child;
 - (2) Any hardship that may be caused to the members of the family if bail is not granted; and
 - (3) Any other matter which may be relevant.
 
-#### 53. If the Court grants bail to the defendant, such bail order shall
+#### 53.
 
-include conditions that the defendant:
+If the Court grants bail to the defendant, such bail order shall include conditions that the defendant:
 
 - (1) Shall not harass or molest the victim or family members of the victim;
 
-Domestic Violence Prevention Act of Bhutan 2013 23 Domestic Violence Prevention Act of Bhutan 2013 23 !ོང་ཅན་'ི་ཞབས་ཏ-ག་!ིན་མི་བ!བ་"ོན་པ་ ཡང་ན་ (ོགས་+བ་ཅན་.ི་ག#ག་ !ེ་!་ལས་ བ!ོབ་"ོན་ཞབས་ཏ)ག་ལ"ན་ཆ&ག།
+མྱོང་ཅན་གྱི་ཞབས་ཏོག་བྱིན་མི་བསླབ་སྟོན་པ་ ཡང་ན་ ལྕོགས་གྲུབ་ཅན་གྱི་གཙུག་ སྡེ་ཚུ་ལས་ བསློབ་སྟོན་ཞབས་ཏོག་ལེན་ཆོག།
 
-51.
+#### ༥༡.
 
-!ིམས་&ི་འ(ན་ས་ལས་ བཅའ་%ིམས་འད*འི་འོག་ག*་མཛད་རིམ་%ི་ག'་རིམ་གང་ !ང་ཅ%ག་ཁ་ དག#ས་མཁ#་མཐ#ང་ཚ+་ !ོད་%་དང་/ཡང་ན་ ཉམས་%ད་པ་(་ !ན་ !ོད་བ&ར་གས*་ ང"ས་པར་'་ལག་ལ"ན་འཐབ་དག/་པའི་བཀ/ད་2བ་གནང་ཆ/ག། !ོད་%ོལ་དང་ གན་$།
+ཁྲིམས་ཀྱི་འདུན་ས་ལས་ བཅའ་ཁྲིམས་འདིའི་འོག་གི་མཛད་རིམ་གྱི་གོ་རིམ་གང་ རུང་ཅིག་ཁ་ དགོས་མཁོ་མཐོང་ཚེ་ རྩོད་ཟླ་དང་/ཡང་ན་ ཉམས་རྒྱུད་པ་ལུ་ ཀུན་ སྤྱོད་བསྐྱུར་གསོ་ ངེས་པར་དུ་ལག་ལེན་འཐབ་དགོ་པའི་བཀོད་ཁྱབ་གནང་ཆོག།
 
-52.
+ཟོད་ཟོལ་དང་ གན་ཟླ།
 
-!ིམས་འ'ན་)ིས་ !ོད་%་ཞིག་)་ *ོད་+ོལ་གཏང་དང་མི་གཏང་ན"འི་གཏན་ འཁ#ལ་འད#་ གཤམ་འཁ'ད་"་#་ བ"ི་འཇ$ག་མཛད་གནང་ཆ"ག
+#### ༥༢.
 
-༡) ཉམས་%ད་པ་དང་ ཨ་#་ག%་མཐའ་ད*ན་#་བད#་%ིད་ གས#་བའི་འ(ོད་ བ"ེན་དང་ ཉ"ན་%ང་བཙན་ཐབས་འབད་ན&
+ཁྲིམས་འདུན་གྱིས་ རྩོད་ཟླ་ཞིག་ལུ་ གློད་གྲོལ་གཏང་དང་མི་གཏང་ནིའི་གཏན་ འཁེལ་འདི་ གཤམ་འཁོད་ཚུ་ལུ་ བརྩི་འཇོག་མཛད་གནང་ཆོག་
 
-༢) !ོད་%ོལ་མ་གཏང་པའི་གནད་ལས་ ཉམས་%ད་པའི་ཟ་ཚང་དང་ ནང་མི་ !་#་ དཀའ་%ག་འ'ང་བ་དང་།
+༡) ཉམས་རྒྱུད་པ་དང་ ཨ་ལུ་གི་མཐའ་དོན་ལུ་བདེ་སྐྱིད་ གསོ་བའི་འཕྲོད་ བསྟེན་དང་ ཉེན་སྦྱང་བཙན་ཐབས་འབད་ནི
 
-༣) འ"ེལ་ཡ'ད་གནད་ད%ན་གཞན་ཡང་ཡ%ད་ཚ*།
+2) གློད་གྲོལ་མ་གཏང་པའི་གནད་ལས་ ཉམས་རྒྱུད་པའི་ཟ་ཚང་དང་ ནང་མི་ ཚུ་ལུ་ དཀའ་སྡུག་འབྱུང་བ་དང་།
 
-53.
+3) འབྲེལ་ཡོད་གནད་དོན་གཞན་ཡང་ཡོད་ཚེ།
 
-གལ་$ིད་ #ིམས་འ(ན་*ིས་ +ོད་-་.་ /ོད་0ོལ་གནང་ན་ /ོད་"ོལ་%ི་ བཀའ་%་ག'་ནང་*་བཀ#ད་དག#་པའི་གནས་ཚ"ག་!་ཡང་།
+#### ༥༣.
 
-༡) ཉམས་%ད་པ་ ཡང་ན་ ཉམས་%ད་པའི་བཟའ་ཚང་ནང་མི་/་0་ འ"ིག་ ཆགས་ ཡང་ན་ བ"ན་ཚ"ར་འབད་ན"་མེད། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+གལ་སྲིད་ ཁྲིམས་འདུན་གྱིས་ རྩོད་ཟླ་ལུ་ གློད་གྲོལ་གནང་ན གློད་གྲོལ་གྱི་ བཀའ་རྒྱུ་གི་ནང་ལུ་བཀོད་དགོ་པའི་གནས་ཚིག་ཚུ་ཡང་།
+
+༡) ཉམས་རྒྱུད་པ་ ཡང་ན་ ཉམས་རྒྱུད་པའི་བཟའ་ཚང་ནང་མི་ཚུ་ལུ་ འཁྲིག་ ཆགས་ ཡང་ན་ བསུན་ཚེར་འབད་ནི་མེད།
 
 (2) May not reside on the premises where the victim resides; and
 
 (3) Shall not violate any other conditions issued by the Court.
 
-# CHAPTER VII
-
-INTERIM PROTECTION AND PROTECTION ORDER
+# CHAPTER VII INTERIM PROTECTION AND PROTECTION ORDER
 
 Application
 
-#### 54. Where an act of domestic violence is or being committed or
+#### 54.
 
-there is a threat to commit, an application for interim protection order or a protection order may be submitted to the Court by:
+Where an act of domestic violence is or being committed or there is a threat to commit, an application for interim protection order or a protection order may be submitted to the Court by:
 
 - (1) The victim;
 - (2) The complainant;
 - (3) Any person acting in the best interest of the victim;
 - (4) Any person having care or custody of a victim who is a minor;
-- (5) The protection officer or the social welfare officer of the service provider caring for the victims; or Domestic Violence Prevention Act of Bhutan 2013 24 Domestic Violence Prevention Act of Bhutan 2013 24
-  - ༢) ཉམས་%ད་པའི་གནས་,ོད་.ི་མཐའ་འཁ&ར་!་ནང་%་ !ོད་མ་ཆ"གཔ་དང།
-  - ༣) !ིམས་འ'ན་)ིས་གནང་ཡ-ད་པའི་ གནས་ཚ"ག་གང་&ང་!་ལས་འགལ་ ན"་མེད།
+- (5) The protection officer or the social welfare officer of the service provider caring for the victims; or
+  - ༢) ཉམས་རྒྱུད་པའི་གནས་སྡོད་ཀྱི་མཐའ་འཁོར་ཚུ་ནང་ལུ་ སྡོད་མཆོགཔ་དང། ༣) ཁྲིམས་འདུན་གྱིས་གནང་ཡོད་པའི་ གནས་ཚིག་གང་རུང་ཚུ་ལས་འགལ་ ནི་མེད།
 
-ལ"#་བ&ན་པ།
+ལེན་བདུན་པ། གནས་སྐབས་ཀྱི་ཉེན་སྲུང་དང་ཉེན་སྲུང་བཀའ་ཟླ།
 
-གནས་%བས་'ི་ཉ*ན་+ང་དང་ཉ*ན་+ང་བཀའ་0།
+សូវីយ
 
-!་ཡ$ག
+#### ༥༤.
 
-54.
+ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་བྱ་བ་འཐབ་ནི་ཡང་ན་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་བྱ་བ་འཐབ་ པའམ་ ཡང་ན་ འཐབ་ནི་གི་ཉེན་ཚུ་བས་འཐོན་ཚེ་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་ཞུ་ ཡིག་དང་ཉེན་སྲུང་བཀའ་རྒྱ་ཡང་ན་ ཉེན་སྲུང་བཀའ་རྒྱུ་ཁྲིམས་ཀྱི་འདུན་སར་ བཤམ་གསལ་ལྟར་འཁོད་པའི་མི་ངོམ་ཚུ་གིས་ཕུལ་ཆོག
 
-ནང་འཁ&ད་(བ་*ོད་,ི་.་བ་འཐབ་ན0་ཡང་ན་ ནང་འཁ&ད་(བ་*ོད་,ི་.་བ་འཐབ་ པའམ་ ཡང་ན་ འཐབ་ན&་ག&་ཉ)ན་!བས་འཐ#ན་ཚ$་ གནས་'བས་$ི་ཉ'ན་)ང་"་ ཡ"ག་དང་ཉ(ན་*ང་བཀའ་%་ཡང་ན་ ཉ*ན་+ང་བཀའ་%་&ིམས་*ི་འ+ན་སར་ བཤམ་གསལ་(ར་འཁ,ད་པའི་མི་ང,མ་1་ག2ས་3ལ་ཆ"ག
-
-༡) ཉམས་%ད་པ།
-
-༢) ཉ"གས་བཤད་བཀ"ད་མི།
-
-༣) ཉམས་%ད་པའི་མཐའ་ད+ན་-་ང+་ཚབ་འབད་མི་ མི་ང%མ་ག་འབད་*ང་།
-
-༤) ལ"་ན་མ་&ིན་པའི་ཉམས་,ད་པ་ག"་གཅ%ས་'ོང་འབད་མི་ ཡང་ན་ གས#་ !ོང་འབད་མི་མི་ང*མ་ག་འབད་,ང་།
-
-༥) ཉམས་%ད་པའི་གཅ,ས་-ོང་འབད་མི་ ཉ"ན་%ང་འག)་དཔ)ན་ ཡང་ན་ ཞབས་ཏ&ག་(ི་མི་ག%་མི་&ེའི་ཕན་བད-་འག.་དཔ.ན་ ཡང་ན། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡) ཉམས་རྒྱུད་པ། ༢) ཉོགས་བཤད་བཀོད་མི། ༣) ཉམས་རྒྱུད་པའི་མཐའ་དོན་ལུ་ངོ་ཚབ་འབད་མི་ མི་ངོམ་ག་འབད་རུང། ༤) ལོ་ན་མཐིན་པའི་ཉམས་རྒྱུད་པ་གི་གཅེས་སྐྱོང་འབད་མི་ ཡང་ན་ གསོ་ སྐྱོང་འབད་མི་མི་ངོམ་ག་འབད་རུང། ༥) ཉམས་རྒྱུད་པའི་གཅེས་སྐྱོང་འབད་མི་ ཉེན་སྲུང་འགོ་དཔོན་ ཡང་ན་ ཞབས་ཏོག་བྱི་མི་གི་མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན་ ཡང་ན།
 
 (6) Competent Authority.
 
 Content of protection order/interim protection order
 
-#### 55. A protection order/interim protection order may, where
+#### 55. A protection order/interim protection order may, where appropriate:
 
-appropriate:
+(1) Prohibit the defendant or the person from committing or aiding to commit the domestic violence;
 
-- (1) Prohibit the defendant or the person from committing or aiding to commit the domestic violence;
-- (2) Prohibit the defendant from entering any place or premises where the victim resides and works;
-- (3) Direct the defendant to pay monetary relief in respect of the victim’s needs and those of any child or dependent of the victim;
-- (4) Direct the temporary custody of any child or dependent of the victim and defendant to any person or institution;
-- (5) Regulate or deny the defendant to have access to child if the Court is so satisfied in the best interest of the child;
+(2) Prohibit the defendant from entering any place or premises where the victim resides and works;
 
-Domestic Violence Prevention Act of Bhutan 2013 25 Domestic Violence Prevention Act of Bhutan 2013 25
+(3) Direct the defendant to pay monetary relief in respect of the victim’s needs and those of any child or dependent of the victim;
 
-༦) ཚད་!ན་དབང་འཛ)ན། ཉ"ན་!ང་བཀའ་%་དང་གནས་+བས་,ི་ཉ/ན་0ང་བཀའ་%འི་བ'ོད་དན* ། 55.
+(4) Direct the temporary custody of any child or dependent of the victim and defendant to any person or institution;
 
-ཉ"ན་"ང་བཀའ་$/གནས་%བས་ཉ(ན་)ང་བཀའ་%་འོས་!ན་ཅན་!ེ་ བ"ི་འཇ'ག་ འབད་ཆ"གཔ་འད#་ཡང་
+(5) Regulate or deny the defendant to have access to child if the Court is so satisfied in the best interest of the child;
 
-༡) !ོད་%་ག#ས་ ནང་འཁ&ད་(བ་*ོད་འབད་ན,་དང་ཡང་ན་ (བ་*ོད་.ི་!ོང་ !འི་%་&ོད་བཀག་ཆ་འབད་ན.
-
-༢) !ོད་%་ག'་ ཉམས་+ད་པའི་!ོད་གནས་ ཡང་ན་%་འབད་སའི་ས་གནས་ གང་$ང་ནང་ འ#ལ་%གས་ལས་བཀག་ཆ།
-
-༣) !ོད་%་ག"ས་ ཉམས་%ད་པ་དང་ ཉམས་%ད་པའི་ཨ་ལ-་གང་/ང་ཞིག་ཡང་ ན་ ཉམས་&ད་པ་)་བ+ེན་ཏ.་/ོད་མི་)་ དག3ས་མཁ3་དང་བ6ན་ཏ.་ ད"ལ་འ&ེལ་(ི་!ད་གས#་!ོད་ན&འི་བཀ#ད་&།
-
-༤) ཉམས་%ད་པ་དང་$ོད་&འི་ཨ་ལ$་ ཡང་ན་ ཁ"ང་%་བ"ེན་ཏ'་(ོད་མི་-་ག#་ གནས་%བས་'ི་བདག་འཛ#ན་འད#་ མི་ང"མ་གང་#ང་ཞིག་'་ཡང་ན་ བ"ག་%ེ་'་!ོད་དག#་པའི་བཀ#ད་*།
-
-༥) གལ་$ིད་ 'ིམས་*ི་འ,ན་ས་ལས་ ཨ་ལ/འི་མཐའ་ད&ན་ཁ&་ནའི་རེ་བ་-ོང་ ཚ"་ !ོད་%་འད#་ ཨ་ལ'་འབད་ས་འ&ལ་!གས་འབད་ན&་!་ བཀ#ལ་&ོད་ ཡང་ན་ བཀག་འཛ'ན། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༦) ཚད་ལྡན་དབང་འཛིན། ཉེན་སྲུང་བཀའ་རྒྱ་དང་གནས་སྐབས་ཀྱི་ཉེན་སྲུང་བཀའ་རྒྱའི་བརྗོད་དོན། ༥༥. ཉེན་སྲུང་བཀའ་རྒྱ/གནས་སྐབས་ཉེན་སྲུང་བཀའ་རྒྱ་འོས་ལྡན་ཅན་སྦེ བརྩི་འཇོག འབད་ཚོགས་འདི་ཡང་ ༡) རྩོད་ཟླ་གིས་ ནང་འཁོད་རྩུབ་སྤྱོད་འབད་ནི་དང་ཡང་ན་ རྩུབ་སྤྱོད་ཀྱི་སྡོང་ ཟླའི་བྱ་སྤྱོད་བཀག་ཆ་འབད་ནི་ ༢) རྩོད་ཟླ་གི་ ཉམས་རྒུད་པའི་སྡོད་གནས་ ཡང་ན་ལཱ་འབད་སའི་ས་གནས་ གང་རུང་ནང་ འཛུལ་ཞུགས་ལས་བཀག་ཆ། ༣) རྩོད་ཟླ་གིས་ ཉམས་རྒུད་པ་དང་ ཉམས་རྒུད་པའི་ཨ་ལོ་གང་རུང་ཞིག་ཡང་ ན་ ཉམས་རྒུད་པ་ལུ་བརྟེན་ཏེ་སྡོད་མི་ལུ་ དགོས་མཁོ་དང་བསྡུན་ཏེ་ དངུལ་འབྲེལ་གྱི་རྒུད་གསོ་སྤྲོད་ནིའི་བཀོད་རྒྱ། ༤) ཉམས་རྒུད་པ་དང་རྩོད་ཟླའི་ཨ་ལོ་ ཡང་ན་ ཁོང་ལུ་བརྟེན་ཏེ་སྡོད་མི་ཚུ་གི་ གནས་སྐབས་ཀྱི་བདག་འཛིན་འདི་ མིངོམ་གང་རུང་ཞིག་ལུ་ཡང་ན་ བཙུག་སྡེ་ལུ་སྤྲོད་དགོ་པའི་བཀོད་རྒྱ། ༥) གལ་སྲིད་ ཁྲིམས་ཀྱི་འདུན་ས་ལས་ ཨ་ལོའི་མཐའ་དོན་ཁོ་ནའི་རེ་བསྐོང་ ཚེ་ རྩོད་ཟླ་འདི་ ཨ་ལོ་འབད་ས་འཛུལ་ཞུགས་འབད་ནི་ལུ་ བཀོལ་སྤྱོད་ ཡང་ན་ བཀག་འཛིན།
 
 (6) Direct the defendant to afford the victim or any child or dependant of the victim access to their place of residence and the use of facilities associated therein;
 
@@ -1192,343 +953,342 @@ Domestic Violence Prevention Act of Bhutan 2013 25 Domestic Violence Prevention 
 
 (9) Direct the defendant to do any act which the Court considers necessary or desirable for the well-being of the victim or any child or dependant of the victim; or/and
 
-(10) Any other conditions as the Court may deem necessary. Interim protection order
+(10) Any other conditions as the Court may deem necessary.
 
-#### 56. A Court may issue an interim protection order before
+Interim protection order
 
-commencement of trial, where reasonable grounds exist Domestic Violence Prevention Act of Bhutan 2013 26 Domestic Violence Prevention Act of Bhutan 2013 26
+#### 56.
 
-༦) !ོད་%་!་ ཉམས་&ད་པ་ཡང་ན་ཨ་ལ)་གང་+ང་ ཡང་ན་ ཉམས་/ད་པ་ !་བ$ེན་ཏ(་)ོད་མི་! ཁ"ང་རའི་ས་གནས་ད,་ཁར་ འ"ལ་!གས་འབད་ན&་ དང་ འད#་ག"་མ"ན་#ེན་%ོད་ན(་"་ག$་བཀ#ད་&།
+A Court may issue an interim protection order before commencement of trial, where reasonable grounds exist
 
-༧) !ོད་%་ག"ས་ ཉམས་%ད་པའི་$ས་&ེན་$་གན*ད་འཚ-་ ན་#ག་ གན#ད་ !ོན་ཡང་ན་ "ོང་%ད་'ོང་བ)ག་མི་-་ ཆ"ད་%་བཀ$ད་ཡ$ད་པའི་མཁ#་ཚད་ དང་$ན་པའི་!ད་འ#ས་!ོད་དག&་པའི་བཀ&ད་,།
+༦) རྩོད་ཟླ་ལུ་ ཉམས་རྒྱུད་པ་ཡང་ན་ཨ་ལོ་གང་རུང་ ཡང་ན་ ཉམས་རྒྱུད་པ་ ལུ་བརྟེན་ཏེ་སྡོད་མི་ཚུ་ ཁོང་རའི་ས་གནས་དེ་ཁར་ འཛུལ་ཞུགས་འབད་ནི་ དང་ འདི་གིམཐུན་རྐྱེན་སྤྱོད་ནི་ཚུ་གི་བཀོད་རྒྱ།
 
-༨) ཉམས་%ད་པ་དང་!ོད་%་&་བ"བ་$ོན་ བ"བ་$་ལ&ན་དག#་པའི་བཀ#ད་*།
+༧) རྩོད་ཟླ་གིས་ ཉམས་རྒྱུད་པའི་ལུས་རྟེན་ལུ་གནོད་འཚེ་ ན་ཟུག་ གནོད་ སྐྱོན་ཡང་ན་ གྱོང་རྒྱུད་མྱོང་བཅུག་མི་ལུ་ ཆེད་དུ་བཀོད་ཡོད་པའི་མཁོ་ཚད་ དང་ལྡན་པའི་རྒྱུད་འཐུས་སྤྲོད་དགོ་པའི་བཀོད་རྒྱ།
 
-༩) !ོད་%་ག"ས་ %་&ོད་གང་*ང་ཞིག་ ཉམས་/ད་པ་ཡང་ན་ ཨ་ལ5་གང་ !ང་ཞིག་ག'་ ཡང་ན་ ཉམས་-ད་པ་0་བ2ེན་ཏ5་6ོད་མི་8་!་ ཁ"་ཕན་ ཡ"ད་པའི་!་#ོད་ཨ'ནམ་*ེ་ ,ིམས་འ0ན་!་འཆར་ཚ'་ ཡང་ན་ དག"ས་ མཁ#་ཡ"དཔ་&ེ་ བ!ི་འཇ&ག་ཐ"ན་ཚ$་ %་&ོད་འཐབ་དག'་པའི་བཀ'ད་+། ཡང་ན
+༨) ཉམས་རྒྱུད་པ་དང་རྩོད་ཟླ་ལུ་བསླབ་སྟོན་ བསླབ་བྱ་ལེན་དགོ་པའི་བཀོད་རྒྱ། རྩོད་ཟླ་གིས་ བྱ་སྤྱོད་གང་རུང་ཞིག་ ཉམས་རྒྱུད་པ་ཡང་ན་ ཨ་ལོ་གང་ རུང་ཞིག་གི་ ཡང་ན་ ཉམས་རྒྱུད་པ་ལུ་བརྟེན་ཏེ་སྡོད་མི་ཚུ་ལུ་ ཁེ་ཕན་ ཡོད་པའི་བྱ་སྤྱོད་ཨིནམ་སྦེ་ ཁྲིམས་འདུན་ལུ་འཆར་ཚེ་ ཡང་ན་ དགོས་ མཁོ་ཡོདཔ་སྦེ་ བརྩི་འཇོག་ཐོན་ཚེ་ བྱ་སྤྱོད་འཐབ་དགོ་པའི་བཀོད་རྒྱ། ཡང་ན
 
-༡༠) !ིམས་འ'ན་)ི་འོས་འབབ་གཟིགས་(ེ་ ཆ་+ེན་གང་$ང་ཅ"ག་ག"་བཀ#ད་ གནས་%བས་ཉ(ན་)ང་བཀའ་&།
+༡༠) ཁྲིམས་འདུན་གྱི་འོས་འབབ་གཟིགས་སྟེ་ ཆ་རྐྱེན་གང་རུང་ཅིག་གི་བཀོད་ རྒྱ།
 
-56.
+གནས་སྐབས་ཉིན་སྲུང་བཀའ་རྒྱ།
 
-གལ་$ིད་ !ོད་%་&་ !ངས་གསལ་%ན་'ོན་ འབད་མ་དག"་པའི་ !་མཚན་ དང་!ན་པའི་ གཞི་གནད་ཐ(ན་ཚ*་ !ིམས་འ'ན་ལས་ གནས་%བས་'ི་ཉ*ན་!ང་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། without show-cause notice to the defendant if necessary.
+#### ༥༦.
 
-#### 57. An interim protection order shall be issued by the Court in the
+གལ་སྲིད་ རྩོད་ཟླ་ལུ་ ཁུངས་གསལ་སྙན་སྒྲོན་ འབད་མ་དགོ་པའི་ རྒྱུ་མཚན་ དང་ལྡན་པའི་ གཞི་གནད་ཐོན་ཚེ་ ཁྲིམས་འདུན་ལས་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་ without show- cause notice to the defendant if necessary.
 
-presence of the parties or their Jabmi or legal representative.
+#### 57.
 
-#### 58. Notwithstanding section 57 of this Act, a Court may issue an
+An interim protection order shall be issued by the Court in the presence of the parties or their Jabmi or legal representative.
 
-interim protection order ex-parte, if the Court is satisfied that there is prima facie evidence that:
+#### 58.
+
+Notwithstanding section 57 of this Act, a Court may issue an interim protection order ex-parte, if the Court is satisfied that there is prima facie evidence that:
 
 - (1) The defendant is committing or has committed domestic violence; and
 - (2) Undue hardship may be suffered by the victim or an irreparable harm may be caused as result of such domestic violence if an order is not issued immediately.
 
-#### 59. The Court shall give a copy of interim protection order to the
+#### 59.
 
-victim, complainant, Protection Officer, Social Welfare Officer of the Service Provider, Royal Bhutan Police and defendant or legal representatives.
+The Court shall give a copy of interim protection order to the victim, complainant, Protection Officer, Social Welfare Officer of the Service Provider, Royal Bhutan Police and defendant or legal representatives.
 
-Domestic Violence Prevention Act of Bhutan 2013 27 Domestic Violence Prevention Act of Bhutan 2013 27 བཀའ་%་ &ོད་བཤ*ར་འག-་མ་བ"གས་པའི་ཧེ་མ་ལས་ +གས་བབ་གཟིགས་ཏ"་ གནང་ཆ&ག
+བཀའ་རྒྱ་ རྩོད་བཤེར་འགོ་མ་བཙུགས་པའི་ཧེ་མ་ལས་ ཐུགས་བབ་གཟིགས་ཏེ་ གནང་ཆོག
 
-57.
+#### ༥༧.
 
-!ིམས་འ'ན་ག"ས་ !་ཕན་གཉ'ས་)ི་ང,་འཛ/མས་ཐ,ག་དང་ ཡང་ན་ ང"་ཚབ་ ཡང་ན་ !ིམས་མ&ན་ང)་ཚབ་ ང"་འཛ&མས་)་ གནས་%བས་'ི་ཉ*ན་+ང་བཀའ་ !་གནང་དག#
+ཁྲིམས་འདུན་གིས་ རྩ་ཕན་གཉིས་ཀྱི་ངོ་འཛོམས་ཐོག་དང་ ཡང་ན་ ངོ་ཚབ་ ཡང་ན་ ཁྲིམས་མཐུན་ངོ་ཚབ་ ངོ་འཛོམས་ལུ་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་བཀའ་ རྒྱ་གནང་དགོ།
 
-58.
+#### ༥༨.
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༥༧ པའི་དག#ངས་'་མ་)ོས་པར་ !ིམས་འ"ན་ ལས་ $བ་&ེད་ང*ས་བད*ན་འ!བ་ན%འི་རེ་བ་*ོང་ཚ.་ གནས་*བས་1ི་ཉ3ན་!ང་ བཀའ་%་ གནང་མཆ'ག་ན(་ད"་ཡང་།
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༥༧) པའི་དགོངས་ལུ་མ་ལྟོས་པར་ ཁྲིམས་འདུན་ ལས་ སྒྲུབ་བྱེད་ངེས་བདེན་འགྲུབ་ནིའི་རེ་བསྐོང་ཚེ་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་ བཀའ་རྒྱ་ གནང་མཆོག་ནི་དེ་ཡང།
 
-༡) !ོད་%་ག"ས་ ནང་འཁ'ད་)བ་+ོད་-ི་/་བ་འཐབ་ན&་ཡང་ན་ འཐབ་ཡ"ད་པ་ ཡང་ན།
+༡) རྩོད་ཟླ་གིས་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་བྱ་བ་འཐབ་ནི་ཡང་ན་ འཐབ་ཡོད་པ་ ཡང་ན།
 
-༢) གལ་$ིད་བཀའ་*་ད+་འ,ལ་མ.ོགས་རང་མ་གནང་ཚ5་ ཉམས་%ད་པ་"་ ནང་འཁ&ད་(བ་*ོད་ལས་བ.ེན་ བཅ#ས་ཐབས་མེད་པའི་གན#ད་&ོན་ ཡང་ ན་ འོས་མེད་(ི་དཀའ་+ག་!ོང་ན&།
+༢) གལ་སྲིད་བཀའ་རྒྱ་དེ་འཕྲལ་མགྱོགས་རང་མ་གནང་ཚེ་ ཉམས་རྒུད་པ་ལུ་ ནང་འཁོད་རྩུབ་སྤྱོད་ལས་བརྟེན་ བཅོས་ཐབས་མེད་པའི་གནོད་སྐྱོན་ ཡང་ ན་ འོས་མེད་ཀྱི་དཀའ་སྡུག་མྱོང་ནི།
 
-59.
+#### ༥༩.
 
-!ིམས་འ'ན་!ིས་ ཉམས་%ད་པ་དང་ ཉ"གས་བཤད་བཀ"ད་མི་ ཉ"ན་%ང་འག$་ དཔ#ན་ མི་$ེའི་ཕན་བད+་འག-་དཔ-ན་ /ལ་ག1ང་འ"ག་ག%་འགག་$ེ་དང་!ོད་%་ ཡང་ན་ %ིམས་མ)ན་ང*་ཚབ་-་.་ གནས་0བས་1ི་ཉ3ན་4ང་བཀའ་%འི་འ'་ གནང་དག#།
+ཁྲིམས་འདུན་གྲིས་ ཉམས་རྒུད་པ་དང་ ཉོགས་བཤད་བཀོད་མི་ ཉེན་སྲུང་འགོ་ དཔོན་ མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན་ རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡི་དང་རྩོད་ཟླ་ ཡང་ན་ ཁྲིམས་མཐུན་ངོ་ཚབ་ཚུ་ལུ་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་བཀའ་རྒྱའི་འདྲ་ གནང་དགོ།
 
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### 60.
 
-#### 60. An interim protection order shall remain in force as specified in
-
-the order or unless it is substituted by the protection order.
+An interim protection order shall remain in force as specified in the order or unless it is substituted by the protection order.
 
 Protection order
 
-#### 61. Upon registration of an application for protection order under
+#### 61.
 
-section 54 of this Act, the Court shall serve a show cause notice to the defendant directing him or her to respond to the notice on the date specified which shall not be more than fifteen days. Determination of an application for protection order
+Upon registration of an application for protection order under section 54 of this Act, the Court shall serve a show cause notice to the defendant directing him or her to respond to the notice on the date specified which shall not be more than fifteen days.
 
-#### 62. The Court shall determine an application as soon as it is filed
+Determination of an application for protection order
 
-after issuing the show cause notice to the defendant under section 61 of this Act.
+#### 62.
 
-#### 63. The Court may conduct the hearings for protection order
+The Court shall determine an application as soon as it is filed after issuing the show cause notice to the defendant under section 61 of this Act.
 
-independently or concurrently to the trial proceedings.
+#### 63.
 
-#### 64. The Court shall not deny protection order on the grounds that
+The Court may conduct the hearings for protection order independently or concurrently to the trial proceedings.
 
-other legal remedies are available.
+#### 64.
 
-#### 65. The Court may modify or confirm the interim protection order
+The Court shall not deny protection order on the grounds that other legal remedies are available.
 
-into protection order or terminate the interim protection order Domestic Violence Prevention Act of Bhutan 2013 28 Domestic Violence Prevention Act of Bhutan 2013 28
+#### 65.
 
-60.
+The Court may modify or confirm the interim protection order into protection order or terminate the interim protection order
 
-གནས་%བས་ཉ(ན་!ང་བཀའ་%་ནང་ ཁ་གསལ་བཀ,ད་ད,་བ.མ་ ཡང་ན་ ད"་ག%་ ཚབ་འབད་ ཉ"ན་%ང་བཀའ་མ་གནང་!ན་ གནས་%བས་ཉ(ན་)ང་བཀའ་"་ ད"་ རང་!་གནས་དག &
+#### 60.
 
-ཉ"ན་%ང་བཀའ་*།
+གནས་སྐབས་ཉེན་སྲུང་བཀའ་རྒྱ་ནང་ ཁ་གསལ་བཀོད་དོ་བཟུམ་ ཡང་ན་ དེ་གི་ ཚབ་འབད་ ཉེན་སྲུང་བཀའ་མ་གནང་ཚུན་ གནས་སྐབས་ཉེན་སྲུང་བཀའ་རྒྱ་ དེ་ རང་ལུ་གནས་དགོ་
 
-61.
+ཉིན་སྲུང་བཀའ་རྒྱ།
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༥༤ པའི་དག#ངས་ད#ན་!ར་ ཉ%ན་"ང་བཀའ་ !འི་ད&ན་(་ !་ཡ$ག་!ོད་འཛ'ན་!བ་ཚ#་ $ིམས་འ%ན་ལས་ !ོད་!་!་ !ངས་ གསལ་#ན་%ོན་'ི་བ"་འ%ིན་!་ཚ$ས་ཅན་མ་ ཉ"ན་%ངས་༡༥ འི་ནང་འཁ-ད་ ད"འི་ལ"ན་!ལ་དག&་པའི་བཀ$ད་&་གནང་ན*། ཉ"ན་%ང་བཀའ་%འི་'་ཡ)ག་གཏན་འབ-བས་བཟོ་%གས།
+#### 67.
 
-62.
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༥༤ པའི་དགོངས་དོན་ལྟར་ ཉིན་སྲུང་བཀའ་ རྒྱའི་དོན་ལུ་ ཞུ་ཡིག་རྩོད་འཛིན་གྲུབ་ཚེ་ ཁྲིམས་འདུན་ལས་ རྩོད་ཟླ་ལུ་ ཁུངས་ གསལ་སྙན་སྒྲོན་གྱི་བརྡ་འཕྲིན་ཟླ་ཚེས་ཅན་མ་ ཉིན་གྲངས་༡༥ འི་ནང་འཁོད་ དེའི་ལེན་ཕུལ་དགོ་པའི་བཀོད་རྒྱ་གནང་ནི།
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༦༡ པའི་དག#ངས་ད"ན་%ར་ !ོད་%་&་'ངས་ གསལ་#ན་%ོན་གནང་བའི་འ!ལ་རང་ !ིམས་འ'ན་ལས་*་ཡ,ག་གཏན་འབ0བ་ བཟོ་དག'
+ཉིན་སྲུང་བཀའ་རྒྱའི་ཞུ་ཡིག་གཏན་འབེབས་བཟོ་ཕུགས།
 
-63.
+#### 68.
 
-!ིམས་འ'ན་ལས་ ཉ+ན་!ང་བཀའ་%འི་ད(ན་*་ ང"་$ང་ཡང་ན་ %བས་ཅ#ག་ག#་ !ན་གསན་མཛད་ཆ#ག
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༦༡ པའི་དགོངས་དོན་ལྟར་ རྩོད་ཟླ་ལུ་ཁུངས་ གསལ་སྙན་སྒྲོན་གནང་བའི་འཕྲལ་རང་ ཁྲིམས་འདུན་ལས་ཞུ་ཡིག་གཏན་འབེབ་ བཟོ་དགོ་
 
-64.
+#### 69.
 
-!ིམས་འ'ན་!ིས་ !ིམས་མ&ན་(ི་བད+་ཐབས་གཞན་/་བ"ེན་ཏ"་ ཉ"ན་"ང་ བཀའ་%་མ་གནང་པ་བཞག་ན"་མེད།
+ཁྲིམས་འདུན་ལས་ ཉིན་སྲུང་བཀའ་རྒྱའི་དོན་ལུ་ ངོ་རྐྱང་ཡང་ན་ སྟབས་ཅིག་གི་ སྙན་གསན་མཛད་ཆོག་
 
-65.
+#### 70.
 
-གནས་%བས་'ི་ཉ*ན་"ང་བཀའ་%་འད'་ ཉ)ན་"ང་བཀའ་%་འ&ར་ཐབས་*ི་ད-ན་ !་ #ིམས་འ(ན་ལས་ $ིག་བཅ)ས་དང་ང,ས་གཏན་བཟོ་ཆ)ག་ཡང་ན་ གནས་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། and may issue protection order:
+ཁྲིམས་འདུན་གྱིས་ ཁྲིམས་མཐུན་གྱི་བདེ་ཐབས་གཞན་ལུ་བརྟེན་ཏེ་ ཉིན་སྲུང་ བཀའ་རྒྱ་མ་གནང་པ་བཞག་ནི་མེད།
+
+#### 71.
+
+གནས་སྐབས་ཀྱི་ཉེན་སྲུང་བཀའ་རྒྱ་འདི་ ཉེན་སྲུང་བཀའ་རྒྱུ་འགྱུར་ཐབས་ཀྱི་དོན་ ལུ་ ཁྲིམས་འདུན་ལས་ སྒྲིག་བཅོས་དང་ངེས་གཏན་བཟོ་ཆོག་ཡང་ན་ གནས་ and may issue protection order:
 
 - (1) If the defendant fails to appear within the date specified under section 61 of this Act;
 - (2) During or on completion of the trial proceeding if necessary; or
 - (3) During protection order hearing if necessary.
 
-#### 66. The Court shall give a copy of protection order to the victim,
+#### 66.
 
-complainant, Protection Officer, Social Welfare Officer of the Service Provider, Royal Bhutan Police and defendant or legal representative.
+The Court shall give a copy of protection order to the victim, complainant, Protection Officer, Social Welfare Officer of the Service Provider, Royal Bhutan Police and defendant or legal representative.
 
-#### 67. A protection order shall not bar a party from initiating civil or
+#### 67.
 
-criminal proceeding.
+A protection order shall not bar a party from initiating civil or criminal proceeding.
 
-#### 68. A protection order shall remain in force for a maximum period
+#### 68.
 
-of nine months, which may be extended if required, unless the order is annulled by the Court earlier at the joint request of the parties.
+A protection order shall remain in force for a maximum period of nine months, which may be extended if required, unless the order is annulled by the Court earlier at the joint request of the parties.
 
-Domestic Violence Prevention Act of Bhutan 2013 29
+སྐབས་ཉེན་སྲུང་བཀའ་རྒྱའི་ཆ་རྐྱེན་ཆ་མེད་གཏང་ནི་དང་ཡང་ན་ ཉེན་སྲུང་བཀའ་རྒྱ་ གནང་ནི་འདི་ཡང་།
 
-Domestic Violence Prevention Act of Bhutan 2013 29 !བས་ཉ&ན་!ང་བཀའ་%འི་ཆ་(ེན་ཆ་མེད་གཏང་ན0་དང་ཡང་ན་ ཉ$ན་!ང་བཀའ་%་ གནང་ན%་འད%་ཡང་།
+༡) གལ་སྲིད་རྩོད་ཟླ་ཞིག་གི་ བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༦) པའི་ནང་ དོན་ལྟར་ ཆེད་དུ་བཀོད་པའི་ཚེས་གྲངས་ལུ་མ་བཅར་ཚེ།
 
-༡) གལ་$ིད་'ོད་)་ཞིག་ག#་ བཅའ་'ིམས་འད#འི་ད,ན་ཚན་ ༦༡ པའི་ནང་ ད"ན་%ར་ ཆ"ད་!་བཀ%ད་པའི་ཚ+ས་-ངས་/་མ་བཅར་ཚ"།
+༢) གལ་གནད་ཆེ་བའི་མཐའ་དོན་ལུ་ རྒྱུ་མཚན་ཡང་དག་པར་གཟིགས་ཏེ་ རྩོད་བཤེར་སྐབས་ ཡང་ན་ རྩོད་བཤེར་མཇུག་བསྟུད་ལུ་ ཡང་ན།
 
-༢) གལ་གནད་ཆ'་བའི་མཐའ་ད-ན་.་ !་མཚན་ཡང་དག་པར་གཟིགས་ཏ#་ !ོད་བཤ'ར་)བས་ ཡང་ན་ !ོད་བཤ'ར་མ*ག་བ"#་ད་&་ ཡང་ན།
+༣) གལ་གནད་ཆེ་བའི་མཐའ་དོན་ལུ་རྒྱུ་མཚན་ཡང་དག་པར་གཟིགས་ཏེ་ ཉེན་ སྲུང་བཀའ་རྒྱའི་སྙན་གསན་སྐབས།
 
-༣) གལ་གནད་ཆ'་བའི་མཐའ་ད-ན་.་/་མཚན་ཡང་དག་པར་གཟིགས་ཏ"་ ཉ"ན་ !ང་བཀའ་%འི་'ན་གསན་!བས།
+#### ༦༦.
 
-66.
+ཁྲིམས་འདུན་གྱིས་ ཉམས་རྒུད་པ་དང་ ཉོགས་བཤད་བཀོད་མི་ ཉེན་སྲུང་འགོ་ དཔོན་ མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན་ རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེ་དང་རྩོད་ཟླ་ ཡང་ན་ ཁྲིམས་མཐུན་ངོ་ཚབ་ཚུ་ལུ་ ཉེན་སྲུང་བཀའ་རྒྱའི་འདྲ་གནང་དགོ་
 
-!ིམས་འ'ན་)ིས་ ཉམས་+ད་པ་དང་ ཉ"གས་བཤད་བཀ"ད་མི་ ཉ"ན་%ང་འག%་ དཔ#ན་ མི་(ེའི་ཕན་བད-་འག#་དཔ#ན་ /ལ་ག1ང་འ3ག་ག4་འགག་(ེ་དང་#ོད་&་ ཡང་ན་ %ིམས་མ)ན་ང*་ཚབ་-་.་ ཉ0ན་1ང་བཀའ་4འི་འ5་གནང་དག*
+#### ༦༧.
 
-67.
+ཉེན་སྲུང་བཀའ་རྒྱ་གི་རྩ་ཕན་ཞིག་ལུ་ ཞི་རྩོད་ཡང་ན་ཉེས་རྩོད་ཀྱི་རྩོད་བཤེར་འགོ་ བཙུག་ནི་ལུ་བཀག་ཆ་མི་འབད།
 
-ཉ"ན་!ང་བཀའ་%་ག'་(་ཕན་ཞིག་-་ ཞི་(ོད་ཡང་ན་ཉ3ས་(ོད་5ི་(ོད་བཤ3ར་འག8་ བ"ག་ན&་'་བཀག་ཆ་མི་འབད།
+#### ༦༨.
 
-68.
+ཉེན་སྲུང་བཀའ་རྒྱ་འདི་ མཐོ་ཤོས་ཟླཝ་དགུ་གི་རིང་ ཆ་གནས་རུང་བའི་བཀའ་རྒྱ་ འབད་བརྩི་ནི་དང་ ཁྲིམས་འདུན་གྱིས་ ཉམས་འབྲེལ་གསལ་ཞུ་ལུ་ ཆ་མེད་ གཏང་ཡོདཔ་ཨིན་ན་མ་གཏོགས་ མཁོ་གལ་དང་བསྟུན་ཏེ་ དུས་ཡུན་བསྣར་ཆོག
 
-ཉ"ན་!ང་བཀའ་%་འད'་ མཐ*་ཤ*ས་-ཝ་ད/་ག'་རིང་ ཆ་གནས་!ང་བའི་བཀའ་(་ འབད་བ%ི་ན(་དང་ !ིམས་འ%ན་'ིས་ ཉམས་འ*ེལ་གསལ་.་/་ ཆ་མེད་ གཏང་ཡ&དཔ་ཨ*ན་ན་མ་གཏ&གས་ མཁ&་གལ་དང་བ1ན་ཏ2་ !ས་$ན་བ'ར་ཆ*ག འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། Variation or setting aside of protection order
+Variation or setting aside of protection order
 
 #### 69. The Court may set aside or vary the protection order if it is:
 
 (1) Satisfied that the conduct of the defendant is improved; and
 
-(2) The application for setting aside or variation for protection order is made with the consent of the victim. Finality and enforcement of interim protection and protection orders
+(2) The application for setting aside or variation for protection order is made with the consent of the victim.
 
-#### 70. Any interim protection order or protection order issued by the
+Finality and enforcement of interim protection and protection orders
 
-competent Court shall be final and binding unless appealed and revoked by the higher Court or revoked by the same Court.
+#### 70.
 
-#### 71. If the defendant breaches any term or condition of an interim
+Any interim protection order or protection order issued by the competent Court shall be final and binding unless appealed and revoked by the higher Court or revoked by the same Court.
 
-protection order or protection order issued by the Court, the victim or his or her legal representative may enforce the order through the assistance of the Royal Bhutan Police or by filing a petition of enforcement before the competent Court. Domestic Violence Prevention Act of Bhutan 2013 30 Domestic Violence Prevention Act of Bhutan 2013 30 ཉ"ན་!ང་བཀའ་%་"ར་བཅ&ས་ཡང་ན་ !ར་འཇ&ག་འབད་ན+།
+#### 71.
 
-69.
+If the defendant breaches any term or condition of an interim protection order or protection order issued by the Court, the victim or his or her legal representative may enforce the order through the assistance of the Royal Bhutan Police or by filing a petition of enforcement before the competent Court.
 
-!ིམས་འ'ན་"ིས་ ཉ#ན་!ང་བཀའ་%་ !ར་བཅ&ས་ ཡང་ན་ %ར་འཇ)ག་འབད་ ན"་འད"་ཡང།
+ཉེན་སྲུང་བཀའ་རྒྱ་སྐྱུར་བཅོས་ཡང་ན། ཟུར་འཇོག་འབད་ནི།
 
-༡) !ོད་%འི་(་"ོད་ཡར་"ག་འ"ོ་བའམ།
+#### 68.
 
-༢) ཉམས་%ད་པའི་གནང་བའི་ཐ/ག་ལས་ ཉ"ན་!ང་བཀའ་%་"ར་བཅ&ས་
+ཁྲིམས་འདུན་གྱིས་ ཉེན་སྲུང་བཀའ་རྒྱ་ སྒྱུར་བཅོས་ ཡང་ན་ ཟུར་འཇོག་འབད་ ནི་འདི་ཡང།
 
-ཡང་ན་ !ར་འཇ&ག་འབད་ན+འི་!་ཡ$ག་&ལ་བ། གནས་%བས་ཉ(ན་)ང་དང་ཉ(ན་)ང་བཀའ་.འི་མཐའ་བཅད་དང་བ3ར་5ོད།
+༡) རྩོད་ཟླའི་ཕྱ་སྤྱོད་ཡར་དྲག་འགྲོ་བའམ།
 
-70.
+2) ཉམས་རྒྱུད་པའི་གནང་བའི་ཐོག་ལས་ ཉེན་སྲུང་བཀའ་རྒྱ་སྒྱུར་བཅོས་ ཡང་ན་ ཟུར་འཇོག་འབད་ནིའི་ཞུ་ཡིག་ཕུལ་བ།
 
-མཐ#་ག&གས་(ིམས་འ+ན་-་ མཐ#་ག&གས་.་ཡ#ད་པའམ་ !ིར་བཤ"ལ་བཏང་
+གནས་སྐབས་ཉེན་སྲུང་དང་ཉེན་སྲུང་བཀའ་རྒྱའི་མཐའ་བཅད་དང་བསྟར་སྤྱོད།
 
-བ་ ཡང་ན་ བཀའ་(་གནང་མི་&ིམས་འ)ན་*ིས་ !ིར་བཤ"ལ་གཏང་ན་མ་ གཏ#གས་ དབང་)ས་*ན་པའི་/ིམས་འ1ན་ཞིག་ལས་ གནང་མི་གནས་(བས་ ཉ"ན་!ང་བཀའ་%འམ་ ཉ"ན་!ང་བཀའ་%་ད'་ མཐའ་བཅད་དང་ མ"ག་ འ"ོངས་འབད་བ%ི་དག#
+#### ༧༠.
 
-71.
+མཐོ་གཏུགས་ཁྲིམས་འདུན་ལུ་ མཐོ་གཏུགས་ཞུ་ཡོད་པའམ་ ཕྱིར་བཤོལ་བཏང་ བ་ ཡང་ན་ བཀའ་རྒྱ་གནང་མི་ཁྲིམས་འདུན་གྱིས་ ཕྱིར་བཤོལ་གཏང་ན་མ་ གཏོགས་ དབང་ནུས་ལྡན་པའི་ཁྲིམས་འདུན་ཞིག་ལས་ གནང་མི་གནས་སྐབས་ ཉེན་སྲུང་བཀའ་རྒྱའམ་ ཉེན་སྲུང་བཀའ་རྐྱ་དེ་ མཐའ་བཅད་དང་ མཇུག་ འཁྱོངས་འབད་བརྩི་དགོ་
 
-གལ་$ིད་'ོད་)་ཞིག་ག+་ ,ིམས་འ0ན་ལས་གནང་བའི་ གནས་4བས་ཉ6ན་!ང་ དང་ ཉ"ན་!ང་བཀའ་$འི་འ"ེལ་གནད་དང་ཆ་#ེན་ལས་འགལ་ན་ ཉམས་)ད་པ་ ཡང་ན་ ཁ$་མོའི་)ིམས་མ+ན་ང$་ཚབ་ནས་ /ལ་ག2ང་འ"ག་ག%་འགག་$ེའི་!བ་ !ོར་ཐ"ག་བཀའ་(་བ)ར་+ོད་ ཡང་ན་ དབང་!ས་$ན་པའི་)ིམས་འ+ན་,་ !ན་$་འབད་ཐ)ག་ བ+ར་-ོད་མཛད་དག)་པའི་$་བ་3ལ་ཆ"ག། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### ༧༡.
 
-#### 72. Upon filing a petition of enforcement under section 71 of this
+གལ་སྲིད་རྩོད་ཟླ་ཞིག་གི་ ཁྲིམས་འདུན་ལས་གནང་བའི་ གནས་སྐབས་ཉེན་སྲུང་ དང་ ཉེན་སྲུང་བཀའ་རྒྱའི་འབྲེལ་གནད་དང་ཆ་རྐྱེན་ལས་འགལ་ན་ ཉམས་རྒྱུད་པ་ ཡང་ན་ ཁོ་མོའི་ཁྲིམས་མཐུན་ངོ་ཚབ་ནས་ རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེའི་རྒྱབ་ སྐྱོར་ཐོག་བཀའ་རྒྱ་བསྟར་སྤྱོད་ ཡང་ན་ དབང་ནུས་ལྡན་པའི་ཁྲིམས་འདུན་ལུ་ སྙན་ཞུ་འབད་ཐོག་ བསྟར་སྤྱོད་མཛད་དགོ་པའི་ཞུ་བཕྲུལ་ཆོག།
 
-Act, the Court may direct the Royal Bhutan Police to enforce the order along with an arrest warrant if necessary. Seizure of arms and dangerous weapons
+#### 72.
 
-#### 73. The Court may through separate order or through interim
+Upon filing a petition of enforcement under section 71 of this Act, the Court may direct the Royal Bhutan Police to enforce the order along with an arrest warrant if necessary.
 
-protection order or protection order require the Royal Bhutan Police to seize any arm or dangerous weapon in the possession or under the control of a defendant/victim, if the Court is satisfied that:
+Seizure of arms and dangerous weapons
+
+#### 73.
+
+The Court may through separate order or through interim protection order or protection order require the Royal Bhutan Police to seize any arm or dangerous weapon in the possession or under the control of a defendant/victim, if the Court is satisfied that:
 
 - (1) The defendant/victim has threatened or expressed the intention to kill or injure himself or herself or any person in a domestic relationship, whether by means of such arm or dangerous weapon: or
-- (2) Considering the condition of the defendant/victim, the possession of such arm or dangerous weapon is not in the best interest of the defendant/victim or any other person Domestic Violence Prevention Act of Bhutan 2013 31 Domestic Violence Prevention Act of Bhutan 2013 31 72.
+- (2) Considering the condition of the defendant/victim, the possession of such arm or dangerous weapon is not in the best interest of the defendant/victim or any other person
 
-བ"ར་%ོད་མཛད་དག#་པའི་(་བ་*ལ་བའི་,ེས་/་ བཅའ་!ིམས་འད(འི་ད)ན་ཚན་ ༧༡ པའི་དག#ངས་ད"ན་%ར་ 'ིམས་འ,ན་ལས་ .ལ་ག0ང་འ"ག་ག%་འགག་$ེ་ !་ བ"ར་%ོད་འབད་དག*་པའི་བཀ*ད་.་ དང་ཡང་ན་ ང"ས་མཁ#་འ"ང་ཚ&་ འཛ#ན་བ'ང་ག*་བཀའ་འ"ིན་གནང་ཆ"ག། ག"་མཚ&ན་དང་ཉ"ན་འ&བ་ཅན་)ི་མཚ-ན་ཆ་བཙན་ལ"ན།
+#### ༧༢.
 
-73.
+བསྟར་སྤྱོད་མཛད་དགོ་པའི་ཞུ་བསྩལ་བའི་རྗེས་སུ་ བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༧༡ པའི་དགོངས་དོན་ལྟར་ ཁྲིམས་འདུན་ལས་ རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེ་ ལུ་ བསྟར་སྤྱོད་འབད་དགོ་པའི་བཀོད་རྒྱུ་ དང་ཡང་ན་ ངེས་མཁོ་འབྱུང་ཚེ་ འཛིན་བཟུང་གི་བཀའ་འཁྲིན་གནང་ཚོག།
 
-!ིམས་འ'ན་ལས་ བཀའ་%་ལ'གས་*་ ཡང་ན་ གནས་%བས་ཉ(ན་"ང་དང་ ཡང་ན་ ཉ"ན་"ང་བཀའ་%འི་ཐ(ག་ %ལ་ག+ང་འ"ག་ག%་འགག་$ེ་ག&ས་ !ོད་!་ /ཉམས་%ད་པ་ ག)་བདག་དབང་ ཡང་ན་ དམ་འཛ0ན་འོག་ཡ"ད་པའི ག"་མཚ&ན་ དང་ ཉ%ན་འ(བ་ཅན་+ི་མཚ/ན་ཆ་ བཙན་ལ&ན་!ི་བཀའ་%་གནང་ན)་འད)་ཡང་ གལ་!ིད་%ིམས་འ)ན་+ིས་ གལ་གནད་ཆ'ཝ་དང་དག"ས་མཁ"་ཡ"ད་པར་འཆར་ཚ"།
+གོམཆོནདང་ཉེནའཚུབཅནགྱིམཆོནཆབཙནལེན།
 
-༡) !ོད་%/ཉམས་%ད་པ་ག)ས་ ཉ"ན་%བས་འཇ#གས་'ང་)ོན་པའམ་ བསད་ ན"་$་ཆ&ད་དམིགས་,ི་བསམ་.ོད་བཤད་པའམ་ ཁ"་མོ་ ཡང་ན་ ནང་ འཁ#ད་མ'ན་འ)ེལ་ཡ#ད་པའི་མི་གང་1ང་ཞིག་!་ ག"་མཚ&ན་དང་ཉ&ན་ !བས་མཚ#ན་ཆའི་ཐ*ག་ལས་གན#ད་འཚ%་བཀལ་ན*འི་ངན་ས.མས་ཆ.ད་ དམིགས་བ(ེད་ཡ"ད་པ་ ཡང་ན།
+#### ༧༣.
 
-༢) !ོད་%་དང་ཉམས་*ད་པའི་གནས་0ངས་!་ ཁ"་ཕན་བ'(་ད་ ད"་བ%མ་ !ི་ག"་མཚ&ན་དང་ ཉ"ན་!བས་ཅན་$ི་མཚ(ན་ཆ་!་ བདག་དབང་ཡ$ད་ན་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། in a domestic relationship.
+ཁྲིམས་འདུན་ལས་ བཀའ་རྒྱུ་ལོགས་སུ་ ཡང་ན་ གནས་སྐབས་ཉེན་སྲུང་དང་ ཡང་ན་ ཉེན་སྲུང་བཀའ་རྒྱུའི་ཐོག རྒྱལ་གཞུང་འབྲུག་གི་འགག་སྡེ་གེས་ རྩོད་ཟླ་ ༡༩མས་རྒྱུད་པ་ གི་བདག་དབང་ ཡང་ན་ དམ་འཛིན་འོག་ཡོད་པའི གོམཆོན་ དང་ ཉེན་འཚུབ་ཅན་གྱི་མཆོན་ཆ་ བཙན་ལེན་གྱི་བཀའ་རྒྱུ་གནང་ནི་འདི་ཡང་ གལ་སྲིད་ཁྲིམས་འདུན་གྱིས་ གལ་གནད་ཆེཝ་དང་དགོས་མཁོ་ཡོད་པར་འཆར་ཚེ།
 
-#### 74. Any arm or dangerous weapon seized under section 73 of this
+༡) རྩོད་ཟླ/ཉམས་རྒྱུད་པ་གིས་ ཉེན་ཚུབས་འཇིགས་སྣང་སྟོན་པའམ་ བསད་ ནི་ལུ་ཆེད་དམིགས་ཀྱི་བསམ་རྫོད་བཤད་པའམ་ ཁོ་མོ་ ཡང་ན་ ནང་ འཁོད་མཐུན་འབྲེལ་ཡོད་པའི་མི་གང་རུང་ཞིག་ལུ་ གོ་མཆོན་དང་ཉེན་ ཚུབས་མཚོན་ཆའི་ཐོག་ལས་གནོད་འཚེ་བཀལ་ནིའི་ངན་སེམས་ཆེད་ དམིགས་བསྐྱེད་ཡོད་པ་ ཡང་ན།
 
-Act shall:
+༢) རྩོད་ཟླ་དང་ཉམས་རྒྱུད་པའི་གནས་སྟངས་ལུ་ ཁེ་ཕན་བལྟའུད་ དེ་བཟུམ་ གྱི་གོམཆོན་དང་ ཉེན་ཚུབས་ཅན་གྱི་མཆོན་ཆ་ཚུ་ བདག་དབང་ཡོད་ན་ in a domestic relationship.
 
-- (1) Be given a distinctive identification mark and retained in police custody for such period of time as the Court may determine; and
-- (2) Be returned to the defendant or if the defendant is not the owner of the dangerous weapon to the owner thereof, by order of the Court and on such conditions as the Court may determine.
+#### 74. Any arm or dangerous weapon seized under section 73 of this Act shall:
 
-# CHAPTER VIII
+(1) Be given a distinctive identification mark and retained in police custody for such period of time as the Court may determine; and
 
-OFFENCE AND PENALTY
+(2) Be returned to the defendant or if the defendant is not the owner of the dangerous weapon to the owner thereof, by order of the Court and on such conditions as the Court may determine.
+
+# CHAPTER VIII OFFENCE AND PENALTY
 
 Offence
 
-#### 75. Any person who commits domestic violence within the
+#### 75.
 
-meaning of sections 4(1) and (2) of this Act shall be liable for offence as per the Penal Code of Bhutan.
+Any person who commits domestic violence within the meaning of sections 4(1) and (2) of this Act shall be liable for offence as per the Penal Code of Bhutan.
 
-Domestic Violence Prevention Act of Bhutan 2013 32 Domestic Violence Prevention Act of Bhutan 2013 32 !ོད་%/ཉམས་%ད་པ་ ཡང་ན་ ནང་འཁ&ད་མ)ན་ལམ་ཡ&ད་པའི་མི་གང་ !ང་ཞིག་ག'་བད$་%ོར་(ི་ཕན་པ་$་ འོས་མཚམས་མི་(ན་པ།
+རྩོད་ཟླ/ཉམས་རྒུད་པ་ ཡང་ན་ ནང་འཁོད་མཐུན་ལམ་ཡོད་པའི་མི་གང་ རུང་ཞིག་གི་བདེ་སྦྱོར་གྱི་ཕན་པ་ལུ་ འོས་མཚམས་མི་ལྡན་པ།
 
-74.
+#### ༧༤.
 
-ག"་མཚ&ན་དང་ ཉ+ན་!བས་ཅན་$ི་མཚ(ན་ཆ་གང་#ང་ བཅའ་'ིམས་འད,འི་ད-ན་ ཚན་ ༧༣ པའི་ནང་གསལ་*ར་ བཙན་ལ&ན་འབད་ཡ*ད་མི་འད-།
+གོམཆོནདང་ ཉེནཚུབས་ཅན་གྱིམཆོན་ཆ་གང་རུང་ བཅའ་ཁྲིམས་འདིའི་དོན་ ཚན་ ༧༣ པའི་ནང་གསལ་ལྟར་ བཙན་ལེན་འབད་ཡོད་མི་འདི།
 
-༡) མང#ན་གསལ་ཅན་*ི་ !གས་མཚན་ !ིམས་འ'ན་ལས་ གཏན་འབ'བས་ མཛད་མ་ཚར་བའི་རིང་'་ འགག་$ེའི་དམ་འཛ'ན་འོག་!་བཞག་དག'པ་
+༡) མངོན་གསལ་ཅན་གྱི་ རྟགས་མཚན་ ཁྲིམས་འདུན་ལས་ གཏན་འབེབས་ མཛད་མ་ཚར་བའི་རིང་ལུ་ འགག་སྡེའི་དམ་འཛིན་འོག་ལུ་བཞག་དགོཔ་ དང།
 
-དང་།
+༢) རྩོད་ཟླ་ལུ་ ཉེན་ཚུབས་ཅན་གྱི་མཚོན་ཆ་སླར་ལོག་སྤྲོད་ནི་ ཡང་ན་ རྩོད་ཟླ་ དེ་ གོ་མཚོན་དང་ ཉེན་ཚུབས་ཅན་གྱི་མཚོན་ཆའི་ཇོ་བདག་མིན་ཚེ་ ཇོ་ བདག་ག་ཨིན་མི་ལུ་ ཁྲིམས་འདུན་གྱི་བཀའ་རྒྱའི་གནས་ཚིག་བཀོད་མི་ལྟར་ སླར་སྤྲོད་འབད་དགོ།
 
-༢) !ོད་#་$་ ཉ"ན་%བས་ཅན་)ི་མཚ-ན་ཆ་/ར་ལ"ག་%ོད་ན)་ ཡང་ན་ !ོད་%་ ད"་ ག"་མཚ&ན་དང་ ཉ"ན་!བས་ཅན་$ི་མཚ(ན་ཆའི་ཇ,་བདག་མིན་ཚ"་ ཇ"་ བདག་ག་ཨ&ན་མི་*་ !ིམས་འ'ན་)ི་བཀའ་,འི་གནས་ཚ(ག་བཀ+ད་མི་.ར་ !ར་$ོད་འབད་དག*།
+ལེའུ་བསྒྱུད་པ།
 
-ལ"#་བ&ད་པ།
+གནོད་འགེལ་དང་ཉེས་ཁྲིམས།
 
-གན#ད་འག'ལ་དང་ཉ%ས་!ིམས།
+གནོད་འགེལ།
 
-གན#ད་འག'ལ།
+#### ༧༥.
 
-75.
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༤(༡, ༢) པའི་འོག་ལུ་ ནང་འཁོད་རྩུབ་སྤྱོད་ ཀྱི་བྱ་སྤྱོད་འཐབ་མི་མི་ངོམ་དེ་ འབྲུག་གི་ཉེས་འགེལ་ ཁྲིམས་དེབ་དང་ འཁྲིལ་ཏེ་ ཉེས་ཁྲིམས་སྨིན་དགོ།
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༤(༡, ༢) པའི་འོག་'་ ནང་འཁ&ད་(བ་*ོད་ !ི་$་%ོད་འཐབ་མི་མི་ང"མ་ད$་ འ&ག་ག(་ཉ$ས་འག$ལ་ ,ིམས་ད$བ་དང་ འ"ིལ་ཏ'་ ཉ'ས་"ིམས་+ིན་དག/། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### 76.
 
-#### 76. Any person who commits domestic violence within the
-
-meaning of section 4 (3) and (4) of this Act shall be liable for offence of:
+Any person who commits domestic violence within the meaning of section 4 (3) and (4) of this Act shall be liable for offence of:
 
 - (1) Petty misdemeanour; or
 - (2) Misdemeanour, if aggravated circumstance is present.
 
-#### 77. A person who violates section 17 and 18 of this Act shall be
+#### 77.
 
-liable for penalty under the Penal Code of Bhutan.
+A person who violates section 17 and 18 of this Act shall be liable for penalty under the Penal Code of Bhutan.
 
-#### 78. A defendant shall be liable to the next higher degree of
+#### 78.
 
-punishment if he or she was earlier convicted, or convicted again on the same or similar offence.
+A defendant shall be liable to the next higher degree of punishment if he or she was earlier convicted, or convicted again on the same or similar offence.
 
-#### 79. Any person who fails to comply with the terms and conditions
+#### 79.
 
-of an interim protection order or protection order shall be liable for an offence of contempt of Court.
+Any person who fails to comply with the terms and conditions of an interim protection order or protection order shall be liable for an offence of contempt of Court.
 
 Reporting of false information
 
-#### 80. Any person who knowingly gives or causes to be given any
+#### 80.
 
-false or misleading information relating to the commission of domestic violence by a person with malicious intent shall be guilty of an offence of petty misdemeanour.
+Any person who knowingly gives or causes to be given any false or misleading information relating to the commission of domestic violence by a person with malicious intent shall be guilty of an offence of petty misdemeanour.
 
-Domestic Violence Prevention Act of Bhutan 2013 33 Domestic Violence Prevention Act of Bhutan 2013 33
+#### ༧༦.
 
-76.
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༤(༣, ༤) པའི་འོག་ལུ་ ནང་འཁོད་རྩུབ་སྤྱོད་ ཀྱི་བྱ་སྤྱོད་འཐབ་མི་མི་ངོམ་དེ་ལུ་ ཉེས་ཁྲིམས་སྨིན་དགོཔ་དེ་ཡང་།
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༤(༣, ༤) པའི་འོག་)་ ནང་འཁ&ད་(བ་*ོད་ !ི་$་%ོད་འཐབ་མི་མི་ང"མ་ད$་%་ ཉ"ས་%ིམས་(ིན་དག,པ་ད"་ཡང་།
+#### ༧༧.
 
-༡) ཉ"ས་པ་ཡང་(། ཡང་ན།
+བཅའ་ཁྲིམས་འདིའི་དོན་ཚན་ ༡༧ པ་དང་ ༡༨ པ་ལས་འགལ་བའི་མི་ཅིག/མི་ ཚུ་ལུ་ ཉེས་ཁྲིམས་ འབྲུག་གི་ཉེས་འགེལ་དེབ་ཀྱི་དགོངས་དོན་ལྟར་ སྨིན་དགོ།
 
-༢) ཉ"ས་ཚབས་'ི་)བས་ད+ན་ཡ"ན་ཚ#་ ཉ%ས་!།
+#### ༧༨.
 
-77.
+གནོད་འགེལ་གཅིག་མཚུངས་ཡང་ན་ གནོད་འགེལ་གཞན་གྱི་ཁྲིམས་གཅོད་གྲུབ་ པའི་རྩོད་ཟླ་ཞིག་ལུ་ ཤུལ་མའི་ཁྲིམས་གཅོད་སྐབས་ ཧེ་མར་བཀལ་བའི་ཁྲིམས་ ཚད་མཐོ་ཤོས་ཀྱི་ཉེས་ཁྲིམས་སྨིན་དགོ།
 
-བཅའ་%ིམས་འད*འི་ད+ན་ཚན་ ༡༧ པ་དང་ ༡༨ པ་ལས་འགལ་བའི་མི་ཅ+ག/མི་ !་#་ ཉ%ས་'ིམས་ འ+ག་ག-་ཉ%ས་འག%ལ་ད%བ་!ི་དག&ངས་ད&ན་*ར་ ,ིན་དག&། 78.
+#### ༧༩.
 
-གན#ད་འག'ལ་གཅ*ག་མ,ངས་ཡང་ན་ གན#ད་འག'ལ་གཞན་&ི་(ིམས་གཅ,ད་.བ་ པའི་%ོད་(་ཞིག་+་ ,ལ་མའི་/ིམས་གཅ2ད་3བས་ ཧེ་མར་བཀལ་བའི་/ིམས་ ཚད་མཐ&་ཤ"ས་%ི་ཉ"ས་%ིམས་(ིན་དག, 79.
+མིངོ་གང་རུང་གཅིག་གི་ གནས་སྐབས་ཀྱི་ཉེན་སྲུང་བཀའ་རྒྱུ་ ཡང་ན་ ཉེན་སྲུང་ བཀའ་རྒྱུ་ཚུ་གི་འབྲེལ་གནད་དང་ཆ་རྐྱེན་ཚུ་ལུ་མ་གནས་ཚེ་ ཁྲིམས་ལུ་ཁྱད་གསོད་ ཀྱི་གནོད་འགལ་ཡིན་པར་བརྩི་དགོ།
 
-མི་ང%་གང་'ང་གཅ)ག་ག)་ གནས་,བས་.ི་ཉ0ན་!ང་བཀའ་%་ ཡང་ན་ ཉ"ན་%ང་ བཀའ་%་"་ག$་འ&ེལ་གནད་དང་ཆ་%ེན་!་!་མ་གནས་ཚ'་ !ིམས་&་'ད་གས$ད་ !ི་གན&ད་འགལ་ཡ"ན་པར་བ%ི་དག)
+ཇུན་ཞུགས་གནས་ཚུལ་སྙན་ཇུ།
 
-!ན་$གས་གནས་'ལ་)ན་$།
+#### ༨༠.
 
-80.
+གལ་སྲིད་མིངོ་གང་རུང་ཞིག་གི་ གནོད་སེམས་ཆེད་དུ་དམིགས་ཏེ་ ཤེས་བཞིན་གྱི་ སྒོ་ལས་ ཁྲིམས་མཐུན་ཅན་འདི་ལུ་མིངོ་གཅིག་གི་ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་བྱ་སྤྱོད་ འཐབ་པའི་སྐོར་ ཡང་ན་ ཇུན་ཞུགས་གནས་ཚུལ་སྙན་ཞུ་འབད་བ་ཡིན་ཚེ་ མིངོ་ འདི་ཉེས་པ་ཡང་ཕྲའི་གནོད་འགེལ་གྱི་ཉེས་སྐྱོན་ཡིན་པར་བརྩི་དགོ།
 
-གལ་$ིད་མི་ང)་གང་*ང་ཞིག་ག,་ གན)ད་ས/མས་ཆ/ད་1་དམིགས་ཏ/་ ཤ/ས་བཞིན་5ི་ !ོ་ལས་ &ིམས་མ)ན་ཅན་འད.་/་མི་ང1་གཅ.ག་ག.་ནང་འཁ1ད་4བ་6ོད་7ི་8་6ོད་ འཐབ་པའི་'ོར་ ཡང་ན་ -ན་.གས་གནས་1ལ་3ན་.་འབད་བ་ཡ"ན་ཚ&་ མི་ང*་ འད#་ཉ&ས་པ་ཡང་!འི་གན'ད་འག)ལ་+ི་ཉ)ས་.ོན་ཡ1ན་པར་བ5ི་དག' འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+#### 81.
 
-#### 81. The Court shall consider the mitigating and aggravating
-
-circumstances provided in this Act when the defendant is sentenced.
+The Court shall consider the mitigating and aggravating circumstances provided in this Act when the defendant is sentenced.
 
 Mitigating circumstances
 
-#### 82. The mitigating circumstances for sentencing under this Act
+#### 82. The mitigating circumstances for sentencing under this Act may include:
 
-may include:
+(1) Absence of prior record of domestic violence of the defendant;
 
-- (1) Absence of prior record of domestic violence of the defendant;
-- (2) Commission of domestic violence under duress or under the instigation of another person by the defendant; or
-- (3) Any other circumstance the Court may deem appropriate.
+(2) Commission of domestic violence under duress or under the instigation of another person by the defendant; or
+
+(3) Any other circumstance the Court may deem appropriate.
 
 Aggravating circumstances
 
-#### 83. The aggravating circumstances for sentencing under this Act
+#### 83.
 
-shall include:
+The aggravating circumstances for sentencing under this Act shall include:
 
 - (1) Commission of crime by the defendant who has previously been convicted of a crime that was punishable by imprisonment/thrimthue or crime of the same or similar nature;
 
-Domestic Violence Prevention Act of Bhutan 2013 34 Domestic Violence Prevention Act of Bhutan 2013 34 81.
+#### ༨༡.
 
-!ིམས་འ"ན་%ི་ 'ོད་*འི་+ིམས་ཚད་གནང་བའི་!བས་ %ོད་ཡངས་དང་ཉ+ས་ ཚབས་%ི་'བས་ད)ན་+་,་ བཅའ་!ིམས་འད#་ནང་བཀ)ད་ད)ན་*ར་ གཟིགས་ ཞིབ་གནང་དག)
+ཁྲིམས་འདུན་གྱི་ རྩོད་ཟླའི་ཁྲིམས་ཚད་གནང་བའི་སྐབས་ ལྷོད་ཡངས་དང་ཉེས་ ཚབས་ཀྱི་སྐབས་དོན་ཚུ་ལུ་ བཅའ་ཁྲིམས་འདི་ནང་བཀོད་དོན་ལྟར་ གཟིགས་ ཞིབ་གནང་དགོ་
 
-!ོད་ཡངས་(ི་*བས་ད,ན།
+སྣོད་ཡངས་ཀྱི་སྐབས་དོན།
 
-82.
+#### ༨༢.
 
-བཅའ་!ིམས་འད(་དང་འ%ིལ་ !ིམས་ཚད་(ི་ད)ན་+་ ,ོད་ཡངས་(ི་0བས་ད)ན་ !ངས་%་ བ"ི་དག'པ་ད#་ཡང་།
+བཅའ་ཁྲིམས་འདི་དང་འཁྲིལ་ ཁྲིམས་ཚད་ཀྱི་དོན་ལུ་ ལྷོད་ཡངས་ཀྱི་སྐབས་དོན་ གྲངས་སུ་ བརྩི་དགོཔ་དེ་ཡང་།
 
-༡) !ོད་%་&་ ཧེ་མ་ནང་འཁ.ད་/བ་1ོད་2ི་4་བ་འཐབ་པའི་བ7ེད་ཐ.་མེད་པ།
+༡) རྩོད་ཟླ་ལུ་ ཧེ་མ་ནང་འཁོད་རྩུབ་སྦྱོད་ཀྱི་བྱ་བ་འཐབ་པའི་བརྗེད་ཐོ་མེད་པ། ༢) རྩོད་ཟླ་དེ་ ནང་འཁོད་རྩུབ་སྦྱོད་འབད་ཕྲ་ད་ བཙན་དབང་ ཡང་ན་ མི་ གཞན་ཞིག་གིས་ རྒྱུད་སྐུལ་དང་འགོ་འདྲེན་ཐོག་འབད་བ་ ཡང་ན།
 
-༢) !ོད་%་ད&་ ནང་འཁ+ད་,བ་.ོད་འབདཝ་ད་ བཙན་དབང་ ཡང་ན་ མི་ གཞན་ཞིག་ག&ས་ (ད་*ལ་དང་འག.་འ/ེན་ཐ.ག་འབད་བ་ ཡང་ན།
+༣) ཁྲིམས་འདུན་ལས་ འོད་འབབ་གཟིགས་པའི་སྐབས་དོན་གཞན།
 
-༣) !ིམས་འ'ན་ལས་ འོད་འབབ་གཟིགས་པའི་0བས་ད1ན་གཞན། ཉ"ན་ཚབས་(ི་*བས་ད,ན།
+ཉེན་ཚབས་ཀྱི་སྐབས་དོན།
 
-83.
+#### ༨༣.
 
-བཅའ་%ིམས་འད#་དང་འ%ིལ་ !ིམས་ཚད་(ི་ད)ན་+་ ཉ-ན་ཚབས་་"ི་$བས་ད(ན་ !ངས་%་བ'ི་དག+པ
+བཅའ་ཁྲིམས་འདི་དང་འཁྲིལ་ ཁྲིམས་ཚད་ཀྱི་དོན་ལུ་ ཉེན་ཚབས་ཀྱི་སྐབས་དོན་ གྲངས་སུ་བརྩི་དགོཔ་
 
-༡) ཉ"ས་ལས་འཐབ་པའི་+ོད་.་ག0ས་ ཧེ་མར་ཡང་ བཙ8ན་འ:ག་ག0་ཉ"ས་ !ིམས་ ཡང་ན་ !ིམས་འ'ས་བཀལ་%ང་བའི་ཉ*ས་ལས་$་%ིམས་
-
-གཅ#ད་&བ་པ་ ཡང་ན་ ད,་བ-མ་མའི་གནས་(གས་)ི་ཉ+ས་ལས་འཐབ་
-
-པ།
-
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡) ཉེས་ལས་འཐབ་པའི་རྩོད་ཟླ་གིས་ ཧེ་མར་ཡང་ བཙོན་འཇུག་གི་ཉེས་ ཁྲིམས་ ཡང་ན་ ཁྲིམས་འཐུས་བཀལ་རུང་བའི་ཉེས་ལས་ལུ་ཁྲིམས་ གཅོད་གྲུབ་པ་ ཡང་ན་ དེ་བཟུམ་མའི་གནས་ལུགས་ཀྱི་ཉེས་ལས་འཐབ་ པ།
 
 (2) Posing a grave risk of death or serious bodily injury to the victim;
 
@@ -1538,35 +1298,32 @@ Domestic Violence Prevention Act of Bhutan 2013 34 Domestic Violence Prevention 
 
 Compensation
 
-#### 84. The Court may order a defendant who is sentenced for an
+#### 84.
 
-offence of domestic violence under this Act to pay appropriate compensation or damages in addition to the sentence.
+The Court may order a defendant who is sentenced for an offence of domestic violence under this Act to pay appropriate compensation or damages in addition to the sentence.
 
-#### 85. If the Court determines that compensatory damages are
+#### 85.
 
-appropriate, then a defendant convicted of an offence shall pay appropriate compensatory damages at the rate of the minimum wage at the time of an offence for:
+If the Court determines that compensatory damages are appropriate, then a defendant convicted of an offence shall pay appropriate compensatory damages at the rate of the minimum wage at the time of an offence for:
 
-- (1) Ten years to the surviving spouse or next of kin of the victim and the cost for forty–nine days for seven people towards the expense incurred in the funeral rites of the deceased victim, when the crime has resulted in the death of the victim;
+- (1) Ten years to the surviving spouse or next of kin of the victim and the cost for forty-nine days for seven people towards the expense incurred in the funeral rites of the deceased victim, when the crime has resulted in the death of the victim;
+  - ༢) ཉམས་རྒྱུད་པའི་ལུས་རྟེན་ལུ་སྲོག་འཕྲོག་གི་ཉེན་ཚུབས་ ཡང་ན་ གནོད་ འཚེ་ཚབས་ཆེན་བཀལ་བ།
+  - ༣) ཉམས་རྒྱུད་པའི་ལུས་རྟེན་ལུ་སྲོག་ཉེན་མཚོན་ཆ་གིས་གནོད་འཚེ་བཀལ་བ་ ཡང་ན།
+  - ༤) ར་གཟི་བའི་གནད་ལས་བརྟེན་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ངན་ལས་འཐབ་པ།
 
-Domestic Violence Prevention Act of Bhutan 2013 35 Domestic Violence Prevention Act of Bhutan 2013 35
+རྒྱུད་འཐུས།
 
-༢) ཉམས་%ད་པའི་"ས་$ེན་"་'ོག་འ+ོག་ག,་ཉ.ན་!བས་ ཡང་ན་ གན$ད་ འཚ#་ཚབས་ཆ(ན་བཀལ་བ།
+#### ༨༤.
 
-༣) ཉམས་%ད་པའི་*ས་+ེན་*་.ོག་ཉ$ན་མཚ(ན་ཆ་ག*ས་གན,ད་འཚ/་བཀལ་བ་ ཡང་ན།
+བཅའ་ཁྲིམས་དེ་དང་འཁྲིལ་ ནང་འཁོད་རྩུབ་སྤྱོད་འཐབ་པའི་བྱ་སྤྱོད་ལུ་བརྟེན་ ཁྲིམས་ཚད་གྲུབ་པའི་རྩོད་ཟླ་ལུ་ཁྲིམས་འདུན་ལས་ ཁྲིམས་ཚད་ལྷན་ཐབས་ལུ་
 
-༤) ར་གཟི་བའི་གནད་ལས་བ"ེན་ ནང་འཁ)ད་#བ་%ོད་'ི་ངན་ལས་འཐབ་པ། !ད་འ#ས།
+རྒྱུད་འཐུས་ཀྱི་འཐུས་ གང་འོས་སྤྲོད་དགོ་པའི་བཀའ་རྒྱ་གནང་ཆོག
 
-84.
+#### ༥༥.
 
-བཅའ་!ིམས་ད"་དང་འ&ིལ་ ནང་འཁ&ད་(བ་*ོད་འཐབ་པའི་/་*ོད་0་བ1ེན་ !ིམས་ཚད་(བ་པའི་,ོད་.་/་!ིམས་འ0ན་ལས་ !ིམས་ཚད་3ན་ཐབས་/་ !ད་འ%ས་'ི་འ%ས་ གང་འོས་,ོད་དག-་པའི་བཀའ་1་གནང་ཆ-ག
+གྲོང་རྒྱུད་ཀྱི་འཐུས་གཏན་འཁེལ་ཐད་ ཁྲིམས་འདུན་ལས་འོས་འབབ་ཡོདཔ་སྦེ་ འཆར་བ་ཅིན་ ཁྲིམས་གཅོད་གྲུབ་པའི་རྩོད་ཟླ་དེ་གིས་ ཉེས་ལས་འཐབ་པའི་ སྐབས་ཀྱི་གླ་ཆ་ཉུང་ཤོས་ཐོག་ལས་ གྲོང་རྒྱུད་ཀྱི་འཐུས་སྤྲོད་དགོ་པའི་ཚད་གཞི་ དེ་ཡང་།
 
-85.
-
-!ོང་%ད་'ི་འ*ས་གཏན་འཁ#ལ་ཐད་ (ིམས་འ,ན་ལས་འོས་འབབ་ཡ1དཔ་3ེ་ འཆར་བ་ཅ'ན་ )ིམས་གཅ.ད་0བ་པའི་2ོད་4་ད5་ག'ས་ ཉ5ས་ལས་འཐབ་པའི་ !བས་%ི་'་ཆ་)ང་ཤ,ས་ཐ,ག་ལས་ 0ོང་2ད་!ི་འ"ས་%ོད་དག)་པའི་ཚད་གཞི་ ད"་ཡང་།
-
-༡) ཉ"ས་ལས་&་བ(ེན་ཏ"་ འཆ.་/ེན་འ0ང་པ་ཅ.ན་ ཚ"་འདས་'ི་ཡ་*་ ཡང་ ན་ བ"ལ་ཐ&བ་ཅན་%་ ལ"་ང"་བ&་ཐམ་)ི་ལས་མིའི་-་ཆ་མ་ཚད་ ཚ1་ འདས་%ི་རོ་བ*་དག,་-་ལས་བ/ེན་པའི་ཞག་4ངས་ ༤༩ !ན་ !ི༌ཟད༌འ'ོ༌)༌ མི༌$ངས༌བ(ན༌*ི༌+ིས༌,བ༌*ོང་/ད་1ི་འ3ས་4ོད་ དག#པ་ ཡང་ན་
-
-འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡) ཉེས་ལས་ལུ་བརྟེན་ཏེ་ འཆི་རྐྱེན་འབྱུང་པ་ཅིན་ ཚེ་འདས་ཀྱི་ཡ་ཟླ་ ཡང་ ན་ བཤུལ་ཐོབ་ཅན་ལུ་ ལོ་ངོ་བཅུ་ཐམ་གྱི་ལས་མིའི་གླ་ཆ་མ་ཚད་ ཚེ་ འདས་ཀྱི་རོ་བསྡུ་དགེ་རྩ་ལས་བརྟེན་པའི་ཞག་གྲངས་ ༤༩ ཚུན་ གྱི་ཟད་འགྲོ་ཚུ་ མི་གྲངས་བདུན་གྱི་རྩིས་རྐྱབ་གྲོང་རྒྱུད་ཀྱི་འཐུས་སྤྲོད་ དགོཔ་ ཡང་ན་
 
 (2) Ten years if the crime causes permanent total disability to the victim;
 
@@ -1576,139 +1333,141 @@ Domestic Violence Prevention Act of Bhutan 2013 35 Domestic Violence Prevention 
 
 (5) The daily wage lost of victim when the crime has resulted in temporary loss of wages.
 
-#### 86. In addition to compensation or damages, the Court may order
+#### 86.
 
-the defendant to pay expenses of the victim’s medical treatment or other ancillary and incidental expenses incurred on account of the offence committed by the defendant.
+In addition to compensation or damages, the Court may order the defendant to pay expenses of the victim's medical treatment or other ancillary and incidental expenses incurred on account of the offence committed by the defendant.
 
 Offences not provided under this Act
 
-#### 87. Any offence not specified under this Act relating to the offence
+#### 87.
 
-of domestic violence shall be governed by other relevant laws of Bhutan.
+Any offence not specified under this Act relating to the offence of domestic violence shall be governed by other relevant laws of Bhutan.
 
 Immunity from liability
 
-#### 88. No legal proceeding shall lie against the protection officer and
+#### 88.
 
-service providers for any damage caused or likely to be caused Domestic Violence Prevention Act of Bhutan 2013 36 Domestic Violence Prevention Act of Bhutan 2013 36
+No legal proceeding shall lie against the protection officer and service providers for any damage caused or likely to be caused
 
-༢) ཉ"ས་ལས་ད"་'་བ)ེན་ཏ"་ཉམས་.ད་པ་ད"་ མི་ཚ%་གཅ(ག་!ོགས་!བ་མེདཔ་ ཐལ་བ་ཅ&ན་ ལ#་ང#་བ&་ཐམ་)ི་+་ཆ།
+༢) ཉེསལས་དེ་ལུ་བརྟེན་ཏེ་ཉམས་རྒུད་པ་དེ་ མི་ཚེ་གཅིག་ལྕོགས་གྲུབ་མེདཔ་ ཐལ་བ་ཅིན་ ལོ་ངོ་བཅུ་ཐམ་གྱི་གླ་ཆ།
 
-༣) ཉ"ས༌ལས༌ད"༌'༌བ)ེན༌ཏ"༌ཉམས༌.ད༌པ༌ད"༌ མི་ཚ%་གཅ(ག་དབང༌པ&འི་ཆ་ ཤས༌$ོགས༌'བ༌མེདཔ༌ཐལ༌བ༌ཅ0ན་ ལ"་ང"་བ"ན༌%ི༌'༌ཆ།
+༣) ཉེསལས་དེ་ལུ་བརྟེན་ཏེ་ཉམས་རྒུད་པ་དེ་ མི་ཚེ་གཅིག་དབང་པོའི་ཆ་ ཤས་ལྕོགས་གྲུབ་མེདཔ་ཐལ་བ་ཅིན་ ལོ་ངོ་བདུན་གྱི་གླ་ཆ།
 
-༤) ཉ"ས༌ལས༌ད"༌'༌བ)ེན༌ཏ"༌ འ"ལ་%བས་ཅ"ག་ག་ན"་ཡང་ !ོགས་&བ་མེདཔ་ ཐལ་བ་ཅ&ན་ ལ"༌ང"༌%འི༌(༌ཆ།
+༤) ཉེསལས་དེ་ལུ་བརྟེན་ཏེ་ འཕྲལ་སྐབས་ཅིག་ག་ནི་ཡང་ ལྕོགས་གྲུབ་མེདཔ་ ཐལ་བ་ཅིན་ ལོངོ་ལྔའི་གླ་ཆ།
 
-༥) འ"ལ༌%བས༌(ི༌ཉ"ན་%ར་!༌ཆ༌#ོང༌&ད༌ཕ)ག༌པ༌ཅ-ན༌ ཉམས༌%ད༌པ༌(༌ !ོང༌%ད༌'ི༌)༌ཆ།
+༥) འཕྲལ་སྐབས་ཀྱི་ཉིན་ལྟར་གླ་ཆ་གྱོང་རྒུད་ཕོག་པ་ཅིན་ ཉམས་རྒུད་པ་ལུ་ གྱོང་རྒུད་ཀྱི་གླ་ཆ།
 
-86.
+#### ༨༦.
 
-!ད་འ%ས་དང་(ོང་!ད་མ་+ི་བར་ !ིམས༌འ'ན༌!ིས་%ོད་(་)་ ཉམས་%ད་ པའི་!ན༌བཅ&ས༌(ི༌ཟད་འ.ས་ ཡང་ན་ གཞན་འ3ེལ་གནད་ཡ&ད་པའི་ཟད་འ.ས་ !ི་རིགས་!་ !ོད༌དག&༌པའི༌བཀའ༌,༌གནང༌ཆ&ག བཅའ་%ིམས་ནང་མ་འཁ%ད་པའི་ཉ%ས་'ོད།
+རྒུད་འཐུས་དང་རྒྱོང་རྒུད་མ་རྩི་བར་ ཁྲིམས་འདུན་གྱིས་རྩོད་ཟླ་ལུ་ ཉམས་རྒུད་ པའི་སྨན་བཅོས་ཀྱི་ཟད་འཐུས་ ཡང་ན་ གཞན་འབྲེལ་གནད་ཡོད་པའི་ཟད་འཐུས་ ཀྱི་རིགས་ཚུ་ སྤྲོད་དགོ་པའི་བཀའ་རྒྱ་གནང་ཆོག་
 
-87.
+བཅའ་ཁྲིམས་ནང་མ་འཁོད་པའི་ཉེས་སྤྱོད།
 
-བཅའ་%ིམས་འད*་ནང་མ་འཁ%ད་པའི་ ནང་འཁ%ད་+བ་-ོད་དང་འ/ེལ་བའི་ཉ"ས་ !ོད་%་ འ"ག་ག%་འ&ེལ་ཡ*ད་!ིམས་!་དང་ འ&ིལ་དག*། ཉ"ས་འ&ིའི་ཉ"ན་འག*ག
+#### ༨༧.
 
-88.
+བཅའ་ཁྲིམས་འདི་ནང་མ་འཁོད་པའི་ ནང་འཁོད་རྩུབ་སྤྱོད་དང་འབྲེལ་བའི་ཉེས་ སྤྱོད་ཚུ་ འབྲུག་གི་འབྲེལ་ཡོད་ཁྲིམས་ཚུ་དང་ འཁྲིལ་དགོ།
 
-བཅའ་%ིམས་འད*འི་དག,ངས་ད,ན་དང་འ"ིལ་ !ག་བསམ་'མ་དག་ག)་*ོ་ལས་ འགན་%ར་འབག་པའི་*བས་ ཡང་ན་ འགན་འ'ི་བ"ར་%ོད་འབད་བའི་གནད་ འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། for any act done or discharge of duties in good faith under this Act.
+ཉེས་འཁྲིའི་ཉེན་འགོག
 
-# CHAPTER IX
+#### ༨༨.
 
-MISCELLEANOUS
+བཅའ་ཁྲིམས་འདིའི་དགོངས་དོན་དང་འཁྲིལ་ ལྷག་བསམ་རྣམ་དག་གི་སྒོ་ལས་ འགན་ལུར་འབག་པའི་སྐབས་ ཡང་ན་ འགན་འཁྲི་བསྟར་སྤྱོད་འབད་བའི་གནད་ for any act done or discharge of duties in good faith under this Act.
+
+# CHAPTER IX MISCELLEANOUS
 
 Rule making power
 
-#### 89. The Competent Authority may frame rules and regulations for
+#### 89.
 
-the effective implementation of this Act.
+The Competent Authority may frame rules and regulations for the effective implementation of this Act.
 
 Amendment
 
-#### 90. The amendment of this Act by way of addition, variation, or
+#### 90.
 
-repeal shall be effected by a simple majority of the respective Houses or vote of not less than two-thirds of the total members of the Parliament present and voting on the motion submitted by one third of the members of either House. Authoritative text
+The amendment of this Act by way of addition, variation, or repeal shall be effected by a simple majority of the respective Houses or vote of not less than two-thirds of the total members of the Parliament present and voting on the motion submitted by one third of the members of either House.
 
-#### 91. The Dzongkha text shall be the authoritative text, if there exists
+Authoritative text
 
-any difference in meaning between the Dzongkha and the English text.
+#### 91.
 
-Domestic Violence Prevention Act of Bhutan 2013 37 Domestic Violence Prevention Act of Bhutan 2013 37
+The Dzongkha text shall be the authoritative text, if there exists any difference in meaning between the Dzongkha and the English text.
 
-ལས་ ཕན་གན#ད་ག་ཅ$་ར་འ"ང་ཡ&ད་པ་འམ་ འ"ང་!ིད་ན་ ཉ"ན་!ང་འག"་དཔ"ན་ དང་ཞབས་ཏ(ག་*ིན་མི་.་/ོད་བཤ#ར་བ"གས་ན"་མེད།
+ལས་ ཕན་གནོད་ག་ཅིར་འབྱུང་ཡོད་པ་འམ་ འབྱུང་སྲིད་ན་ ཉེན་སྲུང་འགོ་དཔོན་ དང་ཞབས་ཏོག་བྱིན་མི་ལུ་རྩོད་བཤེར་བཙུགས་ནི་མེད།
 
-ལ"#་ད&་པ།
+ལེང་དགུ་པ།
 
-!་ཚ$གས།
+སྣ་ཚོགས།
 
-བཅའ་ཡ&ག་བ(མ་ན&འི་དབང་ཚད།
+བཅའ་ཡིག་བརྩམ་ནིའི་དབང་ཚད།
 
-89.
+#### ༨༩.
 
-བཅའ་%ིམས་འད*་ག*་དག,ངས་ད,ན་/་ ད,ན་0ིན་ཅན་1ེ་བ3ར་5ོད་འབད་ཐབས་8་ ཚད་$ན་དབང་འཛ$ན་&ིས་ བཅའ་ཡ,ག་བཟོ་ཆ1ག
+བཅའ་ཁྲིམས་འདི་གི་དགོངས་དོན་ཚུ་ དོན་སྨིན་ཅན་སྦེ་བསྟར་སྤྱོད་འབད་ཐབས་ལུ་ ཚད་ལྡན་དབང་འཛིན་གྱིས་ བཅའ་ཡིག་བཟོ་ཆོག
 
-འ"ི་%ོན།
+འཕྲི་སྣོན།
 
-90.
+#### ༩༠.
 
-ཚ"གས་ཁང་རང་ས)འི་འ,ས་མི་ ཡ)ངས་བ0ོམས་ལས་ ག3མ་ད5་གཅ7ག་ག7ས་ !ོས་ད&ན་(ལ་བ་ཅ,ན་ བཅའ་.ིམས་འད,་1་ ཁ་3ོང་ 5ད་པར་ ཡང་ན་ ཆ་ མེད་བཅས་(ི་ཐ+ག་ལས་ འ/ི་0ོན་འབད་དག+་པ་ཅ4ན་ ཚ6གས་ཁང་རང་ས+འི་:ེད་ མང་ག%་ཐ'ག་ལས་ ཡང་ན་ ,ི་ཚ/གས་"ན་བ%གས་(བས་)་ཨ+ན་པ་ཅ+ན་ ཚ"གས་&ན་བ)ར་མིའི་.ལ་0་ཡ2ད་པའི་ འ5ས་མི་ཡ2ངས་བ7ོམས་9ི་ ག:མ་ ད"་གཉ&ས་ལས་ མ་*ང་བའི་ཚ0གས་1ན་ཐ4ག་ ཆ་འཇ%ག་'བ་དག%། ཚ"ག་ད&ན་(ི་དབང་ཚད།
+ཚོགས་ཁང་རང་སོའི་འཐུས་མི་ ཡོངས་བསྡོམས་ལས་ གསུམ་དཔྱ་གཅིག་གིས་ གྲོས་དོན་ཕུལ་བཅིན་ བཅའ་ཁྲིམས་འདི་ལུ་ ཁ་སྐོང་ ཁྱད་པར་ ཡང་ན་ ཆ་ མེད་བཅས་ཀྱི་ཐོག་ལས་ འཕྲི་སྣོན་འབད་དགོ་པ་ཅིན་ ཚོགས་ཁང་རང་སོའི་ཕྱེད་ མང་གི་ཐོག་ལས་ ཡང་ན་ སྤྱི་ཚོགས་ལྷན་བཞུགས་སྐབས་ལུ་ཨིན་པ་ཅིན་ ཚོགས་རྒྱུན་བསྐྱུར་མིའི་གྲལ་ལུ་ཡོད་པའི་ འཐུས་མི་ཡོངས་བསྡོམས་ཀྱི་ གསུམ་ དཔྱ་གཉིས་ལས་ མ་ཉུང་བའི་ཚོགས་རྒྱུན་ཐོག་ ཆ་འཇོག་གྲུབ་དགོ།
 
-91.
+ཚིག་དོན་གྱི་དབང་ཚད།
 
-བཅའ་%ིམས་འད*འི་ +ོང་ཁ་དང་ ད/ིན་1ད་2ི་བར་ན་ ག5་ད5ན་མ་འ6་བའི་ གནད་རེ་འཐ)ན་པ་ཅ,ན་ "ོང་ཁའི་ཚ)ག་ད,ན་.་ ཆ་གནས་བ2ང་དག,། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། Definitions
+#### ༩༡.
+
+བཅའ་ཁྲིམས་འདིའི་ རྫོང་ཁ་དང་ དབྱིན་སྐད་ཀྱི་བར་ན་ གོདོན་མ་འདྲ་བའི་ གནད་རེ་འཐོན་པ་ཅིན་ རྫོང་ཁའི་ཚིག་དོན་ལུ་ ཆ་གནས་བཟུང་དགོ།
+
+Definitions
 
 #### 92. For the purpose of this Act:
 
-(1) “Complainant” means a person who reports domestic violence in good faith and may include a relative, neighbor, representative, employer or fellow employee of the victim, a person acting on behalf of a Civil Society Organization concerned with the welfare of victims of domestic violence, or any person who has witnessed an act of domestic violence.
+(1) "Complainant" means a person who reports domestic violence in good faith and may include a relative, neighbor, representative, employer or fellow employee of the victim, a person acting on behalf of a Civil Society Organization concerned with the welfare of victims of domestic violence, or any person who has witnessed an act of domestic violence.
 
-(2) “Court” means a Royal Court of Justice in Bhutan.
+(2) "Court" means a Royal Court of Justice in Bhutan.
 
-(3) “Competent Authority” means the National Commission for Women and Children or any other agency as may be designated by the Royal Government of Bhutan.
+(3) "Competent Authority" means the National Commission for Women and Children or any other agency as may be designated by the Royal Government of Bhutan.
 
-(4) “Civil Society Organization” means an organization registered under the Civil Society Organization Act of Bhutan.
+(4) "Civil Society Organization" means an organization registered under the Civil Society Organization Act of Bhutan.
 
-(5) “Defendant” means alleged perpetrator of an act of domestic violence.
+(5) "Defendant" means alleged perpetrator of an act of domestic violence.
 
-(6) “Family relationship” means people who are relatives of each other by blood or marriage.
+(6) "Family relationship" means people who are relatives of each other by blood or marriage.
 
-Domestic Violence Prevention Act of Bhutan 2013 38 Domestic Violence Prevention Act of Bhutan 2013 38 ང"ས་ཚ&ག
+ངེས་ཆིག
 
-92.
+#### ༩༢. བཅའ་ཁྲིམས་འདི་གི་དོན་ལུ།
 
-བཅའ་%ིམས་འད*་ག*་ད,ན་.།
+༡) ཉོགས་བཤད་བཀོད་མི་ཟེར་མི་འདི་ དྲང་སེམས་སྒོ་ནས་ ནང་འཁོད་རྩུབ་ སྤྱོད་སྙན་ཞུ་འབད་མི་མི་ངོམ་གཅིག་དང་ དེ་ནང་ཉེ་ཚན་ ཁྱིམ་ཚང་ ངོ་ ཚབ་ ལཱ་གཡོག་བྱིན་མི་ ཡང་ན་ རྐྱེན་ངན་ཕོག་མིའི་ལས་མི་ ནང་ འཁོད་རྩུབ་སྤྱོད་རྐྱེན་ངན་ཕོག་མིའི་སྐྱིད་སྡུག་ལུ་དེ་སྣང་བསྐྱེད་མི་ མི་སྡེའི་ ལས་ཆོགས་ཀྱི་ངོ་ཚབ་འབད་མི་ ཡང་ན་ ནང་འཁོད་རྩུབ་སྤྱོད་འབྱུང་ས་ མཐོང་མི་ མི་ངོམ་ཚུ་ལུ་གོ་ནི།
 
-༡) ཉ"གས་བཤད་བཀད" ་མི་ཟེར་མི་འད)་ !ང་ས%མས་'ོ་ནས་ ནང་འཁ&ད་(བ་ !ོད་%ན་'་འབད་མི་མི་ང-མ་གཅ0ག་དང་ ད"་ནང་ཉ"་ཚན་ !ིམ་ཚང་ ང"་ ཚབ་ !་གཡ%ག་&ིན་མི་ ཡང་ན་ !ེན་ངན་ཕ'ག་མིའི་ལས་མི་ ནང་ འཁ#ད་&བ་#ོད་&ེན་ངན་ཕ+ག་མིའི་0ིད་1ག་2་ད"་!ང་བ%ེད་མི་ མི་$ེའི་ ལས་ཚ%གས་!ི་ང%་ཚབ་འབད་མི་ ཡང་ན་ ནང་འཁ&ད་(བ་*ོད་འ"ང་ས་ མཐ#ང་མི་ མི་ང%མ་&་'་ག%་ན*།
+༢) ཁྲིམས་ཀྱི་འདུན་ས་ཟེར་མི་འདི་ འབྲུག་རྒྱལ་ཡོངས་དྲང་ཁྲིམས་ལྷན་སྡེ།
 
-༢) !ིམས་!ི་འ%ན་ས་ཟེར་མི་འད)་ འ"ག་%ལ་ཡ(ངས་+ང་,ིམས་/ན་1ེ།
+༣) ཚད་ལྡན་དབང་འཛིན་ཟེར་མི་འདི་ རྒྱལ་ཡོངས་ཨམ་སྲུ་དང་ཨ་ལོའི་ལྷན་ ཚོགས་ ཡང་ན་ འབྲུག་གཞུང་གི་ངོས་འཛིན་འབད་བའི་ལས་སྡེ་ཅིག་ལུ་ གོ།
 
-༣) ཚད་$ན་དབང་འཛ*ན་ཟེར་མི་འད)་ !ལ་ཡ%ངས་ཨམ་*་དང་ཨ་ལ%འི་.ན་ ཚ"གས་ ཡང་ན་ འ"ག་ག%ང་ག'་ང(ས་འཛ#ན་འབད་བའི་ལས་+ེ་ཅ.ག་0་ ག"།
+༤) ཞི་བའི་མི་སྡེ་ལས་ཚོགས་ཟེར་མི་འདི་ ཞི་བའི་མི་སྡེ་ལས་ཚོགས་བཅའ་ ཁྲིམས་འདི་ནང་ ཐོ་བཀོད་བསྒྲུབ་མི་ ལས་སྡེ་ལུ་གོ།
 
-༤) ཞི་བའི་མི་'ེ་ལས་ཚ,གས་ཟེར་མི་འད)་ ཞི་བའི་མི་'ེ་ལས་ཚ,གས་བཅའ་ !ིམས་འད(་ནང་ ཐ"་བཀ"ད་བ'བ་མི་ ལས་$ེ་&་ག(།
+༥) རྩོད་ཟླ་ཟེར་མི་འདི་ བཅའ་ཁྲིམས་དེའི་འོག་ལུ་བཀོད་པའི་ ནང་འཁོད་ རྩུབ་སྤྱོད་ཀྱི་ ཉེས་པ་འབད་མི་ལུ་གོ།
 
-༥) !ོད་%་ཟེར་མི་འད)་ བཅའ་%ིམས་ད*འི་འོག་-་བཀ/ད་པའི་ ནང་འཁ&ད་ !བ་$ོད་'ི་ ཉ"ས་པ་འབད་མི་+་ག-།
+༦) བཟང་ཚང་གི་མཐུན་འབྲེལ་ཟེར་མི་འདི་ ཤ་རུས་གཅིག་ ཡང་ན་ གཉེན་ འབྲེལ་ལས་བརྟེན་པའི་མཐུན་འབྲེལ་ཅན་ཚུ་ལུ་གོ།
 
-༦) བཟང་ཚང་ག'་མ)ན་འ,ེལ་ཟེར་མི་འད'་ ཤ་#ས་གཅ'ག་ ཡང་ན་ གཉ#ན་ འ"ེལ་ལས་བ(ེན་པའི་མ"ན་འ&ེལ་ཅན་!་#་ག%། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+(7) "Harassment" means any physical or verbal conduct demonstrating hostility towards a person by a person whom they share domestic relationship.
 
-(7) “Harassment” means any physical or verbal conduct demonstrating hostility towards a person by a person whom they share domestic relationship.
+(8) "Intoxication" means state of diminished ability to act with full mental capacity, with deviation from the normal behavior, as a result of consumption of alcohol or drug related substances;
 
-(8) “Intoxication” means state of diminished ability to act with full mental capacity, with deviation from the normal behavior, as a result of consumption of alcohol or drug related substances;
+(9) "Intimate personal relationship" means people who are in a relationship, living together or previously lived together as a couple.
 
-(9) “Intimate personal relationship” means people who are in a relationship, living together or previously lived together as a couple.
+(10) "Intimidation" means a behavior that would cause a ordinary person in fear of injury or harm or put the person into submission or compliance.
 
-(10) “Intimidation” means a behavior that would cause a ordinary person in fear of injury or harm or put the person into submission or compliance.
+(11) "Protection officer" means an officer appointed by the government under this Act.
 
-(11) “Protection officer” means an officer appointed by the government under this Act.
+༧) བདབ་གསིག ཟེར་མི་འདི་ མིངོ་ཅིག་གིས་ རང་དང་ནང་འཁོད་མཐུན་ འབྲེལ་ཅན་གྱི་ མིངོ་གཞན་ཅིག་ལུ་ འཁོན་སེམས་གྱི་སྒོ་ལས་འབད་མི་ དངོས་གཟུགས་ ཡངན་ ཚིག་ངན་གྱི་བྱ་སྤྱོད་ལུ་གོ།
 
-Domestic Violence Prevention Act of Bhutan 2013 39 Domestic Violence Prevention Act of Bhutan 2013 39
+༨) སྤྱོནད་ཟེར་མི་འདི་ སྤྱོ་ཆང་དང་ བྲིད་སྨན་ སྤྱོ་རྫས་ སྤྱོད་དེ་ སྤྱོ་རྫས་ ཀྱི་ཤན་ཞུགས་ལུ་བརྟེན་ར་བཟེ་སྟེ་ ལྕོགས་གྲུབ་མར་ཕབ་ཆག་པའི་གནས་ སྟངས་ དྲན་སེམས་ལྕོགས་གྲུབ་མེདཔ་དང་ ཧ་ཅང་གིས་ འཛིན་ཚད་ མེད་པའི་རིགས་ལུ་གོ།
 
-༧) བ"བ་གས&ག་ ཟེར་མི་འད)་ མི་ང%་ཅ'ག་ག'ས་ རང་དང་ནང་འཁ(ད་མ*ན་ འ"ེལ་ཅན་(ི་ མི་ང%་གཞན་ཅ*ག་+་ འཁ#ན་ས'མས་)ི་+ོ་ལས་འབད་མི་ དང#ས་ག'གས་ ཡངན་ ཚ"ག་ངན་'ི་)་*ོད་-་ག.།
+༩) རང་སོའི་དགའ་མཐུན་གྱི་འབྲེལ་བ ཟེར་མི་འདི་ ཕན་ཚུན་མཐུན་ འབྲེལ་ཡོད་མི་ མཉམ་དུ་སྡོད་ཡོད་མི་ ཡང་ན་ སྡར་གཉེན་དུ་བསྡོམས་ཏེ་ མཉམ་དུ་སྡོད་སྡོདཔ་ཨིན་པའི་མི་ཚུ་ལུ་གོ།
 
-༨) !ོ་ནད་ཟེར་མི་འད)་ !ོ་ཆང་དང་ !ིད་%ན་ !ོ་$ས་ !ོད་ད%་ !ོ་$ས་ !ི་ཤན་&གས་)་བ+ེན་ར་བཟི་/ེ་ !ོགས་&བ་མར་ཕབ་ཆག་པའི་གནས་ !ངས་ !ན་ས"མས་"ོགས་&བ་མེདཔ་དང་ ཧ་ཅང་ག&ས་ འཛ#ན་ཚད་ མེད་པའི་རིགས་!་ག$།
+༡༠) འཇིགས་བསྐུལ་ཟེར་མི་འདི་ མིངོ་ཅིག་ལུ་ གནོད་སྐྱོན་གྱི་འཇིགས་སྐྲག་ བསྐྱེད་བཅུག་ནི་ ཡངན་ གནོདཔ་བཀལ་ནི་ ཡངན་ མིངོ་ཅིག་ལུ་ དང་ འདོད་མེད་བཞིན་དུ་ བྱ་ལས་འཐབ་བཅུག་ནི་ ཡངན་ ཁས་ལེན་བཅུག་ ནི་ལུ་གོ།
 
-༩) རང་ས#འི་དགའ་མ)ན་+ི་འ,ེལ་བ་ ཟེར་མི་འད)་ ཕན་$ན་མ&ན་ འ"ེལ་ཡ'ད་མི་ མཉམ་$་%ོད་ཡ)ད་མི་ ཡང་ན་ !ར་གཉ&ན་(་བ*ོམས་ཏ&་ མཉམ་$་%ོད་%ོདཔ་ཨ*ན་པའི་མི་.་/་ག1།
-
-༡༠) འཇ#གས་བ(ལ་ཟེར་མི་འད#་ མི་ང%་ཅ'ག་)་ གན#ད་&ོན་(ི་འཇ,གས་.ག་ བ"ེད་བ&ག་ན)་ ཡངན་ གན#དཔ་བཀལ་ན*་ ཡངན་ མི་ང%་ཅ'ག་)་ དང་ འད#ད་མེད་བཞིན་+་ !་ལས་འཐབ་བ"ག་ན&་ ཡངན་ ཁས་ལ%ན་བ(ག་ ན"་$་ག&།
-
-༡༡) ཉ"ན་%ང་འག)་དཔ)ན་ཟེར་མི་འད)་ བཅའ་%ིམས་ད*འི་འོག་-་བཀ/ད་པའི་ ག"ང་ག%ས་ འག#་དཔ#ན་བ)ོ་བཞག་འབད་མི་.་ག#། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ།
+༡༡) ཉེན་སྲུང་འགོ་དཔོན་ཟེར་མི་འདི་ བཅའ་ཁྲིམས་དེའི་འོག་ལུ་བཀོད་པའི་ གཞུང་གིས་ འགོ་དཔོན་བསྐོ་བཞག་འབད་མི་ལུ་གོ།
 
 (12) “Protection order or interim protection order” means an order issued by the Court under this Act.
 
@@ -1720,18 +1479,16 @@ Domestic Violence Prevention Act of Bhutan 2013 39 Domestic Violence Prevention 
 
 (16) “Victim” means any person who suffers from an act of domestic violence.
 
-Domestic Violence Prevention Act of Bhutan 2013 40 Domestic Violence Prevention Act of Bhutan 2013 40
+༡༢) ཉིན་སྲུང་བཀའ་རྒྱ་ ཡང་ན་ གནས་སྐབས་ཀྱི་ཉེ་སྲུང་བཀའ་རྒྱ་ཟེར་མི་ འདི་ བཅའ་ཁྲིམས་དེའི་ནང་དོན་ལུ་ ཁྲིམས་ལྡན་ཐོག་གནང་མི་བཀའ་རྒྱ་ ལུ་གོ།
 
-༡༢) ཉ"ན་%ང་བཀའ་*་ ཡང་ན་ གནས་%བས་'ི་ཉ*་+ང་བཀའ་&་ཟེར་མི་ འད#་ བཅའ་%ིམས་ད*འི་ནང་ད-ན་.་ !ིམས་#ན་ཐ"ག་གནང་མི་བཀའ་*་ !་ག$།
+༡༣) མི་སྡེའི་ཕན་བདེ་འགོ་དཔོན་ཟེར་མི་འདི་ མི་དམངས་འཕྲོད་བསྟེན་དང་ ཕོ་མོའི་དབྱེ་བ་དང་འབྲེལ་བའི་འགན་ཁག་གནང་ཡོད་པའི་ ངོ་འབྱོར་ལྡན་ པའི་མི་སྡེ་ལས་ཚོགས་ཀྱི་མཉམ་འབྲེལ་པ་ཅིག་ལུ་གོ།
 
-༡༣) མི་$ེའི་ཕན་བད+་འག-་དཔ-ན་ཟེར་མི་འད)་ མི་དམངས་འ(ོད་བ+ེན་དང་ ཕ"་མོའི་ད)ེ་བ་དང་འ-ེལ་བའི་འགན་ཁག་གནང་ཡ"ད་པའི་ ང"་འ%ོར་(ན་ པའི་མི་&ེ་ལས་ཚ+གས་$ི་མཉམ་འ)ེལ་པ་ཅ.ག་/་ག0།
+༡༤) བཟའ་ཟླའི་མཐུན་འབྲེལ་ཟེར་མི་འདི་ གཉེན་བསྡོམས་ཏེ་ཡོད་མི་ལུ་གོ། ༡༥) སྡོད་གནས་ཟེར་མི་འདི་ ནང་འཁོད་རྩུབ་སྤྱོད་ཀྱི་ཉམས་རྒྱུད་པ་ཚུ་ རང་ སོའི་འཚོ་བའི་རྒྱབ་རྟེན་འབད་ཚུགས་པའི་གནས་སྟངས་ལུ་མཉོད་ཀྱི་རིང་ ཉེན་སྲུང་དང་གཞི་རྟེན་དགོས་མཁོ་གཞན་བྱིན་པའི་ སྐབས་ཐོག ཡང་ན་ གཏན་འཇགས་ཀྱི་གནས་ཁང་ཅིག་ལུ་གོ།
 
-༡༤) བཟའ་%འི་མ(ན་འ*ེལ་ཟེར་མི་འད)་ གཉ#ན་བ'ོམས་ཏ"་ཡ%ད་མི་)་ག%།
+༡༦) ཉམས་རྒྱུད་པ་ཟེར་མི་འདི་ ཤ་རུས་གཅིག་ ཡང་ན་ གཉེན་འབྲེལ་ལས་ བརྟེན་པའི་མཐུན་འབྲེལ་ཅན་ཚུ་ལུ་གོ།
 
-༡༥) !ོད་གནས་ཟེར་མི་འད)་ ནང་འཁ&ད་(བ་*ོད་,ི་ཉམས་1ད་པ་3་ རང་ ས"འི་འཚ'་བའི་)བ་*ེན་འབད་.གས་པའི་གནས་1ངས་3་མ་5ོད་7ི་རིང་ ཉ"ན་%ང་དང་གཞི་+ེན་དག-ས་མཁ-་གཞན་1ིན་པའི་ !བས་ཐ&ག་ ཡང་ན་ གཏན་འཇགས་(ི་གནས་ཁང་ཅ"ག་%་ག&།
+ཚོག་ཚོག་ཚོག་ཚོག་ཚོག།
 
-༡༦) ཉམས་%ད་པ་ཟེར་མི་འད)་ ཤ་#ས་གཅ'ག་ ཡང་ན་ གཉ#ན་འ'ེལ་ལས་ བ"ེན་པའི་མ*ན་འ+ེལ་ཅན་.་/་ག1། འ"ག་ག%་ནང་འཁ)ད་+བ་-ོད་བཀག་0ོམ་བཅའ་3ིམས་ ༢༠༡༣ ཅན་མ། འ�ག་གི་ནང་འཁོད་�བ་�ོད་བཀག་སྡོམ་བཅའ་�ིམས་ ༢༠༡༣ ཅན་མ། !ོན་ཚ&ག
+ཚིག་ཉུང་དོན་ཟབ་བཅའ་ཁྲིམས་འདི། ། ཇིང་བུ་མཆོག་ལ་བསྟེན་པའི་ངང་པ་དང་། ། བུང་བས་མེ་ཏོག་བཅུད་ལ་རོ་མྱོང་བཞིན། ། མཆོག་དམན་ཀུན་གྱིས་དགའ་བས་ཉམས་སུ་ལོང་། །
 
-ཚ"ག་%ང་ད(ན་ཟབ་བཅའ་.ིམས་འད2། ། !ིང་%་མཆ(ག་ལ་བ,ེན་པའི་ངང་པ་དང་། ། !ང་བས་མེ་ཏ)ག་བ+ད་ལ་རོ་0ོང་བཞིན། ། མཆ#ག་དམན་(ན་)ིས་དགའ་བས་ཉམས་/་ལ#ང་། ། !གས་གཉ&ས་'ིམས་ལ་+ས་པའི་.ལ་ཁབ་འད&། ། འབངས་&མས་བད)་*ིད་,་བ་-ིམས་ཡ/ན་ན། ། བཅའ་%ིམས་འད*་ཉ*ད་,ལ་བཞིན་ལག་ལ1ན་2ིས། ། !ེ་འ%ོའི་བད*་!ིད་དཔལ་ལ་འ-ར་བར་/ོན། །
-
-Domestic Violence Prevention Act of Bhutan 2013
+ལུགས་གཉིས་ཁྲིམས་ལ་གུས་པའི་རྒྱལ་ཁབ་འདི། ། འབངས་རྣམས་བདེ་སྐྱིད་རྩ་བ་ཁྲིམས་ཡིན་ན། ། བཅའ་ཁྲིམས་འདི་ཉིད་ཚུལ་བཞིན་ལག་ལེན་གྱིས། ། སྐྱེ་འགྲོའི་བདེ་སྐྱིད་དཔལ་ལ་འགྱུར་བར་སྨོན། །

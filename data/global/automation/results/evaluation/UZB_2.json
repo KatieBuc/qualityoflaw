@@ -1,0 +1,943 @@
+{
+  "policy_file": "UZB_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-26T16:51:36.123849+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Domestic (family) violence\nObstruction of the exercise of the right to property, education, healthcare and (or) labor, intentional damage to property and personal belongings, as well as humiliation of honor and dignity, intimidation, isolation from close relatives, committed against a spouse (spouse), former spouse (former spouse), a person living together on the basis of a single household or a person having a common child, that resulted in health disorder, in the absence of signs of a crime, as well as other offenses provided for by this Code, — shall result in imposition of a fine from ten to twenty basic calculation values or administrative arrest for up to ten days.",
+      "rationale": "The text contains an operative article explicitly titled “Domestic (family) violence” and sets out prohibited conduct and administrative sanctions, which is a substantive legal provision addressing domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.97,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.97
+      },
+      "evidence_verified": true,
+      "evidence_original": "Семейное (бытовое) насилие\n\nВоспрепятствование в осуществлении права на собственность, образование, здравоохранение и (или) труд, умышленное повреждение имущества и личных вещей, а равно унижение чести и достоинства, запугивание, изоляция от близких родственников, совершенные в отношении супруги (супруга), бывшей супруги (бывшего супруга), совместно проживающего на основе единого хозяйства лица либо лица, имеющего общего ребенка, повлекшее расстройство здоровья, при отсутствии признаков преступления, а также других правонарушений, предусмотренных настоящим Кодексом, — влекут наложение штрафа от десяти до двадцати базовых расчетных величин или административный арест до десяти суток.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Sexual harassment\nSexual harassment, that is, commission against a person of a single gross or repeated act of a sexual nature, unwanted by them and degrading their honor and dignity, expressed in describing their appearance or physique, gesticulation, touching, call, having a sexual inclination, — shall result in imposition of a fine from two to five base calculation values or administrative arrest for up to five days.",
+      "rationale": "The framework includes an operative provision on “Sexual harassment” that defines the conduct and provides penalties, which meets the indicator’s bundled definition including sexual harassment.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Сексуальное домогательство\n\nСексуальное домогательство, то есть совершение в отношении лица однократного грубого или неоднократных, нежелательных для него и унижающих его честь и достоинство действий сексуального характера, выраженных в описании его внешнего вида или телосложения, жестикуляции, прикосновении, вызове, имеющих сексуальную склонность, — влечет наложение штрафа от двух до пяти базовых расчетных величин или административный арест до пяти суток.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Article 52.\nIntentional infliction of minor bodily injury that did not result in temporary health disorder or minor permanent loss of working capacity, in the absence of elements of the offense provided for by Article 59[2] of this Code —",
+      "rationale": "The text includes operative provisions on “Infliction of minor bodily injury,” including intentional infliction, with sanctions—covering physical assault/bodily harm as physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Статья 52.\n\nУмышленное причинение легкого телесного повреждения, не повлекшее кратковременного расстройства здоровья или незначительную стойкую утрату трудоспособности, при отсутствии признаков правонарушения, предусмотренного статьей 59[2] настоящего Кодекса —",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references “mental coercion or threat” and regulates provision of psychological assistance, it does not define, prohibit, or classify psychological/emotional violence or abuse as a form of violence with legal consequences in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Domestic (family) violence\nObstruction of the exercise of the right to property, education, healthcare and (or) labor, intentional damage to property and personal belongings, as well as humiliation of honor and dignity, intimidation, isolation from close relatives, committed against a spouse (spouse), former spouse (former spouse), a person living together on the basis of a single household or a person having a common child, that resulted in health disorder, in the absence of signs of a crime, as well as other offenses provided for by this Code, — shall result in imposition of a fine from ten to twenty basic calculation values or administrative arrest for up to ten days.",
+      "rationale": "The domestic (family) violence provision includes conduct such as obstruction of exercising rights to property, education, healthcare and/or labor and intentional damage to property, with sanctions—capturing economic abuse elements as part of domestic violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Семейное (бытовое) насилие\n\nВоспрепятствование в осуществлении права на собственность, образование, здравоохранение и (или) труд, умышленное повреждение имущества и личных вещей, а равно унижение чести и достоинства, запугивание, изоляция от близких родственников, совершенные в отношении супруги (супруга), бывшей супруги (бывшего супруга), совместно проживающего на основе единого хозяйства лица либо лица, имеющего общего ребенка, повлекшее расстройство здоровья, при отсутствии признаков преступления, а также других правонарушений, предусмотренных настоящим Кодексом, — влекут наложение штрафа от десяти до двадцати базовых расчетных величин или административный арест до десяти суток.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "Violation of legislation on marriageable age or procedure for entering into marriage\nEntering into de facto marital relations with a person who has not reached marriageable age, —",
+      "rationale": "The framework includes operative provisions addressing child/early marriage by penalizing entering into de facto marital relations with a person below marriageable age and related acts, satisfying the harmful practices criterion.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "Нарушение законодательства о брачном возрасте или порядка заключения брака\n\nВступление в фактические брачные отношения с лицом, не достигшим брачного возраста, —",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention femicide/feminicide, gender-motivated killing of women, or treat such killing as a distinct offense or aggravating factor.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address prostitution and other administrative matters but do not mention trafficking in persons/human trafficking or trafficking victims, nor define or criminalize trafficking-related exploitation.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes an offense of engaging in prostitution, but it does not address sexual exploitation or sexual slavery (e.g., coercion/force for sexual purposes, exploitation for gain) as defined in the coding rules within the provided sentences.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "Dissemination of false information\nDissemination of false information, including in mass media, telecommunications networks or the World Wide Web Internet, leading to humiliation of personal dignity or discreditation of an individual, — entails imposition of a fine in the amount of fifty base calculation units.",
+      "rationale": "The framework includes an operative provision penalizing dissemination of false information via telecommunications networks/Internet that leads to humiliation or discreditation, which constitutes a technology-facilitated form of abuse/harassment with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Распространение ложной информации\n\nРаспространение ложной информации, в том числе в средствах массовой информации, сетях телекоммуникаций или всемирной информационной сети Интернет, приводящее к унижению достоинства личности или дискредитации личности, — влечет наложение штрафа в сумме пятидесяти базовых расчетных величин.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Obstruction of the exercise of the right to property, education, healthcare and (or) labor, intentional damage to property and personal belongings, as well as humiliation of honor and dignity, intimidation, isolation from close relatives, committed against a spouse (spouse), former spouse (former spouse), a person living together on the basis of a single household or a person having a common child, that resulted in health disorder, in the absence of signs of a crime, as well as other offenses provided for by this Code, — shall result in imposition of a fine from ten to twenty basic calculation values or administrative arrest for up to ten days.\nSexual harassment, that is, commission against a person of a single gross or repeated act of a sexual nature, unwanted by them and degrading their honor and dignity, expressed in describing their appearance or physique, gesticulation, touching, call, having a sexual inclination, — shall result in imposition of a fine from two to five base calculation values or administrative arrest for up to five days.",
+      "rationale": "The cited provisions define specific forms of violence/harassment (e.g., domestic/family violence conduct and sexual harassment) as offences and attach sanctions (fines and administrative arrest). This constitutes operative legal penalties for acts of violence against women (at least for some forms), satisfying the criterion’s requirement of an offence with an attached sanction.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Воспрепятствование в осуществлении права на собственность, образование, здравоохранение и (или) труд, умышленное повреждение имущества и личных вещей, а равно унижение чести и достоинства, запугивание, изоляция от близких родственников, совершенные в отношении супруги (супруга), бывшей супруги (бывшего супруга), совместно проживающего на основе единого хозяйства лица либо лица, имеющего общего ребенка, повлекшее расстройство здоровья, при отсутствии признаков преступления, а также других правонарушений, предусмотренных настоящим Кодексом, — влекут наложение штрафа от десяти до двадцати базовых расчетных величин или административный арест до десяти суток.\n\nСексуальное домогательство, то есть совершение в отношении лица однократного грубого или неоднократных, нежелательных для него и унижающих его честь и достоинство действий сексуального характера, выраженных в описании его внешнего вида или телосложения, жестикуляции, прикосновении, вызове, имеющих сексуальную склонность, — влечет наложение штрафа от двух до пяти базовых расчетных величин или административный арест до пяти суток.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references a “protection order” and provides a penalty for failure to comply with its requirements, but none of the provided sentences specify the protection order mechanism itself (who may apply, issuing authority, duration). Because the coding rules require those elements for substantive coverage (or at least a general right to seek protection for referenced-only), the retrieved sentences are insufficient to establish that the framework provides for protection/restraining orders as a mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "Yes",
+      "evidence": "senior inspectors and inspectors on women's issues of divisions for the prevention of offenses of internal affairs bodies upon detection of an administrative offense provided for in Article 2061 of this Code.",
+      "rationale": "The framework identifies specific personnel within internal affairs bodies—“senior inspectors and inspectors on women's issues” within offense-prevention divisions—indicating a designated role/unit within police structures connected to handling relevant cases (here, linked to Article 2061 on protection-order noncompliance). This constitutes designation of a specialised function/unit within police services rather than only a general service obligation.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "старшие инспекторы и инспекторы по вопросам женщин подразделений по профилактике правонарушений органов внутренних дел при установлении административного правонарушения, предусмотренного статьей 2061 настоящего Кодекса.",
+      "evidence_original_aligned": true
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences describe general jurisdiction of courts for criminal cases over administrative offences and general procedural rules (including references to an “investigative judge” for certain administrative cases), but they do not establish a specialised court/chamber/procedure specifically for violence against women cases. No VAW-specific judicial mechanism is designated in the retrieved text.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences address domestic (family) violence and sexual harassment as administrative offences, but they do not mention rape/sexual assault within marriage, do not state that sexual-offence provisions apply regardless of marital status, and do not remove any spousal exemption. Under the coding rules, marital rape cannot be inferred from general domestic violence or sexual harassment provisions.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Local executive authorities, ensuring in accordance with the Constitution of the Republic of Uzbekistan, and in the territory of the Republic of Karakalpakstan also with the Constitution of the Republic of Karakalpakstan, legality, law and order and security of citizens, coordinate in their territory the work of all state bodies and public associations on prevention of administrative offenses, guide the activities of internal affairs bodies, commissions on children's issues and other bodies accountable to them, designed to combat administrative offenses.",
+      "rationale": "The cited provision assigns local executive authorities a coordination role over the work of multiple state bodies and public associations in their territory for prevention of administrative offenses, which constitutes a formal cross-agency coordination mechanism (even if not VAW-specific).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Органы исполнительной власти на местах, обеспечивая в соответствии с Конституцией Республики Узбекистан, а на территории Республики Каракалпакстан и с Конституцией Республики Каракалпакстан законность, правопорядок и безопасность граждан, координируют на своей территории работу всех государственных органов и общественных объединений по предупреждению административных правонарушений, руководят деятельностью органов внутренних дел, комиссий по вопросам детей и других подотчетных им органов, призванных вести борьбу с административными правонарушениями.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe offenses, court/administrative case records, and electronic formation/transfer of administrative offense case files, but do not establish or assign responsibility for collecting, monitoring, reporting, managing, or exchanging data specifically on violence against women, victims, or VAW cases as a data function/system.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts address equality regardless of sex and sanctions for sex-discrimination propaganda, plus various procedural and enforcement provisions, but do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirements, focal points, working groups, or integration into planning/budgeting).",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mandate or provide for training/capacity building for officials or service providers implementing violence against women policy; they instead cover offense definitions, procedural rules, roles of officials, and use of specialists/experts without a training mandate.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern administrative offenses, procedural safeguards, evidence evaluation, and coordination for prevention of administrative offenses, but do not establish monitoring and evaluation of violence against women policy implementation or service delivery, nor any M&E mechanism or reporting requirement for VAW implementation.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general budget-discipline violations and reimbursement/compensation provisions for participants in administrative proceedings, but do not require allocating budget/funding for implementing violence against women prevention/response services or initiatives.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern definitions/offenses (e.g., domestic violence, sexual harassment), procedural rules (reconciliation, court proceedings), and roles of officials. None of the candidate sentences establish, mandate, or recognize an integrated/multidisciplinary victim service mechanism (one-stop center, coordinated service unit, or equivalent) for women victims/survivors of violence, nor do they assign an institution responsibility to coordinate multiple victim services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Administrative offenses provided for by Articles 40, 41, 44, 45, 46, 46, 52, Article 61, (with the exception of enterprises, institutions, organizations), Article 193, as well as part one of Article 202 of this Code, entail liability upon application of the victim for bringing the offender to liability.\nIn exceptional cases, when the victim due to a helpless state, minority, dependence on the accused or for other reasons is unable to protect his rights and legitimate interests himself, the official of the authorized body is obliged to initiate an administrative case even without an application of the victim.",
+      "rationale": "The framework provides an operative mechanism for initiating administrative proceedings based on an application by the victim, and in exceptional cases obliges an authorized official to initiate a case even without the victim’s application when the victim cannot protect their interests. This constitutes a designated reporting/complaint mechanism through which victims can seek official action, even though it is not a hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Административные правонарушения, предусмотренные статьями 40, 41, 44, 45, 46, 46, 52, статьей 61, (за исключением предприятий, учреждений, организаций), статьей 193, а также частью первой статьи 202 настоящего Кодекса, влекут ответственность по заявлению потерпевшего о привлечении правонарушителя к ответственности.\n\nВ исключительных случаях, когда потерпевший ввиду беспомощного состояния, несовершеннолетия, зависимости от обвиняемого или по иным причинам неспособен сам защищать свои права и законные интересы, должностное лицо уполномоченного органа обязано возбудить административное дело и без заявления потерпевшего.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only accommodation-related references concern placement of a person without a fixed place of residence in a rehabilitation center, which is not framed as shelter/safe accommodation for women victims/survivors of violence. No candidate sentence establishes or mandates shelters/safe houses or emergency accommodation for VAW victims, nor relocation/residential protection for victims at risk.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions on attorneys/legal assistance relate to participation of an attorney for the person who committed the administrative offense and state-funded legal assistance at that person’s request, as well as general procedural participation of lawyers. They do not establish or guarantee legal aid/legal assistance specifically for women victims/survivors of violence (or victims of violence).",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include an offense about refusal to provide emergency/urgent medical care and references to healthcare in the definition of domestic violence, but they do not create a victim-focused entitlement or duty to provide medical examination/treatment specifically for victims/survivors of violence, nor do they assign health services a role in responding to VAW cases.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provision on “violation of the procedure for providing psychological assistance” regulates unauthorized/prohibited provision of psychological assistance generally; it does not establish psychosocial/psychological counselling or trauma-support services for women victims/survivors of violence, nor a referral/support mechanism for such victims.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences referencing religion concern equality regardless of religion and administrative offenses related to religious organizations/teaching doctrines. None provide religious/spiritual counselling or faith-based victim-support services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The rehabilitation-center provisions address placement of persons without a fixed place of residence and related court procedures, not recovery/rehabilitation/reintegration support for women victims/survivors of violence. No candidate sentence establishes longer-term recovery, reintegration, livelihood, or rehabilitation measures specifically for VAW victims.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions provide sanctions (fines/arrest), procedural rules, and general prevention language, but do not establish perpetrator intervention/rehabilitation/treatment/behaviour-change programmes for perpetrators of violence against women, nor authorize referrals to such programmes as part of sentencing/probation/protection-order processes.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define and penalize sexual harassment and domestic (family) violence and include general statements about prevention of administrative offenses and educating citizens to comply with laws. However, none of the sentences explicitly require or provide information/awareness/education activities specifically about violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include an offense for propaganda of sex-based discrimination and general equality-before-the-law language, plus general references to educating citizens in legal compliance. They do not establish any education/awareness activities about gender equality or women’s rights, nor do they explicitly link such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences set out administrative offenses (e.g., domestic violence, sexual harassment) and procedural/jurisdictional provisions, but do not provide for dissemination, public legal awareness, or education specifically about laws/policies/legal protections related to violence against women. General references to “education of citizens” are not specified as being about VAW laws or policies.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts mention education in other contexts (e.g., obstruction of the right to education within the domestic violence offense definition; violations related to educational activities; parental obligations regarding children’s education), none explicitly identify education institutions, curricula, or improving education quality as a primary prevention measure for violence against women.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain definitions/penalties for violence-related and discrimination-related offenses and general prevention language, but do not include any programmes, campaigns, training, or other primary prevention activities specifically engaging men and boys to prevent violence against women or to change masculinities/gender norms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Local executive authorities, ensuring in accordance with the Constitution of the Republic of Uzbekistan, and in the territory of the Republic of Karakalpakstan also with the Constitution of the Republic of Karakalpakstan, legality, law and order and security of citizens, coordinate in their territory the work of all state bodies and public associations on prevention of administrative offenses, guide the activities of internal affairs bodies, commissions on children's issues and other bodies accountable to them, designed to combat administrative offenses.",
+      "rationale": "The cited provision assigns local executive authorities a coordination role over the work of state bodies and “public associations” for prevention of administrative offenses. Because the same instrument includes administrative offenses that constitute violence against women (e.g., domestic violence and sexual harassment), this operative coordination mandate constitutes an authorization/requirement to work with civil-society/public associations in prevention activities that encompass VAW-related offenses.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Органы исполнительной власти на местах, обеспечивая в соответствии с Конституцией Республики Узбекистан, а на территории Республики Каракалпакстан и с Конституцией Республики Каракалпакстан законность, правопорядок и безопасность граждан, координируют на своей территории работу всех государственных органов и общественных объединений по предупреждению административных правонарушений, руководят деятельностью органов внутренних дел, комиссий по вопросам детей и других подотчетных им органов, призванных вести борьбу с административными правонарушениями.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference regulation/sanctions concerning religious organizations and religious practices (e.g., violations of legislation on religious organizations, religious gatherings, religious marriage ceremonies), but none establish or require collaboration with religious or traditional leaders/organizations for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention “education” as a protected right in the definition of domestic violence and include provisions about educational activities and considering cases at the place of study, but they do not establish or require engagement/collaboration with education institutions for preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention international/foreign NGOs in the context of regulating their activities and define an “official” to include a person performing functions in an international organization, but they do not establish or require cooperation with international organizations on prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference mass media/Internet in the context of offenses (e.g., dissemination of certain materials or false information), but they do not establish or require engagement or collaboration with media actors for VAW prevention, awareness, or response.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "Yes",
+      "evidence": "Local executive authorities, ensuring in accordance with the Constitution of the Republic of Uzbekistan, and in the territory of the Republic of Karakalpakstan also with the Constitution of the Republic of Karakalpakstan, legality, law and order and security of citizens, coordinate in their territory the work of all state bodies and public associations on prevention of administrative offenses, guide the activities of internal affairs bodies, commissions on children's issues and other bodies accountable to them, designed to combat administrative offenses.",
+      "rationale": "The cited provision directs local executive authorities to coordinate the work of all state bodies and “public associations” on prevention of administrative offenses. Given that the same instrument includes VAW-related administrative offenses (e.g., domestic violence and sexual harassment), this creates an operative basis for collaboration with community/public associations in prevention activities that include VAW-related prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.6,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.6
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "Органы исполнительной власти на местах, обеспечивая в соответствии с Конституцией Республики Узбекистан, а на территории Республики Каракалпакстан и с Конституцией Республики Каракалпакстан законность, правопорядок и безопасность граждан, координируют на своей территории работу всех государственных органов и общественных объединений по предупреждению административных правонарушений, руководят деятельностью органов внутренних дел, комиссий по вопросам детей и других подотчетных им органов, призванных вести борьбу с административными правонарушениями.",
+      "evidence_original_aligned": true
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include procedural provisions involving enterprises/institutions (e.g., submissions to heads of enterprises to eliminate causes/conditions of administrative violations) and references to enterprises in victim-application procedures, but none establish or require engagement with businesses/private-sector actors specifically for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences discuss administrative offenses and procedures related to budgets, public funds, and local executive authorities’ coordination roles, but none explicitly identify local government budget as a funding/budget source for any measures.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference budgetary discipline, openness of the budget process, and state funds in specific contexts (e.g., elections), but do not explicitly state that the national government budget is a funding source for the policy/measures.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text mentions “international and foreign” organizations and foreign states in the context of regulating NGO activities and foreign funding, it does not indicate any international support, assistance, partnership, or donor funding for women’s protection/VAW measures or policy implementation.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences concern administrative liability provisions, public funds’ expenditure limits, and procedural/legal enforcement mechanisms, but do not specify any “other legal sources” as funding/budget sources for implementation or services.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not explicitly mention provincial/regional government budgets as a funding source; references to territorial authorities and local executive authorities relate to administrative roles and enforcement rather than identifying a provincial budget funding stream.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 12,
+    "resolved": 12,
+    "rate": 1.0
+  }
+}

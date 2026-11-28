@@ -292,17 +292,17 @@ CRIMESAGAINSTWOMEN
 
 Sec. 40121. Grants to combat violent crimes against women.
 
-# CHAPTER3—SAFETYFORWOMENINPUBLICTRANSITANDPUBLICPARKS
+# CHAPTER 3—SAFETY FOR WOMEN IN PUBLIC TRANSIT AND PUBLIC PARKS
 
 Sec. 40131. Grants for capital improvements to prevent crime in public transportation.
 
 Sec. 40132. Grants for capital improvements to prevent crime in national parks. Sec. 40133. Grants for capital improvements to prevent crime in public parks.
 
-# CHAPTER4—NEWEVIDENTIARYRULES
+# CHAPTER 4—NEW EVIDENTIARY RULES
 
 Sec. 40141. Sexual history in criminal and civil cases.
 
-# CHAPTER5—ASSISTANCETOVICTIMSOFSEXUALASSAULT
+# CHAPTER 5—ASSISTANCE TO VICTIMS OF SEXUAL ASSAULT
 
 Sec. 40151. Education and prevention grants to reduce sexual assaults against women.
 
@@ -320,41 +320,41 @@ Subtitle B—Safe Homes for Women
 
 Sec. 40201. Short title.
 
-# CHAPTER1—NATIONALDOMESTICVIOLENCEHOTLINE
+# CHAPTER 1—NATIONAL DOMESTIC VIOLENCE HOTLINE
 
 Sec. 40211. Grant for a national domestic violence hotline.
 
-# CHAPTER2—INTERSTATEENFORCEMENT
+# CHAPTER 2—INTERSTATE ENFORCEMENT
 
 Sec. 40221. Interstate enforcement.
 
-# CHAPTER3—ARRESTPOLICIESINDOMESTICVIOLENCECASES
+# CHAPTER 3—ARREST POLICIES IN DOMESTIC VIOLENCE CASES
 
 Sec. 40231. Encouraging arrest policies.
 
-# CHAPTER4—SHELTERGRANTS
+# CHAPTER 4—SHELTER GRANTS
 
 Sec. 40241. Grants for battered women's shelters.
 
-# CHAPTER5—YOUTHEDUCATION
+# CHAPTER 5—YOUTH EDUCATION
 
 Sec. 40251. Youth education and domestic violence.
 
-# CHAPTER6—COMMUNITYPROGRAMSONDOMESTICVIOLENCE
+# CHAPTER 6—COMMUNITY PROGRAMS ON DOMESTIC VIOLENCE
 
 Sec. 40261. Establishment of community programs on domestic violence.
 
-# CHAPTER7—FAMILYVIOLENCEPREVENTIONANDSERVICESACTAMENDMENTS
+# CHAPTER 7—FAMILY VIOLENCE PREVENTION AND SERVICES ACT AMENDMENTS
 
 Sec. 40271. Grantee reporting. Sec. 40272. Technical amendments.
 
 G:\COMP\103\103-322.XML
 
-# CHAPTER8—CONFIDENTIALITYFORABUSEDPERSONS
+# CHAPTER 8—CONFIDENTIALITY FOR ABUSED PERSONS
 
 Sec. 40281. Confidentiality of abused person's address.
 
-# CHAPTER9—DATAANDRESEARCH
+# CHAPTER 9—DATA AND RESEARCH
 
 Sec. 40291. Research agenda.
 
@@ -362,7 +362,7 @@ Sec. 40292. State databases.
 
 Sec. 40293. Number and cost of injuries.
 
-# CHAPTER10—RURALDOMESTICVIOLENCEANDCHILDABUSEENFORCEMENT
+# CHAPTER 10—RURAL DOMESTIC VIOLENCE AND CHILD ABUSE ENFORCEMENT
 
 Sec. 40295. Rural domestic violence and child abuse enforcement assistance. Subtitle C—Civil Rights for Women
 
@@ -378,9 +378,9 @@ Subtitle D—Equal Justice for Women in the Courts Act
 
 Sec. 40401. Short title.
 
-# CHAPTER1—EDUCATIONANDTRAININGFORJUDGESANDCOURTPERSONNELIN
+# CHAPTER 1—EDUCATION AND TRAINING FOR JUDGES AND COURT PERSONNEL IN
 
-STATECOURTS
+STATE COURTS
 
 Sec. 40411. Grants authorized.
 
@@ -390,9 +390,9 @@ Sec. 40413. Cooperation in developing programs in making grants under this title
 
 Sec. 40414. Authorization of appropriations.
 
-# CHAPTER2—EDUCATIONANDTRAININGFORJUDGESANDCOURTPERSONNELIN
+# CHAPTER 2—EDUCATION AND TRAINING FOR JUDGES AND COURT PERSONNEL IN
 
-FEDERALCOURTS
+FEDERAL COURTS
 
 Sec. 40421. Authorizations of circuit studies; education and training grants. Sec. 40422. Authorization of appropriations.
 
@@ -4093,9 +4093,7 @@ Grantees and subgrantees must document their compliance with the confidentiality
 PROTECTED.—In the event of the death of any victim whose confidentiality and privacy is required to be protected under this subsection, grantees and subgrantees may share personally identifying information or individual information that is collected about deceased victims being sought for a fatality review to the extent permitted by their jurisdiction's law and only if the following conditions are met:
 
 - (i) The underlying objectives of the fatality review are to prevent future deaths, enhance victim safety, and increase offender accountability. - (ii) The fatality review includes policies and protocols to protect identifying information, including iden- G:\COMP\103\103-322.XML tifying information about the victim's children, from further release outside the fatality review team. - (iii) The grantee or subgrantee makes a reasonable effort to get a release from the victim's personal representative (if one has been appointed) and from any surviving minor children or the guardian of such children (but not if the guardian is the abuser of the deceased parent), if the children are not capable of knowingly consenting. - (iv) The information released is limited to that which is necessary for the purposes of the fatality review. - (3) APPROVED ACTIVITIES.—In carrying out the activities under this title, grantees and subgrantees may collaborate with or provide information to Federal, State, local, tribal, and territorial public officials and agencies to develop and implement policies and develop and promote State, local, or tribal legislation or model codes designed to reduce or eliminate domestic violence, dating violence, sexual assault, and stalking if—
-    - (A) the confidentiality and privacy requirements of this title are maintained;I notice that the text provided between TARGET_START and TARGET_END is already in English, not Indonesian. However, following your instructions to output the English Markdown translation of the TARGET section, here it is:
-
-and
+    - (A) the confidentiality and privacy requirements of this title are maintained;and
     - (B) personally identifying information about adult, youth, and child victims of domestic violence, dating violence, sexual assault, and stalking is not requested or included in any such collaboration or information-sharing. - (4) NON-SUPPLANTATION.—Any Federal funds received under this title shall be used to supplement, not supplant, non- Federal funds that would otherwise be available for activities under this title. - (5) USE OF FUNDS.—Funds authorized and appropriated under this title may be used only for the specific purposes described in this title and shall remain available until expended. - (6) REPORTS.—An entity receiving a grant under this title shall submit to the disbursing agency a report detailing the activities undertaken with the grant funds, including and providing additional information as the agency shall require. - (7) EVALUATION.—Federal agencies disbursing funds under this title shall set aside up to 3 percent of such funds in order to conduct—
     - (A) evaluations of specific programs or projects funded by the disbursing agency under this title or related research; or
     - (B) evaluations of promising practices or problems emerging in the field or related research, in order to inform the agency or agencies as to which programs or projects are likely to be effective or responsive to needs in the field. Final reports of such evaluations shall be made available to the public via the agency's website. (8) NONEXCLUSIVITY.—Nothing in this title shall be construed to prohibit male victims of domestic violence, dating violence, sexual assault, and stalking from receiving benefits and services under this title. G:\COMP\103\103-322.XML
@@ -7121,9 +7119,6 @@ VICTIMS, AND INFORMANTS.
 
 SEC. 60018. DEATH PENALTY FOR MURDER OF FEDERAL WITNESSES.
 
-
-This excerpt sits under: Chapter 228 of title 18, United States Code, as added by this
-
 ## Section 1512(a)(2)(A) of title 18, United States Code, is amend-
 
 ed to read as follows:
@@ -7867,9 +7862,6 @@ G:\COMP\103\103-322.XML
 (2) by striking the period at the end of paragraph (21) and inserting ''; and''; and
 
 (3) by adding at the end the following new paragraph: ''(22) programs for the prosecution of driving while intoxicated charges and the enforcement of other laws relating to alcohol use and the operation of motor vehicles.''.
-
-
-This excerpt sits under: TITLE IX—DRUG CONTROL
 
 # TITLE XI—FIREARMS
 
@@ -9261,9 +9253,6 @@ G:\COMP\103\103-322.XML
 ''(c) SUBSEQUENT OFFENSE.—A person who violates section 401(a)(1) or section 416 by distributing or possessing with intent to distribute a controlled substance in or on, or within 1,000 feet of, a truck stop or a safety rest area after a prior conviction or convictions under subsection (a) have become final is subject to— ''(1) 3 times the maximum punishment authorized by section 401(b); and
 
 ''(2) 3 times any term of supervised release authorized by
-
-
-This excerpt sits under: TITLE XVII—CRIMES AGAINST
 
 ## section 401(b) for a first offense.''.
 
@@ -12160,9 +12149,6 @@ areas administered in connection with that system, and for other purposes'', app
 
 SEC. 320901. WIRETAPS.
 
-
-This excerpt sits under: title 18, United States Code; or
-
 ## Section 2511(1) of title 18, United States Code, is amended—
 
 (1) by striking ''or'' at the end of paragraph (c);
@@ -12387,6 +12373,9 @@ Drug Enforcement Administration;''.
 
 SEC. 320912. DEFINITION OF LIVESTOCK.
 
+
+This excerpt sits under: title 18, United States Code, is amended by adding at the end
+
 ## Section 2311 of title 18, United States Code, is amended by in-
 
 serting after the second paragraph relating to the definition of ''cattle'' the following new paragraph: '' 'livestock' means any domestic animals raised for home use, consumption, or profit, such as horses, pigs, llamas, goats, fowl, sheep, buffalo, and cattle, or the carcasses thereof.''.
@@ -12501,6 +12490,9 @@ G:\COMP\103\103-322.XML
 
 SEC. 320923. FINANCIAL INSTITUTION FRAUD.
 
+
+This excerpt sits under: title 18, United States Code, is amended by adding at the end
+
 ## Section 528 of Public Law 101–509, approved November 5,
 
 1990, is amended by striking ''with the authority of the Resolution Trust Corporation or its successor'' at the end of subsection (b)(2) and inserting ''on December 31, 2004''.
@@ -12520,9 +12512,6 @@ Subsection (b)(1) of the first section of the Hate Crime Statistics Act (28 U.S.
 SEC. 320927. EXEMPTION FROM BRADY BACKGROUND CHECK RE-
 
 QUIREMENT OF RETURN OF HANDGUN TO OWNER.
-
-
-This excerpt sits under: title 18, United States Code, is amended by adding at the end
 
 ## Section 922(s)(1) of title 18, United States Code, is amended in
 
@@ -12993,6 +12982,9 @@ U.S.C.
 #### §3142''.
 
 SEC. 330004. REPEAL OF OBSOLETE PROVISIONS IN TITLE 18.
+
+
+This excerpt sits under: TITLE XXXIII—TECHNICAL
 
 # Title 18, United States Code, is amended—
 
