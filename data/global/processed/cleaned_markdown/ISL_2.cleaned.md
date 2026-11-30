@@ -40,9 +40,7 @@ Falli refsinæmi verknaðar niður af öðrum ástæðum en síðast var getið,
 
 [2. гр. а.
 
-Viðurlögum þeim við brotum, sem um getur í VII. kafla laga þessara, verður ekki beitt, nema um þau hafi verið mælt í heimildum þeim, er greinir í 1. gr., á þeim tíma, er brot var framið, og skal gæta meginreglna 2.
-
-#### gr. við ákvörðun þeirra.] 1)
+Viðurlögum þeim við brotum, sem um getur í VII. kafla laga þessara, verður ekki beitt, nema um þau hafi verið mælt í heimildum þeim, er greinir í 1. gr., á þeim tíma, er brot var framið, og skal gæta meginreglna 2. gr. við ákvörðun þeirra.] 1)
 
 1) L. 31/1961.
 

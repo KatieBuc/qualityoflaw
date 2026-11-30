@@ -1,0 +1,945 @@
+{
+  "policy_file": "LVA_2.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T14:47:25.886896+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences establish a civil procedure framework for “temporary protection against violence” in certain close/family/intimate relationships, but they do not explicitly mention or define “domestic violence,” “family violence,” “household violence,” or “intimate partner violence” as such. Under the coding rules, general references to violence are insufficient without an explicit domestic/family/household/intimate-partner term or equivalent.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "(1) If a person is subjected to any physical, sexual, psychological or economic violence that occurs between former or current spouses or other mutually related persons regardless of whether the offender lives or has lived in one household with the injured person, the court or judge, following a reasoned application by the person or an application submitted through police intermediation, may adopt a decision on temporary protection against violence.",
+      "rationale": "The text explicitly includes “sexual” violence as a covered form of violence in the operative grounds for granting temporary protection against violence, creating a legal protection remedy in relevant relationship contexts.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pret personu ir vērsta jebkāda fiziska, seksuāla, psiholoģiska vai ekonomiska vardarbība, kas notiek starp bijušajiem vai esošajiem laulātajiem vai citām savstarpēji saistītām personām neatkarīgi no tā, vai aizskārējs dzīvo vai ir dzīvojis vienā mājsaimniecībā ar aizskarto personu, tiesa vai tiesnesis pēc personas motivēta pieteikuma vai pieteikuma, kas iesniegts ar policijas starpniecību, var pieņemt lēmumu par pagaidu aizsardzību pret vardarbību.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "(1) If a person is subjected to any physical, sexual, psychological or economic violence that occurs between former or current spouses or other mutually related persons regardless of whether the offender lives or has lived in one household with the injured person, the court or judge, following a reasoned application by the person or an application submitted through police intermediation, may adopt a decision on temporary protection against violence.",
+      "rationale": "The operative grounds for temporary protection against violence explicitly include “physical” violence as a covered form, linking it to a court-ordered protection mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pret personu ir vērsta jebkāda fiziska, seksuāla, psiholoģiska vai ekonomiska vardarbība, kas notiek starp bijušajiem vai esošajiem laulātajiem vai citām savstarpēji saistītām personām neatkarīgi no tā, vai aizskārējs dzīvo vai ir dzīvojis vienā mājsaimniecībā ar aizskarto personu, tiesa vai tiesnesis pēc personas motivēta pieteikuma vai pieteikuma, kas iesniegts ar policijas starpniecību, var pieņemt lēmumu par pagaidu aizsardzību pret vardarbību.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "(1) If a person is subjected to any physical, sexual, psychological or economic violence that occurs between former or current spouses or other mutually related persons regardless of whether the offender lives or has lived in one household with the injured person, the court or judge, following a reasoned application by the person or an application submitted through police intermediation, may adopt a decision on temporary protection against violence.\n(2) The first paragraph of this Article also applies in cases where a person is subjected to coercive control — such action or set of actions that includes assault, sexual coercion, threats, humiliation, intimidation or other violent actions, the purpose of which is to harm, punish or intimidate the injured person.",
+      "rationale": "The operative grounds for temporary protection against violence explicitly include “psychological” violence, and the text further defines coercive control (including threats, humiliation, intimidation and other violent actions) as within scope, supporting substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pret personu ir vērsta jebkāda fiziska, seksuāla, psiholoģiska vai ekonomiska vardarbība, kas notiek starp bijušajiem vai esošajiem laulātajiem vai citām savstarpēji saistītām personām neatkarīgi no tā, vai aizskārējs dzīvo vai ir dzīvojis vienā mājsaimniecībā ar aizskarto personu, tiesa vai tiesnesis pēc personas motivēta pieteikuma vai pieteikuma, kas iesniegts ar policijas starpniecību, var pieņemt lēmumu par pagaidu aizsardzību pret vardarbību.\n\n(2) Šā panta pirmā daļa piemērojama arī gadījumos, ja pret personu ir vērsta vardarbīga kontrole — tāda darbība vai darbību kopums, kas ietver aizskaršanu, seksuālu piespiešanu, draudus, pazemošanu, iebiedēšanu vai citas vardarbīgas darbības, kuru mērķis ir kaitēt, sodīt vai iebiedēt aizskarto personu.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "(1) If a person is subjected to any physical, sexual, psychological or economic violence that occurs between former or current spouses or other mutually related persons regardless of whether the offender lives or has lived in one household with the injured person, the court or judge, following a reasoned application by the person or an application submitted through police intermediation, may adopt a decision on temporary protection against violence.",
+      "rationale": "The operative grounds for temporary protection against violence explicitly include “economic” violence as a covered form, tying it to a legal protection remedy (court decision on temporary protection).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pret personu ir vērsta jebkāda fiziska, seksuāla, psiholoģiska vai ekonomiska vardarbība, kas notiek starp bijušajiem vai esošajiem laulātajiem vai citām savstarpēji saistītām personām neatkarīgi no tā, vai aizskārējs dzīvo vai ir dzīvojis vienā mājsaimniecībā ar aizskarto personu, tiesa vai tiesnesis pēc personas motivēta pieteikuma vai pieteikuma, kas iesniegts ar policijas starpniecību, var pieņemt lēmumu par pagaidu aizsardzību pret vardarbību.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are from the Civil Procedure Law and address temporary protection against violence, divorce procedure, and other civil procedural matters. None of the candidate sentences mention or regulate harmful practices such as child/early marriage, FGM/C, honour crimes, or female infanticide, nor do they include prevention/protection measures specifically tied to those practices.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided excerpts, the text discusses temporary protection against violence and procedural rules, but does not mention femicide/feminicide, gender-motivated killing of women, or any equivalent term, nor any specific prevention/monitoring mechanisms for such killings.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention human trafficking/trafficking in persons or trafficking victims, and do not define, prohibit, criminalise, or provide trafficking-specific protection or services. The text focuses on civil procedure and temporary protection against violence without a trafficking nexus.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts include references to sexual violence/coercion in the context of temporary protection against violence, they do not mention sexual exploitation or sexual slavery (or equivalent concepts such as exploitation for sexual purposes, forced prostitution, or sexual exploitation for gain). The coding rules require a clear sexual-exploitation nexus, which is absent here.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes references to electronic communication with courts, online systems, email addresses, and use of personal data, but these are procedural/administrative and do not recognise or regulate technology-facilitated violence (e.g., cyber harassment, cyberbullying, online sexual exploitation) as a form of violence or prohibited conduct.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(3) The court or judge shall warn the respondent in the decision on temporary protection against violence that the police will carry out control of the execution of the decision and, if the decision is not executed voluntarily, the respondent will be liable in accordance with the Criminal Law.\n(1) The court or judge, upon receiving from the violent behavior reduction service provider a certificate that the respondent has not completed a social rehabilitation course for the reduction of violent behavior within one year, shall send this certificate and the decision imposing on the respondent the obligation to complete the said course to the State Police for execution control to the electronic mail address indicated by it and also to the structural unit of the State Police according to the claimant's place of residence, so that it may decide the question of initiating criminal proceedings against the respondent for malicious non-compliance with a decision on protection against violence.",
+      "rationale": "The candidate sentences explicitly warn that non-execution of a temporary protection against violence decision triggers liability under the Criminal Law and contemplate initiating criminal proceedings for malicious non-compliance with a protection decision. This establishes a criminal consequence linked to violence-related protection measures, though it does not define a specific VAW offence with a specified penalty in these excerpts.",
+      "coverage": "Referenced only",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(3) Tiesa vai tiesnesis lēmumā par pagaidu aizsardzību pret vardarbību brīdina atbildētāju, ka policija veiks lēmuma izpildes kontroli un, ja lēmums netiks pildīts labprātīgi, atbildētājs būs atbildīgs saskaņā ar Krimināllikumu.\n\n(41) Tiesa vai tiesnesis lēmumā par pagaidu aizsardzības pret vardarbību līdzekļa — pienākums atbildētājam apgūt sociālās rehabilitācijas kursu vardarbīgas uzvedības mazināšanai — noteikšanu norāda: 1) vardarbīgas uzvedības mazināšanas pakalpojuma sniedzēja kontaktinformāciju un atbildētāja pienākumu 10 dienu laikā no lēmuma saņemšanas dienas sazināties ar vardarbīgas uzvedības mazināšanas pakalpojuma sniedzēju; 2) atbildētāja pienākumu gada laikā no lēmuma saņemšanas dienas apgūt sociālās rehabilitācijas kursu vardarbīgas uzvedības mazināšanai un brīdinājumu atbildētājam, ka tad, ja gada laikā šis kurss netiks apgūts, viņš būs atbildīgs saskaņā ar Krimināllikumu; 3) atbildētāja pienākumu līdz sociālās rehabilitācijas kursa vardarbīgas uzvedības mazināšanai pabeigšanai daļēji segt šā kursa izmaksas 10 procentu apmērā, ja atbildētājs sācis šo kursu apgūt sešu mēnešu laikā no lēmuma saņemšanas dienas, un pilnā apmērā, ja atbildētājs sācis kursu apgūt pēc sešiem mēnešiem no lēmuma saņemšanas dienas, kā arī to, ka tad, ja atbildētājs šīs izmaksas nesegs labprātīgi, tās tiks piedzītas šajā likumā noteiktajā kārtībā;",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "(1) If a person is subjected to any physical, sexual, psychological or economic violence that occurs between former or current spouses or other mutually related persons regardless of whether the offender lives or has lived in one household with the injured person, the court or judge, following a reasoned application by the person or an application submitted through police intermediation, may adopt a decision on temporary protection against violence.\nAn application for temporary protection against violence may be submitted by spouses or former spouses; persons between whom there exist parent-child relationships, there exist or have existed guardianship or other out-of-family care relationships; persons between whom there exist relationships of kinship or affinity; persons who live or have lived in one household; persons who have or are expecting a common child, regardless of whether these persons have ever been married or have ever lived together; persons between whom there exist or have existed close personal or intimate relationships.\n(7) When granting an application for temporary protection against violence before bringing a claim, the court or judge shall set a time limit for the claimant to submit a statement of claim to the court, not longer than one year, but, when imposing the temporary protection against violence measures mentioned in points 1 and 2 of the first paragraph of Article 250.47 of this Law on the respondent who permanently resides in the dwelling together with the claimant — not longer than 30 days.\n(3) The court or judge shall warn the respondent in the decision on temporary protection against violence that the police will carry out control of the execution of the decision and, if the decision is not executed voluntarily, the respondent will be liable in accordance with the Criminal Law.",
+      "rationale": "The text provides a temporary protection against violence mechanism: it identifies who may submit an application (specified categories of persons), the issuing authority (court or judge), includes duration/time-limit elements (e.g., time limit to file a claim and maximum periods), and specifies consequences for non-compliance via liability under the Criminal Law.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pret personu ir vērsta jebkāda fiziska, seksuāla, psiholoģiska vai ekonomiska vardarbība, kas notiek starp bijušajiem vai esošajiem laulātajiem vai citām savstarpēji saistītām personām neatkarīgi no tā, vai aizskārējs dzīvo vai ir dzīvojis vienā mājsaimniecībā ar aizskarto personu, tiesa vai tiesnesis pēc personas motivēta pieteikuma vai pieteikuma, kas iesniegts ar policijas starpniecību, var pieņemt lēmumu par pagaidu aizsardzību pret vardarbību.\n\nPieteikumu par pagaidu aizsardzību pret vardarbību var iesniegt laulātie vai bijušie laulātie; personas, starp kurām pastāv bērnu un vecāku attiecības, pastāv vai ir pastāvējušas aizbildnības vai citas ārpusģimenes aprūpes attiecības; personas, starp kurām pastāv radniecības vai svainības attiecības; personas, kas dzīvo vai dzīvojušas vienā mājsaimniecībā; personas, kurām ir vai ir gaidāms kopīgs bērns, neatkarīgi no tā, vai šīs personas kādreiz bijušas laulībā vai kādreiz dzīvojušas kopā; personas, starp kurām pastāv vai ir pastāvējušas tuvas personiskās vai intīmas attiecības.\n\n(7) Apmierinot pieteikumu par pagaidu aizsardzību pret vardarbību pirms prasības celšanas, tiesa vai tiesnesis nosaka prasītājam termiņu prasības pieteikuma iesniegšanai tiesā, ne ilgāku par vienu gadu, bet, nosakot pagaidu aizsardzības pret vardarbību līdzekļus, kas minēti šā likuma 250.47 panta pirmās daļas 1. un 2.punktā, atbildētājam, kas pastāvīgi dzīvo mājoklī kopā ar prasītāju, — ne ilgāku par 30 dienām.\n\n(3) Tiesa vai tiesnesis lēmumā par pagaidu aizsardzību pret vardarbību brīdina atbildētāju, ka policija veiks lēmuma izpildes kontroli un, ja lēmums netiks pildīts labprātīgi, atbildētājs būs atbildīgs saskaņā ar Krimināllikumu.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages mention the State Police receiving decisions for execution control and a structural unit of the State Police by claimant residence, but they do not designate or mandate a specialised police unit/desk/division with a defined VAW victim-handling mandate.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "(1) An application for temporary protection against violence shall be decided by the court or judge no later than the next day after receipt of the application if it is not necessary to request additional evidence or delay could cause substantial infringement of the claimant's rights.\nThe court or judge shall decide the said application without prior notice to the parties to the case.",
+      "rationale": "The framework establishes an expedited/special judicial procedure for temporary protection against violence applications, requiring decision no later than the next day in urgent cases and allowing decisions without prior notice to parties. This constitutes a specialised/expedited judicial mechanism for violence-related protection matters.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Pieteikumu par pagaidu aizsardzību pret vardarbību tiesa vai tiesnesis izlemj ne vēlāk kā nākamajā dienā pēc pieteikuma saņemšanas, ja nav nepieciešams pieprasīt papildu pierādījumus vai kavēšanās varētu radīt būtisku prasītāja tiesību aizskārumu.\n\nMinēto pieteikumu tiesa vai tiesnesis izlemj, iepriekš par to nepaziņojot lietas dalībniekiem.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences concern civil temporary protection against violence and related procedures, and while they reference sexual violence in the grounds for protection, they do not contain any operative provision expressly criminalising marital rape or removing a spousal exemption for sexual offences. Under the coding rules, marital rape cannot be inferred from general references to sexual violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe court-ordered temporary protection measures and procedural steps (e.g., police intermediation, notification to police/social services), but they do not establish a formal inter-agency coordination mechanism, committee, task force, network, or designated coordinating body for implementing violence against women prevention/protection/response. Mentions of sending decisions to other bodies are case-processing notifications rather than an institutional coordination mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences concern temporary protection orders, communication/notification of decisions, and use/protection of personal data, but they do not mandate or assign responsibility for collecting, recording, monitoring, reporting, managing, exchanging, or maintaining data/information systems on violence against women, victims, or cases. References to sending documents or making decisions available in an online system relate to service of court documents, not a VAW data collection/monitoring system.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention gender mainstreaming or establish any gender mainstreaming mechanism (e.g., focal points, working groups, integration into planning/budgeting) for women’s protection or violence against women policies/programs. The text is procedural and does not address gender mainstreaming as an institutional implementation approach.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on civil procedure for temporary protection against violence and on a respondent’s obligation to complete a social rehabilitation course for reduction of violent behavior. They do not mandate or provide for training, technical guidance, or capacity building for government officials, implementing agencies, or service providers responsible for implementing violence against women policy. References to a “course” are directed at the respondent (perpetrator) rather than implementing personnel, which is excluded by the coding rules.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe procedures for temporary protection against violence (applications, decisions, notification, execution control) and related court processes. They do not establish any monitoring and evaluation mechanism, reporting requirement, indicator framework, or designated body for assessing implementation of violence against women policy or service delivery, nor do they even generally state that implementation shall be monitored and evaluated.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions on court costs, enforcement costs, and a respondent’s obligation to cover costs of a violent behavior reduction course, as well as some instances where certain procedural costs are covered from state funds. However, none of these create a binding requirement to allocate national budget funding for implementing violence against women response services or prevention initiatives. The references to state funds relate to procedural/court or enforcement cost coverage rather than funding VAW implementation or services as such.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern civil-procedure measures for temporary protection against violence (court orders, police intermediation, notifications to police/social service, and perpetrator rehabilitation course administration). None of the candidate sentences establish, mandate, or recognise an integrated/one-stop/multidisciplinary service mechanism coordinating multiple victim services for women survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "(1) If, before bringing a claim, the police has adopted a decision that imposes an obligation on a prospective respondent who poses threats to leave the dwelling, not to return and not to remain therein or in its vicinity, or prohibits a prospective respondent from contacting a prospective claimant (a police decision on separation), the police, following a prospective claimant's request, sends to the court a copy of the police decision, the prospective claimant's application indicating that the prospective claimant wishes the court to examine the question of temporary protection against violence, as well as other information that is at the police's disposal and relates to the question of temporary protection against violence.",
+      "rationale": "The framework provides an operative mechanism through which a prospective claimant can seek protection via police intermediation: when police adopt a separation decision, they forward the claimant’s request/application and related information to the court for temporary protection against violence. This constitutes a formal help-seeking/reporting pathway (though not a hotline).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Ja pirms prasības celšanas policija ir pieņēmusi lēmumu, kas uzliek par pienākumu iespējamam atbildētājam, kurš rada draudus, atstāt mājokli, neatgriezties un neuzturēties tajā vai tā tuvumā vai aizliedz iespējamam atbildētājam kontaktēties ar iespējamo prasītāju (policijas lēmums par nošķiršanu), policija pēc iespējamā prasītāja lūguma nosūta tiesai policijas lēmuma norakstu, iespējamā prasītāja pieteikumu, kurā norādīts, ka iespējamais prasītājs vēlas, lai tiesa izskatītu jautājumu par pagaidu aizsardzību pret vardarbību, kā arī citu informāciju, kas ir policijas rīcībā un attiecas uz jautājumu par pagaidu aizsardzību pret vardarbību.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address protective orders such as requiring the respondent to leave the claimant’s dwelling and prohibitions on contact/approach. They do not establish or require shelters, safe houses, crisis accommodation, relocation, or any accommodation-based protection service for victims/survivors.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references legal assistance and state-provided legal aid in general procedural contexts (e.g., representation formalities, litigation cost reimbursement), none of the candidate sentences provide an entitlement to legal aid/assistance specifically for women victims/survivors of violence or identify victims of violence as eligible for such assistance.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require any medical examination, treatment, forensic services, or other health-sector response linked to victims/survivors of violence. References to “items necessary for health care” relate to the respondent retrieving personal items after being ordered to leave a dwelling, not to victim medical services.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences focus on civil procedure measures for temporary protection against violence and include references to psychological/psychiatric expert examinations and a psychologist’s possible participation in child handover enforcement, but they do not establish psychosocial/psychological counselling or trauma-support services for women victims/survivors of violence as a victim assistance service or referral mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention any religious or spiritual counselling, pastoral care, chaplaincy, faith-based guidance, or assignment of religious institutions/personnel to support victims/survivors of violence. The only religion-related reference concerns ‘places of worship and ritual objects’ in an annex about property exempt from enforcement, which is unrelated to counselling or victim support.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved provisions address temporary protection measures and procedural aspects (including sending decisions to social services), but they do not establish longer-term recovery/rehabilitation/reintegration support services for victims/survivors. The only explicit ‘social rehabilitation course’ is for the respondent (perpetrator) to reduce violent behavior, not for victim recovery.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Obligation for the respondent to complete a social rehabilitation course for the reduction of violent behavior\n(1) An obligation for the respondent to complete a social rehabilitation course for the reduction of violent behavior is an obligation imposed by a court or judge's decision for the respondent to complete this course in order to prevent or reduce further risks of violence.",
+      "rationale": "The text explicitly provides for an obligation imposed by a court/judge for the respondent to complete a ‘social rehabilitation course for the reduction of violent behavior’ to prevent or reduce further risks of violence, which constitutes a perpetrator-focused behaviour-change/rehabilitation programme within the protection-order framework.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Pienākums atbildētājam apgūt sociālās rehabilitācijas kursu vardarbīgas uzvedības mazināšanai\n\n(1) Pienākums atbildētājam apgūt sociālās rehabilitācijas kursu vardarbīgas uzvedības mazināšanai ir ar tiesas vai tiesneša lēmumu noteikts pienākums atbildētājam apgūt šo kursu, lai novērstu vai mazinātu turpmākus vardarbības riskus.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on civil-procedure measures for temporary protection against violence (e.g., prohibitions on contact, use of personal data) and an obligation for a respondent to complete a social rehabilitation course to reduce violent behavior. None of the candidate sentences establish public information, awareness-raising, communication, or education activities directed at violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are procedural and protective measures related to temporary protection against violence and general civil procedure provisions (e.g., equality of parties in proceedings). They do not require or provide information/education/awareness activities about gender equality or women’s rights, nor do they link any such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts describe legal procedures and protective orders (temporary protection against violence) and related notifications between institutions/parties, but they do not provide for dissemination, public education, or awareness-raising about laws/policies/legal protections concerning violence against women as a prevention activity.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not identify education systems, curricula, educational institutions, or improvements in education quality as measures to prevent violence against women. References to “education” appear only in unrelated procedural contexts (e.g., information about a child’s education in custody-related proceedings), not as VAW-prevention education programming.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include prevention activities that specifically engage men or boys to prevent violence against women (e.g., programmes targeting men/boys, gender-norm change, positive masculinity). The only potentially related content concerns respondent rehabilitation to reduce violent behavior, which is not framed as engaging men/boys as a primary prevention strategy and is not specific to men/boys.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are largely metadata and procedural provisions on temporary protection against violence, participation of institutions (e.g., social services, orphan’s court, prosecutor), and evidence-gathering. None of the candidate sentences explicitly mention civil society organisations or NGOs, nor establish/require/authorise collaboration with them in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, there is no mention of religious organisations/leaders or traditional/cultural/community leaders, and no operative provision establishing collaboration with such actors in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern civil procedure and temporary protection against violence, including involvement of social services and orphan’s courts. While one provision references “education” in the context of information an orphan’s court may provide (e.g., child’s health care and education), this does not establish or require engagement/collaboration with education institutions for VAW prevention or response, nor identify schools/universities as partners.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address international cooperation mechanisms in civil procedure (e.g., evidence-gathering and communication with foreign courts/authorities, application of Hague Conventions/EU regulations). They do not establish collaboration with international organisations specifically concerning violence against women, and references to international treaties/standards are not, by themselves, VAW-specific collaboration mechanisms.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are largely procedural provisions on temporary protection against violence and court procedure. While one sentence mentions “representatives of the mass media” having preferential rights to be present at trial, this concerns courtroom access and recording permissions, not engagement/collaboration with media organisations for prevention of or response to violence against women. No operative provision establishes or requires cooperation with media actors for VAW prevention, awareness, or victim protection/response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe judicial procedures for temporary protection against violence, including who may apply, evidence, notification, and involvement of institutions like police, social services, and orphan’s courts. They do not establish community/public participation mechanisms (e.g., community mobilisation, community organisations as partners, public engagement programmes) for preventing or responding to violence against women. References to “other natural or legal persons” as potential sources of evidence/opinions are generic and not a community engagement framework.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on civil procedure and temporary protection against violence. They do not identify employers, businesses, or private-sector actors as partners in VAW prevention/response, nor do they establish any private-sector participation mechanism. Mentions of “legal persons” are generic procedural references (e.g., parties to proceedings) and not VAW-related private-sector engagement.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss costs covered by the state budget/state funds and various court/enforcement cost rules, but do not identify local/municipal government budgets as a funding source. References to municipalities relate to requesting tax-debt information, not budget funding.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "(1) The expenses incurred in executing a foreign request for service of documents shall be covered from the state budget, except in the case provided for in paragraph 2 of this Article.\n(3) In cases where the creditor is exempted from payment of judgment enforcement costs, the sworn bailiff shall be paid compensation from state budget funds to cover the costs associated with the performance of enforcement actions.",
+      "rationale": "The text explicitly states that certain expenses are covered from the state budget and that compensation to bailiffs is paid from state budget funds, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Izdevumus, kas radušies, izpildot ārvalsts dokumentu izsniegšanas lūgumu, sedz no valsts budžeta līdzekļiem, izņemot šā panta otrajā daļā paredzēto gadījumu.\n\n(3) Gadījumos, kad piedzinējs ir atbrīvots no sprieduma izpildes izdevumu samaksas, zvērinātam tiesu izpildītājam no valsts budžeta līdzekļiem tiek izmaksāta kompensācija ar izpildu darbību veikšanu saistīto izdevumu segšanai.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references international cooperation mechanisms (e.g., Hague Convention, foreign authorities) and cost-recovery from foreign competent authorities, it does not indicate international donor/assistance/support for women’s protection/VAW measures or related programming; the international references are procedural/judicial cooperation rather than support for VAW services.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages describe funding from state budget/state funds and cost allocation among parties (creditor/debtor) and potential recovery from foreign authorities, but do not specify an additional distinct funding/budget source category that would qualify as “other legal sources” (beyond state budget or private party payments).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to state budget coverage and various procedural costs, but do not mention any provincial/regional government budget as a funding source.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2,
+    "03_Institutional_mechanisms.txt": 2,
+    "04_Specialised_Support_Services.txt": 2,
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 10,
+    "resolved": 10,
+    "rate": 1.0
+  }
+}

@@ -1,0 +1,959 @@
+{
+  "policy_file": "JPN_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T14:59:39.942029+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "In this Act, \"violence from spouses\" means physical violence from a spouse (meaning unlawful attacks on the body that cause harm to life or body; the same shall apply hereinafter) or verbal or behavioral acts equivalent thereto that have harmful effects on the mind and body (hereinafter referred to collectively as \"physical violence, etc.\" in this paragraph and Article 28-2), and in cases where a person who has been subjected to physical violence, etc. from a spouse subsequently divorces or the marriage is annulled, it shall include physical violence, etc. continuously received from the person who was the spouse.\nWhen a victim (limited to a person who has been subjected to physical violence from a spouse or threats against life, etc. (meaning threats made by notifying that harm will be inflicted on the victim's life or body; the same shall apply in this Chapter); the same shall apply in this Chapter) is a person who has been subjected to physical violence from a spouse and there is a great risk that the victim's life or body will suffer serious harm from further physical violence from the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to physical violence from the spouse, physical violence continuously received from the person who was the spouse; the same shall apply in item 2 of paragraph 1 of Article 12), or when the victim is a person who has been subjected to threats against life, etc. from a spouse and there is a great risk that the victim's life or body will suffer serious harm from physical violence received from the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to threats against life, etc. from the spouse, physical violence continuously received from the person who was the spouse; the same shall apply in the same item), the court shall, upon application by the victim, order the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to physical violence or threats against life, etc. from the spouse, the person who was the spouse; the same shall apply in this Article, items 3 and 4 of the same paragraph, and paragraph 1 of Article 18) the matters set forth in the following items in order to prevent harm to the victim's life or body; provided, however, that the matters set forth in item 2 shall be limited to cases where the victim and the spouse share a common residence at the time of application:",
+      "rationale": "The framework contains operative provisions defining and regulating violence by a spouse (including de facto spouses) and provides court-issued protection orders for victims of spousal violence, which constitutes substantive legal coverage of domestic/intimate-partner violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "この法律において「配偶者からの暴力」とは、配偶者からの身体に対する暴力（身体に対する不法な攻撃であって生命又は身体に危害を及ぼすものをいう。 以下同じ。 ）又はこれに準ずる心身に有害な影響を及ぼす言動（以下この項及び第二十八条の二において「身体に対する暴力等」と総称する。 ）をいい、配偶者からの身体に対する暴力等を受けた後に、その者が離婚をし、又はその婚姻が取り消された場合にあっては、当該配偶者であった者から引き続き受ける身体に対する暴力等を含むものとする。\n\n）が、配偶者からの身体に対する暴力を受けた者である場合に あっては配偶者からの更なる身体に対する暴力（配偶者からの身体に対する暴力を受けた後 に、被害者が離婚をし、又はその婚姻が取り消された場合にあっては、当該配偶者であった者 から引き続き受ける身体に対する暴力。 第十二条第一項第二号において同じ。 ）により、配偶者 からの生命等に対する脅迫を受けた者である場合にあっては配偶者から受ける身体に対する暴 力（配偶者からの生命等に対する脅迫を受けた後に、被害者が離婚をし、又はその婚姻が取り 消された場合にあっては、当該配偶者であった者から引き続き受ける身体に対する暴力。 同号 において同じ。",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on spousal violence defined as physical violence and equivalent verbal/behavioral acts, and on protection orders and services; they do not define, prohibit, criminalize, or otherwise classify sexual violence/assault/rape/sexual harassment as a covered form of violence with legal or service consequences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "In this Act, \"violence from spouses\" means physical violence from a spouse (meaning unlawful attacks on the body that cause harm to life or body; the same shall apply hereinafter) or verbal or behavioral acts equivalent thereto that have harmful effects on the mind and body (hereinafter referred to collectively as \"physical violence, etc.\" in this paragraph and Article 28-2), and in cases where a person who has been subjected to physical violence, etc. from a spouse subsequently divorces or the marriage is annulled, it shall include physical violence, etc. continuously received from the person who was the spouse.",
+      "rationale": "The framework’s operative definition of \"violence from spouses\" explicitly includes physical violence and defines it as unlawful attacks on the body causing harm to life or body, establishing substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "この法律において「配偶者からの暴力」とは、配偶者からの身体に対する暴力（身体に対する不法な攻撃であって生命又は身体に危害を及ぼすものをいう。 以下同じ。 ）又はこれに準ずる心身に有害な影響を及ぼす言動（以下この項及び第二十八条の二において「身体に対する暴力等」と総称する。 ）をいい、配偶者からの身体に対する暴力等を受けた後に、その者が離婚をし、又はその婚姻が取り消された場合にあっては、当該配偶者であった者から引き続き受ける身体に対する暴力等を含むものとする。",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "In this Act, \"violence from spouses\" means physical violence from a spouse (meaning unlawful attacks on the body that cause harm to life or body; the same shall apply hereinafter) or verbal or behavioral acts equivalent thereto that have harmful effects on the mind and body (hereinafter referred to collectively as \"physical violence, etc.\" in this paragraph and Article 28-2), and in cases where a person who has been subjected to physical violence, etc. from a spouse subsequently divorces or the marriage is annulled, it shall include physical violence, etc. continuously received from the person who was the spouse.",
+      "rationale": "The operative definition of \"violence from spouses\" includes not only physical violence but also verbal or behavioral acts equivalent thereto that have harmful effects on the mind and body, which substantively covers psychological/emotional harm within the legal definition of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "この法律において「配偶者からの暴力」とは、配偶者からの身体に対する暴力（身体に対する不法な攻撃であって生命又は身体に危害を及ぼすものをいう。 以下同じ。 ）又はこれに準ずる心身に有害な影響を及ぼす言動（以下この項及び第二十八条の二において「身体に対する暴力等」と総称する。 ）をいい、配偶者からの身体に対する暴力等を受けた後に、その者が離婚をし、又はその婚姻が取り消された場合にあっては、当該配偶者であった者から引き続き受ける身体に対する暴力等を含むものとする。",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention women’s difficulty achieving economic independence in the preamble and include services supporting independent living (employment/housing/support systems), but they do not define or identify economic abuse/exploitation/neglect (e.g., deprivation of resources, financial control) as a form of violence or abuse with legal consequences.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions early/child marriage, FGM/C, honour crimes, female infanticide, or any comparable harmful practice, nor any operative prevention/protection measures specific to such practices.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide, gender-motivated killing of women, or any related aggravating factor, registry, or prevention/monitoring mechanism specific to lethal violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address spousal violence and victim protection mechanisms but contain no mention of trafficking in persons, trafficking-related exploitation, or trafficking victims as a protected group.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not refer to sexual exploitation, sexual slavery, forced prostitution, or exploitation for sexual purposes; references to “sexual shame” appear only as a type of harassing act in protection-order conditions and do not establish sexual exploitation/slavery coverage.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the protection-order provisions list repeated calls, faxes, and emails as prohibited acts, the text does not recognize or define technology-facilitated violence (e.g., cyber harassment/online abuse) as such; the references function as contact/harassment modalities within spousal-violence orders rather than a distinct technology-facilitated violence framework.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Article 29 A person who violates a protection order (including those pursuant to the provisions of Article 10, paragraphs 1 through 4 as applied with replacement in the preceding Article; the same shall apply in the following Article) shall be punished by imprisonment with work for not more than one year or a fine of not more than one million yen.",
+      "rationale": "The framework includes a penal provision establishing imprisonment or a fine for violating a protection order, which is a legal mechanism addressing spousal violence cases and attaches a criminal sanction to conduct connected to violence against women (in this act’s scope).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十九条 保護命令（前条において読み替えて運用する第十条第一項から第四項までの規定によるものを含む。 次条において同じ。 ）に違反した者は、一年以下の懲役又は百万円以下の罰金に処する。",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "When a victim (limited to a person who has been subjected to physical violence from a spouse or threats against life, etc. (meaning threats made by notifying that harm will be inflicted on the victim's life or body; the same shall apply in this Chapter); the same shall apply in this Chapter) is a person who has been subjected to physical violence from a spouse and there is a great risk that the victim's life or body will suffer serious harm from further physical violence from the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to physical violence from the spouse, physical violence continuously received from the person who was the spouse; the same shall apply in item 2 of paragraph 1 of Article 12), or when the victim is a person who has been subjected to threats against life, etc. from a spouse and there is a great risk that the victim's life or body will suffer serious harm from physical violence received from the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to threats against life, etc. from the spouse, physical violence continuously received from the person who was the spouse; the same shall apply in the same item), the court shall, upon application by the victim, order the spouse (in cases where the victim has divorced or the marriage has been annulled after being subjected to physical violence or threats against life, etc. from the spouse, the person who was the spouse; the same shall apply in this Article, items 3 and 4 of the same paragraph, and paragraph 1 of Article 18) the matters set forth in the following items in order to prevent harm to the victim's life or body; provided, however, that the matters set forth in item 2 shall be limited to cases where the victim and the spouse share a common residence at the time of application:\n1. For six months from the date on which the order becomes effective, the spouse shall not loiter around the victim's person at the victim's residence (excluding a residence shared as a common residence with the spouse; the same shall apply in this item) or other places, or loiter in the vicinity of the victim's residence, workplace, or other places where the victim is normally located\nArticle 29 A person who violates a protection order (including those pursuant to the provisions of Article 10, paragraphs 1 through 4 as applied with replacement in the preceding Article; the same shall apply in the following Article) shall be punished by imprisonment with work for not more than one year or a fine of not more than one million yen.",
+      "rationale": "The text specifies that the court issues protection orders upon application by the victim, sets durations for key restrictions, and provides a criminal consequence for breach of a protection order, satisfying the required elements for a substantive protection/restraining order mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "第十二条第一項第二号において同じ。 ）により、配偶者 からの生命等に対する脅迫を受けた者である場合にあっては配偶者から受ける身体に対する暴 力（配偶者からの生命等に対する脅迫を受けた後に、被害者が離婚をし、又はその婚姻が取り 消された場合にあっては、当該配偶者であった者から引き続き受ける身体に対する暴力。 同号 において同じ。 ）により、その生命又は身体に重大な危害を受けるおそれが大きいときは、裁判 所は、被害者の申立てにより、その生命又は身体に危害が加えられることを防止するため、当 該配偶者（配偶者からの身体に対する暴力又は生命等に対する脅迫を受けた後に、被害者が離 婚をし、又はその婚姻が取り消された場合にあっては、当該配偶者であった者。\n\nただし、第二号に掲げる事項については、申立ての時において 被害者及び当該配偶者が生活の本拠を共にする場合に限る。 命令の効力が生じた日から起算して六月間、被害者の住居（当該配偶者と共に生活 の本拠としている住居を除く。 以下この号において同じ。 ）その他の場所において被 害者の身辺につきまとい、又は被害者の住居、勤務先その他その通常所在する場所 の付近をはいかいてはならないこと。\n\n第二十九条 保護命令（前条において読み替えて運用する第十条第一項から第四項までの規定によるものを含む。 次条において同じ。 ）に違反した者は、一年以下の懲役又は百万円以下の罰金に処する。",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe police officers’ duties to take measures and provide assistance, and reference police leadership roles, but do not designate or mandate any specific specialised police unit/desk/division for VAW victims.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework assigns jurisdiction to district courts and sets procedural rules for protection orders, it does not establish a specialised court/chamber or a dedicated specialised judicial procedure for VAW cases beyond ordinary court handling of protection-order applications.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on spousal violence definitions, protection orders, and related procedures/penalties for order violations, but do not expressly criminalise sexual violence within marriage, remove a spousal exemption, or state that rape/sexual assault provisions apply regardless of marital status.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Spousal violence counseling and support centers, prefectural police, welfare offices, child guidance centers, and other relevant organs of prefectures or municipalities, as well as other relevant organs, shall, in protecting victims, endeavor to cooperate with each other while coordinating mutually so that appropriate protection is provided.",
+      "rationale": "The framework explicitly requires multiple relevant organs (including spousal violence counseling and support centers, police, welfare offices, and child guidance centers) to cooperate and coordinate with each other to provide appropriate protection, which constitutes a multi-agency coordination mechanism for implementation of protection measures.",
+      "coverage": "Referenced only",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "第九条 配偶者暴力相談支援センター、都道府県警察、福祉事務所、児童相談所その他の都道 府県又は市町村の関係機関その他の関係機関は、被害者の保護を行うに当たっては、その適切 な保護が行われるよう、相互に連携を図りながら協力するよう努めるものとする。",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe notification to authorities, coordination among organs, and court requests for written statements in individual protection-order proceedings, but they do not establish or mandate a system/entity responsible for collecting, recording, monitoring, reporting, managing, or exchanging violence-against-women case data as a data function.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences reference gender equality in the preamble and set out policies/plans and service structures, but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal points, or mainstreaming in planning/budgeting) for implementing violence-against-women measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The national government and local governments shall provide necessary training and awareness-raising to persons related to duties in order to deepen their understanding of the human rights of victims, the characteristics of spousal violence, etc.\nArticle 25 The national government and local governments shall endeavor to promote research on methods for guiding perpetrators toward rehabilitation, methods for restoring the physical and mental health of victims, etc., and to train personnel involved in the protection of victims and improve their qualifications, in order to contribute to the prevention of spousal violence and the protection of victims.",
+      "rationale": "The framework provides that national and local governments shall provide necessary training and awareness-raising to personnel professionally related to protection/investigation/trial of victims, and also states they shall endeavor to train personnel involved in victim protection and improve qualifications, which directly addresses training/capacity building for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "国及び地方公共団体は、職務関係者に対し、被害者の人権、配偶者からの暴力の特性等に 関する理解を深めるために必要な研修及び啓発を行うものとする。\n\n第二十五条 国及び地方公共団体は、配偶者からの暴力の防止及び被害者の保護に資するた め、加害者の更生のための指導の方法、被害者の心身の健康を回復させるための方法等に関す る調査研究の推進並びに被害者の保護に係る人材の養成及び資質の向上に努めるものとする。",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes a requirement that the government examine certain expansions and take measures based on results, it does not establish monitoring and evaluation of implementation/service delivery (no M&E mechanism, reporting requirement, or designated body for assessing implementation/service delivery).",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "Article 28 The national government shall, as provided by Cabinet Order, bear five-tenths of the costs that prefectures have borne pursuant to the provisions of paragraph 1 of the preceding Article, among such costs, those listed in items 1 and 2 of the same paragraph.\nThe national government may, within the limits of the budget, subsidize up to five-tenths of the costs listed in the following items:",
+      "rationale": "The framework includes operative provisions requiring the national government to bear a specified share of costs incurred by prefectures and authorizing national subsidies (within budget limits) for specified costs related to the system’s operation and services, which constitutes a funding/budget allocation mechanism supporting implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十八条 国は、政令の定めるところにより、都道府県が前条第一項の規定により支弁した 費用のうち、同項第一号及び第二号に掲げるものについては、その十分の五を負担するものと する。\n\n国は、予算の範囲内において、次の各号に掲げる費用の十分の五以内を補助することがで きる。",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "Prefectures shall ensure that women's consultation offices and other appropriate facilities established by the respective prefecture function as spousal violence counseling and support centers.\nSpousal violence counseling and support centers shall, for the prevention of violence from spouses and the protection of victims, perform the following services:\n2. Providing medical or psychological guidance and other necessary guidance to restore the physical and mental health of victims\n3. Ensuring the safety and providing temporary protection of victims (in cases where victims are accompanied by their families, victims and their accompanying families; the same shall apply in the following item, item 6, Article 5, Article 8-3, and Article 9) in emergencies\n4. Providing information, advice, coordination with relevant organs, and other assistance concerning the promotion of employment, securing of housing, use of support systems, etc., in order to promote the independent living of victims",
+      "rationale": "The operative provisions establish and require designated facilities to function as spousal violence counseling and support centers, and specify that these centers provide multiple coordinated services (consultation, medical/psychological guidance, emergency temporary protection, and coordination with relevant organs for employment/housing/support systems), which constitutes an integrated/multiservice mechanism for (predominantly) women victims of spousal violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "第三条 都道府県は、当該都道府県が設置する婦人相談所その他の適切な施設において、当該 各施設が配偶者暴力相談支援センターとしての機能を果たすようにするものとする。\n\n配偶者暴力相談支援センターは、配偶者からの暴力の防止及び被害者の保護のため、次に 掲げる業務を行うものとする。\n\n被害者の心身の健康を回復させるため、医学的又は心理学的な指導その他の必要な 指導を行うこと。\n\n被害者（被害者がその家族を同伴する場合にあっては、被害者及びその同伴する家 族。 次号、第六号、第五条、第八条の三及び第九条において同じ。 ）の緊急時におけ る安全の確保及び一時保護を行うこと。\n\n四 被害者が自立して生活することを促進するため、就業の促進、住宅の確保、援護等に 関する制度の利用等について、情報の提供、助言、関係機関との連絡調整その他の 援助を行うこと。",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "A person who discovers a person subjected to violence from a spouse (limited to physical violence from a spouse or a person who was a spouse; the same shall apply in this Chapter) shall endeavor to notify a spousal violence counseling and support center or a police officer to that effect.\n1. Responding to consultations on various problems concerning victims or introducing women's counselors or consultation institutions\nWhen a spousal violence counseling and support center receives a notification or consultation concerning a victim, it shall, as necessary, provide the victim with explanations and advice concerning the content of services performed by the spousal violence counseling and support center pursuant to the provisions of Article 3, paragraph 3, and shall encourage the victim to receive necessary protection.",
+      "rationale": "The operative provisions provide mechanisms for reporting/notification to a spousal violence counseling and support center or police, and establish counseling/support centers that respond to consultations and receive notifications/consultations, thereby creating a help-seeking/reporting channel for victims (not necessarily a hotline, but a designated reporting/assistance mechanism).",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "第六条 配偶者からの暴力（配偶者又は配偶者であった者からの身体に対する暴力に限る。 以 下この章において同じ。 ）を受けている者を発見した者は、その旨を配偶者暴力相談支援センタ ー又は警察官に通報するよう努めなければならない。\n\n被害者に関する各般の問題について、相談に応ずること又は婦人相談員若しくは相 談を行う機関を紹介すること。\n\n第七条 配偶者暴力相談支援センターは、被害者に関する通報又は相談を受けた場合には、必 要に応じ、被害者に対し、第三条第三項の規定により配偶者暴力相談支援センターが行う業務 の内容について説明及び助言を行うとともに、必要な保護を受けることを勧奨するものとす る。",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "Prefectures may protect victims in women's protection facilities.\n3. Ensuring the safety and providing temporary protection of victims (in cases where victims are accompanied by their families, victims and their accompanying families; the same shall apply in the following item, item 6, Article 5, Article 8-3, and Article 9) in emergencies",
+      "rationale": "The operative provisions allow prefectures to protect victims in women's protection facilities and require counseling/support centers to ensure safety and provide temporary protection in emergencies, which amounts to accommodation-based or residential protection/shelter-type support.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "第五条 都道府県は、婦人保護施設において被害者の保護を行うことができる。\n\n被害者（被害者がその家族を同伴する場合にあっては、被害者及びその同伴する家 族。 次号、第六号、第五条、第八条の三及び第九条において同じ。 ）の緊急時におけ る安全の確保及び一時保護を行うこと。",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe counseling/support center services (including information/advice and liaison regarding use of the protection order system) but do not establish legal aid/representation/legal counselling as a service or entitlement for victims; references to protection orders and procedural steps are not the same as providing legal assistance.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "2. Providing medical or psychological guidance and other necessary guidance to restore the physical and mental health of victims\nPhysicians and other medical personnel may, when they discover in the course of their duties a person who appears to have been injured or contracted a disease due to violence from a spouse, notify a spousal violence counseling and support center or a police officer to that effect.\nPhysicians and other medical personnel shall, when they discover in the course of their duties a person who appears to have been injured or contracted a disease due to violence from a spouse, endeavor to provide information available to them to such person concerning the use of spousal violence counseling and support centers, etc.",
+      "rationale": "The operative provisions include medical-related responses: counseling/support centers provide medical guidance to restore victims’ health, and medical personnel are explicitly addressed with respect to discovering injuries/disease due to spousal violence (including notification and providing information about use of support centers), linking health actors/services to violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "被害者の心身の健康を回復させるため、医学的又は心理学的な指導その他の必要な 指導を行うこと。\n\n医師その他の医療関係者は、その業務を行うに当たり、配偶者からの暴力によって負傷し 又は疾病にかかったと認められる者を発見したときは、その旨を配偶者暴力相談支援セン ター又は警察官に通報することができる。\n\n医師その他の医療関係者は、その業務を行うに当たり、配偶者からの暴力によって負傷し 又は疾病にかかったと認められる者を発見したときは、その者に対し、配偶者暴力相談支 援センター等の利用について、その有する情報を提供するよう努めなければならない。",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "1. Responding to consultations on various problems concerning victims or introducing women's counselors or consultation institutions\n2. Providing medical or psychological guidance and other necessary guidance to restore the physical and mental health of victims",
+      "rationale": "The operative provisions require spousal violence counseling and support centers to respond to consultations and to provide psychological guidance (and other necessary guidance) to restore victims’ physical and mental health, which constitutes psychosocial/psychological counselling/support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "被害者に関する各般の問題について、相談に応ずること又は婦人相談員若しくは相 談を行う機関を紹介すること。\n\n被害者の心身の健康を回復させるため、医学的又は心理学的な指導その他の必要な 指導を行うこと。",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, pastoral care, or spiritual counselling as part of victim support services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "4. Providing information, advice, coordination with relevant organs, and other assistance concerning the promotion of employment, securing of housing, use of support systems, etc., in order to promote the independent living of victims\nWelfare offices (referred to as \"welfare offices\" in the following Article) as defined in the Social Welfare Act (Act No. 45 of 1951) shall endeavor to take necessary measures to support the independence of victims in accordance with the provisions of the Public Assistance Act (Act No. 144 of 1950), the Child Welfare Act (Act No. 164 of 1947), the Act on Welfare of Mothers and Fathers and Widows (Act No. 129 of 1964), and other laws and regulations.",
+      "rationale": "The operative provisions include longer-term recovery/reintegration support by requiring assistance aimed at promoting victims’ independent living (including employment promotion, securing housing, and use of support systems) and by directing welfare offices to take measures to support victims’ independence under relevant social welfare laws.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "四 被害者が自立して生活することを促進するため、就業の促進、住宅の確保、援護等に 関する制度の利用等について、情報の提供、助言、関係機関との連絡調整その他の 援助を行うこと。\n\n）は、生活保護法（昭和二十五年法律第百四十四号）、児童福 祉法（昭和二十二年法律第百六十四号）、母子及び父子並びに寡婦福祉法（昭和三十九年法律第 百二十九号）その他の法令の定めるところにより、被害者の自立を支援するために必要な措置 を講ずるよう努めなければならない。",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to promoting research/examination of methods for guiding perpetrators toward rehabilitation, but do not establish or provide an operative perpetrator intervention/rehabilitation programme or require/enable perpetrator participation in such a programme.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "Article 24 The national government and local governments shall endeavor to provide education and raise awareness among citizens to deepen their understanding of the prevention of spousal violence.",
+      "rationale": "The operative provision requires the national and local governments to provide education and raise awareness among citizens specifically to deepen understanding of preventing spousal violence, which is a form of violence against women addressed by the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十四条 国及び地方公共団体は、配偶者からの暴力の防止に関する国民の理解を深めるた めの教育及び啓発に努めるものとする。",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention gender equality as a general principle in the preamble, but do not provide an operative requirement for education/awareness specifically about gender equality or women’s rights, nor do they explicitly link such gender-equality education to preventing violence against women. The operative education/awareness provision shown is about prevention of spousal violence, not gender equality.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes education/awareness on prevention of spousal violence and provision of information to victims about services and protection orders, it does not explicitly provide for public dissemination/education about laws, regulations, policies, or legal protections concerning violence against women as such. The information provisions shown are service-oriented and not framed as legal-awareness dissemination of VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only education-related operative provision shown is a general duty to provide education and raise awareness among citizens about prevention of spousal violence, and training/awareness for duty-related professionals. The candidate sentences do not explicitly identify formal educational institutions, curricula, school-based initiatives, or improvements in the quality of education as prevention measures for violence against women.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish prevention activities that specifically engage men or boys (e.g., targeted programmes, campaigns, or gender-norm change initiatives) to prevent violence against women. References such as “Gender Equality for Men” appear only as navigation/menu text and do not constitute an operative prevention measure.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "Spousal violence counseling and support centers shall, in performing their services, endeavor to cooperate with private organizations engaged in activities for the prevention of violence from spouses and the protection of victims as necessary.\nArticle 26 The national government and local governments shall endeavor to provide necessary assistance to private organizations that engage in activities to prevent spousal violence and protect victims.",
+      "rationale": "The operative provisions explicitly call for cooperation with private organizations engaged in preventing spousal violence and protecting victims, and also require governments to provide assistance to such private organizations, which constitutes formal engagement/collaboration with civil society/NGO-type actors in VAW response/prevention.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "配偶者暴力相談支援センターは、その業務を行うに当たっては、必要に応じ、配偶者から の暴力の防止及び被害者の保護を図るための活動を行う民間の団体との連携に努めるもの とする。\n\n第二十六条 国及び地方公共団体は、配偶者からの暴力の防止及び被害者の保護を図るための 活動を行う民間の団体に対し、必要な援助を行うよう努めるものとする。",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to cooperation with unspecified \"private organizations\" and to government education/awareness, but do not mention religious organisations/leaders or traditional/cultural organisations/leaders, nor establish any engagement mechanism with such actors in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the framework includes a general duty to provide education and raise awareness among citizens, it does not identify schools, universities, or other education institutions as partners or assign them roles in VAW prevention/response, nor establish coordination with education institutions.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international reference is a general statement that the Act aligns with international efforts to eradicate violence against women, but there is no operative provision establishing cooperation with international organisations on VAW.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations, journalists, broadcasters, or any mechanism for engaging media in VAW prevention/response; general education/awareness provisions are not framed as media collaboration.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the framework includes general public education/awareness and encourages notification/reporting, it does not establish community participation or collaboration mechanisms (e.g., community organisations as partners, community mobilisation programmes) for VAW prevention/response as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "Spousal violence counseling and support centers shall, in performing their services, endeavor to cooperate with private organizations engaged in activities for the prevention of violence from spouses and the protection of victims as necessary.\nArticle 26 The national government and local governments shall endeavor to provide necessary assistance to private organizations that engage in activities to prevent spousal violence and protect victims.",
+      "rationale": "The operative provisions require/encourage spousal violence counseling and support centers to cooperate with private organizations engaged in prevention/protection activities and require governments to provide necessary assistance to such private organizations, which constitutes engagement with private-sector/non-state actors in VAW prevention/response.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "配偶者暴力相談支援センターは、その業務を行うに当たっては、必要に応じ、配偶者から の暴力の防止及び被害者の保護を図るための活動を行う民間の団体との連携に努めるもの とする。\n\n第二十六条 国及び地方公共団体は、配偶者からの暴力の防止及び被害者の保護を図るための 活動を行う民間の団体に対し、必要な援助を行うよう努めるものとする。",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "Article 27 Prefectures must bear the costs listed in the following items:\nCities must bear the costs required for services performed by women's counselors commissioned by the mayor thereof based on the provisions of Article 4.",
+      "rationale": "The candidate sentences explicitly assign cost-bearing responsibilities to subnational entities (prefectures and cities), indicating funding from local government budgets for specified services and operations.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十七条 都道府県は、次の各号に掲げる費用を支弁しなければならない。\n\n市は、第四条の規定に基づきその長の委嘱する婦人相談員が行う業務に要する費用を支弁 しなければならない。",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "Article 28 The national government shall, as provided by Cabinet Order, bear five-tenths of the costs that prefectures have borne pursuant to the provisions of paragraph 1 of the preceding Article, among such costs, those listed in items 1 and 2 of the same paragraph.\nThe national government may, within the limits of the budget, subsidize up to five-tenths of the costs listed in the following items:",
+      "rationale": "The text states that the national government shall bear a portion of costs and may subsidize costs within budget limits, which is an explicit national budget funding mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十八条 国は、政令の定めるところにより、都道府県が前条第一項の規定により支弁した 費用のうち、同項第一号及び第二号に掲げるものについては、その十分の五を負担するものと する。\n\n国は、予算の範囲内において、次の各号に掲げる費用の十分の五以内を補助することがで きる。",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While there are references to the international community and navigation headings like 'United Nations Organizations' and 'Cooperative Relations with Foreign Countries,' none of the candidate sentences explicitly indicate international funding, donor support, or international assistance arrangements for VAW measures under this policy.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss cost-bearing by prefectures/cities and national government burden/subsidies, but do not identify any additional non-governmental or alternative legal funding sources (e.g., earmarked funds, levies, private sector mandated contributions, or other distinct legal financing mechanisms) beyond standard government budgets.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "Yes",
+      "evidence": "Article 27 Prefectures must bear the costs listed in the following items:\nCosts required for protection performed by prefectures based on the provisions of Article 5 (including cases where such protection is performed by entrustment to municipalities, social welfare corporations or other persons deemed appropriate) and for necessary administrative work incidental thereto",
+      "rationale": "The policy explicitly requires prefectures to bear specified costs, which corresponds to a provincial/prefectural level government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "第二十七条 都道府県は、次の各号に掲げる費用を支弁しなければならない。\n\n第五条の規定に基づき都道府県が行う保護（市町村、社会福祉法人その他適当と認 める者に委託して行う場合を含む。 ）及びこれに伴い必要な事務に要する費用",
+      "evidence_original_aligned": true
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 20,
+    "resolved": 20,
+    "rate": 1.0
+  }
+}

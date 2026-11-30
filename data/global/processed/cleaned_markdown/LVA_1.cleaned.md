@@ -2520,7 +2520,7 @@ pakalpojumu patvaļīga izmantošana
 
 (21.06.2007. likuma redakcijā ar grozījumiem, kas izdarīti ar 13.12.2012., 29.10.2015. un 17.12.2020. likumu, kas stājas spēkā 01.01.2022.)
 
-182.1 pants. Nelikumīgas darbības ar patērētās elektroenerģijas, siltumenerģijas un gāzes komercuzskaiti
+#### 182.1 pants. Nelikumīgas darbības ar patērētās elektroenerģijas, siltumenerģijas un gāzes komercuzskaiti
 
 (1) Par iejaukšanos elektroenerģijas, siltumenerģijas vai gāzes komercuzskaites mēraparātu darbībā vai par tās traucēšanu, vai par iekārtu, ierīču vai programmatūras izgatavošanu, pielāgošanu, izplatīšanu vai uzstādīšanu, ja tas rada iespēju personām patvaļīgi patērēt elektroenerģiju, siltumenerģiju vai gāzi, — soda ar īslaicīgu brīvības atņemšanu vai ar probācijas uzraudzību, vai ar sabiedrisko darbu, vai ar naudas sodu.
 

@@ -11134,9 +11134,7 @@ U.S.C. 14135a, 14135b), respectively), if the Director receives, for each convic
 
 (B) For purposes of subparagraph (A), the term ‘‘qualifying offense’’ means any of the following offenses:
 
-- (i) A qualifying Federal offense, as determined under
-
-## section 3 of the DNA Analysis Backlog Elimination Act of
+- (i) A qualifying Federal offense, as determined under section 3 of the DNA Analysis Backlog Elimination Act of
 
 (ii) A qualifying District of Columbia offense, as determined under section 4 of the DNA Analysis Backlog Elimination Act of 2000.
 

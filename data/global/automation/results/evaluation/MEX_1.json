@@ -1,0 +1,963 @@
+{
+  "policy_file": "MEX_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T15:19:18.476529+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Whoever carries out acts or conducts of dominion, control or physical, psychological, patrimonial or economic aggression, against any person with whom he is or has been united by matrimonial bond, by relationship by consanguinity, affinity or civil, concubinage, or a couple relationship inside or outside the family domicile, commits the crime of domestic violence.\nWhoever commits the crime of domestic violence shall be sentenced to six months to four years of imprisonment and shall lose the right to alimony.",
+      "rationale": "The cited provisions explicitly define domestic violence as a crime and establish criminal penalties for committing it, which is an operative, enforceable legal prohibition.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de violencia familiar quien lleve a cabo actos o conductas de dominio, control o agresión física, psicológica, patrimonial o económica, a alguna persona con la que se encuentre o haya estado unida por vínculo matrimonial, de parentesco por consanguinidad, afinidad o civil, concubinato, o una relación de pareja dentro o fuera del domicilio familiar.\n\nA quien cometa el delito de violencia familiar se le impondrá de seis meses a cuatro años de prisión y perderá el derecho de pensión alimenticia.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Whoever, through physical or moral violence, performs copulation with a person of any\nWhoever performs sexual acts on a person without their consent, or forces them to perform for themselves or on another person, sexual acts without the purpose of reaching copulation, commits the crime of sexual abuse.",
+      "rationale": "The framework criminalises rape (defined via copulation through physical or moral violence) and separately criminalises sexual abuse (sexual acts without consent), which are operative provisions directly addressing sexual violence.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de violación quien por medio de la violencia física o moral realice\n\nComete el delito de abuso sexual quien ejecute en una persona, sin su consentimiento, o la obligue a ejecutar para sí o en otra persona, actos sexuales sin el propósito de llegar a la cópula.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Artículo 289.- Anyone who inflicts an injury that does not endanger the life of the victim and takes less",
+      "rationale": "The framework includes operative criminal provisions on injuries (bodily harm), establishing penalties for inflicting injuries, which substantively addresses physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 289.- Al que infiera una lesión que no ponga en peligro la vida del ofendido y tarde en sanar",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Whoever carries out acts or conducts of dominion, control or physical, psychological, patrimonial or economic aggression, against any person with whom he is or has been united by matrimonial bond, by relationship by consanguinity, affinity or civil, concubinage, or a couple relationship inside or outside the family domicile, commits the crime of domestic violence.",
+      "rationale": "Domestic violence is defined to include psychological aggression as an element of the criminal offence, making psychological violence part of an operative criminal provision with legal consequences.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de violencia familiar quien lleve a cabo actos o conductas de dominio, control o agresión física, psicológica, patrimonial o económica, a alguna persona con la que se encuentre o haya estado unida por vínculo matrimonial, de parentesco por consanguinidad, afinidad o civil, concubinato, o una relación de pareja dentro o fuera del domicilio familiar.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Whoever carries out acts or conducts of dominion, control or physical, psychological, patrimonial or economic aggression, against any person with whom he is or has been united by matrimonial bond, by relationship by consanguinity, affinity or civil, concubinage, or a couple relationship inside or outside the family domicile, commits the crime of domestic violence.",
+      "rationale": "Domestic violence is defined to include economic aggression, which brings economic violence within an operative criminal offence and therefore provides substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de violencia familiar quien lleve a cabo actos o conductas de dominio, control o agresión física, psicológica, patrimonial o económica, a alguna persona con la que se encuentre o haya estado unida por vínculo matrimonial, de parentesco por consanguinidad, afinidad o civil, concubinato, o una relación de pareja dentro o fuera del domicilio familiar.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided candidate sentences mention or regulate early/child marriage, FGM/C, honour crimes, female infanticide, or an equivalent harmful practice; the excerpts focus on feminicide, trafficking in minors, and other offences without identifying these specific harmful practices.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "Yes",
+      "evidence": "Commits the crime of feminicide whoever deprives a woman of life for a gender-based reason.",
+      "rationale": "The framework explicitly defines and criminalises feminicide in an operative provision, satisfying the criterion for substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": 0.99,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.99
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de feminicidio quien prive de la vida a una mujer por una razón de género.",
+      "evidence_original_aligned": true
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "Trafficking in persons, provided for in articles 10 through 38 of the General Law to Prevent, Punish and Eradicate Crimes in Matters of Trafficking in Persons and for the Protection and Assistance to Victims of these Crimes; V. Clandestine introduction of firearms that are not reserved for the exclusive use of the Army, Navy or Air Force, provided for in article 84 Bis, of the Federal Law on Firearms and Explosives; VI.",
+      "rationale": "The cited provision explicitly references \"Trafficking in persons\" as crimes provided for in the General Law to Prevent, Punish and Eradicate Crimes in Matters of Trafficking in Persons, indicating operative legal recognition and integration of trafficking offences into the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Trata de personas, previsto en los artículos 10 al 38 de la Ley General para Prevenir, Sancionar y Erradicar los delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; V. Introducción clandestina de armas de fuego que no están reservadas al uso exclusivo del Ejército, Armada o Fuerza Aérea, previsto en el artículo 84 Bis, de la Ley Federal de Armas de Fuego y Explosivos; VI.",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "- Any person who exploits the body of the aforementioned persons, through carnal commerce or obtains any profit from it;\n- Whoever induces or solicits any of the aforementioned persons to sexually trade with their body or facilitates the means for them to engage in prostitution, and",
+      "rationale": "The cited provisions criminalise conduct involving exploiting a person’s body through carnal commerce and inducing/facilitating prostitution, which constitutes sexual exploitation addressed through operative criminal prohibitions.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "- Toda persona que explote el cuerpo de las personas antes mencionadas, por medio del comercio carnal u obtenga de él un lucro cualquiera;\n\n- Al que induzca o solicite a cualquiera de las personas antes mencionadas, para que comercie sexualmente con su cuerpo o le facilite los medios para que se entregue a la prostitución, y",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "- The person who discloses, shares, distributes or publishes images, videos or audios of\nThese conducts shall be punished with a penalty of three to six years of imprisonment and a fine of five hundred to one thousand Units of Measurement and Update.",
+      "rationale": "The framework criminalises non-consensual disclosure/creation of sexual intimate images, videos, or audios and sets penalties, which is an operative prohibition addressing technology-facilitated sexual abuse (often occurring via digital sharing).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "- Comete el delito de violación a la intimidad sexual, aquella persona que\n\nEstas conductas se sancionarán con una pena de tres a seis años de prisión y una multa de quinientas a mil Unidades de Medida y Actualización.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "Whoever commits the crime of feminicide shall be imposed from forty to sixty years of imprisonment and from five hundred to one thousand days' fine.\nWhoever commits the crime of domestic violence shall be sentenced to six months to four years of imprisonment and shall lose the right to alimony.",
+      "rationale": "The cited provisions define specific VAW-related offences (e.g., feminicide; domestic violence) and attach explicit criminal sanctions (imprisonment and fines), satisfying the requirement for operative criminal penalties.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.98,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.98
+      },
+      "evidence_verified": true,
+      "evidence_original": "A quien cometa el delito de feminicidio se le impondrán de cuarenta a sesenta años de prisión y de quinientos a mil días multa.\n\nA quien cometa el delito de violencia familiar se le impondrá de seis meses a cuatro años de prisión y perderá el derecho de pensión alimenticia.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a prohibition on contact ordered by a judge and references to preventive/precautionary measures by the Public Prosecution, but they do not set out a protection/restraining order mechanism meeting the coding-rule elements (who may apply, issuing authority, duration, and consequence for breach). Duration and breach consequences are not specified in the provided text.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific specialised unit within police services for handling violence against women cases; the excerpts focus on criminal offences, sanctions, and other institutions (e.g., prosecutors’ offices in other subject areas) rather than a police unit for VAW victims.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or mandate a specialised court, chamber, judicial officer, or specialised/expedited judicial procedure for violence against women cases. They address substantive offences and penalties and other unrelated institutional arrangements, but not a specialised judicial mechanism for VAW.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While rape and sexual abuse are criminalised generally, the coding rules require an explicit operative provision applying rape/sexual-offence liability within marriage/intimate partnerships or expressly removing a spousal exemption. The only spouse-specific rape-related sentence provided indicates that if the rape victim is the wife or concubine, the same penalty applies, but it does not expressly state that a spouse may be prosecuted for raping their spouse or that marriage is not a defence; it could be read as addressing victim status without clearly removing any spousal exemption. Therefore, the criterion is not met on the provided text alone.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "The Coordination Council for the Implementation of the Criminal Justice System shall establish a Committee for the Implementation, Evaluation and Monitoring of the Criminal Execution System, which shall be chaired by the National Conference of the Penitentiary System and which shall submit a semi-annual report to the Coordination Council.",
+      "rationale": "The text establishes a formal coordination mechanism by requiring the Coordination Council for the Implementation of the Criminal Justice System to establish a Committee (with defined chairing and reporting), which constitutes an institutional coordination body/process across entities.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Séptimo. El Consejo de la Judicatura Federal, el Instituto Federal de la Defensoría Pública, la Procuraduría General de la República, la Secretaría de Gobernación, la Secretaría del Trabajo y Previsión Social, la Secretaría de Economía, la Secretaría de Educación Pública, la Secretaría de Cultura, la Secretaría de Desarrollo Social, la Secretaría de Salud, la Comisión Nacional de Cultura Física y Deporte, la Comisión Ejecutiva de Atención a Víctimas y toda dependencia o entidad de la Administración Pública Federal y sus equivalentes en las entidades federativas a las que se confieran responsabilidades directas o indirectas en esta Ley, deberán prever en sus programas la adecuada y correcta implementación, y deberán establecer dentro de los proyectos de presupuesto respectivos, las partidas necesarias para atender la ejecución de esos programas, las obras de infraestructura, la contratación de personal, la capacitación y todos los demás requerimientos necesarios para cumplir los objetivos de la presente Ley. Octavo. El Consejo de Coordinación para la Implementación del Sistema de Justicia Penal constituirá un Comité para la Implementación, Evaluación y Seguimiento del Sistema de Ejecución Penal que estará presidido por la Conferencia Nacional del Sistema Penitenciario, el cual rendirá un informe semestral al Consejo de Coordinación.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "The Office of the Attorney General of the Republic shall have a period of one hundred and eighty days following the date on which this Decree enters into force, to issue the National Program to Prevent and Punish Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment and to have the necessary technological infrastructure to operate the National Register of the Crime of Torture.\nWithin ninety days following the fulfillment of the period indicated in the preceding paragraph, the offices of the attorney general and the prosecutors of the federative entities must launch their corresponding registries.",
+      "rationale": "The text assigns responsibility to operate a national register (a data system) and requires prosecutors’ offices to launch corresponding registries, which are explicit duties to create/operate information systems (registries).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.76,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.76
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Procuraduría General de la República contará con un plazo de ciento ochenta días siguientes a la fecha en que el presente Decreto entre en vigor, para expedir el Programa Nacional para Prevenir y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes y contar con la infraestructura tecnológica necesaria para operar el Registro Nacional del Delito de Tortura.\n\nDentro de los noventa días posteriores al cumplimiento del plazo señalado en el párrafo anterior, las procuradurías y fiscalías de las entidades federativas deberán poner en marcha sus registros correspondientes.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, working groups, or mainstreaming requirements in planning/budgeting). References to gender or women appear in criminal definitions/penalty provisions rather than mainstreaming mechanisms.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The authorities of the three levels of government, within the scope of their powers, shall initiate continuous training programs for their public servants in accordance with the provisions of the General Law to Prevent, Investigate and Punish Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, within a period of one hundred and eighty days following the publication of this Decree.",
+      "rationale": "The text explicitly mandates that authorities at all three levels of government initiate continuous training programs for their public servants, which is a clear training/capacity-building requirement for implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las autoridades de los tres órdenes de gobierno, en el ámbito de sus atribuciones, deberán iniciar los programas de capacitación continua de sus servidores públicos conforme a lo dispuesto en la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes, dentro de un plazo de ciento ochenta días posteriores a la publicación del presente Decreto.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "The Coordination Council for the Implementation of the Criminal Justice System shall establish a Committee for the Implementation, Evaluation and Monitoring of the Criminal Execution System, which shall be chaired by the National Conference of the Penitentiary System and which shall submit a semi-annual report to the Coordination Council.",
+      "rationale": "The text establishes a committee for implementation, evaluation and monitoring (with a semi-annual reporting requirement), which constitutes a specific monitoring/evaluation mechanism and process.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Séptimo. El Consejo de la Judicatura Federal, el Instituto Federal de la Defensoría Pública, la Procuraduría General de la República, la Secretaría de Gobernación, la Secretaría del Trabajo y Previsión Social, la Secretaría de Economía, la Secretaría de Educación Pública, la Secretaría de Cultura, la Secretaría de Desarrollo Social, la Secretaría de Salud, la Comisión Nacional de Cultura Física y Deporte, la Comisión Ejecutiva de Atención a Víctimas y toda dependencia o entidad de la Administración Pública Federal y sus equivalentes en las entidades federativas a las que se confieran responsabilidades directas o indirectas en esta Ley, deberán prever en sus programas la adecuada y correcta implementación, y deberán establecer dentro de los proyectos de presupuesto respectivos, las partidas necesarias para atender la ejecución de esos programas, las obras de infraestructura, la contratación de personal, la capacitación y todos los demás requerimientos necesarios para cumplir los objetivos de la presente Ley. Octavo. El Consejo de Coordinación para la Implementación del Sistema de Justicia Penal constituirá un Comité para la Implementación, Evaluación y Seguimiento del Sistema de Ejecución Penal que estará presidido por la Conferencia Nacional del Sistema Penitenciario, el cual rendirá un informe semestral al Consejo de Coordinación.",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "The expenditures generated by the entry into force of this Decree for the agencies and entities of the Federal Public Administration shall be covered with their budgets for the current fiscal year and subsequent ones.",
+      "rationale": "The text provides that expenditures generated by entry into force of the decree for federal agencies/entities shall be covered with their budgets for the current and subsequent fiscal years, which functions as a binding budgetary provision to fund implementation costs (even if not specific to VAW alone in the excerpt).",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto para las dependencias y las entidades de la Administración Pública Federal, se cubrirán con cargo a sus presupuestos del presente ejercicio fiscal y los subsecuentes. Así mismo, las entidades federativas deberán realizar las previsiones y adecuaciones presupuesta les necesarias para dar cumplimiento a las obligaciones establecidas en este Decreto. 313 de 337 CÓDIGO PENAL FEDERAL",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences are largely about decree metadata and criminal code provisions on feminicide, penalties, and related procedural/transitory matters. None of the candidate sentences explicitly establish, mandate, or recognize an integrated/one-stop/multidisciplinary service mechanism for women victims/survivors of violence, nor assign an institution responsibility to coordinate multiple victim services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish a hotline, helpline, online reporting channel, or a designated victim-reporting service. While some provisions reference complaints (e.g., crimes prosecuted upon complaint) and criminalize intimidation to prevent reporting, they do not create a reporting/help-seeking mechanism or service for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention shelters, safe houses, refuge centers, temporary accommodation, relocation, or any accommodation-based protection for women victims/survivors of violence. The excerpts focus on criminal definitions/penalties and other unrelated provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or guarantee legal aid/advice/representation for women victims/survivors of violence. References to victims, legal advisors, or prosecution duties relate to evidentiary submissions and reparation processes, not provision of legal assistance services to VAW victims.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "In cases where the convicted person refuses or cannot guarantee the medical, psychological or specialized care required, the State shall provide those services to the victim.\nCompensation for material and moral damage caused, including medical and psychological care, social services and rehabilitation or curative treatments necessary for the recovery of health, that the victim may have required or may require, as a consequence of the offense.",
+      "rationale": "The excerpts include operative provisions linking victim support to medical and psychological care: one provides that the State shall provide medical/psychological/specialized care to the victim when the convicted person refuses or cannot guarantee it, and another includes medical and psychological care within comprehensive reparation for harm suffered as a consequence of the offense. These connect health/medical services to victims of offenses, which can include violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "En los casos en que el sentenciado se niegue o no pueda garantizar la atención médica, psicológica o de la especialidad que requiera, el Estado deberá proporcionar esos servicios a la víctima.\n\nLa indemnización del daño material y moral causado, incluyendo la atención médica y psicológica, de los servicios sociales y de rehabilitación o tratamientos curativos necesarios para la recuperación de la salud, que hubiere requerido o requiera la víctima, como consecuencia del delito.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Likewise, he shall be subjected to specialized psychological treatment.\nIn cases of offenses against free development of personality, liberty and normal psychosexual development and mental health, as well as family violence, it shall also include payment for psychotherapeutic treatments that are necessary for the victim;",
+      "rationale": "The candidate sentences include operative provisions requiring psychological/psychotherapeutic treatment in the context of family violence and comprehensive reparation, which constitutes psychosocial/psychological support services linked to violence contexts relevant to women victims/survivors.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, se le sujetará a tratamiento psicológico especializado.\n\nEn los casos de delitos contra el libre desarrollo de la personalidad, la libertad y el normal desarrollo psicosexual y en su salud mental, así como de violencia familiar, además comprenderá el pago de los tratamientos psicoterapéuticos que sean necesarios para la víctima;",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although a 'minister of a religious cult' is mentioned as a relationship category in an aggravating-circumstances provision, the excerpts do not provide for religious or spiritual counselling, pastoral care, or faith-based victim support services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "Compensation for material and moral damage caused, including medical and psychological care, social services and rehabilitation or curative treatments necessary for the recovery of health, that the victim may have required or may require, as a consequence of the offense.\nV. The cost of loss of opportunities, particularly employment, education and social benefits, according to their circumstances;\nThe means for rehabilitation must be as complete as possible, and must allow the victim to participate fully in public, private and social life.",
+      "rationale": "The candidate sentences provide for comprehensive reparation that includes rehabilitation/curative treatments for recovery of health, compensation for loss of opportunities (including employment/education/social benefits), and state that rehabilitation means must allow the victim to participate fully in public, private, and social life. These are longer-term recovery/rehabilitation supports for victims of offenses, which can encompass VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "La indemnización del daño material y moral causado, incluyendo la atención médica y psicológica, de los servicios sociales y de rehabilitación o tratamientos curativos necesarios para la recuperación de la salud, que hubiere requerido o requiera la víctima, como consecuencia del delito.\n\nV. El costo de la pérdida de oportunidades, en particular el empleo, educación y prestaciones sociales, acorde a sus circunstancias;\n\nLos medios para la rehabilitación deben ser lo más completos posible, y deberán permitir a la víctima participar de forma plena en la vida pública, privada y social.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Likewise, he shall be subjected to specialized psychological treatment.",
+      "rationale": "The domestic violence provision includes an operative requirement that the perpetrator be subjected to specialized psychological treatment, which constitutes a perpetrator-focused intervention/treatment measure aimed at addressing violent behavior.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Asimismo, se le sujetará a tratamiento psicológico especializado.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are largely criminal-code provisions defining and penalizing feminicide, sexual crimes, domestic violence, discrimination, and procedural/transitory clauses. None of the provided sentences establish or require information, awareness-raising, public communication, campaigns, or education activities specifically about violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While one sentence mentions promoting “gender equality and non-discrimination” in children’s programming as something to be analyzed for possible mechanisms, it does not establish an education/awareness activity about gender equality or women’s rights that is explicitly linked to preventing violence against women. Other sentences concern criminal offenses and do not provide gender-equality education/awareness measures for VAW prevention.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe legal provisions and amendments related to feminicide and other crimes, but do not include operative requirements for dissemination, public legal-awareness, or education/communication about laws and policies concerning violence against women. Merely setting out or amending VAW-related laws is explicitly insufficient under the coding rules without a dissemination/education component.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not identify education systems, curricula, educational institutions, or improvements in education quality as measures to prevent violence against women. References to “teaching” appear only as relationship contexts in criminal provisions (e.g., harassment/abuse contexts), not as education-based prevention programming for VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish prevention activities that specifically engage men and boys (e.g., programmes, campaigns, norm-change, positive masculinity) to prevent violence against women. Mentions of men (e.g., a man being stronger than a woman in an aggravating circumstance) are not prevention/engagement measures.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences for this criterion, the text concerns criminal definitions, penalties, procedural/transitory provisions, and (in one place) mentions that family members and civil society organizations may provide information to update a missing persons registry. None of the candidate sentences establish, require, or authorize government collaboration with civil society/NGOs specifically for prevention of or response to violence against women (VAW), nor do they set up a formal mechanism for NGO participation in VAW measures.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention religious/cultural institutions and a minister of religious cult in the context of criminal liability/penalty aggravation and duties to report crimes (e.g., persons assigned to religious/cultural groups must inform authorities). This does not establish or require engagement/collaboration with religious or traditional leaders/organizations for preventing or responding to VAW; it is about criminal responsibility/reporting and offender relationships, not partnership mechanisms for VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences reference “school sphere” as a context for violence and mention “educational” institutions in a general duty-to-report provision, but they do not establish or require collaboration with schools/universities as partners in VAW prevention or response, nor create coordination mechanisms or assign VAW-related roles to education institutions.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to international treaties generally and to “international body or organization” in a terrorism-related provision, but none establish cooperation with international organizations specifically concerning violence against women. The excerpts do not create a VAW-related international cooperation mechanism or identify international organizations as VAW partners.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sentences mention journalists in the context of penalty enhancements for crimes against journalists and telecommunications/broadcasting cooperation for geolocation/interception in certain investigations. They do not establish engagement with media actors for VAW prevention, awareness campaigns, victim protection, or other VAW-related collaboration mechanisms.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While some provisions impose duties on persons associated with various groups to report crimes, and other provisions address crimes like feminicide/domestic violence, the candidate sentences do not establish community participation or collaboration mechanisms for VAW prevention/response. The coding rules explicitly caution not to infer community engagement merely from reporting/obligation-to-comply provisions, and the excerpts do not go beyond that.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general provisions about legal persons and obligations to collaborate with authorities in telecommunications-related investigations, but they do not establish or require private-sector engagement specifically for preventing or responding to violence against women, nor do they set up partnerships or employer/business roles tied to VAW.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "The state legislatures and the legislative body of Mexico City, under the terms of applicable legislation, shall allocate resources for compliance with the obligations incumbent upon them under the terms of this Decree.\nThe Legislatures of the Federal Entities, pursuant to the applicable legislation, must allocate the resources for compliance with the obligations incumbent upon them under the terms of this Decree.",
+      "rationale": "The text explicitly requires subnational legislatures (state legislatures and Mexico City’s legislative body) to allocate resources to comply with the decree, which constitutes a local/subnational government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las legislaturas de los estados y el órgano legislativo de la Ciudad de México, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les competen en términos del presente Decreto.\n\nLas Legislaturas de las Entidades Federativas, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les competen en términos del presente Decreto.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "The expenditures generated by the operation of the National Mechanism for the Prevention of Torture for the National Human Rights Commission shall be covered with its approved budget for the current fiscal year and subsequent ones.\nThe expenditures generated by the entry into force of this Decree for the dependencies and parastatal entities of the Federal Public Administration shall be covered with the resources approved by the Chamber of Deputies in the Expenditure Budget of the Federation for the corresponding fiscal year.",
+      "rationale": "The passages state that expenditures for specified federal bodies/actions will be covered by their approved budgets and by resources approved by the Chamber of Deputies in the federal Expenditure Budget, which is a national government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Secretaría de Servicios Parlamentarios Décimo Primero. Las erogaciones que se generen con motivo de la operación del Mecanismo Nacional de Prevención de la Tortura para la Comisión Nacional de los Derechos Humanos, se cubrirán con cargo a su presupuesto aprobado para el presente ejercicio fiscal y los subsecuentes.\n\nLas erogaciones que se generen con motivo de la entrada en vigor del presente Decreto para las dependencias y entidades paraestatales de la Administración Pública Federal, se cubrirán con los recursos que apruebe la Cámara de Diputados en el Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, or other international funding/support arrangements related to women’s protection/VAW measures; references are to domestic laws and domestic budgets only.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe funding from approved government budgets (federal and subnational) and do not identify any non-governmental or alternative legal funding sources (e.g., earmarked fees, private sector, donor funds, special levies) as budget sources for implementation.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "Yes",
+      "evidence": "The state legislatures and the legislative body of Mexico City, under the terms of applicable legislation, shall allocate resources for compliance with the obligations incumbent upon them under the terms of this Decree.\nThe Legislatures of the Federal Entities, pursuant to the applicable legislation, must allocate the resources for compliance with the obligations incumbent upon them under the terms of this Decree.",
+      "rationale": "The text requires state legislatures (federative entities) to allocate resources to meet obligations under the decree, which corresponds to a provincial/state-level government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las legislaturas de los estados y el órgano legislativo de la Ciudad de México, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les competen en términos del presente Decreto.\n\nLas Legislaturas de las Entidades Federativas, en los términos de la legislación aplicable, deberán destinar los recursos para el cumplimiento de las obligaciones que les competen en términos del presente Decreto.",
+      "evidence_original_aligned": true
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 22,
+    "resolved": 22,
+    "rate": 1.0
+  }
+}

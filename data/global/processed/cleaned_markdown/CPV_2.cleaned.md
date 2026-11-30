@@ -1732,11 +1732,7 @@ The limitation of proceedings will always occurs when, from its inception and ex
 
 1 - The prescription of penalties and security measures cease to run in addition to the cases specified by law, during the time in which: a) By operation of law, the execution can not begin or continue b) he or she evaded the agent from prison or internment c) The agent is serving another sentence or measure involving deprivation of liberty; d) continue to delay the payment of the fine.
 
-2 - It is applicable to the suspension of the limitation of sentences and security measures the
-
-##### paragraph. 2
-
-of Article 111. º.
+2 - It is applicable to the suspension of the limitation of sentences and security measures the paragraph. 2 of Article 111. º.
 
 #### Article 117. º
 
@@ -3164,7 +3160,7 @@ Who, by fraud or any other contrivance, to replace a newborn on the other, shall
 
 2 - If the obligation were to be accomplished, the court, in the particular circumstances of the case, the agent can waive the penalty or declare extinct the sentence not served.
 
-V TITLE I CRIMES AGAINST PUBLIC ORDER AND SAFETY ENTITY
+# TITLE VI CRIMES AGAINST PUBLIC ORDER AND SAFETY ENTITY
 
 # CHAPTER I
 

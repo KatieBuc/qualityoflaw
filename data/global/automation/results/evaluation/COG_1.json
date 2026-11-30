@@ -1,0 +1,975 @@
+{
+  "policy_file": "COG_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T13:25:57.712716+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Article 7: Constitutes domestic violence, any\nArticle 58: Any perpetrator of domestic or",
+      "rationale": "The candidate sentences include an operative definition of domestic violence and an operative penal provision punishing perpetrators of domestic/marital violence, which constitutes substantive legal coverage rather than a mere reference.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 7 : Constitue une violence domestique, tout\n\nArticle 52 : Le ministère public veille à l’exécution des conjugales telles que définies aux articles 6 et 7 de la",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Article 6: Constitutes sexual violence, any act\nArticle 21: Constitutes sexual assault, any rules of criminal procedure and any other complementary legislation,\nArticle 62: Is a perpetrator of sexual assault and/or of the victim because of her nationality, her",
+      "rationale": "The text contains operative definitions of sexual violence and sexual assault, and also provides criminal penalties for sexual assault/sexual harassment, satisfying substantive coverage of sexual violence within the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 6 : Constitue une violence sexuelle, tout acte\n\nArticle 21 : Constitue une agression sexuelle, tout règles de procédure pénale et de toute autre législation\n\nArticle 62 : Est auteur d’agression sexuelle et/ou de de la victime en raison de sa nationalité, son",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Article 4: Constitutes physical violence, any",
+      "rationale": "The candidate sentences include an operative definition of physical violence with examples of acts affecting a woman's physical integrity/safety, which is sufficient for substantive coverage under the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 4 : Constitue une violence physique, tout acte",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Article 5: Constitutes moral or serious illness, pregnancy, or mental",
+      "rationale": "The candidate sentences provide an operative definition of moral/psychological violence (including verbal assault, coercion, threats, humiliation, etc.), which substantively addresses psychological violence in the legal framework.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 5 : Constitue une violence morale ou maladie grave, à la grossesse, ou à la carence mentale",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Article 10: Constitutes economic violence, any act or omission of a nature to exploit women or",
+      "rationale": "The candidate sentences explicitly define economic violence in operative provisions, identifying exploitation and deprivation of economic resources as violence against women, meeting the substantive threshold.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "acte ou abstention de nature à exploiter les femmes ou les priver des ressources économiques, quelle",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "dissemination or distribution of words, images or information transmitted in a private or Article 73 : In case of conviction for harassment, confidential setting, without the consent of their authors, assault, sexual exploitation, abuse, including anyone who is declared guilty of the acts female genital mutilation or violence committed referred to in Article 23 of this law.\nthe offense was committed by a perpetrator who (6) months to one (1) year and a fine of 3,000,000 to proceeded to recruit into the fighting 30,000,000 CFA francs or one of these two forces and the forced enlistment of the penalties only, whoever forces a minor victim; or a woman into marriage by resorting to",
+      "rationale": "The text explicitly mentions female genital mutilation and also criminalizes forcing a minor or a woman into marriage by violence/threats/deceit, which are harmful practices covered through operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "la diffusion ou à la distribution de paroles, d’images ou d’informations émises dans un cadre privé ou Article 73 : En cas de condamnation pour harcèlement, confidentiel, sans le consentement de leurs auteurs, agression, exploitation sexuelle, maltraitance, y compris quiconque est déclaré coupable des faits mutilations génitales féminines ou violences commises visés à l’article 23 de la présente loi.\n\nl’infraction a été commise par un auteur qui (6) mois à un (1) an et d’une amende de 3 000 000 à a procédé au recrutement dans les forces 30 000 000 de francs CFA ou de l’une de ces deux combattantes et à l’enrôlement forcé de la peines seulement, quiconque contraint une mineure victime ; ou une femme au mariage en ayant recours à la",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences use the terms femicide/feminicide or an explicit equivalent concept (gender-motivated killing of women) as a distinct offense/category or aggravating factor; references to death appear in general penalty circumstances without framing as femicide.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention trafficking in persons/human trafficking or trafficking victims, nor do they define or criminalize trafficking-related conduct; general references to exploitation are not tied to trafficking.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "dissemination or distribution of words, images or information transmitted in a private or Article 73 : In case of conviction for harassment, confidential setting, without the consent of their authors, assault, sexual exploitation, abuse, including anyone who is declared guilty of the acts female genital mutilation or violence committed referred to in Article 23 of this law.",
+      "rationale": "The candidate sentences explicitly reference “sexual exploitation” in an operative context (as part of conviction-triggered measures), which is sufficient to show the framework substantively addresses sexual exploitation rather than only general exploitation.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "la diffusion ou à la distribution de paroles, d’images ou d’informations émises dans un cadre privé ou Article 73 : En cas de condamnation pour harcèlement, confidentiel, sans le consentement de leurs auteurs, agression, exploitation sexuelle, maltraitance, y compris quiconque est déclaré coupable des faits mutilations génitales féminines ou violences commises visés à l’article 23 de la présente loi.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "knowingly and by any means, including computer systems, to the interception, recording, Withdrawal of the complaint terminates the prosecution.\nIs subject to the same penalty, anyone who proceeds, decide : knowingly and by any means, to the capture, recording, dissemination or distribution of - to prohibit the convicted person from contacting the victim the photograph of a woman located in a or approaching the place where she is located or private place, without her consent.\nthe offense was committed by several electronic messages, recordings or persons acting as perpetrators or as images of a sexual or pornographic nature accomplices.",
+      "rationale": "The candidate sentences criminalize interception/recording/dissemination of private communications via computer systems and non-consensual capture/dissemination of a woman’s photograph, and also reference electronic messages/recordings/images as means of committing harassment/assault, which together constitute substantive recognition of technology-facilitated violence.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "sciemment et par tout moyen, y compris les systèmes informatiques, à l’interception, à l’enregistrement, à Le retrait de la plainte met fin aux poursuites.\n\nEst passible de la même peine, quiconque procède, décider : sciemment et par tout moyen, à la capture, à l’enregistrement, à la diffusion ou à la distribution de - d’interdire au condamné de contacter la victime la photographie d’une femme se trouvant dans un lieu ou de s’approcher du lieu où elle se trouve ou privé, sans son consentement.\n\npar des messages écrits, téléphoniques ou personnes agissant en qualité d’auteurs ou de électroniques, des enregistrements ou des complices.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "sexual harassment and punished by imprisonment ethnicity, the color of her skin, her religion, her of two (2) to five (5) years and a fine of 500, beliefs or her political opinions; 000 to 5,000,000 CFA francs or one of these - the offense was committed by a person penalties, anyone who persists in assaulting or harassing having over the victim an authority by law or a minor girl or a woman: in fact;",
+      "rationale": "The candidate sentences include an operative provision that defines sexual assault/sexual harassment conduct and explicitly attaches criminal sanctions (imprisonment and a fine range), which satisfies the requirement that at least one form of VAW is a criminal offence with an attached penalty.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "harcèlement sexuel et puni d’un emprisonnement ethnie, la couleur de sa peau, sa religion, ses de deux (2) à cinq (5) ans et d’une amende de 500 croyances ou ses opinions politiques ; 000 à 5 000 000 de francs CFA ou de l’une de ces - l’infraction a été commise par une personne peines, quiconque persiste à agresser ou à harceler ayant sur la victime une autorité de droit ou une mineure ou une femme : de fait ; l’infraction a été commise dans le cadre des",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "the victim herself or her representative;\nThe victim of sexual violence must be heard - the public prosecutor; in the presence of a psychologist or social worker - the child protection delegate if the when she so requests.\nThe protection order must indicate - inform the victim of all rights, the duration of the protection; this must not exceed, in all cases, six (6) months.",
+      "rationale": "The text specifies that a judge is seized by a written petition from the victim/representative or the public prosecutor (who may apply and issuing authority) and that the protection order must indicate a duration not exceeding six months (duration). However, the provided sentences do not state a defined consequence for breach of the protection order, which is required for Code Yes - Substantive; therefore the mechanism is present but only at a referenced/partial level under the coding rules.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "de la victime elle-même ou de son mandataire ;\n\nLa victime des violences sexuelles doit être auditionnée - du ministère public ; en présence d’un psychologue ou d’un travailleur - du délégué à la protection de l’enfance si la social lorsqu’elle en fait la demande.\n\nL’ordonnance de protection doit indiquer - informer la victime de tous ses droits , la durée de la protection ; celle-ci ne doit pas dépasser, - intervenir, en cas de perte de logement due à dans tous les cas, six (6) mois.",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe general duties of police/gendarmerie services (e.g., responding to offences, reporting, informing victims) and reference a national programme with a 'protection service,' but they do not designate a specific specialised unit/desk/division within police services mandated to handle VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references judges, courts, and certain procedures (e.g., judge may issue protection orders; court may sit in camera), it does not establish or mandate a specialised court/chamber or a clearly specialised/expedited judicial mechanism specifically for VAW cases as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic/conjugal violence and sexual assault/harassment and provide penalties, but they do not expressly state that rape/sexual assault provisions apply within marriage/intimate partnerships, nor do they explicitly remove any spousal exemption or state that spousal status is not a defence. Under the coding rules, general criminalisation of sexual violence and references to marital violence are insufficient to infer marital rape criminalisation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "the administration, finance and logistics sectoral action plan;\ndeveloping partnerships with all stakeholders service;",
+      "rationale": "The candidate sentences describe implementation of government policy through a sectoral action plan and explicitly mention developing partnerships with all stakeholders involved in combating violence against women, which constitutes a formalized coordination/partnership function within the national programme’s mandate.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "le service de la protection ; en matière de lutte contre les violences faites\n\nle service de l’administration, des finances et aux femmes à travers un plan d’action sectoriel ; de la logistique ;",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "shall prepare every six (6) months for the attention of Is hidden the offense whose perpetrator deliberately the minister responsible for security and the minister accomplishes any characterized maneuver tending to responsible for justice a report on violence against prevent its discovery.\nproducing quarterly and annual reports on the - supervising social communication activities on prevention situation of violence against violence at all levels; women.",
+      "rationale": "The framework requires periodic reporting on violence against women (police/gendarmerie reports every six months) and assigns the communication/documentation service responsibility for producing reports on the prevention situation of violence against women, which are explicit duties to document/report information on violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "établissent tous les six (6) mois à l’attention du Est dissimulée l’infraction dont l’auteur accomplit ministre chargé de la sécurité et du ministre chargé délibérément toute manœuvre caractérisée tendant à de la justice un rapport sur les violences faites aux en empêcher la découverte.\n\nproduire des rapports trimestriels et annuels - superviser les activités de communication sur la situation de prévention des violences sociale sur les violences à tous les niveaux ; faites aux femmes.",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references equality between the sexes, none of the candidate sentences explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming focal points, working groups, or mainstreaming in planning/budgeting) for violence against women implementation.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant language refers generally to strengthening capacities of actors involved, but the candidate sentences do not explicitly mandate training/technical guidance/capacity building for implementing government officials or service providers, nor specify a training duty directed at such personnel as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "the planning, monitoring and evaluation\nensuring the monitoring and evaluation of the\nensuring free institutional, public or private - preparing quarterly and annual activity reports care; of the programme;\nensuring the issuance of a declaration of - evaluating the quarterly and annual monitoring victim status of violence; and evaluation reports of the sectoral plan for",
+      "rationale": "The framework establishes a planning/monitoring/evaluation service within the programme structure and assigns responsibilities to monitor and evaluate implementation of the sectoral action plan, including preparing activity reports and evaluating monitoring/evaluation reports—constituting a defined M&E mechanism and process.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "le service de la planification, du suivi et de\n\nveiller au suivi et à l’évaluation de la mise\n\nassurer la prise en charge institutionnelle, - élaborer les rapports d’activités trimestriels et publique ou privée gratuite ; annuels du programme ;\n\nassurer l’émission de déclaration de la - évaluer les rapports trimestriels et annuels de condition de victime de violence ; suivi et évaluation du plan sectoriel de lutte",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "Yes",
+      "evidence": "national to combat violence against women Aimé Ange Wilfrid BININGA come from the State budget, donations and bequests, contributions from technical and financial partners.",
+      "rationale": "The framework specifies that the national programme’s financial resources come from the State budget (among other sources), which provides for funding from the national budget for implementation of the programme addressing violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "national de lutte contre les violences faites aux femmes Aimé Ange Wilfrid BININGA proviennent du budget de l’Etat, des dons et legs, des apports des partenaires techniques et financiers.",
+      "evidence_original_aligned": true
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "Article 1: There is hereby established a programme called violence against women of development\nArticle 2: The national programme for combating\nensuring access to counselling spaces, medical, psychological, social and legal Article 16: The planning, monitoring and evaluation service is assistance centres; responsible, in particular, for:",
+      "rationale": "The text establishes a dedicated national programme to combat violence against women and specifies internal services (including a protection service) with responsibilities that include ensuring access to multiple forms of assistance (medical, psychological, social, legal), indicating an organised mechanism coordinating multiple victim services rather than isolated services.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article premier : Il est créé un programme dénommé contre les violences faites aux femmes des\n\naux femmes.\n\nassurer l’accès aux espaces de conseils, aux centres d’assistance médicale, psychologique, Article 16 : Le service de la planification, du suivi et de sociale et juridique ; l’évaluation est chargé, notamment, de :",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "allow the victim in person or the victim's promotion, family, social affairs, education and representative, in case of departure from the others, must: family home, to recover personal belongings, by virtue of an official report drawn up for this purpose by - respond without delay to any request for a bailiff, at the expense of the defendant; assistance and protection submitted directly by the victim;\ndeprive the defendant of custody, - respond immediately to any emergency call guardianship or curatorship and determine the from the free emergency short number procedures for visitation rights while giving made available to women victims of priority to the best interests of the minor violence; woman or the protected adult woman; - give priority to alerts concerning\nThe Chapter 1: Judicial procedures cessation of victim of violence status does not preclude the obligations of the competent authorities Article 38: Complaints, denunciations and to continue offering assistance to the woman who direct summons relating to violence against claims to be a victim and her family, notwithstanding the women are addressed to the public prosecutor weighing of the beneficiary's situation.",
+      "rationale": "The framework includes operative provisions requiring competent authorities to respond to requests for assistance submitted directly by the victim and to respond to emergency calls via a free emergency short number for women victims of violence, and it also specifies where complaints/denunciations relating to violence against women are addressed (public prosecutor or other competent authority).",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "permettre à la victime en personne ou à son la promotion de la femme, de la famille, des affaires mandataire, en cas de départ du logement sociales, de l’éducation et autres, doivent : familial, de récupérer ses effets personnels, en vertu d’un procès-verbal dressé à cet effet par - répondre sans délai à toute demande d’assisun huissier de justice, aux frais de la partie tance et de protection présentée directement défenderesse ; par la victime ;\n\ndéchoir la partie défenderesse de la garde, de la - répondre immédiatement à tout appel d’urtutelle ou de la curatelle et fixer les procédures gence du numéro court d’urgence gratuit de droit de visite tout en privilégiant l’intérêt mis à la disposition des femmes victimes de supérieur de la femme mineure ou de la violences ; majeure protégée ; - accorder la priorité aux alertes concernant\n\nLa Chapitre 1 : Des procédures judiciaires cessation du statut de victime de violences ne fait pas échec aux obligations qu’ont les autorités compétentes Article 38 : Les plaintes, les dénonciations et la de poursuivre l’offre d’assistance à la femme qui citation directe relatives aux violences à l’égard des prétendrait être victime et à sa famille, nonobstant la femmes sont adressées au procureur de la République pondération de la situation du bénéficiaire.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "- intervene, in case of loss of housing due to violence, to ensure accommodation in\ntemporarily housing the victim in family and social, the protection of the legitimate interests a temporary reception space; of the conjugal life.\nforced sororate: a custom that consists of imposing on the sister of a deceased wife - access to counseling spaces, temporary shelters to marry the widower of her deceased sister; and clinical, psychological, social and legal",
+      "rationale": "The candidate sentences include operative provisions on ensuring accommodation in protection centres for women victims of violence, temporary housing in a temporary reception space, and access to temporary shelters as part of victim benefits, which together constitute shelter/safe accommodation measures for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "la violence, pour assurer l’hébergement dans des centres de protection de la femme victime\n\nfaire provisoirement héberger la victime dans familiale et sociale, la protection des intérêts légitimes un espace d’accueil temporaire ; de la vie conjugale.\n\nle sororat forcé : une coutume qui consiste à imposer à la soeur d’une épouse décédée - l’accès aux espaces de conseils, aux abris temd’épouser le veuf de sa sœur défunte ; poraires et aux centres d’assistance clinique,",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "forced sororate: a custom that consists of imposing on the sister of a deceased wife - access to counseling spaces, temporary shelters to marry the widower of her deceased sister; and clinical, psychological, social and legal\nArticle 30: The State must promote the creation of spaces for prosecutor of a flagrant offense of violence",
+      "rationale": "The framework provides that women victims benefit from access to legal assistance centers, and it also requires the State to promote creation of legal assistance centers responsible for preventing violence and providing assistance to victims, which is an operative legal-assistance service mechanism for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "le sororat forcé : une coutume qui consiste à imposer à la soeur d’une épouse décédée - l’accès aux espaces de conseils, aux abris temd’épouser le veuf de sa sœur défunte ; poraires et aux centres d’assistance clinique,\n\nArticle 30 : L’Etat doit favoriser la création d’espaces de la République d’une infraction flagrante de violence",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "forced sororate: a custom that consists of imposing on the sister of a deceased wife - access to counseling spaces, temporary shelters to marry the widower of her deceased sister; and clinical, psychological, social and legal\nensuring access to counselling spaces, medical, psychological, social and legal Article 16: The planning, monitoring and evaluation service is assistance centres; responsible, in particular, for:",
+      "rationale": "The text provides that women victims benefit from access to medical-related assistance (including clinical/medical support) and assigns a protection service responsibility to ensure access to medical assistance centres and care, linking health/medical services explicitly to victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.76,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.76
+      },
+      "evidence_verified": true,
+      "evidence_original": "le sororat forcé : une coutume qui consiste à imposer à la soeur d’une épouse décédée - l’accès aux espaces de conseils, aux abris temd’épouser le veuf de sa sœur défunte ; poraires et aux centres d’assistance clinique,\n\nassurer l’accès aux espaces de conseils, aux centres d’assistance médicale, psychologique, Article 16 : Le service de la planification, du suivi et de sociale et juridique ; l’évaluation est chargé, notamment, de :",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Article 30: The State must promote the creation of spaces for prosecutor of a flagrant offense of violence\nforced sororate: a custom that consists of imposing on the sister of a deceased wife - access to counseling spaces, temporary shelters to marry the widower of her deceased sister; and clinical, psychological, social and legal\nensuring access to counselling spaces, medical, psychological, social and legal Article 16: The planning, monitoring and evaluation service is assistance centres; responsible, in particular, for:",
+      "rationale": "The framework promotes creation of counselling spaces and includes psychological/social assistance centres for victims, and also assigns a protection service responsibility to ensure access to counselling spaces and psychological/social assistance, which constitutes psychosocial/psychological support services for victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 30 : L’Etat doit favoriser la création d’espaces de la République d’une infraction flagrante de violence\n\nle sororat forcé : une coutume qui consiste à imposer à la soeur d’une épouse décédée - l’accès aux espaces de conseils, aux abris temd’épouser le veuf de sa sœur défunte ; poraires et aux centres d’assistance clinique,\n\nassurer l’accès aux espaces de conseils, aux centres d’assistance médicale, psychologique, Article 16 : Le service de la planification, du suivi et de sociale et juridique ; l’évaluation est chargé, notamment, de :",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references violence in a religious environment and mentions religion in offence contexts, none of the candidate sentences establish or assign any religious/spiritual counselling, pastoral care, or faith-based victim-support service for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on immediate protection/assistance (counselling spaces, shelters, medical/psychological/social/legal assistance, protection orders) and do not set out longer-term recovery, rehabilitation, reintegration, livelihood, vocational, or other sustained support measures specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "Article 33: Programs for the reintegration of perpetrators superior who instructed the offending officer.\nArticle 32: The State encourages the establishment of instruction, exerts pressure, or any type of coercion\nto subject the convicted person, during the Inès Nefer Bertille INGANI period provided above or during the execution of the custodial sentence, to appropriate The Minister of Justice, Human Rights psychological treatment.",
+      "rationale": "The framework includes an operative provision requiring development and implementation of reintegration programs for perpetrators of violence offences/crimes, encourages mechanisms for psychological/psychiatric support for perpetrators, and allows courts to subject convicted persons to appropriate psychological treatment, collectively constituting perpetrator-focused intervention/rehabilitation measures.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Article 33 Des programmes de réinsertion des auteurs hiérarchique qui aura instruit l’agent fautif.\n\nArticle 32 : L’Etat encourage la mise en place de instruction, une pression, ou tout type de contrainte\n\nde soumettre le condamné, au cours de la Inès Nefer Bertille INGANI période prévue ci-dessus ou durant l’exécution de la peine privative de liberté, à un traitement Le ministre de la justice, des droits humains psychologique approprié.",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "organising information, education and - ensuring the preparation of communication communication campaigns for behaviour policies and strategies and ensuring their change (IEC/BCC) on combating violence implementation; against women, on reporting perpetrators, on - designing and preparing communication early warning mechanisms; materials and ensuring their dissemination and use;",
+      "rationale": "The cited operative provision assigns responsibility for organizing information, education and communication campaigns specifically on combating violence against women, which is an explicit awareness/education prevention activity directed at VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "organiser les campagnes d’information, - assurer l’élaboration des politiques et des d’éducation et de communication, pour le stratégies de communication et veiller à leur changement de comportement (IEC/CCC), mise en œuvre ; sur la lutte contre les violences faites aux - concevoir et élaborer les supports de femmes, sur la dénonciation des auteurs, sur communication et veiller à leur diffusion et les mécanismes d’alerte précoce ; leur utilisation ;",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include awareness/education campaigns about combating violence against women and definitions/principles related to equality and discrimination, but they do not provide an education/awareness activity specifically about gender equality or women’s rights that is explicitly linked to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "Yes",
+      "evidence": "- disseminating international and national texts",
+      "rationale": "The cited operative provision explicitly assigns responsibility to disseminate international and national texts for combating violence against women, which constitutes dissemination of legal/policy texts related to VAW.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "- vulgariser les textes internationaux et nationaux sur la lutte contre les violences",
+      "evidence_original_aligned": true
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references educational institutions as locations where harassment can occur and mentions education among sectors that must respond to protection requests, it does not explicitly identify education systems, curricula, or educational institutions as a primary prevention measure for violence against women.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not describe any prevention programmes or activities specifically targeting men or boys (e.g., norm change, positive masculinity, or engagement as agents of change) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "When violence against a woman - the offense was committed by a repeat offender; or against a minor girl is reported by an association - the offense was committed against the victim working in the fight against violence against because of her nationality, her ethnicity, the color women, the association may, in accordance with its statutes, of her skin, her religion, her beliefs, or her constitute itself as a civil party, after written authorization political opinions; from the victim.",
+      "rationale": "The candidate sentences include an operative provision explicitly recognising a role for an association working to combat violence against women (ability to constitute itself as a civil party when VAW is reported), which establishes formal participation of civil society/NGOs in the response to VAW through judicial proceedings.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Lorsqu’une violence faite à la femme - l’infraction a été commise par un récidiviste ; ou à la mineure est dénoncée par une association - l’infraction a été commise sur la victime en oeuvrant dans la lutte contre les violences faites aux raison de sa nationalité, son ethnie, la couleur femmes, celle-ci peut, conformément à ses statuts, se de sa peau, sa religion, ses croyances, ou ses constituer partie civile, après autorisation écrite de la opinions politiques ; victime.",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references religion (e.g., violence in a religious environment; religious environments; religious leader as an aggravating circumstance), none of the candidate sentences establish, require, or authorise collaboration/engagement with religious or traditional leaders/organisations in preventing or responding to VAW.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention violence occurring in and around schools/universities and refer to educational institutions as locations where offences may occur, but they do not establish any cooperation mechanism or assign education institutions a role/partnership in VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "Yes",
+      "evidence": "national to combat violence against women Aimé Ange Wilfrid BININGA come from the State budget, donations and bequests, contributions from technical and financial partners.",
+      "rationale": "An operative provision on programme financing states that resources come from the State budget as well as donations/bequests and contributions from technical and financial partners, which establishes a formal basis for collaboration with external (potentially international) partners in supporting the VAW programme.",
+      "coverage": "Substantive",
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "national de lutte contre les violences faites aux femmes Aimé Ange Wilfrid BININGA proviennent du budget de l’Etat, des dons et legs, des apports des partenaires techniques et financiers.",
+      "evidence_original_aligned": true
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe communication campaigns and prohibit dissemination of certain stereotyped/violent materials by media means, but they do not identify media organisations/actors as partners nor establish a cooperation/engagement mechanism with media for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to developing partnerships with stakeholders and to awareness campaigns, but they do not specifically establish community/public participation mechanisms or identify communities/community organisations/members of the public as partners in VAW prevention or response (and the rules caution against inferring engagement from general provisions).",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with businesses or private-sector actors for VAW prevention/response. References to “public or private” services/care are not framed as private-sector partnership mechanisms, and no employer/business role is specified.",
+      "coverage": null,
+      "confidence": 0.73,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.73
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention funding from the State budget, state subsidies/initial endowment, and other sources (donations, loans, proceeds), but do not explicitly identify local/municipal government budget as a funding source. References to municipal bodies/commissions do not state that their funding comes from a local government budget (one sentence explicitly says State budget).",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "national to combat violence against women Aimé Ange Wilfrid BININGA come from the State budget, donations and bequests, contributions from technical and financial partners.\nlocal urban planning commission are borne by the and 2021-302 of May 16, 2021 on the appointment of State budget.",
+      "rationale": "The policy explicitly states that program resources come from the State budget and that certain operating costs are borne by the State budget, which constitutes national government budget funding.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "national de lutte contre les violences faites aux femmes Aimé Ange Wilfrid BININGA proviennent du budget de l’Etat, des dons et legs, des apports des partenaires techniques et financiers.\n\ncommission locale d’urbanisme sont à la charge du et 2021-302 du 16 mai 2021 portant nomination des budget de l’Etat.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "Yes",
+      "evidence": "national to combat violence against women Aimé Ange Wilfrid BININGA come from the State budget, donations and bequests, contributions from technical and financial partners.",
+      "rationale": "The policy explicitly lists “contributions from technical and financial partners” as a source of financial resources for the national program to combat violence against women, indicating external/donor-type support.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "national de lutte contre les violences faites aux femmes Aimé Ange Wilfrid BININGA proviennent du budget de l’Etat, des dons et legs, des apports des partenaires techniques et financiers.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "Yes",
+      "evidence": "national to combat violence against women Aimé Ange Wilfrid BININGA come from the State budget, donations and bequests, contributions from technical and financial partners.",
+      "rationale": "Beyond government budget, the policy identifies additional funding sources—donations and bequests, and contributions from technical and financial partners—qualifying as other (non-budget) legal/resource sources of funding.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "national de lutte contre les violences faites aux femmes Aimé Ange Wilfrid BININGA proviennent du budget de l’Etat, des dons et legs, des apports des partenaires techniques et financiers.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not explicitly mention provincial/regional/departmental government budgets as a funding source. Mentions of “State budget” and departmental/municipal levels relate to administration or activities, not a provincial budget line.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 28,
+    "resolved": 28,
+    "rate": 1.0
+  }
+}

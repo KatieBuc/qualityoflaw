@@ -1,0 +1,953 @@
+{
+  "policy_file": "THA_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T16:31:23.198882+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "In this Act, \"domestic violence\" means any act committed by a family member against another family member with intent to cause or in a manner likely to cause danger to life, body, mind, health, liberty or reputation of a family member, or to coercively or unlawfully exercise power of domination to compel a family member to do, not to do, or submit to any act unlawfully.\n(1) Protection or prevention of family members from being subjected to domestic violence and prevention of criminal offenses characterized as domestic violence.\n(2) Prohibiting the perpetrator of domestic violence from causing incidents or provoking in any manner, whether directly or indirectly, that would cause domestic violence.",
+      "rationale": "The candidate sentences include an operative definition of “domestic violence” and multiple operative provisions establishing welfare protection measures and obligations (e.g., protection/prevention and prohibitions on perpetrator conduct), which constitutes substantive legal coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "ในพระราชบัญญัตินี้ “ความรุนแรงในครอบครัว” หมายความว่า การกระท าใด ๆ ที่บุคคลในครอบครัวได้กระท า ต่อกันโดยเจตนาให้เกิดหรือในลักษณะที่น่าจะก่อให้เกิดอันตรายแก่ชีวิต ร่างกาย จิตใจ สุขภาพ เสรีภาพ หรือชื่อเสียง ของบุคคลในครอบครัว หรือบังคับหรือใช้อ านาจครอบง าผิดคลองธรรมให้บุคคล ในครอบครัวต้องกระท าการ ไม่กระท าการ หรือยอมรับการกระท าอย่างหนึ่งอย่างใดโดยมิชอบ\n\n(๑) การคุ้มครองหรือการป้องกันบุคคลในครอบครัวไม่ให้ถูกกระท าด้วยความรุนแรงในครอบครัว และการป้องกันการกระท าความผิดอาญาซึ่งมีลักษณะเป็นการกระท าความรุนแรงในครอบครัว\n\nมาตรการคุมครองสวัสดิภาพอาจเปนการดําเนินการอยางหนึ่งอยางใด ดังตอไปนี้ (๑) ใหผูกระทําความรุนแรงในครอบครัวไปพบพนักงานเจาหนาที่ตามกําหนดระยะเวลา (๒) หามผูกระทําความรุนแรงในครอบครัวกอเหตุหรือยั่วยุดวยประการใด ๆ ไมวาจะโดยตรง หรือโดยออม อันจะกอใหเกิดความรุนแรงในครอบครัว",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, the framework repeatedly addresses “domestic violence” and related welfare protection processes, but it does not mention or define sexual violence/rape/sexual assault/sexual abuse/sexual harassment, nor does it classify sexual violence as a covered form with legal consequences.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define domestic violence broadly (including danger to life/body) and reference Criminal Code sections, but they do not explicitly mention “physical violence,” “physical abuse,” “assault,” “battery,” or “bodily harm” as such. Under the coding rules, physical violence must appear explicitly; it cannot be inferred from general references to harm to the body.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the domestic-violence definition includes harm to “mind” and “reputation” and the welfare measures include prohibitions on causing distress/annoyance, the candidate sentences do not explicitly identify “psychological violence/abuse,” “emotional violence/abuse,” “mental violence,” “verbal abuse,” or “coercive control” as such. The coding rules require explicit mention of psychological violence terms, not inference from general mental harm language.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention economic violence/abuse/exploitation, financial abuse, deprivation of economic resources, or neglect as a form of violence against women. References to family hardship/assistance and general family promotion are not explicitly linked to economic abuse or neglect as violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention early/child marriage, FGM/C, honour crimes, female infanticide, or any similar harmful practice, nor do they establish minimum-age or protective rules targeting such practices.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of femicide/feminicide, gender-motivated killing of women, or any equivalent term, and no provisions establishing femicide-specific aggravation, classification, or monitoring.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "(๘) Having never been punished for an offense under the law on protection of persons subjected to domestic violence, the law on child protection, the law on juvenile and family court and juvenile and family case procedure, or the law on prevention and suppression of human trafficking;",
+      "rationale": "The candidate sentences explicitly reference “the law on prevention and suppression of human trafficking” (as a disqualifying prior punishment criterion for committee members). This is a mention of trafficking in the legal framework, but it does not itself define/prohibit trafficking or establish trafficking-specific protections/services within the shown provisions.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๘) ไมเคยถูกลงโทษในการกระทําความผิดตามกฎหมายวาดวยการคุมครองผูถูกกระทําดวย ความรุนแรงในครอบครัว กฎหมายวาดวยการคุมครองเด็ก กฎหมายวาดวยศาลเยาวชนและครอบครัว และวิธีพิจารณาคดีเยาวชนและครอบครัว หรือกฎหมายวาดวยการปองกันและปราบปรามการคามนุษย",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention sexual exploitation, sexual slavery, forced prostitution, or any sexual-exploitation nexus. A reference to human trafficking law (without specifying sexual exploitation) is insufficient under the coding rules for this indicator.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to reporting by “electronic means” and to sending annoying messages “by electronic media” as an example of conduct causing distress/annoyance, but they do not recognize or define cyber violence/cyber harassment/cyberbullying/online sexual exploitation as a distinct technology-facilitated form of violence. The electronic references appear as modalities within domestic-violence-related measures rather than an explicit technology-facilitated violence category as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.62,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.62
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(1) If the domestic violence constitutes an offense under Section 295, Section 379, Section 391, Section 392, Section 393, Section 397, and Section 398 of the Criminal Code, such offense shall be a compoundable offense.",
+      "rationale": "The candidate sentences explicitly link acts characterized as domestic violence to specific Criminal Code offences, indicating that domestic violence conduct can constitute criminal offences under the Criminal Code (i.e., subject to criminal sanction). While this Act’s remark discusses abolishing domestic-violence-specific offences, the operative text still treats domestic violence as potentially constituting Criminal Code offences, satisfying the criterion that the legal framework establishes criminal penalties for at least one form of violence against women.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๑) หากการกระท าความรุนแรงในครอบครัวเป็นความผิดตามมาตรา ๒๙๕ มาตรา ๓๗๙ มาตรา ๓๙๑ มาตรา ๓๙๒ มาตรา ๓๙๓ มาตรา ๓๙๗ และมาตรา ๓๙๘ แห่งประมวลกฎหมายอาญา ให้ความผิดดังกล่าวเป็นความผิดอันยอมความได้",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "Yes",
+      "evidence": "In the case where the Family Promotion and Protection Center deems it appropriate to provide welfare protection, it shall have the power to file a petition for the court to issue a welfare protection order.\nIn the case where the court issues a welfare protection order requiring a domestic violence perpetrator to comply, the court may specify the starting and ending period, provided that it shall not exceed one year, except for rehabilitation treatment or physical or mental health treatment of the domestic violence perpetrator in the case where medical information has been submitted for the court's consideration, the court may specify a period exceeding one year.\nIn the case where the court orders a domestic violence perpetrator to give a bond and there is a violation of the bond, the provisions of Section 47 of the Criminal Code shall apply mutatis mutandis.",
+      "rationale": "The framework provides a welfare protection order mechanism: it specifies an applicant (Family Promotion and Protection Center may file a petition), an issuing authority (court issues the welfare protection order), a duration (court may specify start/end period not exceeding one year, with an exception), and a defined consequence for breach (violation of a bond tied to the order triggers application of Criminal Code provisions). These elements meet the substantive coding requirements for protection/restraining orders.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "ในกรณีที่ศูนย์ส่งเสริมและคุ้มครองครอบครัวเห็นสมควรให้มีการคุ้มครองสวัสดิภาพ ให้มีอ านาจยื่นค าร้องเพื่อให้ศาลมีค าสั่งคุ้มครองสวัสดิภาพได้ โดยให้น าบทบัญญัติตามหมวด ๑๕ การพิจารณาคดีคุ้มครองสวัสดิภาพ แห่งพระราชบัญญัติศาลเยาวชนและครอบครัวและวิธีพิจารณา คดีเยาวชนและครอบครัว พ.\n\nในกรณีที่ศาลมีค าสั่งคุ้มครองสวัสดิภาพให้ผู้กระท าความรุนแรงในครอบครัว ต้องปฏิบัติตาม ศาลจะก าหนดระยะเวลาเริ่มต้นและสิ้นสุดไว้ด้วยก็ได้ ทั้งนี้ ต้องไม่เกินกว่าหนึ่งปี เว้นแต่ การแก้ไขบ าบัดฟื้นฟูหรือการรักษาสุขภาพกายหรือจิตใจของผู้กระท าความรุนแรงในครอบครัว ในกรณี ที่มีการเสนอข้อมูลทางการแพทย์มาเพื่อประกอบการพิจารณาของศาล ศาลอาจก าหนดเวลาเกินกว่า หนึ่งปีก็ได้\n\nในกรณีที่ศาลสั่งให้ผู้กระท าความรุนแรงในครอบครัวท าทัณฑ์บน และมีการกระท าผิดทัณฑ์บน ให้น าความในมาตรา ๔๗ แห่งประมวลกฎหมายอาญา มาใช้บังคับโดยอนุโลม",
+      "evidence_original_aligned": true
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference police/administrative officials and procedures (e.g., inquiry officials sending records; coordination with police), but do not designate or mandate any specific specialised unit/desk/division within police services for handling violence against women cases, nor do they even generally state that police must provide specialised services to women victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text defines “Court” as the Juvenile and Family Court and references welfare protection order procedures, but it does not establish or mandate a specialised court/chamber or specialised judicial procedure specifically for violence against women cases (e.g., dedicated VAW chamber, fast-track VAW procedure, or mandated VAW-trained judges). The references shown are general to the existing Juvenile and Family Court framework rather than creating a specialised VAW mechanism.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise remove a marital/spousal exemption for sexual violence. The text concerns domestic violence generally and welfare protection orders, and references certain Criminal Code sections unrelated (in the provided excerpts) to rape/sexual offences; per the coding rules, marital rape cannot be inferred from general domestic violence provisions.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "Section ๖ There shall be a Committee called the \"Committee on Promotion of Family Development and Protection\" consisting of:\n(๑) The Prime Minister or a Deputy Prime Minister assigned by the Prime Minister, as Chairperson; (๒) The Minister of Social Development and Human Security, as Vice Chairperson; (๓) Ex officio members, namely the Permanent Secretary of the Ministry of Social Development and Human Security, the Permanent Secretary of the Ministry of Interior, the Permanent Secretary of the Ministry of Justice, the Permanent Secretary of the Ministry of Education, the Permanent Secretary of the Ministry of Public Health, the Attorney-General, and the Commissioner-General of the Royal Thai Police;\n(๓) To serve as a learning center for the promotion and development of families and the protection of welfare, and to serve as a coordination center with government agencies and the private sector in carrying out operations to promote and develop families and protect welfare.",
+      "rationale": "The text establishes a formal multi-agency committee with senior representatives from multiple ministries and the police, which is an institutional coordination mechanism. It also assigns the Family Promotion and Protection Center a role as a coordination center with government agencies and the private sector, reinforcing cross-sector coordination for implementation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "มาตรา ๖ ให้มีคณะกรรมการคณะหนึ่งเรียกว่า “คณะกรรมการส่งเสริมการพัฒนาและ คุ้มครองสถาบันครอบครัว” ประกอบด้วย\n\n(๑) นายกรัฐมนตรีหรือรองนายกรัฐมนตรีซึ่งนายกรัฐมนตรีมอบหมาย เป็นประธานกรรมการ (๒) รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เป็นรองประธานกรรมการ (๓) กรรมการโดยต าแหน่ง ได้แก่ ปลัดกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ ปลัดกระทรวงมหาดไทย ปลัดกระทรวงยุติธรรม ปลัดกระทรวงศึกษาธิการ ปลัดกระทรวงสาธารณสุข อัยการสูงสุด และผู้บัญชาการต ารวจแห่งชาติ\n\n(๓) เปนศูนยกลางแหงการเรียนรูในการสงเสริมและพัฒนาครอบครัวและการคุมครองสวัสดิภาพ และเปนศูนยกลางในการประสานงานกับหนวยงานของรัฐและเอกชนในการดําเนินการเพื่อสงเสริมและ พัฒนาครอบครัวและคุมครองสวัสดิภาพ",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "Yes",
+      "evidence": "(๒) To provide knowledge and understanding, advice and guidance, and mediation and conciliation in matters of family problems, including receiving notifications, collecting, and compiling facts concerning acts of domestic violence for the benefit of filing petitions or statements to the court and the protection of welfare.",
+      "rationale": "The framework assigns the Family Promotion and Protection Center an explicit duty to receive notifications and to collect and compile facts concerning acts of domestic violence, which constitutes a mandated data/documentation function on domestic violence incidents/cases.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๒) ใหความรูความเขาใจ คําปรึกษาแนะนํา และไกลเกลี่ยประนีประนอม ในเรื่องของปญหา เกี่ยวกับครอบครัว รวมทั้งรับแจง รวบรวม และประมวลขอเท็จจริงเกี่ยวกับการกระทําความรุนแรงใน ครอบครัว เพื่อประโยชนในการยื่นคํารองขอหรือคําแถลงตอศาล และการคุมครองสวัสดิภาพ",
+      "evidence_original_aligned": true
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences explicitly require or establish gender mainstreaming (e.g., mainstreaming mechanism, focal points, or integration into planning/budgeting) as an institutional implementation approach. References to women’s promotion/development appear only as an expertise area for committee member selection, not as a gender mainstreaming mechanism.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "(๕) To implement programs and guidelines for the capacity development of officials and personnel involved in the promotion and development of families and the protection of welfare, including the evaluation of the performance of officials and personnel in Family Promotion and Protection Centers.",
+      "rationale": "The framework assigns the Family Promotion and Protection Center a duty to implement programs and guidelines for capacity development of officials and personnel involved in promotion/development of families and welfare protection, which is a direct provision for capacity building of implementing personnel.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๕) ด ำเนินกำรตำมแผนงำนและแนวทำงในกำรพัฒนำศักยภำพของพนักงำนเจ้ำหน้ำที่และบุคลำกร ที่เกี่ยวข้องกับกำรส่งเสริมและพัฒนำครอบครัวและกำรคุ้มครองสวัสดิภำพ รวมทั้งประเมินผลกำรปฏิบัติงำน ของพนักงำนเจ้ำหน้ำที่และบุคลำกรในศูนย์ส่งเสริมและคุ้มครองครอบครัว",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "(๒) To monitor and evaluate the implementation of policies, strategies, master plans, programs, measures, and guidelines for the promotion and development of families and the protection of welfare, including the reporting of results concerning the promotion and development of families and the protection of welfare to the Council of Ministers and the Parliament for acknowledgment at least once a year.",
+      "rationale": "The framework assigns the Committee a duty to monitor and evaluate implementation of policies/strategies/master plans/programs/measures/guidelines and to report results at least annually, which constitutes an established monitoring and evaluation and reporting mechanism relevant to the Act’s implementation (including welfare protection/domestic violence-related measures).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๒) ติดตามและประเมินผลการด าเนินงานตามนโยบาย ยุทธศาสตร์ แผนหลัก แผนงาน มาตรการ และแนวทางในการส่งเสริมและพัฒนาครอบครัวและการคุ้มครองสวัสดิภาพ รวมทั้งรายงานผล เกี่ยวกับการส่งเสริมและพัฒนาครอบครัวและการคุ้มครองสวัสดิภาพต่อคณะรัฐมนตรีและรัฐสภาเพื่อทราบ อย่างน้อยปีละหนึ่งครั้ง",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not contain any binding requirement to allocate budget/funding from the national budget or a dedicated fund for violence/domestic-violence response or prevention. References to possible assistance/support in resources or finance appear as discretionary support upon request, not a mandatory budget allocation requirement.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "For the implementation of this Act, the Provincial Office of Social Development and Human Security shall be the Family Promotion and Protection Center in the provincial area, and the Department of Women's Affairs and Family Development shall be the Family Promotion and Protection Center in the Bangkok Metropolitan Area, and shall have the following duties and powers:\n(๓) To serve as a learning center for the promotion and development of families and the protection of welfare, and to serve as a coordination center with government agencies and the private sector in carrying out operations to promote and develop families and protect welfare.\n(๔) To ensure that victims of domestic violence receive assistance and protection on a preliminary temporary basis, receive medical examination and treatment according to medical standards, receive counseling and guidance from psychiatrists, psychologists, social workers, as well as receive remedies, rehabilitation, or other appropriate assistance\n(๕) To coordinate with administrative officials or police, hospital officials, or officials under other laws related to welfare protection to proceed under (๔)",
+      "rationale": "The Act establishes Family Promotion and Protection Centers as designated institutions for implementation, including a coordination-center function with government and private sector actors, and assigns officials duties to ensure victims receive multiple forms of assistance (medical care, counselling, remedies/rehabilitation) while coordinating with police and hospitals. This amounts to an operative, designated mechanism coordinating/providing multi-sector services for domestic violence victims (including women).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "ในการปฏิบัติตามพระราชบัญญัตินี้ ให้ส านักงานพัฒนาสังคมและความมั่นคง ของมนุษย์จังหวัดเป็นศูนย์ส่งเสริมและคุ้มครองครอบครัวในเขตพื้นที่จังหวัด และให้กรมกิจการสตรีและ สถาบันครอบครัวเป็นศูนย์ส่งเสริมและคุ้มครองครอบครัวในเขตพื้นที่กรุงเทพมหานคร และให้มีหน้าที่ และอ านาจ ดังต่อไปนี้\n\n(๓) เปนศูนยกลางแหงการเรียนรูในการสงเสริมและพัฒนาครอบครัวและการคุมครองสวัสดิภาพ และเปนศูนยกลางในการประสานงานกับหนวยงานของรัฐและเอกชนในการดําเนินการเพื่อสงเสริมและ พัฒนาครอบครัวและคุมครองสวัสดิภาพ\n\n(๔) ด าเนินการให้ผู้ถูกกระท าด้วยความรุนแรงในครอบครัวได้รับการช่วยเหลือและความคุ้มครอง ในเบื้องต้นเป็นการชั่วคราว ได้เข้ารับการตรวจรักษาตามมาตรฐานทางการแพทย์ ได้รับค าปรึกษาแนะน าจาก จิตแพทย์ นักจิตวิทยา นักสังคมสงเคราะห์ ตลอดจนได้รับการเยียวยา บ าบัดฟื้นฟู หรือการช่วยเหลืออื่นใด ตามความเหมาะสม\n\n(๕) ประสานงานกับเจ้าหน้าที่ฝ่ายปกครองหรือต ารวจ เจ้าหน้าที่ของสถานพยาบาล หรือ พนักงานเจ้าหน้าที่ตามกฎหมายอื่นที่เกี่ยวข้องกับการคุ้มครองสวัสดิภาพเพื่อด าเนินการตาม (๔)",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Any person who witnesses or becomes aware of domestic violence shall report such information or news to an official, the Social Assistance Center of the Ministry of Social Development and Human Security, or directly to a Family Promotion and Protection Center for welfare protection.\nThe report under paragraph one may be made verbally, in writing, by telephone, by electronic means, or by any other method.",
+      "rationale": "The Act provides an operative reporting/help-seeking mechanism: any person who witnesses or becomes aware of domestic violence shall report to an official, the Social Assistance Center, or directly to a Family Promotion and Protection Center, and it specifies multiple channels including telephone and electronic means.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "ผู้ใดพบเห็นหรือทราบว่ามีการกระท าความรุนแรงในครอบครัว ให้แจ้งข้อมูล หรือข่าวสารกรณีดังกล่าวต่อพนักงานเจ้าหน้าที่ ศูนย์ช่วยเหลือสังคม กระทรวงการพัฒนาสังคมและ ความมั่นคงของมนุษย์ หรือแจ้งต่อศูนย์ส่งเสริมและคุ้มครองครอบครัวโดยตรง เพื่อให้การคุ้มครอง สวัสดิภาพ\n\nการแจ้งตามวรรคหนึ่งอาจกระท าโดยวาจา เป็นหนังสือ ทางโทรศัพท์ วิธีการทางอิเล็กทรอนิกส์ หรือวิธีการอื่นใด ทั้งนี้ การแจ้งดังกล่าวเมื่อได้กระท าโดยสุจริตย่อมได้รับความคุ้มครองและไม่ต้องรับผิด ทั้งทางแพ่ง ทางอาญา และทางปกครอง",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe welfare protection, reporting, and various assistance measures (medical, counselling, coordination) and protection orders (e.g., removing perpetrator from victim’s residence), but they do not establish or require shelters, safe houses, refuge centres, temporary accommodation, or other residential protection for victims.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved provisions cover reporting, welfare protection procedures, and victim assistance such as medical examination and counselling, but they do not provide legal aid/assistance, legal advice, or legal representation for victims/survivors of domestic violence.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(๔) To ensure that victims of domestic violence receive assistance and protection on a preliminary temporary basis, receive medical examination and treatment according to medical standards, receive counseling and guidance from psychiatrists, psychologists, social workers, as well as receive remedies, rehabilitation, or other appropriate assistance\n(๕) To coordinate with administrative officials or police, hospital officials, or officials under other laws related to welfare protection to proceed under (๔)",
+      "rationale": "Officials are tasked to ensure victims receive medical examination and treatment according to medical standards, and to coordinate with hospital officials to provide such assistance. This is an operative linkage between violence victim support and medical services.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๔) ด าเนินการให้ผู้ถูกกระท าด้วยความรุนแรงในครอบครัวได้รับการช่วยเหลือและความคุ้มครอง ในเบื้องต้นเป็นการชั่วคราว ได้เข้ารับการตรวจรักษาตามมาตรฐานทางการแพทย์ ได้รับค าปรึกษาแนะน าจาก จิตแพทย์ นักจิตวิทยา นักสังคมสงเคราะห์ ตลอดจนได้รับการเยียวยา บ าบัดฟื้นฟู หรือการช่วยเหลืออื่นใด ตามความเหมาะสม\n\n(๕) ประสานงานกับเจ้าหน้าที่ฝ่ายปกครองหรือต ารวจ เจ้าหน้าที่ของสถานพยาบาล หรือ พนักงานเจ้าหน้าที่ตามกฎหมายอื่นที่เกี่ยวข้องกับการคุ้มครองสวัสดิภาพเพื่อด าเนินการตาม (๔)",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "(๔) To ensure that victims of domestic violence receive assistance and protection on a preliminary temporary basis, receive medical examination and treatment according to medical standards, receive counseling and guidance from psychiatrists, psychologists, social workers, as well as receive remedies, rehabilitation, or other appropriate assistance",
+      "rationale": "The Act requires that victims receive counselling and guidance from psychiatrists, psychologists, and social workers as part of assistance and protection, which constitutes psychosocial/psychological support services in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๔) ด าเนินการให้ผู้ถูกกระท าด้วยความรุนแรงในครอบครัวได้รับการช่วยเหลือและความคุ้มครอง ในเบื้องต้นเป็นการชั่วคราว ได้เข้ารับการตรวจรักษาตามมาตรฐานทางการแพทย์ ได้รับค าปรึกษาแนะน าจาก จิตแพทย์ นักจิตวิทยา นักสังคมสงเคราะห์ ตลอดจนได้รับการเยียวยา บ าบัดฟื้นฟู หรือการช่วยเหลืออื่นใด ตามความเหมาะสม",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the committee composition references expertise in “culture and religion,” and the Act provides counselling by mental-health and social-work professionals, none of the candidate sentences establish or provide religious/spiritual counselling or faith-based victim support services.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "(๔) To ensure that victims of domestic violence receive assistance and protection on a preliminary temporary basis, receive medical examination and treatment according to medical standards, receive counseling and guidance from psychiatrists, psychologists, social workers, as well as receive remedies, rehabilitation, or other appropriate assistance",
+      "rationale": "The Act includes, within officials’ duties toward victims, provision of “remedies” and “rehabilitation” (and other appropriate assistance). This is an operative commitment to recovery/rehabilitation support for victims of domestic violence, even if not detailed as long-term reintegration programming.",
+      "coverage": "Substantive",
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๔) ด าเนินการให้ผู้ถูกกระท าด้วยความรุนแรงในครอบครัวได้รับการช่วยเหลือและความคุ้มครอง ในเบื้องต้นเป็นการชั่วคราว ได้เข้ารับการตรวจรักษาตามมาตรฐานทางการแพทย์ ได้รับค าปรึกษาแนะน าจาก จิตแพทย์ นักจิตวิทยา นักสังคมสงเคราะห์ ตลอดจนได้รับการเยียวยา บ าบัดฟื้นฟู หรือการช่วยเหลืออื่นใด ตามความเหมาะสม",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "Yes",
+      "evidence": "(6) Requiring the perpetrator of domestic violence to receive psychosocial counseling or corrective treatment and rehabilitation at a medical facility or specialized facility.\n(7) Requiring the perpetrator of domestic violence to receive corrective treatment and rehabilitation for alcohol addiction, gambling, any addictive substance, or any other behavior which is the cause of the violence at a medical facility or treatment facility.\nRequiring the perpetrator of domestic violence to receive corrective treatment and rehabilitation or other treatment in addition to (6) and (7) according to announcements of the Ministry of Public Health.",
+      "rationale": "Welfare protection measures that may be proposed/ordered include requiring the perpetrator to receive psychosocial counselling and corrective treatment/rehabilitation at medical or specialized facilities, including addiction-related rehabilitation and additional treatment per public health announcements. These are perpetrator-focused intervention/rehabilitation measures aimed at behaviour change and preventing reoffending.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๖) ใหผูกระทําความรุนแรงในครอบครัวเขารับคําปรึกษาแนะนําทางจิตวิทยาสังคม หรือ การแกไขบําบัดฟนฟู ณ สถานพยาบาลหรือสถานที่ที่มีความเชี่ยวชาญเฉพาะดาน\n\n(๗) ใหผูกระทําความรุนแรงในครอบครัวเขารับการแกไขบําบัดฟนฟูอาการติดสุรา การพนัน สิ่งเสพติดใด ๆ หรือพฤติกรรมอื่นใด ซึ่งเปนตนเหตุของการกระทําความรุนแรง ณ สถานพยาบาลหรือ สถานบําบัด\n\n(๑๑) ให้ผู้กระท าความรุนแรงในครอบครัวเข้ารับการแก้ไขบ าบัดฟื้นฟูหรือเข้ารับการรักษาอื่น นอกจาก (๖) และ (๗) ตามประกาศของกระทรวงสาธารณสุข",
+      "evidence_original_aligned": true
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss domestic violence definitions, institutional arrangements, welfare protection measures, reporting, confidentiality of information, and providing general knowledge/advice on family problems and welfare protection. None of the candidate sentences explicitly require or provide public information/awareness/education activities specifically about violence against women (or gender-based violence) as a primary prevention measure; references to providing knowledge are framed around family promotion, family problems, or handling domestic violence cases rather than awareness-raising/campaigns to prevent VAW.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions to provide knowledge and understanding for family promotion and development (e.g., marriage, family relations, citizenship rights) and advice/guidance on family matters, but they do not explicitly provide information/education/awareness activities about gender equality or women’s rights, nor do they link any such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text establishes domestic-violence-related mechanisms (definitions, reporting, welfare protection orders) and includes a confidentiality rule with an exception for disclosure for educational/public benefit purposes, it does not specify dissemination or public education about laws/policies/legal protections concerning violence against women (or domestic violence) as a prevention activity. The ‘educational purposes’ clause concerns disclosure conditions, not an obligation to educate the public about VAW laws or policies.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention educational development as an expertise area for committee membership and describe providing knowledge/understanding for family promotion, but they do not explicitly identify education systems, curricula, educational institutions, or improving education quality as a measure to prevent violence against women (or domestic violence). No school/curriculum-based prevention linkage is stated.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not include any prevention programmes or activities specifically targeting men or boys, nor do they address masculinities or harmful gender norms as a strategy to prevent violence against women. References to ‘husband and wife’ knowledge or family relationships are general and not framed as engaging men/boys for VAW prevention.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "(๔) To promote the provision of support, coordination, monitoring, and assistance to government agencies, the private sector, and civil society that carry out the promotion and development of families and the protection of welfare.\nIn the case where any man and woman wish to register a marriage, if there is a request for advice or guidance on matters relating to families, the registrar under the law on family registration may provide advice or guidance on matters relating to families as requested, or coordinate with the Family Promotion and Protection Center, CFDC, or private organizations with the objective of promoting and developing families to carry out the operations on their behalf.",
+      "rationale": "The operative provisions assign duties/powers to promote support/coordination/assistance to civil society and allow coordination with private organizations, which constitutes an authorised collaboration mechanism relevant to domestic violence/welfare protection under the Act.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๔) สงเสริมใหมีการสนับสนุน ประสานงาน ติดตามผล และชวยเหลือหนวยงานของรัฐ เอกชน และภาคประชาสังคม ที่ดําเนินการสงเสริมและพัฒนาครอบครัวและการคุมครองสวัสดิภาพ\n\nในกรณีที่ชายหญิงใดประสงค์จะจดทะเบียนสมรส หากมีการร้องขอค าปรึกษา หรือค าแนะน าในเรื่องเกี่ยวกับครอบครัว นายทะเบียนตามกฎหมายว่าด้วยการจดทะเบียนครอบครัว อาจให้ค าปรึกษาหรือค าแนะน าในเรื่องเกี่ยวกับครอบครัวตามที่ได้มีการร้องขอนั้น หรือประสานศูนย์ส่งเสริม และคุ้มครองครอบครัว ศพค. หรือองค์กรเอกชนที่มีวัตถุประสงค์ในการส่งเสริมและพัฒนาครอบครัว ให้ด าเนินการแทนได้",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references “culture and religion” only as fields of expertise for selecting qualified committee members, but does not establish or require engagement/collaboration with religious or traditional leaders/organisations in preventing or responding to domestic violence/VAW.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the Ministry of Education is represented on the Committee, and there are references to “educational development” as an expertise area, the candidate sentences do not establish or require collaboration with schools/universities/education institutions for domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention national and international roles in general, but do not establish any operative mechanism for cooperation with international organisations specifically on domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions regulate publication/advertising/dissemination of information about domestic violence cases (privacy/protection), but they do not establish or require collaboration/engagement with media actors as partners in prevention, awareness-raising, or response.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the Act allows/encourages reporting by “any person” and mentions civil society in a general support role, the coding rules exclude inferring community engagement merely from reporting duties, and the candidate sentences do not otherwise establish community participation/mobilisation mechanisms for domestic violence/VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "(๓) To serve as a learning center for the promotion and development of families and the protection of welfare, and to serve as a coordination center with government agencies and the private sector in carrying out operations to promote and develop families and protect welfare.\nIn the case where any employer or owner of an establishment wishes to implement such policies, strategies, and master plan for the promotion and development of families in order to promote and develop families for personnel under their jurisdiction, they may request government agencies to consider providing assistance or support in terms of resources, academic support, personnel development, or any other assistance or support.",
+      "rationale": "Operative provisions assign the Centers a coordination role with the private sector and explicitly provide a mechanism for employers/establishment owners to seek government assistance/support to implement family promotion/development policies, which are part of the Act’s framework that includes domestic violence prevention and welfare protection.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(๓) เปนศูนยกลางแหงการเรียนรูในการสงเสริมและพัฒนาครอบครัวและการคุมครองสวัสดิภาพ และเปนศูนยกลางในการประสานงานกับหนวยงานของรัฐและเอกชนในการดําเนินการเพื่อสงเสริมและ พัฒนาครอบครัวและคุมครองสวัสดิภาพ\n\nในกรณีที่นายจ้างหรือเจ้าของสถานประกอบกิจการใดประสงค์จะด าเนินการตามนโยบาย ยุทธศาสตร์ และแผนหลักในการส่งเสริมและพัฒนาครอบครัวดังกล่าว เพื่อให้การส่งเสริมและพัฒนาครอบครัวแก่ บุคลากรในสังกัด อาจขอให้หน่วยงานของรัฐพิจารณาให้การช่วยเหลือหรือการสนับสนุนด้านทรัพยากร ด้านวิชาการ การพัฒนาบุคลากร หรือการช่วยเหลือหรือการสนับสนุนอื่นใด ทั้งนี้ ให้เป็นไปตามหลักเกณฑ์ วิธีการ และเงื่อนไขที่รัฐมนตรีก าหนดในระเบียบ โดยค าแนะน าของคณะกรรมการ",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention that CFDCs may request financial assistance from “government agencies” and discuss implementation roles of various agencies, but they do not explicitly identify local government budgets or local government budget allocations as a funding source.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "Yes",
+      "evidence": "A CFDC may submit an application for government agencies to consider providing assistance or support in terms of finance, resources, academics, personnel development, or any other aspect in carrying out operations to promote and develop families or protect welfare.",
+      "rationale": "The policy states that a CFDC may apply to government agencies for assistance or support “in terms of finance,” which constitutes an explicit government financing source (national-level government support) even though no specific budget line or amount is provided.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "ศพค. อาจยื่นคําขอเพื่อให้หน่วยงานของรัฐพิจารณาให้การช่วยเหลือหรือ การสนับสนุนด้านการเงิน ด้านทรัพยากร ด้านวิชาการ ด้านพัฒนาบุคลากร หรือด้านอื่นใด ในการดําเนินการเพื่อส่งเสริมและพัฒนาครอบครัว หรือการคุ้มครองสวัสดิภาพ",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only international-related reference concerns Thailand’s role at the national and international levels, but there is no explicit mention of international assistance, donors, UN agencies, foreign governments, or international funding/support for implementation or services.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references other laws and allows requests for financial support from government agencies, it does not specify any distinct “other legal sources” of funding (e.g., dedicated funds established under other statutes, earmarked levies, or other legally constituted funding mechanisms) as budget sources.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe provincial offices as implementation centers and mention possible financial assistance from government agencies, but they do not explicitly identify provincial government budgets as a funding source.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 17,
+    "resolved": 17,
+    "rate": 1.0
+  }
+}

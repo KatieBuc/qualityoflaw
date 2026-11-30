@@ -1,0 +1,973 @@
+{
+  "policy_file": "TCD_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T16:03:06.722404+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "Being married to the person penetrated is not an excuse for the crime of rape; Violence in the family environment: abuse of power or intentional neglect with a view to dominating, subjugating, controlling or assaulting women and girls physically, verbally, psychologically, patrimonially, economically and sexually, inside or outside the family home, whether the aggressor is or has been linked to his or her victim by family relations; Domestic violence: any physical or sexual violence committed by one person against another person when the two parties are married, cohabiting, or consanguineous, or living in the same house, or when the two parties have had an intimate relationship in the past but are no longer together; Economic violence: the use of one's means to slow down or prevent the economic or financial development of any person, or the act of preventing any person from enjoying his or her socio-economic rights; Patrimonial violence: any act or negligence affecting the survival of the victim and consisting in transforming, removing, destroying, retaining or misappropriating objects, personal documents, property and valuables, patrimonial rights or economic resources intended to cover his or her needs and which may extend to damage caused to property common to or owned by the victim;\n(1) Each prosecutor's office must designate at least one of its trained members who will be responsible for representing the public prosecution in all cases of domestic and sexual violence against women and girls.\n1. conjugal violence is punished with imprisonment from six (6) months to three (3) years and a fine from 500,000 to 5,000,000 CFA francs.",
+      "rationale": "The text contains an operative definition of domestic violence and related family-environment violence, assigns institutional responsibilities for handling domestic violence cases, and provides penal sanctions for conjugal/domestic violence, meeting the substantive threshold.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف في الوسط العائلي: إساءة استخدام السلطة أو الإهمال المتعمد بهدف الهيمنة، الإخضاع، التحكم أو الاعتداء على النساء والفتيات جسدياً، لفظياً، نفسياً، مادياً، اقتصادياً وجنسياً، داخل أو خارج المنزل العائلي، سواء كان المعتدي مرتبطاً أو كان مرتبطاً بضحاياه بعلاقات أسرية. العنف المنزلي: أي عنف جسدي أو جنسي يرتكبه شخص ضد شخص آخر عندما يكون الطرفان متزوجين، أو متعايشين، أو تربطها قرابة، أو يعيشان في نفس المنزل، أو عندما كان للطرفين علاقة حميمة في الماضي ولكنها لم يعوداً معاً. العنف الاقتصادي: قيام شخص باستخدام موارده لإبطاء أو منع التطور الاقتصادي أو المالي لأي شخص، أو منع أي شخص من التمتع بحقوقه الاجتماعية والاقتصادية. العنف المادي: أي فعل أو إهمال يؤثر على بقاء الضحية ويتكون من تحويل، سحب، تدمير، احتجاز أو تحويل أشياء، وثائق شخصية، ممتلكات وقيم، حقوق مادية أو موارد et valeurs, droits patrimoniaux ou ressources économiques destinées à couvrir ses besoins et pouvant s'étendre aux dommages causés aux biens communs ou propres à la victime ;\n\n(1) Chaque parquet doit désigner au moins l'un de ses membres formé qui sera chargé de représenter le ministère public dans tous les dossiers de violences domestiques et sexuelles à l'égard des femmes et des filles.\n\n1. la violence conjugale est punie d'un emprisonnement de six (6) mois à trois (3) ans et d'une amende de 500.000 à 5.000.000 francs CFA.",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Procuring: the activity of one who facilitates the debauchery of others by acting as an intermediary, thereby deriving benefit from the fruits of that activity; Forced sterilization: the act of committing or causing to be committed on a woman without her free consent or without a justified medical decision, an act of a nature to deprive her of her biological and organic capacity to reproduce; Rape: any act of vaginal, anal or oral penetration by another person's sex organ or vaginal or anal penetration by any object without the intelligent and voluntary consent of the person penetrated.\nArticle 32: the following acts of violence of a sexual nature are also punished in accordance with this order:\n(2) Rape is punished with imprisonment from eight (8) to fifteen (15) years.",
+      "rationale": "The framework defines rape and includes sexual violence within the operative definition/classification of violence, and it criminalises sexual violence acts (including rape and sexual harassment) with specified penalties, which is substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.96,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.96
+      },
+      "evidence_verified": true,
+      "evidence_original": "Violence patrimoniale : tout acte ou négligence affectant la survie de la victime et consistant à transformer, soustraire, détruire, retenir ou détourner des objets, documents personnels, biens القيادة: نشاط الشخص الذي يسهل فسق الآخرين من خلال العمل كوسيط، مستفيدًا من ثمار هذا النشاط. التعقيم القسري: قيام شخص بفعل أو التسبب في فعل على امرأة دون موافقتها الحرة أو دون قرار طبي مبرر، عملاً من شأنه أن يحرمها من قدرتها البيولوجية والعضوية على الإنجاب. الاغتصاب: أي فعل اخرتاق مهبلي، شرحي أو فموي بواسطة عضو جنسي لشخص آخر أو اخرتاق مهبلي أو شرحي بواسطة أي جسم دون الموافقة الذكية والطوعية للشخص المخرق.\n\nالمادة 32 : نعاقب أعمال العنف ذات الطابع الجنسي التالية أيضًا وفقًا لهذا الأمر:\n\n(2) Viol est puni d'une peine d'emprisonnement de huit (8) à quinze (15) ans.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Physical violence: any type of act causing non-accidental harm, through the use of physical force or any type of weapon or object that may or may not cause internal, external or both injuries; Psychological or moral violence: the act of subjecting any person to repeated actions or words having the object or effect of degrading living conditions likely to infringe his or her rights and dignity, to impair his or her physical or mental health or to compromise his or her projects or future.\n2. Assault and battery are punished with imprisonment from one year to twenty years depending on the cases (articles 307 to 310 and 357 of the Chadian Penal Code).",
+      "rationale": "Physical violence is explicitly defined and assault/battery are addressed through operative penal provisions specifying punishment, satisfying substantive coverage of physical violence.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الاقتصادي: قيام شخص باستخدام موارده لإبطاء أو منع التطور الاقتصادي أو المالي لأي شخص، أو منع أي شخص من التمتع بحقوقه الاجتماعية والاقتصادية. العنف المادي: أي فعل أو إهمال يؤثر على بقاء الضحية ويتكون من تحويل، سحب، تدمير، احتجاز أو تحويل أشياء، وثائق شخصية، ممتلكات وقيم، حقوق مادية أو موارد et valeurs, droits patrimoniaux ou ressources économiques destinées à couvrir ses besoins et pouvant s'étendre aux dommages causés aux biens communs ou propres à la victime ; Violence physique : tout type d'acte entraînant un dommage non accidentel, moyennant le recours à la force physique ou à tout type d'arme ou d'objet pouvant provoquer ou non des lésions internes, externes ou les deux à la fois ; Violence psychologique ou morale : le fait de soumettre toute personne à des agissements ou paroles répétés ayant pour objet ou pour effet une dégradation des conditions de vie susceptibles de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre ses projets ou son avenir.\n\n2. الضرب والجروح يُعاقب عليها بالسجن من سنة واحدة إلى عشرين سنة حسب الحالات (المواد 307 إلى 310 و357 من القانون الجنائي التشادي).",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "Physical violence: any type of act causing non-accidental harm, through the use of physical force or any type of weapon or object that may or may not cause internal, external or both injuries; Psychological or moral violence: the act of subjecting any person to repeated actions or words having the object or effect of degrading living conditions likely to infringe his or her rights and dignity, to impair his or her physical or mental health or to compromise his or her projects or future.\n3. Degrading, humiliating or inhuman treatment likely to cause psychological distress: Imprisonment from six (6) months to three (3) years and a fine from 500,000 to 5,000,000 CFA francs.",
+      "rationale": "Psychological (moral) violence is explicitly defined, and the penal provisions include punishment for treatment likely to cause psychological distress, indicating operative legal consequences and thus substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف الاقتصادي: قيام شخص باستخدام موارده لإبطاء أو منع التطور الاقتصادي أو المالي لأي شخص، أو منع أي شخص من التمتع بحقوقه الاجتماعية والاقتصادية. العنف المادي: أي فعل أو إهمال يؤثر على بقاء الضحية ويتكون من تحويل، سحب، تدمير، احتجاز أو تحويل أشياء، وثائق شخصية، ممتلكات وقيم، حقوق مادية أو موارد et valeurs, droits patrimoniaux ou ressources économiques destinées à couvrir ses besoins et pouvant s'étendre aux dommages causés aux biens communs ou propres à la victime ; Violence physique : tout type d'acte entraînant un dommage non accidentel, moyennant le recours à la force physique ou à tout type d'arme ou d'objet pouvant provoquer ou non des lésions internes, externes ou les deux à la fois ; Violence psychologique ou morale : le fait de soumettre toute personne à des agissements ou paroles répétés ayant pour objet ou pour effet une dégradation des conditions de vie susceptibles de porter atteinte à ses droits et à sa dignité, d'altérer sa santé physique ou mentale ou de compromettre ses projets ou son avenir.\n\n3. Traitements dégradants, humiliants ou inhumains de nature à causer un trouble psychologique: Un emprisonnement de six (6) mois à trois (3) ans et une amende de 500.000 à 5.000.000 francs CFA.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "Being married to the person penetrated is not an excuse for the crime of rape; Violence in the family environment: abuse of power or intentional neglect with a view to dominating, subjugating, controlling or assaulting women and girls physically, verbally, psychologically, patrimonially, economically and sexually, inside or outside the family home, whether the aggressor is or has been linked to his or her victim by family relations; Domestic violence: any physical or sexual violence committed by one person against another person when the two parties are married, cohabiting, or consanguineous, or living in the same house, or when the two parties have had an intimate relationship in the past but are no longer together; Economic violence: the use of one's means to slow down or prevent the economic or financial development of any person, or the act of preventing any person from enjoying his or her socio-economic rights; Patrimonial violence: any act or negligence affecting the survival of the victim and consisting in transforming, removing, destroying, retaining or misappropriating objects, personal documents, property and valuables, patrimonial rights or economic resources intended to cover his or her needs and which may extend to damage caused to property common to or owned by the victim;",
+      "rationale": "The ordinance includes an operative definition of economic violence (and patrimonial violence) as part of the violence framework, which is sufficient for substantive inclusion under the coding rules.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف في الوسط العائلي: إساءة استخدام السلطة أو الإهمال المتعمد بهدف الهيمنة، الإخضاع، التحكم أو الاعتداء على النساء والفتيات جسدياً، لفظياً، نفسياً، مادياً، اقتصادياً وجنسياً، داخل أو خارج المنزل العائلي، سواء كان المعتدي مرتبطاً أو كان مرتبطاً بضحاياه بعلاقات أسرية. العنف المنزلي: أي عنف جسدي أو جنسي يرتكبه شخص ضد شخص آخر عندما يكون الطرفان متزوجين، أو متعايشين، أو تربطها قرابة، أو يعيشان في نفس المنزل، أو عندما كان للطرفين علاقة حميمة في الماضي ولكنها لم يعوداً معاً. العنف الاقتصادي: قيام شخص باستخدام موارده لإبطاء أو منع التطور الاقتصادي أو المالي لأي شخص، أو منع أي شخص من التمتع بحقوقه الاجتماعية والاقتصادية. العنف المادي: أي فعل أو إهمال يؤثر على بقاء الضحية ويتكون من تحويل، سحب، تدمير، احتجاز أو تحويل أشياء، وثائق شخصية، ممتلكات وقيم، حقوق مادية أو موارد et valeurs, droits patrimoniaux ou ressources économiques destinées à couvrir ses besoins et pouvant s'étendre aux dommages causés aux biens communs ou propres à la victime ;",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "1. Any person who commits or participates in a forced or arranged marriage against a woman or girl, as defined in this order, is punished with imprisonment from five (5) years to ten (10) years and a fine from 500,000 to 5,000,000 (paragraph 1 of the Penal Code).\nFemale genital mutilation/Excision is punished with imprisonment from one year to ten years depending on the cases (article 318 paragraphs 1 and 2): closure of professional premises and prohibition from practicing the profession for medical personnel (article 318 paragraph 3 of the Penal Code).\n1. All harmful traditional practices against women constitute common law crimes and are punishable under the provisions in force in the Republic of Chad.",
+      "rationale": "The framework criminalises forced/arranged marriage and female genital mutilation/excision with specified penalties, and also states harmful traditional practices against women are punishable, meeting substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.94,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.94
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. كل شخص يرتكب أو يشارك في زواج قسري أو مرتب له ضد امرأة أو فتاة، كما هو محدد في هذا الأمر، يُعاقب بالسجن من خمس (5) سنوات إلى عشر (10) سنوات وبغرامة من 500.000 إلى 5.000.000 (الفترة 1 من القانون الجنائي).\n\nيُعاقب على تشويه الأعضاء التناسلية الأنثوية/الختان بالسجن من سنة إلى عشر سنوات حسب الحالات (المادة 318 الفقرتان 1 و2): إغلاق المحل المهني وحظر ممارسة المهنة للموظفين الطبيين (المادة 318 الفقرة 3 من القانون الجنائي).\n\n1. تُشكل جميع الممارسات التقليدية الضارة بالنساء جرائم قانون عام ويُعاقب عليها بالنصوص السارية في جمهورية تشاد.",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention femicide/feminicide or an equivalent concept (gender-motivated killing of women), nor do they establish a specific aggravating factor or monitoring mechanism tied to femicide.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "Physical or moral, sexual and psychological violence- exercised within the community including rape, sexual assaults and abuse, sexual harassment, including cyber-harassment as provided for by the Chadian Criminal Code and intimidation at work, in educational institutions and other places, procuring, trafficking in persons, forced prostitution.",
+      "rationale": "The operative definition/classification of violations explicitly includes “trafficking in persons,” which is sufficient to count as substantive coverage under the rules (inclusion in an operative definition/list).",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Les violences physiques ou morales, sexuelles et psychologiques- exercées au sein de la collectivité y compris le viol, les agressions et atteintes sexuelles, le harcèlement sexuel, y compris le cyber-harcèlement tel que prévu par le Code pénal tchadien et l'intimidation au travail, dans les établissements d'enseignement et autres lieux, le proxénétisme, la traite de personnes, la prostitution forcée.",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "Physical or moral, sexual and psychological violence- exercised within the community including rape, sexual assaults and abuse, sexual harassment, including cyber-harassment as provided for by the Chadian Criminal Code and intimidation at work, in educational institutions and other places, procuring, trafficking in persons, forced prostitution.",
+      "rationale": "The list of violations includes forced prostitution, which establishes a clear sexual-exploitation nexus and indicates the framework substantively covers sexual exploitation/slavery-type conduct (even if not labeled with those exact terms).",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Les violences physiques ou morales, sexuelles et psychologiques- exercées au sein de la collectivité y compris le viol, les agressions et atteintes sexuelles, le harcèlement sexuel, y compris le cyber-harcèlement tel que prévu par le Code pénal tchadien et l'intimidation au travail, dans les établissements d'enseignement et autres lieux, le proxénétisme, la traite de personnes, la prostitution forcée.",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "Yes",
+      "evidence": "Physical or moral, sexual and psychological violence- exercised within the community including rape, sexual assaults and abuse, sexual harassment, including cyber-harassment as provided for by the Chadian Criminal Code and intimidation at work, in educational institutions and other places, procuring, trafficking in persons, forced prostitution.",
+      "rationale": "The framework explicitly references cyber-harassment as a covered form of violence/violation, which constitutes recognition of technology-facilitated violence in an operative definition/list and therefore is substantive coverage.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Les violences physiques ou morales, sexuelles et psychologiques- exercées au sein de la collectivité y compris le viol, les agressions et atteintes sexuelles, le harcèlement sexuel, y compris le cyber-harcèlement tel que prévu par le Code pénal tchadien et l'intimidation au travail, dans les établissements d'enseignement et autres lieux, le proxénétisme, la traite de personnes, la prostitution forcée.",
+      "evidence_original_aligned": true
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "(1) Sexual harassment: Imprisonment from 6 months to 3 years and fine from 1,000,000 to 5,000,000 FCFA.\n(2) Rape is punished with imprisonment from eight (8) to fifteen (15) years.",
+      "rationale": "The framework contains operative penal provisions that attach specific criminal sanctions (imprisonment and fines) to forms of violence against women such as sexual harassment and rape, thereby establishing criminal penalties for VAW acts.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Harcèlement sexuel : Emprisonnement de 6 mois à 3 ans et amende de 1.000.000 à 5.000.000 FCFA.\n\n(2) Viol est puni d'une peine d'emprisonnement de huit (8) à quinze (15) ans.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss safety, access to reception centers, legal aid, and workplace reassignment for protection, but they do not establish a protection/restraining order mechanism with an application process, issuing authority, duration, and consequences for breach.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions strengthening capacity of judicial police officers and training, but it does not designate or mandate a specific specialised unit/desk/division within police services dedicated to handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "Yes",
+      "evidence": "1. Each prosecutor's office must appoint at least one of its trained members to represent the public prosecution in all cases of domestic and sexual violence against women and girls.\n2. Each court of first instance must appoint at least one investigating judge to investigate all cases of domestic and sexual violence against women and girls.\n3. The trial panel must include trained judges familiar with the field of gender-based violence.",
+      "rationale": "Operative provisions require prosecutorial and judicial specialization for VAW cases by mandating designated trained prosecutors, investigating judges, and trained judges on the trial panel for domestic and sexual violence cases, constituting a specialised judicial procedure/mechanism.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. يجب على كل نيابة عامة تعيين عضو واحد على الأقل من أعضائها المدربين ليتولى تمثيل النيابة العامة في جميع قضايا العنف المثلي والجنسي ضد النساء والفتيات.\n\n2. يجب على كل محكمة ابتدائية تعيين قاضي تحقيق واحد على الأقل ليتولى التحقيق في جميع قضايا العنف المثلي والجنسي ضد النساء والفتيات.\n\n3. يجب أن تشمل هيئة الحكم قضاة مدربين وملمين بمجال العنف القائم على النوع الاجتماعي.",
+      "evidence_original_aligned": true
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "Yes",
+      "evidence": "Being married to the person penetrated is not an excuse for the crime of rape; Violence in the family environment: abuse of power or intentional neglect with a view to dominating, subjugating, controlling or assaulting women and girls physically, verbally, psychologically, patrimonially, economically and sexually, inside or outside the family home, whether the aggressor is or has been linked to his or her victim by family relations; Domestic violence: any physical or sexual violence committed by one person against another person when the two parties are married, cohabiting, or consanguineous, or living in the same house, or when the two parties have had an intimate relationship in the past but are no longer together; Economic violence: the use of one's means to slow down or prevent the economic or financial development of any person, or the act of preventing any person from enjoying his or her socio-economic rights; Patrimonial violence: any act or negligence affecting the survival of the victim and consisting in transforming, removing, destroying, retaining or misappropriating objects, personal documents, property and valuables, patrimonial rights or economic resources intended to cover his or her needs and which may extend to damage caused to property common to or owned by the victim;",
+      "rationale": "The framework expressly removes a spousal exemption by stating that being married to the person penetrated is not an excuse for the crime of rape, which establishes applicability of rape liability within marriage.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "العنف في الوسط العائلي: إساءة استخدام السلطة أو الإهمال المتعمد بهدف الهيمنة، الإخضاع، التحكم أو الاعتداء على النساء والفتيات جسدياً، لفظياً، نفسياً، مادياً، اقتصادياً وجنسياً، داخل أو خارج المنزل العائلي، سواء كان المعتدي مرتبطاً أو كان مرتبطاً بضحاياه بعلاقات أسرية. العنف المنزلي: أي عنف جسدي أو جنسي يرتكبه شخص ضد شخص آخر عندما يكون الطرفان متزوجين، أو متعايشين، أو تربطها قرابة، أو يعيشان في نفس المنزل، أو عندما كان للطرفين علاقة حميمة في الماضي ولكنها لم يعوداً معاً. العنف الاقتصادي: قيام شخص باستخدام موارده لإبطاء أو منع التطور الاقتصادي أو المالي لأي شخص، أو منع أي شخص من التمتع بحقوقه الاجتماعية والاقتصادية. العنف المادي: أي فعل أو إهمال يؤثر على بقاء الضحية ويتكون من تحويل، سحب، تدمير، احتجاز أو تحويل أشياء، وثائق شخصية، ممتلكات وقيم، حقوق مادية أو موارد et valeurs, droits patrimoniaux ou ressources économiques destinées à couvrir ses besoins et pouvant s'étendre aux dommages causés aux biens communs ou propres à la victime ;",
+      "evidence_original_aligned": true
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "Yes",
+      "evidence": "(2) The State establishes appropriate mechanisms for multisectoral response to violence against women and girls.",
+      "rationale": "The framework explicitly provides that the State will establish mechanisms for a multisectoral response to violence against women and girls, which constitutes a formal cross-sectoral coordination mechanism in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) L'Etat met en place les mécanismes appropriés de réponse multisectorielle aux violences à l'égard des femmes et des filles.",
+      "evidence_original_aligned": true
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences establish or mandate a data/information system or require collection, recording, monitoring, reporting, management, or exchange of data on violence against women cases or victims. The passages focus on multisectoral response, service delivery, training, and justice handling, but not data functions.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to gender equality and combating violence (including in education and training policy), but they do not explicitly require or establish gender mainstreaming as an institutional mechanism (e.g., mainstreaming requirement, focal points, working groups, or integration into planning/budgeting as mainstreaming). Under the coding rules, gender equality references alone are insufficient.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "Yes",
+      "evidence": "The State, local authorities and/or private structures must provide a comprehensive programme of complementary and continuous training for professionals involved in combating violence against women and girls.\n1. The State must strengthen the capacities of judicial police officers so that in each police station or gendarmerie brigade, cases of violence against women and girls are handled quickly and appropriately.\nFor this purpose, it must develop awareness programs and initial and continuous training for social and health workers, as well as training and socio-economic reintegration of victims with the aim of improving comprehensive care for women and girls who are victims of violence.",
+      "rationale": "The framework mandates training and capacity strengthening for professionals and implementing personnel involved in combating violence against women and girls, including judicial police and social/health workers, which directly meets the requirement for training/capacity building for implementers and service providers.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "يجب على الدولة والهيئات المحلية و/أو الهياكل الخاصة توفير برنامج واسع للتدريب التكميلي والمستمر للمهنين المشاركين في مكافحة العنف ضد النساء والفتيات.\n\n1. يجب على الدولة تعزيز قدرات ضباط الشرطة القضائية بحيث يتم في كل مركز شرطة أو فرقة درك معالجة قضايا العنف ضد النساء والفتيات بشكل سريع ومناسب.\n\nولهذا الغرض، يجب عليها تطوير برامج توعية وتدريب أولي ومستمر للموظفين الاجتماعيين والصحيين، والتدريب وإعادة الدمج الاجتماعي الاقتصادي للضحايا بهدف تحسين الرعاية الشاملة للنساء والفتيات ضحايا العنف.",
+      "evidence_original_aligned": true
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "Yes",
+      "evidence": "This multidisciplinary education aims to promote the prevention, assistance and rehabilitation of women and girls who are victims of violence, and will be subject to annual evaluation by the relevant ministries.\nThe ministries in charge of national education in collaboration with the ministry in charge of women and the ministry of justice shall adopt the necessary measures so that a specific training policy on gender equality and the fight against violence against women and girls is mandatorily included and subject to evaluation in the initial training programmes of the teaching staff;",
+      "rationale": "The framework includes explicit evaluation requirements: annual evaluation by relevant ministries for mandated training content, and evaluation of a specific training policy in initial teacher training. These are concrete evaluation provisions tied to implementation measures under the violence against women framework.",
+      "coverage": "Substantive",
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Cet enseignement multidisciplinaire a pour objectif de favoriser la prévention, l'assistance et la réhabilitation des femmes et filles victimes de violences et fera l'objet d'une évaluation annuelle par les ministères concernés. للعنف المثلي والجنسي وتداعياته من حيث الصحة العامة. يهدف هذا التعليم متعدد التخصصات إلى تعزيز الوقاية والمساعدة وإعادة تأهيل النساء والفتيات ضحايا العنف، وسيكون موضوع تقييم سنوي من قبل الوزارات المعنية.\n\nLes ministères en charge de l'éducation nationale en collaboration avec le ministère en charge de la femme et le ministère de la justice adoptent les mesures nécessaires pour que dans les programmes de formation initiale du corps professoral soit incluse obligatoirement et soumise à évaluation une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'égard des femmes et des filles ;",
+      "evidence_original_aligned": true
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention allocating budget/funding, creating a dedicated fund, or requiring resources from a specified source for implementation. They set obligations for services and mechanisms but contain no explicit funding or budget-allocation provision.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "Yes",
+      "evidence": "1. All public and private structures must support and direct women and girls victims of violence to specialized centers to enable them to benefit from appropriate comprehensive care services.\n2. Comprehensive care services in specialized centers include:",
+      "rationale": "The text requires public and private structures to direct women and girls victims of violence to specialized centers for comprehensive care services, and specifies multiple service types delivered through those centers, indicating an integrated/multiservice mechanism for VAW survivors in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. يجب على جميع الهياكل العامة والخاصة دعم وتوجيه النساء والفتيات ضحايا العنف إلى المراكز المتخصصة لتمكينهن من الاستفادة من خدمات الرعاية الشاملة المناسبة.\n\n2. تشمل خدمات الرعاية الشاملة في المراكز المتخصصة:",
+      "evidence_original_aligned": true
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe legal aid, multisectoral response mechanisms, and referral/directing victims to specialized centers, but do not establish a hotline, complaint intake service, reporting channel, or designated authority/mechanism for receiving reports/complaints from victims or the public.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "(1) Women victims of violence, including young girls threatened with forced or arranged marriage, placed young girls, sexually abused are considered as priority in access to reception centers.",
+      "rationale": "The framework gives women victims of violence priority access to reception centers, which constitutes provision/recognition of accommodation-based protection (shelter-type residential facilities) for victims in operative text.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Les femmes victimes de violences, y compris les jeunes filles menacées de mariage forcé ou arrangé, les jeunes filles placées, abusées sexuellement sont considérées comme prioritaires dans l’accès aux centres d’accueil.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "Yes",
+      "evidence": "(2) The State ensures free legal aid and judicial assistance for women and girls who are victims of violence.",
+      "rationale": "The text explicitly provides that the State ensures free legal aid and judicial assistance for women and girls who are victims of violence, creating an operative entitlement to legal assistance for VAW victims.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) L’Etat assure la gratuité de l’aide juridique et de l’assistance judicaire pour les femmes et filles victimes des violences.",
+      "evidence_original_aligned": true
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "(2) Holistic care services in specialized centers include:\nmedical support;",
+      "rationale": "The framework provides that holistic care services in specialized centers for women and girls victims of violence include medical support, explicitly linking health/medical services to VAW victim support in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Les services de prise en charge holistique dans les centres spécialisés comprennent :\n\nle soutien médical ;",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "2. Comprehensive care services in specialized centers include:\npsychosocial and psychiatric support;",
+      "rationale": "The framework specifies that comprehensive care services in specialized centers for women and girls victims of violence include psychosocial and psychiatric support, which directly provides psychosocial/psychological support services for survivors in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. تشمل خدمات الرعاية الشاملة في المراكز المتخصصة:\n\nالدعم النفسي والاجتماعي والطب النفسي؛",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention religious leaders, faith-based institutions, pastoral care, or any religious/spiritual counselling or guidance as part of victim services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "Yes",
+      "evidence": "economic reintegration.",
+      "rationale": "The framework includes “economic reintegration” among the comprehensive care services provided through specialized centers for women and girls victims of violence, which is a longer-term reintegration/recovery support measure in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "إعادة الإدماج الاقتصادي.",
+      "evidence_original_aligned": true
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on victim care, training of professionals, and general multisectoral response, but do not establish or mandate any perpetrator-focused intervention, rehabilitation, treatment, counselling, or behaviour-change programme, nor any referral to such programmes as part of sentencing or other legal processes.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "Yes",
+      "evidence": "For this purpose, it must develop awareness programs and initial and continuous training for social and health workers, as well as training and socio-economic reintegration of victims with the aim of improving comprehensive care for women and girls who are victims of violence.\n(2) This education will span all years of training with regard to initial training, including in a multidisciplinary manner, will be evaluated, and will aim to promote holistic prevention and response to violence against women and girls.",
+      "rationale": "The candidate sentences include operative provisions requiring awareness programmes and specific education/training explicitly dedicated to violence against women and girls, with an explicit prevention aim (holistic prevention and response). This meets the criterion for information/education activities specifically about VAW as a primary prevention measure.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "ولهذا الغرض، يجب عليها تطوير برامج توعية وتدريب أولي ومستمر للموظفين الاجتماعيين والصحيين، والتدريب وإعادة الدمج الاجتماعي الاقتصادي للضحايا بهدف تحسين الرعاية الشاملة للنساء والفتيات ضحايا العنف.\n\n(2) Cet enseignement s'étalera sur toutes les années de formation en ce qui concerne la formation initiale, y compris de façon multidisciplinaire, sera évaluée et aura pour objectif de favoriser la prévention et la réponse holistiques aux violences à l'égard des femmes et des filles.",
+      "evidence_original_aligned": true
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "Yes",
+      "evidence": "To this end, principles and teachings of mutual respect between the sexes, learning to live together, rejection and condemnation of violence, development of critical thinking and analysis against violence and all gender inequalities between women and men shall be incorporated into educational programmes.\nThe ministries in charge of national education in collaboration with the ministry in charge of women and the ministry of justice shall adopt the necessary measures so that a specific training policy on gender equality and the fight against violence against women and girls is mandatorily included and subject to evaluation in the initial training programmes of the teaching staff;",
+      "rationale": "The text requires incorporation of teachings addressing equality between sexes and gender inequalities into educational programmes, and mandates a specific training policy on gender equality (and combating VAW) in initial teacher training. These are operative education measures about gender equality/women’s equal rights, presented within a prevention/anti-VAW framework.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "A cet effet, des principes et des enseignements de respect mutuel entre les sexes, d'apprentissage de la vie en commun, de rejet et de condamnation des violences, de développement de l'esprit critique et d'analyse contre les violences et l'ensemble des inégalités femmes-hommes seront pris en compte dans les programmes d'enseignement.\n\nLes ministères en charge de l'éducation nationale en collaboration avec le ministère en charge de la femme et le ministère de la justice adoptent les mesures nécessaires pour que dans les programmes de formation initiale du corps professoral soit incluse obligatoirement et soumise à évaluation une politique de formation spécifique en matière d'égalité femme/homme et de lutte contre les violences à l'égard des femmes et des filles ;",
+      "evidence_original_aligned": true
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the candidate sentences mention awareness programmes and training about violence against women and girls and note that the government formulates public policies, none explicitly provide for dissemination/education/awareness about VAW laws, regulations, legal protections, or policies as such. The provisions focus on training/awareness about violence and response mechanisms rather than legal-awareness of VAW laws/policies.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "Yes",
+      "evidence": "To this end, principles and teachings of mutual respect between the sexes, learning to live together, rejection and condemnation of violence, development of critical thinking and analysis against violence and all gender inequalities between women and men shall be incorporated into educational programmes.",
+      "rationale": "The framework requires that principles and teachings (including rejection/condemnation of violence and analysis against violence and gender inequalities) be incorporated into educational programmes. This is an explicit curriculum-based educational measure framed as part of awareness-raising/prevention measures, satisfying the requirement that education/curricula be identified as a prevention measure for violence against women/girls.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "A cet effet, des principes et des enseignements de respect mutuel entre les sexes, d'apprentissage de la vie en commun, de rejet et de condamnation des violences, de développement de l'esprit critique et d'analyse contre les violences et l'ensemble des inégalités femmes-hommes seront pris en compte dans les programmes d'enseignement.",
+      "evidence_original_aligned": true
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference equality between boys and girls and general educational teachings about mutual respect and rejection of violence, but they do not establish prevention activities specifically targeting men or boys (e.g., programmes engaging men/boys, masculinity or gender-norm change interventions) to prevent violence against women. The measures are general/whole-population education rather than targeted engagement of men and boys.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe state obligations, multisectoral mechanisms, and roles for public/private structures (e.g., health/social structures), but they do not explicitly mention civil society organisations or NGOs, nor do they establish any consultation/partnership/coordination mechanism with them for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references harmful traditional practices and mentions religion as a protected characteristic, it does not establish or require engagement/collaboration with religious leaders/organisations or traditional/cultural leaders/organisations in preventing or responding to VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "Yes",
+      "evidence": "3. University administrations and competent schools must ensure that training programs for medical, paramedical and social professionals include this training content on gender-based violence.\n(1) Public or private schools must provide for the immediate enrollment, in similar or related sections, of girls and young girls who are victims of violence and forced to change residence.",
+      "rationale": "The ordinance assigns explicit responsibilities to education institutions: university administrations/competent schools must ensure training curricula include GBV content, and public/private schools must ensure immediate enrollment for girls/young women victims of violence who must relocate. These are operative provisions involving education institutions in prevention/response measures.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. يجب على الإدارات الجامعية والمدارس المختصة التأكد من أن برامج تدريب المهنيين الطبيين وشبه الطبيين والاجتماعيين تشمل هذه المحتويات التدريبية حول العنف القائم على النوع الاجتماعي.\n\n(1) L'école publique ou privée doit prévoir la scolarisation immédiate, dans les sections similaires ou connexes, des filles et jeunes filles victimes de violences et obligées de changer de résidence.",
+      "evidence_original_aligned": true
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no mention of international organisations or any operative mechanism for cooperation/technical assistance/joint programmes with international bodies on VAW. General references to policy formulation and multisectoral response do not specify international collaboration.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "Yes",
+      "evidence": "1. The High Authority for Media and Broadcasting (HAMA) must ensure the fair representation of women and men by the media, in particular by avoiding degrading and vexatious representations as far as possible, by combating sexist stereotypes, and by avoiding an unbalanced presence of persons of both sexes in broadcast programmes.\n2. The specifications for broadcasters shall mandatorily include these principles.\nIt must exercise its power of sanction over public and private media that are implicated.",
+      "rationale": "The ordinance includes operative provisions directing the media regulator (HAMA) to ensure fair representation and combat sexist stereotypes in media, require these principles in broadcaster specifications, and exercise sanction powers over media outlets. This establishes a regulatory engagement mechanism with media actors relevant to preventing harmful norms affecting women and girls.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "1. La Haute Autorité des Médias et de l'Audiovisuel (HAMA) doit veiller à l'équitable représentation des femmes et des hommes par les médias, notamment en évitant dans la mesure du possible les représentations dégradantes et vexatoires, en luttant contre les stéréotypes sexistes, en évitant une présence déséquilibrée des personnes des deux sexes dans les programmes diffusés.\n\n2. Le cahier des charges des diffuseurs inclura obligatoirement ces principes.\n\nElle doit exercer son pouvoir de sanction sur les médias publics et privés mis en cause.",
+      "evidence_original_aligned": true
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish community/public participation mechanisms (e.g., community mobilisation, community organisations as partners, public participation structures) for VAW prevention/response. References to “multisectoral response” and obligations of public/private structures are not framed as community engagement or collaboration with the public/community groups.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "Yes",
+      "evidence": "The head of enterprise or work structure must take all necessary measures to prevent, put an end to and/or sanction any words, acts or behavior of whatever nature based on sex, having the object or effect of violating the rights and dignity of women or girls, or creating an intimidating, hostile, degrading, humiliating or offensive environment, particularly through informing female employees, establishing investigation procedures and conservatory measures.",
+      "rationale": "The ordinance imposes duties on the head of an enterprise/work structure to take measures to prevent/end/sanction sex-based conduct violating women’s rights/dignity, including informing employees and establishing investigation procedures. This is an operative requirement engaging employers/private workplaces in VAW-related prevention and response (workplace/sex-based violence/harassment).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "Le chef d'entreprise ou structure de travail doit prendre toutes dispositions nécessaires en vue de prévenir, mettre un terme et/ou sanctionner tout propos, acte ou comportement de quelle que nature que ce soit fondé sur le sexe, ayant pour objet ou pour effet de porter atteinte aux droits et à la dignité de la femme ou de la jeune fille, ou de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant, notamment par l'information des salariées, la mise en place de procédures d'enquête et de mesures conservatoires.",
+      "evidence_original_aligned": true
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention that “local authorities” must provide training alongside the State and/or private structures, but they do not specify any funding or budget source from local government budgets (no allocation, financing mechanism, or budget line is described).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text assigns obligations to “the State” and “the Government” to implement measures and establish mechanisms, none of the candidate sentences explicitly identify national government budget funding or a budget source/financing arrangement for these measures.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any other explicit international support or funding related to VAW measures. The provisions focus on domestic state obligations and public/private structures only.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to other domestic legal instruments (e.g., Constitution, Penal Code, prior law authorizing ordinances), but they do not describe any funding/budget source from “other legal sources” (such as earmarked funds, levies, fines dedicated to funding, or other legally established financing mechanisms).",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention provinces/provincial authorities or any provincial budget funding source. References to “local authorities” are not framed as provincial budgets and do not specify any budget/financing source.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 27,
+    "resolved": 27,
+    "rate": 1.0
+  }
+}

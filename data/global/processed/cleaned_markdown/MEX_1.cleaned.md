@@ -10535,7 +10535,7 @@ DECRETO por el que se reforman y adicionan los artículos 15, 52, 72 y 73 de la 
 
 Publicado en el Diario Oficial de la Federación el 30 de junio de 2006
 
-ARTÍCULO TERCERO.- Se adiciona una fracción V, recorriéndose en su orden la vigente y se reforma el párrafo final del artículo 214 del Código Penal Federal, para quedar como sigue:
+#### ARTÍCULO TERCERO.- Se adiciona una fracción V, recorriéndose en su orden la vigente y se reforma el párrafo final del artículo 214 del Código Penal Federal, para quedar como sigue:
 
 TRANSITORIO
 

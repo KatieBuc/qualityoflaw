@@ -1,0 +1,941 @@
+{
+  "policy_file": "CAF_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T13:26:01.218082+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided candidate sentences, the framework criminalises and provides protective measures for violence against women generally (including in private life) and addresses specific offenses (e.g., rape, assault), but it does not explicitly identify domestic/household/family/intimate-partner violence or an equivalent term. Under the coding rules, general references to violence against women are insufficient without an explicit domestic-violence term.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "Art. 2: Rape means an act of sexual penetration\nrelocate the woman with her consent and place her in a host family; Art. 22 : Rape shall be punished by hard labor for a fixed term.\nArt. 25 : The act of harassing a woman by using fight against prostitution, the protection of orders, threats or coercion in order to obtain health or the maintenance of public order; favors of a sexual nature by a person abusing the authority conferred by their functions or position is punished by 6 months to 1 year of imprisonment - whoever, by threat, pressure, maneuver or and a fine of 50,000 to 500,000 CFA francs.",
+      "rationale": "The candidate sentences include an operative definition of rape, an operative provision punishing rape, and an operative provision criminalising sexual harassment (harassing a woman to obtain sexual favors). These are substantive criminal-law provisions addressing sexual violence/abuse/harassment.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.93,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.93
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 2 : On entend par viol, acte de pénétration\n\ndéplacer la femme avec son consentement et la mettre dans une famille d’accueil ; Art. 22 : Le viol sera puni de travaux forces à temps.\n\nArt. 25 : Le fait de harceler une femme en usant la protection de la santé ou au maintien de d’ordres, de menaces ou de contraintes dans le but l’ordre public ; d’obtenir de faveurs de nature sexuelle par une personne abusant de l’autorité que lui confèrent - celui qui, par menace, pression, manœuvre ou ses fonctions ou sa position est puni de 6 mois à 1 par tout autre moyen, entrave l’action de an d’emprisonnement et d’une amende de 50.000 prévention, de contrôle, d’assistance ou de à 500.000 francs CFA.",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Art. 29 : Whoever voluntarily strikes The competent public authorities must be",
+      "rationale": "The candidate sentences include an operative criminal provision punishing whoever voluntarily strikes, wounds, or exercises violence and assault on a woman, which substantively addresses physical violence/battery.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Art. 29 : Quiconque aura volontairement porté Les autorités publiques compétentes doivent en",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "or capable of causing women physical, sexual removal of female genital organs performed",
+      "rationale": "The operative definition of violence against women explicitly includes psychological harm or suffering, which brings psychological violence within the legal scope of covered violence with legal consequences under the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "contre les femmes s’entend de tous actes de - les excisions génitales féminins y compris violences dirigés contre le sexe féminin, et toutes interventions incluant l’ablation causant ou pouvant causer aux femmes un partielle ou totale des organes génitaux préjudice ou des souffrances physiques, sexuelles féminins pratiquées pour des raisons ou psychologiques, y compris la menace de tels culturelles ou religieuses ou pour toute autre actes, la contrainte ou la privation arbitraire de raison non thérapeutique génitale.",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "Yes",
+      "evidence": "of any nature, committed against another - mistreatment during widowhood;\nconfiscation of the woman's personal property\nwounds or strikes or exercises violence and assault or deprives of food a woman survivor on the occasion of the death of her spouse, funeral ceremony and widowhood shall be punished by imprisonment of 3 to 5 years and a fine of 1,000,000 to 2,000,000 CFA francs.",
+      "rationale": "The candidate sentences explicitly reference economic-type abuses against women (mistreatment during widowhood; confiscation of a woman's personal property during widowhood) and criminalise depriving a woman survivor of food in the context of widowhood. These are operative provisions linking deprivation/property confiscation/neglect to punishable conduct, meeting the economic violence/neglect criteria.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "sexuelle de quelque nature, commis sur la - les maltraitances lors du veuvage ; personne d’autrui par violence, menace, contrainte ou surprise.\n\n- la confiscation des biens personnels de la femme lors du veuvage ;\n\nblessures ou porté des coups ou exercé des violences et voie de fait ou privé d’aliment à une femme survivante à l’occasion du décès de son conjoint, de cérémonie de deuil et de veuvage sera puni d’un emprisonnement de 3 à 5 ans et d’une amende de 1.000.000 à 2.000.000 de francs CFA.",
+      "evidence_original_aligned": true
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "women; has practiced or attempted to practice, or favored",
+      "rationale": "The candidate sentences include an operative provision criminalising excision (female genital mutilation) and related conduct, which is a harmful practice affecting women and girls.",
+      "coverage": "Substantive",
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "les officiers de police judiciaire compétents. tenté de pratiquer, ou favorisé l’excision ou toutes autres méthodes de mutilations génitales",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention femicide/feminicide, gender-motivated killing of women, or an equivalent term, nor do they indicate homicide provisions treating killing of women as a distinct or aggravated offense. The text shown focuses on assault, rape, and FGM-related penalties.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address prostitution-related offenses (e.g., pimping/procuring) and obstruction of assistance/rehabilitation for persons in prostitution, but they do not mention trafficking in persons/human trafficking or define trafficking-related exploitation. Under the coding rules, prostitution/pimping alone is insufficient without trafficking language.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include prostitution/pimping-related provisions and sexual harassment/rape provisions, but they do not explicitly frame conduct as sexual exploitation/sexual slavery or forced sexual services for gain, nor do they explicitly connect exploitation to a sexual-exploitation nexus as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention cyber/online/digital forms of violence (e.g., cyber harassment, online sexual exploitation) or criminalise technology-facilitated abuse. The only potentially related term shown is pornography, but it is not framed as cyber/online or technology-facilitated violence in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "or wounds or exercises violence and informed without delay in order to consider the assault on a woman shall be punished by necessary measures.\nimprisonment of 1 month and 1 day to 2 years and a fine of 100,002 to 400,000 CFA francs or one of these two penalties only.\nmutilation shall be punished by imprisonment of 2 to 5\nrelocate the woman with her consent and place her in a host family; Art. 22 : Rape shall be punished by hard labor for a fixed term.",
+      "rationale": "The candidate sentences include operative penal provisions that attach criminal sanctions (imprisonment, fines, and hard labor) to multiple forms of violence against women, including assault/violence against a woman, female genital mutilation/excision, and rape.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "des coups ou des blessures ou exercé des être informées sans délai afin d’envisager les violences et voie de faits sur une femme sera puni mesures qui s’imposent.\n\nd’un emprisonnement de 1 mois et 1 jour à 2 ans et une amende de 100.002 à 400.000 francs CFA Art. 33 : Les moyens d’intervention du ou l’une de ces deux peines seulement.\n\nLe juge peut saisir d’office dans les cas de la féminines sera puni d’un emprisonnement de 2 à 5 présente loi.\n\ndéplacer la femme avec son consentement et la mettre dans une famille d’accueil ; Art. 22 : Le viol sera puni de travaux forces à temps.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions judges ordering certain measures (e.g., relocation/placement and provisional measures) and safeguarding measures by social workers, the candidate sentences do not specify a protection/restraining order mechanism meeting the required elements (who may apply, issuing authority, duration, and consequences for breach).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference reporting to police/gendarmerie and the role of judicial police officers, but do not designate or mandate any specific specialised unit/desk/division within police services for handling VAW cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to judges and judicial procedures generally (e.g., medical/psychological examination, execution and appeal of decisions), but do not establish a specialised court/chamber or a specialised/expedited judicial procedure specifically for VAW cases.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define rape and provide penalties, and separately mention “spouse” in an aggravating-circumstances list fragment, but they do not expressly criminalise rape within marriage, state that spousal status is not a defence, or otherwise clearly remove any spousal exemption. Under the coding rules, marital rape cannot be inferred from general rape criminalisation.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention multiple actors (e.g., Social Workers, Prosecutor, Judicial Police Officers, gendarmerie/Police, public authorities) and some notification/informing duties, but they do not establish a formal coordination mechanism (committee, task force, network, forum, designated coordinating body) nor do they state a general requirement that agencies shall coordinate. The text largely assigns roles (e.g., social worker informs judicial police/prosecutor; public authorities must be informed) rather than creating an inter-agency coordination structure or process.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to reporting/notification and to inquiries and investigations, but they do not establish or mandate any system/entity to collect, record, document, monitor, report, manage, or exchange data on violence against women cases or victims. References to informing authorities or conducting investigations are not framed as a data collection/management duty or information system.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming, gender mainstreaming mechanisms (focal points/working groups), or integrating gender mainstreaming into planning/budgeting/institutional responsibilities. The text focuses on definitions, offenses, and judicial/social protection measures rather than institutionalizing gender mainstreaming.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate or provide for training, technical guidance, or capacity building for officials or service providers. Mentions of social workers’ roles, judicial measures, and that the social worker’s means of intervention will be determined by regulatory text do not constitute a training/capacity-building requirement.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention monitoring and evaluation of implementation or service delivery, nor do they establish any M&E mechanism, reporting requirement for implementation assessment, or responsible body for evaluating the law’s implementation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no provisions requiring allocation of budget/funding or establishing a funding mechanism for violence against women prevention/response implementation. References to penalties, procedures, and roles do not address financing.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions describe roles for social workers, judges, police/prosecutors, and health facilities (e.g., emergency care), but do not establish or recognize an integrated/one-stop/multidisciplinary service mechanism that coordinates multiple services for women survivors through a designated unit or centre. References to individual actors and duties (social worker intervention; health structures providing emergency care) do not amount to an integrated service mechanism under the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "Yes",
+      "evidence": "Any person is authorized to report to the In all cases, the Judge is required to subject the",
+      "rationale": "The framework authorizes reporting of abuse cases to specified actors/institutions (social workers, prosecutor, gendarmerie, police), which constitutes an operative reporting mechanism/service channel for seeking assistance, even though it is not a hotline.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Toute personne est habilitée à Signaler aux Dans tous les cas, le Juge est tenu de soumettre la Travailleurs Sociaux, au Procureur de la femme à un contrôle médical ou psychique.",
+      "evidence_original_aligned": true
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "relocate the woman with her consent and place her in a host family; Art. 22 : Rape shall be punished by hard labor for a fixed term.",
+      "rationale": "The framework provides for relocation and placement of the woman (with consent) in a host family, which is a form of accommodation-based protective measure/safe residential placement for a victim at risk.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "déplacer la femme avec son consentement et la mettre dans une famille d’accueil ; Art. 22 : Le viol sera puni de travaux forces à temps.",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address judicial procedures (judge may be seized; examinations; penalties) and social worker administrative measures, but do not establish any legal aid/assistance/advice/representation entitlement or duty for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "Yes",
+      "evidence": "both public and private are required to ensure that victims of violence received in their respective centers or establishments receive first emergency care.",
+      "rationale": "The framework assigns responsibility to heads of health structures to ensure that victims of violence receive first emergency care, which is an operative health-service obligation linked to violence victims.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "sanitaires tant publiques et privées sont tenus de faire assurer aux victimes des violences accueillies dans leurs centres ou établissements respectifs les premiers soins d’urgence.",
+      "evidence_original_aligned": true
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "Yes",
+      "evidence": "Social Workers, the Prosecutor of the woman to a medical or psychological examination.",
+      "rationale": "The framework requires the judge, in all cases, to subject the woman to a medical or psychological examination, which constitutes an operative provision for psychological/mental-health related support service (at least assessment) connected to violence cases.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Toute personne est habilitée à Signaler aux Dans tous les cas, le Juge est tenu de soumettre la Travailleurs Sociaux, au Procureur de la femme à un contrôle médical ou psychique.",
+      "evidence_original_aligned": true
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions religious or spiritual counselling, pastoral care, faith-based guidance, or any role for religious institutions/leaders in providing support to women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions focus on immediate protection/intervention (e.g., relocation to a host family; emergency care; administrative safeguarding measures) and criminal penalties, but do not provide rehabilitation/reintegration/long-term recovery measures such as vocational, economic, or longer-term support services for victims.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide criminal penalties and some procedural/protective measures, but do not establish or mandate any perpetrator-focused intervention, counselling, rehabilitation, treatment, or behaviour-change programme.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences define and criminalize various forms of violence against women (e.g., rape, FGM, assault) and describe judicial/social-worker/health responses and reporting/notification duties, but they do not establish information, awareness-raising, communication, or education activities directed at violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences focus on definitions, penalties, and response mechanisms for violence and related offenses. They do not require or provide any information/education/awareness activities about gender equality or women’s rights, nor do they link such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text sets out legal definitions and penalties and includes a publication/registration clause, it does not provide for dissemination, public education, or awareness-raising specifically about laws/policies/legal protections on VAW as a prevention strategy. Merely stating the law’s content or that it will be published is not an operative public legal-awareness/prevention activity about VAW laws under the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence identifies education systems, curricula, educational institutions, or improving education quality as a measure to prevent violence against women, nor assigns responsibilities to education authorities for VAW-prevention education.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any prevention programmes or activities that specifically engage men or boys (e.g., norm change, positive masculinity, targeted campaigns/training) to prevent violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "Yes",
+      "evidence": "non-governmental organizations and other\nassociations dealing with the protection of Art. 19: Whoever, by traditional or modern methods,",
+      "rationale": "The candidate sentences explicitly identify “non-governmental organizations and other associations dealing with the protection of women” among those who may seize the judge, which is an operative procedural role for NGOs in the response to violence against women (accessing judicial protection mechanisms).",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "les organisations non gouvernementales et les fonctions.\n\nautres associations s’occupant de la protection de la femme ; Art. 19 : Quiconque, par des méthodes traditionnelles ou modernes, aura pratiqué ou",
+      "evidence_original_aligned": true
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant references are to acts done for “cultural or religious reasons” and to “traditional or modern methods” in the context of defining/prosecuting female genital mutilation. These do not establish or require engagement/collaboration with religious or traditional leaders/organisations in VAW prevention or response, and a mention of a “minister of a religion” appears only as part of an aggravating-circumstances list, not as a collaboration mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish or require cooperation with schools, universities, or other education institutions for VAW prevention or response. The text includes a reference to “teacher” in an offense-related context, but it does not create any engagement mechanism with education institutions.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention international organisations or establish any cooperation mechanism with them regarding violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention media organisations/actors or establish any media-related engagement mechanism for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes a provision that “Any person is authorized to report” cases of abuse, the coding rules specify not to infer community engagement merely from reporting provisions. No operative provision establishes community participation, mobilisation, or collaboration mechanisms for VAW prevention/response beyond such reporting.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require engagement/collaboration with businesses or private-sector actors in preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention funding or budget sources from local government budgets. The passages focus on legal provisions, penalties, procedural measures, and Official Journal subscription/advertising rates, which are not local government budget allocations for VAW measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not reference national government budget funding or allocations for women’s protection/VAW measures. They contain legal definitions, penalties, procedural provisions, and Official Journal subscription/advertising information, none of which constitute national budget sourcing.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions international assistance, donors, UN agencies, foreign governments, development partners, or any international cooperation/support related to women’s protection or implementation. References are limited to domestic actors (judge, social worker, public authorities, NGOs) without an international component.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify any funding/budget sources from other legal sources (e.g., earmarked funds, special levies, trust funds, or other legally established financing mechanisms). The only monetary figures shown are fines/penalties and Official Journal subscription/advertising rates, which are not framed as funding sources for VAW measures.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention provincial government budgets or provincial-level funding sources for women’s protection/VAW measures. The text provided is legal/procedural and includes penalties and Official Journal pricing, not provincial budget provisions.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 11,
+    "resolved": 11,
+    "rate": 1.0
+  }
+}

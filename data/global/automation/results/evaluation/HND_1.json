@@ -1,0 +1,935 @@
+{
+  "policy_file": "HND_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T13:22:09.983043+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "Yes",
+      "evidence": "spouse or ex-spouse, the person with whom they live or have maintained a common-law relationship or the person with whom they have procreated a child, with the purpose of causing physical or emotional harm or to damage their property, shall be punished with imprisonment of one\nWhoever subjects to physical mistreatment their spouse, ex-spouse,",
+      "rationale": "The cited provisions criminalize violence/physical mistreatment against a spouse/ex-spouse/partner/concubine or person with whom the perpetrator has a child, which is an operative, relationship-specific domestic/intrafamilial violence offense with penalties.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "cónyuge o ex cónyuge, a la persona con quien conviva o haya mantenido una relación concubinaria o a aquella con quien haya procreado un hijo, con la finalidad de causarle daño físico o emocional o para dañar sus bienes, será sancionado con reclusión de uno\n\nSerá sancionado con reclusión de dos (2) a cuatro (4) años quien",
+      "evidence_original_aligned": true
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "Yes",
+      "evidence": "threat of causing to the victim, their spouse or domestic partner, or one of their relatives within the fourth degree of consanguinity or second degree of affinity, a grave and imminent harm, constitutes the crime of rape.\nWhoever taking advantage of a situation of hierarchical superiority in employment,",
+      "rationale": "The framework contains operative criminal provisions defining and punishing rape and separately criminalizing sexual harassment, which are forms of sexual violence/abuse addressed through criminalization and penalties.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "amenaza de ocasionarle al sujeto pasivo, al cónyuge de éste o compañero de hogar o a uno de sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad un perjuicio grave e inminente, constituye el delito de violación.\n\nQuien valiéndose de una situación de superioridad jerárquica laboral,",
+      "evidence_original_aligned": true
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "Commits the crime of injuries whoever causes damages that affect the body or\n1) Of four (4) to eight (8) years whoever causes to another person an injury that produces a mental or physical illness, certain or incurable or that permanently incapacitates them for work or causes the loss of a sense;",
+      "rationale": "The text includes operative criminal provisions defining the crime of injuries as harm to the body/physical health and setting imprisonment penalties for causing injuries, which substantively addresses physical violence/bodily harm.",
+      "coverage": "Substantive",
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comete el delito de lesiones quien cause daños que afecten el cuerpo o\n\n1) De cuatro (4) a ocho (8) años quien cause a otra persona una lesión que le produzca una enfermedad mental o física, cierta o incurable o que lo incapacite permanentemente para el trabajo o le ocasione la pérdida de un sentido;",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "Yes",
+      "evidence": "spouse or ex-spouse, the person with whom they live or have maintained a common-law relationship or the person with whom they have procreated a child, with the purpose of causing physical or emotional harm or to damage their property, shall be punished with imprisonment of one",
+      "rationale": "An operative provision criminalizes conduct against an intimate partner/spouse intended to cause physical or emotional harm, which directly covers emotional (psychological) harm as a punishable form of violence in a domestic context.",
+      "coverage": "Substantive",
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "cónyuge o ex cónyuge, a la persona con quien conviva o haya mantenido una relación concubinaria o a aquella con quien haya procreado un hijo, con la finalidad de causarle daño físico o emocional o para dañar sus bienes, será sancionado con reclusión de uno",
+      "evidence_original_aligned": true
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While there is an offense for failing to provide subsistence/resources to spouse/children/ascendants, the candidate sentences do not frame this as economic violence/abuse against women or as a form of violence against women, nor do they define economic violence or link deprivation of resources to VAW as such.",
+      "coverage": null,
+      "confidence": 0.65,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.65
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "Yes",
+      "evidence": "A mother who to conceal her dishonor causes the death of a child who has not",
+      "rationale": "The framework contains an operative provision criminalizing a mother killing a newborn to conceal “dishonor,” which is an honor-related infanticide-type harmful practice addressed through criminalization and penalties.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "La madre que para ocultar su deshonra da muerte al hijo que no haya",
+      "evidence_original_aligned": true
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences define or criminalize femicide/feminicide, treat gender-motivated killing of women as a distinct offense, or explicitly address it through specific prevention/monitoring mechanisms; general homicide and aggravating-circumstance provisions shown do not mention femicide or an equivalent term.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "Whoever traffics with Hondurans or persons of any nationality or",
+      "rationale": "The cited provision explicitly criminalizes trafficking/transporting persons through national territory to illegally introduce them into another state, with penalties, which constitutes substantive legal coverage of trafficking in persons.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "Quien trafique con hondureños o personas de cualquier nacionalidad u",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "Yes",
+      "evidence": "Whoever habitually or with abuse of authority or trust or for profit",
+      "rationale": "The framework criminalizes promoting or facilitating prostitution/corruption of persons to satisfy others’ sexual desires (including aggravated penalties for minors), which is an operative prohibition addressing sexual exploitation linked to prostitution facilitation.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "Quien habitualmente o con abuso de autoridad o confianza o con ánimo",
+      "evidence_original_aligned": true
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address interception of communications and damage to electronic data/documents, but they do not recognize or criminalize technology-facilitated violence (e.g., cyber harassment, online sexual exploitation, cyberbullying) as violence; they are privacy/property/computer-crime provisions rather than TFVAW provisions.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "spouse or ex-spouse, the person with whom they live or have maintained a common-law relationship or the person with whom they have procreated a child, with the purpose of causing physical or emotional harm or to damage their property, shall be punished with imprisonment of one\n(1) to three (3) years, without prejudice to the penalty corresponding to the injuries or damages caused.\nThe perpetrator of the crime of rape shall be punished with imprisonment of nine (9) to thirteen (13) years.",
+      "rationale": "The candidate sentences include operative criminal-code provisions defining violent conduct (including intimate-partner violence and rape) and attaching specific imprisonment ranges, which constitutes criminal penalties for acts of violence against women.",
+      "coverage": "Substantive",
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": 0.95,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.95
+      },
+      "evidence_verified": true,
+      "evidence_original": "cónyuge o ex cónyuge, a la persona con quien conviva o haya mantenido una relación concubinaria o a aquella con quien haya procreado un hijo, con la finalidad de causarle daño físico o emocional o para dañar sus bienes, será sancionado con reclusión de uno\n\n(1) a tres (3) años, sin perjuicio de la pena que corresponda a las lesiones o daños causados.\n\nEl autor del delito de violación será sancionado con reclusión de nueve (9) a trece (13) años.",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe criminal offences and penalties (e.g., injuries, domestic mistreatment, rape, threats) and some procedural points about initiating proceedings, but they do not establish a protection/restraining order mechanism with applicant, issuing authority, duration, and consequences for breach (nor even a general statement that victims may seek such orders).",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences designate or mandate a specific specialised police unit/desk/division for handling violence against women cases; the text provided is focused on offences, penalties, and general provisions about police assistance obligations, not a specialised VAW service unit.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish a specialised court, chamber, judicial officer, or specialised/expedited procedure specifically for violence against women cases. They include general criminal provisions and a rule about when a judge may act ex officio, but not a specialised judicial mechanism for VAW.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While rape is criminalised and the definition references threats against the victim’s spouse/domestic partner, the candidate sentences do not expressly state that rape provisions apply within marriage/intimate partnerships or remove any spousal exemption for sexual violence. Under the coding rules, marital rape cannot be inferred from general rape criminalisation, and no operative provision here clearly establishes spousal prosecutability for rape.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are criminal code provisions defining offenses, penalties, procedural initiation, and a public-official offense for failing to cooperate with competent authority. None establish a formal inter-agency/sector coordination mechanism, network, committee, or coordinating body for implementing violence against women prevention/protection/response, nor do they even generally require agencies to coordinate for that purpose.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences concern criminal offenses and procedure, including provisions about destroying records/documents and a duty to communicate information about crimes in certain professional contexts. They do not establish or mandate a system/entity to collect, record, monitor, report, manage, or exchange data specifically on violence against women, victims, or cases, nor assign responsibility for such data functions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address criminalization of discrimination and various crimes (rape, harassment, etc.), but do not mention gender mainstreaming or establish any institutional mechanism (focal points, working groups, planning/budgeting requirements) to mainstream gender in implementing violence against women policies/programs.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mandate or provide for training, technical guidance, or capacity building for officials or service providers implementing violence against women measures. The excerpts are focused on defining crimes, penalties, and certain duties of public officials, without any training requirement.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not mention monitoring and evaluation of implementation or service delivery for violence against women, nor do they establish any M&E mechanism, reporting requirement, or responsible body for assessing implementation.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a criminal offense related to misallocation of public funds, but do not require allocating budget/funding for violence against women prevention or response, do not create a dedicated fund, and do not otherwise mandate financing for implementation.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are criminal-law provisions defining and penalizing rape, domestic/intrafamily violence-related offenses, procedural initiation of proceedings, and other general criminal provisions. None establish, mandate, or recognize an integrated/one-stop/multidisciplinary victim service mechanism or require coordinated provision of multiple services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text notes that proceedings are initiated through complaint/denunciation by the offended party and that certain actors (judge/attorney general/mayor/any person) may trigger action in specified cases, but it does not establish a dedicated reporting mechanism or service (e.g., hotline/helpline/complaint-receiving service) for women victims/survivors of violence. It also includes unrelated provisions on minor offenses and duties to assist/report by professionals, which do not create a victim-facing reporting service for VAW.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence establishes or mandates shelters, safe houses, refuge centers, temporary accommodation, relocation, or any residential protection mechanism for women victims/survivors of violence. References to dwellings (e.g., trespass, definitions of inhabited house, or detention at home) are not victim shelter provisions.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address initiation of proceedings by complaint/denunciation and various criminal offenses and penalties, but do not provide or guarantee legal aid/assistance/representation/counselling for women victims/survivors of violence, nor identify any legal aid institution or duty-bearer for such assistance.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only health-related reference concerns a duty of medical personnel to report suspected participation in a crime, which is not a provision requiring medical examination/treatment or health services for victims/survivors of violence. Other references to injury/illness are part of offense definitions/penalties, not victim health-service entitlements or protocols.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions emotional harm and mental illness in the context of offense elements or victim conditions, but it does not establish counselling, psychological support, therapy, trauma services, or any psychosocial support mechanism for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include provisions on crimes against freedom of worship and mention religious ministers in relation to document forgery, but do not provide religious/spiritual counselling or faith-based victim support services for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include indemnification/support obligations in rape/statutory rape cases and general rules on reparation/indemnification, but they do not establish recovery/rehabilitation/reintegration services or longer-term support measures (e.g., vocational training, reintegration programs) specifically for women victims/survivors of violence as services or mechanisms. The references are primarily criminal penalties and civil indemnification concepts rather than structured recovery support.",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on criminal penalties and some general offender rehabilitation concepts (e.g., work regime/confinement related to offender rehabilitation), but they do not establish perpetrator intervention/treatment/behaviour-change programmes specifically for perpetrators of violence against women, nor provide a referral/administration mechanism for such programmes in VAW cases.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are criminal-law provisions defining and penalizing various offenses (e.g., rape, domestic/intrafamily violence, harassment, insults) and some references to “education” in the context of guardians’ duties toward minors. None of the sentences require or provide information, awareness-raising, public communication, or education activities specifically about violence against women as a primary prevention measure.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences include a criminal prohibition of discrimination (including on grounds of sex) and multiple criminal offenses related to sexual violence and other harms. However, none of the sentences establish information/education/awareness activities about gender equality or women’s rights, nor do they link any educational activity to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe substantive criminal offenses and procedures (e.g., rape provisions, intrafamily violence provisions, complaint/ex officio initiation rules), but do not provide for dissemination, public education, awareness-raising, or communication about laws/policies/legal protections concerning violence against women. Merely having VAW-related laws present is insufficient under the coding rules without an explicit dissemination/education component.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not identify education systems, curricula, educational institutions, or improvements in education quality as measures to prevent violence against women. The only education-related references concern guardians providing education to minors or abandonment exposing wards to lack of education, which are not framed as VAW-prevention measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences establish prevention programmes or activities that specifically engage men and boys to prevent violence against women (e.g., campaigns, education, norm-change, positive masculinity). The text is limited to criminal definitions/penalties and does not include targeted primary prevention engagement measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences are criminal code provisions defining offenses and procedures (e.g., rape, intrafamily violence, public official duties) and do not establish, require, or authorize collaboration with civil society organisations/NGOs for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions religion in contexts such as discrimination grounds and offenses related to religious acts/ceremonies or religious ministers, none of the candidate sentences establish or require engagement with religious or traditional/cultural leaders or organisations for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only education-related reference concerns sexual harassment in educational matters and mentions teachers as possible accomplices, but there is no operative provision establishing collaboration/engagement with education institutions (schools/universities) for VAW prevention, response, awareness, or related programming.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to international agreements and a provision criminalizing collaboration with foreign organizations in illegal detention, but none establish or require cooperation with international organisations specifically for preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences impose obligations on media outlet owners/directors regarding slander/insult/defamation and publication of retractions, but they do not establish engagement with media actors for VAW prevention, awareness-raising, victim protection, or response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although one provision allows proceedings to be initiated at the request of “any person of the people,” the coding rules specify not to infer community engagement merely from reporting/complaint mechanisms. The candidate sentences do not establish community participation, mobilisation, or collaboration mechanisms for VAW prevention or response.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or require collaboration with businesses/employers/private-sector actors for VAW prevention or response. References to employment contexts appear in the definition of sexual harassment, but without any partnership/engagement mechanism involving the private sector.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss criminal offenses involving misappropriation/management of public funds and mention municipalities in the context of who is covered by the provisions, but they do not identify local government budgets as a funding or budget source for any program or measures.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references the State, the General Treasury of the Republic, and depositing fines/confiscated values into the Treasury, but it does not describe national government budget allocations or budgetary funding sources for any policy measures; it is about penalties and financial administration in criminal law.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While there are references to foreigners, foreign organizations/authorities, and international agreements/treaties, none of the candidate sentences indicate international funding, donor support, international assistance, or international organizational involvement to support women’s protection/VAW measures or implementation.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern fines, treasury payments, confiscation deposits, and other criminal-law financial provisions, but they do not specify any alternative (non-government-budget) funding/budget sources (e.g., earmarked fees, private sector contributions, dedicated funds) as sources for implementing measures.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages mention departments and municipalities only in defining who is subject to provisions about managing funds, not as a provincial budget funding source. No provincial government budget or funding stream is identified.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 8,
+    "resolved": 8,
+    "rate": 1.0
+  }
+}

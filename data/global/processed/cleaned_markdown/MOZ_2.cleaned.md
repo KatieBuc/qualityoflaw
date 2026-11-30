@@ -1231,7 +1231,6 @@ Nos casos em que o infractor for declarado inimputável em (Internamento em cent
 
 #### ARTIGO 106
 
-#### ARTIGO 110
 
 (Caução de boa conduta)
 
@@ -1247,6 +1246,8 @@ Nos casos em que o infractor for declarado inimputável em (Internamento em cent
 
 com as obrigações caucionadas, dentro do prazo que for
 
+#### ARTIGO 110
+
 (Aplicação de medidas de segurança)
 
 estabelecido ou se, no mesmo prazo, der causa à aplicação de
@@ -1254,6 +1255,8 @@ estabelecido ou se, no mesmo prazo, der causa à aplicação de
 1. São ainda aplicáveis medidas de segurança: outra medida de segurança.
 
 a) aos indivíduos suspeitos de adquirirem usualmente ou servirem de intermediários na aquisição ou venda ARTIGO 111 de objectos furtados, ou produto de crimes, ainda
+
+#### ARTIGO 111
 
 (Competência para modificar ou substituir as penas e medidas que não tenham sido condenados por receptadores, de segurança) se não tiverem cumprido as determinações legais ou instruções policiais destinadas à fiscalização dos As decisões destinadas a modificar ou substituir as penas receptadores; ou as medidas de segurança no decurso do seu cumprimento,
 

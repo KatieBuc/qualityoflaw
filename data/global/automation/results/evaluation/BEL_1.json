@@ -1,0 +1,932 @@
+{
+  "policy_file": "BEL_1.txt",
+  "model": "gpt-5.2",
+  "evaluated_at": "2026-11-30T12:43:43.388348+00:00",
+  "prompt_version": "global_v1",
+  "completed_dimensions": [
+    "01_scope_of_violence.txt",
+    "02_Protection_and_Justice.txt",
+    "03_Institutional_mechanisms.txt",
+    "04_Specialised_Support_Services.txt",
+    "05_Primary_prevention.txt",
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt",
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt"
+  ],
+  "failed_dimensions": [],
+  "errors": [],
+  "evaluation_results": {
+    "1.1": {
+      "id": "1.1",
+      "indicator": "Domestic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide operative provisions about allocating the marital/conjugal/common residence to a spouse or legal cohabitant victim of certain Penal Code offences committed by the partner, but they do not explicitly define, prohibit, criminalise, or otherwise name domestic/household/family/intimate-partner violence as such. The only explicit violence term shown is 'acts of physical violence by his or her partner' in the law title, which is not an explicit domestic-violence term under the coding rules, and the operative provisions rely on cross-references to Penal Code articles without labeling them as domestic violence.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.2": {
+      "id": "1.2",
+      "indicator": "Sexual violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly mention sexual violence, rape, sexual assault, sexual abuse, or sexual harassment, nor do they define or classify sexual violence as a covered form of violence. While some operative provisions reference Penal Code Article 375, the candidate sentences do not state what that article covers, so sexual violence cannot be inferred from the cross-reference alone under the coding rules.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.3": {
+      "id": "1.3",
+      "indicator": "Physical violence",
+      "included": "Yes",
+      "evidence": "— Law for the allocation of the family dwelling to the spouse or legal cohabitant victim of acts of physical violence by his or her partner, and supplementing article 410 of the Criminal Code, p. 7022.",
+      "rationale": "The policy explicitly references 'acts of physical violence by his or her partner' (in the cited law title within the official gazette contents), indicating physical violence is a covered category in the legal framework and linked to legal consequences (allocation of the family dwelling). This satisfies the criterion at least as an explicit mention within the framework text provided.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "— Loi visant à l’attribution du logement familial au conjoint ou au cohabitant légal victime d’actes de violence physique de son partenaire, et complétant l’article 410 du Code pénal, p. 7022.",
+      "evidence_original_aligned": true
+    },
+    "1.4": {
+      "id": "1.4",
+      "indicator": "Psychological violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention psychological/emotional/mental/moral violence, verbal abuse, or coercive control, and do not include any operative definition or classification covering psychological violence. References to 'mental health services' relate to health administration and do not address psychological violence as a form of violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.5": {
+      "id": "1.5",
+      "indicator": "Economic violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern allocation of the marital/conjugal/common residence to a spouse/legal cohabitant victim of acts referenced to specific Penal Code articles (e.g., physical/sexual violence offences), and procedural/promulgation material. None of the candidate sentences mention or define economic violence/abuse/exploitation, deprivation of economic resources, or neglect as a form of violence against women, nor do they link economic deprivation to violence or provide related measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.6": {
+      "id": "1.6",
+      "indicator": "Harmful practices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, there is no mention of early/child marriage, FGM/C, honour crimes, female infanticide, or similar harmful practices, nor any operative provisions addressing them. The text focuses on domestic violence-related residence allocation and unrelated discrimination/racism administrative provisions.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.7": {
+      "id": "1.7",
+      "indicator": "Femicide/feminicide",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention femicide/feminicide or gender-motivated killing of women, nor do they create homicide aggravations, definitions, or monitoring/prevention mechanisms specific to femicide. The excerpts relate to domestic violence-linked housing measures and other unrelated legal topics.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.8": {
+      "id": "1.8",
+      "indicator": "Human trafficking",
+      "included": "Yes",
+      "evidence": "In Article 2 of the law of 15 February 1993 establishing a Centre for Equal Opportunities and Opposition to Racism, amended by the law of 13 April 1995, the following sentence is inserted before the sentence \"In addition, the Centre has the task of stimulating the fight against trafficking in human beings\": \"The Centre also has the task of ensuring respect for the fundamental rights of foreigners and informing the authorities about the nature and scale of migratory flows. It also has the task of developing consultation and dialogue between all government actors and private actors involved in the reception and integration policy for immigrants.\"",
+      "rationale": "The text explicitly references “trafficking in human beings” in an operative amendment describing the mandate/tasks of the Centre for Equal Opportunities and Opposition to Racism, indicating an institutional responsibility to stimulate the fight against trafficking.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "In artikel 2 van de wet van 15 februari 1993 tot oprichting van een Centrum voor gelijkheid van kansen en voor racismebestrijding, gewijzigd bij de wet van 13 april 1995, wordt voor de zin « Bovendien heeft het Centrum de opdracht de bestrijding van de mensenhandel te stimuleren » de volgende zin ingevoegd « Het Centrum heeft eveneens tot opdracht te waken over het respect van de grondrechten van de vreemdelingen en de overheid te informeren over de aard en de grootte van de migratiestromen. Het heeft ook tot taak het overleg en de dialoog te ontwikkelen tussen alle overheidsactoren en private actoren die betrokken zijn bij het opvang- en integratiebeleid van de immigran- ten. »",
+      "evidence_original_aligned": true
+    },
+    "1.9": {
+      "id": "1.9",
+      "indicator": "Sexual slavery/exploitation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention sexual exploitation, sexual slavery, exploitation for sexual purposes, or prostitution/sexual services obtained through coercion. While some provisions reference Penal Code articles (including rape-related numbering), they do not frame these as sexual exploitation/slavery, nor do they include any explicit sexual-exploitation nexus required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "1.10": {
+      "id": "1.10",
+      "indicator": "Technology-facilitated violence",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no references to cyber violence, online harassment, cyberbullying, online sexual exploitation, digital abuse, or any technology-facilitated form of violence. The excerpts relate to domestic violence-linked residence allocation, discrimination/racism provisions, and unrelated administrative/technical matters.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.1": {
+      "id": "2.1",
+      "indicator": "Criminal penalty",
+      "included": "Yes",
+      "evidence": "\"In addition, in the case referred to in Article 398, paragraph 1, the maximum sentence is increased to one year of imprisonment.\"",
+      "rationale": "The candidate sentences include an operative amendment to the Penal Code that specifies an increased maximum sentence of imprisonment for a referenced offence, demonstrating a criminal sanction attached to violence-related conduct within the framework.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "« En outre, dans le cas visé à l’article 398, alinéa 1er, le maximum de la peine est porté à un an d’emprisonnement. »",
+      "evidence_original_aligned": true
+    },
+    "2.2": {
+      "id": "2.2",
+      "indicator": "Protection order",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss allocation/enjoyment of the marital/common residence for a victim spouse/cohabitant, but they do not set out a protection/restraining order mechanism with the required elements (issuing authority, duration, and consequence for breach).",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.3": {
+      "id": "2.3",
+      "indicator": "Specialised service unit for victims of VAW in police offices",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences referencing police services concern disciplinary/statistical communication and oversight bodies, but do not designate or mandate a specialised police unit/desk/division for handling violence against women cases.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.4": {
+      "id": "2.4",
+      "indicator": "Specialised court",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general judicial code/civil code provisions and various court/justice-of-the-peace notices, but none establish or mandate a specialised court/chamber or specialised/expedited judicial procedure for violence against women cases.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "2.5": {
+      "id": "2.5",
+      "indicator": "Marital rape / spousal exemption",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference Penal Code articles (including Article 375) in the context of civil/judicial measures about residence/divorce, but they do not contain an operative provision expressly criminalising rape within marriage or removing any spousal exemption from criminal liability for sexual violence.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.1": {
+      "id": "3.1",
+      "indicator": "Institutional and sectoral coordination across agencies and jurisdictions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences primarily concern publication metadata and substantive legal provisions on allocation of the marital residence, plus some unrelated institutional provisions (e.g., working groups for a mental health services council; information exchange between a Centre and police oversight bodies) that are not framed as a coordination mechanism for implementing violence against women prevention/protection/response. There is no explicit multi-agency or cross-sector coordination mechanism established for VAW implementation in the provided sentences.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.2": {
+      "id": "3.2",
+      "indicator": "Data collection or information system",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes duties to collect and publish statistical data and case law decisions and to communicate judicial statistics, these duties are tied to evaluation/application of anti-discrimination/racism laws, not violence against women, victims, or VAW cases. No candidate sentence establishes or assigns responsibility for collecting/monitoring/reporting data on violence against women specifically.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.3": {
+      "id": "3.3",
+      "indicator": "Gender mainstreaming institutionalisation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention gender mainstreaming or establish any gender mainstreaming mechanism (focal points, working groups, planning/budgeting requirements) for women’s protection or violence against women policies/programs. References to “Equal Opportunities” appear as institutional titles, not as gender mainstreaming requirements.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.4": {
+      "id": "3.4",
+      "indicator": "Training and capacity building",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mandate or provide for training/capacity building for officials or service providers implementing violence against women policy. Mentions of working groups/experts or administrative consultation are not training mandates, and nothing is directed to VAW implementation personnel.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.5": {
+      "id": "3.5",
+      "indicator": "Monitoring and evaluation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit “evaluation” language in the candidate sentences concerns evaluation of anti-discrimination/racism laws via statistical data and case law, not monitoring/evaluation of violence against women policy implementation or service delivery. No VAW-specific monitoring/evaluation mechanism or reporting requirement is provided in the retrieved sentences.",
+      "coverage": null,
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "3.6": {
+      "id": "3.6",
+      "indicator": "National budget allocation",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not create any binding requirement to allocate budget/funding for violence against women response or prevention. The only resource-related language concerns resources allocated to a council secretariat for working groups, without any link to violence against women implementation.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.1": {
+      "id": "4.1",
+      "indicator": "Integrated service unit for VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences concern publication metadata, anti-discrimination institutional mandates (e.g., receiving complaints/mediation by an equality body), and civil/judicial provisions on allocation of the marital/common residence to a victim spouse/cohabitant. None of the candidate sentences establish, mandate, or recognize an integrated/multidisciplinary victim service mechanism (one-stop centre, coordinated multi-service unit) specifically for women victims/survivors of violence, nor do they require inter-service integration through a designated mechanism.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.2": {
+      "id": "4.2",
+      "indicator": "Reporting/hotline service",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes an operative provision empowering a Centre for Equal Opportunities to receive and handle complaints, this is framed around discrimination laws rather than violence against women or victim assistance. The other cited provisions relate to residence allocation in cases of violence but do not establish a reporting/hotline/help-seeking mechanism for victims of violence. Therefore, no victim reporting/assistance service for VAW is provided in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.3": {
+      "id": "4.3",
+      "indicator": "Safety/protection shelter",
+      "included": "Yes",
+      "evidence": "\"If a spouse has committed against the other an act referred to in Articles 375, 398 to 400, 402, 403 or 405 of the Penal Code or has attempted to commit an act referred to in Articles 375, 393, 394 or 397 of the same Code, or if there are serious indications of such behaviour, the victim spouse shall be granted, except in exceptional circumstances, the enjoyment of the marital residence if he or she so requests.\"\n\"If a legal cohabitant has committed against the other an act referred to in Articles 375, 398 to 400, 402, 403 or 405 of the Penal Code or has attempted to commit an act referred to in Articles 375, 393, 394 or 397 of the same Code, or if there are serious indications of such behaviour, the latter shall be granted, except in exceptional circumstances, the enjoyment of the common residence if he or she so requests.\"\n« If a spouse has committed against the other an act referred to in articles 375, 398 to 400, 402, 403 or 405 of the Penal Code or has attempted to commit an act referred to in articles 375, 393, 394 or 397 of the same Code, or if there are serious indications of such behaviour, the victim spouse shall be granted, except in exceptional circumstances, the enjoyment of the conjugal residence if he or she so requests. »",
+      "rationale": "The cited provisions grant the victim spouse or legal cohabitant the enjoyment of the marital/conjugal/common residence upon request when the other partner has committed (or is seriously suspected of) specified violent/sexual offences. This constitutes an accommodation-based protective measure (residential protection/relocation within the home context) for victims at risk, even though it is not a dedicated shelter facility.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "« Si un époux a commis à l’encontre de l’autre un fait visé aux articles 375, 398 à 400, 402, 403 ou 405 du Code pénal ou a tenté de commettre un fait visé aux articles 375, 393, 394 ou 397 du même Code, ou s’il existe des indices sérieux de tels comportements, l’époux victime se verra attribuer, sauf circonstances exceptionnelles, la jouissance de la résidence conjugale s’il en fait la demande. »\n\n« Si un cohabitant légal a commis à l’encontre de l’autre un fait visé aux articles 375, 398 à 400, 402, 403 ou 405 du Code pénal ou a tenté de commettre un fait visé aux articles 375, 393, 394 ou 397 du même Code, ou s’il existe des indices sérieux de tels comportements, ce dernier se verra attribuer, sauf circonstances exceptionnelles, la jouissance de la résidence commune s’il en fait la demande. »",
+      "evidence_original_aligned": true
+    },
+    "4.4": {
+      "id": "4.4",
+      "indicator": "Legal assistance",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish or guarantee legal aid/representation/counselling for women victims/survivors of violence. References to courts, judicial procedures, or lawyers appear in unrelated contexts (e.g., provisional administrators, administrative appeals) and do not create a legal assistance entitlement for VAW victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.5": {
+      "id": "4.5",
+      "indicator": "Health/medical services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not connect health/medical services to victims/survivors of violence. Mentions of health institutions or councils relate to general mental health services governance or care insurance administration, not to medical examination/treatment protocols or services for VAW victims.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.6": {
+      "id": "4.6",
+      "indicator": "Psychosocial counselling services",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although there are references to mental health services and a regional council of mental health services, the candidate sentences do not provide psychosocial/psychological counselling or trauma support specifically for women victims/survivors of violence, nor do they establish a victim-focused counselling mechanism.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.7": {
+      "id": "4.7",
+      "indicator": "Religious/spiritual counselling",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish any religious or spiritual counselling/support service for women victims/survivors of violence. The only religion-related reference is an administrative note about a pastor position, which is not linked to victim support or counselling.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.8": {
+      "id": "4.8",
+      "indicator": "Recovery and support for victims",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences focus on immediate protective housing allocation within a relationship and various unrelated administrative/social care provisions (e.g., care insurance, welfare work recognition). They do not establish longer-term recovery, rehabilitation, reintegration, or economic/livelihood support measures specifically for women victims/survivors of violence.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "4.9": {
+      "id": "4.9",
+      "indicator": "Perpetrator programmes",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide criminal penalties adjustments and victim residence-allocation protections but do not establish perpetrator intervention, treatment, counselling, or behaviour-change programmes, nor do they authorize referrals to such programmes as part of sentencing or other legal processes.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.1": {
+      "id": "5.1",
+      "indicator": "Information and education about VAW",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences concern publication metadata and legal provisions on allocation of the marital/common residence and criminal penalties, plus anti-discrimination institutional/statistical provisions. None of the retrieved sentences explicitly require or provide information, awareness-raising, communication, or education activities directed at violence against women or preventing such violence.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.2": {
+      "id": "5.2",
+      "indicator": "Information and education about gender equality",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences address discrimination law amendments, institutional tasks (complaints handling, mediation, collecting/publishing statistics), and domestic-violence-related civil/judicial provisions, but do not establish any information/education/awareness activities specifically about gender equality or women's rights, nor do they link any such activities to preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.3": {
+      "id": "5.3",
+      "indicator": "Information and education about VAW laws and policies",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences describe legal rules and institutional/statistical reporting related to various laws, including domestic violence-related residence allocation provisions, but they do not provide for dissemination, public education, or awareness-raising about laws/policies concerning violence against women. Merely setting out legal protections is insufficient under the coding rules without an explicit dissemination/education component.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.4": {
+      "id": "5.4",
+      "indicator": "Prevention through education and improving the quality of education",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No retrieved sentence identifies education, schools, curricula, or educational quality improvements as measures to prevent violence against women. The only education-related references are administrative (e.g., school health promotion commission composition) and are not linked to VAW prevention.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "5.5": {
+      "id": "5.5",
+      "indicator": "Engagement of men and boys",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no operative provisions establishing prevention activities that engage men or boys, address masculinities or harmful gender norms, or otherwise target men/boys as part of preventing violence against women.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.1": {
+      "id": "6.1",
+      "indicator": "Engagement/collaboration with civil society organisations and NGOs",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences concern publication details, domestic violence-related civil/judicial code amendments on allocation of residence, anti-racism/discrimination institutional provisions, and working groups calling upon experts. None of the candidate sentences explicitly establish, require, or authorise collaboration with civil society organisations or NGOs in relation to prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.2": {
+      "id": "6.2",
+      "indicator": "Engagement/collaboration with religious and traditional organisations or leaders",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention religious organisations/leaders or traditional/cultural leaders, nor any mechanism for engaging them in preventing or responding to violence against women. References to a Directorate-General for Civil Legislation and Religious Denominations appear only as an administrative heading and are not linked to VAW engagement mechanisms.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.3": {
+      "id": "6.3",
+      "indicator": "Engagement/collaboration with education institutions",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the retrieved text includes references to a school health promotion commission (as part of a separate decree’s recitals) and other education-related administrative items, none of the candidate sentences establish or require collaboration with education institutions specifically for prevention of or response to violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.4": {
+      "id": "6.4",
+      "indicator": "Engagement/collaboration with international organisations",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention international organisations or any operative mechanism for cooperation with them on violence against women. The text shown focuses on domestic legal amendments and internal bodies/working groups without an international collaboration component.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.5": {
+      "id": "6.5",
+      "indicator": "Engagement/collaboration with media",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence identifies media organisations/actors or establishes any media-related partnership, responsibilities, or mechanisms connected to preventing or responding to violence against women.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.6": {
+      "id": "6.6",
+      "indicator": "Engagement/collaboration with communities and society",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not establish community/public participation mechanisms for preventing or responding to violence against women. Mentions of “community” occur in the context of discrimination against a group/community (anti-racism provisions) and are not about community engagement in VAW prevention/response.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "6.7": {
+      "id": "6.7",
+      "indicator": "Engagement/collaboration with business and private sector",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While some sentences mention “private actors” in relation to immigrant reception/integration policy, none link private-sector engagement to violence against women prevention or response, nor do they establish employer/business roles or partnerships for VAW-related measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.1": {
+      "id": "7.1",
+      "indicator": "Local government budget",
+      "included": "Yes",
+      "evidence": "— By decision of 7 January 2003 of the Flemish minister of Internal Affairs, Culture, Youth and Public Service, the budget for 2003 of the city of Antwerp, as adopted by the municipal council in session of 5 November 2002, is approved.",
+      "rationale": "The text explicitly references approval of a city (municipal) budget for 2003, which constitutes a local government budget source.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "— Bij besluit van 7 januari 2003 van de Vlaamse minister van Binnenlandse Aangelegenheden, Cultuur, Jeugd en Ambtenarenzaken, wordt de begroting voor 2003 van de stad Antwerpen, zoals de door de gemeenteraad in zitting van 5 november 2002 is aangenomen, goedgekeurd.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "National government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention various government bodies and resources allocated by 'the Government' in general terms, but do not explicitly identify a national/federal government budget as a funding/budget source for the policy measures.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "International support/donors",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While there is a mention of an 'international character' involving foreign taxpayers/tax administrations, it is unrelated to women’s protection/VAW measures and does not describe international support, donor funding, or international assistance for such measures.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Other legal sources",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not identify any funding/budget source categorized as 'other legal sources' (e.g., earmarked funds, special levies, fines, or other non-budget legal financing mechanisms). They mainly contain administrative/legal notices and procedures.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Provincial government budget",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references provincial entities (e.g., governors and provincial council decisions), it does not explicitly mention a provincial government budget as a funding/budget source.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    }
+  },
+  "split_dimensions": {
+    "01_scope_of_violence.txt": 2
+  },
+  "indicator_count": 47,
+  "evidence_verification_failures": [],
+  "evidence_original_aligned_rate": {
+    "sentence_aligned": 5,
+    "resolved": 5,
+    "rate": 1.0
+  }
+}

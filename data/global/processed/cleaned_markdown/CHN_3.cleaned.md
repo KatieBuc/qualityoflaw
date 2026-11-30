@@ -1807,7 +1807,7 @@ The share of a co- owner by shares in the immovable or movable property shall be
 
 The relevant provisions of this Chapter shall be applied mutatis mutandis to the situation where two or more organizations or individuals are jointly entitled to a right to usufruct or a security interest.
 
-Chapter IXSpecial Provisions on the Acquisition of Ownership
+# Chapter IX Special Provisions on the Acquisition of Ownership
 
 #### Article 311
 
@@ -2168,13 +2168,9 @@ Article 379Where a right to usufruct, such as a right to contractual management 
 
 #### Article 380
 
-#### Article 380An
-
 easement may not be transferred separately. Where a right to contractual management of land, a right to use a lot of land for construction purposes, and the like rights are transferred, the easement shall be transferred concomitantly, unless otherwise agreed in the contract.
 
 #### Article 381
-
-#### Article 381An
 
 easement may not be mortgaged separately. Where a right to contractual management of land, a right to use a lot of land for construction purposes, and the like rights are mortgaged, the easement shall be transferred concomitantly upon enforcement of the mortgage.
 
@@ -2312,19 +2308,13 @@ Article 401Where, prior to the due date of performance of an obligation, the mor
 
 #### Article 402
 
-#### Article 402To
-
 create a mortgage on the property as specified in Subparagraphs (1) through (3) of the first paragraph of Article 395, or on the building under construction as specified in Subparagraph (5) of the first paragraph of Article 395 of this Code, registration shall be made for the mortgage. The mortgage shall be created upon registration.
 
 #### Article 403
 
-#### Article 403A
-
 mortgage on movable property shall be created at the time when the mortgage contract enters into effect; without registration, such a mortgage may not be asserted against a bona fide third person.
 
 #### Article 404
-
-#### Article 404A
 
 mortgage on movable property may not be asserted against a buyer who has paid a reasonable purchase price and acquired the mortgaged property in the ordinary course of business.
 
@@ -2334,19 +2324,13 @@ Article 405Where mortgaged property has been let to and possessed by another per
 
 #### Article 406
 
-#### Article 406A
+A mortgagor may transfer the mortgaged property to another person during the term of the mortgage unless otherwise agreed by the parties. The transfer of the mortgaged property does not affect the mortgage.
 
-mortgagor may transfer the mortgaged property to another person during the term of the mortgage unless otherwise agreed by the parties. The transfer of the mortgaged property does not affect the mortgage.
-
-#### Article 406A
-
-mortgagor may transfer the mortgaged property to another person during the term of the mortgage unless otherwise agreed by the parties. The transfer of the mortgaged property does not affect the mortgage.A mortgagor who transfers the mortgaged property to another person shall notify the mortgagee in a timely manner. The mortgagee may request the mortgagor to apply the proceeds of the transfer to pay off the obligation before it is due, or place such proceeds in escrow where he may establish that the transfer of the mortgaged property may impair his right to the mortgage. The portion of the proceeds obtained from the transfer in excess of the amount of the obligation owed shall belong to the mortgagor, whereas any deficiency balance shall be paid by the debtor.
+A mortgagor may transfer the mortgaged property to another person during the term of the mortgage unless otherwise agreed by the parties. The transfer of the mortgaged property does not affect the mortgage.A mortgagor who transfers the mortgaged property to another person shall notify the mortgagee in a timely manner. The mortgagee may request the mortgagor to apply the proceeds of the transfer to pay off the obligation before it is due, or place such proceeds in escrow where he may establish that the transfer of the mortgaged property may impair his right to the mortgage. The portion of the proceeds obtained from the transfer in excess of the amount of the obligation owed shall belong to the mortgagor, whereas any deficiency balance shall be paid by the debtor.
 
 #### Article 407
 
-#### Article 407A
-
-mortgage may not be transferred separately from the underlying claim or be used as security for another claim. Where a claim is transferred, the mortgage securing the claim shall be transferred concomitantly with it, unless otherwise provided by law or agreed by the parties.
+A mortgage may not be transferred separately from the underlying claim or be used as security for another claim. Where a claim is transferred, the mortgage securing the claim shall be transferred concomitantly with it, unless otherwise provided by law or agreed by the parties.
 
 #### Article 408
 
@@ -3951,7 +3935,7 @@ A surety may request the debtor to provide a counter- security.
 
 A surety and a creditor may, through consultation, conclude a contract of maximum suretyship for floating claims to provide guarantee for the creditor's claims which will arise consecutively within a certain period of time and the total amount of which is up to the maximum amount of his claims. In addition to applying the provisions of this Chapter, the relevant provisions of Book Two of this Code on the maximum mortgage for floating claims shall be applied mutatis mutandis.
 
-Section 2Suretship Liability
+## Section 2 Suretship Liability
 
 #### Article 691
 
@@ -5291,11 +5275,9 @@ The original property management service provider who violates the provisions of
 
 #### Article 950
 
-Article 950After a contract for property management service is terminated and before the handover to the new property management service provider selected by the owners or the owners’ assembly or to the owners who decide to exercise management by themselves, the original property management service provider shall continue to provide property management services, and may request the owners to pay the property management fee during this period.
+fter a contract for property management service is terminated and before the handover to the new property management service provider selected by the owners or the owners’ assembly or to the owners who decide to exercise management by themselves, the original property management service provider shall continue to provide property management services, and may request the owners to pay the property management fee during this period.
 
 # Chapter XXV Brokerage Contracts
-
-#### Article 951
 
 #### Article 951A
 
@@ -5307,13 +5289,11 @@ Article 952The expenses incurred by a broker in handling the entrusted matters s
 
 #### Article 953
 
-#### Article 953A broker who possesses the commissioned article shall properly keep it.
+A broker who possesses the commissioned article shall properly keep it.
 
 #### Article 954
 
-#### Article 954If
-
-the commissioned article has a defect at the time when it is delivered to a broker, or if it is perishable, the broker may dispose of the article upon the client’s consent; if the broker is unable to make prompt contact with the client, the broker may dispose of the article in a proper manner.
+If the commissioned article has a defect at the time when it is delivered to a broker, or if it is perishable, the broker may dispose of the article upon the client’s consent; if the broker is unable to make prompt contact with the client, the broker may dispose of the article in a proper manner.
 
 #### Article 955
 
@@ -5531,9 +5511,7 @@ Article 994Where the name, likeness, reputation, honor, privacy, remains, or the
 
 #### Article 995
 
-#### Article 995A
-
-person whose personality rights are infringed upon has the right to request the actor to bear civil liability in accordance with the provisions of this Code and the other laws. Where a person exercises his right to request the actor to stop the infringement, remove the nuisance, eliminate the danger, eliminate the adverse effects, rehabilitate his reputation, or extend apologies, the provisions on limitation periods do not apply.
+A person whose personality rights are infringed upon has the right to request the actor to bear civil liability in accordance with the provisions of this Code and the other laws. Where a person exercises his right to request the actor to stop the infringement, remove the nuisance, eliminate the danger, eliminate the adverse effects, rehabilitate his reputation, or extend apologies, the provisions on limitation periods do not apply.
 
 #### Article 996
 
@@ -5545,9 +5523,7 @@ Article 997Where a person of the civil law has evidence to prove that an actor i
 
 #### Article 998
 
-#### Article 998In
-
-determining the civil liability an actor is to bear for infringing upon other's personality rights, other than the right to life, the right to corporeal integrity, or the right to health, consideration shall be given to the occupations of the actor and the injured person, the scope of impact of the act, the degree of fault, as well as the factors such as the purposes, methods, and consequences of the act.
+In determining the civil liability an actor is to bear for infringing upon other's personality rights, other than the right to life, the right to corporeal integrity, or the right to health, consideration shall be given to the occupations of the actor and the injured person, the scope of impact of the act, the degree of fault, as well as the factors such as the purposes, methods, and consequences of the act.
 
 #### Article 999
 
