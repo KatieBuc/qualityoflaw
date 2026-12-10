@@ -1,7 +1,7 @@
 {
   "policy_file": "ITA_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:42:49.440115+00:00",
+  "evaluated_at": "2026-12-10T03:45:55.439961+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -861,15 +861,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited provisions discuss local authorities’ budget deadlines and various national funds and allocations, but do not identify local government budgets as a funding source for the measures; references to local authorities relate to administration/promotion or timing of budget approval rather than financing from local budgets.",
+      "rationale": "The cited provisions address civil protection/emergency declarations and general rescue/assistance for the affected population, and separately address gender-based violence and services for women victims. None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group with specific protection/assistance needs in those contexts, nor do they require integrating women’s specific protection needs into emergency response mechanisms.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -880,36 +880,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "1. Limited to public rescue activities carried out by the National Fire Brigade Corps in emergency contexts declared pursuant to Law No. 225 of 24 February 1992, a fund for the advancement of immediate and urgent expenditure needs is established in the budget forecast of the Ministry of the Interior - Mission 'Civil Rescue' - Programme 'Risk Prevention and Public Rescue', endowed with an allocation of 15 million euros for the year 2013.",
-      "rationale": "The text establishes and endows a fund within the Ministry of the Interior’s budget forecast with a specified allocation, which is a national government budgetary funding source.",
-      "coverage": "Substantive",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, the framework discusses violence against women, domestic violence, and related criminal procedure and service measures, but it does not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor does it include operative provisions specifically addressing violence against or protection of such groups.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences focus on criminal law/procedure reforms, domestic/gender-based violence measures, and civil protection provisions. They do not specifically identify women workers or workplace/employment-related violence/harassment, nor assign employers or labour authorities responsibilities related to protecting women workers from violence.",
+      "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.93
-      },
-      "coverage_confidence": 0.86,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.86
-      },
-      "evidence_verified": true,
-      "evidence_original": "1. Limitatamente alle attività di soccorso pubblico rese dal Corpo nazionale dei vigili del fuoco in contesti emergenziali dichiarati ai sensi della legge 24 febbraio 1992, n. 225, è istituito nello stato di previsione del Ministero dell'interno - Missione «Soccorso Civile» - Programma «Prevenzione dal rischio e soccorso pubblico» un fondo per l'anticipazione delle immediate e indifferibili esigenze di spesa, dotato di uno stanziamento di 15 milioni di euro per l'anno 2013.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "While the policy references European Union programming and EU resources in relation to a security programme, the cited sentences do not indicate international donor/support specifically for women’s protection/VAW measures, nor do they name international partners as supporters of VAW implementation.",
-      "coverage": null,
-      "confidence": 0.66,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.66
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -920,31 +918,10 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "1. For areas affected by productive settlements or logistical infrastructures or by redevelopment and reconversion projects of disused industrial or commercial sites or by enhancement projects of publicly-owned property or by other territorial development initiatives, the agreements between the Ministry of the Interior and the regions and local authorities, concluded pursuant to Article 1, paragraph 439, of Law No 296 of 27 December 2006, may provide for contributions from other public bodies, including non-economic bodies, and from private entities, aimed at instrumental, financial and logistical support for activities to promote the security of citizens, territorial control and public rescue.",
-      "rationale": "The policy allows territorial agreements to include contributions from other public bodies and private entities for financial/logistical support, which constitutes funding from sources other than standard government budgets (i.e., other legal sources).",
-      "coverage": "Substantive",
-      "confidence": 0.84,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.84
-      },
-      "coverage_confidence": 0.72,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.72
-      },
-      "evidence_verified": true,
-      "evidence_original": "1. Per le aree interessate da insediamenti produttivi o da infrastrutture logistiche ovvero da progetti di riqualificazione e riconversione di siti industriali o commerciali dismessi o da progetti di valorizzazione dei beni di proprietà pubblica o da altre iniziative di sviluppo territoriale, gli accordi tra il Ministero dell'interno e le regioni e gli enti locali, stipulati ai sensi dell'articolo 1, comma 439, della legge 27 dicembre 2006, n. 296, possono prevedere la contribuzione di altri enti pubblici, anche non economici, e di soggetti privati, finalizzata al sostegno strumentale, finanziario e logistico delle attività di promozione della sicurezza dei cittadini, del controllo del territorio e del soccorso pubblico.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences do not identify provincial government budgets as a funding source. Mentions of provinces concern commissarial management/administrative measures, and references to local authorities do not specify provincial budget financing.",
+      "rationale": "The text includes references to minors under eighteen and to persons over sixty-five, and also mentions women in a state of pregnancy, but it does not specifically identify young/adolescent women or older/elderly women as groups needing specific protection from violence. The age references are not framed as protections for young/older women in relation to VAW (e.g., minors are referenced generally; over-65 appears in a robbery aggravation context, not VAW).",
       "coverage": null,
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -957,16 +934,136 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women or girls with disabilities, disability-specific risks, or accessibility/accommodation measures in VAW-related procedures or services. The provisions therefore do not connect disability to violence against women or protection from such violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic/gender-based violence generally and include aggravating circumstances related to pregnancy, minors, and intimate partner relationships, but they do not identify women heads of household or female-headed households as a specific group for VAW-related protection, assistance, or targeted measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts describe an action plan against sexual and gender-based violence and various criminal/procedural measures, but they do not explicitly identify minority, marginalised, rural/remote/isolated, or otherwise underserved women (or barriers such as language/geography) in connection with VAW protection or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention Indigenous women, Indigenous peoples, or Indigenous communities, nor do they connect any such group to VAW protection or response measures.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "When, in the course of police operations, investigations or proceedings for any of the offences provided for in articles 572, 582, 583, 583-bis, 605, 609-bis and 612-bis of the penal code or for one of the offences provided for in article 380 of the code of criminal procedure, committed on national territory in the context of domestic violence, situations of violence or abuse against a foreigner are ascertained and a concrete and current danger to his or her safety emerges, as a consequence of the choice to escape from such violence or as a result of statements made during the preliminary investigations or trial, the questore, (( with the favourable opinion of the proceeding judicial authority or upon proposal of the latter, )) issues a residence permit pursuant to article 5, paragraph 6, to enable the victim to escape from the violence.",
+      "rationale": "The framework creates a residence-permit measure for victims of domestic violence when violence/abuse against a foreigner is ascertained in the context of domestic violence, directly linking immigration/foreign status to protection from violence and enabling escape from violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Quando, nel corso di operazioni di polizia, di indagini o di un procedimento per taluno dei delitti previsti dagli articoli 572, 582, 583, 583-bis, 605, 609-bis e 612-bis del codice penale o per uno dei delitti previsti dall'articolo 380 del codice di procedura penale, commessi sul territorio nazionale in ambito di violenza domestica, siano accertate situazioni di violenza o abuso nei confronti di uno straniero ed emerga un concreto ed attuale pericolo per la sua incolumità, come conseguenza della scelta di sottrarsi alla medesima violenza o per effetto delle dichiarazioni rese nel corso delle indagini preliminari o del giudizio, il questore, (( con il parere favorevole dell'autorità giudiziaria procedente ovvero su proposta di quest'ultima, )) rilascia un permesso di soggiorno ai sensi dell'articolo 5, comma 6, per consentire alla vittima di sottrarsi alla violenza.",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern domestic violence (within family/affective relationships) and procedural/criminal measures, but they do not address domestic workers/household workers as workers, nor link domestic work employment to violence, abuse, harassment, exploitation, or specific protections for domestic workers.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
   "split_dimensions": {
-    "01_scope_of_violence.txt": 2
+    "01_scope_of_violence.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 25,
-    "resolved": 25,
+    "sentence_aligned": 24,
+    "resolved": 24,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:45:55.439961+00:00"
   }
 }

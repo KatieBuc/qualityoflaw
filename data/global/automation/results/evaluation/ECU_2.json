@@ -1,7 +1,7 @@
 {
   "policy_file": "ECU_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:13:25.191063+00:00",
+  "evaluated_at": "2026-12-10T02:59:17.940512+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -885,15 +885,36 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences discuss inclusion of obligations in development plans at multiple levels and guaranteeing them through the General State Budget, plus general budget monitoring and registration requirements, but they do not explicitly identify local government budgets (e.g., municipal/cantonal/parish budgets) as a funding source.",
-      "coverage": null,
-      "confidence": 0.72,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "10. Emergencies and humanitarian situations.\n- Comprises the context where violence is exercised in emergency situations and disasters that promote inequalities between men and women, that put at risk the physical, psychological and sexual integrity of women: girls, adolescents, young women, adults and older adults.",
+      "rationale": "The text explicitly identifies “Emergencies and humanitarian situations” as a context where violence against women occurs, including in emergency situations and disasters that put women’s integrity at risk. This is an operative, context-specific provision linking emergencies/disasters to violence against women, meeting the criterion’s requirement for explicit identification in emergency/disaster settings.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "10. Emergencias y situaciones humanitarias.\n\n- Comprende el contexto donde la violencia se ejerce en situaciones de emergencia y desastres que promuevan las desigualdades entre hombres y mujeres, que pongan en riesgo la integridad física, psicológica y sexual de mujeres: niñas, adolescentes, jóvenes, adultas y adultas mayores.",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only explicit references to gender identity and sexual orientation appear in a constitutional non-discrimination recital, and the operative provisions shown focus on women generally without explicitly identifying LBTQ+ women or gender-diverse persons as protected groups in relation to violence or VAW services. Under the coding rules, non-discrimination language alone (especially not tied to VAW protection measures) is insufficient.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -902,17 +923,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "Yes",
-      "evidence": "These state obligations shall be included in the National Development Plan and in the Development Plans: regional, provincial, metropolitan districts, cantonal and parish; and, they shall be guaranteed through a specific action plan included in the General State Budget.",
-      "rationale": "The policy explicitly states that obligations will be guaranteed through a specific action plan included in the General State Budget, which is a national government budget source.",
+      "evidence": "a) Design public labor policy with a gender perspective that includes the prevention and eradication of violence against women;\nb) Elaborate and harmonize secondary regulations for the public and private sector in order to administratively sanction violence against women in the workplace;\nl) Develop and apply institutional protocols to promote reports of violence, labor and sexual harassment, in the workplace against women;",
+      "rationale": "The framework assigns the labor authority responsibilities that explicitly include prevention/eradication of violence against women in the workplace, administrative sanctioning of workplace violence, and protocols to promote reporting of violence and labor/sexual harassment against women at work. These are operative, employment-specific measures addressing violence/harassment connected to work.",
       "coverage": "Substantive",
-      "confidence": 0.93,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.92
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -920,41 +941,62 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "Estas obligaciones estatales constarán en el Plan Nacional de Desarrollo y en los Planes de Desarrollo: regionales, provinciales, de los distritos metropolitanos, cantonales y parroquiales; y, se garantizarán a través de un plan de acción específico incluido en el Presupuesto General del Estado.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "8. Promote the active participation of the public and private sector, international cooperation and organized civil society in programs for prevention, care, protection and reparation of violence against women;",
-      "rationale": "The policy explicitly mentions promoting active participation of “international cooperation” in programs for prevention, care, protection and reparation of violence against women, indicating international involvement/support in implementation.",
-      "coverage": "Substantive",
-      "confidence": 0.86,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.86
-      },
-      "coverage_confidence": 0.74,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.74
-      },
-      "evidence_verified": true,
-      "evidence_original": "8. Promover la participación activa del sector público y privado, cooperación internacional y sociedad civil organizada en programas de prevención, atención, protección y reparación de la violencia contra las mujeres;",
+      "evidence_original": "a) Diseñar la política pública de trabajo con enfoque de género que incluya la prevención y erradicación de la violencia contra las mujeres;\n\nb) Elaborar y armonizar la normativa secundaria para el sector público y privado con el fin de sancionar administrativamente la violencia contra las mujeres, en el ámbito laboral;\n\nl) Elaborar y aplicar protocolos institucionales para promover denuncias de violencia, acoso laboral y sexual, en el ámbito laboral en contra de las mujeres;",
       "evidence_original_aligned": true
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences reference the General State Budget, budget allocation/registration, and international cooperation, but do not specify any other distinct legal funding sources (e.g., earmarked funds, fines, levies, special funds, private/NGO funding as a legal source) as a budget/funding source.",
-      "coverage": null,
-      "confidence": 0.66,
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "The object of this Law is to prevent and eradicate all types of violence against women: girls, adolescents, young women, adults and older adults, in all their diversity, in the public and private spheres; especially when they find themselves in multiple situations of vulnerability or risk, through comprehensive policies and actions for prevention, care, protection and reparation of victims; as well as through the re-education of the aggressor and work on masculinities.\nWomen, girls, adolescents, youth, adults and elderly women victims of violence, shall receive special, priority and timely attention from any authority and in all public or private services necessary to guarantee dignified treatment, with quality and warmth, in all instances, levels and modalities of services.",
+      "rationale": "The law repeatedly and explicitly includes age-specific groups (girls, adolescents, young women, and elderly women) within its scope and provides that these groups of victims of violence receive special, priority, and timely attention. This directly links age groups to violence-related protection/care measures in operative provisions.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.66
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "El objeto de la presente Ley es prevenir y erradicar todo tipo de violencia contra las mujeres: niñas, adolescentes, jóvenes, adultas y adultas mayores, en toda su diversidad, en los ámbitos público y privado; en especial, cuando se encuentran en múltiples situaciones de vulnerabilidad o de riesgo, mediante políticas y acciones integrales de prevención, atención, protección y reparación de las víctimas; así como a través de la reeducación de la persona agresora y el trabajo en masculinidades.\n\nLas mujeres, niñas, adolescentes, jóvenes, adultas y adultas mayores víctimas de violencia, recibirán atención especial, prioritaria y oportuna de cualquier autoridad y en todos los servicios públicos o privados necesarios para garantizar un trato digno, con calidad y calidez, en todas las instancias, niveles y modalidades de servicios.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "5. To have interpretation, language adaptation and augmentative communication, as well as additional support adjusted to their needs, that allow guaranteeing their rights, when they have a disability condition;\nc) Guarantee access to justice through the means of communication required, in accordance with the disability, in the comprehensive care, reparation and restitution of the violated rights of victims of violence against women, girls, adolescents, young women, adult women and elderly women, that is, there must be the necessary interpreters for immediate action, pre-procedural and in all stages of the judicial process;",
+      "rationale": "The framework explicitly addresses disability-related accommodations for women in the context of violence, including interpretation/communication supports for women with disabilities and ensuring access to justice through disability-appropriate means of communication for victims of violence against women. These are operative provisions tied to VAW-related services and procedures.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "5. A contar con interpretación, adaptación del lenguaje y comunicación aumentativa, así como apoyo adicional ajustado a sus necesidades, que permitan garantizar sus derechos, cuando tengan una condición de discapacidad;\n\nc) Garantizar el acceso a la justicia a través del medio de comunicación que requiera, acorde con la discapacidad, en la atención integral, reparación y restitución de los derechos vulnerados de las víctimas de violencia contra las mujeres, niñas, adolescentes, jóvenes, adultas y adultas mayores, es decir, se deberá contar con intérpretes necesarios para su actuación inmediata, preprocesal y en todas las etapas del proceso judicial;",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only mention of “support for female heads of household” appears in a historical/statement-of-reasons style list of constitutional milestones and is not linked to violence against women or to VAW-specific protection/assistance measures for female-headed households in operative provisions. The operative provisions shown address women victims generally and dependents, but do not identify women heads of household as a specific group in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -963,17 +1005,78 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "While provincial-level planning and services in provinces are mentioned, the excerpts do not explicitly identify a provincial government budget as a funding/budget source; the only explicit budget source referenced is the General State Budget and general public finance allocations.",
-      "coverage": null,
-      "confidence": 0.7,
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "3. Expand coverage, improve the quality of services and strengthen spaces for comprehensive care in violence, such as specialized care centers and shelters for women victims of violence, with emphasis on rural areas.",
+      "rationale": "The framework includes targeted service-delivery emphasis for underserved geographic groups by requiring expansion/strengthening of specialized care services and shelters for women victims of violence “with emphasis on rural areas,” which directly links a remote/underserved group to VAW response measures.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.84,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.84
+      },
+      "evidence_verified": true,
+      "evidence_original": "3. Ampliar la cobertura, mejorar la calidad de los servicios y fortalecer espacios de atención integral en violencia, como centros de atención especializada y casas de acogida para mujeres víctimas de violencia, con énfasis en el área rural.",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "Immediate administrative protection measures shall be granted to women victims of gender violence, without prejudice to an active proceeding, whether in indigenous or ordinary justice.",
+      "rationale": "The framework explicitly references indigenous justice in connection with granting immediate administrative protection measures to women victims of gender violence, thereby directly linking the indigenous justice context to VAW protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las medidas administrativas inmediatas de protección se otorgarán a las mujeres víctimas de violencia de género, sin perjuicio de encontrarse activo un proceso, ya sea en la justicia indígena u ordinaria.",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify refugee, asylum-seeking, displaced, or migrant women as a group requiring specific VAW protection or services. Mentions of “migratory status” appear only as a data variable in the violence registry definition and as a general non-discrimination ground, which do not constitute targeted VAW measures for migrant/refugee women under the coding rules.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address violence against women in the workplace and general labor-policy responsibilities, but do not specifically identify domestic/household workers or provide domestic-worker-specific protections or mechanisms linked to violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -985,13 +1088,17 @@
   },
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
-    "04_Specialised_Support_Services.txt": 2
+    "04_Specialised_Support_Services.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 37,
-    "resolved": 37,
+    "sentence_aligned": 41,
+    "resolved": 41,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:59:17.940512+00:00"
   }
 }

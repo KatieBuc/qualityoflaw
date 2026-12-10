@@ -1,7 +1,7 @@
 {
   "policy_file": "URY_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T17:19:01.384948+00:00",
+  "evaluated_at": "2026-12-10T05:47:54.564277+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -885,74 +885,120 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences describe service provision, coordination, and possible agreements with departmental or municipal governments, but they do not explicitly identify local government budgets as a funding/budget source.",
-      "coverage": null,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "- B) Instruct all personnel in the strictest respect for the sexual rights of women, in the context of armed conflicts or prevention or assistance actions, rejecting any form of use of sexual violence or any form of abuse of power as a weapon of war.",
+      "rationale": "The text contains an operative provision explicitly addressing women in the context of armed conflicts, instructing personnel to respect women’s sexual rights and reject sexual violence/abuse of power as a weapon of war, which constitutes a specific protection measure in conflict settings.",
+      "coverage": "Substantive",
       "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "B) Instruir a todo el personal en el más riguroso respeto a los derechos sexuales de las mujeres, en el marco de conflictos armados o de acciones de prevención o asistencia, rechazando toda forma de utilización de la violencia sexual o cualquier forma de abuso de poder como arma de guerra.",
+      "evidence_original_aligned": true
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences reference national-level institutions and responsibilities (e.g., ministries, National Women's Institute) but do not explicitly mention national government budget allocations or national budget as a funding source.",
-      "coverage": null,
-      "confidence": 0.76,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "Yes",
+      "evidence": "It includes women of all ages, trans women, of diverse sexual orientations, socioeconomic condition, territorial belonging, belief, cultural and ethnic-racial origin or disability situation, without any distinction or discrimination.\nD) Violence based on prejudice towards sexual orientation, gender identity or gender expression.",
+      "rationale": "The framework explicitly includes trans women and women of diverse sexual orientations within its scope, and it also defines a form of violence based on prejudice toward sexual orientation, gender identity, or gender expression, linking gender/sexual diversity directly to violence covered by the law.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.76
+        "verbalized": 0.9
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Comprende a mujeres de todas las edades, mujeres trans, de las diversas orientaciones sexuales, condición socioeconómica, pertenencia territorial, creencia, origen cultural y étnico-racial o situación de discapacidad, sin distinción ni discriminación alguna.\n\nD) Violencia por prejuicio hacia la orientación sexual, identidad de género o expresión de género.",
+      "evidence_original_aligned": true
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "Yes",
-      "evidence": "I) Conclude cooperation agreements with public or private organs and organizations, national or international, with the purpose of developing studies and research.",
-      "rationale": "The text explicitly allows concluding cooperation agreements with national or international public or private bodies for studies and research, which constitutes an explicit international cooperation/assistance mechanism relevant to implementation support.",
+      "evidence": "- B) Develop awareness-raising and information actions for the prevention of gender-based violence against women in the workplace as well as promote such actions in social dialogue and collective bargaining.\n- C) Incorporate gender perspective in the plans, programs and services of the Ministry of Labor and Social Security, regulating actions for the prevention, detection, investigation and sanction of gender-based violence in the workplace.",
+      "rationale": "The policy assigns labor authorities responsibilities to develop prevention actions and to regulate prevention/detection/investigation/sanction of gender-based violence in the workplace, directly connecting employment/workplaces to violence against women and protection measures.",
       "coverage": "Substantive",
-      "confidence": 0.74,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.9
       },
-      "coverage_confidence": 0.6,
+      "coverage_confidence": 0.86,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.6
+        "verbalized": 0.86
       },
       "evidence_verified": true,
-      "evidence_original": "I) Celebrar convenios de cooperación con órganos y organismos públicos o privados, nacionales o internacionales, con la finalidad de desarrollar estudios e investigaciones.",
+      "evidence_original": "B) Desarrollar acciones de sensibilización e información para la prevención de la violencia basada en género hacia las mujeres, en el ámbito laboral así como promover dichas acciones en el diálogo social y la negociación colectiva.\n\nC) Incorporar la perspectiva de género en los planes, programas y servicios del Ministerio de Trabajo y Seguridad Social, reglamentando las acciones para la prevención, detección, investigación y sanción de la violencia basada en género en el ámbito laboral.",
       "evidence_original_aligned": true
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not specify any funding/budget sources categorized as 'other legal sources' (e.g., earmarked funds, special levies, fines as funding streams). References to tax exemptions and other laws are not framed as funding sources.",
-      "coverage": null,
-      "confidence": 0.73,
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "A) Mainstream gender perspective in prevention, protection, care and repair actions for violence against older women.\nThe same procedure must be followed with respect to elderly women or women in a situation of disability.",
+      "rationale": "The framework contains operative provisions specifically addressing violence against older women (including mainstreaming gender perspective in prevention/protection/care/repair) and also explicitly references procedures for institutions serving elderly women, demonstrating age-specific attention in the context of violence-related mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.73
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "A) Transversalizar la perspectiva de género en las acciones de prevención, protección, atención y reparación de la violencia contra las mujeres mayores.\n\nDe igual forma debe procederse respecto de las mujeres mayores o en situación de discapacidad.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "A) Provide accessible information to women with disabilities, their families, caregivers and the general population for the purpose of preventing, recognizing and reporting gender-based violence against women with disabilities.\n- D) Strengthen the mechanisms and processes for reporting and investigating gender-based violence against women with disabilities, mainstreaming disability perspective in the programs, plans, actions and protocols of the institutions involved.",
+      "rationale": "The policy explicitly identifies women with disabilities in connection with preventing, recognizing, and reporting gender-based violence and strengthens reporting/investigation mechanisms for gender-based violence against women with disabilities, which are direct VAW-related protections and accommodations.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "A) Brindar información accesible a las mujeres en situación de discapacidad, a sus familiares, cuidadores y a la población en general con la finalidad de prevenir, reconocer y denunciar la violencia basada en género hacia las mujeres con discapacidad.\n\nD) Fortalecer los mecanismos y procesos de denuncia e investigación de la violencia basada en género hacia las mujeres con discapacidad, transversalizando la perspectiva de la discapacidad en los programas, planes, acciones y protocolos de las instituciones involucradas.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss general systems, services, and protections for women victims of gender-based violence and note various diversity dimensions (e.g., age, sexual orientation, disability, ethnic-racial origin), but they do not explicitly identify women heads of household or female-headed households, nor provide any violence-related measures specifically targeted to that group.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -961,17 +1007,78 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences mention departmental/municipal governments in coordination agreements, but do not explicitly identify provincial (or equivalent subnational) government budgets as a funding/budget source.",
-      "coverage": null,
-      "confidence": 0.77,
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "- Providers of care services for women in situations of gender-based violence shall promote access to them by rural women or those with mobility difficulties, through mobile teams to provide initial responses.",
+      "rationale": "The text explicitly identifies rural women (and women with mobility difficulties) in the context of access to care services for women in situations of gender-based violence, and requires outreach via mobile teams to facilitate access—i.e., a targeted measure to overcome geographic/access barriers for an underserved group.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.77
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.85,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.85
+      },
+      "evidence_verified": true,
+      "evidence_original": "- Los prestadores de servicios de atención a mujeres en situación de violencia basada en género, promoverán el acceso a los mismos por parte de las mujeres del medio rural o con dificultades de desplazamiento, mediante equipos móviles para brindar las primeras respuestas.",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences include general non-discrimination language (including cultural and ethnic-racial origin) and general VAW measures, but do not mention Indigenous women, Indigenous peoples, or Indigenous communities, nor connect any Indigenous group specifically to VAW protection or services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "(Migrant women).\n- Migrant women victims of gender-based violence in the country of origin or in the national territory, shall be included in the provisions set forth in article 162 of Law No. 19,355, of December 19, 2015.",
+      "rationale": "The text explicitly addresses migrant women victims of gender-based violence and provides that they shall be included in specified legal provisions, directly linking migrant status to VAW-related protection/inclusion measures.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(Mujeres migrantes).\n\n- Las mujeres migrantes víctimas de violencia basada en género en el país de origen o en el territorio nacional, estarán comprendidas en las disposiciones previstas en el artículo 162 de la Ley N° 19.355, de 19 de diciembre de 2015.",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited passages address women victims of gender-based violence generally, including workplace-related rights and measures, but do not specifically identify domestic workers/household workers or establish protections/responsibilities tailored to violence against women domestic workers.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -984,13 +1091,17 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 36,
-    "resolved": 36,
+    "sentence_aligned": 42,
+    "resolved": 42,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T05:47:54.564277+00:00"
   }
 }

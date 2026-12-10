@@ -203,20 +203,91 @@ class DimensionResult:
     prompt_trim: dict | None = None
 
 
-def _has_eval_report(output_dir: Path, policy_name: str) -> bool:
+def _find_eval_report(output_dir: Path, policy_name: str) -> Path | None:
     if not output_dir.is_dir():
-        return False
+        return None
     for json_path in output_dir.glob("*.json"):
         try:
             data = json.loads(json_path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             continue
         if data.get("policy_file") == policy_name:
-            return True
+            return json_path
         basename = policy_name.replace(".txt", ".json")
         if json_path.name.endswith(f"-{basename}"):
-            return True
-    return False
+            return json_path
+    return None
+
+
+def _has_eval_report(output_dir: Path, policy_name: str) -> bool:
+    return _find_eval_report(output_dir, policy_name) is not None
+
+
+def select_dimensions(criteria_dir: Path, wanted: list[str]) -> list[str]:
+    """Criteria files named by `wanted`: a full file name, its stem, or its number prefix (``07``)."""
+    files = list_criteria_files(criteria_dir)
+    picked = [f for f in files if any(w in (f, Path(f).stem, f.split("_", 1)[0]) for w in wanted)]
+    unknown = [w for w in wanted if not any(w in (f, Path(f).stem, f.split("_", 1)[0]) for f in files)]
+    if unknown:
+        raise ValueError(f"No criteria file in {criteria_dir} matches {', '.join(unknown)}; files: {', '.join(files)}")
+    return picked
+
+
+def _splice_dimensions(
+    existing: dict,
+    partial: dict,
+    rerun_files: list[str],
+    keep_ids: frozenset[str],
+) -> dict:
+    """The existing report with the dimensions in `rerun_files` replaced by `partial`'s.
+
+    `keep_ids` are the indicators of the dimensions not rerun: every other id of the old report is dropped,
+    so indicators renumbered or removed in the edited prompt do not linger.
+    """
+    report = dict(existing)
+    for key in ("model", "evaluated_at", "prompt_version"):
+        report[key] = partial[key]
+    report["evaluation_results"] = {
+        **{k: v for k, v in existing.get("evaluation_results", {}).items() if k in keep_ids},
+        **partial["evaluation_results"],
+    }
+    old_failed = [d for d in existing.get("failed_dimensions", []) if d not in rerun_files]
+    report["completed_dimensions"] = [
+        d for d in existing.get("completed_dimensions", []) if d not in rerun_files
+    ] + partial["completed_dimensions"]
+    report["failed_dimensions"] = old_failed + partial["failed_dimensions"]
+    report["errors"] = (existing.get("errors", []) if old_failed else []) + partial["errors"]
+    for key in ("split_dimensions", "prompt_trimmed"):
+        merged = {d: v for d, v in existing.get(key, {}).items() if d not in rerun_files}
+        merged.update(partial.get(key, {}))
+        if merged:
+            report[key] = merged
+        else:
+            report.pop(key, None)
+    reruns = dict(existing.get("rerun_dimensions", {}))
+    reruns.update({d: partial["evaluated_at"] for d in partial["completed_dimensions"]})
+    report["rerun_dimensions"] = reruns     # dimension -> when it was last re-scored on its own
+    _summarize_report(report)
+    return report
+
+
+def _splice_candidates(
+    candidates_path: Path,
+    new: dict[str, list[RetrievedChunk]],
+    keep_ids: frozenset[str],
+) -> dict[str, list[RetrievedChunk]]:
+    """The candidates file's entries for `keep_ids`, plus the rerun dimensions' new ones."""
+    try:
+        old = json.loads(candidates_path.read_text(encoding="utf-8")).get("candidates", {})
+    except (OSError, json.JSONDecodeError):
+        old = {}
+    merged = {
+        indicator_id: [RetrievedChunk(chunk_id=c["chunk_id"], text=c["text"], score=c["score"]) for c in chunks]
+        for indicator_id, chunks in old.items()
+        if indicator_id in keep_ids
+    }
+    merged.update(new)
+    return merged
 
 
 def _failure_entry_from_exc(
@@ -579,6 +650,12 @@ def _merge_dimension_results(
         final_report["split_dimensions"] = split          # dimension -> model calls it took (its prompt did not fit in one)
     if trimmed:
         final_report["prompt_trimmed"] = trimmed          # dimension -> what an over-long single indicator lost
+    _summarize_report(final_report)
+    return final_report, all_candidates_by_id
+
+
+def _summarize_report(final_report: dict) -> None:
+    """Recompute the report's counts from its `evaluation_results`."""
     final_report["indicator_count"] = len(final_report["evaluation_results"])
     final_report["evidence_verification_failures"] = [
         key
@@ -601,7 +678,6 @@ def _merge_dimension_results(
         "resolved": len(resolved_flags),
         "rate": round(sentence_aligned / len(resolved_flags), 4) if resolved_flags else None,
     }
-    return final_report, all_candidates_by_id
 
 
 def _evaluate_policy_serial(
@@ -613,6 +689,7 @@ def _evaluate_policy_serial(
     embedder: AzureEmbedder | None,
     retrieval_config: RetrievalConfig,
     complete_fn: Callable[[str], dict],
+    criteria_files: list[str] | None = None,
 ) -> tuple[dict, dict[str, list[RetrievedChunk]]]:
     store_chunks = (
         load_policy_store(store_path_for(rag_store_dir, policy_path.name))
@@ -630,7 +707,7 @@ def _evaluate_policy_serial(
             retrieval_config,
             complete_fn,
         )
-        for criteria_file in list_criteria_files(criteria_folder)
+        for criteria_file in criteria_files or list_criteria_files(criteria_folder)
     ]
     return _merge_dimension_results(policy_path, deployment_name, criteria_folder.name, dimension_results)
 
@@ -658,6 +735,7 @@ def _evaluate_policies_flat(
     complete_fn: Callable[[str], dict],
     limiter: ConcurrencyLimiter,
     settle: Callable[[Path, object], None],
+    criteria_files: list[str] | None = None,
 ) -> None:
     """Evaluate every (policy, dimension) pair on ONE pool of `limiter.max_workers` threads.
 
@@ -672,7 +750,7 @@ def _evaluate_policies_flat(
     policy is done. The policy's retrieval store is loaded when its first dimension starts and dropped when
     it settles, which keeps only a couple of stores in memory.
     """
-    criteria_files = list_criteria_files(criteria_folder)      # the dimensions are whatever the prompt version has
+    criteria_files = criteria_files or list_criteria_files(criteria_folder)  # default: every dimension of the prompt version
     jobs = {path: _PolicyJob(path, len(criteria_files)) for path in policy_files}
 
     def store_for(job: _PolicyJob) -> list[dict]:
@@ -799,7 +877,10 @@ def run_evaluation_step(
     small_scale: bool = False,
     allow_partial: bool = False,
     force: bool = False,
+    dimensions: list[str] | None = None,
 ) -> dict:
+    """`dimensions` (criteria file names, stems or number prefixes): re-score only those dimensions of policies
+    that already have a report, and splice them into it; policies without a report are skipped."""
     run_dir = get_output_dir()
     policy_dir = resolve_results_dir(run_dir, "translation")
     rag_store_dir = resolve_mid_product_dir(run_dir, "rag_store")
@@ -820,12 +901,28 @@ def run_evaluation_step(
             "(each costs model calls): " + " | ".join(issues[:5])
         )
     template_text = config.evaluation_template_path.read_text(encoding="utf-8")
+    rerun_files = select_dimensions(config.evaluation_criteria_dir, dimensions) if dimensions else None
+    existing_reports: dict[str, Path] = {}
+    keep_ids: frozenset[str] = frozenset()
+    if rerun_files:
+        kept_files = [f for f in list_criteria_files(config.evaluation_criteria_dir) if f not in rerun_files]
+        schema = extract_schema_from_prompts(config.evaluation_criteria_dir, kept_files)
+        keep_ids = frozenset(i for indicators in schema.values() for i in indicators)
+        logger.info("Re-scoring only %s", ", ".join(rerun_files))
 
     total_candidates = len(policy_files)
     skipped = 0
     pending_files: list[Path] = []
     for policy_path in policy_files:
-        if not force and _has_eval_report(output_dir, policy_path.name):
+        if rerun_files:
+            report_path = _find_eval_report(output_dir, policy_path.name)
+            if report_path is None:
+                skipped += 1
+                logger.warning("[%s] skipped (no eval report to update; run a full evaluation)", policy_path.name)
+            else:
+                existing_reports[policy_path.name] = report_path
+                pending_files.append(policy_path)
+        elif not force and _has_eval_report(output_dir, policy_path.name):
             skipped += 1
             logger.info("[%s] skipped (eval report exists)", policy_path.name)
         else:
@@ -881,6 +978,13 @@ def run_evaluation_step(
             return
 
         final_report, candidates_by_id = outcome
+        if rerun_files:
+            old_path = existing_reports[policy_path.name]
+            existing = json.loads(old_path.read_text(encoding="utf-8"))
+            final_report = _splice_dimensions(existing, final_report, rerun_files, keep_ids)
+            candidates_by_id = _splice_candidates(
+                rag_candidates_dir / f"{policy_path.stem}.json", candidates_by_id, keep_ids
+            )
         success, output_path, policy_failed = _process_policy_result(
             policy_path,
             final_report,
@@ -891,6 +995,8 @@ def run_evaluation_step(
             rag_candidates_dir,
             expected_ids,
         )
+        if rerun_files and output_path and Path(output_path).resolve() != old_path.resolve():
+            old_path.unlink(missing_ok=True)    # an old-style prefixed name: keep one report per policy
         with bookkeeping_lock:
             if output_path:
                 saved_paths.append(output_path)
@@ -917,6 +1023,7 @@ def run_evaluation_step(
                     embedder,
                     config.retrieval,
                     complete_fn,
+                    rerun_files,
                 )
             except Exception as exc:
                 outcome = exc
@@ -935,6 +1042,7 @@ def run_evaluation_step(
             complete_fn,
             limiter,
             settle,
+            criteria_files=rerun_files,
         )
         order = {p.name: i for i, p in enumerate(policy_files)}
         failed_policies.sort(key=lambda name: order.get(name, len(order)))

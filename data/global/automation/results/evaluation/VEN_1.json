@@ -1,7 +1,7 @@
 {
   "policy_file": "VEN_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T19:28:24.077717+00:00",
+  "evaluated_at": "2026-12-10T05:15:35.049894+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -889,10 +889,151 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address violence against women generally, including emergency services and protection measures, but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they require incorporation of women’s specific needs into disaster/conflict response mechanisms.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, the framework refers to “women” and various forms of violence (including sexual harassment and labor violence) but does not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor diverse sexual orientations/gender identities in relation to protection from violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "Yes",
-      "evidence": "The states and municipalities shall provide what is necessary to create and put into operation the units for attention and treatment, within the year following the entry into force of this Law.\nSuch services shall be created in each state and municipality, charged to the annual budget.",
-      "rationale": "The text assigns responsibilities to subnational governments (states and municipalities) to provide what is necessary to create and operate units, and specifies that services in each state and municipality are to be charged to the annual budget—indicating local/municipal-level budgetary sourcing for implementation.",
+      "evidence": "Article Whoever requests from a woman an act or behavior of 48.- sexual content for himself or for a third party or seeks an unwanted sexual approach, taking advantage of a situation of labor or teaching superiority or on the occasion of relationships derived from professional practice, with the threat of causing her harm related to the legitimate expectations she may have in the sphere of such relationship, shall be punished with imprisonment from one to three years.\nArticle The person who through the establishment of requirements 49.- referring to sex, age, physical appearance, marital status, condition of being a mother or not, subjection to laboratory or other tests to rule out pregnancy, obstructs or conditions access, promotion or stability in the employment of women, shall be punished with a fine of one hundred (100 T.U.) to one thousand tax units (1,000 T.U.), according to the severity of the act.\nArtículo Workers or civil servants who are victims of violence shall have 34.- the right, under the terms provided in the respective laws, to the reduction or reorganization of their working time, to geographical mobility, to change of workplace, to suspension of the employment relationship with reservation of the job position and to leave of absence under the terms to be determined.",
+      "rationale": "The cited provisions explicitly connect employment contexts to violence against women by criminalizing sexual harassment leveraging labor/teaching superiority, defining/punishing labor-related discrimination against women in employment, and providing labor-rights protections for workers/civil servants who are victims of violence (e.g., work-time reduction/reorganization, mobility, job protection).",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo Quien mediante el empleo de violencias o amenazas y sin la 45.- intención de cometer el delito a que se refiere el artículo 43, constriña a una mujer a acceder a un contacto sexual no deseado, afectando su derecho a decidir libremente su sexualidad, será sancionado con prisión de uno a cinco años. Si el hecho se ejecuta en perjuicio de una niña o adolescente, la pena será de dos a seis años de prisión. En la misma pena incurrirá quien ejecute los actos lascivos en perjuicio de la niña o adolescente, aun sin violencias ni amenazas, prevaliéndose de su relación de autoridad o parentesco. Prostitución forzada\n\nAcoso sexual Artículo El que solicitare a una mujer un acto o comportamiento de 48.- contenido sexual para sí o para un tercero o procurare un acercamiento sexual no deseado, prevaliéndose de una situación de superioridad laboral o docente o con ocasión de relaciones derivadas del ejercicio profesional, con la amenaza de causarle un daño relacionado con las legítimas expectativas que pueda tener en el ámbito de dicha relación, será sancionado con prisión de uno a tres años. Violencia laboral Artículo La persona que mediante el establecimiento de requisitos 49.- referidos a sexo, edad, apariencia física, estado civil, condición de madre o no, sometimiento a exámenes de laboratorio o de otra índole para descartar estado de embarazo, obstaculice o condicione el acceso, ascenso o la estabilidad en el empleo de las mujeres, será sancionado con multa de cien (100 U.T.) a mil unidades tributarias (1.000 U.T.), según la gravedad del hecho.\n\nArtículo Las trabajadoras o funcionarias víctimas de violencia tendrán 34.- derecho, en los términos previstos en las leyes respectivas, a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica, al cambio de centro de trabajo, a la suspensión de la relación laboral con reserva de puesto de trabajo y a la excedencia en los términos que se determinen.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "If the act is executed to the detriment of a girl or adolescent, the penalty shall be from fifteen to twenty years of imprisonment.\n1. To the detriment of a vulnerable woman, by reason of her age or in any case under thirteen years of age.",
+      "rationale": "The candidate sentences include explicit age-linked provisions in the context of violence: increased penalties where sexual violence is committed against a girl or adolescent, and a specific offense category referencing vulnerability by reason of age (including under thirteen). This constitutes age-specific protection measures within the violence framework.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "Si el hecho se ejecuta en perjuicio de una niña o adolescente, la pena será de quince a veinte años de prisión.\n\n1. En perjuicio de mujer vulnerable, en razón de su edad o en todo caso con edad inferior a trece años.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "2. In the case of women who belong to especially vulnerable groups, the National Women's Institute, as well as regional and municipal institutes, must ensure that the information provided to them is offered in an accessible and understandable format, ensuring the use of Spanish and indigenous languages, other modalities or communication options, including alternative and augmentative systems.\nIf the assaulted woman has an officially recognized disability that prevents or hinders access to employment, she shall receive special attention that allows her employment insertion and training.",
+      "rationale": "The candidate sentences link disability to VAW-related protections by requiring accessible/understandable information formats and communication options for women in especially vulnerable groups, and by providing special attention for employment insertion/training where an assaulted woman has an officially recognized disability. These provisions connect disability status to services/support for women victims of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. En el caso de las mujeres que pertenezcan a los grupos especialmente vulnerables, el Instituto Nacional de la Mujer, así como los institutos regionales y municipales, debe asegurarse de que la información que se brinde a los mismos se ofrezca en formato accesible y comprensible, asegurándose el uso del castellano y de los idiomas indígenas, de otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.\n\nSi la mujer agredida tuviera una discapacidad reconocida oficialmente que le impida u obstaculice el acceso al empleo, recibirá una atención especial que permita su inserción laboral y su capacitación.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address women victims of violence generally (including protection measures, services, and economic support), but none explicitly identify women heads of household or female-headed households as a group requiring specific VAW-related protection or support. The references to domicile/residence, family members, and sustenance obligations are not framed around female-headed households as such.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "2. In the case of women who belong to especially vulnerable groups, the National Women's Institute, as well as regional and municipal institutes, must ensure that the information provided to them is offered in an accessible and understandable format, ensuring the use of Spanish and indigenous languages, other modalities or communication options, including alternative and augmentative systems.\nIn short, the necessary means shall be arranged so that women in situations of gender-based violence who due to their personal and social circumstances may have greater difficulty in comprehensive access to information, have guaranteed the effective exercise of this right.",
+      "rationale": "The text provides an operative requirement to ensure accessible and understandable information for women in situations of gender-based violence who belong to “especially vulnerable groups,” including ensuring use of indigenous languages and other communication modalities, explicitly addressing barriers to access for women with greater difficulty accessing information due to personal/social circumstances.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. En el caso de las mujeres que pertenezcan a los grupos especialmente vulnerables, el Instituto Nacional de la Mujer, así como los institutos regionales y municipales, debe asegurarse de que la información que se brinde a los mismos se ofrezca en formato accesible y comprensible, asegurándose el uso del castellano y de los idiomas indígenas, de otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.\n\nEn fin, se articularán los medios necesarios para que las mujeres en situación de violencia de género que por sus circunstancias personales y sociales puedan tener una mayor dificultad para el acceso integral a la información, tengan garantizado el ejercicio efectivo de este derecho.",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "Sole Paragraph: Indigenous peoples and communities\n2. In the case of women who belong to especially vulnerable groups, the National Women's Institute, as well as regional and municipal institutes, must ensure that the information provided to them is offered in an accessible and understandable format, ensuring the use of Spanish and indigenous languages, other modalities or communication options, including alternative and augmentative systems.\nIn areas where necessary, intercultural experts bilingual in indigenous languages shall be available.",
+      "rationale": "The framework includes Indigenous peoples and communities in the VAW response system by recognizing Indigenous communities as complaint-receiving bodies, requires accessibility measures including use of indigenous languages for women in gender-based violence situations, and provides for intercultural experts bilingual in indigenous languages where necessary—linking Indigenous communities/language needs to VAW procedures and services.",
       "coverage": "Substantive",
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -905,62 +1046,20 @@
         "verbalized": 0.78
       },
       "evidence_verified": true,
-      "evidence_original": "Los estados y municipios proveerán lo conducente para crear y poner en funcionamiento las unidades de atención y tratamiento, dentro del año siguiente a la entrada en vigencia de la presente Ley.\n\nEn cada estado y municipio se crearán dichos servicios, con cargo al presupuesto anual.",
+      "evidence_original": "Parágrafo Único: Los pueblos y comunidades indígenas\n\n2. En el caso de las mujeres que pertenezcan a los grupos especialmente vulnerables, el Instituto Nacional de la Mujer, así como los institutos regionales y municipales, debe asegurarse de que la información que se brinde a los mismos se ofrezca en formato accesible y comprensible, asegurándose el uso del castellano y de los idiomas indígenas, de otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.\n\nEn las zonas en que sea necesario, se contará con expertos o expertas interculturales bilingües en idiomas indígenas.",
       "evidence_original_aligned": true
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "- The National Executive shall include in the annual budget laws, starting from the year immediately following the enactment of this Law, the necessary resources for the operation of the bodies, entities and programs provided for herein.",
-      "rationale": "The policy explicitly requires the National Executive to include necessary resources in the annual budget laws for operating the bodies, entities, and programs established by the law, which is a direct national budget funding provision.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "- El Ejecutivo Nacional incluirá en las leyes de presupuesto anuales, a partir del año inmediatamente siguiente a la sanción de esta Ley, los recursos necesarios para el funcionamiento de los órganos, entidades y programas aquí previstos.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "During said period, judges, as well as officials who are to intervene as operators of justice in matters of violence against women, shall be trained by professionals assigned to the National Women's Institute, the Ombudsman's Office, the National Women's Rights Ombudsman's Office, universities, non-governmental organizations, international organizations, and any other entity specialized in gender justice.",
-      "rationale": "The policy explicitly includes “international organizations” among the entities providing training for justice operators in violence-against-women matters, indicating international organizational involvement in implementation/capacity building.",
-      "coverage": "Substantive",
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a general non-discrimination clause covering all women regardless of nationality and other characteristics, but they do not specifically identify refugee, asylum-seeking, displaced, or migrant women as groups requiring specific VAW-related protection or measures, nor do they address immigration/displacement-related barriers to services.",
+      "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.84
-      },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "En dicho lapso se procederá a capacitar a los jueces y juezas, así como a los funcionarios y funcionarias que hayan de intervenir como operadores u operadoras de justicia en materia de violencia contra la mujer, por profesionales adscritos o adscritas al Instituto Nacional de la Mujer, Defensoría del Pueblo, Defensoría Nacional de los Derechos de la Mujer, universidades, organizaciones no gubernamentales, organismos internacionales, y cualquier otro ente especializado en justicia de género.",
-      "evidence_original_aligned": true
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences discuss national budgeting, state/municipal responsibilities, and civil indemnification/reparation by aggressors, but do not identify a distinct funding/budget source category framed as “other legal sources” (e.g., earmarked funds, dedicated levies, special funds established by law) beyond general budgets or offender compensation.",
-      "coverage": null,
-      "confidence": 0.6,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.6
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -969,17 +1068,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text refers to “states and municipalities” and their annual budgets, it does not specifically identify a “provincial government budget” as such; the relevant subnational references are framed as states/municipalities rather than provinces.",
+      "rationale": "The provided sentences address violence against women generally and include some labor-related rights for women victims of violence, but they do not specifically mention domestic workers/household workers or provide targeted VAW protections or employer responsibilities for domestic work contexts.",
       "coverage": null,
-      "confidence": 0.66,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.66
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -992,13 +1091,17 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 40,
-    "resolved": 40,
+    "sentence_aligned": 42,
+    "resolved": 42,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T05:15:35.049894+00:00"
   }
 }

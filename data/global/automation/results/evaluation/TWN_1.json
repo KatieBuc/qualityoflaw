@@ -1,7 +1,7 @@
 {
   "policy_file": "TWN_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T19:00:02.959730+00:00",
+  "evaluated_at": "2026-12-10T04:22:05.978798+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -865,15 +865,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited funding source is a fund established by the central competent authority with sources including a generic “government budget allocation,” but the text does not explicitly specify local/municipal/county government budget as a funding source for the fund or other measures. References to municipal/county authorities issuing subsidies describe activities, not an explicit local budget funding source.",
+      "rationale": "The cited provisions address domestic violence procedures (e.g., protection orders, emergency arrest powers, shelters, subsidies) but do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group requiring specific protection or assistance in those contexts.",
       "coverage": null,
-      "confidence": 0.72,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -884,36 +884,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n1. Government budget allocation.",
-      "rationale": "The policy establishes a fund by the central competent authority and explicitly lists “Government budget allocation” as a source of that fund, which constitutes national government budget funding.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss domestic violence generally (victims, protection orders, services) and do not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they include sexual orientation/gender identity/expression in violence-related protections.",
+      "coverage": null,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.94
       },
-      "coverage_confidence": 0.83,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.83
-      },
-      "evidence_verified": true,
-      "evidence_original": "To reinforce the promotion of work related to the prevention of domestic violence and sexual assault, the central competent authority shall establish a fund.\n\n1. Government budget allocation.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences list domestic funding sources (government budget allocation, payments, profits, donations, fines) and domestic institutional roles, but do not mention any international organizations, foreign governments, donors, UN agencies, or international assistance/cooperation as support or funding.",
+      "rationale": "The only employment-related provision concerns employment services for victims of domestic violence who wish to be employed, but it does not identify women workers as a protected group nor address workplace violence/harassment against women workers or employer duties related to VAW.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -924,36 +922,129 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "2. Payment for deferred prosecution.\n3. Payment for plea bargaining.\n6. Fines imposed in accordance with this Act.",
-      "rationale": "The policy specifies non-budget legal/administrative revenue sources for the fund, including payments for deferred prosecution, payments for plea bargaining, and fines imposed under the Act, which qualify as other legal sources of funding.",
-      "coverage": "Substantive",
-      "confidence": 0.92,
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references age groups (e.g., child, youth, old person; and victims over age 16) but does not specifically identify young/adolescent/older women as such, nor provide age-specific protections for women in relation to violence (it is gender-neutral and/or child-focused).",
+      "coverage": null,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.78
       },
-      "coverage_confidence": 0.86,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.86
-      },
-      "evidence_verified": true,
-      "evidence_original": "2. Payment for deferred prosecution.\n\n3. Payment for plea bargaining.\n\n6. Fines imposed in accordance with this Act.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not mention any provincial level government budget or provincial government as a funding source. They refer to central and municipal/county authorities and generic “government budget allocation” without specifying a provincial budget.",
+      "rationale": "The provisions mention disability in a gender-neutral way (e.g., victims with physical/mental disability; physically or mentally disabled persons) without specifically addressing women with disabilities or setting disability-access accommodations in VAW-related services/procedures targeted to women with disabilities.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No cited sentence identifies women heads of household or female-headed households, nor links such a group to violence-related protection, assistance, or recovery measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include a general reference to respecting diversified cultures, but they do not explicitly identify minority/marginalised/remote/isolated/underserved women (or equivalent groups) in connection with VAW protections or targeted access measures.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No cited sentence mentions Indigenous women, Indigenous peoples, or Indigenous communities, nor provides culturally specific VAW measures for such groups.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text assigns responsibilities to an immigration competent authority regarding assisting certain overstayed spouses due to domestic violence, it does not explicitly identify migrant/refugee/asylum-seeking/displaced women as such, nor address violence against those groups as defined in the criterion (refugee/asylum/displaced/migrant women).",
+      "coverage": null,
+      "confidence": 0.67,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.67
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No cited sentence mentions domestic workers/household workers or provides violence-related protections specific to domestic work contexts.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -966,11 +1057,14 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 27,
-    "resolved": 27,
+    "sentence_aligned": 25,
+    "resolved": 25,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:22:05.978798+00:00"
   }
 }

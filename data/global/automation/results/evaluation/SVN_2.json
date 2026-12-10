@@ -1,7 +1,7 @@
 {
   "policy_file": "SVN_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T16:38:33.591999+00:00",
+  "evaluated_at": "2026-12-10T04:16:24.701739+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -841,57 +841,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "(4) Javna sredstva po tem členu so nepremičnine, premičnine, denarna sredstva, terjatve, kapitalske naložbe in druge oblike finančnega premoženja države, samoupravne lokalne skupnosti, Evropske unije ali druge pravne osebe javnega prava.",
-      "rationale": "The text explicitly defines “public funds” to include financial assets of a self-governing local community, which constitutes an explicit reference to local government budget/public funds as a source category.",
-      "coverage": "Referenced only",
-      "confidence": 0.74,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.74
-      },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "(4) Javna sredstva po tem členu so nepremičnine, premičnine, denarna sredstva, terjatve, kapitalske naložbe in druge oblike finančnega premoženja države, samoupravne lokalne skupnosti, Evropske unije ali druge pravne osebe javnega prava.",
-      "evidence_original_aligned": true
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(4) Javna sredstva po tem členu so nepremičnine, premičnine, denarna sredstva, terjatve, kapitalske naložbe in druge oblike finančnega premoženja države, samoupravne lokalne skupnosti, Evropske unije ali druge pravne osebe javnega prava.",
-      "rationale": "The text explicitly defines “public funds” to include financial assets of the state, which is an explicit reference to national government public funds/budget as a source category.",
-      "coverage": "Referenced only",
-      "confidence": 0.74,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.74
-      },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "(4) Javna sredstva po tem členu so nepremičnine, premičnine, denarna sredstva, terjatve, kapitalske naložbe in druge oblike finančnega premoženja države, samoupravne lokalne skupnosti, Evropske unije ali druge pravne osebe javnega prava.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "Although the excerpts reference international law and international instruments (e.g., Geneva Conventions) and mention women in the context of crimes, they do not indicate any international funding, donor support, international assistance, or international organizational involvement for women’s protection/VAW measures.",
+      "rationale": "The cited provisions criminalize war crimes/crimes against humanity (including sexual violence) and mention women in definitions (e.g., forced pregnancy) but do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, or emergencies as a group requiring specific protection/assistance, nor do they establish protection/support measures or response mechanisms tailored to women in such emergency contexts.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -900,12 +858,71 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss criminal offenses, confiscation of proceeds, and references to budgets/public funds, but they do not identify any non-governmental or alternative funding/budget sources (e.g., private sector, earmarked funds, fees, philanthropy) as funding sources for policy measures.",
+      "rationale": "The text includes references to \"registered same-sex partnership\" and \"sexual orientation\" in equality/incitement/aggravating-circumstance provisions, but it does not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups in relation to violence/protection measures, nor does it provide specific violence-protection measures for LBTQ+ or gender-diverse persons as such.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "(1) Whoever in the workplace or in connection with work by sexual harassment, psychological violence, bullying or unequal treatment causes humiliation or intimidation to another employee shall be punished by imprisonment of up to two years.",
+      "rationale": "The framework criminalizes workplace harassment including sexual harassment and psychological violence occurring \"in the workplace or in connection with work,\" which constitutes an operative measure addressing violence/harassment in employment settings (even though it is not limited to women).",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Kdor na delovnem mestu ali v zvezi z delom s spolnim nadlegovanjem, psihičnim nasiljem, trpinčenjem ali neenakopravnim obravnavanjem povzroči drugemu zaposlenemu ponižanje ali prestrašenost, se kaznuje z zaporom do dveh let.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text contains multiple provisions concerning minors (e.g., sexual offences against persons under fifteen; references to juveniles) and mentions \"older workers\" in an employment-rights context, it does not specifically identify young/adolescent women or older/elderly women as groups requiring specific protection from violence, nor does it establish age-differentiated VAW protections for women based on age.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references disability as a protected characteristic in hate/incitement and sentencing/aggravating-circumstance provisions and includes offences involving mental illness/disability in consent contexts, but it does not explicitly address women or girls with disabilities as a group in relation to violence against women, nor does it set out disability-accessible VAW services/procedures or specific protections for women with disabilities experiencing violence.",
       "coverage": null,
       "confidence": 0.77,
       "confidence_source": "verbalized",
@@ -919,17 +936,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The excerpts reference state and self-governing local community public funds, but do not mention a provincial/regional government budget as a distinct funding source.",
+      "rationale": "The provided excerpts define and criminalize various offenses (e.g., breach of equality, coercion, domestic violence, rape) but do not identify women heads of household or female-headed households as a specific group in relation to violence against women, nor provide any targeted protection or assistance measures for them.",
       "coverage": null,
-      "confidence": 0.73,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.73
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text includes a general non-discrimination offense (breach of equality) and various violence-related crimes, it does not specifically identify women from minority/marginalised/remote/rural/isolated/underserved groups in relation to violence against women, nor does it set out targeted VAW measures or access-barrier provisions for such groups.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited provisions mention Indigenous women, Indigenous peoples, or Indigenous communities, nor do they connect any such group to violence against women or to specific protection measures.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general criminal provisions and some references to foreigners/stateless persons in contexts like equality and unlawful migration, but they do not specifically address violence against or protection of refugee/asylum-seeking/displaced/migrant women, nor establish VAW-related measures tied to migration/refugee status.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited labor-related provisions criminalize workplace harassment and violations of workers’ rights generally, but they do not specifically identify domestic/household workers (or women domestic workers) or link domestic work to violence against women or targeted protections for domestic workers as a group.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -944,13 +1037,17 @@
     "03_Institutional_mechanisms.txt": 2,
     "04_Specialised_Support_Services.txt": 3,
     "05_Primary_prevention.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 15,
-    "resolved": 15,
+    "sentence_aligned": 14,
+    "resolved": 14,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:16:24.701739+00:00"
   }
 }

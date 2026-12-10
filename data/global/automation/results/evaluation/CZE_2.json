@@ -1,7 +1,7 @@
 {
   "policy_file": "CZE_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T16:29:12.413181+00:00",
+  "evaluated_at": "2026-12-10T03:37:04.760957+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -833,67 +833,31 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences describe funding or budget sources from a local government budget. The passages are primarily criminal-law provisions (e.g., bribery, fraud, environmental crimes) and do not mention municipal/local budget allocations or financing mechanisms.",
-      "coverage": null,
-      "confidence": 0.98,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "a) failing to implement effective measures to protect persons who need such assistance, especially children, women, the wounded and the sick, or prevents such measures, or",
+      "rationale": "The text explicitly refers to war/armed conflict and requires effective measures to protect persons needing assistance, explicitly including women, which constitutes an operative provision recognizing women in conflict settings as requiring specific protection.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.98
+        "verbalized": 0.74
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) neprovede účinná opatření k ochraně osob, které takovou pomoc potřebují, zejména dětí, žen, raněných a nemocných, anebo takovým opatřením brání, nebo",
+      "evidence_original_aligned": true
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences specify funding or budget sources from the national government budget. The only budget-related reference concerns the European Union budget, which does not satisfy the criterion for national government budget funding.",
-      "coverage": null,
-      "confidence": 0.97,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.97
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The provided sentences are criminal code provisions defining offences and penalties (including some references to international law/UN/EU in other contexts), but none mention international assistance, donor support, foreign aid, development partners, or international funding/support for women’s protection/VAW measures or policy implementation.",
-      "coverage": null,
-      "confidence": 0.98,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.98
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences discuss criminal offences, penalties, forfeiture/confiscation, and EU budget fraud provisions, but they do not specify any funding or budget sources for programming (including VAW measures) from 'other legal sources'. References to money/benefits in offences or to state receipt of forfeited assets are not framed as policy funding sources.",
+      "rationale": "None of the provided sentences explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons (or equivalent categories such as sexual orientation or gender identity) in relation to violence or protection. References to discrimination grounds include race, ethnicity, nationality, political conviction, and religion, but not SOGIESC-related grounds.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -907,17 +871,150 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention provincial/regional government budgets as a funding source. The text is primarily criminal law provisions and does not identify any budget allocations or funding streams from provincial governments.",
+      "rationale": "The provided sentences address general criminal offences (e.g., bodily harm, rape, trafficking, threats) and in some places mention employment contexts (e.g., offences harming someone in employment; duties arising from employment), but they do not specifically identify women workers or address violence/harassment against women in the workplace as a targeted protected group or set of measures.",
       "coverage": null,
-      "confidence": 0.97,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address various criminal offences and, in some places, refer to children under fifteen, persons under eighteen, juveniles/young persons, pregnant women, and elderly/disabled/helpless persons as aggravating circumstances. However, none of the candidate sentences specifically identify adolescent/young/older women (as women) as a group requiring specific protection from violence, nor do they establish age-differentiated VAW protections/services/procedures for women based on age. References to children or young persons are gender-neutral and therefore do not meet the criterion’s requirement to connect the age group specifically to women in the context of violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a general aggravating-circumstance reference to crimes committed against a “sick, disabled, elderly or helpless person,” but this is not specific to women or girls with disabilities and does not connect disability-specific measures to violence against women or VAW-related services/accommodations. No cited sentence explicitly addresses violence against women with disabilities or provides disability-accessible VAW procedures/services for women.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention women heads of household or female-headed households, nor do they link any household-head status to violence against women or to targeted protection/assistance measures. The excerpts are general criminal-law provisions (e.g., rape, sexual coercion, stalking, maintenance obligations) without identifying this group.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include references to race/ethnicity/religion as motives or protected characteristics in general criminal offences (e.g., bodily harm or threats committed because of race/ethnicity/religion), but they do not identify women from minority/marginalised/remote/underserved groups in relation to violence against women, nor do they provide targeted VAW measures or access-to-services provisions for such women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention Indigenous women, Indigenous peoples, or Indigenous communities (or an equivalent group), and there is no linkage of any such group to violence against women or to specific protection/service measures.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided excerpts are general criminal-law provisions (e.g., rape, bodily harm, trafficking, expulsion, war cruelty mentioning refugees generally) and do not specifically identify refugee/asylum-seeking/displaced/migrant women as a group requiring specific protection from violence, nor do they establish VAW-related measures or services tailored to such women or address immigration-status barriers to protection/services. Mentions of refugees occur in the context of war crimes and are not linked to violence against women or protection of refugee/migrant women specifically.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain general criminal offences (e.g., rape, sexual coercion, trafficking, ill-treatment) and some employment-related offences (e.g., unauthorized employment of foreigners), but none specifically mention domestic workers/household workers or connect domestic work to violence against women, abuse, harassment, exploitation, or tailored protection/support mechanisms for women domestic workers.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -934,13 +1031,16 @@
     "04_Specialised_Support_Services.txt": 4,
     "05_Primary_prevention.txt": 2,
     "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 3,
-    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 4
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 9,
-    "resolved": 9,
+    "sentence_aligned": 10,
+    "resolved": 10,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:37:04.760957+00:00"
   }
 }

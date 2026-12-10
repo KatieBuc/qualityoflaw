@@ -257,6 +257,8 @@ def _run_evaluation(ctx: StepContext) -> dict:
         confidence=config.confidence,
     )
     if config.evaluation_method == "sliding_window":
+        if ctx.args.dimensions:
+            raise ValueError("--dimensions is supported only with evaluation.method: rag")
         return run_sliding_window_evaluation_step(
             config=config,
             wrapper=wrapper,
@@ -281,6 +283,7 @@ def _run_evaluation(ctx: StepContext) -> dict:
         limiter=ctx.limiter,
         small_scale=ctx.args.small_scale,
         allow_partial=ctx.args.allow_partial,
+        dimensions=ctx.args.dimensions,
     )
 
 
@@ -626,6 +629,15 @@ def main() -> None:
         ),
     )
     parser.add_argument(
+        "--dimensions",
+        type=lambda v: [d.strip() for d in v.split(",") if d.strip()],
+        default=None,
+        help=(
+            "Evaluation only: re-score just these criteria files (number prefix, stem or file name, comma-separated, "
+            "e.g. 07) for policies that already have a report, and replace those dimensions in it. RAG method only."
+        ),
+    )
+    parser.add_argument(
         "--skip-blocked",
         action="store_true",
         help=(
@@ -665,6 +677,8 @@ def main() -> None:
         help="Disable parallel API calls (equivalent to max_workers=1).",
     )
     args = parser.parse_args()
+    if args.dimensions and args.force:
+        parser.error("--dimensions updates existing reports; --force would delete them first")
 
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     logging.getLogger("openai").setLevel(logging.WARNING)

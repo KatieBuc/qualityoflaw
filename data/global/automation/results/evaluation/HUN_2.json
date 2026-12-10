@@ -1,7 +1,7 @@
 {
   "policy_file": "HUN_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T14:01:02.395950+00:00",
+  "evaluated_at": "2026-12-10T03:11:17.547117+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -831,15 +831,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss \"budget\" generally and define it as subsystems of the state budget, EU/international organization budgets, and foreign state budgets, but do not explicitly identify a local/municipal government budget as a funding/budget source. Mention of \"municipal institutions\" relates to where reparation work may be performed, not a budget source.",
+      "rationale": "The cited provisions address war crimes and protections for “protected persons” in wartime (including prohibitions on sexual violence), and define terms like war/humanitarian operation, but they do not explicitly identify women (or women affected by conflict/disaster) as a group requiring specific protection or assistance in emergencies, as required by the coding rules.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -850,31 +850,145 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "Yes",
-      "evidence": "a) budget means the budgets of the subsystems of the state budget – including the budgets of the financial funds of the social insurance and the separate state funds –, the budget managed by or on behalf of an international organization, and the budget and funds managed by or on behalf of the European Union.",
-      "rationale": "The text explicitly defines \"budget\" to include the budgets of the subsystems of the state budget, which constitutes the national government budget.",
+      "evidence": "(1) Whoever, because of another person's membership or perceived membership in a national, ethnic, racial, religious group or certain groups of the population, including in particular their disability, gender identity, sexual orientation, engages in provocatively antisocial behavior that is capable of causing alarm in a member of the given group, shall be punishable for a felony by imprisonment not exceeding three years.\n(2) Whoever abuses another person, or coerces them by violence or threat to do, not to do or tolerate something, because of their membership or perceived membership in a national, ethnic, racial, religious group or certain groups of the population, including in particular their disability, gender identity, sexual orientation, shall be punishable by imprisonment from one to five years.",
+      "rationale": "The framework criminalizes certain violent/abusive conduct when motivated by the victim’s (actual or perceived) “gender identity” or “sexual orientation,” explicitly identifying these groups in operative provisions relevant to protection from violence.",
       "coverage": "Substantive",
-      "confidence": 0.86,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.93
       },
-      "coverage_confidence": 0.72,
+      "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "a) költségvetésen az államháztartás alrendszereinek költségvetését – ideértve a társadalombiztosítás pénzügyi alapjainak költségvetését és az elkülönített állami pénzalapokat –, a nemzetközi szervezet által vagy nevében kezelt költségvetést, valamint az Európai Unió által vagy nevében kezelt költségvetést, pénzalapokat kell érteni.",
+      "evidence_original": "(1) Aki más valamely nemzeti, etnikai, faji, vallási csoporthoz vagy a lakosság egyes csoportjaihoz tartozása vagy vélt tartozása, így különösen fogyatékossága, nemi identitása, szexuális irányultsága miatt olyan, kihívóan közösségellenes magatartást tanúsít, amely alkalmas arra, hogy az adott csoport tagjában riadalmat keltsen, bűntett miatt három évig terjedő szabadságvesztéssel büntetendő.\n\n(2) Aki mást valamely nemzeti, etnikai, faji, vallási csoporthoz vagy a lakosság egyes csoportjaihoz tartozása vagy vélt tartozása, így különösen fogyatékossága, nemi identitása, szexuális irányultsága miatt bántalmaz, illetve erőszakkal vagy fenyegetéssel arra kényszerít, hogy valamit tegyen, ne tegyen vagy eltűrjön, egy évtől öt évig terjedő szabadságvesztéssel büntetendő.",
       "evidence_original_aligned": true
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "Although the text references international organizations (e.g., UN Charter missions) and EU directives/regulations as legal compliance, none of the candidate sentences indicate international funding, donor support, assistance, partnerships, or international resources for women’s protection/VAW measures. References are to criminal law provisions and legal harmonization, not support for VAW services or implementation.",
+      "rationale": "The cited passages include general criminal provisions (e.g., trafficking for work-like activity, sexual violence, harassment) and an offense involving insults connected to job duties, but none specifically identify women workers or connect workplace/employment contexts to violence against women as a targeted protected group or set of employer duties.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts provide age-based protections for minors/children (e.g., under 12/14/18) and for persons with limited capacity due to old age or disability, but they do not specifically identify young/adolescent/elderly women (as women) in relation to violence, as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references disability as a motive category for “violence against a member of a community” and includes enhanced penalties where victims have limited capacity due to old age or disability, but it does not specifically address women with disabilities (or girls with disabilities) in relation to violence or VAW-related services/protections.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic violence and maintenance/child support obligations, but they do not identify women heads of household or female-headed households as a group, nor link such status to VAW-specific protection or assistance.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts criminalize violence/abuse motivated by membership in various groups (national/ethnic/racial/religious, etc.) and include crimes against humanity provisions, but they do not specifically identify women from minority/remote/underserved groups in relation to VAW protection or access to VAW services/justice.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention Indigenous women, Indigenous peoples, or equivalent groups, nor provide Indigenous-specific VAW protections.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages include general provisions on displacement (as a crime against humanity/war crime context) and people smuggling/asylum-procedure offenses, but they do not explicitly identify refugee/asylum-seeking/migrant women as a group requiring protection from violence or provide VAW-related measures tied to migration/refugee status.",
       "coverage": null,
       "confidence": 0.83,
       "confidence_source": "verbalized",
@@ -888,36 +1002,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss budgetary fraud and various legal definitions and compliance with EU/international legal instruments, but they do not identify any non-governmental or alternative funding/budget sources (e.g., private sector, earmarked levies for services, special funds as a financing source for VAW measures) as \"other legal sources\" of funding.",
+      "rationale": "The cited provisions address trafficking for work-like activity and various violence/sexual offenses generally, but they do not specifically identify domestic workers (or women domestic workers) or establish domestic-work-specific protections from violence/abuse/harassment/exploitation.",
       "coverage": null,
-      "confidence": 0.7,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences define \"budget\" in relation to the state budget subsystems and other non-provincial entities, but do not explicitly mention a provincial/regional government budget as a funding/budget source.",
-      "coverage": null,
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -927,11 +1022,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
     "sentence_aligned": 9,
     "resolved": 9,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:11:17.547117+00:00"
   }
 }

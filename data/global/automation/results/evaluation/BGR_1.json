@@ -1,7 +1,7 @@
 {
   "policy_file": "BGR_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T13:31:23.604484+00:00",
+  "evaluated_at": "2026-12-10T02:48:34.317434+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -861,15 +861,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences discuss state responsibilities and funding through the State Budget Act and ministry budgets, plus state assistance to municipalities, but do not specify municipalities/local governments as a budget source or allocate local government budget funds.",
+      "rationale": "The cited provisions concern domestic violence procedures and protection measures for victims generally (e.g., protective orders, programs, enforcement), without any explicit reference to armed conflict, humanitarian crises, disasters, emergencies, displacement, or women in such contexts. Under the coding rules, general domestic violence protections cannot be inferred to cover conflict/disaster settings absent explicit identification.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -880,31 +880,48 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(6) (New, SG No. 102/2009, effective 1.01.2010) The funds to finance the performance of the commitments under the National Program under paragraph (5) shall be determined annually by the State Budget Act of the Republic of Bulgaria for the respective year in the budgets of the respective ministries specified in the program.\n(7) (New, SG No. 102/2009, effective 1.01.2010) Annually by the State Budget Act of the Republic of Bulgaria for the respective year funds shall be foreseen in the budget of the Ministry of Justice to finance projects of non-profit legal entities, which are in line with the requirements of paragraph",
-      "rationale": "The policy explicitly states that funds for the National Program commitments are determined annually by the State Budget Act and foreseen in the Ministry of Justice budget, which are national government budget sources.",
-      "coverage": "Substantive",
-      "confidence": 0.97,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general domestic violence protections for \"any person\"/\"the victim\" and related procedures, but do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they link protections to sexual orientation or gender identity/expression. The coding rules require explicit identification of these groups.",
+      "coverage": null,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
+        "verbalized": 0.94
       },
-      "coverage_confidence": 0.93,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.93
-      },
-      "evidence_verified": true,
-      "evidence_original": "(6) (New, SG No. 102/2009, effective 1.01.2010) The funds to finance the performance of the commitments under the National Program under paragraph (5) shall be determined annually by the State Budget Act of the Republic of Bulgaria for the respective year in the budgets of the respective ministries specified in the program.\n\n(7) (New, SG No. 102/2009, effective 1.01.2010) Annually by the State Budget Act of the Republic of Bulgaria for the respective year funds shall be foreseen in the budget of the Ministry of Justice to finance projects of non-profit legal entities, which are in line with the requirements of paragraph",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference domestic funding via the State Budget Act and include references to an EU regulation for mutual recognition of protection measures, but they do not indicate any international assistance, donor funding, or international organizational support for implementation or services.",
+      "rationale": "The excerpts address domestic violence generally and include a measure restricting the perpetrator from approaching the victim’s \"place of work,\" but they do not identify women workers (or workers) as a protected group, nor do they establish workplace/employer/labour-authority responsibilities regarding violence against women workers. Mention of a victim’s workplace as a location does not meet the criterion’s requirement to connect women workers/employment to violence protections.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages mention children (e.g., domestic violence in the presence of a child; petitions for persons under 18; under age/incapacitated/disabled) but do not specifically identify young/adolescent women or older/elderly women as groups requiring protection in relation to violence. The coding rules prohibit inferring age-specific protection for women from general child protections.",
       "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
@@ -918,17 +935,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences identify state budget financing and procedural/cost provisions (e.g., fees, fines), but do not specify any distinct 'other legal sources' of funding beyond government budget mechanisms or cost-shifting to parties.",
+      "rationale": "The text references \"disabled persons\" and allows petitions by the Social Assistance Directorate when the victim is \"disabled,\" and includes fee rules referencing disabled persons. However, it does not specifically identify women with disabilities (or girls with disabilities) nor provide disability-specific VAW measures or accessibility/accommodation requirements. The criterion requires an explicit connection to women with disabilities in relation to violence, not disability status generally.",
       "coverage": null,
-      "confidence": 0.72,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.74
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -937,17 +954,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences describe national-level financing through the State Budget Act and ministry budgets and mention municipalities generally, but do not mention provincial/regional government budgets as a funding source.",
+      "rationale": "The candidate sentences address domestic violence protections and procedures but do not mention women heads of household or female-headed households, nor provide any differentiated assistance linked to that status in relation to violence.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts contain general domestic violence provisions and do not identify minority, marginalized, rural/remote, isolated, underserved groups (or women from such groups), nor do they address barriers (linguistic, geographic, cultural) to accessing VAW services or justice for these groups.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of Indigenous women, Indigenous peoples/communities, or any equivalent group, and no culturally specific or community-specific measures related to violence. The provisions are general domestic violence measures only.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or any immigration/displacement-related barriers in relation to violence against women. The text is limited to general domestic violence protections.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention domestic workers/household workers or women employed in domestic work, nor do they provide any specific protections or institutional responsibilities addressing violence, abuse, harassment, or exploitation of domestic workers. General domestic violence measures are insufficient under the coding rules.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -957,11 +1050,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 24,
-    "resolved": 24,
+    "sentence_aligned": 23,
+    "resolved": 23,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:48:34.317434+00:00"
   }
 }

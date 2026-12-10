@@ -183,3 +183,71 @@ def test_run_evaluation_step_force_reruns_existing(pipeline_config, data_root):
     assert result["counts"]["skipped"] == 0
     assert result["counts"]["total"] == 1
     assert seen == ["A.txt"]
+
+
+def test_run_evaluation_step_dimensions_splices_into_existing_report(pipeline_config, data_root, tmp_path):
+    import dataclasses
+
+    criteria_dir = tmp_path / "criteria"
+    criteria_dir.mkdir()
+    (criteria_dir / "01_a.txt").write_text("1.1 | A one | Question one?\n", encoding="utf-8")
+    (criteria_dir / "02_b.txt").write_text("2.1 | B one | Question two?\n", encoding="utf-8")
+    config = dataclasses.replace(pipeline_config, evaluation_criteria_dir=criteria_dir)
+
+    translation_dir = data_root / "results" / "translation"
+    evaluation_dir = data_root / "results" / "evaluation"
+    candidates_dir = data_root / "mid_product" / "rag_candidates"
+    for d in (translation_dir, evaluation_dir, candidates_dir):
+        d.mkdir(parents=True)
+    (translation_dir / "A.txt").write_text("policy A", encoding="utf-8")
+    (translation_dir / "B.txt").write_text("policy B", encoding="utf-8")   # no report: skipped
+    old = {
+        "policy_file": "A.txt", "model": "old", "evaluated_at": "2025", "prompt_version": "criteria",
+        "completed_dimensions": ["01_a.txt", "02_b.txt"], "failed_dimensions": [], "errors": [],
+        "evaluation_results": {"1.1": {"id": "1.1", "included": "Yes"}, "2.1": {"id": "2.1", "included": "No"},
+                               "2.2": {"id": "2.2", "included": "No"}},   # 2.2 was dropped from the prompt
+    }
+    (evaluation_dir / "A.json").write_text(json.dumps(old), encoding="utf-8")
+    (candidates_dir / "A.json").write_text(json.dumps({"policy_file": "A.txt", "candidates": {
+        "1.1": [{"chunk_id": 1, "text": "keep", "score": 0.5}], "2.1": [{"chunk_id": 2, "text": "old", "score": 0.1}],
+    }}), encoding="utf-8")
+
+    partial = {
+        "policy_file": "A.txt", "model": "gpt-4o", "evaluated_at": "2026", "prompt_version": "criteria",
+        "completed_dimensions": ["02_b.txt"], "failed_dimensions": [], "errors": [],
+        "evaluation_results": {"2.1": {"id": "2.1", "included": "Yes"}},
+    }
+    seen_files = []
+
+    def flat(policy_files, *args, criteria_files=None):
+        seen_files.append((sorted(p.name for p in policy_files), criteria_files))
+        for path in policy_files:
+            args[-1](path, (dict(partial), {}))
+
+    wrapper = MagicMock()
+    wrapper.profile.deployment = "gpt-4o"
+    wrapper.token_usage = {}
+    with patch("automation.src.run_eval._evaluate_policies_flat", flat):
+        result = run_evaluation_step(
+            config=config, wrapper=wrapper, embedder=MagicMock(),
+            limiter=ConcurrencyLimiter(max_workers=2, enabled=True), dimensions=["02"],
+        )
+
+    assert seen_files == [(["A.txt"], ["02_b.txt"])]
+    assert result["counts"]["skipped"] == 1 and result["counts"]["saved_reports"] == 1
+    report = json.loads((evaluation_dir / "A.json").read_text(encoding="utf-8"))
+    assert report["evaluation_results"] == {"1.1": {"id": "1.1", "included": "Yes"},
+                                            "2.1": {"id": "2.1", "included": "Yes"}}
+    assert report["completed_dimensions"] == ["01_a.txt", "02_b.txt"]
+    assert report["indicator_count"] == 2 and report["rerun_dimensions"] == {"02_b.txt": "2026"}
+    candidates = json.loads((candidates_dir / "A.json").read_text(encoding="utf-8"))["candidates"]
+    assert list(candidates) == ["1.1"]
+
+
+def test_select_dimensions_rejects_unknown(tmp_path):
+    from automation.src.run_eval import select_dimensions
+
+    (tmp_path / "07_x.txt").write_text("7.1 | x | q?\n", encoding="utf-8")
+    assert select_dimensions(tmp_path, ["07"]) == ["07_x.txt"]
+    with pytest.raises(ValueError):
+        select_dimensions(tmp_path, ["08"])

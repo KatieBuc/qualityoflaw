@@ -1,7 +1,7 @@
 {
   "policy_file": "NZL_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T17:52:05.113041+00:00",
+  "evaluated_at": "2026-12-10T04:01:42.694944+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -855,10 +855,48 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences discuss fees/expenses set by regulations and payments made out of public money appropriated by Parliament, as well as definitions of agencies and other administrative provisions. None explicitly identify local government budgets or local authority funding as a source.",
+      "rationale": "The provided sentences concern family violence protection orders, procedural amendments, and general references to emergencies only as exceptions to no-contact conditions, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group requiring specific protection or assistance in those contexts.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided excerpts, there is no explicit identification of lesbian, bisexual, transgender, queer, or other gender-diverse persons (or equivalent terms) in relation to violence, protection, or access to services. The text is framed in gender-neutral terms (e.g., protected person, spouse/partner) without specifying LBTQ+ or gender-diverse groups.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include references to employment relationships only to exclude them from the definition of family relationship/close personal relationship, and include consequential amendments to employment legislation terminology, but they do not specifically address violence against women workers or workplace-related violence/harassment protections for women workers.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -872,33 +910,12 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(b) be paid under that determination out of public money appropriated by Parliament for the purpose.\n(b) in the first instance, out of public money appropriated by Parliament for the purpose.\n(b) be paid under that determination out of public money appropriated by Parliament for the purpose.",
-      "rationale": "Multiple provisions specify that certain fees/expenses (e.g., for appointed lawyers and witnesses) are to be paid out of public money appropriated by Parliament, which is an explicit national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "(b) be paid under that determination out of public money appropriated by Parliament for the purpose.\n\n(b) in the first instance, out of public money appropriated by Parliament for the purpose.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited passages address cross-border recognition/enforcement of protection orders in foreign countries (e.g., registration and enforcement requests) but do not mention international assistance, donor funding, UN agencies, development partners, or any international support/resources for women’s protection/VAW measures.",
+      "rationale": "While the text references children and age (e.g., provisions about children, age thresholds like 16 and 18, and vulnerability due to old age), it does not specifically identify young/adolescent women or older/elderly women as groups requiring protection in relation to violence, nor does it provide age-specific measures for women in the VAW context.",
       "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -912,17 +929,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences reference legal aid provisions and other enactments, and also mention payments from public money appropriated by Parliament. However, they do not identify any distinct “other legal sources” of funding (beyond parliamentary appropriations) such as dedicated funds, levies, fines, or other legally established non-budget sources.",
+      "rationale": "The excerpts mention disability as a factor of vulnerability and refer to persons lacking capacity, but they do not explicitly connect women or girls with disabilities to violence or provide disability-specific accommodations/services for women experiencing violence. The references are general (not women-specific) and therefore do not meet the criterion’s requirement.",
       "coverage": null,
-      "confidence": 0.7,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -931,17 +948,95 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences do not mention provincial/regional government budgets as a funding source; the only explicit funding source referenced is public money appropriated by Parliament, plus general references to regulations and agencies.",
+      "rationale": "The provided excerpts define forms of family violence/abuse and set out procedural and related provisions (e.g., protection orders, information sharing, amendments to other Acts), but none of the candidate sentences explicitly identify women heads of household or female-headed households, nor link such a group to any violence-related protection, assistance, or recovery measures.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general definitions and mechanisms for family violence and note that decision makers should recognise vulnerability factors like disability, health condition, and old age, and that responses should be culturally appropriate. However, they do not specifically identify women from minority/marginalised/remote/rural/isolated/underserved groups (as such) in relation to violence against women, nor do they set out targeted measures to overcome access barriers for those groups.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "(l) responses to family violence should be culturally appropriate and, in par‐ ticular, responses involving Māori should reflect tikanga Māori (Māori customary values and practices):",
+      "rationale": "The principles explicitly require that responses to family violence be culturally appropriate and specifically state that responses involving Māori should reflect tikanga Māori, which connects an Indigenous group to the framework’s approach to responding to family violence.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(l) responses to family violence should be culturally appropriate and, in par‐ ticular, responses involving Māori should reflect tikanga Māori (Māori customary values and practices):",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address protection orders and overseas/foreign protection orders, including registration and enforcement, but they do not identify refugee, asylum-seeking, displaced, or migrant women as a group, nor connect immigration/refugee status to violence-against-women protections or service-access measures.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include references to “domestic” only in the sense of replacing terminology (domestic violence to family violence) and general family-violence provisions. They do not identify domestic workers/household workers (including women in domestic work) or provide any violence/abuse/harassment/exploitation protections specific to domestic workers.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -954,13 +1049,17 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
     "sentence_aligned": 21,
     "resolved": 21,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:01:42.694944+00:00"
   }
 }

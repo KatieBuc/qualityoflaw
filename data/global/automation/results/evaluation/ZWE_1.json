@@ -1,7 +1,7 @@
 {
   "policy_file": "ZWE_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T15:52:06.448513+00:00",
+  "evaluated_at": "2026-12-10T04:43:50.214240+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -855,10 +855,48 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The only explicit funding reference is that Council members are paid from moneys appropriated by an Act of Parliament, which indicates national-level parliamentary appropriation rather than a local government budget. No sentence mentions local authorities, municipalities, districts, or any local government budget source.",
+      "rationale": "The cited provisions concern domestic violence generally (e.g., protection orders, police duties, council functions) and do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency/conflict-specific protection measures for women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts define complainant/respondent and set out general domestic-violence procedures and remedies, but contain no explicit reference to lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor any SOGIESC-specific protections or measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although an employer is listed as a possible complainant’s representative, the text does not identify women workers as a protected group, does not address workplace violence/harassment, and does not assign employer/workplace duties regarding violence against women workers.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -872,38 +910,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(6) Members of the Council shall be paid, out of moneys appropriated for the purpose by Act of Parliament, such remuneration and allowances as may be prescribed.",
-      "rationale": "The policy specifies that Council members’ remuneration and allowances are paid out of moneys appropriated for the purpose by Act of Parliament, which is a national public funding source.",
-      "coverage": "Substantive",
-      "confidence": 0.93,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.93
-      },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.78
-      },
-      "evidence_verified": true,
-      "evidence_original": "(6) Members of the Council shall be paid, out of moneys appropriated for the purpose by Act of Parliament, such remuneration and allowances as may be prescribed.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences describe domestic institutions and parliamentary appropriations, but do not mention any international organizations, donors, UN agencies, foreign governments, development partners, or international assistance mechanisms.",
+      "rationale": "The definition of domestic violence includes abuse perpetrated by virtue of a complainant’s age, but it does not specifically identify young/adolescent/older/elderly women as groups requiring specific protection, nor does it provide age-differentiated VAW measures for women.",
       "coverage": null,
-      "confidence": 0.92,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -912,12 +929,12 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The only funding-related statement is payment from moneys appropriated by Act of Parliament, which is a national budget mechanism rather than an alternative/other legal funding source (e.g., dedicated fund, levies, fines, fees, earmarked revenues). No other distinct legal funding source is identified.",
+      "rationale": "The definition of domestic violence includes abuse perpetrated by virtue of disability, but the text does not explicitly identify women or girls with disabilities as a group, nor does it provide disability-access accommodations or disability-specific VAW services/procedures for women with disabilities.",
       "coverage": null,
       "confidence": 0.8,
       "confidence_source": "verbalized",
@@ -931,17 +948,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "No sentence mentions provincial governments, provincial budgets, or provincial appropriations. The only explicit funding reference is parliamentary appropriation, which is national rather than provincial.",
+      "rationale": "The cited provisions do not mention women heads of household or female-headed households, and do not link any protections or assistance to that group in relation to violence against women.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts provide general domestic-violence definitions and mechanisms but do not identify minority, marginalised, rural, remote, isolated, or underserved women as groups, nor do they include targeted measures to address barriers for such groups.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text does not mention Indigenous women, Indigenous peoples/communities, or equivalent groups, and contains no culturally specific or community-specific VAW protections tied to Indigenous status.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention refugees, asylum seekers, migrants, or displaced women, and do not establish any VAW protections or service-access measures linked to immigration/refugee/displacement status.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text does not identify domestic workers/household workers as a protected group and does not address violence, abuse, harassment, or exploitation of women in domestic work; the general domestic-violence framework is not specific to domestic workers.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -951,11 +1044,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 21,
-    "resolved": 21,
+    "sentence_aligned": 20,
+    "resolved": 20,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:43:50.214240+00:00"
   }
 }

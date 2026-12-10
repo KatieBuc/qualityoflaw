@@ -1,7 +1,7 @@
 {
   "policy_file": "HND_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T13:22:09.983043+00:00",
+  "evaluated_at": "2026-12-10T03:08:24.829069+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -831,10 +831,48 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss criminal offenses involving misappropriation/management of public funds and mention municipalities in the context of who is covered by the provisions, but they do not identify local government budgets as a funding or budget source for any program or measures.",
+      "rationale": "The cited provisions mention armed conflict, calamities/misfortunes, and disasters only as contexts for aggravating circumstances or other crimes, without explicitly identifying women affected by conflict/disaster/emergency as a group needing specific protection or assistance, nor requiring gender-responsive emergency response measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons (or equivalent terms) in relation to violence or protection. The discrimination provision is general and does not mention SOGIESC or gender-diverse groups explicitly.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The sexual harassment provision addresses workplace abuse generally but does not specifically identify women workers as a protected group, and it is not framed as protection of women workers from violence/VAW specifically. Other cited provisions do not connect women workers to violence protection measures.",
       "coverage": null,
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -848,74 +886,133 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The text references the State, the General Treasury of the Republic, and depositing fines/confiscated values into the Treasury, but it does not describe national government budget allocations or budgetary funding sources for any policy measures; it is about penalties and financial administration in criminal law.",
-      "coverage": null,
-      "confidence": 0.74,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.74
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "While there are references to foreigners, foreign organizations/authorities, and international agreements/treaties, none of the candidate sentences indicate international funding, donor support, international assistance, or international organizational involvement to support women’s protection/VAW measures or implementation.",
-      "coverage": null,
-      "confidence": 0.83,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.83
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences concern fines, treasury payments, confiscation deposits, and other criminal-law financial provisions, but they do not specify any alternative (non-government-budget) funding/budget sources (e.g., earmarked fees, private sector contributions, dedicated funds) as sources for implementing measures.",
-      "coverage": null,
-      "confidence": 0.7,
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "The statutory rape of a woman over fourteen (14) but under eighteen\nIf the victim is under twelve (12) or over seventy (70) years of age or if the rape is committed by more than one person, or by someone who is a repeat offender, the penalty shall be fifteen (15) to twenty (20) years.",
+      "rationale": "The cited provisions explicitly create age-specific protections in sexual violence offenses, including statutory rape of a woman aged 14–17 and enhanced penalties when the rape victim is under 12 or over 70, which constitutes differentiated protection based on age in relation to violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.86
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.83,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.83
+      },
+      "evidence_verified": true,
+      "evidence_original": "El estupro de una mujer mayor de catorce (14) pero menor de dieciocho\n\nSi la víctima es menor de doce (12) o mayor de setenta (70) años o si la violación se comete por más de una persona, o por alguien reincidente, la pena será de quince (15) a veinte (20) años.",
+      "evidence_original_aligned": true
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The passages mention departments and municipalities only in defining who is subject to provisions about managing funds, not as a provincial budget funding source. No provincial government budget or funding stream is identified.",
+      "rationale": "While some provisions reference disability/mental defect (e.g., discrimination on grounds including disability; references to illness/mental defect in other contexts), none explicitly identify women with disabilities as a group requiring specific protection from violence or provide disability-accessible VAW-related measures.",
       "coverage": null,
-      "confidence": 0.8,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences address intrafamily violence and other offenses but do not mention women heads of household or female-headed households, nor provide any VAW-related measures specifically tailored to that group.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The discrimination provision lists protected grounds generally but does not identify women from minority/marginalised/remote/isolated groups in connection with VAW protection, services, or access to justice, and no other cited sentences provide targeted VAW measures for such groups.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention Indigenous women, Indigenous peoples, or Indigenous communities, nor provide culturally appropriate or community-specific VAW measures.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not identify refugee, asylum-seeking, displaced, or migrant women as groups needing protection from violence, nor establish VAW-related measures addressing barriers linked to migration/refugee status. A general discrimination provision referencing foreigners does not connect to VAW protection for migrant/refugee women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although one provision references a \"domestic employee\" as an aggravating circumstance for an offense, it does not address violence against (women) domestic workers or establish protections/support mechanisms for them in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -925,11 +1022,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 8,
-    "resolved": 8,
+    "sentence_aligned": 9,
+    "resolved": 9,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:08:24.829069+00:00"
   }
 }

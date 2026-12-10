@@ -1,7 +1,7 @@
 {
   "policy_file": "PRY_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T18:27:51.558004+00:00",
+  "evaluated_at": "2026-12-10T04:09:04.250832+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -883,50 +883,31 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences discuss budgeting obligations for public institutions and allocations from the General Budget of the Nation, and mention municipalities’ roles in creating services, but they do not explicitly identify local/municipal government budgets as a funding source (i.e., no statement that municipalities/local governments must fund via their own budgets).",
-      "coverage": null,
-      "confidence": 0.72,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "The National Emergency Secretariat must consider actions that ensure that both women and men equally receive the benefits of measures developed regarding risk management and reduction.\nIn cases where the population requires shelter in special places or camps, it must coordinate with the relevant institutions the special attention to women victims of domestic violence, so that the same situation does not continue.",
+      "rationale": "The text assigns responsibilities to the National Emergency Secretariat in the context of risk management/reduction and shelter/camps, including ensuring women benefit equally and providing special attention to women victims of domestic violence in shelters/camps. This is an operative, emergency-context provision explicitly referencing women and protection needs in emergency shelter settings.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "La Secretaría de Emergencia Nacional deberá considerar acciones que aseguren que tanto mujeres como hombres reciban por igual los beneficios de las medidas desarrolladas respecto a la gestión y reducción del riesgo.\n\nEn los casos en los que la población requiera el albergue en lugares especiales o campamentos, deberá coordinar con las instituciones pertinentes la atención especial a mujeres víctimas de violencia doméstica, a fin de que la misma situación no continúe.",
+      "evidence_original_aligned": true
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "The Law approving the General Budget of the Nation must allocate the necessary budgetary resources to institutions, entities and bodies responsible for the implementation of this Law.\nThe Ministry of Women is the governing body responsible for the design, monitoring, evaluation of public policies and sectoral and intersectoral strategies to implement the provisions of this Law, for which it shall coordinate actions with all public entities and shall have the necessary and sufficient resources from the General Budget of the Nation for the fulfillment of the obligations imposed by this Law.",
-      "rationale": "The text explicitly requires the General Budget of the Nation to allocate necessary resources for implementation and states the Ministry of Women will have necessary resources from the General Budget of the Nation, which is a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "La Ley que aprueba el Presupuesto General de la Nación, debe asignar los recursos presupuestarios necesarios a instituciones, entidades y órganos encargados de la aplicación de la presente Ley.\n\nEl Ministerio de la Mujer es el órgano rector encargado del diseño, seguimiento, evaluación de las políticas públicas y estrategias de carácter sectorial e intersectorial para efectivizar las disposiciones de la presente Ley, para ello coordinará acciones con todas las instancias públicas y contará con los recursos necesarios y suficientes del Presupuesto General de la Nación para el cumplimiento de las obligaciones que esta Ley le impone.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The only international references in the candidate sentences are to international human rights treaties as legal commitments; there is no explicit mention of international assistance, donor funding, international organizations’ support, or external cooperation as a resource for implementation or services.",
+      "rationale": "The candidate sentences include a non-discrimination definition that mentions sexual orientation, but they do not explicitly identify lesbian, bisexual, transgender, queer, or gender-diverse persons as protected groups in relation to violence, nor provide specific measures for them. Under the coding rules, coverage cannot be inferred from general non-discrimination language.",
       "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -940,17 +921,59 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences identify domestic budget mechanisms (e.g., General Budget of the Nation) and general reporting on budget origins, but do not specify any distinct “other legal sources” of funding (such as earmarked funds, fines, levies, dedicated trust funds established by other laws, etc.) as a budget source.",
-      "coverage": null,
-      "confidence": 0.74,
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "a) To establish policies for the recovery of women workers in situations of violence and the restitution of their labor rights.\ne) To develop awareness and training programs for companies and unions to eliminate workplace violence against women and promote equal rights and opportunities in the workplace.\nFor the purposes of materializing the right of access to justice, women in situations of violence shall enjoy tolerance and flexibility in their work schedules to attend procedural acts, obtain information about the status of their case, receive medical treatment or therapy,\nEntities and companies, whether public or private, shall include in their internal regulations the corresponding rules to comply with such leaves and prohibit any type of discrimination or penalty for the consequences arising from the aggressions suffered.",
+      "rationale": "The framework contains operative provisions specifically addressing women workers in situations of violence (recovery and restitution of labor rights) and workplace violence against women (awareness/training for companies and unions). It also provides employment-related accommodations (work schedule flexibility/leave) and requires entities/companies to implement internal rules and prohibit discrimination/penalties tied to aggressions suffered.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "a) Establecer políticas para la recuperación de las mujeres trabajadoras en situación de violencia y la restitución de sus derechos laborales.\n\ne) Desarrollar programas de sensibilización y capacitación a empresas y sindicatos para eliminar la violencia laboral contra las mujeºN yeL res y promover la igualdad de derechos y oportunidades en el ámbito laboral.\n\nA los fines de materializar el derecho de acceso a la justicia, las mujeres en situación de violencia gozaran de tolerancia y flexibilidad en sus horarios de trabajo para asistir a actos procesales, informarse sobre el estado de su proceso, recibir tratamiento o terapia médica,\n\nLas entidades y empresas, sean públicas o privadas, incluirán en su normativa interna la reglamentación correspondiente para dar cumplimiento a dichos permisos y prohibir cualquier tipo de discriminación o penalización por las consecuencias derivadas de las agresiones sufridas.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "c) In case of violence against girls and female adolescents, the Justices of the Peace must take the measures included in this Law or any of the urgent protection measures provided for in the Code of Children and Adolescents and refer the proceedings to the Court of Children and Adolescents within 48 (forty-eight) hours.\nExcept in the case of girls and adolescents, where express authorization from parents or guardians is needed.",
+      "rationale": "The text establishes differentiated protections/procedures for girls and female adolescents in the context of violence, including specific protective-measure handling for violence against girls/female adolescents and a confidentiality rule with a specific exception/requirement for girls and adolescents. These are age-specific operative provisions linked to violence response/protection.",
+      "coverage": "Substantive",
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) En caso de violencia contra niñas y adolescentes mujeres los Juzgados de Paz deberán tomar las medidas comprendidas en esta Ley o cualquiera de las medidas de protección urgentes previstas en el Código de la Niñez y la Adolescencia y remitir las actuaciones al Juzgado de la Niñez y la Adolescencia dentro de las 48 (cuarenta y ocho) horas.\n\nSalvo en caso de niñas y adolescentes, donde se necesita autorización expresa de los padres o tutores.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although disability appears as a non-discrimination category and as a disaggregation variable for registry/reporting, the candidate sentences do not identify women with disabilities as a group requiring specific protection from violence, nor do they set out disability-specific VAW measures or accessibility/accommodation requirements for services or procedures.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -959,17 +982,95 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text references Departmental Governorships (a subnational/provincial-level actor) and their responsibilities (e.g., shelters), it does not explicitly state that provincial/departmental budgets are a funding source or that such budgets must allocate funds for implementation.",
+      "rationale": "The candidate sentences discuss protection of women and their family/dependents generally, but do not specifically identify women heads of household or female-headed households, nor provide differentiated VAW-related measures for that group.",
       "coverage": null,
-      "confidence": 0.7,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include broad non-discrimination language (including urban/rural origin, language, ethnicity) and general references to vulnerability, but they do not explicitly identify minority/marginalised/remote/isolated/underserved women as groups requiring specific VAW protection, nor do they set targeted measures to overcome geographic/cultural/linguistic barriers in access to VAW services or justice (beyond general statements).",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "b) Include in teacher training and updating plans the early detection of violence against girls and women, as well as mechanisms and protocols for addressing the problem in general and mainly within indigenous communities.",
+      "rationale": "The education-sector provision explicitly addresses mechanisms and protocols for addressing violence against girls and women, specifying application \"mainly within indigenous communities.\" This is an operative measure linking indigenous communities to VAW prevention/detection and response mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
         "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "b) Incluir en los planes de formación y actualización docente la detección precoz de la violencia contra las niñas y mujeres, así como mecanismos y protocolos para el abordaje de la problemática en general y principalmente dentro de las comunidades indígenas.",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or displacement status in connection with violence against women or protection measures. Emergency-shelter language is present but does not identify refugee/migrant/displaced women as such.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address women workers and workplace violence generally, but do not explicitly identify domestic workers/household workers or provide domestic-work-specific protections or measures related to violence, abuse, harassment, or exploitation. Under the coding rules, domestic workers cannot be inferred from general worker provisions.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -979,11 +1080,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 35,
-    "resolved": 35,
+    "sentence_aligned": 38,
+    "resolved": 38,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:09:04.250832+00:00"
   }
 }

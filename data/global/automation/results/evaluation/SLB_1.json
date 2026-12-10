@@ -1,7 +1,7 @@
 {
   "policy_file": "SLB_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T18:37:59.310947+00:00",
+  "evaluated_at": "2026-12-10T04:12:23.061561+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -847,15 +847,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited provisions discuss a national-level Council advising on “funding needed” and allow a minister to establish a targeted balance under the Public Financial Management Act, but none of the candidate sentences identify local government budgets as a funding source.",
+      "rationale": "The provided sentences are from a domestic violence/family protection framework (definitions, protection orders, police safety notices, victim assistance, offences, and some references to women such as pregnant women and female victims). None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out measures tailored to such contexts.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -866,36 +866,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "68. To avoid doubt, the Minister responsible for the administration of the Public Financial Management Act 2013 may establish a targeted balance under section 28 of that Act for the purpose of administering and meeting the objects of this Act.",
-      "rationale": "The Act explicitly provides that the responsible Minister may establish a targeted balance under the Public Financial Management Act for administering and meeting the objects of the Act, indicating a national public finance mechanism as a funding source.",
-      "coverage": "Substantive",
-      "confidence": 0.85,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, the Act uses general terms (e.g., affected person, victim, vulnerable person) and does not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor does it include sexual orientation/gender identity in violence-related protections or services.",
+      "coverage": null,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.94
       },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.7
-      },
-      "evidence_verified": true,
-      "evidence_original": "68. To avoid doubt, the Minister responsible for the administration of the Public Financial Management Act 2013 may establish a targeted balance under section 28 of that Act for the purpose of administering and meeting the objects of this Act.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The only international references in the candidate sentences are to international conventions as underlying principles, which the coding rules specify is insufficient absent mention of international support, assistance, donors, or international organizational involvement.",
+      "rationale": "The candidate sentences address domestic violence in domestic relationships and related protection orders and services. They do not specifically identify women workers or workplace/employment-related violence/harassment, nor do they assign duties to employers or labour institutions regarding violence against women workers.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -906,36 +904,15 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "68. To avoid doubt, the Minister responsible for the administration of the Public Financial Management Act 2013 may establish a targeted balance under section 28 of that Act for the purpose of administering and meeting the objects of this Act.",
-      "rationale": "The Act references another legal instrument (the Public Financial Management Act 2013) as a mechanism through which funds (a targeted balance) may be established to administer and meet the Act’s objects, constituting an “other legal source” for funding.",
-      "coverage": "Substantive",
-      "confidence": 0.8,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.8
-      },
-      "coverage_confidence": 0.65,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.65
-      },
-      "evidence_verified": true,
-      "evidence_original": "68. To avoid doubt, the Minister responsible for the administration of the Public Financial Management Act 2013 may establish a targeted balance under section 28 of that Act for the purpose of administering and meeting the objects of this Act.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "While the Act mentions provincial government offices as locations where a register may be inspected, none of the candidate sentences identify provincial government budgets as a funding source for the Act or related services.",
+      "rationale": "The text includes references to children and a general definition of \"vulnerable person\" (child or person with cognitive impairment), and aggravating circumstances include offences against a child. However, it does not specifically identify adolescent/young women or older/elderly women as groups requiring specific protection in relation to violence, nor does it provide age-differentiated protections for women.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -943,16 +920,136 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention \"a person with a disability\" as an aggravating circumstance and define \"vulnerable person\" to include cognitive impairment, but they do not explicitly identify women or girls with disabilities as a protected group in relation to violence, nor do they provide disability-accessible or disability-specific VAW-related measures for women with disabilities.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences describe general objectives, definitions, protection orders, victim assistance, and aggravating circumstances (e.g., child, disability, pregnant woman), but do not explicitly identify women heads of household or female-headed households as a group needing specific protection/assistance in relation to domestic violence, nor provide any targeted measures for them.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general references to protecting \"all persons\" and to \"vulnerable persons\" (defined as children or persons with cognitive impairment), but do not identify women from minority, remote, rural, isolated, underserved, or marginalised groups, nor set out targeted measures or access-to-justice/service provisions for such groups in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided excerpts, there is no mention of Indigenous women, Indigenous peoples, or Indigenous communities, and no culturally specific or community-specific measures linked to violence against women. The text addresses domestic violence generally without identifying Indigenous groups.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts contain no references to refugees, asylum seekers, internally displaced persons, migrants, or immigration/legal-status-related barriers, and therefore do not specifically connect any such group of women to protection from violence or services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "Yes",
+      "evidence": "(d) one person is a domestic worker in the other person's household.",
+      "rationale": "The Act’s definition of a \"domestic relationship\" explicitly includes the situation where \"one person is a domestic worker in the other person's household,\" which brings domestic workers within the scope of the domestic-violence protection framework (e.g., eligibility for protection orders and related mechanisms) as an operative provision.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(d) one person is a domestic worker in the other person’s household.",
+      "evidence_original_aligned": true
     }
   },
   "split_dimensions": {
-    "01_scope_of_violence.txt": 2
+    "01_scope_of_violence.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 18,
-    "resolved": 18,
+    "sentence_aligned": 17,
+    "resolved": 17,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:12:23.061561+00:00"
   }
 }

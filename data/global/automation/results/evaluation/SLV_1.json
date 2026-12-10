@@ -1,7 +1,7 @@
 {
   "policy_file": "SLV_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T15:15:54.930284+00:00",
+  "evaluated_at": "2026-12-10T04:12:19.133507+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -865,15 +865,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention local governments as participants in coordination mechanisms, but do not specify any funding or budget source coming from local government budgets.",
+      "rationale": "The cited provisions address intrafamily/domestic violence procedures and protective measures generally, including references to women in the context of domestic violence institutions/courts, but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency-context measures.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -884,15 +884,15 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences describe state obligations and institutional roles (e.g., police, courts, Attorney General) but do not mention any national government budget allocation or funding source.",
+      "rationale": "The candidate sentences contain no explicit mention of lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor any equivalent protected group linked to violence protection or services; they address domestic violence procedures and protections in general terms.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -903,36 +903,34 @@
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "FOR THE EFFECTIVE FULFILLMENT OF ITS PURPOSE, THE SALVADORAN INSTITUTE FOR WOMEN'S DEVELOPMENT SHALL PROMOTE THE PARTICIPATION OF GOVERNMENTAL INSTITUTIONS AND NON-GOVERNMENTAL ORGANIZATIONS, LOCAL GOVERNMENTS, PRIVATE ENTERPRISE, CHURCHES, INTERNATIONAL ORGANIZATIONS AND OTHERS; AND SHALL ESTABLISH THE NECESSARY COORDINATION MECHANISMS TO INTEGRATE THE DIFFERENT INSTITUTIONS OF THE STATE AND SOCIETY TO PREVENT, ATTEND TO, PROTECT AND CONTRIBUTE TO RESOLVING THE PROBLEM OF DOMESTIC VIOLENCE.",
-      "rationale": "The policy explicitly includes “international organizations” among the actors whose participation will be promoted to prevent, attend to, protect, and help resolve domestic violence, which constitutes explicit international involvement/support under the coding rules.",
-      "coverage": "Referenced only",
-      "confidence": 0.9,
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text concerns intrafamily/domestic violence measures and procedures and does not specifically identify women workers, workplace violence/harassment, or employer/labour-authority responsibilities connected to violence against women in employment.",
+      "coverage": null,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
-      "coverage_confidence": 0.72,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.72
-      },
-      "evidence_verified": true,
-      "evidence_original": "PARA EL EFECTIVO CUMPLIMIENTO DE SU COMETIDO EL INSTITUTO SALVADOREÑO PARA EL DESARROLLO DE LA MUJER, PROMOVERÁ LA PARTICIPACIÓN DE LAS INSTITUCIONES GUBERNAMENTALES Y ORGANIZACIONES NO GUBERNAMENTALES, GOBIERNOS LOCALES, EMPRESA PRIVADA, IGLESIAS, ORGANISMOS INTERNACIONALES Y OTROS; DEBIENDO ESTABLECER, LOS MECANISMOS DE COORDINACIÓN NECESARIOS PARA INTEGRAR A LAS DIFERENTES INSTITUCIONES DEL ESTADO Y DE LA SOCIEDAD PARA PREVENIR, ATENDER, PROTEGER Y CONTRIBUIR A RESOLVER LA PROBLEMÁTICA DE LA VIOLENCIA INTRAFAMILIAR.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference other laws (e.g., Family Procedural Law, Code of Civil Procedure) and legal assistance, but do not identify any funding/budget source from other legal sources.",
+      "rationale": "While the text mentions children, adolescents, and older adults as groups in general, it does not specifically identify young/adolescent women or older/elderly women as such, nor provide age-specific protections for women in relation to violence (the references are not gender-specific to women).",
       "coverage": null,
-      "confidence": 0.84,
+      "confidence": 0.75,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.84
+        "verbalized": 0.75
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -943,15 +941,110 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention provincial-level budgets or any funding source attributable to provincial governments.",
+      "rationale": "The candidate sentences reference persons with disabilities generally (and institutions protecting them) but do not specifically address women/girls with disabilities or connect disability-specific needs to violence against women or VAW-related services/accommodations.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions women heads of household or female-headed households, nor any violence-related measures targeted to that group.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not identify minority, marginalized, rural, remote, isolated, or underserved women (or equivalent groups) in connection with violence against women, nor do they include targeted measures to address access barriers for such groups.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of Indigenous women, Indigenous peoples, or Indigenous communities in the candidate sentences, and no culturally specific or community-specific VAW measures are described.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or displacement status in connection with violence against women or protection/services.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited text addresses domestic/intrafamily violence generally and does not identify domestic workers/household workers or provide any employment/household-work-specific protections linked to violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -961,11 +1054,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 26,
-    "resolved": 26,
+    "sentence_aligned": 25,
+    "resolved": 25,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:12:19.133507+00:00"
   }
 }

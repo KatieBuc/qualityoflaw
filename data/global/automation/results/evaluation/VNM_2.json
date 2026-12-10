@@ -1,7 +1,7 @@
 {
   "policy_file": "VNM_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T15:18:36.130823+00:00",
+  "evaluated_at": "2026-12-10T04:36:17.534770+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -875,99 +875,190 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "2. Allocate the budget and personnel satisfying the requirements for performing tasks of domestic violence prevention and combat in their areas following this Law.",
-      "rationale": "The policy assigns responsibility to local authorities to allocate budget and personnel for domestic violence prevention and combat in their areas, which constitutes an explicit local-government budget source/commitment.",
-      "coverage": "Substantive",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions concern domestic violence generally (including prioritization for pregnant women, women raising children under 36 months, elderly, and disabled persons) and procedural “provisional emergency measures” in civil procedure, but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set conflict/disaster/emergency-specific protection measures for women.",
+      "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
       },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.78
-      },
-      "evidence_verified": true,
-      "evidence_original": "2. Allocate the budget and personnel satisfying the requirements for performing tasks of domestic violence prevention and combat in their areas following this Law.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention “gender” and “sexuality” in the context of domestic violence acts and stigma/discrimination, but they do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups, nor provide specific protection measures for them in relation to violence.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences address domestic violence prevention/response and general institutional responsibilities (including a ministry responsible for labor and social affairs), but they do not specifically identify women workers or workplace-related violence/harassment, nor assign employer/workplace duties connected to violence against women workers.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "Yes",
-      "evidence": "a) State budget;\n1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.",
-      "rationale": "The policy explicitly lists the state budget as a financial source and states that the State shall allocate budget for implementation, which corresponds to national government budget funding.",
+      "evidence": "2. Respect and protect legal rights and benefits of relevant people; ensure the best benefits of children; prioritize the protection of legal rights and benefits of domestic violence victims who are pregnant women, women who are raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves; perform gender equality.\nIf subjects of notifications or denunciations of domestic violence acts are children, pregnant women, women raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves or the domestic violence acts have caused or can potentially endanger the health and life of the victims, Chairmen of the People's Committees of communes shall assign the Police Force of communes, wards, or towns (hereinafter referred to as \"Commune-Level Police Force) to handle such matter.",
+      "rationale": "The cited provisions explicitly prioritize protection for domestic violence victims who are “women who are raising children under 36 months old” and “the elderly,” and establish differentiated handling when notifications/denunciations involve these groups, linking age-related categories (very young-child caregivers and elderly persons) to domestic-violence protection/response procedures.",
       "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Respect and protect legal rights and benefits of relevant people; ensure the best benefits of children; prioritize the protection of legal rights and benefits of domestic violence victims who are pregnant women, women who are raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves; perform gender equality.\n\nIf subjects of notifications or denunciations of domestic violence acts are children, pregnant women, women raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves or the domestic violence acts have caused or can potentially endanger the health and life of the victims, Chairmen of the People's Committees of communes shall assign the Police Force of communes, wards, or towns (hereinafter referred to as \"Commune-Level Police Force) to handle such matter.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "2. Respect and protect legal rights and benefits of relevant people; ensure the best benefits of children; prioritize the protection of legal rights and benefits of domestic violence victims who are pregnant women, women who are raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves; perform gender equality.\nIf subjects of notifications or denunciations of domestic violence acts are children, pregnant women, women raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves or the domestic violence acts have caused or can potentially endanger the health and life of the victims, Chairmen of the People's Committees of communes shall assign the Police Force of communes, wards, or towns (hereinafter referred to as \"Commune-Level Police Force) to handle such matter.",
+      "rationale": "The candidate sentences explicitly prioritize protection for domestic violence victims including “disabled people,” and provide differentiated handling procedures when victims include disabled people, directly linking disability status to domestic-violence protection/response.",
+      "coverage": "Substantive",
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Respect and protect legal rights and benefits of relevant people; ensure the best benefits of children; prioritize the protection of legal rights and benefits of domestic violence victims who are pregnant women, women who are raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves; perform gender equality.\n\nIf subjects of notifications or denunciations of domestic violence acts are children, pregnant women, women raising children under 36 months old, the elderly, disabled people, and people who are unable to take care of themselves or the domestic violence acts have caused or can potentially endanger the health and life of the victims, Chairmen of the People's Committees of communes shall assign the Police Force of communes, wards, or towns (hereinafter referred to as \"Commune-Level Police Force) to handle such matter.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor provide violence-related protections or assistance specifically for that group.",
+      "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.93
       },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.85
-      },
-      "evidence_verified": true,
-      "evidence_original": "a) State budget;\n\n1. The State shall allocate the budget for the effective implementation of the prevention and combat against domestic violence, prioritizing ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "b) Aid, sponsorship, gifts, contributions, support, and donations of domestic and foreign organizations and individuals following the law;",
-      "rationale": "The policy explicitly includes aid/donations from domestic and foreign organizations and individuals as a financial source for domestic violence prevention and combat, which meets the criterion for international/foreign support.",
-      "coverage": "Substantive",
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references prioritizing “ethnic minority areas, mountainous areas, and areas with extremely difficult socio-economic conditions,” and includes “people living in ethnic minority areas…” as counseling subjects, but it does not specifically identify women from these groups (or otherwise underserved women) as requiring targeted protection from violence; the references are area-/population-based rather than women-specific as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer to “ethnic minority areas” but do not mention Indigenous peoples/communities (or an equivalent group) nor connect Indigenous women/communities specifically to violence or protection from violence.",
+      "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.84
       },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.7
-      },
-      "evidence_verified": true,
-      "evidence_original": "b) Aid, sponsorship, gifts, contributions, support, and donations of domestic and foreign organizations and individuals following the law;",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "c) Other legal financial sources.",
-      "rationale": "The policy explicitly lists “other legal financial sources” as a funding source for domestic violence prevention and combat.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "c) Other legal financial sources.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text mentions local authorities and provincial People’s Committees in relation to responsibilities/statistics, it does not explicitly identify a provincial government budget as a distinct funding source (only general local allocation and state budget are specified).",
+      "rationale": "The only potentially relevant sentence concerns application of measures to “foreigners residing in Vietnam,” but it does not identify refugee, asylum-seeking, displaced, or migrant women specifically, nor establish violence-related protections tied to such statuses.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.83,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence generally and do not mention domestic workers/household workers or provide any violence-related protections or employer responsibilities specific to domestic work.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -977,11 +1068,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 34,
-    "resolved": 34,
+    "sentence_aligned": 32,
+    "resolved": 32,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:36:17.534770+00:00"
   }
 }

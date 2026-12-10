@@ -1,7 +1,7 @@
 {
   "policy_file": "GTM_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:22:11.523035+00:00",
+  "evaluated_at": "2026-12-10T04:43:09.775025+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -861,15 +861,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited provisions discuss budget allocations by the Ministry of Public Finance within the national “Budget of the State,” and general State obligations to provide financial resources. None of the candidate sentences mention municipal/local government budgets or local government funding sources specifically.",
+      "rationale": "The cited provisions define and criminalize violence against women and establish general victim rights and services, but none of the provided sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set emergency-context measures.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -880,36 +880,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Yaq'lax Ministry of Public Finance must allocate smelyuhal.\nNhahmunil chmunlanhen smelyuhal resources within the Revenue and Expenditures Xe'q'aq' ti' yilal st'inhb'anoj smelyuhal sxol Budget of the State, for compliance with this ch'en ch'oktoj b'oj ch'eltoj yinh smelyuhal law, in relation to the following aspects: Xe'q'aq' ti', yuh syijyelo tzet ayayoj ssat te' chejab' hum ti', yinh haka' yalni hunq'ahan ti' la:",
-      "rationale": "The text explicitly requires the Ministry of Public Finance to allocate resources within the State’s revenue and expenditure budget to comply with the law, which is a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts refer to protection of “all women” and define violence against women, but do not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor include sexual orientation/gender identity in operative protections.",
+      "coverage": null,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.92
       },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "Yaq’lax Ministerio de Finanzas Públicas deberá asignar smelyuhal.\n\nNhahmunil chmunlanhen smelyuhal los recursos dentro del Presupuesto de Ingresos Xe’q’aq’ ti’ yilal st’inhb’anoj smelyuhal sxol y Egresos del Estado, para el cumplimiento de la ch’en ch’oktoj b’oj ch’eltoj yinh smelyuhal presente ley, con relación a los siguientes Xe’q’aq’ ti’, yuh syijyelo tzet ayayoj ssat te’ aspectos: chejab’ hum ti’, yinh haka’ yalni hunq’ahan ti’ la:",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference international conventions/treaties and “international commitments” as part of the legal context, but do not indicate any international funding, donor support, international assistance, or participation by international organizations in implementation or resourcing.",
+      "rationale": "While the text includes definitions touching on “labor” as a public-sphere relationship and mentions “employment rights” in the economic violence definition, it does not specifically identify women workers as a protected group or establish workplace/employer/labour-authority measures addressing violence/harassment against women workers.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.85
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -920,15 +918,15 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences describe national budget allocations and list other laws for supplementary application, but do not identify any distinct non-governmental or alternative funding/budget sources (e.g., fines, earmarked funds, private sector, dedicated trust funds) as “other legal sources” of funding.",
+      "rationale": "The excerpts include a general definition of “victim” as a woman of any age and mention daughters/sons in relation to services, but they do not specifically identify adolescent/young/older/elderly women as groups requiring specific protection or provide age-differentiated VAW measures.",
       "coverage": null,
-      "confidence": 0.66,
+      "confidence": 0.82,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.66
+        "verbalized": 0.82
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -939,15 +937,114 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences refer to national-level budget allocations and State obligations, but do not mention provincial/regional government budgets or provincial funding sources.",
+      "rationale": "None of the provided sentences mention women or girls with disabilities or require disability-accessible services/procedures in the context of violence against women.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address women victims generally and institutional arrangements, but do not mention women heads of household or female-headed households in relation to violence or related support measures.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "Within the framework of the implementation of the Nacional de Prevención y Erradicación de la National Plan for the Prevention and Eradication of Violencia Intrafamiliar y Contra la Mujer - Intrafamily Violence and Against Women - PLANOVI-, a la Coordinadora Nacional para la PLANOVI -, the National Coordinator for the Prevención de la Violencia Intrafamiliar y en Prevention of Intrafamily Violence and Contra de la Mujer -CONAPREVI- y otras Against Women - CONAPREVI - and other organizaciones no gubernamentales, les non-governmental organizations, are corresponde el asesoramiento, seguimiento y responsible for advising, monitoring and monitoreo de los procesos de formación y overseeing the training and capacitación sobre violencia contra la mujer y capacity-building processes on violence against women and con pertinencia étnico-cultural dirigidos a with ethnic-cultural relevance directed at funcionarias y funcionarios públicos, con public officials, with especial énfasis a las o los operadores de justicia.",
+      "rationale": "The training provision explicitly requires capacity-building on violence against women “with ethnic-cultural relevance,” indicating targeted measures to address barriers for ethnically/culturally distinct (and potentially underserved) groups in the VAW response system.",
+      "coverage": "Substantive",
+      "confidence": 0.66,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.66
+      },
+      "coverage_confidence": 0.6,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.6
+      },
+      "evidence_verified": true,
+      "evidence_original": "Yulb’al Nacional de Prevención y Erradicación de la smunlanheb’anil stxolil smunlanhelax Violencia Intrafamiliar y Contra la Mujer - yitz’atb’al b’oj smaq’lax tanhoj stx’ojal yullaj PLANOVI-, a la Coordinadora Nacional para la nhah b’oj yinh sq’inal ya’ ix – PLANOVI -, tet Prevención de la Violencia Intrafamiliar y en Nhahmunil ijb’alom yul sunil Xe’q’aq’ yuh Contra de la Mujer -CONAPREVI- y otras yitz’atnhelax yek’ hej stx’ojal yul nhah b’oj yinh organizaciones no gubernamentales, les sq’inal ya’ ix - CONAPREVI – b’oj yaq’b’ilxa hej corresponde el asesoramiento, seguimiento y nhahmunil mach yetoj swi’al Xe’q’aq’, monitoreo de los procesos de formación y yetwanoj yeh smunlanhen skuylaxi, capacitación sobre violencia contra la mujer y smunlanhelaxi b’oj yohtajnhen tzet yekoj hej con pertinencia étnico-cultural dirigidos a munil yuh skuylax anmah yib’anhiloj yek’ ya’ funcionarias y funcionarios públicos, con ya’ ix yinh yetalaxi yaja’ yilal paxoj ta especial énfasis a las o los operadores de justicia. sb’eytzelax yinh yik’al b’oj sb’eyb’al anmah b’ay chyetk’ulnhelaxoj smunlawom Xe’q’aq’ b’oj chyilalnhelax maktaj chmunlanhen hustisyah.",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "Corresponde al Estado el fortalecimiento e It is the responsibility of the State to strengthen and institucionalización de las instancias ya creadas, institutionalize the already created instances para el abordaje de la problemática social de for addressing the social problem of violencia contra la mujer, para asegurar la violence against women, to ensure the sostenibilidad de las mismas, entre ellas: la sustainability thereof, among them: CONAPREVI, la Defensoría de la Mujer Indígena - CONAPREVI, the Office of the Defense of Indigenous Women - DEMI-, la Secretaría Presidencial de la Mujer - DEMI -, the Presidential Secretariat for Women - SEPREM-, así como del servicio de asistencia SEPREM -, as well as the free legal gratuita a víctimas que presta el Instituto legal assistance service to victims provided by the Institute de la Defensa Pública Penal.",
+      "rationale": "The institutional-strengthening provision explicitly references the Office of the Defense of Indigenous Women (DEMI) as an entity to be strengthened for addressing violence against women, which constitutes an operative, Indigenous-specific institutional measure within the VAW framework.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "yul nhah b’oj yinh sq’inal heb’ ya’ ix. Corresponde al Estado el fortalecimiento e Kaw yetwanoj Xe’q’aq’ yeh ya’ipnheni b’oj institucionalización de las instancias ya creadas, syilalnhelax hej nhahmunil ayxatik’a yuh para el abordaje de la problemática social de smunlanhelax hej stx’ojal ch’ek’ yinh sq’inal violencia contra la mujer, para asegurar la anmah b’oj ya’ ix, yuh st’inhb’alax tzet chuh sostenibilidad de las mismas, entre ellas: la yinhnhen sb’ah, sxol hunq’ahan ti’ xin, ay CONAPREVI, la Defensoría de la Mujer Indígena - CONAPREVI, Nhahmunil chkolni ya’ ix mach DEMI-, la Secretaría Presidencial de la Mujer - wesoj DEMI, Yixmab’anil nhahmunil yet heb’ SEPREM-, así como del servicio de asistencia ya’ ix tzab’anikoj yinh swi’al Xe’q’aq’ SEPREM, legal gratuita a víctimas que presta el Instituto haka’pax hej tzet b’ay matanil chkollax heb’ ya’ de la Defensa Pública Penal.",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts provide general protections and services for women victims of violence but do not mention refugees, asylum seekers, migrants, or displaced women, nor any status-related barriers or tailored measures.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not mention domestic workers/household workers or establish any specific protections or responsibilities related to violence against women in domestic work settings.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -957,11 +1054,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 24,
-    "resolved": 24,
+    "sentence_aligned": 25,
+    "resolved": 25,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:43:09.775025+00:00"
   }
 }

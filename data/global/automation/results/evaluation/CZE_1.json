@@ -1,7 +1,7 @@
 {
   "policy_file": "CZE_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T14:31:18.388590+00:00",
+  "evaluated_at": "2026-12-10T02:54:21.443428+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -821,10 +821,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences mention any funding or budget source, let alone a local government budget; the excerpts are largely legislative amendment text and repealed parts.",
+      "rationale": "The provided sentences concern amendments to civil procedure and police-related mechanisms for preliminary injunctions/eviction and non-contact orders in domestic violence contexts, without any explicit mention of armed conflict, humanitarian crises, disasters, emergencies, displacement, or women in such settings.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -840,10 +840,10 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences contain legal amendment provisions and references to the Police of the Czech Republic and court procedures, but do not mention any funding or national government budget allocations/sources.",
+      "rationale": "None of the candidate sentences explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they connect protection measures to sexual orientation or gender identity/expression.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -859,10 +859,10 @@
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "There is no explicit mention of international assistance, donors, UN agencies, international organizations, or any international funding/support mechanisms in the provided sentences.",
+      "rationale": "The excerpts address preliminary injunctions and enforcement related to threats to an applicant’s life/health/freedom/dignity, but do not mention women workers, workplaces, employers, or employment-linked violence/harassment.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -878,10 +878,10 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The excerpts list domestic legal amendments and procedural provisions but do not identify any funding/budget sources from other legal sources (or any funding at all).",
+      "rationale": "The candidate sentences do not identify young/adolescent or older/elderly women, nor do they provide any age-specific protections or procedures in relation to violence.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -897,10 +897,105 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "No sentence references provincial/regional government budgets or any funding source; the text focuses on legal procedure and enforcement related to preliminary injunctions.",
+      "rationale": "There is no mention of women or girls with disabilities, accessibility accommodations, or disability-specific protection/support needs in relation to violence.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention women heads of household or female-headed households, nor any differentiated VAW-related assistance tied to household headship status.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify minority, marginalised, rural/remote, isolated, or underserved women, nor do they address barriers (linguistic, geographic, cultural) to accessing VAW services or justice for such groups.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions Indigenous women, Indigenous peoples/communities, or culturally appropriate/community-specific measures related to violence or protection.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not mention refugees, asylum seekers, migrants, displaced persons, or any violence/protection measures linked to immigration/refugee/displacement status.",
+      "coverage": null,
+      "confidence": 0.99,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.99
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify domestic workers/household workers, nor do they connect any protection measures to domestic work employment or employer responsibilities in that context.",
       "coverage": null,
       "confidence": 0.99,
       "confidence_source": "verbalized",
@@ -915,11 +1010,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
     "sentence_aligned": 3,
     "resolved": 3,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:54:21.443428+00:00"
   }
 }

@@ -50,8 +50,8 @@ def test_a_project_without_an_index_schema_gets_it_from_its_prompt():
     schema = extract_schema_from_prompts(QUALITY_EVAL / "global_v1")
     ids, dimension, per_dimension = build_criteria_maps(schema)
 
-    assert len(ids) == 47 and len(per_dimension) == 7
-    assert [len(v) for v in per_dimension.values()] == [10, 5, 6, 9, 5, 7, 5]
+    assert len(ids) == 52 and len(per_dimension) == 7
+    assert [len(v) for v in per_dimension.values()] == [10, 5, 6, 9, 5, 7, 10]
     assert dimension["1.1"] == "scope_of_violence" and dimension["4.9"] == "specialised_support_services"
     assert dimension["6.1"] == "stakeholder_engagement_and_multi-sectoral_cooperation"
     assert schema["scope_of_violence"]["1.1"]["indicator"] == "Domestic violence"

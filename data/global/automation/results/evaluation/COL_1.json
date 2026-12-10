@@ -1,7 +1,7 @@
 {
   "policy_file": "COL_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T14:14:01.312087+00:00",
+  "evaluated_at": "2026-12-10T02:52:32.319399+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -855,55 +855,76 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences mention territorial-level plans and that the National Health Plan will allocate resources, but they do not explicitly identify local/municipal government budgets as a funding source (no mention of municipal/local budget lines or local budget allocations).",
-      "coverage": null,
-      "confidence": 0.72,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "6. Shall strengthen the presence of institutions responsible for prevention, protection and care of women victims of violence in geographical areas where their life and integrity are at special risk by virtue of conflict situations due to violent actions by armed actors.\n7. Shall develop prevention, protection and care programs for women in situations of displacement in the face of acts of violence against them.\n8. Adopt measures to investigate or sanction members of the police, armed forces, security forces and other forces who commit acts of violence against girls and women who find themselves in conflict situations due to the presence of armed actors.",
+      "rationale": "The cited provisions explicitly address women in conflict-affected areas (including areas at special risk due to armed actors), women in displacement, and require measures/programs and sanctions related to violence against women in those conflict/displacement contexts. This meets the requirement to specifically identify women in conflict/displacement situations and provide related protection/response measures.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.93
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "6. Fortalecerá la presencia de las instituciones encargadas de prevención, protección y atención de mujeres víctimas de violencia en las zonas geográficas en las que su vida e integridad corran especial peligro en virtud de situaciones de conflicto por acciones violentas de actores armados.\n\n7. Desarrollará programas de prevención, protección y atención para las mujeres en situación de desplazamiento frente a los actos de violencia en su contra.\n\n8. Adoptar medidas para investigar o sancionar a los miembros de la policía, las fuerzas armadas, las fuerzas de seguridad y otras fuerzas que realicen actos de violencia contra las niñas y las mujeres, que se encuentren en situaciones de conflicto, por la presencia de actores armados.",
+      "evidence_original_aligned": true
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "The National Health Plan shall define actions and allocate resources to prevent violence against women as a component of public health actions.",
-      "rationale": "The text explicitly states that the National Health Plan shall define actions and allocate resources to prevent violence against women, indicating a national-level public funding allocation mechanism.",
-      "coverage": "Substantive",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a general non-discrimination principle mentioning \"sexual orientation\" among circumstances, but they do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups in relation to violence, nor do they provide specific measures for LBTQ+ or gender-diverse persons. Under the coding rules, coverage cannot be inferred from general references to non-discrimination or \"all women.\"",
+      "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.86
       },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.78
-      },
-      "evidence_verified": true,
-      "evidence_original": "El Plan Nacional de Salud definirá acciones y asignará recursos para prevenir la violencia contra las mujeres como un componente de las acciones de salud pública.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "Although the policy references “recommendations of international organizations” and cites international conventions as interpretive guides, the candidate sentences do not indicate any international funding, assistance, donor support, partnership, or other explicit international support for implementation.",
-      "coverage": null,
-      "confidence": 0.8,
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "2. Shall develop campaigns to eradicate all acts of discrimination and violence against women in the workplace.\n2. Process complaints of sexual harassment and other forms of violence against women contemplated in this law.",
+      "rationale": "The workplace measures explicitly connect employment/workplace settings to violence against women, including campaigns to eradicate violence in the workplace and procedures to process complaints of sexual harassment and other forms of violence against women. These are operative provisions assigning responsibilities to labour-related actors, satisfying the criterion.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Desarrollará campañas para erradicar todo acto de discriminación y violencia contra las mujeres en el ámbito laboral.\n\n2. Tramitar las quejas de acoso sexual y de otras formas de violencia contra la mujer contempladas en esta ley.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references recognizing differences by \"age\" and mentions \"girls and women\" in conflict situations, it does not specifically identify adolescent/young women or older/elderly women as groups requiring specific protection in relation to violence, nor does it establish age-differentiated VAW procedures or services. The references are too general to meet the age-specific requirement.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -912,12 +933,50 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not specify any alternative/non-governmental legal funding sources (e.g., earmarked funds, fines, levies, special funds, or other legally defined revenue streams). Mentions of aggressor bearing costs or general societal obligations are not framed as a funding/budget source category.",
+      "rationale": "The only explicit mention of women with disabilities concerns family duties to provide dignified and equal treatment and enable participation, but it does not connect women with disabilities to violence against women, VAW protection/services, or accessibility/accommodations for survivors with disabilities. The coding rules require a link to violence/protection/VAW-related measures, which is not present in the cited sentences.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor provide any VAW-related measures targeted to that group. Therefore the framework does not address this criterion based on the provided text.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes general non-discrimination language referencing circumstances such as ethnicity and rural/urban origin and a general principle of differentiated care for vulnerable groups, but it does not explicitly identify minority/marginalised/remote/isolated/underserved women in connection with VAW measures, nor does it set targeted measures to overcome access barriers for such groups. Under the rules, general equality/non-discrimination is insufficient.",
       "coverage": null,
       "confidence": 0.74,
       "confidence_source": "verbalized",
@@ -931,17 +990,57 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
       "included": "No",
       "evidence": null,
-      "rationale": "The text references departments and municipalities in planning terms and mentions territorial health plans, but it does not explicitly identify provincial/departmental government budgets as a funding source or specify provincial budget allocations.",
+      "rationale": "The only Indigenous-related reference concerns how family obligations are established in indigenous peoples and other ethnic groups, but it does not connect Indigenous women/communities to violence against women or to specific VAW protection, services, justice, or culturally appropriate measures. The criterion requires an explicit link to violence/protection, which is absent.",
       "coverage": null,
-      "confidence": 0.7,
+      "confidence": 0.8,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "7. Shall develop prevention, protection and care programs for women in situations of displacement in the face of acts of violence against them.",
+      "rationale": "The cited provision explicitly requires development of prevention, protection, and care programs for women in situations of displacement in the face of acts of violence against them. This directly identifies displaced women and links them to VAW-related protection and services, meeting the criterion substantively.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.87,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.87
+      },
+      "evidence_verified": true,
+      "evidence_original": "7. Desarrollará programas de prevención, protección y atención para las mujeres en situación de desplazamiento frente a los actos de violencia en su contra.",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The workplace provisions address violence against women in the workplace generally and complaint procedures for sexual harassment, but they do not specifically identify domestic workers/household workers or provide domestic-work-specific protections related to violence. The coding rules prohibit inferring domestic worker coverage from general workplace measures.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -951,11 +1050,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 21,
-    "resolved": 21,
+    "sentence_aligned": 23,
+    "resolved": 23,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:52:32.319399+00:00"
   }
 }

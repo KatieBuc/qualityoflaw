@@ -1,7 +1,7 @@
 {
   "policy_file": "AUS_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T13:42:50.868327+00:00",
+  "evaluated_at": "2026-12-10T02:48:27.132662+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -845,10 +845,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences mention funding or budget sources from local government. The excerpts focus on procedural/legal provisions (costs in proceedings, indemnification by the State, information sharing structures) rather than identifying a local government budget as a funding source.",
+      "rationale": "The provided sentences address domestic/personal violence generally (including recognition that it is predominantly perpetrated by men against women) and procedural/protective mechanisms (AVOs), but do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor require incorporation of women’s specific needs into emergency response mechanisms.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -864,48 +864,31 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not identify a national/federal government budget as a funding source. References to \"the State\" indemnifying police officers relate to liability for costs, not a budget allocation or funding source for VAW measures, and do not specify national government budget funding.",
-      "coverage": null,
-      "confidence": 0.85,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "Yes",
+      "evidence": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "rationale": "The text explicitly identifies persons from gay, lesbian, bisexual, transgender and intersex communities in the Act’s objects/recognitions regarding the impact of domestic violence, which constitutes an explicit inclusion of these groups in the framework’s violence-related context. However, this appears in a parliamentary recognition/object statement rather than setting out specific tailored operative measures for these groups.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "evidence_original_aligned": true
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The text references international instruments (e.g., Declaration on the Elimination of Violence against Women; UN Convention on the Rights of the Child) as principles for consistency, but does not indicate any international funding, donor support, assistance, partnerships, or international organizational involvement in implementation or resourcing. Under the coding rules, standards-only references are insufficient.",
-      "coverage": null,
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The excerpts discuss court costs, indemnification by the State, and procedural rules, but do not identify any funding/budget source categorized as \"other legal sources\" (e.g., earmarked funds, levies, fines, special funds) as a source of financing for the policy’s measures.",
+      "rationale": "The sentences include general protections and order conditions that can restrict access to a protected person’s workplace, but they do not specifically identify women workers or address workplace violence/harassment against women as a targeted group, nor assign employer/labour authority responsibilities.",
       "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -919,17 +902,135 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "No candidate sentence mentions a provincial/state/provincial government budget as a funding source. While \"the State\" is mentioned in relation to indemnifying a police officer for professional costs, this is not framed as a budget source for VAW measures and does not constitute an explicit budget/funding source statement for implementation.",
+      "rationale": "The text includes protections for children/young persons and mentions “older persons” in a general recognition of groups impacted by domestic violence, but it does not specifically identify young/adolescent women or older/elderly women as such, nor provide age-specific measures for women in relation to violence (as distinct from children/young persons generally).",
       "coverage": null,
-      "confidence": 0.82,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.82
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions “persons with disabilities” as a group impacted by domestic violence and includes some disability-related procedural support (e.g., assistance with giving evidence), but it does not specifically address women or girls with disabilities as a distinct group in relation to violence, nor set out VAW-specific disability accommodations targeted to women with disabilities.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define terms and set out general objects and mechanisms for domestic/personal violence orders, but they do not identify women heads of household or female-headed households as a specific group, nor provide any violence-related measures targeted to them.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "rationale": "The text explicitly recognises the particular impact of domestic violence on several underserved/marginalised groups (including Aboriginal and Torres Strait Islander persons and persons from culturally and linguistically diverse backgrounds), linking these groups to domestic violence. This is in the Act’s objects/recognition section rather than a targeted service/protection measure for women in these groups.",
+      "coverage": "Referenced only",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.56,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.56
+      },
+      "evidence_verified": true,
+      "evidence_original": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "rationale": "The Act explicitly notes the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, directly linking an Indigenous group to domestic violence. However, the cited text does not specifically address Indigenous women or set out Indigenous-specific protective measures; it is a recognition statement within the objects section.",
+      "coverage": "Referenced only",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.58,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.58
+      },
+      "evidence_verified": true,
+      "evidence_original": "(f) the particularly vulnerable position of children who are exposed to domestic violence as victims or witnesses, and the impact that such exposure can have on their current and future physical, psychological and emotional well-being, and (f1) the particular impact of domestic violence on Aboriginal persons and Torres Strait Islanders, persons from culturally and linguistically diverse backgrounds, persons from gay, lesbian, bisexual, transgender and intersex communities, older persons and persons with disabilities, and (f2) the intersection between animal abuse and domestic violence, and",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences identify refugee, asylum-seeking, displaced, or migrant women (or migrants/refugees) in relation to violence or protection. References to culturally and linguistically diverse backgrounds do not explicitly cover refugee/migrant status under the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences do not mention domestic workers/household workers or establish any protections or measures addressing violence against women in domestic work contexts.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -943,15 +1044,19 @@
     "01_scope_of_violence.txt": 2,
     "03_Institutional_mechanisms.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [
     "2.2"
   ],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 14,
-    "resolved": 14,
+    "sentence_aligned": 17,
+    "resolved": 17,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:48:27.132662+00:00"
   }
 }

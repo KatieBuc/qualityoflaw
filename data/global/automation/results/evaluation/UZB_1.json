@@ -1,7 +1,7 @@
 {
   "policy_file": "UZB_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T15:16:01.904568+00:00",
+  "evaluated_at": "2026-12-10T04:27:21.076943+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -815,50 +815,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention deductions to the state budget and fines to the income of the state, but do not mention any local (municipal) government budget as a funding source.",
-      "coverage": null,
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Restriction on service consists of deprivation of a serviceman performing military service under contract of certain rights and privileges with deduction to the state budget in the amount of ten to thirty percent of monetary allowance for the term determined by the court.\nCorrective labor consists of mandatory engagement of a person in work with deduction of ten to thirty percent of wages to the state budget and is performed pursuant to a court sentence at the place of employment of the convicted person or at other places determined by the bodies responsible for the execution of this punishment.\nA fine is a monetary exaction to the income of the state imposed on the guilty person in the amounts established by this Code.",
-      "rationale": "Multiple provisions explicitly reference monetary deductions and exactions going to the state budget/income of the state, which constitutes a national government budget source in the text provided.",
-      "coverage": "Substantive",
-      "confidence": 0.85,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.85
-      },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.7
-      },
-      "evidence_verified": true,
-      "evidence_original": "Restriction on service consists in deprivation of the serviceman passing military service under the contract, certain rights and privileges with deduction in the income of the state in the amount of ten to thirty percent of monetary pay, temporary during the term determined by court.\n\nCorrective works consist in obligatory involvement of person to work with deduction from ten to thirty percent of the salary in the income of the state and are left according to the court verdict on place of employment of the convict or in other places determined by the bodies knowing execution of this punishment.\n\nThe penalty is the cash collection in the income of the state imposed on guilty of the sizes established by this Code.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, or other international support mechanisms; the only funding-related references are to the state budget.",
+      "rationale": "The provided sentences are general criminal code provisions (e.g., justified defense, necessity, detention, equality before the law, punishment rules) and do not explicitly identify women affected by armed conflict, disasters, humanitarian crises, emergencies, or displacement, nor do they set out any specific protection/assistance measures for women in such contexts.",
       "coverage": null,
       "confidence": 0.95,
       "confidence_source": "verbalized",
@@ -872,17 +832,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference deductions to the state budget and fines to the income of the state, but do not identify any other legal sources of funding (e.g., special funds, private sources, earmarked fees outside the state budget) as budget sources.",
+      "rationale": "None of the candidate sentences explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they provide violence-related protections specific to such groups. The equality clause is general and does not identify SOGIESC groups.",
       "coverage": null,
-      "confidence": 0.8,
+      "confidence": 0.97,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.97
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -891,12 +851,31 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences refer to deductions to the state budget but do not mention any provincial/regional government budget as a funding source.",
+      "rationale": "The excerpts discuss general criminal law principles and punishments; while some provisions reference work/employment in the context of corrective labor or job responsibilities, they do not connect women workers to violence, harassment, abuse, exploitation, or workplace protection from violence as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although some sentences reference age thresholds (e.g., criminal liability ages; exclusions for retirement age) and mention pregnant women/women with young children in punishment exclusions, none specifically identify young/adolescent/elderly women in relation to violence against women or provide age-specific VAW protections or services.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -909,13 +888,130 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only disability-related reference is an exclusion from community service work for persons with first and second group disabilities, which is not linked to violence against women or VAW protection/services for women with disabilities. No operative provisions connect women with disabilities to violence or protection from violence.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor do they link any such group to violence against women or related protection/assistance measures.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The equality provision lists protected characteristics (sex, race, nationality, language, religion, etc.) but does not identify women from minority/remote/underserved groups in connection with violence against women or access to VAW services/justice. No targeted VAW measures for such groups appear in the excerpts.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of Indigenous women, Indigenous peoples, or Indigenous communities, and no provisions connecting any equivalent group to violence or protection from violence.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, internally displaced persons, or migrants in relation to violence against women or protection from violence, nor do they establish any status-related measures or services for such women.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention domestic workers/household workers or provide any violence-related protections specific to domestic work. References to job responsibilities or labor-type punishments do not connect domestic workers to violence, abuse, harassment, exploitation, or protection from violence.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 1,
-    "resolved": 1,
-    "rate": 1.0
+    "sentence_aligned": 0,
+    "resolved": 0,
+    "rate": null
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:27:21.076943+00:00"
   }
 }

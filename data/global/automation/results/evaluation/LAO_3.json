@@ -1,7 +1,7 @@
 {
   "policy_file": "LAO_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:55:35.179960+00:00",
+  "evaluated_at": "2026-12-10T03:38:10.335380+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -879,15 +879,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention that the State and society allocate budget/funds and that local administration participates in implementation, but none explicitly identify a local government budget as a funding source.",
+      "rationale": "The cited provisions address violence against women and children generally, including emergency protection measures in response to reported incidents, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, displacement, or other emergency situations as a specific group with distinct protection/assistance needs in those contexts.",
       "coverage": null,
-      "confidence": 0.72,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -898,57 +898,53 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "The State provide human resource, transportation, equipment, budget to provent and combat violence against women and children.",
-      "rationale": "The policy explicitly states that the State provides budget (along with other resources) to prevent and combat violence against women and children, which constitutes national government budget support.",
-      "coverage": "Substantive",
-      "confidence": 0.86,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they include sexual orientation, gender identity, or gender expression as protected categories in relation to violence or access to protection/services.",
+      "coverage": null,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.95
       },
-      "coverage_confidence": 0.74,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.74
-      },
-      "evidence_verified": true,
-      "evidence_original": "The State provide human resource, transportation, equipment, budget to provent and combat violence against women and children.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "The State promotes international relations and cooperation at the regional and international level in preventing and combatting violence against women and children by exchange of experiences, information, scientific studies and other forms of cooperation including the implementation of international conventions and treaties to which the Lao PDR is Party.",
-      "rationale": "The policy explicitly promotes international relations and cooperation at regional and international levels for preventing and combating violence against women and children, indicating international involvement/support (even if not a named donor or specific funding amount).",
-      "coverage": "Substantive",
-      "confidence": 0.9,
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references workplaces as possible settings for violence and assigns the Ministry of Labour and Social Welfare duties related to preventing/combating violence in factories and enterprises, it does not specifically identify women workers as a protected group or set out workplace-specific measures focused on violence against women workers (as opposed to violence against women and children generally).",
+      "coverage": null,
+      "confidence": 0.7,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
         "verbalized": 0.7
       },
-      "evidence_verified": true,
-      "evidence_original": "The State promotes international relations and cooperation at regional and international level inpreventingand combatting violence against women and children by exchange of experiences, information, scientific studies and other forms of cooperation including the implementation of international conventions and treaties towhich the Lao PDR is Party.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text mentions budgets/funds generally and includes provisions on civil compensation and perpetrators providing financial assistance, it does not identify any distinct 'other legal sources' of funding/budget (beyond State/society or perpetrator obligations) as a budget source category.",
+      "rationale": "The cited sentences address women and children generally and include child-specific references, but they do not specifically identify adolescent/young women or older/elderly women as distinct groups requiring specific protection from violence, nor do they establish age-differentiated protections for women in the context of violence.",
       "coverage": null,
-      "confidence": 0.66,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.66
+        "verbalized": 0.85
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -959,15 +955,110 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences refer to State/society budgets and to local administration roles, but do not explicitly mention provincial government budgets as a funding source.",
+      "rationale": "While disability appears within a general definition of discrimination (as a possible basis), the cited provisions do not specifically address women with disabilities in relation to violence, protection, or VAW-related services/accommodations.",
       "coverage": null,
-      "confidence": 0.73,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.73
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences contain no explicit reference to women heads of household or female-headed households, and do not link any household-head status to violence against women or to tailored protection/assistance measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not identify minority, marginalized, remote, rural, isolated, or underserved women as specific groups in relation to VAW, nor do they set out targeted measures to address barriers (e.g., linguistic/geographic) for such groups’ access to protection or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention Indigenous women, Indigenous peoples, or equivalent groups, and there are no culturally/community-specific VAW measures tied to Indigenous communities.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not mention refugees, asylum seekers, migrants, or displaced women, and do not address any status-related barriers to protection or services for such groups in the context of violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not explicitly identify domestic workers/household workers as a group, nor do they establish specific protections or employer responsibilities concerning violence against women domestic workers; references to workplaces and labour-sector roles are general and not domestic-work-specific.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -977,11 +1068,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 34,
-    "resolved": 34,
+    "sentence_aligned": 32,
+    "resolved": 32,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:38:10.335380+00:00"
   }
 }

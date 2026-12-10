@@ -1,7 +1,7 @@
 {
   "policy_file": "ESP_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:03:04.943305+00:00",
+  "evaluated_at": "2026-12-10T03:52:02.525362+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -877,15 +877,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences mention financing from the General State Budget and refer to other financial assistance of an autonomous or local nature, but do not explicitly identify a local government budget as a funding/budget source.",
+      "rationale": "The cited provisions address women victims of gender-based violence generally (rights, services continuity in exceptional situations, rural/remote access), but none explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor require integrating women’s specific protection needs into conflict/disaster/emergency response mechanisms.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -896,15 +896,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "3. These assistance payments, financed from the General State Budget, shall be granted by the competent Administrations in the field of social services.",
-      "rationale": "The policy explicitly states that the assistance payments are financed from the General State Budget, which is a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.96,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The retrieved sentences do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups in relation to violence or VAW services. The only sexual-orientation reference concerns pension/benefits eligibility language and does not establish violence-protection measures for LBTQ+ or gender-diverse persons.",
+      "coverage": null,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.96
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "1. The female worker who is a victim of gender-based violence shall have the right, under the terms provided in the Workers' Statute, to the reduction or reorganization of her working time, to geographical mobility, to change of work center, to the adaptation of her job position and to the support she may require by reason of her disability for her reintegration, to the suspension of the employment relationship with job reservation and to the termination of the employment contract.\n4. Absences or lack of punctuality at work motivated by the physical or psychological situation derived from gender-based violence shall be considered justified and shall be remunerated, when so determined by the social care services or health services, as appropriate, without prejudice to such absences being communicated by the worker to the company as soon as possible.\n«3 bis) The female worker who is a victim of gender violence who is forced to leave her job in the locality where she had been providing her services, to make effective her protection or her right to comprehensive social assistance, shall have preferential right to occupy another position, of the same professional group or equivalent category, that the company has vacant in any other of its workplaces. In such cases, the company shall be obliged to inform the female worker of the vacancies existing at that time or those that may arise in the future. The transfer or change of workplace shall have an initial duration of six months, during which the company shall be obliged to reserve the position previously held by the female worker. At the end of this period, the female worker may choose between returning to her previous position or continuing in the new one. In the latter case, the aforementioned reservation obligation shall lapse.»",
+      "rationale": "The policy contains operative labour provisions specifically for female workers who are victims of gender-based violence, including workplace-related rights (e.g., working time adjustments, mobility/transfer, suspension/termination, and justified absences) and related employer obligations (e.g., informing about vacancies).",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": 0.9,
       "coverage_confidence_source": "verbalized",
@@ -912,39 +931,62 @@
         "verbalized": 0.9
       },
       "evidence_verified": true,
-      "evidence_original": "3. Estas ayudas, financiadas con cargo a los Presupuestos Generales del Estado, serán concedidas por las Administraciones competentes en materia de servicios sociales.",
+      "evidence_original": "1. La trabajadora víctima de violencia de género tendrá derecho, en los términos previstos en el Estatuto de los Trabajadores, a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica, al cambio de centro de trabajo, a la adaptación de su puesto de trabajo y a los apoyos que precise por razón de su discapacidad para su reincorporación, a la suspensión de la relación laboral con reserva de puesto de trabajo y a la extinción del contrato de trabajo.\n\n4. Las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de la violencia de género se considerarán justificadas y serán remuneradas, cuando así lo determinen los servicios sociales de atención o servicios de salud, según proceda, sin perjuicio de que dichas ausencias sean comunicadas por la trabajadora a la empresa a la mayor brevedad.\n\n«3 bis) La trabajadora víctima de violencia de género que se vea obligada a abandonar el puesto de trabajo en la localidad donde venía prestando sus servicios, para hacer efectiva su protección o su derecho a la asistencia social integral, tendrá derecho preferente a ocupar otro puesto de trabajo, del mismo grupo profesional o categoría equivalente, que la empresa tenga vacante en cualquier otro de sus centros de trabajo. En tales supuestos, la empresa estará obligada a comunicar a la trabajadora las vacantes existentes en dicho momento o las que se pudieran producir en el futuro. El traslado o el cambio de centro de trabajo tendrán un duración inicial de seis meses, durante los cuales la empresa tendrá la obligación de reservar el puesto de trabajo que anteriormente ocupaba la trabajadora. Terminado este período, la trabajadora podrá optar entre el regreso a su puesto de trabajo anterior o la continuidad en el nuevo.",
       "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "While the text cites international organizations and instruments (e.g., UN, WHO, European Parliament) as context, it does not indicate any international funding, donor support, assistance, partnership, or international involvement in implementation or resourcing of VAW measures.",
-      "coverage": null,
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences reference domestic budget sources (General State Budget) and various legal/administrative provisions, but do not specify any distinct 'other legal sources' of funding/budget beyond the government budget frameworks shown.",
-      "coverage": null,
-      "confidence": 0.7,
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "4. In the actions provided for in this article, special consideration shall be given to the situation of women who, due to their personal and social circumstances, may be at greater risk of suffering gender-based violence or have greater difficulties in accessing the services provided for in this law, such as those belonging to minorities, immigrants, those in situations of social exclusion, women with disabilities, older women or those living in rural areas.",
+      "rationale": "The framework explicitly references “older women” as a group requiring special consideration due to higher risk or greater difficulty accessing services in the context of actions to prevent/assist/prosecute gender-based violence, which constitutes an age-specific inclusion linked to VAW measures.",
+      "coverage": "Substantive",
+      "confidence": 0.75,
       "confidence_source": "verbalized",
       "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
         "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. En las actuaciones previstas en este artículo se considerará de forma especial la situación de las mujeres que, por sus circunstancias personales y sociales puedan tener mayor riesgo de sufrir la violencia de género o mayores dificultades para acceder a los servicios previstos en esta ley, tales como las pertenecientes a minorías, las inmigrantes, las que se encuentran en situación de exclusión social, las mujeres con discapacidad, las mujeres mayores o aquellas que viven en el ámbito rural.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "2. It shall be guaranteed, through the necessary means, that women with disabilities who are victims of gender violence have comprehensive access to information about their rights and about existing resources.\nThis information must be offered in a format accessible and comprehensible to persons with disabilities, such as sign language or other modalities or communication options, including alternative and augmentative systems.\n3. Likewise, specific measures shall be established for the detection, intervention and assistance in situations of violence against women with disabilities, women with mental health problems, addictions or other problems or other cases of addictions derived from or added to the violence.",
+      "rationale": "The policy explicitly addresses women with disabilities who are victims of gender violence by requiring accessible information formats and establishing specific measures for detection, intervention, and assistance in situations of violence against women with disabilities.",
+      "coverage": "Substantive",
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "2. Se garantizará, a través de los medios necesarios, que las mujeres con discapacidad víctimas de violencia de género tengan acceso integral a la información sobre sus derechos y sobre los recursos existentes.\n\nEsta información deberá ofrecerse en formato accesible y comprensible a las personas con discapacidad, tales como lengua de signos u otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.\n\n3. Asimismo, se establecerán medidas específicas para la detección, intervención y asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con problemas de salud mental, adicciones u otras problemáticas u otros casos de adicciones derivadas o añadidas a la violencia.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences discuss jurisdiction of courts on violence against women, general rights and services for women victims, and references to minors/guardianship and other vulnerable groups, but do not explicitly identify women heads of household or female-headed households as a group requiring specific protection or support in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -953,17 +995,78 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "4. In the actions provided for in this article, special consideration shall be given to the situation of women who, due to their personal and social circumstances, may be at greater risk of suffering gender-based violence or have greater difficulties in accessing the services provided for in this law, such as those belonging to minorities, immigrants, those in situations of social exclusion, women with disabilities, older women or those living in rural areas.",
+      "rationale": "The text explicitly requires “special consideration” for women at greater risk of gender-based violence or with greater difficulties accessing services, and lists specific underserved groups (minorities, immigrants, social exclusion, disabilities, older women, rural areas), directly linking these groups to VAW risk/access in an operative provision.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. En las actuaciones previstas en este artículo se considerará de forma especial la situación de las mujeres que, por sus circunstancias personales y sociales puedan tener mayor riesgo de sufrir la violencia de género o mayores dificultades para acceder a los servicios previstos en esta ley, tales como las pertenecientes a minorías, las inmigrantes, las que se encuentran en situación de exclusión social, las mujeres con discapacidad, las mujeres mayores o aquellas que viven en el ámbito rural.",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences do not mention a provincial government budget as a funding/budget source; references to provinces relate to court specialization/organization rather than financing.",
+      "rationale": "None of the provided sentences mention Indigenous women, Indigenous peoples, or Indigenous communities, nor do they connect any such group to violence against women or protection measures.",
       "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "4. In the actions provided for in this article, special consideration shall be given to the situation of women who, due to their personal and social circumstances, may be at greater risk of suffering gender-based violence or have greater difficulties in accessing the services provided for in this law, such as those belonging to minorities, immigrants, those in situations of social exclusion, women with disabilities, older women or those living in rural areas.",
+      "rationale": "The text explicitly calls for special consideration for women at greater risk of gender-based violence or with greater difficulties accessing services, including “immigrants,” thereby linking migrant women to VAW risk/access in an operative provision.",
+      "coverage": "Substantive",
       "confidence": 0.82,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.82
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "4. En las actuaciones previstas en este artículo se considerará de forma especial la situación de las mujeres que, por sus circunstancias personales y sociales puedan tener mayor riesgo de sufrir la violencia de género o mayores dificultades para acceder a los servicios previstos en esta ley, tales como las pertenecientes a minorías, las inmigrantes, las que se encuentran en situación de exclusión social, las mujeres con discapacidad, las mujeres mayores o aquellas que viven en el ámbito rural.",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address labour and social security rights for female workers who are victims of gender-based violence generally, but do not specifically identify domestic/household workers or provide domestic-work-specific protections linked to violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -976,13 +1079,17 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 32,
-    "resolved": 32,
+    "sentence_aligned": 36,
+    "resolved": 36,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:52:02.525362+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "policy_file": "TUR_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T18:56:45.319721+00:00",
+  "evaluated_at": "2026-12-10T04:21:36.007216+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -863,10 +863,67 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences discuss funding from the Ministry’s budget appropriations and other central government-related sources (e.g., Ministry budget, Chief Public Prosecutor’s allowance), but do not mention any local/municipal government budget as a funding source.",
+      "rationale": "The cited provisions describe general protections and services for women and other protected persons experiencing violence, and reference international conventions, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out conflict/disaster-specific protection measures for women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences define and provide protections for women and victims of violence generally, but do not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they include sexual orientation or gender identity/expression in operative provisions related to protection from violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the law includes measures such as change of workplace and mentions women’s participation in working life in an informational-broadcast obligation, it does not specifically identify women workers as a protected group in relation to violence, nor does it establish workplace/employer responsibilities or employment-linked violence/harassment protections targeted to women workers.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions refer to women and children generally, but do not specifically identify adolescent/young women or older/elderly women as groups requiring specific protection from violence, nor do they provide age-differentiated VAW measures for these groups.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -880,38 +937,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(2) These payments are covered from the appropriation allocated for temporary financial assistance in the Ministry budget.\n(2) In case it is decided that a person for whom a preventive measure decision has been issued in accordance with the provisions of this Law also needs to be rehabilitated or treated, the expenses for rehabilitation services not covered by general health insurance and the expenses of other health services that must be provided within the scope of rehabilitation services are covered from the relevant appropriations of the Ministry budget.\n(4) In cases where the measure decision is issued and implemented by the law enforcement chief or the protected person is at the law enforcement facility, the person is promptly delivered to the relevant provincial or district directorates of the Ministry by the law enforcement units; in case this is not possible, temporary accommodation is provided to them and their accompanying persons, with expenses to be covered from the relevant appropriation of the Ministry's budget.",
-      "rationale": "Multiple provisions explicitly state that expenses/payments are covered from appropriations in the Ministry budget, which is a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.97,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.97
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "(2) Bu ödemeler, Bakanlık bütçesine, geçici maddi yardımlar için konulan ödenekten karşılanır.\n\n(2) Bu Kanun hükümlerine göre hakkında önleyici tedbir kararı verilen kişinin aynı zamanda rehabilitasyonunun veya tedavi edilmesinin gerekli olduğuna karar verilmesi hâlinde, genel sağlık sigortası kapsamında karşılanmayan rehabilitasyon hizmetlerine yönelik giderler ile rehabilitasyon hizmetleri kapsamında verilmesi gereken diğer sağlık hizmetlerinin giderleri Bakanlık bütçesinin ilgili tertiplerinden karşılanır.\n\n(4) Tedbir kararının, kolluk amirince verilip uygulandığı veya korunan kişinin kollukta bulunduğu hâllerde, kolluk birimleri tarafından kişi, Bakanlığın ilgili il veya ilçe müdürlüklerine ivedilikle ulaştırılır; bunun mümkün olmaması hâlinde giderleri Bakanlık bütçesinin ilgili tertibinden karşılanmak üzere kendisine ve beraberindekilere geçici olarak barınma imkânı sağlanır.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The text references international conventions (e.g., Council of Europe Convention) as part of the legal basis, but does not indicate any international funding, donor support, international organizational participation, or international assistance for implementation or services.",
+      "rationale": "The cited sentences provide general VAW-related protections and services but do not explicitly mention women or girls with disabilities, nor do they require accessibility/accommodations in VAW services or procedures for persons with disabilities in connection with violence.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.94
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -920,38 +956,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "The payments made are collected from the perpetrator of violence within one month from the date of notification.\nThe postal expenses related to the alimony collection procedures of execution directorates are covered from the flagrante delicto allowance of the Chief Public Prosecutor's Office.",
-      "rationale": "Beyond Ministry budget appropriations, the policy identifies other explicit sources/financial mechanisms: recovery/collection of payments from the perpetrator of violence and coverage of postal expenses from the flagrante delicto allowance of the Chief Public Prosecutor’s Office.",
-      "coverage": "Substantive",
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
-      },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.7
-      },
-      "evidence_verified": true,
-      "evidence_original": "Yapılan ödemeler, şiddet uygulayandan tebliğ tarihinden itibaren bir ay içinde tahsil edilir.\n\nİcra müdürlüklerinin nafakanın tahsili işlemlerine ilişkin posta giderleri Cumhuriyet başsavcılığının suçüstü ödeneğinden karşılanır.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "Although provincial governors have roles in issuing measures, the cited sentences that specify funding consistently point to the Ministry’s budget (national level) and do not mention provincial government budget appropriations as a funding source.",
+      "rationale": "The cited provisions do not mention women heads of household or female-headed households, and do not provide differentiated VAW-related assistance or protections specifically linked to that group.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences contain general protections for women/victims of violence and general service coordination, but do not explicitly identify minority, marginalized, rural, remote, isolated, or underserved women, nor do they address barriers (e.g., linguistic/geographic/cultural) to accessing VAW services for such groups.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not mention Indigenous women, Indigenous peoples/communities, or any equivalent group, and therefore do not provide Indigenous-specific VAW protections or services.",
+      "coverage": null,
+      "confidence": 0.96,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.96
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not explicitly identify refugee, asylum-seeking, displaced, or migrant women, nor do they establish VAW measures addressing immigration/displacement-related barriers to protection or services.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not mention domestic workers/household workers or women employed in domestic work, and do not provide domestic-work-specific protections from violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -961,11 +1052,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 26,
-    "resolved": 26,
+    "sentence_aligned": 24,
+    "resolved": 24,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:21:36.007216+00:00"
   }
 }

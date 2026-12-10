@@ -1,7 +1,7 @@
 {
   "policy_file": "CHL_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T14:12:11.198523+00:00",
+  "evaluated_at": "2026-12-10T02:51:37.558213+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -875,15 +875,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited funding provisions refer to national-level budgets (ministries, Public Treasury, Public Sector Budget laws) and to fines benefiting a regional government, but none explicitly identify a local/municipal government budget as a funding source.",
+      "rationale": "The cited provisions address gender-based violence against women generally and identify certain vulnerabilities (e.g., migrant/refugee/displaced status), but none of the candidate sentences explicitly mention armed conflict, war, humanitarian crises, disasters, emergencies, or disaster-prone areas, nor do they require incorporating women’s specific protection needs into emergency/disaster/conflict response mechanisms.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -894,57 +894,15 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "represented by the application of this law during the first budgetary year of its entry into force shall be financed with charge to the budget of the budgetary items of the Ministry of Women and Gender Equity, the Ministry of Health and the Ministry of Justice and Human Rights, as applicable.\nMinistry of Finance, with charge to the budgetary item of the Public Treasury, may supplement said budget in the portion of the expenditure that cannot be financed with said resources.\nFor subsequent years the expenditure shall be financed with charge to the resources contemplated in the respective Public Sector Budget laws.",
-      "rationale": "The policy explicitly states that increased fiscal expenditure will be financed from the budgets of national ministries, may be supplemented by the Public Treasury, and will be financed in subsequent years through Public Sector Budget laws—i.e., national government budget sources.",
-      "coverage": "Substantive",
-      "confidence": 0.96,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.96
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "represente la aplicación de esta ley durante el primer año presupuestario de su entrada en vigencia se financiará con cargo al presupuesto de las partidas presupuestarias del Ministerio de la Mujer y la Equidad de Género, del Ministerio de Salud y del Ministerio de Justicia y Derechos Humanos, según corresponda.\n\nMinisterio de Hacienda, con cargo a la partida presupuestaria del Tesoro Público, podrá suplementar dicho presupuesto en la parte del gasto que no se pueda financiar con los referidos recursos.\n\nPara los años posteriores el gasto se financiará con cargo a los recursos que se contemplen en las respectivas leyes de Presupuestos del Sector Público.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "Likewise, it shall be within its competence to maintain cooperative relationships with international organizations dedicated to women's human rights and gender equity, without prejudice to the powers corresponding to the Ministry of Foreign Affairs, in the terms indicated in subsection h) of Article 3 of Law No. 20,820.",
-      "rationale": "The policy explicitly provides for maintaining cooperative relationships with international organizations dedicated to women's human rights and gender equity, which constitutes explicit international involvement/support under the coding rules (even without specifying funding amounts).",
-      "coverage": "Substantive",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general protections for victims of gender-based violence and prohibit discrimination based on gender stereotypes, but they do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons (or equivalent terms) as protected groups in relation to violence or access to services.",
+      "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
-      },
-      "coverage_confidence": 0.72,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.72
-      },
-      "evidence_verified": true,
-      "evidence_original": "Asimismo, será de su co mpetencia mantener vínculos de cooperación con organismos internacionales dedicados a los derechos humanos de las mujeres y la equidad de género, sin perjuicio de las atribuciones que le correspondan al Ministerio de Relaciones Exteriores, en los términos señalados en la letra h) del artículo 3 de la ley N°20.820.",
-      "evidence_original_aligned": true
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences identify domestic public budgets (ministries, Public Treasury, Public Sector Budget laws) and a fine allocated to a regional government, but do not specify any distinct non-governmental or alternative legal funding source category that would qualify as “other legal sources” of funding/budget.",
-      "coverage": null,
-      "confidence": 0.66,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.66
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -953,17 +911,158 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The only subnational funding reference is a fine paid for the benefit of the regional government; the excerpts do not mention a provincial government budget as a funding source.",
-      "coverage": null,
-      "confidence": 0.8,
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "8. Violence in the workplace: any action or omission, whatever the form in which it manifests itself, that violates, disturbs or threatens the right of women to perform their work, free from violence, whether it comes from the employer or other workers.\nThe State bodies and services responsible for monitoring compliance with labor legislation, especially in matters relating to the fundamental rights of male and female workers, shall provide mandatory guidelines on due diligence in investigation and sanction procedures for reports of acts of gender-based violence and harassment at work.\nIn cases where there is a judicial or administrative process for gender-based violence in the workplace, the employer, whether public or private, shall adopt the necessary measures to protect the complainant, reduce or eliminate secondary victimization and prevent retaliation, for the protection of the persons involved.",
+      "rationale": "The text explicitly defines “violence in the workplace” as violence affecting women’s right to work free from violence and includes formal/informal workers, and it assigns specific duties to labor-monitoring bodies and employers to address reports of gender-based violence/harassment at work and to protect complainants and prevent retaliation.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.8
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "8. Violencia en el trabajo: toda acción u omisión, cualquiera sea la forma en la que se manifieste, que vulnere, perturbe o amenace el derecho de las mujeres a desempeñarse en el trabajo, libres de violencia, provenga del empleador o de otros trabajadores.\n\nLos órganos y servicios del Estado encargados de la fiscalización del cumplimiento de la legislación laboral, en especial de las materias referidas a los derechos fundamentales de los trabajadores y las trabajadoras, deberán entregar directrices de carácter obligatorio sobre la debida diligencia en los procedimientos de investigación y sanción por denuncia de hechos de violencia de género y acoso en el trabajo.\n\nEn los casos en que exista un proceso judicial o administrativo por violencia de género en sede laboral, el empleador, sea éste público o privado, deberá adoptar las medidas necesarias para proteger a la denunciante, reducir o eliminar la victimización secundaria y evitar represalias, para la protección de las personas involucradas.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "Girl shall be understood as every woman up to 14 years old; adolescent, as every woman over 14 and under 18 years old; and adult woman as every woman who is over 18 years old.\n11. If it concerns elderly women in a situation of helplessness requiring care, the court may decree the admission of the affected person to a long-stay facility for the elderly, recognized by the competent authority, with prior consent of the victim, if she is able to give it.\n12. If the victim is under 18 years of age, the court with jurisdiction in family matters, in addition to the measures mentioned in this article, may adopt the precautionary measures contemplated in article 71 of law Ley 21675",
+      "rationale": "The framework defines girls and adolescents as categories within “woman,” and it provides differentiated protective measures tied to age, including specific provisions for elderly women needing care and for victims under 18 (additional precautionary measures).",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.88,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.88
+      },
+      "evidence_verified": true,
+      "evidence_original": "Se entenderá por niña a toda mujer hasta los 14 años; por adolescente, a toda mujer mayor de 14 y menor de 18 años; y por mujer adulta a toda mujer que sea mayor de 18 años.\n\n11. Si se trata de mujeres mayores en situación de desamparo que requiera de cuidados, el tribunal podrá decretar la internación de la afectada en un establecimiento de larga estadía de personas mayores, reconocido por la autoridad competente, previo consentimiento de la víctima, si es que puede otorgarlo.\n\n12. Si la víctima es menor de 18 años, el tribunal con competencia en materias de familia, además de las medidas mencionadas en este artículo, podrá adoptar las medidas cautelares contempladas en el artículo 71 de la ley Ley 21675",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "Additionally, the court shall especially protect cases in which the victim is in situations of special vulnerability to violence, such as their status as migrant, refugee or displaced person, being pregnant, being an elderly person, with disability, under 18 years of age or any other condition of vulnerability duly qualified by the court.",
+      "rationale": "The cited provision explicitly requires special protection for victims in situations of special vulnerability, including being a person with a disability, in the context of court protection in gender-based violence-related proceedings.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Además, el tribunal cautelará especialmente los casos en que la víctima se encuentre en situaciones de especial vulnerabilidad a la violencia, tales como su calidad de migrante, refugiada o desplazada, estar embarazada, ser una persona mayor, con discapacidad, menor de 18 años o cualquier otra condición de vulnerabilidad debidamente calificada por el tribunal.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor do they provide VAW-related measures specifically targeted to that group.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences refer generally to “situations of vulnerability or multiple discriminations” but do not explicitly identify minority, marginalized, remote, rural, isolated, or underserved groups (or address barriers like geographic/linguistic access) in connection with VAW protection or services.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence explicitly mentions Indigenous women, Indigenous peoples, or Indigenous communities, nor any culturally appropriate or community-specific VAW measures for Indigenous groups.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "Additionally, the court shall especially protect cases in which the victim is in situations of special vulnerability to violence, such as their status as migrant, refugee or displaced person, being pregnant, being an elderly person, with disability, under 18 years of age or any other condition of vulnerability duly qualified by the court.",
+      "rationale": "The cited provision explicitly identifies victims’ status as migrant, refugee, or displaced person as a situation of special vulnerability to violence for which the court shall especially protect cases, linking these groups to heightened protection in the VAW context.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.74,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.74
+      },
+      "evidence_verified": true,
+      "evidence_original": "Además, el tribunal cautelará especialmente los casos en que la víctima se encuentre en situaciones de especial vulnerabilidad a la violencia, tales como su calidad de migrante, refugiada o desplazada, estar embarazada, ser una persona mayor, con discapacidad, menor de 18 años o cualquier otra condición de vulnerabilidad debidamente calificada por el tribunal.",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address workplace violence broadly (including formal and informal workers) but do not explicitly identify domestic workers/household workers or provide domestic-work-specific protections or employer responsibilities tied to domestic work settings.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -973,11 +1072,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 32,
-    "resolved": 32,
+    "sentence_aligned": 34,
+    "resolved": 34,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:51:37.558213+00:00"
   }
 }

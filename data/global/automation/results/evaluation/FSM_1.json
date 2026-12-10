@@ -1,7 +1,7 @@
 {
   "policy_file": "FSM_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T14:21:41.151530+00:00",
+  "evaluated_at": "2026-12-10T03:01:38.262563+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -843,15 +843,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited provisions describe user fees paid by offenders into a revolving fund of the Pohnpei Treasury and mention that training may occur if monies are budgeted or available via grants/donations, but they do not explicitly identify a local government budget as a funding source.",
+      "rationale": "The provided sentences concern domestic violence generally (protective orders, police duties, counseling programs, etc.) and do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency-context measures specific to women.",
       "coverage": null,
-      "confidence": 0.74,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.74
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -862,10 +862,48 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The excerpts reference a revolving fund in the Pohnpei Treasury funded by fees and mention possible special grants/donations, but do not explicitly mention a national government budget as a funding source.",
+      "rationale": "None of the candidate sentences explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor do they include sexual orientation/gender identity in violence-related protections or services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts address domestic violence in family/household contexts and do not identify women workers or workplace/employment-related violence or assign duties to employers/labour authorities regarding violence against women workers.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references minors in procedural terms (e.g., petitions on behalf of a minor), it does not specifically identify young/adolescent girls or older/elderly women as groups requiring specific protection from violence, nor does it establish age-differentiated VAW measures for women.",
       "coverage": null,
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -879,17 +917,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The only potentially relevant language refers generally to “special grants or donations” and to internal state mechanisms (fees and a Pohnpei Treasury revolving fund). There is no explicit mention of international assistance, donors, UN agencies, foreign governments, or other international partners.",
+      "rationale": "The candidate sentences do not mention women or girls with disabilities, disability-related accommodations, or accessible VAW-related services/procedures for persons with disabilities.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -898,38 +936,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.",
-      "rationale": "The policy explicitly notes that implementation may depend on funds being available through “special grants or donations,” which constitutes a non-budget, non-governmental funding source category (i.e., other legal sources).",
-      "coverage": "Substantive",
-      "confidence": 0.7,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.7
-      },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "To the extent that sufficient monies are budgeted or are otherwise available through special grants or donations and to the extent practicable, the Department of Public Safety shall implement a course or courses of instruction for the training of police officers in Pohnpei in the handling of domestic violence complaints and also shall develop guidelines for law enforcement response to domestic violence.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited text discusses fees paid into a Pohnpei Treasury revolving fund and mentions possible grants/donations, but does not explicitly identify a provincial government budget as a funding source.",
+      "rationale": "There is no explicit reference to women heads of household or female-headed households, nor any VAW-related measures targeted to such households.",
       "coverage": null,
-      "confidence": 0.76,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.76
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts do not identify minority, marginalised, rural/remote, isolated, or underserved women, and do not include targeted measures to address barriers (geographic, linguistic, cultural) to accessing VAW services or justice for such groups.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention Indigenous women, Indigenous peoples/communities, or culturally specific VAW protections; references to customs and traditions are not tied to Indigenous groups or to VAW protections for them.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No sentences identify refugee, asylum-seeking, displaced, or migrant women, nor do they address immigration/displacement-related barriers to VAW protection or services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts address domestic violence within families/households but do not mention domestic workers/household workers as workers, nor do they provide employment-related protections or employer responsibilities regarding violence against women domestic workers.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -939,11 +1032,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 15,
-    "resolved": 15,
+    "sentence_aligned": 14,
+    "resolved": 14,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:01:38.262563+00:00"
   }
 }

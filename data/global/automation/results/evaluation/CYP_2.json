@@ -1,7 +1,7 @@
 {
   "policy_file": "CYP_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T14:21:01.208081+00:00",
+  "evaluated_at": "2026-12-10T05:09:51.500040+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -877,76 +877,36 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences describe the Coordinating Body’s functions and specify that its budget is covered by an appropriation in the Ministry of Justice and Public Order’s budget, which is a national ministry budget rather than a local government budget. No sentence mentions municipalities, local authorities, or any local government budget line as a funding source.",
-      "coverage": null,
-      "confidence": 0.9,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "WHEREAS all forms of violence against women, including domestic violence, constitute a serious violation of human rights, AND WHEREAS the Republic of Cyprus has ratified the Council of Europe Convention on the Prevention and Combating of Violence against Women and Domestic Violence, by Law No. 14(III) of 2017, AND WHEREAS in accordance with the Convention, the contracting states are encouraged to take measures to protect all victims of violence against women and to upgrade their legislative framework to address violence against women and to eliminate gender discrimination, AND WHEREAS violence against women constitutes a violation of human rights and a form of discrimination against women, and includes all acts of gender-based violence, which results or is likely to result in physical, sexual, psychological or economic harm or suffering to women, as well as threats to commit such acts, coercion or arbitrary deprivation of liberty, whether in public or private life, AND WHEREAS the achievement of de jure and de facto equality between women and men is a key element in the prevention and combating of violence against women, AND WHEREAS, as recognized by the United Nations Committee on the Elimination of Discrimination against Women in its General Recommendation No. 28, of 16 December 2019, concerning the core obligations of States parties under Article 2 of the Convention on the Elimination of All Forms of Discrimination against Women, which was ratified by Law No. 78 of 1985, gender discrimination constitutes a violation of human rights and an impediment to the enjoyment of human rights and fundamental freedoms, AND WHEREAS violence against women constitutes a manifestation of historically unequal power relations between women and men, which have led to domination and discrimination against women by men and to the impediment of the full advancement of women, AND WHEREAS the nature of violence against women as gender-based violence is one of the social mechanisms through which women are placed in a subordinate position compared to men, AND WHEREAS women and young girls are often exposed to aggravated forms of violence, such as domestic violence, sexual violence, sexual harassment, psychological violence, economic violence, rape, stalking, dissemination of pornographic or sexual material, forced marriage, crimes committed in the name of so-called \"honour\" and female genital mutilation, which constitute serious violations of the human rights of women and girls, as well as a major impediment to the achievement of equality between women and men, AND WHEREAS there are ongoing human rights violations during armed conflicts, which affect civilians, especially women in the form of widespread or systematic rape and sexual violence and the possibility of increased gender-based violence, both during and after conflicts, AND WHEREAS women and girls are exposed to a greater risk of gender-based violence than men and boys,",
+      "rationale": "The text explicitly references armed conflicts and highlights that civilians, especially women, are affected by widespread or systematic rape and sexual violence and increased gender-based violence. However, this appears in the preamble rather than in operative provisions establishing specific measures or obligations for conflict/disaster/emergency response.",
+      "coverage": "Referenced only",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.78
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "ΕΠΕΙΔΗ όλες οι μορφές βίας κατά των γυναικών, περιλαμβανομένης και της ενδοοικογενειακής βίας, συνιστούν σοβαρή παραβίαση ανθρωπίνων δικαιωμάτων, ΚΑΙ ΕΠΕΙΔΗ η Κυπριακή Δημοκρατία έχει κυρώσει τη Σύμβαση του Συμβουλίου της Ευρώπης για την Πρόληψη και την Καταπολέμηση της Βίας κατά των Γυναικών και της Ενδοοικογενειακής Βίας, με τον υπ' Αρ. 14(III) του 2017 Νόμο, ΚΑΙ ΕΠΕΙΔΗ σύμφωνα με τη Σύμβαση, τα συμβαλλόμενα κράτη παρωθούνται να λάβουν μέτρα προστασίας όλων των θυμάτων βίας κατά των γυναικών και να αναβαθμίσουν το νομοθετικό τους πλαίσιο προς αντιμετώπιση της βίας κατά των γυναικών και προς εξάλειψη των έμφυλων διακρίσεων, ΚΑΙ ΕΠΕΙΔΗ η βία κατά των γυναικών συνιστά παραβίαση των ανθρωπίνων δικαιωμάτων και μορφή διάκρισης κατά των γυναικών, περιλαμβάνει δε όλες τις πράξεις βίας με βάση το φύλο, η οποία έχει ή δυνατό να έχει ως αποτέλεσμα την πρόκληση σωματικής, σεξουαλικής, ψυχολογικής ή οικονομικής βλάβης ή πόνου σε γυναίκες, καθώς και απειλή για διάπραξη τέτοιων πράξεων, τον εξαναγκασμού ή την αυθαίρετη στέρηση της ελευθερίας, είτε στον δημόσιο είτε στον ιδιωτικό βίο, ΚΑΙ ΕΠΕΙΔΗ η υλοποίηση της de jure και de facto ισότητας μεταξύ γυναικών και ανδρών αποτελεί βασικό στοιχείο για την πρόληψη και καταπολέμηση της βίας κατά των γυναικών, ΚΑΙ ΕΠΕΙΔΗ, όπως αναγνώρισε η Επιτροπή των Ηνωμένων Εθνών για την Εξάλειψη των Διακρίσεων κατά των Γυναικών στη Γενική της Σύσταση με αριθ. 28, της 16ης Δεκεμβρίου 2019, σχετικά με τις βασικές υποχρεώσεις των συμβαλλόμενων μερών, στο πλαίσιο του άρθρου 2 της Σύμβασης για την Εξάλειψη όλων των Μορφών Διακρίσεων κατά των Γυναικών, η οποία η οποία κυρώθηκε με τον υπ' Αρ. 78 του 1985 Νόμο, οι διακρίσεις λόγω φύλου συνιστούν παραβίαση των ανθρωπίνων δικαιωμάτων και εμπόδιο στην απόλαυση των ανθρωπίνων δικαιωμάτων και των θεμελιωδών ελευθεριών, ΚΑΙ ΕΠΕΙΔΗ η βία κατά των γυναικών συνιστά εκδήλωση των ιστορικά άνισων σχέσεων ισχύος μεταξύ γυναικών και ανδρών, οι οποίες έχουν οδηγήσει στην επικυριαρχία και σε διακρίσεις κατά των γυναικών από τους άνδρες και στην παρακώλυση της πλήρους προόδου των γυναικών, ΚΑΙ ΕΠΕΙΔΗ η φύση της ασκούμενης βίας κατά των γυναικών ως βία βασιζόμενη στο φύλο, αποτελεί έναν από τους κοινωνικούς μηχανισμούς μέσω των οποίων οι γυναίκες τίθενται σε υποδεέστερη θέση, σε σύγκριση με τους άνδρες, ΚΑΙ ΕΠΕΙΔΗ οι γυναίκες και τα νεαρά κορίτσια συχνά εκτίθενται σε επαχθείς μορφές βίας, όπως η ενδοοικογενειακή βία, η σεξουαλική βία, η σεξουαλική παρενόχληση, η ψυχολογική βία, η οικονομική βία, ο βιασμός, η παρενόχλητική παρακολούθηση, η διάδοση πορνογραφικού ή σεξουαλικού υλικού, ο εξαναγκασμός σε σύναψη γάμου, τα εγκλήματα που διαπράττονται στο όνομα της ούτω καλουμένης «τιμής» και σε ακρωτηριασμό των γεννητικών οργάνων, οι οποίες συνιστούν σοβαρές παραβίασεις των ανθρωπίνων δικαιωμάτων των γυναικών και των κοριτσιών, καθώς και μείζον εμπόδιο στην επίτευξη ισότητας μεταξύ γυναικών και ανδρών, ΚΑΙ ΕΠΕΙΔΗ υπάρχουν συνεχιζόμενες παραβιάσεις ανθρωπίνων δικαιωμάτων κατά τη διάρκεια ένοπλων συγκρούσεων, οι οποίες επηρεάζουν τους πολίτες, ειδικά τις γυναίκες με τη μορφή ευρέος ή συστηματικού βιασμού και σεξουαλικής βίας και πιθανότητας αυξημένης βίας με βάση το φύλο, τόσο κατά τη διάρκεια όσο και μετά τις συγκρούσεις, ΚΑΙ ΕΠΕΙΔΗ οι γυναίκες και τα κορίτσια είναι εκτεθειμένα σε μεγαλύτερο κίνδυνο βίας με βάση το φύλο από ό,τι οι άνδρες και τα αγόρια,",
+      "evidence_original_aligned": true
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "43. The budget of the Body is covered by a relevant appropriation, which is specifically provided for in the budget of the Ministry of Justice and Public Order.",
-      "rationale": "The policy explicitly states that the Body’s budget is covered by an appropriation specifically provided for in the budget of the Ministry of Justice and Public Order, which constitutes national government budget funding.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "43. Ο προϋπολογισμός του Φορέα καλύπτεται από σχετικό κονδύλι, το οποίο προβλέπεται ειδικά στον προϋπολογισμό του Υπουργείου Δικαιοσύνης και Δημοσίας Τάξεως.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "(j) the development of cooperation with corresponding bodies in all areas of the competences of the Body, at international level;",
-      "rationale": "The policy explicitly provides for cooperation with corresponding bodies “at international level,” indicating international involvement/partnership in the implementation framework. However, it does not specify donors or international funding amounts.",
-      "coverage": "Referenced only",
-      "confidence": 0.7,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.7
-      },
-      "coverage_confidence": 0.6,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.6
-      },
-      "evidence_verified": true,
-      "evidence_original": "(5) Στον Πρόεδρο και στα μέλη του Φορέα δύναται να παρέχεται αμοιβή, όπως αυτή εγκρίνεται κατά καιρούς από το Υπουργικό Συμβούλιο. (6) Ο Φορέας έχει την ικανότητα του συμβάλλεσθαι.",
-      "evidence_original_aligned": true
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences identify a national ministry budget appropriation and discuss cooperation/operations, but they do not specify any other legal funding sources (e.g., earmarked funds, levies, fines as a funding stream, special funds, or other non-budget legal financing mechanisms) as budget sources.",
+      "rationale": "Although the text mentions sexual orientation and gender identity, it does so in the context of excluding certain defences/justifications and in a general non-discrimination clause, without explicitly identifying LBTQ+ women or gender-diverse persons as protected groups or providing specific violence-related protection measures for them as required by the coding rules.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.72
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -955,12 +915,151 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "No cited sentence mentions provincial/regional government budgets or provincial authorities as a funding source. The only explicit budget reference is to the Ministry of Justice and Public Order’s budget (national level).",
+      "rationale": "The provided sentences do not specifically identify women workers or workplace/employment contexts as requiring protection from violence, nor do they assign duties to employers or labour authorities regarding violence against women workers. References to “place of work” occur only as a location relevant to protection orders, not as a workplace-violence framework.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "(2) Child victims are treated by every involved service and non-governmental organization, in accordance with the principles and provisions of the United Nations Convention on the Rights of the Child and other international standards concerning the treatment of child victims of criminal offences, ensuring the interests of women who have not completed the eighteenth (18th) year of age and taking into account their age and degree of psychological and physical development or maturity, as well as their vulnerable situation.",
+      "rationale": "The text includes an operative provision on treatment of child victims that explicitly references “women who have not completed the eighteenth (18th) year of age,” linking age (under 18) to the handling of victims in the context of violence against women/domestic violence. No comparable provisions are shown for older/elderly women.",
+      "coverage": "Substantive",
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Τα παιδιά θύματα τυγχάνουν μεταχείρισης από κάθε εμπλεκόμενη υπηρεσία και μη κυβερνητικό οργανισμό, σύμφωνα με τις αρχές και διατάξεις της Σύμβασης των Ηνωμένων Εθνών για τα Δικαιώματα του Παιδιού και άλλων διεθνών πρότυπων κανόνων αναφορικά με τη μεταχείριση των παιδιών θυμάτων ποινικών αδικημάτων, διασφαλιζομένων των συμφερόντων γυναικών οι οποίες δεν έχουν συμπληρώσει το δέκατο όγδοο (18°) έτος της ηλικίας τους και λαμβανομένης υπόψη της ηλικίας και του βαθμού ψυχολογικής και σωματικής ανάπτυξης ή ωριμότητας, καθώς και της ευάλωτης κατάστασής τους.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "(4) In the context of the individual assessment, the prosecuting authorities, in cooperation with the Social Welfare Services, the Mental Health Services and the Medical Services, give particular attention to victims who have suffered significant harm due to the seriousness of the offence, to victims of an offence arising from prejudice or discrimination that may be related to their personal characteristics, and to victims who are particularly vulnerable due to their relationship with or dependence on the perpetrator, particularly victims of terrorism, organised crime, trafficking in human beings, gender-based violence, violence in the context of an intimate relationship, sexual violence or exploitation or hate crime and to victims with disabilities.\n(4) In cases where the victim falls into a category of victims with special protection needs or in the category of child victims and persons with serious intellectual or psychosocial disability, during the criminal proceedings the provisions of articles 22 and 23 of the Law on the Establishment of Minimum Standards on the Rights, Support and Protection of Victims of Crime apply.",
+      "rationale": "The text explicitly includes victims with disabilities within violence-related procedures: it requires particular attention to victims with disabilities in individual assessment, and it references application of special-protection-needs provisions for persons with serious intellectual or psychosocial disability during criminal proceedings. These are operative provisions connected to protection from violence.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.8,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.8
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) Η Αστυνομία, με την πρώτη επαφή της με θύμα αδικήματος βίας κατά γυναικών, τηρεί τα προβλεπόμενα από τις διατάξεις του περί της Θέσπισης Ελάχιστων Προτύπων σχετικά με τα Δικαιώματα, την Υποστήριξη και την Προστασία Θυμάτων της Εγκληματικότητας Νόμο. (3) Σε περίπτωση κατά την οποία η Αστυνομία κρίνει ότι το θύμα κινδυνεύει από τη μη προφυλάκιση υποδίκου ή την απόλυση καταδίκου, ενημερώνει αυτό και λαμβάνει τα απαραίτητα μέτρα για την προστασία του, σε συνεργασία με τις Υπηρεσίες Κοινωνικής Ευημερίας ή με μη κυβερνητικό οργανισμό. (4) Σε περίπτωση που το θύμα εμπίπτει σε κατηγορία θυμάτων με ειδικές ανάγκες προστασίας ή στην κατηγορία παιδιών θυμάτων και προσώπων με σοβαρή νοητική ή ψυχοκοινωνική αναπηρία, κατά τη διάρκεια της ποινικής διαδικασίας εφαρμόζονται οι διατάξεις των άρθρων 22 και 23 του περί της Θέσπισης Ελάχιστων Προτύπων σχετικά με τα Δικαιώματα, την Υποστήριξη και την Προστασία Θυμάτων της Εγκληματικότητας Νόμου. (5) Σε περίπτωση κατά την οποία θύμα αδικήματος βίας κατά γυναίκας το οποίο διαπράχθηκε στη Δημοκρατία, έχει την κατοικία του σε κράτος μέλος της Ευρωπαϊκής Ένωσης άλλο από τη Δημοκρατία και καταγγέλλει τη διάπραξη τέτοιου αδικήματος στις αρχές του κράτους μέλους της κατοικίας του και εφόσον η καταγγελία διαβιβαστεί στις διωκτικές αρχές, διερευνάται κατά τον ίδιο τρόπο με τον οποίο αυτό θα ευάγγανε διερεύνησης σε περίπτωση που το θύμα ευρισκόταν στη Δημοκρατία.\n\n(4) Σε περίπτωση που το θύμα εμπίπτει σε κατηγορία θυμάτων με ειδικές ανάγκες προστασίας ή στην κατηγορία παιδιών θυμάτων και προσώπων με σοβαρή νοητική ή ψυχοκοινωνική αναπηρία, κατά τη διάρκεια της ποινικής διαδικασίας εφαρμόζονται οι διατάξεις των άρθρων 22 και 23 του περί της Θέσπισης Ελάχιστων Προτύπων σχετικά με τα Δικαιώματα, την Υποστήριξη και την Προστασία Θυμάτων της Εγκληματικότητας Νόμου.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences explicitly identify women heads of household or female-headed households, nor do they link any household-head status to violence against women protections, services, or differentiated assistance. The text addresses women generally, victims generally, and some vulnerable situations (e.g., pregnancy, disability), but not female-headed households as a specific group in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include a broad non-discrimination clause listing grounds such as race, language, national minority, and migration/refugee status, and mention providing information in a language/mother tongue. However, the excerpts do not explicitly identify women from minority/marginalised/remote/rural/isolated/underserved groups as such, nor do they provide targeted VAW measures for those groups beyond general non-discrimination and general victim-information provisions, which the coding rules say are insufficient on their own.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No candidate sentence mentions Indigenous women, Indigenous peoples, Indigenous communities, or any equivalent group, nor links such groups to violence against women protections or services.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "In the event that the victim is a foreign national and their stay in the Republic is considered by the prosecuting authorities as necessary, for the purposes of their cooperation for the criminal procedure, the Civil Registry and Migration Department of the Ministry of the Interior ensures that the victim is granted a temporary residence permit for such period of time as required for the completion of the procedure in consultation with the prosecuting authorities.\n(h) information regarding the possibility of submitting an application for international protection pursuant to the provisions of the Refugees Law, where applicable, or anything concerning the residence permit of the victim, where it concerns a foreign national; 51(I) of 1997",
+      "rationale": "The excerpts include an operative provision requiring the Civil Registry and Migration Department to grant a temporary residence permit when a victim is a foreign national and their stay is necessary for cooperation in criminal procedure, which is a status-related measure linked to VAW proceedings. The text also requires providing victims with information about applying for international protection and matters concerning residence permits where the victim is a foreign national, connecting immigration/asylum status to VAW-related information and protection processes.",
+      "coverage": "Substantive",
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Σε περίπτωση κατά την οποία το θύμα είναι αλλοδαπό και η παραμονή του στη Δημοκρατία κρίνεται από τις διωκτικές αρχές ως απαραίτητη, για σκοπούς συνεργασίας του για την ποινική διαδικασία, το Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης του Υπουργείου Εσωτερικών διασφαλίζει όπως παρασχεθεί στο θύμα προσωρινή άδεια παραμονής για όσο χρονικό διάστημα απαιτηθεί για την ολοκλήρωση της διαδικασίας σε συνεννόηση με τις διωκτικές αρχές.\n\n(η) πληροφορίες αναφορικά με τη δυνατότητα υποβολής αίτησης διεθνούς προστασίας δυνάμει των διατάξεων του περί Προσφύγων Νόμου, όπου αυτό εφαρμόζεται, ή οτιδήποτε αφορά την άδεια παραμονής του θύματος, εφόσον πρόκειται περί αλλοδαπού· 51(I) του 1997",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly identify domestic workers/household workers (or women in domestic work) as a group, nor do they establish VAW-specific protections or institutional responsibilities specifically for domestic workers. References to labour offences (e.g., unlawful forced labour) or general workplace harassment provisions are not framed as protections for domestic workers in relation to VAW in the provided excerpts.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -978,13 +1077,17 @@
   "split_dimensions": {
     "01_scope_of_violence.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 33,
-    "resolved": 33,
+    "sentence_aligned": 35,
+    "resolved": 35,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T05:09:51.500040+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "policy_file": "PAN_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T15:07:07.442864+00:00",
+  "evaluated_at": "2026-12-10T04:01:14.936144+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -865,15 +865,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The only explicit budget source mentioned is the General State Budget (national). While municipalities are referenced as implementers (e.g., training), no sentence specifies funding from municipal/local government budgets.",
+      "rationale": "The cited provisions address domestic violence generally (protective measures, health care obligations, criminal sanctions) and do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency/conflict-specific measures for women.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -884,36 +884,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "For the execution of the dissemination plans and programs, as well as for the promotion of this Law, the corresponding budgetary appropriations shall be allocated in the General State Budget for the year 2002.",
-      "rationale": "The policy explicitly states that budgetary appropriations for executing dissemination plans/programs and promoting the law will be allocated in the General State Budget, which is a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.97,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts refer to harassment of a person of either sex and general domestic violence provisions, but do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons (or diverse sexual orientation/gender identity) as protected groups or provide specific measures for them.",
+      "coverage": null,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.97
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
         "verbalized": 0.9
       },
-      "evidence_verified": true,
-      "evidence_original": "Para la ejecucion de los planes y programas de divulgacion, asi como para la promocion de esta Ley, se asignaran las partidas presupuestarias correspondientes en el Presupuesto General del Estado para el ano 2002.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The only international reference is to “international treaties and conventions” as guiding principles, which is explicitly excluded by the coding rules unless it indicates international support/assistance. No sentences mention international assistance, donors, UN agencies, foreign governments, or international funding/partnerships for implementation or services.",
+      "rationale": "While one protective measure mentions the victim’s workplace as a location the aggressor must avoid, the text does not identify women workers as a group, does not link employment/workplace contexts to violence against women workers specifically, and assigns no employer/labour-authority duties regarding violence against women workers.",
       "coverage": null,
-      "confidence": 0.88,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.88
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -924,36 +922,131 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "Private entities or independent professionals, as well as non-governmental organizations that provide care to surviving victims of violence or to abused children and adolescents who qualify as subjects of free social sponsorship, may deduct from their income tax returns the cost of such care.",
-      "rationale": "Beyond government budget allocations, the policy provides an additional financing mechanism via tax deductions for private entities/independent professionals/NGOs that provide care to victims, which constitutes a non-budget funding/financial source mechanism.",
-      "coverage": "Substantive",
-      "confidence": 0.78,
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The law addresses child and adolescent abuse generally and includes procedures for cases involving children/adolescents, but it does not specifically identify young/adolescent women or older/elderly women as groups needing specific protection in relation to violence against women, nor does it provide age-differentiated VAW measures for women.",
+      "coverage": null,
+      "confidence": 0.82,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.82
       },
-      "coverage_confidence": 0.72,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.72
-      },
-      "evidence_verified": true,
-      "evidence_original": "Las entidades privadas o los profesionales independientes, así como las organizaciones no gubernamentales que brinden atención a víctimas sobrevivientes de violencia o a niños, niñas y adolescentes maltratados que califiquen como sujetos de patrocinio social gratuito, podrán deducir de sus declaraciones de renta el costo de esta atención.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "No candidate sentence mentions provincial-level budgets or provincial government funding. The only explicit budget source is the General State Budget, and other references to districts/municipalities relate to implementation roles rather than provincial budget allocations.",
+      "rationale": "References to documenting a patient’s “disability” concern medical reporting of disability/incapacity after violence and do not identify women with disabilities as a protected group, require accessibility/accommodations, or otherwise connect disability status to tailored VAW protection or services.",
       "coverage": null,
-      "confidence": 0.87,
+      "confidence": 0.8,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.87
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions contain general domestic violence measures (protective orders, treatment, reporting) but do not mention women heads of household or female-headed households, nor provide any violence-linked differentiated support for that group.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts provide general domestic violence protections and institutional measures but do not identify minority/marginalised/remote/rural/isolated/underserved women as groups, nor include targeted measures to overcome geographic/cultural/linguistic barriers for such groups in accessing VAW services or justice.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "Indigenous authorities established and recognized in their Organic Charters, which administer justice in accordance with the customs and traditions of indigenous peoples, may apply the protection measures established in their respective internal legal systems and, in a supplementary manner, those established in Article 4 of this Law, in accordance with their competence.",
+      "rationale": "The law explicitly references indigenous authorities and indigenous peoples’ justice systems, authorizing indigenous authorities to apply protection measures (including those in Article 4) in indigenous contexts, thereby specifically addressing protection mechanisms involving indigenous communities in relation to domestic violence protection measures.",
+      "coverage": "Substantive",
+      "confidence": 0.76,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.76
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "Las autoridades indígenas establecidas y reconocidas en sus Cartas Orgánicas, que administran justicia de acuerdo con las costumbres y tradiciones de los pueblos indígenas, podrán aplicar las medidas de protección consagradas en sus respectivos ordenamientos internos y, de forma supletoria, las establecidas en el artículo 4 de esta Ley, de acuerdo con su competencia.",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although one protective measure involves notifying migration authorities to prevent minor children from leaving the country, the text does not identify refugee, asylum-seeking, displaced, or migrant women as groups requiring protection from violence, nor does it address violence-related barriers linked to immigration/refugee status.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic violence generally and do not mention domestic workers/household workers or provide any specific protections or institutional responsibilities concerning violence against women domestic workers.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -963,11 +1056,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 27,
-    "resolved": 27,
+    "sentence_aligned": 26,
+    "resolved": 26,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:01:14.936144+00:00"
   }
 }

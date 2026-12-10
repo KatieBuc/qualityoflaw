@@ -1,7 +1,7 @@
 {
   "policy_file": "MDA_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T16:14:22.063313+00:00",
+  "evaluated_at": "2026-12-10T03:44:48.744220+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -837,10 +837,52 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "Yes",
+      "evidence": "c) rape, sexual exploitation, coercion into prostitution, illegal detention of a woman forcibly pregnant, in order to change the ethnic composition of a population, forced sterilization or any other violent action of a sexual nature;",
+      "rationale": "The cited provision criminalizes rape/sexual exploitation and other sexual violence when committed within an armed conflict, including specific reference to illegal detention of a forcibly pregnant woman, which constitutes an operative measure addressing violence against women in conflict settings.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "c) rape, sexual exploitation, coercion into prostitution, illegal detention of a woman forcibly pregnant, in order to change the ethnic composition of a population, forced sterilization or any other violent action of a sexual nature;",
+      "evidence_original_aligned": true
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "Yes",
+      "evidence": "(1) Prejudicial grounds mean preconceived ideas of the perpetrator based on considerations of race, color, ethnic, national or social origin, citizenship, sex, gender, language, religion or religious beliefs, political opinions, disability, sexual orientation, identity gender, state of health, age, marital status, regardless of whether the act is committed in relation to the person possessing such protected characteristics, in relation to his or her assets or associated with him or with regard to the person who supports the persons possessing such protected characteristics or associates with them, this association being real or perceived as real.",
+      "rationale": "The framework explicitly includes sexual orientation and gender identity among protected characteristics within the definition of prejudice grounds, which is used in operative criminal-law provisions (e.g., prejudice-motivated offenses), thereby explicitly recognizing these groups in relation to violence-related criminal law.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "(1) Prejudicial grounds mean preconceived ideas of the perpetrator based on considerations of race, color, ethnic, national or social origin, citizenship, sex, gender, language, religion or religious beliefs, political opinions, disability, sexual orientation, identity gender, state of health, age, marital status, regardless of whether the act is committed in relation to the person possessing such protected characteristics, in relation to his or her assets or associated with him or with regard to the person who supports the persons possessing such protected characteristics or associates with them, this association being real or perceived as real.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss external funds, internal loans, state budget allocations (for political parties), and various criminal provisions, but none explicitly identify local government budget as a funding/budget source.",
+      "rationale": "The candidate sentences address forced labor, trafficking, sexual harassment, and other crimes, but they do not specifically identify women workers or women in employment as a protected group in relation to violence, nor do they assign workplace/employer-specific responsibilities for protecting women workers from violence.",
       "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -854,33 +896,12 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(4) The use contrary to the destination of the allocations from the state budget for political parties or the means from the electoral fund, if this has caused damage in large proportions, is punishable by a fine in the amount of 6000 to 8000 conventional units or by imprisonment from 2 to 5 years, in both cases with the deprivation of the right to hold certain positions or to exercise certain activities for a term of 2 to 5 years, and the legal person is punished with a fine in the amount of 13,000 to 15,000 conventional units with the deprivation of the right to exercise a certain activity or with the liquidation of the legal entity.",
-      "rationale": "The text explicitly references “allocations from the state budget,” which constitutes a national government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.78
-      },
-      "evidence_verified": true,
-      "evidence_original": "(4) The use contrary to the destination of the allocations from the state budget for political parties or the means from the electoral fund, if this has caused damage in large proportions, is punishable by a fine in the amount of 6000 to 8000 conventional units or by imprisonment from 2 to 5 years, in both cases with the deprivation of the right to hold certain positions or to exercise certain activities for a term of 2 to 5 years, and the legal person is punished with a fine in the amount of 13,000 to 15,000 conventional units with the deprivation of the right to exercise a certain activity or with the liquidation of the legal entity.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "Although the text defines “means from external funds” and mentions other states, the European Community, and international institutions in general terms, none of the candidate sentences link international assistance/donor support to women’s protection/VAW measures or to implementation of such measures as required by the coding rules.",
+      "rationale": "While several provisions aggravate crimes when committed against a minor, a pregnant woman, or a person in helplessness due to advanced age, they do not specifically identify young/adolescent women or elderly women as such, nor do they establish age-differentiated VAW protections for women (as opposed to minors/older persons generally).",
       "coverage": null,
       "confidence": 0.74,
       "confidence_source": "verbalized",
@@ -894,38 +915,112 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "Means from external funds means financial and material resources allocated as grants, subsidies, credits, donations, loans, or humanitarian aid by other states, the European Community or international institutions, organizations and associations, foreign natural or legal persons, guaranteed or contracted by the state, as well as non-refundable ones.",
-      "rationale": "The policy identifies non-budgetary sources such as grants, subsidies, credits, donations, loans, and humanitarian aid (external funds), which qualify as other legal funding sources beyond standard government budgets.",
-      "coverage": "Substantive",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references disability as a factor contributing to a victim’s helplessness and includes disability among prejudice grounds, but it does not explicitly identify women or girls with disabilities as a group requiring specific protection from violence, nor does it set out disability-accessible VAW services or accommodations for women with disabilities.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence and other crimes but do not mention women heads of household or female-headed households, nor do they link any protection or assistance measures to that group in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the framework contains general equality/non-discrimination language and prejudice-related provisions, the candidate sentences do not specifically identify women from minority, rural, remote, isolated, or underserved groups in connection with VAW protection, services, or access to justice.",
+      "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.84
       },
-      "coverage_confidence": 0.7,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.7
-      },
-      "evidence_verified": true,
-      "evidence_original": "By means of external funds are understood the financial and material resources allocated as grants, subsidies, credits, donations, loans, humanitarian aid by other states, the European Community or international institutions, organizations and associations, foreign natural or legal persons, guaranteed or contracted by the state, as well as non-refundable ones.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
       "included": "No",
       "evidence": null,
-      "rationale": "No candidate sentence mentions a provincial/regional government budget as a funding source; references are to external funds, internal loans, and state-level concepts.",
+      "rationale": "None of the candidate sentences mention Indigenous women, Indigenous peoples, or Indigenous communities, nor do they provide culturally/community-specific measures related to violence against women.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions refer to “persons benefiting from international protection” (defined as certain protected foreign officials and their families) and to illegal migration offenses, but they do not identify refugee/asylum-seeking/migrant/displaced women as a group requiring protection from violence or provide VAW-related measures tailored to such women.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include general crimes (forced labor, trafficking, sexual harassment, etc.) but do not specifically identify domestic workers/household workers (or women in domestic work) as a protected group in relation to violence, nor do they establish employer/household-specific responsibilities for preventing violence against domestic workers.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -935,11 +1030,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
     "sentence_aligned": 13,
     "resolved": 13,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:44:48.744220+00:00"
   }
 }

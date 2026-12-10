@@ -1,7 +1,7 @@
 {
   "policy_file": "HND_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:20:18.033789+00:00",
+  "evaluated_at": "2026-12-10T03:09:06.983191+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -829,78 +829,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "Article 63.-The Central Government as well as the municipal and organized civil\nsociety shall provide the necessary resources so that through the respective agencies, women are trained for the exercise of traditional and non-traditional activities, also in micro, small, medium and large industry, with innovative approaches in terms of training, for which they must develop and disseminate learning material and train female instructors.",
-      "rationale": "The policy explicitly assigns responsibility to municipal actors alongside the central government to \"provide the necessary resources,\" indicating local/municipal government resourcing as a funding source (even if not itemized as a formal budget line).",
-      "coverage": "Substantive",
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
-      },
-      "coverage_confidence": 0.63,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.63
-      },
-      "evidence_verified": true,
-      "evidence_original": "Artículo 63.-El Gobierno Central como el municipal y la sociedad civil organizada,\n\ndispondrán de los recursos necesarios para que por medio de las dependencias respectivas, se capacite a las mujeres para el ejercicio de actividades tradicionales y no tradicionales, asimismo en micro, pequeña, mediana y gran industria, con enfoques innovadores en materia de capacitación, para lo cual deberá elaborar y difundir material de aprendizaje y formar instructoras.",
-      "evidence_original_aligned": true
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Article 63.-The Central Government as well as the municipal and organized civil\nsociety shall provide the necessary resources so that through the respective agencies, women are trained for the exercise of traditional and non-traditional activities, also in micro, small, medium and large industry, with innovative approaches in terms of training, for which they must develop and disseminate learning material and train female instructors.",
-      "rationale": "The policy states that the Central Government shall provide necessary resources for women’s training, which constitutes an explicit national-government resourcing commitment (even without specifying amounts or a dedicated budget line).",
-      "coverage": "Substantive",
-      "confidence": 0.82,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.82
-      },
-      "coverage_confidence": 0.66,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.66
-      },
-      "evidence_verified": true,
-      "evidence_original": "Artículo 63.-El Gobierno Central como el municipal y la sociedad civil organizada,\n\ndispondrán de los recursos necesarios para que por medio de las dependencias respectivas, se capacite a las mujeres para el ejercicio de actividades tradicionales y no tradicionales, asimismo en micro, pequeña, mediana y gran industria, con enfoques innovadores en materia de capacitación, para lo cual deberá elaborar y difundir material de aprendizaje y formar instructoras.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "Yes",
-      "evidence": "Article 58.-The State through the Secretariat of State in the Office of Finance is\nobligated to design credit mechanisms and technical assistance with local resources and from international organizations, to stimulate self-management and business development of women.",
-      "rationale": "The policy explicitly references support \"from international organizations\" as part of resources/technical assistance mechanisms to stimulate women’s business development, which meets the criterion for international assistance/support being mentioned as a source of support.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.74,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.74
-      },
-      "evidence_verified": true,
-      "evidence_original": "Artículo 58.-El Estado por medio de la Secretaría de Estado en el Despacho de\n\nFinanzas, se obliga a diseñar mecanismos de crédito y de asistencia técnica con recursos locales y de organismos internacionales, para estimular la autogestión y el desarrollo empresarial de las mujeres.",
-      "evidence_original_aligned": true
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss credits/loans, state/municipal resources, and regulation by law, but they do not identify a distinct funding/budget source categorized as \"other legal sources\" (e.g., earmarked funds established by separate legal instruments) beyond general references to state action and regulation.",
+      "rationale": "The cited provisions address discrimination against women generally and women’s participation in resolving “conflicts of any nature,” but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency/disaster-specific protection or assistance measures for women.",
       "coverage": null,
-      "confidence": 0.6,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.6
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -909,12 +846,52 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention the Central Government and municipal government, but do not reference provincial/departamental government budgets or provincial-level funding sources specifically.",
+      "rationale": "The candidate sentences discuss discrimination based on sex/gender and various protections for women (including domestic violence and sexual harassment), but none explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons or link protections to sexual orientation/gender identity/expression.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "Article 60.-Sexual harassment committed by the employer or head of the State or of a\nprivate company empowers the female worker or public servant, as the case may be, to terminate the employment relationship without prior notice and without responsibility on her part, retaining the right to legal benefits and compensation as in the case of unjust dismissal.\nWhen the perpetrator of the harassment is a worker, he must be immediately dismissed without responsibility for the employer or state institution.",
+      "rationale": "The text explicitly addresses sexual harassment in employment settings, specifying consequences and remedies for a “female worker or public servant” and dismissal of a harassing worker, directly linking women workers to protection from workplace violence/harassment.",
+      "coverage": "Substantive",
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "Artículo 60.-El acoso sexual cometido por el patrono o titular del Estado o de una\n\nempresa privada, faculta a la trabajadora o servidora pública en su caso, para dar por terminada la relación de trabajo sin preaviso y sin responsabilidad de su parte, conservando el derecho a las prestaciones indemnizaciones legales como en el caso del despido injusto.\n\nCuando el que ejecutare el acoso, fuese un trabajador, deberá procederse a su despido inmediato sin responsabilidad para el patrono o institución estatal.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text mentions adolescent pregnancy prevention and refers to “age differences” in health professional training, it does not connect adolescent/young/older women to violence against women protections, services, or age-specific VAW measures. The domestic/intra-family violence provision is not age-specific.",
       "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
@@ -927,13 +904,130 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences identify women or girls with disabilities, nor do they provide disability-specific accommodations or protections in relation to violence or VAW-related services.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions women heads of household in relation to housing access and family/education messaging, but it does not link women heads of household to violence against women, VAW risk, or VAW-specific protection/assistance/recovery measures.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text references women in rural/urban areas and mentions ethnicities and indigenous peoples in the context of eliminating discrimination, it does not connect minority/marginalised/remote/underserved women to violence against women protections, access to VAW services, or targeted VAW measures.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provision concerning indigenous peoples focuses on safeguarding cultural/territorial heritage and eliminating discrimination against women within indigenous communities, but it does not address violence against Indigenous women or provide VAW-related protection, services, justice, or recovery measures specific to Indigenous women/communities.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention refugees, asylum seekers, internally displaced persons, migrants, or displaced women, nor do they provide any VAW-related measures tied to migration/refugee/displacement status.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text mentions women in domestic service in relation to social security coverage and separately addresses sexual harassment in employment generally, but it does not specifically connect domestic workers to violence/abuse/harassment/exploitation or establish domestic-work-specific protections from violence.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 10,
-    "resolved": 10,
+    "sentence_aligned": 8,
+    "resolved": 8,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:09:06.983191+00:00"
   }
 }

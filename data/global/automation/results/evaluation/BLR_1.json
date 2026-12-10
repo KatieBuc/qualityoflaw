@@ -1,7 +1,7 @@
 {
   "policy_file": "BLR_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T13:56:44.494560+00:00",
+  "evaluated_at": "2026-12-10T02:49:37.780615+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -849,57 +849,53 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.\nProvision of councils of public points with necessary premises, means of communication, furniture, other material and technical means, payment of utility services, communication services, operational expenses of said points is carried out at the expense of funds from respective local budgets and other sources not prohibited by the legislation of the Republic of Belarus.",
-      "rationale": "The policy explicitly states that financing/material-technical support for offense prevention activities comes from “republican and local budgets,” and separately specifies that certain operational costs for public points are covered by “respective local budgets,” which directly indicates local government budget as a funding source.",
-      "coverage": "Substantive",
-      "confidence": 0.98,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic violence victim rights and general offense-prevention measures, including prevention of illegal armed formations and general emergency-situation prevention, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group with specific protection/assistance needs in those contexts.",
+      "coverage": null,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.98
-      },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
         "verbalized": 0.9
       },
-      "evidence_verified": true,
-      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.\n\nОбеспечение советов общественных пунктов необходимыми помещениями, средствами связи, мебелью, иными материально-техническими средствами, оплата коммунальных услуг, услуг связи, эксплуатационных расходов указанных пунктов осуществляются за счет средств соответствующих местных бюджетов и иных источников, не запрещенных законодательством Республики Беларусь.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.",
-      "rationale": "The policy explicitly identifies the “republican” budget as a source of financing for prevention of offenses activities, which corresponds to the national government budget.",
-      "coverage": "Substantive",
-      "confidence": 0.98,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions discuss domestic violence generally and refer to victims/citizens and (in one place) “gender” as a child-related consideration, but they do not explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups or provide specific measures for them.",
+      "coverage": null,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.98
+        "verbalized": 0.95
       },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any other explicit international support/funding for women’s protection/VAW measures. The only funding language refers to republican/local budgets and other sources not prohibited by legislation, without an international component.",
+      "rationale": "The cited provisions concern domestic violence prevention and general offense prevention; while labour/employment bodies are listed as actors, there is no explicit linkage to women workers or workplace violence/harassment protections for women in employment.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -910,36 +906,129 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "Financing and material and technical support of activities on prevention of offenses are carried out at the expense of funds from the republican and local budgets, as well as other sources not prohibited by legislation.",
-      "rationale": "The policy states that financing is provided from republican and local budgets “as well as other sources not prohibited by legislation,” which constitutes an explicit allowance for other legally permitted funding sources beyond government budgets.",
-      "coverage": "Substantive",
-      "confidence": 0.96,
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text references minors and considers age and gender for minor victims, and separately mentions elderly citizens in a fire/emergency prevention context, but it does not specifically identify young/adolescent women or older/elderly women as groups requiring specific protection from violence (VAW) or provide age-differentiated VAW measures for women.",
+      "coverage": null,
+      "confidence": 0.75,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.96
+        "verbalized": 0.75
       },
-      "coverage_confidence": 0.86,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.86
-      },
-      "evidence_verified": true,
-      "evidence_original": "Финансирование и материально-техническое обеспечение деятельности по профилактике правонарушений осуществляются за счет средств республиканского и местных бюджетов, а также иных источников, не запрещенных законодательством.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention “republican and local budgets” and “respective local budgets,” but do not explicitly identify a distinct provincial/regional government budget as a funding source. References to “regional comprehensive plans” concern planning, not budget sources.",
+      "rationale": "The cited provisions mention disabled persons only in the context of fire/emergency prevention inspections and do not connect disability to violence against women or to VAW-related protection/services for women with disabilities.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.85,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address domestic violence generally and do not mention women heads of household or female-headed households, nor provide differentiated VAW-related assistance for that group.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions provide general domestic violence prevention and victim rights without identifying minority, marginalized, rural/remote, isolated, or underserved women, and without specifying barrier-reduction measures for such groups in relation to VAW services or justice.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions contain no mention of Indigenous women, Indigenous peoples, or equivalent groups, and therefore do not provide Indigenous-specific VAW protections or services.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention “illegal migration” only as a crime-prevention topic and do not identify refugee/asylum-seeking/displaced/migrant women as a group requiring protection from violence or provide VAW-related measures addressing immigration/displacement barriers.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions do not mention domestic workers/household workers or provide any specific protections or responsibilities related to violence, abuse, harassment, or exploitation of women in domestic work.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -949,11 +1038,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 20,
-    "resolved": 20,
+    "sentence_aligned": 17,
+    "resolved": 17,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:49:37.780615+00:00"
   }
 }

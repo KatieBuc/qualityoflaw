@@ -163,9 +163,9 @@ def test_the_global_prompt_parses_every_criterion_of_every_dimension():
     folder = PROMPTS_ROOT / "quality_eval" / "global_v1"
     per_file = {name: parse_criteria_lines(str(folder / name)) for name in list_criteria_files(folder)}
 
-    assert [len(rows) for rows in per_file.values()] == [10, 5, 6, 9, 5, 7, 5]       # none of the 7 files comes back empty
+    assert [len(rows) for rows in per_file.values()] == [10, 5, 6, 9, 5, 7, 10]       # none of the 7 files comes back empty
     ids = [row.id for rows in per_file.values() for row in rows]
-    assert len(ids) == len(set(ids)) == 47
+    assert len(ids) == len(set(ids)) == 52
     assert all(row.question for rows in per_file.values() for row in rows)
 
 

@@ -1,7 +1,7 @@
 {
   "policy_file": "KHM_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:44:33.347295+00:00",
+  "evaluated_at": "2026-12-10T03:18:58.655167+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -825,10 +825,29 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss fines being paid to the state budget and various criminal provisions involving public funds, but none explicitly mention local government budgets or local-level funding sources.",
+      "rationale": "The cited provisions address international crimes (genocide, crimes against humanity, war crimes) and general aggravating circumstances (e.g., pregnancy, vulnerability) but do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group requiring specific protection/assistance, nor do they establish emergency/disaster-response measures tailored to women.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The passages include rape defined as applicable to same-sex or different-sex penetration and general discrimination provisions referencing \"sex\" and other grounds, but none explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups or provide specific protection measures for them in relation to violence.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -842,33 +861,126 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Incomes from fine are paid to the state budget.",
-      "rationale": "The text explicitly states that income from fines is paid to the state budget, which constitutes a national government budget reference.",
-      "coverage": "Substantive",
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the text criminalizes sexual harassment and includes an offence concerning degrading working conditions, it does not specifically identify women workers (or women in employment) as a protected group in relation to violence, nor does it link workplace violence/harassment protections specifically to women workers.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provisions reference minors and age-based vulnerability generally, and include offences involving minors, but they do not specifically address young/adolescent women or older/elderly women as groups requiring protection from violence (as women), nor do they establish age-differentiated VAW protections for women based on age.",
+      "coverage": null,
+      "confidence": 0.74,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.74
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions treat disability as a general vulnerability factor for victims (e.g., aggravating circumstances) and address disability outcomes (maiming/permanent disability), but they do not explicitly identify women with disabilities as a group, nor connect disability-specific needs to VAW services, procedures, accommodations, or protections for women with disabilities.",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention women heads of household or female-headed households, or provide any VAW-related measures specifically targeted to that group.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general discrimination-related offences (ethnicity, nationality, race, religion) and general victim vulnerability aggravators, but they do not specifically identify women from minority/remote/isolated/underserved groups in relation to violence against women, nor provide targeted VAW measures or access-to-services provisions for such women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address discrimination on grounds such as ethnicity/race/religion and other general crimes, but do not mention Indigenous women, Indigenous peoples/communities, or equivalent groups, nor connect any such group to VAW protection or services.",
+      "coverage": null,
       "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.92
       },
-      "coverage_confidence": 0.66,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.66
-      },
-      "evidence_verified": true,
-      "evidence_original": "Incomes from fine are paid to the state budget.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, development partners, foreign governments, or any international funding/support arrangements related to women’s protection or VAW measures. References to international law/humanitarian assistance missions do not indicate international support for VAW services or policy implementation.",
+      "rationale": "While the text includes crimes against humanity (including forced deportation/transfer) and general violence/rape provisions, it does not explicitly identify refugee, asylum-seeking, displaced, or migrant women as a group requiring protection from violence, nor does it provide measures addressing barriers linked to migration/refugee/displacement status.",
       "coverage": null,
       "confidence": 0.88,
       "confidence_source": "verbalized",
@@ -882,38 +994,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "Incomes from fine are paid to the state budget.",
-      "rationale": "The policy identifies a non-budgetary revenue source—income from fines—being paid into the state budget, which constitutes an explicit funding source other than a specified government budget line.",
-      "coverage": "Substantive",
-      "confidence": 0.62,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.62
-      },
-      "coverage_confidence": 0.55,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.55
-      },
-      "evidence_verified": true,
-      "evidence_original": "Incomes from fine are paid to the state budget.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not explicitly reference provincial government budgets or provincial-level funding sources; they only mention the state budget and other criminal-law provisions.",
+      "rationale": "The passages do not mention domestic workers/household workers as a category of workers, nor provide specific protections or responsibilities addressing violence against women in domestic work. The reference to \"domestic\" relates to animals, not domestic work.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.91,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.91
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -923,11 +1014,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 7,
-    "resolved": 7,
+    "sentence_aligned": 5,
+    "resolved": 5,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:18:58.655167+00:00"
   }
 }

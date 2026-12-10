@@ -1,7 +1,7 @@
 {
   "policy_file": "LCA_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T16:16:09.898300+00:00",
+  "evaluated_at": "2026-12-10T03:39:37.362261+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -851,50 +851,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences refer to the Minister ensuring that adequate budgetary resources are allocated annually for implementation of the Act, but they do not specify that these resources come from local government budgets or any local authority funding source.",
-      "coverage": null,
-      "confidence": 0.86,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.86
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
-      "rationale": "The policy assigns the Minister responsibility to ensure adequate budgetary resources are allocated annually for implementation of the Act, which indicates government budgeting for implementation (at the national/central level, given the Ministerial responsibility).",
-      "coverage": "Substantive",
-      "confidence": 0.78,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.78
-      },
-      "coverage_confidence": 0.62,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.62
-      },
-      "evidence_verified": true,
-      "evidence_original": "(d) ensure adequate budgetary resources are allocated annually for the effective implementation of this Act.",
-      "evidence_original_aligned": true
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, development partners, or any other international support mechanism for implementation or services.",
+      "rationale": "The cited provisions address domestic violence generally (services, protection orders, police duties, non-discrimination), but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they require incorporation of women’s specific protection needs into emergency/conflict/disaster response mechanisms.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -908,12 +868,52 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "Yes",
+      "evidence": "(2) In this section, \"discriminatory manner\" includes discrimination on the grounds of sex, gender, race, colour, language, religion, political opinion, nationality, social origin, birth, sexual orientation, No. 11] Domestic Violence Act [ 2022 gender identity, age, disability, marital status, migrant status, refugee status or other status.",
+      "rationale": "The framework includes an operative non-discrimination provision for service provision to victims under the Act that explicitly lists sexual orientation and gender identity as protected grounds, thereby expressly including gender-diverse persons (and LBTQ+ persons) in access to domestic-violence-related services/protection mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "(2) In this section, “discriminatory manner” includes discrimination on the grounds of sex, gender, race, colour, language, religion, political opinion, nationality, social origin, birth, sexual orientation, No. 11] Domestic Violence Act [ 2022 gender identity, age, disability, marital status, migrant status, refugee status or other status.",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention ensuring budgetary resources are allocated annually, but do not identify any non-governmental or alternative legally established funding sources (e.g., earmarked funds, levies, fines, trust funds, or other statutory financing mechanisms) as budget sources.",
+      "rationale": "While the text references places of employment in the context of harassment/protection order terms, it does not specifically identify women workers (or women in employment) as a protected group, nor does it establish workplace/employer/labour-authority responsibilities or employment-linked measures addressing violence against women workers.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences include references to children/dependants and age as a non-discrimination ground, but they do not specifically identify young/adolescent women or older/elderly women as groups requiring specific protection from violence, nor do they provide age-differentiated VAW measures targeted to women by age.",
       "coverage": null,
       "confidence": 0.84,
       "confidence_source": "verbalized",
@@ -929,10 +929,48 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences do not reference provincial-level governments or provincial budgets as a funding source; they only refer generally to budgetary resources allocated for implementation under ministerial responsibility.",
+      "rationale": "Although disability is listed as a prohibited ground of discrimination in service provision, the text does not specifically address women or girls with disabilities in relation to violence, nor does it set out disability-specific accommodations/accessibility measures for survivors with disabilities.",
+      "coverage": null,
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences define terms and set out general domestic-violence prohibitions, protection orders, services, and non-discrimination. None of the candidate sentences explicitly identify women heads of household or female-headed households, nor do they link any measures to that group in relation to violence against women/domestic violence.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences provide general domestic-violence measures and a general non-discrimination clause, but they do not identify women from minority, marginalised, rural/remote/isolated, or underserved groups, nor do they set out targeted measures or barrier-reduction requirements for such groups in relation to violence against women/domestic violence.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -945,16 +983,77 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, the framework addresses domestic violence generally and includes a general non-discrimination provision, but it does not mention Indigenous women, Indigenous peoples, or Indigenous communities, and does not connect any Indigenous group to violence or protection from violence.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only relevant reference is a general non-discrimination provision listing “migrant status” and “refugee status,” but the coding rules prohibit inferring coverage from general non-discrimination alone. The candidate sentences do not specifically address violence against or protection of refugee/asylum-seeking/displaced/migrant women, nor do they establish targeted measures or address status-related barriers in the context of VAW/domestic violence.",
+      "coverage": null,
+      "confidence": 0.78,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.78
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence generally (including definitions and protection-order mechanisms) but do not mention domestic workers/household workers or provide any domestic-worker-specific protections or measures linking domestic work to violence, abuse, harassment, exploitation, or related protections.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
   "split_dimensions": {
-    "01_scope_of_violence.txt": 2
+    "01_scope_of_violence.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
     "sentence_aligned": 19,
     "resolved": 19,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:39:37.362261+00:00"
   }
 }

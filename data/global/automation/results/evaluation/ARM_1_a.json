@@ -1,7 +1,7 @@
 {
   "policy_file": "ARM_1_a.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T13:47:16.816370+00:00",
+  "evaluated_at": "2026-12-10T02:46:35.036355+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -861,15 +861,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited provisions mention financing from founders, the state budget, and other sources not prohibited by law, and discuss local self-government bodies as potential founders of shelters, but they do not explicitly identify a local government budget as a funding source.",
+      "rationale": "The provided sentences are from a domestic violence law focused on family/domestic settings (protection measures, shelters, support centers, police powers). None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency/conflict-specific protection measures for women.",
       "coverage": null,
-      "confidence": 0.72,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.72
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -880,36 +880,34 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "1. The financing of support centers and shelters is carried out at the expense of the funds of their founders, in cases established by this Law and the legislation of the Republic of Armenia from the state budget, as well as from other sources of financing not prohibited by law.\nThe funds of the account are formed from state budget allocations, donations from physical and legal persons and funds received from other sources not prohibited by law;",
-      "rationale": "The text explicitly states that financing may come from the state budget and that an assistance account is formed from state budget allocations, which constitutes national government budget funding.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the candidate sentences, the law refers generally to persons subjected to domestic violence and includes a general non-discrimination principle, but it does not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor does it provide any specific violence-related protections for such groups as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.94
       },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "1. Աջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին:\n\n8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference state/local bodies, public organizations, donations from physical and legal persons, and other sources not prohibited by law, but do not explicitly mention any international organizations, donors, foreign governments, UN agencies, or international assistance/cooperation.",
+      "rationale": "The candidate sentences address domestic violence in the family and related protection/support mechanisms. They do not identify women workers or address workplace/employment-related violence or assign duties to employers/labour authorities regarding violence against women workers.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -920,36 +918,131 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "1. The financing of support centers and shelters is carried out at the expense of the funds of their founders, in cases established by this Law and the legislation of the Republic of Armenia from the state budget, as well as from other sources of financing not prohibited by law.\nThe funds of the account are formed from state budget allocations, donations from physical and legal persons and funds received from other sources not prohibited by law;",
-      "rationale": "The policy explicitly allows financing from \"other sources of financing not prohibited by law\" and includes donations and other non-prohibited sources for the support account, which qualifies as other legal sources beyond government budgets.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes references to minors/children and to elderly or disabled persons (e.g., definitions of persons under care; special rules for minors/incapacitated persons), but it does not specifically identify young/adolescent women or older/elderly women as groups needing protection in relation to violence, as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
         "verbalized": 0.78
       },
-      "evidence_verified": true,
-      "evidence_original": "1. Աջակցության կենտրոնների և ապաստարանների ֆինանսավորումն իրականացվում է դրանց հիմնադիրների միջոցների, սույն օրենքով և Հայաստանի Հանրապետության օրենսդրությամբ սահմանված դեպքերում պետական բյուջեի, ինչպես նաև օրենքով չարգելված ֆինանսավորման այլ աղբյուրների հաշվին:\n\n8) ընտանիքում բռնության ենթարկվածներին ժամանակավոր աջակցություն ցուցաբերելու նպատակով բացում է ընտանիքում բռնության ենթարկվածների աջակցության հաշվեհամար և տնօրինում այն՝ կառավարության սահմանած կարգով: Հաշվեհամարի միջոցները ձևավորվում են պետական բյուջեի հատկացումներից, ֆիզիկական և իրավաբանական անձանց նվիրատվություններից և օրենքով չարգելված այլ աղբյուրներից ստացվող միջոցներից.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited provisions mention the state budget and other non-prohibited sources, but do not explicitly identify a provincial government budget as a funding source.",
-      "coverage": null,
-      "confidence": 0.85,
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "1) informs persons who have applied to the support center in a language understandable to them, and in the case of persons with disabilities in a manner accessible to them, about their rights, available services and protection measures provided by law and the procedure for using them.",
+      "rationale": "The Support Center is required to inform applicants about rights/services in an accessible manner for persons with disabilities, which is an accommodation directly tied to accessing domestic-violence protection measures and services. This meets the rule on requiring accessible procedures/communication for persons with disabilities experiencing violence (even though it is not framed specifically as women with disabilities).",
+      "coverage": "Substantive",
+      "confidence": 0.67,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.67
+      },
+      "coverage_confidence": 0.62,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.62
+      },
+      "evidence_verified": true,
+      "evidence_original": "1) աջակցության կենտրոն դիմած անձանց նրանց համար հասկանալի լեզվով, իսկ հաշմանդամություն ունեցող անձանց դեպքում նրանց համար մատչելի եղանակով տեղեկացնում է նրանց իրավունքների, հասանելի ծառայությունների և օրենքով նախատեսված պաշտպանության միջոցների և դրանցից օգտվելու կարգի մասին.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor do they provide violence-related measures targeted to that group.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify minority, marginalised, rural/remote, isolated, underserved, linguistic, or similar groups of women, nor do they establish targeted measures to overcome barriers for such groups in accessing VAW/domestic-violence services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no mention of Indigenous women, Indigenous peoples/communities, or culturally specific measures in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or any violence-related protections or service-access measures tied to such statuses.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention domestic workers/household workers or provide any employment/household-work-specific protections from violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -959,11 +1052,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 25,
-    "resolved": 25,
+    "sentence_aligned": 24,
+    "resolved": 24,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:46:35.036355+00:00"
   }
 }

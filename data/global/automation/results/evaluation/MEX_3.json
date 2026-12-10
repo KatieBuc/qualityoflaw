@@ -1,7 +1,7 @@
 {
   "policy_file": "MEX_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T16:28:42.083522+00:00",
+  "evaluated_at": "2026-12-10T03:47:04.995044+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -879,36 +879,34 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "Public Administration of the Government of the Federal District, responsible for compliance with the purpose of this Law, must require as priorities, in their Annual Operating Budget, the line items and resources necessary for its compliance.",
-      "rationale": "The policy explicitly requires agencies of the Government of the Federal District to prioritize needed line items and resources in their Annual Operating Budget for compliance with the law, which constitutes a local (subnational/city) government budget source.",
-      "coverage": "Substantive",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address protection measures and services for women and girls experiencing violence generally (e.g., urgent protection orders, shelters, health services), but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a specific group requiring tailored protection in those contexts.",
+      "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
       },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.85
-      },
-      "evidence_verified": true,
-      "evidence_original": "Administración Pública del Gobierno del Distrito Federal, encargadas del cumplimiento del objeto de la presente Ley, deberán requerir como prioritarios, en su Presupuesto Operativo Anual, las partidas y recursos necesarios para su cumplimiento.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The cited sentences discuss budgeting within the Government of the Federal District (annual operating budget and expenditure budget project for the Federal District) rather than funding from the national/federal government budget.",
+      "rationale": "The candidate text mentions “sexual orientation” within a definition of discrimination and vulnerability, but it does not explicitly identify lesbian, bisexual, transgender, queer, or gender-diverse persons as protected groups in relation to violence or VAW services, nor does it provide specific VAW measures for them.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.78
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -919,34 +917,78 @@
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences mention international assistance, donors, UN agencies, foreign governments, or other international funding/support mechanisms; references are to domestic institutions and budgets only.",
-      "coverage": null,
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "Labor Violence: That which occurs when there is a refusal to hire the victim or to respect their permanence or general working conditions; the disqualification of work performed, threats, intimidation, humiliations, exploitation and all types of discrimination based on gender;\nFoster a work environment free from discrimination, risks and workplace violence, as well as establish conditions, mechanisms and bodies to detect, address and eradicate sexual harassment in the workplace;\nProvide legal accompaniment to women victims of violence in the workplace; and",
+      "rationale": "The text explicitly defines labor violence against women and assigns responsibilities to authorities to foster workplaces free of workplace violence and to address/eradicate sexual harassment, including providing legal accompaniment to women victims of violence in the workplace.",
+      "coverage": "Substantive",
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Violencia Laboral: Es aquella que ocurre cuando se presenta la negativa a contratar a la víctima o a respetar su permanencia o condiciones generales de trabajo; la descalificación del trabajo realizado, las amenazas, la intimidación, las humillaciones, la explotación y todo tipo de discriminación por condición de género;\n\nFomentar un ambiente laboral libre de discriminación, riesgos y violencia laboral, así como establecer condiciones, mecanismos e instancias para detectar, atender y erradicar el hostigamiento sexual en el lugar de trabajo;\n\nBrindar acompañamiento jurídico a las mujeres víctimas de violencia en el ámbito laboral; y",
+      "evidence_original_aligned": true
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences refer to Federal District budgeting requirements and a domestic Crime Victim Support Fund, but do not identify any distinct 'other legal sources' of funding (e.g., earmarked fees, fines, levies, dedicated revenue streams) as a budget source.",
-      "coverage": null,
-      "confidence": 0.6,
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "When the woman victim is a minor, such care shall be provided by personnel specialized in the treatment of minors.",
+      "rationale": "The text provides an age-specific provision for women victims who are minors, requiring specialized personnel for their care in cases of crimes against sexual freedom/psychosexual development, which is a differentiated protection measure based on age in the context of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.8,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.6
+        "verbalized": 0.8
+      },
+      "coverage_confidence": 0.75,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.75
+      },
+      "evidence_verified": true,
+      "evidence_original": "Cuando la mujer víctima sea menor de edad, dicha atención será proporcionada por personal especializado en el tratamiento de menores.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "allow pregnant women, women with disabilities, elderly women or women affected by any other condition of vulnerability, the establishment of concrete and mandatory actions so that they may enjoy the following facilities, shall be considered as special prevention measures:",
+      "rationale": "The text explicitly identifies women with disabilities as a group for whom special prevention measures must establish concrete and mandatory actions to ensure preferential and prompt attention when accessing procedures/services, linking disability status to VAW-related prevention/access measures.",
+      "coverage": "Substantive",
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": 0.82,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.82
+      },
+      "evidence_verified": true,
+      "evidence_original": "permitan a las mujeres embarazadas, con discapacidad, de la tercera edad o afectadas por cualquiera otra condición de vulnerabilidad, el establecimiento de acciones concretas y obligatorias para que gocen de las siguientes facilidades:",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly mention women heads of household or female-headed households, nor do they provide VAW-related measures specifically targeted to that group.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -955,17 +997,78 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The cited sentences describe budgeting by the Government of the Federal District and its agencies; they do not specify a provincial/state-level government budget source distinct from the Federal District’s own budget framework.",
-      "coverage": null,
-      "confidence": 0.65,
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "Yes",
+      "evidence": "To receive information in their language or mother tongue about their rights and the progress of judicial and administrative proceedings;",
+      "rationale": "The text includes a right for women victims to receive information in their language or mother tongue about their rights and proceedings, which addresses linguistic barriers to accessing justice/services and thus targets an underserved/minority-language group in the VAW context.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.65
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Recibir información en su idioma o lengua materna sobre sus derechos y el progreso de los trámites judiciales y administrativos;",
+      "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text references receiving information in one’s language or mother tongue, it does not explicitly identify Indigenous women/communities or Indigenous peoples as such, nor does it provide Indigenous-specific VAW measures.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "Yes",
+      "evidence": "Women in vulnerable condition: Those in greater situation of risk of being victims of violence in attention to their race, ethnic origin, age, disability, social, economic, health condition, pregnancy, language, idiom, religion, opinions, sexual orientation, marital status; when they have the status of migrant, refugee, displaced or deprived of liberty by judicial order; be a victim of human trafficking, sex tourism, prostitution, pornography, deprivation of liberty or any other condition that nullifies or impairs their right to a life free from violence;",
+      "rationale": "The definition of “women in vulnerable condition” explicitly includes women who have the status of migrant, refugee, or displaced, and frames them as at greater risk of being victims of violence, thereby linking these statuses to VAW vulnerability/protection scope.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "Mujeres en condición de vulnerabilidad: Aquellas en mayor situación de riesgo de ser víctimas de violencia en atención a su raza, origen étnico, edad, discapacidad, condición social, económica, de salud, embarazo, lengua, idioma, religión, opiniones, orientación sexual, estado civil; cuando tengan la calidad de migrante, refugiada, desplazada o privadas de la libertad por mandato judicial; sea víctima de trata de personas, turismo sexual, prostitución, pornografía, privación de la libertad o cualquier otra condición que anule o menoscabe su derecho a una vida libre de violencia;",
+      "evidence_original_aligned": true
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address labor violence and workplace harassment generally, but do not explicitly identify domestic workers/household workers as a specific group or provide domestic-work-specific VAW protections or employer responsibilities in household employment settings.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -975,11 +1078,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 33,
-    "resolved": 33,
+    "sentence_aligned": 37,
+    "resolved": 37,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:47:04.995044+00:00"
   }
 }

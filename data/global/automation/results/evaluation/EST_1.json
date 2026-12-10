@@ -1,7 +1,7 @@
 {
   "policy_file": "EST_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T14:13:16.414862+00:00",
+  "evaluated_at": "2026-12-10T03:00:11.921638+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -819,10 +819,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences describe obligations and roles of state and local government institutions in promoting gender equality, but do not mention any funding mechanism, budget allocation, or local government budget as a source of financing.",
+      "rationale": "The cited provisions are from a general Gender Equality Act addressing sex-based discrimination, promotion of gender equality, and workplace harassment. None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out emergency-context protection or assistance measures for women.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -838,10 +838,50 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences reference national-level institutions (ministries, Government of the Republic) and their tasks, but contain no explicit mention of national government budget funding or budgetary allocations as a financing source.",
+      "rationale": "The candidate sentences prohibit discrimination on the basis of sex and define sexual and gender-based harassment, but they do not explicitly reference lesbian, bisexual, transgender, queer, or other gender-diverse persons (or equivalent terms) as protected groups, nor do they provide specific protection measures for them in relation to violence.",
+      "coverage": null,
+      "confidence": 0.92,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.92
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "5) harasses a person on the basis of their sex or sexually or fails to fulfil the obligation provided in § 11 subsection 1 point 4 of this Act.\nThe employer is liable for failure to fulfil the duty of care if they knew or should have known about the occurrence of sex-based or sexual harassment and did not apply the necessary measures to stop the harassment;\n4) ensure that the employee is protected from sex-based and sexual harassment in the working environment;",
+      "rationale": "The text includes operative workplace provisions addressing sex-based and sexual harassment and assigns employers a duty to protect employees from such harassment, including employer liability for failing to stop it. This constitutes a specific employment/workplace protection measure connected to harassment (a form of violence) affecting women workers (and workers generally) in the working environment.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.72
+      },
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "5) ahistab isikut tema soo tõttu või seksuaalselt või jätab täitmata käesoleva seaduse § 11 lõike 1 punktis 4 sätestatud kohustuse.\n\nTööandja vastutab hoolitsuskohustuse täitmata jätmise eest juhul, kui ta teadis või oleks pidanud teadma soolise või seksuaalse ahistamise aset leidmisest ning ei rakendanud vajalikke meetmeid, et ahistamist lõpetada;\n\n4) hoolitsema, et töötaja on töökeskkonnas kaitstud soolise ja seksuaalse ahistamise eest;",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no age-specific references (adolescent, young, older, elderly) and no differentiated violence/harassment protections or services based on age. They address sex-based discrimination and harassment generally, not age-specific needs in relation to violence.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -855,17 +895,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The only international references in the candidate sentences are citations to EU directives in implementing provisions, which indicate legal background but do not describe international assistance, donor support, funding, or international organizational involvement in implementation or services.",
+      "rationale": "The candidate sentences do not mention disability, women/girls with disabilities, or any accessibility/accommodation measures for victims/survivors with disabilities in relation to violence or services. The provisions are general sex discrimination and workplace harassment rules.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.93
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -874,12 +914,88 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not identify any non-governmental or alternative legal funding sources (e.g., earmarked funds, levies, fines, private sector contributions) as budget/funding mechanisms; they focus on institutional roles, procedures, and legal references.",
+      "rationale": "There is no mention of women heads of household or female-headed households, nor any linkage of such a group to violence against women or to targeted protection/support measures.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify minority, marginalised, rural/remote, isolated, underserved, linguistic/cultural groups, nor do they establish targeted measures or barrier-reduction provisions for such groups in relation to violence against women.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no references to Indigenous women, Indigenous peoples/communities, or culturally specific measures connected to violence or protection from violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or any measures addressing violence against such women or barriers related to immigration/displacement status.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address discrimination and harassment in working life generally but do not explicitly identify domestic workers/household workers or provide domestic-work-specific protections or responsibilities related to violence, abuse, harassment, or exploitation.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -892,32 +1008,16 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not mention provincial-level budgets or any subnational/provincial budget financing; they only refer generally to state and local government institutions’ obligations without funding provisions.",
-      "coverage": null,
-      "confidence": 0.92,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.92
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 2,
-    "resolved": 2,
+    "sentence_aligned": 3,
+    "resolved": 3,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:00:11.921638+00:00"
   }
 }

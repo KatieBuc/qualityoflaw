@@ -1,7 +1,7 @@
 {
   "policy_file": "CAF_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T13:26:01.218082+00:00",
+  "evaluated_at": "2026-12-10T02:57:03.870154+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -837,15 +837,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the candidate sentences mention funding or budget sources from local government budgets. The passages focus on legal provisions, penalties, procedural measures, and Official Journal subscription/advertising rates, which are not local government budget allocations for VAW measures.",
+      "rationale": "The cited provisions address violence against women generally (e.g., assault, rape, FGM, judicial/social worker interventions, emergency medical care) and some specific situations like pregnancy/nursing or widowhood, but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they require incorporation of women’s needs into emergency/disaster/conflict response mechanisms.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -856,15 +856,15 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not reference national government budget funding or allocations for women’s protection/VAW measures. They contain legal definitions, penalties, procedural provisions, and Official Journal subscription/advertising information, none of which constitute national budget sourcing.",
+      "rationale": "None of the candidate sentences explicitly identify lesbian, bisexual, transgender, queer, or other gender-diverse persons as protected groups in relation to violence or access to services. A provision referencing an “act against nature…with an individual of the same sex” is framed as an offense/public indecency rather than protection from violence for LBTQ+ persons, and does not meet the criterion’s requirement of explicit protective inclusion.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.88,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -875,10 +875,10 @@
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "No candidate sentence mentions international assistance, donors, UN agencies, foreign governments, development partners, or any international cooperation/support related to women’s protection or implementation. References are limited to domestic actors (judge, social worker, public authorities, NGOs) without an international component.",
+      "rationale": "The candidate sentences contain no explicit reference to women workers, workplaces, employers, labour authorities, or employment-linked violence/harassment protections. The provisions concern violence against women generally and other contexts (e.g., widowhood), not workplace-related violence against women workers.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -894,15 +894,15 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not identify any funding/budget sources from other legal sources (e.g., earmarked funds, special levies, trust funds, or other legally established financing mechanisms). The only monetary figures shown are fines/penalties and Official Journal subscription/advertising rates, which are not framed as funding sources for VAW measures.",
+      "rationale": "While the text mentions minors (e.g., incitement of minors to debauchery; offenses committed against a minor under fourteen), it does not specifically identify adolescent/young women or older/elderly women as groups needing specific protection in relation to violence, nor does it establish age-differentiated VAW services/procedures for young or elderly women as such.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.75,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.75
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -913,15 +913,112 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "None of the candidate sentences mention provincial government budgets or provincial-level funding sources for women’s protection/VAW measures. The text provided is legal/procedural and includes penalties and Official Journal pricing, not provincial budget provisions.",
-      "coverage": null,
-      "confidence": 0.93,
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "fixed term, whoever commits the crime of rape on a particularly vulnerable woman by reason of a state of pregnancy, illness, Art. 27 : The penalty shall be imprisonment of 3 infirmity or physical or mental disability, or on a to 5 years and a fine of 500,000 to 3,000,000 minor under fourteen years of age, or under CFA francs, in the case where: threat of a weapon, or by two or more perpetrators or accomplices, or by a legitimate, natural or adoptive - the offense was committed against a minor; ascendant of the victim or by a person who - the offense was accompanied by coercion, abused the authority conferred by their functions.",
+      "rationale": "The cited rape provision explicitly treats disability as a basis for heightened vulnerability (“physical or mental disability”) in connection with sexual violence against a woman, indicating specific legal attention to women with disabilities in the context of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "temps, quiconque aura commis le crime de viol sur une femme particulièrement vulnérable en raison d’un état de grossesse, d’une maladie, Art. 27 : La peine sera d’un emprisonnement de 3 d’une infirmité ou d’une déficience physique ou à 5 ans et d’une amende de 500.000 à 3.000.000 mentale, soit sur une mineure de moins de francs CFA, dans le cas où : quatorze ans, soit sous la menace d’une arme, soit par deux ou plusieurs auteurs ou complices, soit - le délit a été commis à l’égard d’une mineure ; par un ascendant légitime, naturel ou adoptif de la - le délit a été accompagné de contrainte, victime ou par une personne qui a abusé de d’abus d’autorité ou de dol ; l’autorité que lui confèrent ses fonctions.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor do they provide VAW-related protections or assistance targeted to that group.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify women from minority, marginalised, rural/remote, isolated, or underserved groups, and do not include targeted measures to address barriers (geographic, linguistic, cultural) to VAW services or justice for such groups.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no explicit mention of Indigenous women, Indigenous peoples/communities, or culturally appropriate/community-specific VAW measures in the candidate sentences.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, internally displaced persons, migrants, or displaced women, nor do they address VAW protections or service barriers linked to immigration/refugee/displacement status.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly refer to domestic workers/household workers or provide violence/abuse/harassment protections linked to domestic work or employer responsibilities in domestic work settings.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -931,11 +1028,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 11,
-    "resolved": 11,
+    "sentence_aligned": 12,
+    "resolved": 12,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T02:57:03.870154+00:00"
   }
 }

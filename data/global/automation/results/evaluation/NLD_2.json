@@ -1,7 +1,7 @@
 {
   "policy_file": "NLD_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T18:04:11.466324+00:00",
+  "evaluated_at": "2026-12-10T03:59:02.440818+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -841,88 +841,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss client contributions, municipal collection/administration (e.g., CAK collecting contributions for the municipality), and municipal recourse for costs, but they do not explicitly identify a local/municipal government budget as a funding or budget source.",
-      "coverage": null,
-      "confidence": 0.74,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.74
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences mention ministerial rules and oversight (e.g., rules laid down by ministers) and administrative arrangements (e.g., Social Insurance Bank tasks), but do not explicitly state that national government budget funds the measures or is a budget source.",
-      "coverage": null,
-      "confidence": 0.72,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.72
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences include references to EU law/Directive 2004/38/EC and foreign nationals, but they do not indicate any international funding, donor support, international assistance, or international organizational participation in implementing or financing women’s protection/VAW measures.",
-      "coverage": null,
-      "confidence": 0.83,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.83
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": ", a municipality has recourse for the costs incurred under this Act against the person who is obliged under civil law to pay damages to the client in connection with the event that gave rise to the provision of a customised provision or a personal budget.",
-      "rationale": "The policy provides for cost recovery/recourse by the municipality against a civil-law liable party for costs incurred under the Act, which constitutes an explicit non-budget funding/source mechanism grounded in civil liability (i.e., another legal source).",
-      "coverage": "Substantive",
-      "confidence": 0.86,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.86
-      },
-      "coverage_confidence": 0.78,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.78
-      },
-      "evidence_verified": true,
-      "evidence_original": ", heeft een gemeente voor de krachtens deze wet gemaakte kosten verhaal op degene, die jegens de cliënt naar burgerlijk recht tot schadevergoeding is verplicht in verband met het feit dat aanleiding heeft gegeven tot het verstrekken van een maatwerkvoorziening of een persoonsgebonden budget.",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences do not mention provinces or provincial budgets as a funding/budget source; they focus on municipal executive actions, personal budgets, and other administrative provisions.",
+      "rationale": "The provided sentences include definitions and provisions related to domestic violence, child abuse, shelter, and references to “calamities” in the context of service quality incidents and data processing. None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a group requiring specific protection or assistance, nor do they set out emergency/conflict-specific VAW measures for women.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -935,13 +857,187 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, or link any protection/service provisions to sexual orientation or gender identity/expression in relation to violence.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence/child abuse reporting and social support, and include one provision about recourse where “If the client is employed…” but this concerns liability/recourse conditions and does not identify women workers or address workplace violence/harassment against women. There is no explicit connection to women workers as a protected group in relation to violence.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While some sentences refer to “young persons” and age thresholds (e.g., under 12/16) in the context of data access and complaints, they do not specifically identify young/adolescent/older women as groups requiring protection from violence, nor provide age-specific VAW measures for women. References are to children/young persons generally, not women in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.85
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences mention accessibility for “people with a disability” and support for persons with disabilities, and separately mention preventing/combating domestic violence. However, they do not explicitly connect women or girls with disabilities to violence against women or to VAW-specific protection/support measures, as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences discuss household/spouse definitions and general domestic violence/child abuse mechanisms, but do not identify women heads of household or female-headed households, nor link such a group to VAW-related protection, assistance, or recovery measures.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify women from minority, marginalised, rural/remote, isolated, or underserved groups, nor do they establish targeted VAW measures or barrier-reduction measures for such groups. References to foreign nationals relate to eligibility for shelter but do not specify minority/isolated groups of women in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention Indigenous women, Indigenous peoples, or Indigenous communities, or provide any culturally/community-specific VAW measures.",
+      "coverage": null,
+      "confidence": 0.98,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.98
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences reference “a foreign national” and exceptions for shelter connected to domestic violence, and mention amendments to asylum reception legislation, but they do not explicitly identify refugee/asylum-seeking/migrant women as a group requiring specific protection from violence, nor provide VAW measures specifically for such women (as opposed to foreign nationals generally).",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention domestic workers/household workers or provide protections addressing violence/abuse/harassment/exploitation of women in domestic work.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 14,
-    "resolved": 14,
+    "sentence_aligned": 13,
+    "resolved": 13,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:59:02.440818+00:00"
   }
 }

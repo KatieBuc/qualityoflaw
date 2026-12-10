@@ -1,7 +1,7 @@
 {
   "policy_file": "GAB_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-26T14:29:54.235527+00:00",
+  "evaluated_at": "2026-12-10T03:37:23.046760+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -833,10 +833,10 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "None of the provided sentences mention funding or budget sources, let alone a local government budget. The excerpts focus on constitutional review, definitions, procedures, and criminal sanctions.",
+      "rationale": "The cited provisions define violence against women generally and set out procedures/sanctions (e.g., protection orders, rape penalties), but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they require emergency-response mechanisms to incorporate women’s specific protection needs.",
       "coverage": null,
       "confidence": 0.93,
       "confidence_source": "verbalized",
@@ -852,15 +852,15 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences do not reference any funding or budget source from the national government (or any other entity). They address legal definitions, procedures, and constitutional conformity, not financing.",
+      "rationale": "The candidate sentences address women (defined as female sex), violence against women generally, and related procedures/definitions, but do not explicitly mention lesbian, bisexual, transgender, queer, gender-diverse persons, sexual orientation, gender identity, or gender expression in relation to violence or protection.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -871,29 +871,52 @@
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "No sentence explicitly mentions international assistance, donors, UN agencies, foreign governments, development partners, or any international funding/support related to VAW measures. The text is domestic legal/constitutional material only.",
-      "coverage": null,
-      "confidence": 0.92,
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "The provisions of paragraph 3 of Article 28 of Law No. 006/2021 on the elimination of violence against women are consistent with the Constitution subject to reformulating them as follows: \"The salaried person or public official who is a victim of violence committed either by the employer or within the company may benefit, if his or her physical or psychological condition justifies the absences referred to in paragraph 1 above, and after favorable opinion from the occupational physician, from daily allowances for incapacity for work under the conditions and procedures established by regulation.\"",
+      "rationale": "The cited text includes an operative provision addressing a “salaried person or public official” who is a victim of violence and provides an employment-related support measure (daily allowances for incapacity for work), explicitly linking victimization by violence to workplace/employment status and benefits.",
+      "coverage": "Substantive",
+      "confidence": 0.72,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.72
       },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
+      "coverage_confidence": 0.66,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.66
+      },
+      "evidence_verified": true,
+      "evidence_original": "Les dispositions de l'alinéa 3 de l'article 28 de la loi n°006/2021 portant éliminations des violences faites aux femmes sont conformes à la Constitution sous réserve de les reformuler ainsi qu'il suit : « La personne salariée ou l'agent public victime des violences, commises soit par l'employeur, soit au sein de l'entreprise, peut bénéficier, si son état physique ou psychologique justifie les absences visées à l'alinéa 1er ci-dessus, et après avis conforme du médecin du travail, d'indemnités journalières pour incapacité de travail dans les conditions et modalités fixées par voie réglementaire. »",
+      "evidence_original_aligned": true
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "\"Article 20: The application for a protection order may be made by the victim herself or her representative, the Public Prosecutor or the child protection delegate if the victim is a minor.\nIf the victim is a minor under fifteen years of age, the absence of consent is always presumed.",
+      "rationale": "The candidate sentences include age-specific references in the context of violence/protection: protection-order applications involving a minor victim, and a rape provision that specifies a rule for victims who are minors under fifteen. These are differentiated protections/procedures based on age in the context of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.78,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.78
+      },
+      "evidence_verified": true,
+      "evidence_original": "« Article 20 : La demande d'ordonnance de protection peut être faite par la victime elle-même ou son mandataire, le Ministère public ou le délégué à la protection de l'enfance si la victime est un mineur.\n\nSi la victime est une personne mineure de quinze ans, l'absence de consentement est toujours présumée.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences do not identify any funding/budget sources from other legal sources (e.g., earmarked funds, fines as funding streams, special funds, levies, or other non-budget legal financing mechanisms). They discuss legal provisions and sanctions but not as a funding source for VAW measures.",
+      "rationale": "Although one sentence mentions “permanent disability” as an aggravated outcome of rape, the candidate sentences do not identify women with disabilities as a protected group, nor do they provide disability-specific accommodations or accessible VAW services/procedures. The disability reference is about injury severity, not disability status of victims as a group requiring specific protection.",
       "coverage": null,
       "confidence": 0.86,
       "confidence_source": "verbalized",
@@ -907,17 +930,93 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "There is no mention of provincial government budgets or any subnational/provincial financing mechanism in the candidate sentences; the excerpts concern legal definitions, procedures, and constitutional review outcomes.",
+      "rationale": "The candidate sentences contain general definitions and procedures on violence against women and protection orders, but do not mention women heads of household or female-headed households, nor provide any VAW-related measures targeted to that group.",
       "coverage": null,
-      "confidence": 0.93,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.93
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify minority, marginalized, rural, remote, isolated, or underserved women (or equivalent groups) in relation to violence against women, nor do they include targeted measures to address barriers to access for such groups.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention Indigenous women, Indigenous peoples/communities, or any equivalent group, and do not provide culturally specific or community-specific VAW protections.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, migrants, displaced persons, or displacement status in relation to violence against women or access to protection/services.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention domestic workers/household workers or women employed in domestic work, nor do they set out any VAW-related protections or responsibilities specific to domestic work contexts.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -927,11 +1026,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 9,
-    "resolved": 9,
+    "sentence_aligned": 11,
+    "resolved": 11,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:37:23.046760+00:00"
   }
 }

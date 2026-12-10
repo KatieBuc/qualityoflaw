@@ -1,7 +1,7 @@
 {
   "policy_file": "VEN_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T17:38:59.390023+00:00",
+  "evaluated_at": "2026-12-10T05:22:34.372095+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -885,10 +885,29 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address protection and services for women victims of gender-based violence generally (including emergency services and special vulnerability), and mention border/difficult-access areas, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement as a specific group requiring tailored protection or assistance in those contexts.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.2": {
+      "id": "7.2",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "Yes",
-      "evidence": "In projects for employment training and entrepreneurship, each state and municipality, such services shall be created, charged to the according to the physical and psychological conditions in which annual budget.",
-      "rationale": "The candidate sentences explicitly state that, in each state and municipality, services shall be created and charged to the annual budget, indicating local/municipal budget funding for VAW-related services.",
+      "evidence": "In the application of this Law, it is mandatory for the citizenship, language, creed, ideology, political or philosophical affiliation, organs of the justice system and the other organs and entities of the marital status, type of occupation, degree of education, disability, State to apply the following approaches: pregnancy, place of birth, socioeconomic condition, migratory status, health status, physical difference, sexual orientation,\n1. Gender approach.\ngender identity or gender expression, as well as any other\n11. Executing it by reason of the actual or presumed membership of the currency of greatest value, published by the Central Bank of victim in a particular ethnic group, phenotypic features, Venezuela, by the court having jurisdiction over sexual orientation, gender identity, gender expression or the case, without prejudice to the civil and administrative actions that for any other discriminatory reason.",
+      "rationale": "The text explicitly references sexual orientation, gender identity, and gender expression within operative provisions on applying the law and as an aggravating circumstance when crimes are committed based on the victim’s actual or presumed membership related to sexual orientation/gender identity/gender expression, thereby specifically addressing protection in relation to violence affecting these groups.",
       "coverage": "Substantive",
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -901,36 +920,78 @@
         "verbalized": 0.78
       },
       "evidence_verified": true,
-      "evidence_original": "En proyectos de capacitación para el empleo y emprendimiento, cada estado y municipio se crearán dichos servicios, con cargo al según lo permitan las condiciones físicas y psicológicas en las presupuesto anual.",
-      "evidence_original_aligned": true
-    },
-    "7.2": {
-      "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "The National Executive shall include in the annual budget laws, beginning the year immediately following the enactment of this Law, the resources necessary for the operation of the bodies, entities and programs provided for herein.",
-      "rationale": "The text explicitly requires the National Executive to include necessary resources in annual budget laws for operation of bodies, entities, and programs under the law, which is a national government budget commitment.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.95
-      },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.85
-      },
-      "evidence_verified": true,
-      "evidence_original": "El Ejecutivo Nacional incluirá en las leyes de presupuesto anuales, a partir del año inmediatamente siguiente a la sanción de esta Ley, los recursos necesarios para el funcionamiento de los órganos, entidades y programas aquí previstos.",
+      "evidence_original": "En la aplicación de esta Ley es obligatorio para los ciudadanía, idioma, credo, ideología, filiación política o filosófica, órganos del sistema de justicia y los demás órganos y entes del estado civil, tipo de ocupación, grado de educación, discapacidad, Estado aplicar los siguientes enfoques: gestación, lugar de nacimiento, condición socioeconómica, condición migratoria, estado de salud, diferencia física, orientación sexual,\n\n1. Enfoque de género.\n\nidentidad de género o expresión de género, así como cualquier otra\n\n11. Ejecutarlo por motivo de la pertenencia, real o presunta, de la moneda de mayor valor, publicado por el Banco Central de víctima a determinado grupo étnico, rasgos fenotípicos, Venezuela, por el tribunal a quien corresponda el conocimiento de la orientación sexual, identidad de género, expresión de género o causa, sin perjuicio de las acciones civiles y administrativas a que por cualquier otro motivo discriminatorio.",
       "evidence_original_aligned": true
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
+      "included": "Yes",
+      "evidence": "11. Labor violence: Is all discrimination, threat, harassment and and in the private sphere.\nstalking toward women based on gender in the\n4. Physical violence: All action or omission that directly or workplaces, public or private, that obstruct their indirectly is directed at causing harm or access to employment, promotion or stability therein or physical suffering to the woman, such as internal or generate a hostile work environment, such as requiring requirements external injuries, wounds, hematomas, burns, pushing or regarding marital status, age, physical appearance or good any other mistreatment that affects her physical integrity.\nFemale workers or public servants who are victims of\nphysical harm or suffering to a woman, bruises, slaps, violence based on gender shall have the right, under the terms pushes or injuries of a minor, very minor or less serious nature, shall provided in the respective laws, to the reduction or reorganization be punished with imprisonment of one to two years.",
+      "rationale": "The law defines labor/workplace violence against women and provides employment-related protections for female workers/public servants who are victims of gender-based violence (e.g., work-time reorganization and related measures), directly linking women’s employment to violence and protection mechanisms.",
+      "coverage": "Substantive",
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": 0.9,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.9
+      },
+      "evidence_verified": true,
+      "evidence_original": "11. Violencia laboral: Es toda discriminación, amenaza, acoso y público como en el privado.\n\nhostigamiento hacia la mujer por razones de género en los\n\n4. Violencia física: Toda acción u omisión que directa o centros de trabajo, públicos o privados, que obstaculicen su indirectamente está dirigida a ocasionar un daño o acceso al empleo, ascenso o estabilidad en el mismo o sufrimiento físico a la mujer, tales como lesiones internas o generen un medio de trabajo hostil, tales como exigir requisitos externas, heridas, hematomas, quemaduras, empujones o sobre el estado civil, la edad, la apariencia física o buena cualquier otro maltrato que afecte su integridad física, presencia, o la solicitud de resultados de exámenes de\n\nLas trabajadoras o servidoras públicas víctimas de\n\ndaño o sufrimiento físico a una mujer, hematomas, cachetadas, violencia por razones de género tendrán derecho, en los términos empujones o lesiones de carácter leve, levísimo o menos grave, será previstos en las leyes respectivas, a la reducción o a la reordenación sancionado con prisión de uno a dos años.",
+      "evidence_original_aligned": true
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "Yes",
+      "evidence": "Against a vulnerable woman, by reason of her age or in any case under thirteen years of age.",
+      "rationale": "The law provides an age-specific provision by defining/penalizing a sexual act against a vulnerable woman by reason of age (including under thirteen), which explicitly links age to vulnerability and protection in the context of violence.",
+      "coverage": "Substantive",
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": 0.72,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.72
+      },
+      "evidence_verified": true,
+      "evidence_original": "En perjuicio de mujer vulnerable, en razón de su edad o en todo caso con edad inferior a trece años.",
+      "evidence_original_aligned": true
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "Yes",
+      "evidence": "In the application of this Law, it is mandatory for the citizenship, language, creed, ideology, political or philosophical affiliation, organs of the justice system and the other organs and entities of the marital status, type of occupation, degree of education, disability, State to apply the following approaches: pregnancy, place of birth, socioeconomic condition, migratory status, health status, physical difference, sexual orientation,\n1. Gender approach.\ngender identity or gender expression, as well as any other\nIf the assaulted women have an shall be free, of quality, permanent, urgent, officially recognized disability that prevents or specialized and professionally multidisciplinary and shall be hinders their access to employment, they shall receive special financed by the State.",
+      "rationale": "The law explicitly references disability in the application of the law and includes measures to ensure information is accessible through multiple modalities (including alternative/augmentative systems), and it specifically mentions women with an officially recognized disability in relation to access to employment support for women victims of violence—connecting disability to VAW-related services/support.",
+      "coverage": "Substantive",
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": 0.7,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.7
+      },
+      "evidence_verified": true,
+      "evidence_original": "En la aplicación de esta Ley es obligatorio para los ciudadanía, idioma, credo, ideología, filiación política o filosófica, órganos del sistema de justicia y los demás órganos y entes del estado civil, tipo de ocupación, grado de educación, discapacidad, Estado aplicar los siguientes enfoques: gestación, lugar de nacimiento, condición socioeconómica, condición migratoria, estado de salud, diferencia física, orientación sexual,\n\n1. Enfoque de género.\n\nidentidad de género o expresión de género, así como cualquier otra\n\nSi las mujeres agredidas tuvieran una deberá ser gratuita, de calidad, permanente, urgente, discapacidad reconocida oficialmente que les impida u especializada y multidisciplinaria profesionalmente y será obstaculice el acceso al empleo, recibirán una atención especial financiada por el Estado.",
+      "evidence_original_aligned": true
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The only international reference in the candidate sentences is to international conventions/treaties (e.g., CEDAW), which the coding rules specify is insufficient unless it indicates international support/assistance or involvement; no donors, UN agencies, international assistance, or external funding/partnerships are mentioned.",
+      "rationale": "None of the cited sentences explicitly identify women heads of household or female-headed households, nor do they provide VAW-related measures specifically targeted to that group.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -944,31 +1005,12 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The candidate sentences discuss national budgeting, state/municipal budgeting, and general financing/resources, but do not identify any distinct 'other legal sources' of funding (e.g., earmarked funds, levies, fines, special funds, or other non-budget legal revenue sources).",
-      "coverage": null,
-      "confidence": 0.72,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.72
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
       "included": "Yes",
-      "evidence": "In projects for employment training and entrepreneurship, each state and municipality, such services shall be created, charged to the according to the physical and psychological conditions in which annual budget.",
-      "rationale": "The text states that in each state and municipality the relevant services shall be created and charged to the annual budget; the reference to 'state' supports a subnational/provincial-level budget source.",
+      "evidence": "ensure that information is offered in an accessible\n6. Generational approach.\nand understandable format, in Spanish, indigenous languages, the\nThe Supreme Court of Justice shall ensure the existence of specialized courts women victims of violence may comply with the in border areas and areas of difficult access.",
+      "rationale": "The law includes measures to overcome barriers to access by requiring information to be offered in accessible and understandable formats including indigenous languages, and it provides for specialized courts in border areas and areas of difficult access—both linking geographic/linguistic barriers to access to VAW-related justice/services.",
       "coverage": "Substantive",
       "confidence": 0.82,
       "confidence_source": "verbalized",
@@ -981,15 +1023,77 @@
         "verbalized": 0.7
       },
       "evidence_verified": true,
-      "evidence_original": "En proyectos de capacitación para el empleo y emprendimiento, cada estado y municipio se crearán dichos servicios, con cargo al según lo permitan las condiciones físicas y psicológicas en las presupuesto anual.",
+      "evidence_original": "asegurarles que la información se ofrezca en formato accesible\n\n6. Enfoque generacional.\n\ny comprensible, en el idioma castellano, idiomas indígenas, la\n\nEl Tribunal Supremo de Justicia asegurará la existencia de tribunales mujeres víctimas de violencia puedan cumplir con las especializados en zonas fronterizas y de difícil acceso.",
       "evidence_original_aligned": true
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "Yes",
+      "evidence": "Indigenous peoples and communities shall constitute complaint-receiving agencies, composed of legitimate authorities in\nIndigenous peoples and communities shall constitute complaint-receiving bodies, composed of legitimate authorities in\nintercultural experts bilingual in\nindigenous languages shall be available.",
+      "rationale": "The law explicitly recognizes Indigenous peoples and communities as complaint-receiving bodies for acts of violence under the law and requires availability of intercultural experts bilingual in indigenous languages in relevant areas, which connects Indigenous communities and culturally/linguistically appropriate mechanisms to VAW reporting/justice processes.",
+      "coverage": "Substantive",
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": 0.86,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.86
+      },
+      "evidence_verified": true,
+      "evidence_original": "Los pueblos y comunidades indígenas constituirán órganos receptores de denuncia, integrados por las autoridades legítimas de\n\npsiquiatría, de la educación, de la psicología, del trabajo social, Mujer que tendrán su sede en Caracas y en cada capital de del derecho, de la criminología y de otras profesiones con estado, además de las localidades que determine el Tribunal experiencia en la materia. En las zonas en que sea necesario, se Supremo de Justicia, a través de la Dirección Ejecutiva de la contará con expertas o expertos interculturales bilingües en Magistratura.\n\nidiomas indígenas.",
+      "evidence_original_aligned": true
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although migratory status is mentioned among characteristics in an approaches/non-discrimination-type clause, the cited sentences do not explicitly identify migrant/refugee/asylum-seeking/displaced women as a protected group in relation to violence, nor do they provide specific VAW measures tied to migration/refugee/displacement status.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences address women workers and workplace violence generally, but do not explicitly identify domestic workers/household workers or provide VAW-related protections specifically for domestic workers.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 38,
-    "resolved": 38,
+    "sentence_aligned": 41,
+    "resolved": 41,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T05:22:34.372095+00:00"
   }
 }

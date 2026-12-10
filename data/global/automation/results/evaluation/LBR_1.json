@@ -1,7 +1,7 @@
 {
   "policy_file": "LBR_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T16:03:46.253834+00:00",
+  "evaluated_at": "2026-12-10T03:38:51.114749+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -857,15 +857,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss the purpose of the Act, duties of officials, remedies, and creation of a survivor/victim fund from fines, but do not mention any funding or budget source from local government budgets (e.g., municipal/county allocations).",
+      "rationale": "The provided sentences concern definitions and procedures related to domestic violence (e.g., restraining orders, duties of police/practitioners, definitions of abuse). None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out conflict/disaster/emergency-specific protection measures for women.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.9
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -876,10 +876,162 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided sentences reference government policy and ministries’ responsibilities and include a funding mechanism via fines going to a survivor/victim fund, but they do not explicitly identify the national government budget (state budget appropriations) as a funding source.",
+      "rationale": "Across the candidate sentences, the framework discusses domestic violence generally (including against women, men, or children) and sets out remedies and duties, but it does not explicitly mention lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor does it include sexual orientation/gender identity groups in protection measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address domestic violence in family/interpersonal contexts and related remedies and duties (including some references to schools/medical practitioners), but they do not specifically identify women workers or workplace/employment-related violence/harassment, nor assign employer/labour-authority responsibilities.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the text defines “child” and references minors and an “elderly person” in the definition of domestic relationship, it does not specifically identify young/adolescent women or older/elderly women as groups needing protection from violence, nor provide age-differentiated VAW measures for women based on age.",
+      "coverage": null,
+      "confidence": 0.75,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.75
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences contain no explicit mention of women or girls with disabilities, disability-specific risks, or accessibility/accommodation measures in VAW services or procedures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention women heads of household or female-headed households, nor provide any violence-related protections or support measures specifically for that group.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not identify minority, marginalized, rural/remote, isolated, or underserved women, nor do they establish targeted measures or barrier-reduction provisions for such groups in relation to VAW.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "There is no explicit reference in the candidate sentences to Indigenous women, Indigenous peoples/communities, or culturally specific measures connected to violence protection or services.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences do not mention refugees, asylum seekers, internally displaced persons, migrants, or displaced women, nor do they provide immigration/displacement-status-related protections or VAW service measures.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although the definition of domestic relationship includes “house-help,” the candidate sentences do not specifically address domestic workers as a protected group in relation to violence, nor set out domestic-workplace/household employment protections or employer responsibilities tied to violence against women domestic workers.",
       "coverage": null,
       "confidence": 0.78,
       "confidence_source": "verbalized",
@@ -892,72 +1044,16 @@
       "evidence_verified": null,
       "evidence_original": null,
       "evidence_original_aligned": null
-    },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The text mentions international commitments and UN conventions as part of the context/legal foundation, but it does not indicate any international assistance, donor funding, partnerships, or involvement in implementation or resourcing; per the coding rules, conventions alone are insufficient.",
-      "coverage": null,
-      "confidence": 0.83,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.83
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
-    },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "(d) a child of a man and a woman who, although not Penal Law of which twenty-five (25) percent shall go married to each other, are living or have lived together in to the Domestic Violence Survivor/victim's Fund; or the same household;",
-      "rationale": "The policy specifies a funding source through legal penalties: a portion of fines imposed under the Penal Law is directed to a Domestic Violence Survivor/victim's Fund, which constitutes an 'other legal source' of funding (i.e., earmarked fines/penalties rather than a government budget line).",
-      "coverage": "Substantive",
-      "confidence": 0.9,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.9
-      },
-      "coverage_confidence": 0.84,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.84
-      },
-      "evidence_verified": true,
-      "evidence_original": "Protection shall create the following victim marriage, who is or has been living in the household as a remedies: member of the family; (b) impose a fine pursuant to section 50.9 of the (d) a child of a man and a woman who, although not Penal Law of which twenty-five (25) percent shall go married to each other, are living or have lived together in to the Domestic Violence Survivor/victim's Fund; or the same household;",
-      "evidence_original_aligned": true
-    },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "No candidate sentence mentions provincial/regional government budgets or allocations as a funding source; the only explicit financial mechanism shown is the earmarking of a portion of fines to a fund, which is not a provincial budget.",
-      "coverage": null,
-      "confidence": 0.87,
-      "confidence_source": "verbalized",
-      "confidence_scores": {
-        "verbalized": 0.87
-      },
-      "coverage_confidence": null,
-      "coverage_confidence_source": "not_applicable",
-      "coverage_confidence_scores": {},
-      "evidence_verified": null,
-      "evidence_original": null,
-      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 22,
-    "resolved": 22,
+    "sentence_aligned": 21,
+    "resolved": 21,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:38:51.114749+00:00"
   }
 }

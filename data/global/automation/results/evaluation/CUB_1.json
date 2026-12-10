@@ -1,7 +1,7 @@
 {
   "policy_file": "CUB_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T14:27:26.280228+00:00",
+  "evaluated_at": "2026-12-10T03:00:36.264950+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -839,15 +839,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences refer to the State budget, tax offenses, and the Ministry of Justice Compensation Fund income sources, but none explicitly mention a local government budget or local/municipal budget as a funding source.",
+      "rationale": "The cited provisions address armed conflict generally (e.g., mistreatment of “specially protected persons” in armed conflict) and include a general aggravating circumstance for taking advantage of a disaster, but none of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, or emergencies as a group with specific protection/assistance needs, nor do they set women-specific measures in these contexts as required by the coding rules.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -858,36 +858,36 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
+      "indicator": "LBTQ+ women / gender-diverse persons",
       "included": "Yes",
-      "evidence": "position, directly or indirectly demands payment of taxes, fees, contributions, duties or any other income to the State budget, knowing that they are undue or are greater than the amount legally established, incurs a penalty of deprivation of liberty from one to three years or a fine of three hundred to one thousand quotas, or both.",
-      "rationale": "The text explicitly references income to the State budget, which corresponds to the national government budget category for funding/budget sources.",
-      "coverage": "Referenced only",
-      "confidence": 0.9,
+      "evidence": "1. Anyone who discriminates against another person or promotes or incites discrimination, whether with manifestations and offensive intent regarding their age, sex, gender, sexual orientation, gender identity, ethnic origin, skin color, religious beliefs, national or territorial origin or disability, or any other harmful to human dignity, or with actions to obstruct or prevent them, for those reasons, from exercising or enjoying the rights of equality established by law, incurs a punishment of deprivation of liberty from six months to two years or a fine of two hundred to five hundred quotas, or both.\n3. If the act is executed out of hatred against the victim on grounds of their ethnic origin, skin color, religion, gender, gender identity or sexual orientation, whoever commits it incurs the same sanctions as those provided for in the preceding article.",
+      "rationale": "The text explicitly names “sexual orientation” and “gender identity” as protected grounds in an operative anti-discrimination offense, and also references violence (killing) motivated by hatred on grounds including gender identity or sexual orientation. This constitutes operative legal protection relevant to violence/discrimination against gender-diverse persons.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.78
       },
-      "coverage_confidence": 0.7,
+      "coverage_confidence": 0.72,
       "coverage_confidence_source": "verbalized",
       "coverage_confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.72
       },
       "evidence_verified": true,
-      "evidence_original": "cargo exija directa o indirectamente el pago de impuestos, tasas, contribuciones, derechos o cualquier otro ingreso al presupuesto del Estado, a sabiendas de que son indebidos o son superiores a la cuantía establecida legalmente, incurre en sanción de privación de libertad de uno a tres años o multa de trescientas a mil cuotas, o ambas.",
+      "evidence_original": "1. Quien discrimine a otra persona o promueva o incite a la discriminación, sea con manifestaciones y ánimo ofensivo de su edad, sexo, género, orientación sexual, identidad de género, origen étnico, color de la piel, creencias religiosas, origen nacional o territorial o discapacidad, o cualquier otra lesiva a la dignidad humana, o con acciones para obstaculizarle o impedirle, por esos motivos, el ejercicio o disfrute de los derechos de igualdad establecidos en la ley, incurre en sanción de privación de libertad de seis meses a dos años o multa de doscientas a quinientas cuotas, o ambas.\n\n3. Si el hecho se ejecuta por odio contra la víctima por motivo de su origen étnico, color de la piel, religión, género, identidad de género u orientación sexual, quien lo comete incurre en iguales sanciones que las previstas en el artículo que antecede.",
       "evidence_original_aligned": true
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "While the text mentions 'institutions of an international nature' and 'a foreign State' in the context of criminalizing financing against the Cuban State, it does not indicate any international support, assistance, donor funding, or partnerships for women’s protection/VAW measures or related implementation support.",
+      "rationale": "The cited provisions address workplace/labor-rights harassment and sexual harassment in employment contexts, but they do not specifically identify women workers as a protected group or connect the workplace protections specifically to women (as opposed to workers generally). The coding rules require an explicit connection to women workers.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -898,31 +898,124 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
-      "included": "Yes",
-      "evidence": "2. The Compensation Fund of the Ministry of Justice receives the following income:\na) The amounts paid by the sanctioned persons and, where applicable, by third parties civilly liable;\nf) the amount of judicial fines;\nn) the amounts obtained from collection management; ñ) the budgetary allocations for the initial payment, during the time in which the Compensation Fund processes the file and begins to collect from the debtor, of alimony in favor of minors, youth until they graduate from the national education system or persons with mental disabilities, and other types of similar pensions, which are ordered in criminal judgments; and",
-      "rationale": "The policy specifies multiple non-budgetary income streams for the Compensation Fund (e.g., payments by sanctioned persons/third parties, judicial fines, and collection management amounts), which constitute explicit funding sources other than standard government budget lines.",
-      "coverage": "Substantive",
-      "confidence": 0.92,
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Several provisions reference minors, adolescents, and persons over sixty, but they do so in gender-neutral terms (e.g., procedural rules for minors; sentencing adjustments by age; victim age as an aggravating factor) and do not specifically identify young/adolescent/older women as a group requiring specific protection from violence. The rules prohibit inferring women-specific coverage from general child/older-person provisions.",
+      "coverage": null,
+      "confidence": 0.83,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.92
+        "verbalized": 0.83
       },
-      "coverage_confidence": 0.8,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.8
-      },
-      "evidence_verified": true,
-      "evidence_original": "2. La Caja de Resarcimientos del Ministerio de Justicia recibe los ingresos siguientes:\n\na) Las cantidades satisfechas por los sancionados y, en su caso, por los terceros civilmente responsables;\n\nf) el importe de las multas judiciales;\n\nn) los importes obtenidos por la gestión de cobro; ñ) las asignaciones presupuestarias para el pago inicial, durante el tiempo en que la Caja de Resarcimientos tramita el expediente y comienza a cobrarle al deudor, de las pensiones alimenticias en favor de personas menores de edad, jóvenes hasta que se gradúan en el sistema nacional de enseñanza o personas en estado de discapacidad mental, y otros tipos de pensiones análogas, que son dispuestas en sentencias penales; y",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences mention the State budget and other fund income sources but do not explicitly reference a provincial government budget as a funding/budget source.",
+      "rationale": "The candidate sentences include multiple references to disability (e.g., victims in a state of disability; persons with disabilities; mental disability) and some relate to violence generally, but none explicitly identify women or girls with disabilities as a group requiring specific protection from violence or provide women-with-disabilities-specific VAW measures/accommodations. The coding rules require an explicit link to women with disabilities, not disability generally.",
+      "coverage": null,
+      "confidence": 0.8,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.8
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention women heads of household or female-headed households, nor do they provide any VAW-related measures targeted to that group.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions include general non-discrimination grounds and general references to vulnerability or uninhabited areas, but they do not explicitly identify women from minority/marginalised/remote/rural/isolated/underserved groups in connection with VAW protection, services, or access measures as required by the coding rules.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the candidate sentences mention Indigenous women, Indigenous peoples, or Indigenous communities (or an equivalent group) in relation to violence or protection.",
+      "coverage": null,
+      "confidence": 0.94,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.94
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While some provisions concern trafficking and migration/asylum-related offenses, none of the candidate sentences explicitly identify refugee, asylum-seeking, displaced, or migrant women as a group requiring specific protection from violence or provide VAW-related measures tied to such status.",
+      "coverage": null,
+      "confidence": 0.87,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.87
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The candidate sentences address labor exploitation/forced labor and workplace harassment generally, but do not specifically identify domestic workers/household workers (or women in domestic work) in relation to violence, abuse, harassment, exploitation, or protection from violence as required by the coding rules.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -937,11 +1030,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 14,
-    "resolved": 14,
+    "sentence_aligned": 13,
+    "resolved": 13,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:00:36.264950+00:00"
   }
 }

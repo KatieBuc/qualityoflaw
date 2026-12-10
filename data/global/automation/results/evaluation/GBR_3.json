@@ -1,7 +1,7 @@
 {
   "policy_file": "GBR_3.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-13T15:19:15.648949+00:00",
+  "evaluated_at": "2026-12-10T03:04:45.876522+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -855,57 +855,53 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "(b) is provided or funded by the local authority, other than accommodation-based support (within the meaning of subsection (2)).",
-      "rationale": "The text explicitly defines certain domestic-abuse-related support as support that is \"provided or funded by the local authority,\" which constitutes an explicit local government funding source.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences concern domestic abuse protection orders, special measures in proceedings, and various consequential amendments. None of the candidate sentences explicitly identify women affected by armed conflict, humanitarian crises, disasters, emergencies, or displacement, nor do they set out measures tailored to such contexts.",
+      "coverage": null,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.93
       },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.85
-      },
-      "evidence_verified": true,
-      "evidence_original": "(b) is provided or funded by the local authority, other than accommodation-based support (within the meaning of subsection (2)).",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "(1) The Secretary of State may make payments to the Commissioner out of money provided by Parliament for the purpose of enabling the Commissioner to meet expenditure incurred in the exercise of the Commissioner's functions.",
-      "rationale": "The policy explicitly provides for payments by the Secretary of State to the Domestic Abuse Commissioner \"out of money provided by Parliament,\" indicating national government budget funding.",
-      "coverage": "Substantive",
-      "confidence": 0.95,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided excerpts, there is no explicit mention of lesbian, bisexual, transgender, queer, or other gender-diverse persons, nor any operative provisions linking protection from violence to sexual orientation or gender identity/expression.",
+      "coverage": null,
+      "confidence": 0.94,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.95
+        "verbalized": 0.94
       },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "(1) The Secretary of State may make payments to the Commissioner out of money provided by Parliament for the purpose of enabling the Commissioner to meet expenditure incurred in the exercise of the Commissioner's functions.",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "Across the provided sentences, there is no explicit mention of international assistance, donors, UN agencies, foreign governments, development partners, or other international support mechanisms related to women’s protection/VAW measures.",
+      "rationale": "The candidate sentences address domestic abuse generally (e.g., protection orders, guidance, special measures) and do not specifically identify women workers, workplace violence/harassment, or assign duties to employers or labour authorities regarding violence against women in employment contexts.",
       "coverage": null,
-      "confidence": 0.9,
+      "confidence": 0.92,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.92
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -916,15 +912,15 @@
     },
     "7.4": {
       "id": "7.4",
-      "indicator": "Other legal sources",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences identify funding from money provided by Parliament and payments out of central funds, but do not specify any distinct \"other legal sources\" of funding (e.g., dedicated levies, fines, earmarked funds, private sector contributions, or other non-governmental legal funding sources).",
+      "rationale": "The excerpts include age thresholds (e.g., persons aged 16 or over; restrictions for persons under 18) and references to children generally (e.g., welfare of persons under 18; children as victims). However, they do not specifically identify young/adolescent women or older/elderly women as groups requiring protection from violence, nor provide age-specific VAW measures for women.",
       "coverage": null,
-      "confidence": 0.75,
+      "confidence": 0.84,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.75
+        "verbalized": 0.84
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -935,15 +931,110 @@
     },
     "7.5": {
       "id": "7.5",
-      "indicator": "Provincial government budget",
+      "indicator": "Women with disabilities",
       "included": "No",
       "evidence": null,
-      "rationale": "The provided text references local authorities and national-level funding (Secretary of State/Parliament), but does not mention any provincial/state/regional government budget as a funding source.",
+      "rationale": "The provided sentences do not mention women or girls with disabilities, disability-specific vulnerabilities, or accessibility/accommodation requirements in VAW-related services or procedures. References to medical evidence and health professionals are not framed as disability-related protections.",
       "coverage": null,
-      "confidence": 0.85,
+      "confidence": 0.93,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.85
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The provided sentences address domestic abuse protection orders, guidance, housing/tenancy provisions for victims of domestic abuse, and other procedural matters, but none explicitly identify women heads of household or female-headed households as a group, nor link such a group to violence against women/domestic abuse protections or services.",
+      "coverage": null,
+      "confidence": 0.93,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.93
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts include general domestic abuse provisions and some references to religion only in the context of avoiding conflict with a respondent’s religious beliefs when imposing order requirements, plus amendments relating to racially/religiously aggravated assaults. None of the sentences explicitly identify women from minority/marginalised/remote/rural/isolated/underserved groups as requiring specific protection or targeted measures in relation to violence against women/domestic abuse, nor do they address access barriers for such groups.",
+      "coverage": null,
+      "confidence": 0.86,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.86
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Across the provided sentences, there is no mention of Indigenous women, Indigenous peoples, or Indigenous communities, and no linkage of any such group to violence against women/domestic abuse protections or services.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The excerpts reference immigration in relation to processing domestic abuse data for immigration purposes and list immigration officers among public authorities, but they do not identify refugee/asylum-seeking/migrant women as a group needing specific protection from violence, nor provide targeted VAW/domestic abuse measures or address immigration-status barriers to protection/services for such women.",
+      "coverage": null,
+      "confidence": 0.84,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.84
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the provided sentences mention domestic workers/household workers or establish protections or measures addressing violence, abuse, harassment, or exploitation of women in domestic work. The text focuses on domestic abuse orders, court procedures, housing, and immigration-data processing, not domestic work protections linked to violence against women.",
+      "coverage": null,
+      "confidence": 0.95,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -957,15 +1048,19 @@
     "01_scope_of_violence.txt": 2,
     "03_Institutional_mechanisms.txt": 2,
     "04_Specialised_Support_Services.txt": 2,
-    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2
+    "06_Stakeholder_Engagement_and_Multi-Sectoral_Cooperation.txt": 2,
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": 2
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [
     "2.2"
   ],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 21,
-    "resolved": 21,
+    "sentence_aligned": 19,
+    "resolved": 19,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:04:45.876522+00:00"
   }
 }

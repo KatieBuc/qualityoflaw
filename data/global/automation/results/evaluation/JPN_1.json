@@ -1,7 +1,7 @@
 {
   "policy_file": "JPN_1.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T14:59:39.942029+00:00",
+  "evaluated_at": "2026-12-10T03:15:58.713109+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -849,52 +849,86 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
-      "included": "Yes",
-      "evidence": "Article 27 Prefectures must bear the costs listed in the following items:\nCities must bear the costs required for services performed by women's counselors commissioned by the mayor thereof based on the provisions of Article 4.",
-      "rationale": "The candidate sentences explicitly assign cost-bearing responsibilities to subnational entities (prefectures and cities), indicating funding from local government budgets for specified services and operations.",
-      "coverage": "Substantive",
+      "indicator": "Women in conflict and disaster-prone areas",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions address spousal/partner violence generally (consultation centers, protection orders, temporary protection in emergencies) but do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, displacement, or emergency situations as a specific group with tailored protections. References to “emergencies” relate to immediate protection in DV cases, not conflict/disaster contexts.",
+      "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.9
       },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.85
-      },
-      "evidence_verified": true,
-      "evidence_original": "第二十七条 都道府県は、次の各号に掲げる費用を支弁しなければならない。\n\n市は、第四条の規定に基づきその長の委嘱する婦人相談員が行う業務に要する費用を支弁 しなければならない。",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "Yes",
-      "evidence": "Article 28 The national government shall, as provided by Cabinet Order, bear five-tenths of the costs that prefectures have borne pursuant to the provisions of paragraph 1 of the preceding Article, among such costs, those listed in items 1 and 2 of the same paragraph.\nThe national government may, within the limits of the budget, subsidize up to five-tenths of the costs listed in the following items:",
-      "rationale": "The text states that the national government shall bear a portion of costs and may subsidize costs within budget limits, which is an explicit national budget funding mechanism.",
-      "coverage": "Substantive",
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences explicitly mention lesbian, bisexual, transgender, queer, gender-diverse persons, sexual orientation, gender identity, or gender expression in relation to violence or protection. The text is framed around spousal/partner violence without specifying LBTQ+ groups.",
+      "coverage": null,
       "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
         "verbalized": 0.95
       },
-      "coverage_confidence": 0.9,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
-        "verbalized": 0.9
-      },
-      "evidence_verified": true,
-      "evidence_original": "第二十八条 国は、政令の定めるところにより、都道府県が前条第一項の規定により支弁した 費用のうち、同項第一号及び第二号に掲げるものについては、その十分の五を負担するものと する。\n\n国は、予算の範囲内において、次の各号に掲げる費用の十分の五以内を補助することがで きる。",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     },
     "7.3": {
       "id": "7.3",
-      "indicator": "International support/donors",
+      "indicator": "Women workers",
       "included": "No",
       "evidence": null,
-      "rationale": "While there are references to the international community and navigation headings like 'United Nations Organizations' and 'Cooperative Relations with Foreign Countries,' none of the candidate sentences explicitly indicate international funding, donor support, or international assistance arrangements for VAW measures under this policy.",
+      "rationale": "The cited sentences concern spousal/partner violence services and protection orders. While employment/housing assistance is mentioned as part of victim independence support, the framework does not identify women workers or workplace-related violence/harassment, nor assign employer/labour authority duties regarding violence against women workers.",
+      "coverage": null,
+      "confidence": 0.9,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not identify adolescent/young/older/elderly women as groups requiring specific protection from violence. Mentions of “child” relate to protection-order provisions involving a child living with the victim, not age-specific protections for young women or elderly women as victims.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only disability-related reference is a general instruction to respect victims’ human rights regardless of disability status. The text does not specifically address women with disabilities (or girls with disabilities) in relation to violence, nor does it set out disability-specific accommodations or accessible VAW services/procedures.",
       "coverage": null,
       "confidence": 0.8,
       "confidence_source": "verbalized",
@@ -908,17 +942,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss cost-bearing by prefectures/cities and national government burden/subsidies, but do not identify any additional non-governmental or alternative legal funding sources (e.g., earmarked funds, levies, private sector mandated contributions, or other distinct legal financing mechanisms) beyond standard government budgets.",
+      "rationale": "The cited sentences do not mention women heads of household or female-headed households, nor provide differentiated VAW-related assistance for such households. General independence support measures are not framed around this group.",
       "coverage": null,
-      "confidence": 0.7,
+      "confidence": 0.95,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.7
+        "verbalized": 0.95
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -927,33 +961,91 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
-      "included": "Yes",
-      "evidence": "Article 27 Prefectures must bear the costs listed in the following items:\nCosts required for protection performed by prefectures based on the provisions of Article 5 (including cases where such protection is performed by entrustment to municipalities, social welfare corporations or other persons deemed appropriate) and for necessary administrative work incidental thereto",
-      "rationale": "The policy explicitly requires prefectures to bear specified costs, which corresponds to a provincial/prefectural level government budget source.",
-      "coverage": "Substantive",
-      "confidence": 0.9,
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The text includes a general non-discrimination-style clause (e.g., respecting victims’ human rights regardless of nationality, disability, etc.), but it does not identify minority/marginalised/remote/rural/isolated/underserved women as specific groups in relation to VAW, nor does it set targeted measures to overcome access barriers for such groups.",
+      "coverage": null,
+      "confidence": 0.82,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.9
+        "verbalized": 0.82
       },
-      "coverage_confidence": 0.85,
-      "coverage_confidence_source": "verbalized",
-      "coverage_confidence_scores": {
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
+      "included": "No",
+      "evidence": null,
+      "rationale": "No cited sentence mentions Indigenous women, Indigenous peoples, Indigenous communities, or equivalent groups, nor any culturally specific VAW measures.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "Although nationality is mentioned in a general duty to respect victims’ human rights regardless of nationality, the cited sentences do not specifically address refugee, asylum-seeking, displaced, or migrant women in relation to violence or access to protection/services, nor do they address immigration-status barriers.",
+      "coverage": null,
+      "confidence": 0.85,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
         "verbalized": 0.85
       },
-      "evidence_verified": true,
-      "evidence_original": "第二十七条 都道府県は、次の各号に掲げる費用を支弁しなければならない。\n\n第五条の規定に基づき都道府県が行う保護（市町村、社会福祉法人その他適当と認 める者に委託して行う場合を含む。 ）及びこれに伴い必要な事務に要する費用",
-      "evidence_original_aligned": true
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited sentences do not mention domestic workers/household workers or provide any domestic-work-specific protections or responsibilities related to violence, abuse, harassment, or exploitation.",
+      "coverage": null,
+      "confidence": 0.97,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.97
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 20,
-    "resolved": 20,
+    "sentence_aligned": 17,
+    "resolved": 17,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T03:15:58.713109+00:00"
   }
 }

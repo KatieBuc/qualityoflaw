@@ -1,7 +1,7 @@
 {
   "policy_file": "TCD_2.txt",
   "model": "gpt-5.2",
-  "evaluated_at": "2026-11-30T15:37:22.641324+00:00",
+  "evaluated_at": "2026-12-10T04:17:20.675189+00:00",
   "prompt_version": "global_v1",
   "completed_dimensions": [
     "01_scope_of_violence.txt",
@@ -835,15 +835,15 @@
     },
     "7.1": {
       "id": "7.1",
-      "indicator": "Local government budget",
+      "indicator": "Women in conflict and disaster-prone areas",
       "included": "No",
       "evidence": null,
-      "rationale": "The candidate sentences discuss criminal penalties for misuse of loans granted by a local authority and various offenses involving public funds/procurement, but they do not describe any funding or budget source for policy implementation coming from a local government budget.",
+      "rationale": "The cited provisions criminalize war crimes/crimes against humanity including sexual violence in armed conflict, and mention humanitarian assistance missions and emergencies in the context of torture prohibitions, but they do not explicitly identify women affected by armed conflict, humanitarian crises, disasters, or emergencies as a group requiring specific protection/assistance, nor do they set out women-specific protection or service measures in these contexts as required by the criterion.",
       "coverage": null,
-      "confidence": 0.86,
+      "confidence": 0.74,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.86
+        "verbalized": 0.74
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -854,15 +854,36 @@
     },
     "7.2": {
       "id": "7.2",
-      "indicator": "National government budget",
-      "included": "No",
-      "evidence": null,
-      "rationale": "The excerpts reference State property, the public treasury, and penalties for embezzlement/misappropriation, but they do not specify national government budget allocations or budgetary funding as a source for any measures or implementation.",
-      "coverage": null,
-      "confidence": 0.84,
+      "indicator": "LBTQ+ women / gender-diverse persons",
+      "included": "Yes",
+      "evidence": "• i) was committed because of the sexual orientation of the victim;",
+      "rationale": "The framework explicitly references sexual orientation as a motive/context for aggravated rape, which is an operative provision linking protection from violence to sexual orientation. However, it does not explicitly identify transgender, queer, or gender-diverse persons as protected groups; the coverage is therefore limited to sexual orientation within a violence-related offense provision.",
+      "coverage": "Substantive",
+      "confidence": 0.78,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.84
+        "verbalized": 0.78
+      },
+      "coverage_confidence": 0.55,
+      "coverage_confidence_source": "verbalized",
+      "coverage_confidence_scores": {
+        "verbalized": 0.55
+      },
+      "evidence_verified": true,
+      "evidence_original": "• i) a été commis en raison de l’orientation sexuelle de la victime ;",
+      "evidence_original_aligned": true
+    },
+    "7.3": {
+      "id": "7.3",
+      "indicator": "Women workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions criminalize sexual harassment and other violence generally, and include some references to abuse of authority or functions, but they do not specifically identify women workers (or women in employment) as a protected group, nor do they establish workplace/employer/labour-authority responsibilities or employment-linked protection mechanisms for women workers.",
+      "coverage": null,
+      "confidence": 0.83,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.83
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -871,12 +892,50 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.3": {
-      "id": "7.3",
-      "indicator": "International support/donors",
+    "7.4": {
+      "id": "7.4",
+      "indicator": "Young and elderly women",
       "included": "No",
       "evidence": null,
-      "rationale": "Although the text references international law and the United Nations in the context of war crimes/embargoes and humanitarian/peacekeeping missions, it does not mention international funding, donor support, or international assistance for women’s protection/VAW measures or related implementation support.",
+      "rationale": "The excerpts include protections for minors generally (e.g., offenses against minors, aggravated penalties when the victim is under 18) and references to pregnancy, but they do not specifically identify young/adolescent women or older/elderly women as groups requiring specific protection from violence, nor do they provide age-differentiated VAW measures specifically for women based on age (as opposed to minors generally).",
+      "coverage": null,
+      "confidence": 0.77,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.77
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.5": {
+      "id": "7.5",
+      "indicator": "Women with disabilities",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The cited provisions mention disability/physical or psychological deficiency as a vulnerability factor for aggravated rape/harassment, but they do not explicitly identify women or girls with disabilities as a group requiring specific protection from violence, nor do they provide disability-accessible VAW services/procedures or other accommodations tied to women with disabilities as required by the criterion.",
+      "coverage": null,
+      "confidence": 0.7,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.7
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.6": {
+      "id": "7.6",
+      "indicator": "Women heads of household",
+      "included": "No",
+      "evidence": null,
+      "rationale": "None of the cited sentences mention women heads of household or female-headed households, nor do they link any protection, assistance, or recovery measures to that group in relation to violence against women.",
       "coverage": null,
       "confidence": 0.9,
       "confidence_source": "verbalized",
@@ -890,17 +949,17 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.4": {
-      "id": "7.4",
-      "indicator": "Other legal sources",
+    "7.7": {
+      "id": "7.7",
+      "indicator": "Women from minority or isolated groups",
       "included": "No",
       "evidence": null,
-      "rationale": "The sentences concern confiscation, fines, compensation to the public treasury, and other criminal-law penalties, but they do not identify any non-governmental or alternative funding/budget sources (e.g., earmarked funds, levies, private sector, NGOs, or other legally established funding streams) as sources for policy financing.",
+      "rationale": "The excerpts address violence and some vulnerability factors (e.g., pregnancy, disability, economic/social precariousness) but do not identify women from minority, marginalised, remote/rural, isolated, or underserved groups, nor do they set out targeted VAW measures or access/justice barrier-reduction measures for such groups.",
       "coverage": null,
-      "confidence": 0.78,
+      "confidence": 0.86,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.78
+        "verbalized": 0.86
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -909,17 +968,55 @@
       "evidence_original": null,
       "evidence_original_aligned": null
     },
-    "7.5": {
-      "id": "7.5",
-      "indicator": "Provincial government budget",
+    "7.8": {
+      "id": "7.8",
+      "indicator": "Indigenous women and Indigenous groups",
       "included": "No",
       "evidence": null,
-      "rationale": "The excerpts include references to loans granted by local authorities and various public finance/procurement offenses, but they do not mention provincial government budgets as a funding source.",
+      "rationale": "The cited provisions do not mention Indigenous women, Indigenous peoples, or equivalent communities, nor do they connect any group-specific measures to violence against women in Indigenous contexts.",
       "coverage": null,
-      "confidence": 0.87,
+      "confidence": 0.9,
       "confidence_source": "verbalized",
       "confidence_scores": {
-        "verbalized": 0.87
+        "verbalized": 0.9
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.9": {
+      "id": "7.9",
+      "indicator": "Refugee and migrant women",
+      "included": "No",
+      "evidence": null,
+      "rationale": "While the excerpts include crimes against humanity provisions referencing deportation/forcible transfer and war crimes involving displacement, they do not explicitly identify refugee, asylum-seeking, internally displaced, or migrant women as a group requiring specific protection from violence, nor do they provide VAW-related protection/service measures tied to such legal/status categories.",
+      "coverage": null,
+      "confidence": 0.82,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.82
+      },
+      "coverage_confidence": null,
+      "coverage_confidence_source": "not_applicable",
+      "coverage_confidence_scores": {},
+      "evidence_verified": null,
+      "evidence_original": null,
+      "evidence_original_aligned": null
+    },
+    "7.10": {
+      "id": "7.10",
+      "indicator": "Domestic workers",
+      "included": "No",
+      "evidence": null,
+      "rationale": "The only domestic-worker-related reference concerns theft committed by a domestic servant/employee, not violence, abuse, harassment, exploitation, or protection from violence. No cited provision specifically addresses violence against or protection of women domestic workers.",
+      "coverage": null,
+      "confidence": 0.88,
+      "confidence_source": "verbalized",
+      "confidence_scores": {
+        "verbalized": 0.88
       },
       "coverage_confidence": null,
       "coverage_confidence_source": "not_applicable",
@@ -929,11 +1026,14 @@
       "evidence_original_aligned": null
     }
   },
-  "indicator_count": 47,
+  "indicator_count": 52,
   "evidence_verification_failures": [],
   "evidence_original_aligned_rate": {
-    "sentence_aligned": 10,
-    "resolved": 10,
+    "sentence_aligned": 11,
+    "resolved": 11,
     "rate": 1.0
+  },
+  "rerun_dimensions": {
+    "07_Intersectional_and_Vulnerability-Specific_Protections.txt": "2026-12-10T04:17:20.675189+00:00"
   }
 }

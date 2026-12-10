@@ -33,7 +33,7 @@ def fake_flat(outcome_for, seen=None):
     """Stand-in for `_evaluate_policies_flat`: settle each policy with `outcome_for(policy_path)`
     (a `(report, candidates)` tuple or an exception), the way the real scheduler does."""
 
-    def run(policy_files, *args):
+    def run(policy_files, *args, **kwargs):
         settle = args[-1]
         for path in policy_files:
             if seen is not None:
@@ -165,7 +165,7 @@ V2_IDS = indicator_ids_in(V2)
 
 def test_the_expected_indicators_are_the_ones_in_the_prompt_used():
     assert len(V2_IDS) == 56
-    assert len(indicator_ids_in(AUTOMATION_ROOT / "prompts" / "quality_eval" / "global_v1")) == 47
+    assert len(indicator_ids_in(AUTOMATION_ROOT / "prompts" / "quality_eval" / "global_v1")) == 52
 
 
 def test_completeness_follows_the_prompt_not_the_active_project():
